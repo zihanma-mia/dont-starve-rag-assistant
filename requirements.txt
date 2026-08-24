@@ -1,8 +1,10 @@
-langchain-community~=0.4.2
-langchain-core~=1.6.0
-python-dotenv~=1.1.0
-streamlit~=1.45.1
-langgraph~=1.2.11
-langchain-text-splitters~=1.1.2
-requests~=2.34.2
+streamlit
+chromadb
+langchain-chroma
+langchain-community
+langchain-core
+langchain-text-splitters
+dashscope
+python-dotenv
+langgraph
 langgraph-checkpoint-sqlite
