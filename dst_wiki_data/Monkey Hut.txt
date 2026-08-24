@@ -1,0 +1,26 @@
+# Monkey Hut
+
+x1 x1
+|tool = 
+|spawns = 
+|spawnCode = "monkeyhut"
+|biome = Moon Quay}}
+
+The '''Monkey Hut''' is a structure exclusive to ''Don't Starve Together'' introduced in ''The Curse of Moon Quay'' update. They can be found on the Moon Quay land around the Queen as well as on the Docks. 
+
+Monkey Huts are home to Powder Monkeys. Each hut is inhabited by two monkeys. After death they will reappear from their hut after three in-game days. Monkeys come out of the huts only during the day and in dusk. In Winter, they stay in the houses until the end of the season. When spawned from a hut Powder Monkeys will receive the following items: a Cutless and a 30% chance of a Pirate's Bandana.
+
+  Trivia 
+* Monkey Hut's design was based on Wagstaff's Lunar Essence Extractor as can be seen from the concept art.
+
+ Gallery
+<gallery>
+RWP Monkey Hut Concept Art.png|Concept art of the Monkey Hut shown in Rhymes With Play stream.
+RWP Monkey Hut Concept Art 2.png|Concept art of the Monkey Hut shown in Rhymes With Play stream.
+RWP Monkey Hut Concept Art 3.png|Concept art of the Monkey Hut shown in Rhymes With Play stream.
+RWP Monkey Hut Concept Art 4.png|Concept art of the Monkey Hut shown in Rhymes With Play stream.
+RWP Moon Quay Concept Art 6.png|Concept art of the Monkey Hut shown in Rhymes With Play stream.
+</gallery>
+
+
+vi:Monkey Hut

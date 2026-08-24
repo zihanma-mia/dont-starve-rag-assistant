@@ -1,0 +1,39 @@
+# Lunar Funcap
+
+|tier_text = 
+|spoil = 6 days
+|durability = 4 days (when equipped)
+|waterResistance = 20% resistance
+|overheatingResistance = 60
+|perk = 
+*Reduces hunger loss rate by 25%
+*Periodically spawns Lunar Mushroom Spores
+*Items held in the player's inventory or equip slots receive +50% spoilage rate.
+*Grants the player immunity to damage from Lunar Spores.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "moon_mushroomhat"
+}}
+
+The '''Lunar Funcap''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be crafted at the Celestial Orb or Celestial Altar with 4 Moon Shrooms and 1 Red Funcap.
+
+The Lunar Funcap can be equipped in the head slot. When worn, it reduces the rate of Hunger loss by 25%, provide 20% Wetness resistance and 60 points of protection from Overheating. They also periodically spawn Lunar Spores, which will damage nearby mobs. Wearing the Lunar Funcap grants immunity to the damage of the Spores. Like Garlands, they perish over time whether they are worn or not. They take 6 Days to completely spoil and can be worn for a total of 4 days.
+
+Perishable items stored within the player's inventory while the Lunar Funcap is equipped will spoil 50% faster, this also applies to equipped items, including the Funcap itself. Items stored within Backpacks remain unaffected.
+
+  Trivia 
+
+*The Lunar Funcap was introduced in the ''Scrappy Scavengers'' update.
+
+  Gallery 
+
+<gallery>
+Lunar Funcap All Sides.png|Lunar Funcap from all sides.
+</gallery>
+
+
+
+Category:From Beyond
+Category:Hats
+Category:Equipable Items
+Category:Water Resistant

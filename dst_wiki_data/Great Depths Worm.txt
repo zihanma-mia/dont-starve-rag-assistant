@@ -1,0 +1,68 @@
+# Great Depths Worm
+
+&times;3-5, &times;1<br>See Below
+|spawnCode = "worm_boss"
+|scrapbook = The ancestor of the Depths Worm is dangerous to attack while it's in motion.
+}}
+
+The '''Great Depths Worm''' is a Boss Monster exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' expansion. It can spawn in the Caves instead of a wave of Depths Worms. The chance of this starts at 0% and increases by 5% per wave spawned after day 25, up to a maximum of 50%. After a successful spawn, the chance is reset back to 0%. It is affected by World Customization.
+
+ Behavior
+
+The Great Depths Worm acts similar to the Pugalisk from the ''Hamlet'' DLC for ''Don't Starve''. It will chase characters and mobs by jumping in and out of the ground, destroying structures and other objects like trees, and uprooting up Grass Tufts and Saplings. When hit by the moving body parts of the worm, the characters will receive 14 damage and be knocked back every 3 hits. When hit by a jump of the worm, the characters will receive 32 damage. 
+
+When the worm finds anything or anyone to eat in a range of 2m, it will swallow it and stop moving. When players or mobs get eaten, they will be digested, taking 560 damage. While Characters will be thrown out from the tail of the worm with at least 1 Health, bigger mobs like Pigs, Merms and Bunnymen will be digested completely to 3 Manure. This action will take some seconds, making the worm remain at place. When the worm eats an item, it will stop only for a very short period of time.
+
+If the Great Depths Worm tries to eat irreplaceable items like the Star-Sky or Pearl's Pearl, it will throw them up.
+
+ Loot
+
+When killed, the head of the Great Depths Worm drops 3-5 Monster Meat and 1 Glow Berry. Every body part (random amount?) drops one of the following items with a certain chance:
+
+{| class="article-table" 
+!Item
+!Chance
+|-
+| 
+| style="text-align:center;" | 21.37%
+|-
+|
+| style="text-align:center;" | 17.09%
+|-
+|
+| style="text-align:center;" | 12.82%
+|-
+|
+| style="text-align:center;" | 3.42%
+|-
+|
+| style="text-align:center;" | 1.71%
+|-
+|
+| style="text-align:center;" | 0.85%
+|}
+
+ Strategy
+
+As the Great Depths Worm counts as a wet creature, weapons with electric damage like the Morning Star or Elding Spear will deal 2.5x damage to it.
+
+Dropping items on the ground in front of the worm will make the worm remain at place for a few seconds, giving enough time for a few hits on its body.
+
+A dangerous strategy one may use is playing as WX-78, using 3 Electrification Circuits and getting intentionally digested. It will take 3 digestions (34 hits) to kill the the boss. It is possible that it could go wrong and get killed in the process when thrown up from the tail to the body parts when it starts to move.
+
+It cannot be put to sleep, frozen or getting imprisoned by the Shadow Prison or Wormwood's Lunar Guardian I Skill.
+
+ Trivia
+*The Great Depths Worm was added in the ''Depths of Duplicity'' update.
+*With the introduction of the Great Depths Worm, Fossil Fragments became renewable.
+*The worm can theoretically eat certain NPCs, such as the Crabby Hermit, Corvus Goodfeather, and Wagstaff.
+*Wendy's and Maxwell's quotes, as well as the Scrapbook entry, hint at it possibly being an extinct species that was brought back to life.
+
+
+Category:From Beyond
+Category:Cave Creatures
+Category:Sanity Loss
+Category:Hostile Creatures
+Category:Monsters
+Category:Periodic Threat
+Category:Boss Monsters

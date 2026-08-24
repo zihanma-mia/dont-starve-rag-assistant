@@ -1,0 +1,199 @@
+# Image Resources
+
+Here are images that can help you create mods or other content similar to the official
+
+Characters
+Character select portrait
+<gallery columns="7" position="center" widths="200" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+DST select portrait.png
+</gallery>
+Character skins portraits
+<gallery position="center" widths="200" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Original Skin Portrait.png|Original
+Guest of Honor Portrait2.png|Guest of Honor
+Guest of Honor Portrait3.png|Guest of Honor
+Survivor Portrait.png|Survivor
+Triumphant Portrait.png|Triumphant
+Hallowed Nights Portrait.png|Hallowed Nights
+Gladiator Portrait.png|Gladiator/Magmatic
+Gladiator Portrait2.png|Gladiator/Magmatic
+Roseate Portrait2.png|Roseate
+Roseate Portrait3.png|Roseate
+Snowfallen Portrait.png|Snowfallen
+Verdant Portrait.png|Verdant
+Victorian Portrait.png|Victorian
+Wrestler Portrait.png|Wrestler
+</gallery>
+
+With glow
+<gallery position="center" widths="200" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Guest of Honor Portrait.png|Guest of Honor
+Roseate Portrait.png|Roseate
+Survivor Portrait2.png|Survivor
+Triumphant Portrait2.png|Triumphant
+Hallowed Nights Portrait2.png|Hallowed Nights
+</gallery>
+
+Portrait text texture
+Made by PhyanPhoenix<gallery position="center" widths="400" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Letter_Textures_by_PhyanPhx.png
+</gallery>
+
+ UI 
+<gallery position="center" widths="150" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+File:UI DST images.png|UI DST hub
+File:UI DST hub images.png|UI DST hub images
+File:UI DST hub images2.png|UI DST hub images
+Scrapbook UI.png|Scrapbook UI
+Textboxes UI.png|Textboxes UI.png
+Dialogcurly 9slice UI.png|Dialogcurly 9slice UI
+Crafting Menu UI.png|Crafting Menu UI
+Gift Popup UI.png|Gift Popup UI
+The Forge UI2.png|The Forge UI2
+The Forge UI.png|The Forge UI
+Frontend UI.png|Frontend UI
+Skill tree UI3.png|Skill tree UI3
+Skill tree UI2.png|Skill tree UI2
+Skill tree UI.png|Skill tree UI
+Global Redux UI.png|Global Redux UI
+Plantregistry UI.png|Plantregistry UI
+Buttons Icons 2.png|Buttons Icons 2
+Buttons Icons.png|Buttons Icons
+Scoreboard UI.png|Scoreboard UI
+Server Icons.png|Server Icons
+The Gorge Recipbook UI.png|The Gorge Recipbook UI
+</gallery>
+Backgrounds
+<gallery position="center" widths="150" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+File:BG loading spiral.png|Loading spiral
+File:BG redux dark right.png|Redux Dark Right
+File:Unused bg menu krab king.png|BG main menu krab king
+File:Warly's main menu BG.png|Warly's main menu BG
+File:Webber main menu bg2.png|Webber main menu BG
+File:BG with trees in Webber Refresh main menu.png|Webber main menu BG
+File:Webber main menu bg.png|Webber main menu BG
+File:Willow's main menu BG.png|Willow's main menu BG
+File:Woodie's main menu bg.png|Woodie's main mune BG
+File:Wigfrid main menu bg.png|Wigfrid's main menu BG
+File:Wes's main menu BG.png|Wes's main menu BG
+File:Wormwood's main menu bg.png|Wormwood main menu BG
+File:Meta main menu BG.png|Meta main menu BG
+File:Terrors Below main menu BG.png|Terrors Below main menu BG.png
+File:Terrors Below main menu sky BG.png|Terrors Below main menu sky BG.png
+File:Taking Root main menu BG.png|Taking Root main menu BG
+File:BG from Wilson Refresh main menu animation.png|BG from Wilson Refresh main menu animation
+File:BG Eye of the Storm main menu animation.png|BG Eye of the Storm main menu animation
+File:BG Year of the Catcoon main menu.png|BG Year of the Catcoon main menu
+File:BG no trees Year of the Catcoon main menu.png|BG Year of the Catcoon main menu
+File:BG WX-78 Refresh main menu animation.png|BG WX-78 Refresh main menu animation
+File:BG Year of the Bunnyman main menu.png|BG Year of the Bunnyman main menu
+File:BG Wortox Release main menu.png|BG Wortox Release main menu
+File:BG Wurt Release main menu.png|BG Wurt Release main menu
+File:BG from Wolfgang Refresh main menu.png|BG Wolfgang Refresh main menu.png
+File:BG Winona Refresh main menu.png|BG Winona Refresh main menu.png
+File:BG Wickerbottom Refresh main menu animation.png|BG Wickerbottom Refresh main menu animation
+File:BG in Wes Refresh main menu.png|BG in Wes Refresh main menu
+BG The Gorge main menu animation.png|BG The Gorge main menu animation
+</gallery>
+In Game Fonts
+<gallery position="center" widths="100" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Emojis.png|Emojis
+Controllersbuttons.png|Controllers buttons
+Belisaplumilla50.png|Belisaplumilla50
+Belisaplumilla100.png|Belisaplumilla100.png
+Talkingfont.png|Talking Font
+File:Talkingfont hermit.png|Hermit Talking Font
+File:WormwoodFont-0.png|Wormwood Talking Font
+Talkingfont tradein.png|Talking Font tradein
+Bellefair50.png|Bellefair50
+Bellefair50 outline.png|Bellefair50 outline
+Buttonfont.png|Buttonfont
+Ptmono32.png|Ptmono32
+Stint-ucr20.png|Stint-ucr20
+Hammerhead50.png|Hammerhead50
+Fallback.png|Fallback
+Fallback outline.png|Fallback outline
+Spirequal.png|Spirequal
+Spirequal outline.png|Spirequal outline
+Spirequal outline small.png|Spirequal outline small.png
+Spirequal small.png|Spirequal small
+Opensans50.png|Opensans50
+Stint-ucr50.png|Stint-ucr50
+</gallery>
+
+ Image Resources with characters and other things 
+<gallery position="center" widths="100" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+File:Wilson Eye of the Storm main menu animation.png|Wilson Wilson Eye of the Storm main menu animation
+Wilson in The Gorge main menu animation.png|Wilson in The Gorge main menu animation.png
+Wilson and Pot Hanger in The Gorge main menu animation.png|Wilson and Pot Hanger in The Gorge main menu animation.png
+File:Wilson from Wilson Refresh main menu animation.png|Wilson from Wilson Refresh main menu animation
+File:Willow in Willow Refresh main menu animation.png|Willow in Willow Refresh main menu animation
+File:Willow Terrors Below main menu animation.png|Willow Terrors Below main menu animation
+File:Wolfgang from main menu animation for Skill Spotlight Update.png|Wolfgang from main menu animation for Skill Spotlight Update
+File:Wolfgang Fase 3 from Wolfgang Refresh main menu.png|Wolfgang Fase 3 from Wolfgang Refresh main menu
+File:Wolfgang Fase 2 from Wolfgang Refresh main menu.png|Wolfgang Fase 2 from Wolfgang Refresh main menu
+File:Wolfgang Fase 1 from Wolfgang Refresh main menu.png|Wolfgang Fase 1 from Wolfgang Refresh main menu
+File:Wendy Year of the Catcoon main menu.png|Wendy Year of the Catcoon main menu
+File:WX-78 WX-78 Refresh main menu animation.png|WX-78 WX-78 Refresh main menu animation
+File:Wickerbottom in Wickerbottom Refresh main menu animation 000.png|Wickerbottom in Wickerbottom Refresh main menu animation
+File:Wickerbottom Year of the Catcoon main menu.png|Wickerbottom Year of the Catcoon main menu
+File:Woodie in Woodie Refresh main menu animation.png|Woodie in Woodie Refresh main menu animation
+File:Woodie from main menu animation for Skill Spotlight Update.png|Woodie from main menu animation for Skill Spotlight Update
+File:Wes in Wes Refresh main menu.png|Wes in Wes Refresh main menu
+File:Wigfrid Taking Root main menu animation.png|Wigfrid Taking Root main menu animation
+File:Wigfrid Year of the Bunnyman main menu.png|Wigfrid Year of the Bunnyman main menu
+File:Webber in Webber Refresh main menu.png|Webber in Webber Refresh main menu
+File:Webber with light in Webber Refresh main menu.png|Webber in Webber Refresh main menu
+File:Winona in Winona Refresh main menu.png|Winona in Winona Refresh main menu.png
+File:Wortox Keyart2.png|Another piece of key art posted by Jeff Agala on his Tumblr.
+File:Wortox Keyart.png|Key art of Wortox posted by Jeff Agala on his Tumblr.
+File:Wortox in Wortox Release main menu.png|Wortox in Wortox Release main menu
+File:Wormwood from main menu animation for Skill Spotlight Update.png|Wormwood from main menu animation for Skill Spotlight Update
+File:Wormwood in Wormwood Release main menu.png|Wormwood in Wormwood Release main menu
+File:Wurt in Wurt Release main menu.png|Wurt in Wurt Release main menu
+File:Walter and Woby Terrors Below main menu animation.png|Walter and Woby Terrors Below main menu animation.png
+File:Grainy Transmission Eye of the Storm main menu animation2.png|Grainy Transmission Eye of the Storm main menu animation
+File:Grainy Transmission Eye of the Storm main menu animation3.png|Grainy Transmission Eye of the Storm main menu animation
+File:Grainy Transmission Eye of the Storm main menu animation.png|Grainy Transmission Eye of the Storm main menu animation
+File:Stump from main menu animation for Skill Spotlight Update.png|Stump from main menu animation for Skill Spotlight Update
+File:Rock from Wolfgang Refresh main menu.png|Rock from Wolfgang Refresh main menu
+File:Ryftstal Taking Root main menu animation.png|Ryftstal Taking Root main menu animation
+File:Juicy Bush Year of the Catcoon main menu.png|Juicy Bush Year of the Catcoon main menu
+File:Kitcoon in Bush Year of the Catcoon main menu.png|kitcoon in Juicy Bush Year of the Catcoon main menu
+File:Kitcoon in Tree Year of the Catcoon main menu.png|Kitcoon in Tree Year of the Catcoon main menu
+File:Tree Year of the Catcoon main menu.png|Trees Year of the Catcoon main menu
+File:Bush Year of the Catcoon main menu.png|Bush Year of the Catcoon main menu
+Houses The Gorge main menu animation.png|Houses The Gorge main menu animation.png
+Pot Hanger in The Gorge main menu animation.png|Pot Hanger in The Gorge main menu animation
+File:Bio Scanalyzer WX-78 Refresh main menu animation.png|Bio Scanalyzer WX-78 Refresh main menu animation
+File:WX-78 Trash WX-78 Refresh main menu animation.png|WX-78 Trash WX-78 Refresh main menu animation
+File:Books in Wickerbottom Refresh main menu animation 000.png|Wickerbottom in Wickerbottom Refresh main menu animation
+File:Pillows Year of the Bunnyman main menu.png|Pillows Year of the Bunnyman main menu
+File:Group of Pillows Year of the Bunnyman main menu.png|Group Year of the Bunnyman main menu
+File:Carret Year of the Bunnyman main menu.png|Carret Year of the Bunnyman main menu
+File:Balloon in Wes Refresh main menu.png|Balloon in Wes Refresh main menu
+File:Spider Egg in Webber Refresh main menu.png|Spider Den in Webber Refresh main menu
+File:Decorated Spider Egg in Webber Refresh main menu.png|Decorated Spider Dens in Webber Refresh main menu
+File:Logs in Webber Refresh main menu.png|Logs in Webber Refresh main menu
+File:Campfire in Webber Refresh main menu.png|Campfire in Webber Refresh main menu
+File:Corny Slush in Webber Refresh main menu.png|Corny Slush in Webber Refresh main menu
+File:Pigs from Wolfgang Refresh main menu.png|Pigs from Wolfgang Refresh main menu
+File:Nightmare from Wilson Refresh main menu animation.png|Nightmare Werepig from Wilson Refresh main menu animation
+File:Cozy Year of the Bunnyman main menu.png|Cozy Bunnyman Year of the Bunnyman main menu
+File:Bunnyman Year of the Bunnyman main menu.png|Bunnyman Year of the Bunnyman main menu
+File:Kitcoon Year of the Catcoon main menu.png|Kitcoon Year of the Catcoon main menu
+File:Grazer Taking Root main menu animation.png|Grazer Taking Root main menu animation
+Jitters Terrors Below main menu animation.png|Jitters Terrors Below main menu animation
+Rasp Terrors Below main menu animation.png|Rasp Terrors Below main menu animation
+Shriek Terrors Below main menu animation.png|Shriek Terrors Below main menu animation
+File:Spider Wurt Release main menu.png|Spider in Wurt Release main menu
+File:Spiders in Webber Refresh main menu.png|Spiders in Webber Refresh main menu
+File:Spider in Webber Refresh main menu.png|Spider in Webber Refresh main menu
+File:Dangling Depth Dweller in Webber Refresh main menu.png|Dangling Depth Dweller in Webber Refresh main menu
+File:Dangling Depth Dweller with lightin Webber Refresh main menu.png|Dangling Depth Dweller in Webber Refresh main menu
+File:Grand Forge Boarrior The Forge main menu.png|Grand Forge Boarrior The Forge main menu
+File:Clay Hound Year of the Varg main menu.png|Clay Hound Year of the Varg main menu
+File:Clay Varg Year of the Varg main menu.png|Clay Varg Year of the Varg main menu
+File:Willow image for posters.jpg|Willow image for posters
+File:Wortox out of portrait.jpg|Wortox out of portrait
+</gallery>

@@ -1,0 +1,79 @@
+# Emoticons
+
+'''Emoticons''' are a type of Curio in ''Don't Starve Together''. They can be acquired through daily or randomly timed drops, through event Chests (either purchased through the Shop or earned by leveling up) or weaved with Spools. Emoticons can be viewed in the Curio Cabinet.
+__TOC__
+ The Forge Emoticons
+* These Emoticons are only obtainable during the official The Forge event. 
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Beefalo Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Beefalo Emoticon'''<br>''A cute beefalo face brightens any conversation. Type :beefalo: in chat to use this emoticon.''
+Chest Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Chest Emoticon'''<br>''For conversations where you need to get something off your chest. Type :chest: in chat to use this emoticon.''
+Chester Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Chester Emoticon'''<br>''A loyal friend makes a great addition to any chat. Type :chester: in chat to use this emoticon.''
+Crockpot Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Crockpot Emoticon'''<br>''Use this emoticon to let others know what's for dinner. Type :crockpot: in chat to use this emoticon.''
+Deerclops Eye Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Deerclops Eye Emoticon'''<br>''Keep an eye on chat with this eyeball emoticon. Type :eyeball: in chat to use this emoticon.''
+Farm Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Farm Emoticon'''<br>''This farm emoticon is sure to cultivate excellent conversation. Type :farm: in chat to use this emoticon.''
+Fire Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Fire Emoticon'''<br>''Ignite conversation with this fire emoticon. Type :fire: in chat to use this emoticon.''
+Ghost Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Ghost Emoticon'''<br>''Bring a touch of the supernatural to chat. Type :ghost: in chat to use this emoticon.''
+Grave Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Grave Emoticon'''<br>''This emoticon is suited to even the gravest of conversation topics. Type :grave: in chat to use this emoticon.''
+Ham Bat Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Ham Bat Emoticon'''<br>''Go ham in chat with this ham bat emoticon. Type :hambat: in chat to use this emoticon.''
+Hammer Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Hammer Emoticon'''<br>''A hammer chat emoticon is sure to drive any point home. Type :hammer: in chat to use this emoticon.''
+Heart Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Heart Emoticon'''<br>''Show everyone you care with this heart emoticon. Type :heart: in chat to use this emoticon.''
+Horn Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Horn Emoticon'''<br>''Get on the horn with chat. Type :horn: in chat to use this emoticon.''
+Hungry Stomach Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Hungry Stomach Emoticon'''<br>''Let your friends in chat know you're feeling a bit peckish. Type :hunger: in chat to use this emoticon.''
+Lightbulb Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Lightbulb Emoticon'''<br>''Illuminate conversations with this lightbulb emoticon. Type :lightbulb: in chat to use this emoticon.''
+Magic Skull Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Magic Skull Emoticon'''<br>''Make chatting a little more magical. Type :arcane: in chat to use this emoticon.''
+Pigman Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Pigman Emoticon'''<br>''Chatting's never a boar with this pigman emoticon. Type :pig: in chat to use this emoticon.''
+Poop Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Poop Emoticon'''<br>''Some emotions are simply best expressed through manure. Type :poop: in chat to use this emoticon.''
+Red Gem Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Red Gem Emoticon'''<br>''Let someone know you think they're a gem. Type :redgem: in chat to use this emoticon.''
+Sanity Brain Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Sanity Brain Emoticon'''<br>''It'd be insane not to use this brain emoticon in chat. Type :sanity: in chat to use this emoticon.''
+Science Machine Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Science Machine Emoticon'''<br>''Let everyone in chat know it's time for science. Type :sciencemachine: in chat to use this emoticon.''
+Second-hand Dentures Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Second-hand Dentures Emoticon'''<br>''Some people are just chatterboxes. Type :faketeeth: in chat to use this emoticon.''
+Skull Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Skull Emoticon'''<br>''Abandon all hope ye who enter chat. Type :skull: in chat to use this emoticon.''
+Spider Web Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Spider Web Emoticon'''<br>''Get tangled up in conversation with this spider web emoticon. Type :web: in chat to use this emoticon.''
+Tophat Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Tophat Emoticon'''<br>''Class up any conversation with this top hat emoticon. Type :tophat: in chat to use this emoticon.''
+</gallery>
+
+ Year of the Varg Emoticons
+* These Emoticons are only obtainable during the official Year of the Varg event.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Battle Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Battle Emoticon'''<br>''Let everyone know you're ready for a fight with this battle emoticon. Type :battle: in chat to use this emoticon.''
+Flex Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Flex Emoticon'''<br>''Make sure others witness your strong conversational skills. Type :flex: in chat to use this emoticon.''
+Gold Nugget Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Gold Nugget Emoticon'''<br>''Sometimes you just have to drop a nugget of truth into the conversation. Type :gold: in chat to use this emoticon.''
+Torch Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Torch Emoticon'''<br>''For illuminating conversation. Type :torch: in chat to use this emoticon.''
+</gallery>
+
+ The Gorge Emoticons
+* These Emoticons are only obtainable during the official The Gorge event. 
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Abigail Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Abigail Emoticon'''<br>''Add a dash of color to the conversation. Type :abigail: in chat to use this emoticon.''
+Alchemy Engine Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Alchemy Engine Emoticon'''<br>''Add a little science to everyone's day. Type :alchemyengine: in chat to use this emoticon.''
+Backpack Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Backpack Emoticon'''<br>''If there's one thing you can do with this backpack, it's carry a conversation. Type :backpack: in chat to use this emoticon.''
+Beehive Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Beehive Emoticon'''<br>''Let everyone in chat know that you're a busy bee. Type :beehive: in chat to use this emoticon.''
+Berry Bush Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Berry Bush Emoticon'''<br>''Pick and choose your topics of conversation. Type :berry_bush: in chat to use this emoticon.''
+Carrot Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Carrot Emoticon'''<br>''Ehh, what's up, chat? Type :carrot: in chat to use this emoticon.''
+Egg Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Egg Emoticon'''<br>''Make sure all your chat jokes go over easy. Type :egg: in chat to use this emoticon.''
+Eye Plant Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Eye Plant Emoticon'''<br>''What're you looking at, chat? Type :eyeplant: in chat to use this emoticon.''
+Fire Pit Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Fire Pit Emoticon'''<br>''Keep conversations burning late into the night with this firepit emoticon. Type :firepit: in chat to use this emoticon.''
+Meat Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Meat Emoticon'''<br>''Put a big ol' hunk of meat in chat. Why not? Type :meat_big: in chat to use this emoticon.''
+Refine Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Refine Emoticon'''<br>''Let someone know that their comment was a gem. Type :refine: in chat to use this emoticon.''
+Salt Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Salt Emoticon'''<br>''Bring just a pinch of salt to chat. Type :salt: in chat to use this emoticon.''
+Shadow Manipulator Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Shadow Manipulator Emoticon'''<br>''Give the conversation a hint of magic. Type :shadowmanipulator: in chat to use this emoticon.''
+Shovel Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Shovel Emoticon'''<br>''Some topics of conversation are best buried. Type :shovel: in chat to use this emoticon.''
+Thumbs Up Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Thumbs Up Emoticon'''<br>''Use this thumbs up emoticon to let everyone know that you approve. Type :thumbsup: in chat to use this emoticon.''
+Trap Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Trap Emoticon'''<br>''Lure others into conversation with this trap emoticon. Type :trap: in chat to use this emoticon.''
+Trophy Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Trophy Emoticon'''<br>''Let everyone know they did great with this trophy emoticon. Type :trophy: in chat to use this emoticon.''
+Wave Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Wave Emoticon'''<br>''Say "hi" to chat with this wave emoticon! Type :wave: in chat to use this emoticon.''
+Worm Hole Emoticon Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Worm Hole Emoticon'''<br>''A wormhole emoticon, for quick escape from awkward conversations. Type :wormhole: in chat to use this emoticon.''
+</gallery>
+
+Other Emoticons
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Florid Postern Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Florid Postern Emoticon'''<br>''Being thrust into a new world of dangers is a great conversation-starter! Type :portal: in chat to use this emoticon.''
+Touch Stone Icon.png|'''<span style="color:#97B2B9;">Woven - Common</span><br>Touch Stone Emoticon'''<br>''Bring the chat to life! Type :resurrection: in chat to use this emoticon.''
+</gallery>
+
+ Trivia
+* The first Emoticons were introduced in the first season of The Forge event.
+
+
+
+Category:Curios

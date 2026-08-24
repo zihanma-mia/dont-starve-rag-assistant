@@ -1,0 +1,20 @@
+# Icker Jar
+
+'''Icker Jar''' is an item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be obtained by taking a blob from an Icker with an Empty Bottle.
+
+  Usage 
+
+The Icker Jar can be thrown, leaving a glob on the ground for 1 day; this can be used to slow down mobs and even bosses. The glob can be recollected with another Empty Bottle before it disappears.
+
+  Crafting Recipes 
+
+
+
+  Trivia 
+
+* Icker Jar  was added in the ''Depths of Duplicity'' update.
+
+Category:From Beyond
+Category:Limited use
+Category:Resources
+Category:Non-Flammable

@@ -1,0 +1,31 @@
+# Ashy Turf
+
+|stack = 20
+|burnTime = 90/45 sec
+|spawnCode="turf_ash"}}
+
+
+'''Ashy Turf''' is one of the Turf items that appears in the ''Shipwrecked'' DLC, acquired by digging Volcano tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Bamboo Roots, Viney Bush Roots, Coconuts, and Jungle Tree Seeds cannot be planted on these Turfs. Elephant Cacti and Coffee Plants can be planted on these turfs.
+
+Lureplants can be planted on this Turf, but Eyeplants cannot spawn, so it is great for Lureplant farms while not spending any more resources than those used to craft the Pitchfork.
+
+Floods can spawn on this turf, but this is not seen unless taken out of the volcano, since Flooding does not happen there.
+
+When placed on the Surface World and the area is large enough, Toucans are the only Birds that will spawn and land on these turfs. During Hurricane Season, there are no birds that spawn and land on these turfs.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+ground_ash.png|Ashy Turf texture
+Ashy Turf Stand.png|Wilson standing on Ashy Turf.
+Ashy Turf Map.png|Ashy Turf as seen on the map.
+</gallery>
+
+
+
+es:Suelo de Cenizas
+Category:Fuel
+Category:Flammable Objects
+Category:Naturally Spawning Objects
+Category:Non-Renewable

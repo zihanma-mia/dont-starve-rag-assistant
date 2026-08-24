@@ -1,0 +1,89 @@
+# Shovel
+
+|ingredient1 = Twigs
+|multiplier1 = 2
+|ingredient2 = Flint
+|multiplier2 = 2
+|damage = 17
+|durability = 25 uses
+|droppedBy =   
+|soldBy =  ( &times;5) 
+|stack = Does not stack
+|spawnCode = "shovel"
+|perk = Used for digging.
+|description = Dig up all sorts of things.}}
+
+The '''Shovel''' is a Tool that can be used to dig up Plants and other objects in the ''Don't Starve'' world. It requires 2 Twigs and 2 Flint to craft and a Science Machine to prototype. It has 25 uses, and each use will take 4% of its durability. Shovel can also be used as a weapon, dealing 17 damage per strike. Each hit as a weapon will consume one use.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Shovel Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Shovel'''<br>''Convey an incredibly convincing impression of a shovel.''<br>See ingame
+Hunters Shovel Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hunters Shovel'''<br>''A shovel for the self-reliant adventurer.''<br>See ingame
+Fanciful Shovel Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fanciful Shovel'''<br>''A lovely shovel with decorative silver engravings.''<br>See ingame
+Nordic Shovel Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nordic Shovel'''<br>''A rustic, sturdy shovel.''<br>See ingame
+</gallery>
+
+
+Regal Shovel
+
+|ingredient1 = Twigs
+|multiplier1 = 4
+|ingredient2 = Gold Nugget
+|multiplier2 = 2
+|damage = 17
+|durability = 100 uses
+|droppedBy =  Ocean () 
+|stack = Does not stack
+|spawnCode = "goldenshovel"
+|perk = Used for digging
+|description = Lasts longer, digs the same stuff.}}
+
+The '''Regal Shovel '''is a variant of the normal Shovel that has four times as much durability and requires Gold instead of Flint. It requires 2 Gold Nuggets and 4 Twigs to craft and an Alchemy Engine to prototype. Regal Shovel has 100 uses, 4 times as many as regular shovel. It deals the same 17 damage on each strike as the normal Shovel.
+
+  Usage 
+To dig up an item with the Shovel, right-click it from the inventory to equip it and right-click on the object. The player will dig up the object and an item will appear on the ground.
+
+Shovels can be used to dig up Plants such as Berry Bushes, Grass, and Saplings in order to replant them in a more desirable location (usually closer to a base camp).
+
+Shovels can also uproot Tree stumps for 1 Log, regardless of their size, and chopped Mushtrees, also for 1 Log. They can dig up Rabbit Holes, but doing so will permanently remove the hole and prevent any more rabbits from spawning at that particular spot. Additionally, the Shovel can be used to dig up Graves to acquire Gravedigger Items at the cost of -10 Sanity per Grave dug.
+
+
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Regal Shovel Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Regal Shovel'''<br>''Convey an incredibly convincing impression of an expensive shovel.''<br>See ingame
+Ornate Nordic Shovel Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ornate Nordic Shovel'''<br>''A resplendent golden shovel, its design reminiscent of days of yore.''<br>See ingame
+</gallery>
+
+  Trivia 
+* The Shovel was added in the ''Turf!'' update. Shovels were previously used to dig up Turf, but this is now done by the Pitchfork.
+* The Shovel used to cost 30 Science Points to craft and had a value of 1-10 Science Points, depending on its durability, while the Regal Shovel used to cost 200 Science Points to craft and had a value of 1-35 Science Points.
+* In reality, gold is not a practical metal to be used in tools or weapons as it's a soft metal; it would easily deform and break. This is often remarked when examined by some Characters.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Wilson Shovel.png|Wilson wielding a Shovel.
+Wilson Golden Shovel.png|Wilson wielding a Regal Shovel.
+Turf!.jpg|The poster for the ''Turf!'' update, featuring a Shovel.
+WX-78 figure.png|WX-78 figurine with a Shovel.
+</gallery>
+
+
+es:Pala
+it:Pala
+ru:Лопата
+fr:Pelle
+vi:Xẻng
+ko:삽
+__NOTOC__
+Category:Equipable Items
+Category:Naturally Spawning Objects
+Category:Science
+Category:Tools Tab
+Category:Tools Filter
+Category:Limited use
+Category:Non-Flammable

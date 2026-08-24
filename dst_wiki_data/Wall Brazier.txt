@@ -1,0 +1,16 @@
+# Wall Brazier
+
+A '''Wall Brazier''' is a naturally occurring Structure introduced in the ''Hamlet'' DLC. They can be found in the Ancient Pig Ruins.
+
+Wall Braziers can be fueled to provide Light and a means of cooking Food. Lit Crumbling Braziers may also set nearby flammable objects on fire. They behave near-identically to Campfires, but cannot be crafted.
+
+
+vi:Lò Than Gắn Tường
+Category:Structures
+Category:Indestructible Object
+Category:Non-Flammable
+Category:Light Sources
+Category:Warmth
+Category:Naturally Spawning Objects
+Category:Sanity Boost
+Category:Fire Starter

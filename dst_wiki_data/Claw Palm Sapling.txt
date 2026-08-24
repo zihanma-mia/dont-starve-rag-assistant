@@ -1,0 +1,19 @@
+# Claw Palm Sapling
+
+The '''Claw Palm Sapling''' is a renewable resource exclusive to the ''Hamlet'' DLC. It requires Cork and Manure to craft, and a Science Machine to prototype.
+
+After 0.75-1 days, it will become a Claw Palm Tree at its first growth level.
+
+ Trivia
+* Claw Palm Saplings originally had red leaves, but the color was changed in the ''Quality of Life'' update to make them more distinguishable from Rainforest Trees.
+*This is the only refine tab structure in Don't Stave.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Claw Palm Sapling Old.png|The old design of the Claw Palm Sapling.
+</gallery>
+
+
+vi:Claw Palm Sapling
+Category:Refine Tab
+Category:Flammable Objects

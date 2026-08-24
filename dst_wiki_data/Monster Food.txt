@@ -1,0 +1,63 @@
+# Monster Food
+
+'''right'''
+'''Monster Foods '''are Food Items which have a monster food value, meaning they will create Monster Lasagna when more than one is used in a Crock Pot, except when Twigs are added as an ingredient or another recipe with higher priority matches the ingredients used.
+
+Monster Foods are typically poisonous and cause damage to Health and Sanity when eaten; however, these effects can be lessened by cooking them. Webber does not suffer the Health and Sanity penalty when eating any Monster Foods. Eating 4 Monster Meats of any type, such as Monster Lasagna, will also cause Pigs to be transformed into Werepigs. There are 2 basic Monster Food items in-game (3 in the Shipwrecked DLC).
+
+Because Monster Meat, Cooked Monster Meat, and Monster Jerky are considered Meat and Durian and Extra Smelly Durian Fruit, putting only one in a Crock Pot to cook will create a normal dish, depending on the other ingredients used. Jellyfish and all of its associated products are considered fish as their secondary type. Using Monster Meat in this way renders it safe to eat.
+
+
+{| style="text-align:center; font-weight: bold" class="wikitable" align="center" width="100%"
+! scope="col" colspan="2" |Living
+! scope="col" colspan="2" |Dead/Raw
+! scope="col" colspan="2" |Cooked
+! scope="col" colspan="2" |Dried
+! scope="col" | DLC
+! scope="col" | Food value
+|-
+|N/A||N/A||48px|link=Monster Meat||Monster Meat||48px|link=Cooked Monster Meat||Cooked Monster Meat||48px|link=Monster Jerky||Monster Jerky|| ||32px|link=Meatsx1.0
+|-
+|N/A||N/A||48px|link=Durian||Durian||48px|link=Extra Smelly Durian||Extra Smelly Durian||N/A||N/A|| ||32px|link=Fruitsx1.0
+|-
+|48px|link=Jellyfish||Jellyfish||48px|link=Dead Jellyfish||Dead Jellyfish||48px|link=Cooked Jellyfish||Cooked Jellyfish||48px|link=Dried Jellyfish||Dried Jellyfish||||32px|link=Fishesx1.0
+|}
+
+Crock Pot Meals that require Monster Foods
+
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | DLC
+! rowspan="2" scope="col" | 28px|Health
+! rowspan="2" scope="col" | 28px|Hunger
+! rowspan="2" scope="col" | 28px|Sanity
+! rowspan="2" scope="col" | 28px|Perish time (days)
+! rowspan="2" scope="col" | 28px|Cook time (sec)
+! rowspan="2" scope="col" | 24px|Priority
+! colspan="2" | Recipe
+|-
+!Requirements
+!Filler<br />Restrictions
+|-
+|48px|link=Jelly-O Pop||Jelly-O Pop||24px|link=Shipwrecked|| +20|| +12.5||0||3d||10s||20||32px|link=Jellyfish 32px|link=Ice 32px|link=Twigs||
+|-
+|48px|link=Monster Lasagna||Monster Lasagna|||| -20|| +37.5|| -20||6d||10s||10||32px|link=Monster Food&times;2.0||No 32px|link=Twigs
+|-
+|48px|link=Monster Tartare||Monster Tartare||24px|link=Shipwrecked|| +3|| +37.5|| +10||10d||20s||30||32px|link=Monster Foods&times;2.0 32px|link=Eggs&times;1.0 32px|link=Vegetables&times;0.5||Cooked in 
+|-
+|48px|link=Monster Tartare||Monster Tartare||24px|link=Don't Starve Together|| -20|| +62.5|| -20||10d||10s||30||32px|link=Monster Foods&times;2.0 ||Cooked in <br />No 32px|link=Twigs
+|}
+
+ Trivia
+* There was another Monster Food called Deadly Feast. It has since been removed from the game, but it is still available to spawn by using its DebugSpawn code. Eating it will instantly bring the character's health to 0, though it acts like a regular Monster Food for Pigs.
+* Jellyfish is unique among monster food as it does not deduct health or sanity from the player, even if eaten raw. It however, still counts as monster food in Crock Pot definitions.
+* Adding 2 or more Monster Food items into a Crock Pot will usualy result in Monster Lasagna, because of its high priority. But when cooking Surf 'n' Turf (32px) there is no limit to how many Monster Food Items can be added, this because of that the Surf 'n' Turf takes priority over Monster Lasagna. This allows the player to use 3 Monster Food Items in a Crock Pot while making Surf 'n' Turf. Altough only 2 of these can be Monster Meat, because of the recipes restrictions.
+
+
+vi:Phẩm Quái
+Category:Food
+Category:Sanity Loss
+Category:Monster Foods
+Category:Health Loss

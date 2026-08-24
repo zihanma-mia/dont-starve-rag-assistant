@@ -1,0 +1,36 @@
+# Tin Suit
+
+(16.67%)|protection=85%}}
+
+The '''Tin Suit''' is a craftable Armor Item introduced in the ''Hamlet'' DLC. It is found in the Fight Tab, requires 3 Alloy and a Hammer to craft, and a Science Machine to prototype. Tin Suits offer 5% more protection than a Log Suit, but with much more durability. However, it will reduce the player's walking speed by 10% when worn.
+
+This item has also a 16.67% chance to spawn in a Secret Bandit Camp.
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Tin Suit Wilson.png|Wilson wearing a Tin Suit.
+Tin Suit Willow.png|Willow wearing a Tin Suit.
+Tin Suit Wolfgang.png|Wolfgang wearing a Tin Suit.
+Tin Suit Wendy.png|Wendy wearing a Tin Suit.
+Tin Suit WX-78.png|WX-78 wearing a Tin Suit.
+Tin Suit Wickerbottom.png|Wickerbottom wearing a Tin Suit.
+Tin Suit Woodie.png|Woodie wearing a Tin Suit.
+Tin Suit Wes.png|Wes wearing a Tin Suit.
+Tin Suit Maxwell.png|Maxwell wearing a Tin Suit.
+Tin Suit Wagstaff.png|Wagstaff wearing a Tin Suit.
+Tin Suit Wigfrid.png|Wigfrid wearing a Tin Suit.
+Tin Suit Webber.png|Webber wearing a Tin Suit.
+Tin Suit Walani.png|Walani wearing a Tin Suit.
+Tin Suit Warly.png|Warly wearing a Tin Suit.
+Tin Suit Wilbur.png|Wilbur wearing a Tin Suit.
+Tin Suit Woodlegs.png|Woodlegs wearing a Tin Suit.
+Tin Suit Wilba.png|Wilba wearing a Tin Suit.
+Tin Suit Wormwood.png|Wormwood wearing a Tin Suit.
+Tin Suit Wheeler.png|Wheeler wearing a Tin Suit.
+</gallery>
+
+
+Category:Fight Tab
+Category:Armor
+Category:Equipable Items
+Category:Speed Loss

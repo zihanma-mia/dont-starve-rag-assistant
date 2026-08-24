@@ -1,0 +1,13 @@
+# Great Leafy Stalk
+
+The '''Great Leafy Stalk''' is an indestructible Plant object introduced in the ''Hamlet'' DLC. They are found both in the Deep Rainforest and in the Gas Rainforest. It is the implicit source of the canopy that covers the biome.
+
+The Great Leafy Stalk, while seeming to serve no purpose except as a decorative object, does in fact have a purpose. In Humid Season, it has a 40% chance to spawn 6-10 Glowfly Cocoons around itself that will hatch into Rabid Beetles.
+
+Trivia
+
+* Despite being implied to be the source of the shade in the Deep Rainforest, the related code is actually connected to the biome's Turf.
+
+vi:Great Leafy Stalk
+Category:Indestructible Object
+Category:Plants

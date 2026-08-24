@@ -1,0 +1,36 @@
+# Magma Turf
+
+)
+|stack = 20
+|burnTime = 90/45 sec
+|spawnCode="turf_magmafield"}}
+
+'''Magma Turf''' is one of the Turf Items exclusive to the ''Shipwrecked'' DLC, acquired by digging Magma Field tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as fuel. It can also be used to craft Cobblestones, which are placeable Roads.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Bamboo Roots, Viney Bush Roots, Coconuts, and Jungle Tree Seeds cannot be planted on these Turfs.
+
+Lureplants and Coffee Plants can be planted on this Turf, but Eyeplants cannot spawn, so it is great for Lureplant farms while not spending any more resources than those used to craft the Pitchfork.
+
+Floods can start on this turf.
+
+When placed on the Surface World in a large enough area, Toucans are the only Birds that will spawn and land on these turfs. During Hurricane Season, there are no birds that spawn and land on these turfs.
+
+ Usage
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Magma Turf Texture.png|Magma Turf texture.
+Magma Stand.png|Wilson standing on Magma Turf.
+Magma Map.png|Magma Turf as seen on the Map.
+</gallery>
+
+
+es:Suelo de Magma
+Category:Items
+Category:Turf Items
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects
+Category:Shipwrecked

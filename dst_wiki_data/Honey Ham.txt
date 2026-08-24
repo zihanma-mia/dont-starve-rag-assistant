@@ -1,0 +1,77 @@
+# Honey Ham
+
+)
+|spoil          = 15 Days
+|stack          = 40
+|hpRestored     = 30
+|hungerRestored = 75
+|sanityRestored = 5
+|cooktime       = 40 sec
+|priority       = 2
+|soldBy         =  ( &times;20) 
+|spawnCode      = "honeyham"
+}}
+
+'''Honey Ham''' is a Meat Food item produced in Crock Pot by combining 2 or more units of Meats and 1 Honey. It takes 40 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 30 , 75  and 5 .
+
+Adding more than 1 Monster Meat will result in Monster Lasagna. Adding 1 Twig will result in Kabobs. Adding Tallbird Egg will result in Bacon and Eggs. Using 2 Leafy Meats and 2 Honey will result in Jelly Salad.
+
+  Downloadable Content 
+
+In all DLCs and in ''Don't Starve Together'', Honey Ham raises the player's perceived temperature by 1 degree per second for 10 seconds when consumed. 
+
+  Shipwrecked 
+
+In the ''Shipwrecked'' DLC as well as ''Don't Starve Together'', using Meats (such as Raw Fish) with more than 2.0 total fish value will produce Seafood Gumbo instead.
+
+  Hamlet 
+
+In the ''Hamlet'' DLC, Honey Ham can be bought for 20 Oincs at The Sterling Trough Deli. It can also be used as a recipe for the player to create their own The Sterling Trough Deli structure via the Key to the City. During the Pig Fiesta event in ''Hamlet'', Honey Ham takes on a more festive appearance.
+
+  Prerequisites 
+
+* Requires: link=Meats
+* Requires: link=Honey
+* Excludes: link=Twigslink=Molewormlink=Mandrakelink=Tallbird Egg
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+
+  Usage 
+
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+The Starver's Carol.png|Honey Ham in the ''Winter's Feast'' update poster.
+</gallery>
+
+
+
+__NOTOC__
+ru:Медовый рулет
+fr:jambon au miel
+vi:Giăm Bông Mật Ong
+zh:蜂蜜火腿
+Category:Crock Pot Recipes
+Category:Food
+Category:Flammable Objects
+Category:Healing
+Category:Meats
+Category:Sanity Boost
+Category:Perishables
+Category:Warmth

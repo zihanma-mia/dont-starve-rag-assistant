@@ -1,0 +1,269 @@
+# Feet Skins
+
+*The '''<span style="color:#B49400;">Event</span> Clucky Slippers''' were originally usable by everyone only during the official Year of the Gobbler event in 2017. As of February 4, 2021, a '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was made available in the Klei rewards store for 1,200 Klei points.
+*The '''<span style="color:#415078;">Inspired - Classy</span> Merchant Boots''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''.
+
+ Original 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Disilluminated Black Ankle Boots Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Ankle Boots'''<br>''These are boots. They come up to your ankles. This pair is 'disilluminated black' colored.''<br>See ingame
+
+Werebeaver Brown Ankle Boots Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Ankle Boots'''<br>''These are boots. They come up to your ankles. This pair is 'werebeaver brown' colored.''<br>See ingame
+
+Stormcloud Gray Ankle Boots Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Ankle Boots'''<br>''These are boots. They come up to your ankles. This pair is 'stormcloud gray' colored.''<br>See ingame
+
+Firehound Red Ankle Boots Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Ankle Boots'''<br>''These are boots. They come up to your ankles. This pair is 'firehound red' colored.''<br>See ingame
+
+Scribble Black Booties Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Booties'''<br>''A pair of 'scribble black' colored boot devices.''<br>See ingame
+
+Disilluminated Black Buckled Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buckled Shoes'''<br>''One, two, buckle your 'disilluminated black' colored shoe.''<br>See ingame
+
+Monastral Blue Buckled Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buckled Shoes'''<br>''One, two, buckle your 'monastral blue' colored shoe.''<br>See ingame
+
+Nightmare Pink Buckled Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buckled Shoes'''<br>''One, two, buckle your 'nightmare pink' colored shoe.''<br>See ingame
+
+Wormgut Red Buckled Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buckled Shoes'''<br>''One, two, buckle your 'wormgut red' colored shoe.''<br>See ingame
+
+Muddy Shoes Tan Buckled Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buckled Shoes'''<br>''One, two, buckle your 'muddy shoes tan' colored shoe.''<br>See ingame
+
+Disilluminated Black Loafers Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Loafers'''<br>''You probably shouldn't loaf around all day, even in these 'disilluminated black' colored loafers.''<br>See ingame
+
+Werebeaver Brown Loafers Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Loafers'''<br>''You probably shouldn't loaf around all day, even in these 'werebeaver brown' colored loafers.''<br>See ingame
+
+Leaves In Autumn Orange Loafers Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Loafers'''<br>''You probably shouldn't loaf around all day, even in these 'leaves in autumn orange' colored loafers.''<br>See ingame
+
+Flat Fish Tan Loafers Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Loafers'''<br>''You probably shouldn't loaf around all day, even in these 'flat fish tan' colored loafers.''<br>See ingame
+
+Disilluminated Black Oxford Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Oxford Shoes'''<br>''Feel scholarly in these 'disilluminated black' colored shoes, named after Oxford University.''<br>See ingame
+
+Begs The Question Blue Oxford Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Oxford Shoes'''<br>''Feel scholarly in these 'begs the question blue' colored shoes, named after Oxford University.''<br>See ingame
+
+Werebeaver Brown Oxford Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Oxford Shoes'''<br>''Feel scholarly in these 'werebeaver brown' colored shoes, named after Oxford University.''<br>See ingame
+
+Beefalo Tan Oxford Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Oxford Shoes'''<br>''Feel scholarly in these 'beefalo tan' colored shoes, named after Oxford University.''<br>See ingame
+
+Houndbone White Oxford Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Oxford Shoes'''<br>''Feel scholarly in these 'houndbone white' colored shoes, named after Oxford University.''<br>See ingame
+
+Catcoon Blue Sneakers Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Sneakers'''<br>''Wear these 'catcoon blue' colored sneakers surreptitiously.''<br>See ingame
+
+Umbrage Brown Sneakers Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Sneakers'''<br>''Wear these 'umbrage brown' colored sneakers surreptitiously.''<br>See ingame
+
+Cactus Green Sneakers Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Sneakers'''<br>''Wear these 'cactus green' colored sneakers surreptitiously.''<br>See ingame
+
+Carrot Orange Sneakers Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Sneakers'''<br>''Wear these 'carrot orange' colored sneakers surreptitiously.''<br>See ingame
+
+Low pH Red Sneakers Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Sneakers'''<br>''Wear these 'low pH red' colored sneakers surreptitiously.''<br>See ingame
+
+Beefalo Tan Sneakers Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Sneakers'''<br>''Wear these 'beefalo tan' colored sneakers surreptitiously.''<br>See ingame
+
+Scribble Black Spectator Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Spectator Shoes'''<br>''These 'scribble black' colored two-tone shoes make you feel like the bee's knees.''<br>See ingame
+
+Begs The Question Blue Spectator Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Spectator Shoes'''<br>''These 'begs the question blue' colored two-tone shoes make you feel like the bee's knees.''<br>See ingame
+
+Werebeaver Brown Spectator Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Spectator Shoes'''<br>''These 'werebeaver brown' colored two-tone shoes make you feel like the bee's knees.''<br>See ingame
+
+Willful Green Spectator Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Spectator Shoes'''<br>''These 'willful green' colored two-tone shoes make you feel like the bee's knees.''<br>See ingame
+
+Low pH Red Spectator Shoes Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Spectator Shoes'''<br>''These 'low pH red' colored two-tone shoes make you feel like the bee's knees.''<br>See ingame
+
+Abigail's Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Abigail's Shoes'''<br>''A complete pair. What good is having one shoe without the other?''<br>See ingame
+
+Forlorn Doll Mary Janes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Forlorn Doll Mary Janes'''<br>''The dainty shoes of an antique porcelain doll.''<br>See ingame
+
+Gumshoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Gumshoes'''<br>''Strange, these shoes don't appear to have gum on them.''<br>See ingame
+
+Hockey Skates Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Hockey Skates'''<br>''I missed having a good pair of skates.''<br>See ingame
+
+Merchant Boots Icon.png|'''<span style="color:#415078;">Inspired - Classy</span><br>Merchant Boots'''<br>''Excellent footwear for peddling wares.''<br>See ingame
+
+Catcoon Blue Sandals Icon.png|'''<span style="color:#415078;">Classy</span><br>Sandals'''<br>''A pair of 'catcoon blue' colored sandals, with socks (for extra fashion).''<br>See ingame
+
+Disilluminated Black Steel-Toed Boots Icon.png|'''<span style="color:#415078;">Classy</span><br>Steel-Toed Boots'''<br>''These 'disilluminated black' colored boots will protect you from stubbing your toes, but not a whole lot else.''<br>See ingame
+
+Insufficient Chocolate Brown Steel-Toed Boots Icon.png|'''<span style="color:#415078;">Classy</span><br>Steel-Toed Boots'''<br>''These 'insufficient chocolate brown' colored boots will protect you from stubbing your toes, but not a whole lot else.''<br>See ingame
+
+Wooden Nickel Brown Steel-Toed Boots Icon.png|'''<span style="color:#415078;">Classy</span><br>Steel-Toed Boots'''<br>''These 'wooden nickel brown' colored boots will protect you from stubbing your toes, but not a whole lot else.''<br>See ingame
+
+Muddy Shoes Tan Steel-Toed Boots Icon.png|'''<span style="color:#415078;">Classy</span><br>Steel-Toed Boots'''<br>''These 'muddy shoes tan' colored boots will protect you from stubbing your toes, but not a whole lot else.''<br>See ingame
+
+Voxola Safety Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Voxola Safety Boots'''<br>''Sturdy workboots courtesy of the Voxola Radio Company.''<br>See ingame
+
+Wizardly Winklepickers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Wizardly Winklepickers'''<br>''The pointy shoes of a sharply dressed wizard.''<br>See ingame
+
+Scribble Black Flippers Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Flippers'''<br>''Wear these 'scribble black' colored flippers if you want to experience syndactyly.''<br>See ingame
+
+Gold-Tipped Derbys Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Gold-Tipped Derbys'''<br>''Shoes worn by someone who takes great pride in their appearance.''<br>See ingame
+
+Pieds de Résistance Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Pieds de Résistance'''<br>''A chef's shoes are made with sturdy soles to ensure no kitchen slip ups!''<br>See ingame
+
+Plumed Pumps Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Plumed Pumps'''<br>''The tall heel is a helpful hindrance against run-on sentences.''<br>See ingame
+
+Lightning Goat Blue Swim Socks Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Swim Socks'''<br>''<nowiki>'</nowiki>Lightning goat blue' colored socks for swimming in, if you could swim. Which you can't.''<br>See ingame
+
+Trawler's Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Trawler's Boots'''<br>''Nice thick boots to hold you steady on fickle waters.''<br>See ingame
+
+Snail Mucus Purple Bunny Slippers Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Bunny Slippers'''<br>''Show those bunnies what's what by wearing this pair of fuzzy 'snail mucus purple' colored bunny slippers.''<br>See ingame
+
+Anthropomorphic Feline Blue Fuzzy Slippers Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Fuzzy Slippers'''<br>''Warm, fuzzy, 'anthropomorphic feline blue' colored slippers. A spot of cheer in a hostile world.''<br>See ingame
+
+Clucky Slippers Icon.png|'''<span style="color:#B49400;">Event</span> /<br><span style="color:#92B45F;">Loyal</span><br>Clucky Slippers'''<br>''Slip your feet into some fluffy, comfy chicken slippers.''<br>See ingame
+</gallery>
+
+ Guest of Honor Shoes 
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Scribble Black Low Heels Icon.png|'''<span style="color:#415078;">Woven - Classy</span> /<br><span style="color:#EE5D40;">Heirloom Classy</span><br>Low Heels'''<br>''Low-heeled 'scribble black' colored dress shoes.''<br>See ingame
+Scribble Black High Heels Icon.png|'''<span style="color:#415078;">Woven - Classy</span> /<br><span style="color:#EE5D40;">Heirloom Classy</span><br>High Heels'''<br>''High-heeled 'scribble black' colored dress shoes.''<br>See ingame
+Pure White Riding Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span> /<br><span style="color:#EE5D40;">Heirloom Classy</span><br>Riding Boots'''<br>''A pair of 'pure white' colored riding boots. Yee-haw!''<br>See ingame
+Pure White Mary Janes Icon.png|'''<span style="color:#415078;">Woven - Classy</span> /<br><span style="color:#EE5D40;">Heirloom Classy</span><br>Mary Janes'''<br>''Hit the jackpot with these classic 'pure white' colored Mary Janes.''<br>See ingame
+Pure White Pumps Icon.png|'''<span style="color:#415078;">Woven - Classy</span> /<br><span style="color:#EE5D40;">Heirloom Classy</span><br>Pumps'''<br>''Dress to the nines in these 'pure white' colored shoes.''<br>See ingame
+Werebeaver Brown Canadian Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span> /<br><span style="color:#EE5D40;">Heirloom Classy</span><br>Canadian Boots'''<br>''Infused with maple syrup and essence of moose. This pair is a tasteful 'werebeaver brown' color.''<br>See ingame
+Houndbone White Winklepickers Icon.png|'''<span style="color:#415078;">Woven - Classy</span> /<br><span style="color:#EE5D40;">Heirloom Classy</span><br>Winklepickers'''<br>''<nowiki>'</nowiki>Houndbone white' colored shoes for picking winkles in.''<br>See ingame
+Sensible Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Sensible Shoes'''<br>''Comfortable footwear for a classy camper.''<br>See ingame
+Polished Walking Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Polished Walking Shoes'''<br>''They're incredibly clean... in fact, they somehow always look brand new.''<br>See ingame
+Tasteful Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Tasteful Shoes'''<br>''You'll be a shoe-in for the best-dressed guest at the event.''<br>
+</gallery>
+</center>
+
+ The Survivor Shoes 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Worn Hiking Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Worn Hiking Boots'''<br>''These shoes have taken everything nature could throw at them.''<br>See ingame
+</gallery>
+
+ The Triumphant Shoes 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+File:Shady Shoes.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Shady Shoes'''<br>''A sharp pair of shoes in a delicious red hue.''<br>See ingame
+</gallery>
+ The Gladiator Shoes 
+* These skins were introduced during the official The Forge event in 2017.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Forging Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Forging Boots'''<br>''You were born to battle. You feel it in your soles.''<br>See ingame
+Fighter's Sandals Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Fighter's Sandals'''<br>''Thick straps make these fur-trimmed sandals sturdy and comfortable.''<br>See ingame
+Berserker's Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Berserker's Boots'''<br>''Even berserkers like having warm feet.''<br>See ingame
+Usurper's Sandals Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Usurper's Sandals'''<br>''A pair of fur-trimmed sandals for a usurper to wear.''<br>See ingame
+Cast Iron Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Cast Iron Boots'''<br>''These boots were made for crushing, and that's just what they'll do.''<br>See ingame
+Metallurgist's Sandals Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Metallurgist's Sandals'''<br>''Sandals with leather tops to prevent accidental spilling of metallurgist's concoctions.''<br>See ingame
+Brawler's Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Brawler's Boots'''<br>''A sensible pair of boots to keep you on balance in the ring.''<br>See ingame
+Duelist's Sandals Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Duelist's Sandals'''<br>''A breathable pair of duelist's sandals to wear into the ring.''<br>See ingame
+Alchemist's Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Alchemist's Boots'''<br>''Powerful spells are best followed by a click of the heels.''<br>See ingame
+Battlemaster's Sandals Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Battlemaster's Sandals'''<br>''A pair of battlemaster's sandals to wear into the arena.''<br>See ingame
+Fiend's Talons Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Fiend's Talons'''<br>''Freshly sharpened spider toesies, ready for a fight.''<br>See ingame
+Smelter's Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Smelter's Boots'''<br>''Nothing beats a pair of brass-toed boots.''<br>See ingame
+</gallery>
+ The Snowfallen Shoes 
+* These skins were introduced during the official Winter's Feast event in 2017.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Hoarfrost Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Hoarfrost Shoes'''<br>''Pointy shoes for a frigid fellow.''<br>See ingame
+Coldfire Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Coldfire Shoes'''<br>''A pair of stylish heels accented by a puff of rabbit fur.''<br>See ingame
+Aged Frost Valenki Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Aged Frost Valenki'''<br>''A handsome pair of traditional winter boots.''<br>See ingame
+Snowchild Valenki Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Snowchild Valenki'''<br>''A lovely pair of traditional winter boots.''<br>See ingame
+Sub-Zero Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Sub-Zero Boots'''<br>''These stomping feet crush ice (and dissidents) with ease.''<br>See ingame
+Ice Floe Heels Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Ice Floe Heels'''<br>''White heels, each adorned with a piercing ice crystal.''<br>See ingame
+Mountaineer's Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Mountaineer's Boots'''<br>''Dependable footwear for scaling icy slopes.''<br>See ingame
+Frost Giant Feet Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Frost Giant Feet'''<br>''What could be more daring than wearing sandals in the dead of winter?''<br>See ingame
+Snowspider Slippers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Snowspider Slippers'''<br>''A fuzzy pair of wintry snow slippers.''<br>See ingame
+Winter Soiree Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Winter Soiree Shoes'''<br>''Frigidly fabulous footwear.''<br>See ingame
+Arctic Explorer's Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Arctic Explorer's Shoes'''<br>''These soft shoes will keep you sure-footed on ice floes.''<br>See ingame
+</gallery>
+ The Verdant Shoes 
+* These skins were introduced during the official Year of the Varg event in 2018.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Golden Harvest Slippers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Golden Harvest Slippers'''<br>''Step lively now, the harvest won't gather itself!''<br>
+Alpine Walking Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Alpine Walking Shoes'''<br>''These whimsical hiking shoes will put a spring in anyone's step!''<br>See ingame
+Timber Golem Roots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Timber Golem Roots'''<br>''Reject hi-tech sorcery and return to your technological roots.''<br>See ingame
+Lady's Slippers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Lady's Slippers'''<br>''Pink petaled slippers for flighty feet.''<br>See ingame
+Forest Witch Clogs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Forest Witch Clogs'''<br>''These clogs were carved from the heart of a fallen tree.''<br>
+Orchardist's Moccasins Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Orchardist's Moccasins'''<br>''They smell faintly of apples.''<br>See ingame
+Fauvist's Loafers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Fauvist's Loafers'''<br>''The paint is never going to come out of these shoes.''<br>See ingame
+Dryad's Sandals Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Dryad's Sandals'''<br>''Ground yourself by feeling the earth beneath your feet.''<br>See ingame
+Grove Sentinel Sandals Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Grove Sentinel Sandals'''<br>''It feels as though the owner of these sandals would rather run barefoot.''<br>See ingame
+Warrior Spider Feet Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Warrior Spider Feet'''<br>''Feel the grass underneath your fuzzy spider feet.''<br>See ingame
+Muddy Gardening Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Muddy Gardening Boots'''<br>''Maybe wipe these boots off before you walk on the clean floors.''<br>See ingame
+Soft Leather Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Soft Leather Shoes'''<br>''Soft soles for a gentle soul.''<br>See ingame
+</gallery>
+
+ The Victorian Shoes 
+* These skins were introduced during the official The Gorge event in 2018.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Physician's Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Physician's Shoes'''<br>''Shoes that have tread on many a spilled concoction.''<br>See ingame
+Street Peddler's Slippers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Street Peddler's Slippers'''<br>''The cold of the cobblestones seeps right through them.''<br>See ingame
+Mourning Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Mourning Shoes'''<br>''Heavy shoes to tread the path of sorrow.''<br>See ingame
+Aristocrat's Haughty Heels Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Aristocrat's Haughty Heels'''<br>''Fashionably heeled shoes for a woman of high society.''<br>See ingame
+Sooty Sweep's Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Sooty Sweep's Shoes'''<br>''Black shoes don't show the soot.''<br>See ingame
+Schoolboy Claws Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Schoolboy Claws'''<br>''Don't forget your slate on the way to the schoolhouse.''<br>See ingame
+Naval Uniform Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Naval Uniform Shoes'''<br>''They're shined so brightly you can see your own reflection in them.''<br>See ingame
+</gallery>
+ Hallowed Nights Shoes 
+* These skins were introduced during the official Hallowed Nights event in 2018, 2019, and 2020.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Mad Lab Shoes Icon.png|'''<span style="color:#415078;">Woven - Spiffy</span><br>Mad Lab Shoes'''<br>''The metal buckles are excellent conductors. This was discovered the hard way.''<br>See ingame
+Woeful Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Woeful Boots'''<br>''A homely way to seize.''<br>See ingame
+Supernatural Dress Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Supernatural Dress Shoes'''<br>''Supernatural footware.''<br>See ingame
+Unfinished Robot Feet Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Unfinished Robot Feet'''<br>''Archaic foundational apparatuses.''<br>See ingame
+Free Roaming Feet Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Free Roaming Feet'''<br>''They're all natural!''<br>See ingame
+Pierrot Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pierrot Shoes'''<br>''Schadenfreuded shoes.''<br>See ingame
+Straw-Stuffed Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Straw-Stuffed Shoes'''<br>''You'll be picking straw out of your socks for days.''<br>See ingame
+Punk Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Punk Boots'''<br>''Arachnid combat boots.''<br>See ingame
+Bolted Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Bolted Boots'''<br>''The bolts actually serve no functional purpose.''<br>See ingame
+Sweet Spats Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Sweet Spats'''<br>''Always dress for the job you want.''<br>See ingame
+Walk 'n' Talk Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Walk 'n' Talk Shoes'''<br>''A storyteller must always stay two steps ahead of their audience.''<br>See ingame</gallery>
+The Magmatic Shoes 
+* These skins were introduced during the official The Forge event in 2018.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Phoenix's Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Phoenix's Shoes'''<br>''Tip-toe across the very ashes you rose from.''<br>See ingame
+Furnace Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Furnace Boots'''<br>''For iron puddling jumping.''<br>See ingame
+Volcanologist's Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Volcanologist's Boots'''<br>''Gold tipped lava leapers.''<br>See ingame
+Sulphur Pimpernel's Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Sulphur Pimpernel's Legs'''<br>''Fine footware for delivering flaming justice.''<br>See ingame
+Incombustible's Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Incombustible's Feet'''<br>''Hot-foot it into the ring.''<br>See ingame
+</gallery>
+ The Contender Shoes 
+* These skins were introduced during the official Year of the Pig King event in 2019.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Midori Roboto's Feet Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Midori Roboto's Feet'''<br>''Deliver some precise flying kicks to your opponent's head.''<br>See ingame
+Ultimate Performer's Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Ultimate Performer's Boots'''<br>''These wrestling boots give you the best performance.''<br>See ingame
+</gallery>
+ The Merrymaker Shoes 
+* These skins were introduced during the official Winter's Feast event in 2019, 2021 and 2023.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Hollygreen Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Hollygreen Shoes'''<br>''Footwear fit for festive feet.''<br>See ingame
+Warm Winter Booties Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Warm Winter Booties'''<br>''Sturdy and warm enough to keep out winter's chill.''<br>See ingame
+Cranberry Booties Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Cranberry Booties'''<br>''Festive shoes trimmed with a soft puff of fur.''<br>
+Woodcarved Feet Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Woodcarved Feet'''<br>''Give your sore metal feet a break this winter and switch them out for some wooden clogs.''<br>See ingame
+Toastmistress Heels Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Toastmistress Heels'''<br>''Comfortable heels for running seasonal errands.''<br>See ingame
+Jolly Elf Bell Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Jolly Elf Bell Boots'''<br>''Show up for the holiday feast with bells on.''<br>See ingame
+Ice Warrior's Treads Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Ice Warrior's Treads'''<br>''Not as good as snowshoes, but they'll do in a pinch.''<br>See ingame
+Dressy Chestnut Loafers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Dressy Chestnut Loafers'''<br>''Keep your feet warm and toasty.''
+</gallery>
+
+ The Swashbuckler Shoes 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Stowaway's Slippers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Stowaway's Slippers'''<br>''Shoes so soft and quiet, no one will hear you scampering off with the gunpowder.''<br>See ingame
+Swash-buckled Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Swash-buckled Shoes'''<br>''A swash-buckle is like a regular buckle, but with more roguish flair.''<br>See ingame
+Pirate Booties Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Pirate Booties'''<br>''For the pirate who treasures comfy footwear above all else.''<br>See ingame
+</gallery>
+ The Moonbound Shoes 
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Moonbeam Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Moonbeam Boots'''<br>''These spellbinding boots will outshine all others.''
+Moonstone Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Moonstone Shoes'''<br>''Footwear for walking among the stars.''<br>See ingame
+Moon Booties Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Moon Booties'''<br>''Calibrated for heavy stomping, even in low gravity.''<br>See ingame
+Lofty Heels Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Lofty Heels'''<br>''These shoes will take your pursuit of knowledge to new heights.''<br>See ingame
+Two-Toned Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Two-Toned Shoes'''<br>''The monochromatic stripes go well with any grey areas you might find yourself in.''<br>See ingame
+Moonglass Talons Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Moonglass Talons'''<br>''These feet are well-suited to an inhospitable lunar environment.''<br>See ingame
+Funnel Brim Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Funnel Brim Boots'''<br>''Traverse any terrain in style.''
+Diviner Heels Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Diviner Heels'''<br>''Few have walked the path of a lunar oracle, even fewer have looked this good doing it.''<br>See ingame
+</gallery>
+</center>
+
+ The Masquerader Shoes 
+<center><gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Hotstepper Heels Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Hotstepper Heels'''<br>''With these shoes, you'll be burning up the dance floor.''<br>See ingame
+Stage Strider Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Stage Strider Shoes'''<br>''You always felt more sure-footed standing in front of an audience than mingling with a crowd.''<br>
+Ragnarok Reveler Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Ragnarok Reveler Leggings'''<br>''March from battlefield to dance floor in these beauties.''<br>
+Dancing Shoes Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Dancing Shoes'''<br>''Perfect for capering around the dance floor.''<br>See ingame
+</gallery></center>
+
+  Trivia 
+
+ Cultural References 
+
+* The description for the Cast Iron Boots references the song "These Boots Are Made for Walkin'".

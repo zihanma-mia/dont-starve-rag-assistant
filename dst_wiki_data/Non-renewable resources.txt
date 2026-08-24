@@ -1,0 +1,239 @@
+# Non-renewable resources
+
+This page lists all '''non-renewable''' items in the game that can be used up or their only sources can be depleted. This does not include items and structures further crafted from these items. Nearly all resources which were once non-renewable in Don't Starve have been made renewable in Don't Starve Together.
+
+All items that are ''not'' included in this list are '''renewable''' resources. Renewable resources can still end up unavailable if the mob or plant providing it goes '''extinct'''.
+
+{| class="article-table" style="width: 100%;" cellspacing="1" cellpadding="1" border="1"
+|+ Non-renewable resources
+! scope="col" |Icon
+! scope="col" |Item
+! scope="col" |Obtained from
+|-
+|70px|link=Gravedigger Items
+|
+All Gravedigger Items (except Life Giving Amulets, Nightmare Fuel, Blue Gem, and Red Gem)
+|
+Dug from Graves<br />
+32px|link=Shipwrecked Specific trinkets are found in Steamer Trunks, by using Trawl Nets and destroying Prime Ape Huts
+
+* 32px|link=Reign of Giants Frazzled Wires, Gnome, Gord's Knot and Hardened Rubber Bung are renewable in the ''Reign of Giants'' DLC from Tumbleweeds, 
+* 32px|link=Shipwrecked Ancient Vase, License Plate, and Old Boot are renewable in ''Shipwrecked'' DLC by using Trawl Nets, and Gnomes by destroying Prime Ape Huts
+* 32px|link=Don't Starve Together All renewable through ruins regeneration
+|-
+|link=Mandrake
+|Mandrake
+|
+Picked from ground
+
+* 32px|link=Shipwrecked renewable by using a Trawl Net to obtain a Pan Flute, then using a Deconstruction Staff to dismantle it. Must have merged worlds using the Seaworthy
+* 32px|link=Hamlet Renewable in ''Hamlet'' DLC from 'The Sty' Oddities Emporium
+* 32px|link=Don't Starve Together Renewable by killing Klaus
+|-
+|link=Fireflies
+|Fireflies
+|
+Caught with a Bug Net
+
+* 32px|link=Shipwrecked renewable by gambling at the Slot Machine
+* 32px|link=Don't Starve Together Renewable because 3 new spawn each summer over the Oasis Lake
+|-
+|link=Honeycomb
+|Honeycomb
+|Destroying Bee Hives
+* 32px|link=Don't Starve Together Renewable by killing the Bee Queen
+|-
+|link=Turfs
+|Natural Turfs
+|Digging the ground with a Pitchfork
+* 35x35pxAll Cave Turfs are renewable by regenerating Caves,
+* 32px|link=Don't Starve TogetherCan be crafted with the Terra Firma Tamper or dropped by Tentapillars.
+|-
+|link=Grass Tuft
+|Grass Tuft
+|
+Digging a Grass Tuft with a Shovel
+
+* 35x35pxRenewable through regenerating Caves,
+* 32px|link=Don't Starve Together Renewable in ''Don't Starve Together''<nowiki/>'s ''Endless'' mode from the Florid Postern
+|-
+|link=Sapling
+|Sapling
+|
+Digging a Sapling with a Shovel
+
+* 35x35pxRenewable through regenerating Caves,
+* 32px|link=Don't Starve Together Renewable in ''Don't Starve Together''<nowiki/>'s ''Endless'' mode from the Florid Postern and crafting with Wormwood's insight skill.
+|-
+|
+link=Berry Bush
+link=Berry Bush
+|Berry Bush
+|
+Digging a Berry Bush with a Shovel
+
+* 35x35pxRenewable through regenerating Caves,
+* 32px|link=Shipwrecked Renewable in ''Shipwrecked'' DLC from Slot Machine,
+* 32px|link=Hamlet Renewable in ''Hamlet'' DLC from Miss Sow's Floral Arrangements,
+* 32px|link=Don't Starve Together Renewable in ''Don't Starve Together'''s ''Endless'' mode from the Florid Postern and crafting with Wormwood's insight skill.
+|-
+|link=Spiky Bush
+|Spiky Bush
+|
+Digging a Spiky Bush with a Shovel
+|-
+|link=Viney Bush
+|Viney Bush
+
+|
+Digging a Viney Bush with a Shovel
+|-
+|link=Coffee Plant
+|Coffee Plant
+
+|
+Digging a Coffee Plant with a Shovel
+|-
+|link=Elephant Cactus
+|Elephant Cactus
+
+|
+Digging a Elephant Cactus with a Shovel
+|-
+|File:Message in a Bottle.png
+|Message in a Bottle
+
+|Found in Ocean and Beach
+|-
+|link=Nettle Vine
+|Nettle Vine
+
+|
+Digging a Nettle Vine with a Shovel
+|-
+|link=Thulecite
+|Thulecite
+|
+Found numerous ways in the Ruins
+
+* 35x35pxRenewable through regenerating Caves,
+* 32px|link=Don't Starve Together renewable through ruins regeneration and the Tidy Hidey-Hole.
+|-
+|link=Yellow Gem
+
+link=Orange Gem
+
+link=Green Gem
+|Yellow Gem
+
+Orange Gem
+
+Green Gem
+|
+Found numerous ways in the Ruins
+
+* 35x35pxRenewable through regenerating Caves,
+* 32px|link=Reign of Giants Unreliably renewable (0.02%) in the ''Reign of Giants'' DLC from Tumbleweeds,
+* 32px|link=Don't Starve Together Renewable in ''Don't Starve Together'' through various methods
+|-
+|link=Slurper Pelt
+|Slurper Pelt
+|Dropped by Slurpers. 
+
+* 35x35pxRenewable through regenerating Caves,
+* 32px|link=Reign of Giants Renewable in the ''Reign of Giants'' DLC from Tumbleweeds,
+* 32px|link=Don't Starve Together Renewable via ruins regeneration
+|-
+|link=Cat Tail
+|Cat Tail32px|link=Reign of Giants
+|Dropped by Catcoons on death.
+
+32px|link=Don't Starve Together Renewable via Hollow Stump refreshing
+|-
+|link=Eye Boneframeless|64x64px
+|Eye Bone
+|Found randomly in the world. However, cannot be crafted into any other items or destroyed, so one will always be present in the world.
+|-
+|link=Ring Thinglink=Ring Thing
+|Ring Thing
+|Found randomly in the world
+|-
+|link=Crank Thingframeless|64x64px
+|Crank Thing
+|Found randomly in the world
+|-
+|link=Box Thingframeless|64x64px
+|Box Thing
+|Found randomly in the world
+|-
+|link=Metal Potato Thingframeless|64x64px
+|Metal Potato Thing
+|Found randomly in the world
+|}
+
+{| class="article-table" style="width: 100%;" cellspacing="1" cellpadding="1" border="1"
+|+ Renewable resources that can go extinct
+! scope="col" |Icon
+! scope="col" |Item
+! scope="col" |Obtained from
+|-
+|link=Log
+|Log
+|Dropped by cutting Trees. Some trees are non-renewable outright; others require manual replanting.
+
+* 35x35px Trees regenerate along with the rest of the Caves through the Seed of Ruin,
+* 32px|link=Don't Starve Together Regenerates via Regrowth
+|-
+|link=Rabbit
+|Rabbit
+|Live rabbits spawn from Rabbit Holes, which can be irreversibly destroyed by digging.
+
+* 35x35px Rabbits can still appear during Earthquakes,
+* 32px|link=Don't Starve Together Rabbits can still appear during Earthquakes, and Rabbit Holes regenerated via Regrowth
+|-
+|link=Bee
+|Bee
+|Live Bees spawn from Bee Hives and Bee Boxes. The former is completely non-renewable, and the latter cannot be crafted without Bees.
+
+* 32px|link=Reign of Giants Unreliably renewable (0.1%, 3&times;) via Tumbleweed. Need four to craft a Bee Box
+|-
+|64x64px|link=Beefalo
+|Beefalo
+|Spawn from world generation and mating. At least one beefalo must be left alive for the herd to repopulate.
+|-
+|64x64px|link=Pig
+|Pig
+|Spawn from their Pig House, which requires Pig Skin to craft if destroyed. Pig Skin is only renewable because Pigs respawn.
+
+* 32px|link=Hamlet Pig Skin?s dropped by Vampire Bats from periodic attacks may be used to build Pig Houses, preventing them from going fully extinct,
+* 32px|link=Don't Starve Together The Moon Stone summons Werepigs during its event which retain their normal drops, preventing Pigs from going fully extinct
+|-
+|link=Flower
+|Flower
+|Spawns from world generation, by planting Butterflies, and by homeless bees pollinating. Butterflies are only renewable because they spawn from flowers in the first place. Bees also need flowers to pollinate in the first place.
+
+* In all DLCs and DST, Rain spawns new flowers.
+|-
+|
+
+
+
+
+|Red Cap
+
+Green Cap
+
+Blue Cap
+|The Caps are obtained either from Mushrooms or Mushtrees. The latter is outright non-renewable. The former can be irreversibly destroyed by digging or fire.
+
+* 35x35pxMushrooms and Mushtrees regenerate along with the rest of the Caves through the Seed of Ruin,
+* 32px|link=Don't Starve Together Mushtrees regenerate via Regrowth, but not regular Mushrooms
+|-
+|colspan=3|See also the various plants listed above: many of their products (Cut Grass, Berries) are renewable, but not after the plants (Grass Tuft, Berry Bush) go extinct due to mismanagement.
+|}
+
+
+
+Category:Items
+Category:Resources
+Category:Non-Renewable

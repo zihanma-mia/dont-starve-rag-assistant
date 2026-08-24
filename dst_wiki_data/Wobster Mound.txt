@@ -1,0 +1,20 @@
+# Wobster Mound
+
+×3.5 ×2.5 ()
+|renew = No
+|spawns= 
+}}
+
+The '''Wobster Mound''' are naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are present in Coastal Ocean close to the shore of the main continent.
+
+Wobster Mound spawns a Wobster every 2 minutes during Dusk and Night, for up to 2 Wobsters. When killed they regenerate in 90 seconds.
+
+The Wobster Mound can be mined for 3 Rocks plus a 50% chance of one extra, 2 Wobsters plus a 50% of one extra, and releasing all the inhabiting Wobsters (up to 2).
+
+ Trivia
+* The Wobster Mound was introduced in the ''She Sells Sea Shells'' update.
+
+
+vi:Wobster Mound
+Category:Return of Them
+Category:Ocean

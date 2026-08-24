@@ -1,0 +1,28 @@
+# Stone Egg
+
+The '''Stone Egg''' is an naturally spawning Item exclusive to the ''Hamlet'' DLC. It is found at the BFB's nest and can be grown slowly until hatching into Ro Bin along with the Ro Bin Gizzard Stone. It will take 3 days for the egg to hatch, so long as it stays within the required heat conditions.
+
+The Stone Egg has three states, normal, overheated, and freezing. The Stone Egg grows while it is normal, and slowly shrinks when it is overheated or freezing. During the Night, the Egg will be freezing unless being placed close to a Fire, but during the Day, it will overheat if too close to a Fire. Unlike Hatching Tallbird Egg, it will never freeze or heat to death.
+
+Despite being Eggs, The Stone Egg cannot be used in Crock Pot and has no Egg value.
+
+ Bugs
+* Sneezing and dropping the Stone Egg will reset its progress.
+* Picking up the egg right as it is about to hatch will make it disappear from your inventory and make you lose the egg.
+
+  Gallery 
+<gallery hideaddbutton="true" captionalign="center">
+Stone Egg (overheated).png|An overheated Stone Egg.
+Stone Egg (freezing).png|A freezing Stone Egg.
+Roc Robin Nest.png|A Stone Egg found at the BFB's nest.
+Steaming Stone Egg.PNG|An overheated Stone Egg after it's been placed by a Fire Pit.
+Freezing-stone-egg.png|A freezing Stone Egg.
+Stone egg hatching progress.jpg|Hatching progress of the Stone Egg.
+</gallery>
+
+
+
+ru:Каменное яйцо
+vi:Stone Egg
+Category:Unstealable Object
+Category:Indestructible Object

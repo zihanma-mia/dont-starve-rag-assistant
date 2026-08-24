@@ -1,0 +1,38 @@
+# Fancy Helmet
+
+(16.67% &times;1)|waterResistance = 20% resistance|protection=85%}}
+
+The '''Fancy Helmet''' is a craftable Armor Item exclusive to the ''Hamlet'' DLC. It is found in the Fight Tab, requires 3 Alloy and 3 Cork to craft, and a Science Machine to prototype.
+
+Fancy Helmets reduce Player Speed by 10% and there is a 16.67% chance to spawn a single Fancy Helmet in the Secret Bandit Camp.
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Fancy Helmet Wilson.png|Wilson wearing a Fancy Helmet.
+Fancy Helmet Willow.png|Willow wearing a Fancy Helmet.
+Fancy Helmet Wolfgang.png|Wolfgang wearing a Fancy Helmet.
+Fancy Helmet Wendy.png|Wendy wearing a Fancy Helmet.
+Fancy Helmet WX-78.png|WX-78 wearing a Fancy Helmet.
+Fancy Helmet Wickerbottom.png|Wickerbottom wearing a Fancy Helmet.
+Fancy Helmet Woodie.png|Woodie wearing a Fancy Helmet.
+Fancy Helmet Wes.png|Wes wearing a Fancy Helmet.
+Fancy Helmet Maxwell.png|Maxwell wearing a Fancy Helmet.
+Fancy Helmet Wagstaff.png|Wagstaff wearing a Fancy Helmet.
+Fancy Helmet Wigfrid.png|Wigfrid wearing a Fancy Helmet.
+Fancy Helmet Webber.png|Webber wearing a Fancy Helmet.
+Fancy Helmet Walani.png|Walani wearing a Fancy Helmet.
+Fancy Helmet Warly.png|Warly wearing a Fancy Helmet.
+Fancy Helmet Wilbur.png|Wilbur wearing a Fancy Helmet.
+Fancy Helmet Woodlegs.png|Woodlegs wearing a Fancy Helmet.
+Fancy Helmet Wilba.png|Wilba wearing a Fancy Helmet.
+Fancy Helmet Wormwood.png|Wormwood wearing a Fancy Helmet.
+Fancy Helmet Wheeler.png|Wheeler wearing a Fancy Helmet.
+</gallery>
+
+
+vi:Nón Kim Loại
+Category:Fight Tab
+Category:Armor
+Category:Hats
+Category:Equipable Items
+Category:Speed Loss

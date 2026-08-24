@@ -1,0 +1,55 @@
+# Wanda
+
+|nick dst = The Timekeeper
+|motto dst = "Time! I just need more time!"
+|bio = ''Wanda is a skilled clockmaker who will stop at nothing to outrun her future.''
+|perk dst = Has excellent time management skills.<br>Only as old as she feels.<br>In a constant race against the clock.
+|start item dst = , ×3
+|hunger dst = 175
+|sanity dst = 200
+|birthday = August 8
+|age = 20-80
+|favorite food = 
+|survivability = Grim
+|spawnCode dst = "wanda"
+}}
+
+'''Wanda''' is a Character exclusive to ''Don't Starve Together'', who was released on September 9, 2021.<ref name=":0">[https://forums.kleientertainment.com/forums/topic/132617-dont-starve-together-waterlogged-available-now/] Posted August 12, 2021.</ref><ref>[https://forums.kleientertainment.com/forums/topic/133218-its-almost-time-for-wanda/] Posted September 2, 2021.</ref> She needs to be unlocked, either by weaving for 2700 Spools or purchasing Wanda Chest for $5.99 or the Wanda Deluxe Chest for $9.99, or the Starter Pack 2021 for $7.99.
+
+  Origin 
+
+thumb|left|300px
+Wanda's backstory is revealed in the animated short ''Long Shadows'', the details of which are summarized in her biography from the Compendium:
+
+''An enigmatic woman of... well, fluctuating age, Wanda was torn from the world she knew after accidentally creating a fracture in time and space, pulling her from her own timeline into the land of the Constant. Though she avoids divulging many details of her past with the other Survivors, she seems to have an odd familiarity with them, as though she's run into them before... or perhaps, later?''
+
+
+  Trivia 
+ In-Game
+* Wanda is voiced by grandfather clock chimes.
+** When Wanda is in old age, her voice becomes distorted and has a vibrato effect.
+* Wanda is the only DLC human character in ''Don't Starve Together''.
+* Klei Ambassadors got early access to Wanda before the rest of the players. They were able to stream and release videos about her starting September 7, 2021.
+* Using the Grim Galette as Wanda gives the player the standard stats of eating it, but does not actually swap age and sanity upon consumption.
+* Wanda does not suffer a max health penalty from drowning or items such as Telltale Heart or using Florid Postern to revive. As such, Wanda has no use for the Booster Shot.
+* In the animation of Wanda dying, the hands on the clock in the X and Z axes turn into flat Shadow Hands in the X and Y axes.
+* Wanda may be a Romani immigrant from Victorian Britain, likely active between 1840 and 1880, judging from her skin tone, and her use of the word "baba", a term found in said cultures, when examining Taffy.
+** Unlike other characters, Wanda remarks "Quite a fashionable design." when examining a Victorian Costume Pattern.
+** Wanda expresses skepticism towards early electrical devices, with her quote when examining a burning Winter's Feast Tree with "newfangled electric candles", suggesting she lived in an era when electricity was not yet widespread. When she inspects an Electrical Doodad, her use of the words "newfangled" and "thinga-ma-whoosits" further supports her origin from Victorian Britain between 1840 and 1880, as these terms were commonly used during that period.
+
+Lore
+*Her quotes constantly refer to the fact that she's in a hurry somewhere, despite some abilities associated with time.
+* She seems to have experienced Wagstaff picking up the Lunar Essence Extractor with lunar energy in a previous timeline.<ref> Quote on Lunar Essence Extractor: "I should have known it would happen like this again."</ref>
+*Apparently, she made some kind of deal with a "mysterious entity" which gave her the knowledge of using shadow magic for time travel. Wanda also states how she wasn't told about the green gems before. She also says: "There's no need to be afraid of curses if you're clever enough to outsmart them."
+*In her examination quote for Festive Lights, Wanda mentions "electric candles". "Electric candle" is another name for Yablochkov candles, a type of arc lamp invented in 1876 by Russian inventor Pavel Nikolayevich Yablochkov, with her examination quote seeming to imply that she originates from not long after their invention.
+
+ References
+
+
+de:Wanda
+ko:완다
+pt:Wanda
+ru:Ванда
+vi:Wanda
+zh:旺达
+Category:Characters

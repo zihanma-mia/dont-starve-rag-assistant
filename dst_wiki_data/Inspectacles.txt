@@ -1,0 +1,45 @@
+# Inspectacles
+
+|ingredient1 = Fashion Goggles
+|multiplier1 = 1
+|ingredient2 = Electrical Doodad
+|multiplier2 = 2
+|craftingInfo = (only Craftable by )
+|skill = 
+|dst = 1
+|spawnCode = "inspectacleshat"
+}}
+<tabber>
+Generic=
+
+|-|Missing Skill=
+
+</tabber>
+The '''Inspectacles''' are a head-slot item exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. They can only be crafted by Winona with 1 Fashion Goggles and 2 Electrical Doodads after learning the Founder's Keepers I skill.
+
+  Usage 
+
+Only Winona can wear the Inspectacles. They can be used to find Cacheboxes. When a Cachebox spawns, the light bulb on the Inspectacles will begin to light constantly. When wearing, the Inspectacles will change their appearance and blue waves will appear periodically at the border of the overlay pointing to the direction the cachebox can be found.
+
+After learning the Founder's Keepers II skill, there is a 25% chance to find an Advanced Cachebox instead of a normal Cachebox.
+
+  Trivia 
+
+*The Inspectacles were added in the ''Skill Spotlight: Wurt & Winona'' update.
+
+  Gallery 
+
+<gallery>
+File:Inspectacles All Sides.png|Inspectacles from all sides.
+File:Inspectacles Active All Sides.png|Inspectacles from all sides when a Cachebox has spawned.
+File:Inspectacles Blue Unused.png|Unused icon for Inspectacles with a blue light bulb.
+File:Inspectacles Dark Green Unused.png|Unused icon for Inspectacles with a dark green light bulb.
+File:Inspectacles Light Blue Unused.png|Unused icon for Inspectacles with a light blue light bulb.
+File:Inspectacles overlay.jpg|Overlay of the Inspectacles
+File:Inspectacles overlay 2.jpg|Blue waves shown when wearing Inspectacles after a Cachebox has spawned.
+File:Winona wearing Inspectacles showing signal.png|Inspectacles in use, showing direction of cachebox
+</gallery>
+
+
+ru:Очки исследователя
+Category:Character-Specific

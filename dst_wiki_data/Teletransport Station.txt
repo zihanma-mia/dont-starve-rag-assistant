@@ -1,0 +1,37 @@
+# Teletransport Station
+
+)
+|filter = 
+|skill = 
+|stack = Does not stack
+|dst = 1
+|spawnCode= "winona_teleport_pad"<br>"winona_teleport_pad_item"
+}}
+<tabber>
+Powered=
+
+|-|Unpowered=
+
+|-|Burning=
+
+|-|Burnt=
+
+</tabber>
+The '''Teletransport Station''' is a structure exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Winona with 6 Trusty Tapes, 6 Electrical Doodads, 3 Boards, and 1 Gizmo after learning the Founder's Keepers II skill and scanning the corresponding Unstable Transmission with a Calibrated Perceiver.
+
+  Usage 
+
+The Teletransport Station is crafted as an item that can only be placed by Winona within the range of Winona's Generator or Winona's G.E.M.erator to be powered. Winona can then use a Portasol to teleport to the nearest powered Teletransport Station.
+
+After Winona has learned the Portability skill, she can dismantle the Teletransport Station to its item form. Otherwise she or other characters have to use a Hammer to get rid of it. 
+
+After Winona has learned the Energy-Saver skill, a placed Teletransport Station will no longer consume energy from generators while it is not in use.
+
+  Trivia 
+
+* The Teletransport Station was added in the ''Skill Spotlight: Wurt & Winona'' update.
+* The Teletransport Station is inspired by Wagstaff's Telipad from ''Don't Starve''.
+
+
+
+Category:Character-Specific

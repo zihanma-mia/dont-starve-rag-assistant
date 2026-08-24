@@ -1,0 +1,41 @@
+# Tropical Bouillabaisse
+
+'''Tropical Bouillabaisse''' is a Crock Pot dish introduced in the ''Shipwrecked'' DLC. It is made from a Purple Grouper, a Neon Quattro, a Pierrot Fish and Vegetables with a total value of 1.0. The cooked versions of the fish are also valid.
+
+Tropical Bouillabaisse takes 40 seconds to cook, and restores 20 , 37,5  and 15  when eaten. Tropical Bouillabaisse cannot be used to trade with the Yaarctopus.
+
+When consumed, Tropical Bouillabaisse grants the player the buffs of the three fish required to create it: it instantly reduces the player's temperature by 12 degrees (to a minimum of 35 degrees), and grants the player a 60 second effect that increases their Speed by 2 (25%), greatly accelerates the rate at which the player's Wetness decreases, and prevents the player from having their Wetness increased or their Boat damaged by both common and big Waves. These buffs do not stack with the dish's individual components.
+
+ Prerequisites 
+* Requires: link=Purple Grouper
+* Requires: link=Neon Quattro
+* Requires: link=Pierrot Fish
+* Requires: link=Vegetable
+
+  Recipe 
+
+
+ Examples 
+
+
+  Tips 
+* The speed increase from Tropical Bouillabaisse will stack with Coffee for even greater speed.
+* The protection from wetness and boat damage granted by this dish also allows the player to receive a speed boost regardless of which direction the player hits waves. Not only does it help greatly when dealing with the Quacken, Sealnado, Tiger Shark, and Whales, but it also makes the Encrusted Boat an extremely speedy vessel especially during hurricane season when waves are prolific.
+* While Wigfrid refuses to eat Coffee because it is not a Meat item, she is still able to eat Tropical Bouillabaisse to gain a small movement speed boost.
+
+  Trivia 
+* Tropical Bouillabaisse was added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+* The code suggests that Tropical Bouillabaisse was originally intended to have two separate speed increases, one for land, and one for sea, but this feature appears to be incomplete.
+* Tropical Bouillabaisse has the highest priority of all Crock Pot dishes in the single player Don't Starve, at a priority of 35.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+DS Shipwrecked Home Sea Home Update.png|Tropical Bouillabaisse as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+
+__NOTOC__
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Crock Pot Recipes

@@ -1,0 +1,42 @@
+# Scrap Wall
+
+|tier = 2
+|repaired = 
+|tool = 
+|perk = 20% damage protection
+|resources = &times;1
+|health = Up to 600
+|scrapbook = Can be repaired using the inventory wall items.<br><br>Can be build up 4 levels.
+|stack = 20
+|dst = 1
+|spawnCode = "wall_scrap_item"<br>"wall_scrap"
+}}
+<tabber>
+Items=
+
+|-|Structure=
+
+</tabber>
+The '''Scrap Wall''' is a type of Wall exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be crafted with 4 Scraps, yielding 8 Scrap Walls items, and requires an Alchemy Engine to prototype. With 600 maximum, the Scrap Wall's health is between those of the Stone Wall and Thulecite Wall. Scrap Walls also have a 20% damage protection.
+
+When built and placed, it will be at its third tier (phase 1). It can be upgraded into two more tiers with Scrap or Gears, needing 4 to fully upgrade, or with another Scrap Wall items, needing only 1 to fully upgrade. The full stage has 3 different designs, from which one will be chosen randomly. When hammered, the Scrap Wall will yield 1 Scrap, needing 10 strokes instead of the usual 3 strokes for the other walls.
+
+Scrap Walls prevents the player's and Mobs' movement and can be used for decorative purposes.
+
+  Trivia 
+
+* Scrap Walls were added in the ''Scrappy Scavengers'' update.
+
+  Gallery 
+
+<gallery>
+Scrap Wall All Phases From Side.png|Scrap Wall from the side (all phases).
+</gallery>
+
+
+ru:Стена из металлолома
+Category:Structures
+Category:Items
+Category:Non-Flammable
+Category:Science
+Category:Science Tier 2

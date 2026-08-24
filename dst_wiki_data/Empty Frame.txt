@@ -1,0 +1,35 @@
+# Empty Frame
+
+|tier = 32
+|stack = Does not stack
+|perk = Can be placed on a Wooden Table.<br>
+Can be drawn on.
+|dst = 1
+|spawnCode = "decor_pictureframe"
+}}
+<tabber>
+|-|Empty=
+
+|-|Picture=
+
+</tabber>
+The '''Empty Frame''' is a craftable Item exclusive to ''Don't Starve Together'', introduced within the ''From Beyond'' updates. It can be crafted in the Decorations Filter with 2 Logs and 2 Twigs and requires a Sawhorse to prototype. 
+
+It can be placed on a Wooden Table. By placing an item near an Empty Frame, the player can draw that item on it once by using a Feather Pencil.
+
+  Trivia 
+
+* The Empty Frame was introduced in the ''Host of Horrors'' update.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Picture Frame with Backpack drawing on Wooden Table.png|Maxwell watching a picture of a Backpack placed on a Wooden Table.
+Drawing on Empty Frame.png|The prompt that appears while drawing a nearby item on an Empty Frame.
+</gallery>
+
+
+Category:Don't Starve Together
+Category:Decorations Filter
+Category:Flammable Objects
+Category:From Beyond

@@ -1,0 +1,26 @@
+# Dung Beetle
+
+(100%)<br> (50%)|spawnFrom = }}
+
+
+The '''Dung Beetle''' is a passive Mob exclusive to the ''Hamlet'' DLC. It is a bug riding a Dung Ball. Chasing it into a Tree, Boulder, or Structure will cause it to fall on its back and become unable to move for a short period. Dung Beetles will go to the nearest Dung Pile and form a new Dung Ball if they lost their previous Dung Ball.
+
+Dung Beetles will generally move away from the player when approached by Day, but will sleep on top of their Dung Balls at Night, making them easy to hunt at this time. Dung Beetles can also be outsped and chased down with a Stalking Stick. They are considered innocent creatures and killing one adds to the player's Naughtiness, which can cause Krampus to appear.
+
+Similar to Tumbleweeds, the Dung Ball can be harvested by the player and will drop three items, the most common ones being Manure, Rocks, Flint.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Dung Beetle.png|A Dung Beetle without its Dung Ball.
+Dung Beetle Sleeping 1.png|A sleeping Dung Beetle.
+Dung Beetle Sleeping 2.png|A sleeping Dung Beetle without its Dung Ball.
+Dung Beetle Dead.png|A dead Dung Beetle.
+RWP 236 Dung Beetle Concept Art.jpg|Concept art for the Dung Beetle from ''Rhymes with Play'' #236.
+Art Stream 74 Dung Beetle.png|Dung Beetles as seen in a drawing from Art Stream # 74.
+</gallery>
+
+
+vi:Dung Beetle
+Category:Passive Creatures
+Category:Innocents
+Category:Diurnals

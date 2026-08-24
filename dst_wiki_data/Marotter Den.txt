@@ -1,0 +1,47 @@
+# Marotter Den
+
+(platform)
+|resources = &times;2 + 2nd (75%)<br>(75%) + 2nd (50%)<br>(50%) + 2nd (25%)
+|spawns = 
+|renewable = ?
+|spawnCode = "otterden"
+}}
+<tabber>
+Empty=
+
+|-|Lootable=
+
+|-|Sinking=
+
+</tabber>
+'''Marotter Dens''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. They are a kind of Boat with a den on it and can be found close to land in the shallow waters of Coastal Ocean.
+
+A Marotter Den is the home of 2 Marotters that will bring found and stolen items to their dens. A den have 4 slots, so 4 different kind of items can be stored in there. Every other item will be dropped on the platform of the den when a Marotter enters it. Players can loot a Marotter Den to receive the items. Doing so will not aggro the Marotters, however, attacking the den will. 
+
+If the Marotter Den is unloaded at the end of the day, it will slowly fill itself with the following items: 
+
+{| class="article-table" style="text-align: center;"
+!Item
+!Quantity
+|-
+|//
+|1
+|-
+|//////
+|2
+|}
+
+When a Marotter is killed, the den will respawn a new one in the first night after a period of 6 days.
+
+The platform of Marotter Dens can be moved with an Oar; doing so will cause the resident Marotters to attack the player. It has a durability of 100, and will degrade slowly when leaving shallow waters. When left in shallow waters it will slowly repair itself at a rate of 12 /min. The Marotter Den itself has 350 health and can be attacked. If destroyed, the platform will degrade slowly and will not self repair anymore. Also, the leak cannot be patched. However, the durability of the platform can be increased by 30  with a Kelp Patch. The Marotter Den and its platform both are flammable, so placing a Camp Fire here will cause a Fire to spread, damaging or destroying the den and the platform.
+
+  Trivia 
+
+* Marotter Dens were added in the ''Staying Afloat'' update.
+
+
+Category:From Beyond
+Category:Naturally Spawning Objects
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Flammable Objects

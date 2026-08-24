@@ -1,0 +1,28 @@
+# Moqueca
+
+'''Moqueca''' is a Warly-specific Food item cooked in the Portable Crock Pot, exclusive to ''Don't Starve Together''. It requires at least 0.25 Fishes, a Toma Root and an Onion to cook. Fillers cannot be Inedibles.
+
+ Prerequisites 
+* Requires: link=Onion
+* Requires: link=Toma Root
+* Requires: link=Fishes
+* Excludes: link=Inedibles
+
+ 32px Recipe 
+
+
+ Examples 
+
+
+ Trivia
+* Moqueca was added to ''Don't Starve Together'' in the Warly Character Update.
+* Moqueca is a Brazilian food with its origins in the mix of Portuguese, African, and Native ingredients. It is made with tropical, accessible, and sea foods like fishes, clams, crustaceans, chicken, and eggs. This dish is still consumed in Angola, Pará, Espírito Santo, and Bahia.
+* Giving more hunger but the same health and sanity, Moqueca could be seen as a better form of Surf 'n' Turf.
+
+__NOTOC__
+pt:Moqueca
+Category:Portable Crock Pot Recipes
+Category:Character-Specific
+Category:Perishables
+Category:Healing
+Category:Sanity Boost

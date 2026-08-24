@@ -1,0 +1,34 @@
+# Royal Jelly
+
+&times; 3.0
+|stack = 40
+|droppedBy =  
+}}
+
+'''Royal Jelly''' is a Sweetener Food item exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It is dropped by the Bee Queen and can be used to cook Jellybeans in the Crock Pot. It can also be eaten directly, restoring 40 , 12.5 , and 15 . Royal Jelly takes 10 days to spoil.
+
+
+  Usage 
+
+
+
+  Tips 
+
+* Unlike Royal Jelly, Jellybeans are not perishable, therefore it is a good idea to cook Royal Jelly into Jellybeans as soon as possible if players are not planning to consume it directly.
+
+  Trivia 
+
+* Royal Jelly was introduced in the ''Cute Fuzzy Animals'' update.
+* Real life Royal Jelly is a honey bee secretion that is used in the nutrition of queen bee larvae, as well as adult queens.
+
+
+
+es:Jalea real
+de:Gelée royale
+Category:A New Reign
+Category:Sweeteners
+Category:Boss Dropped Items
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Non-Flammable

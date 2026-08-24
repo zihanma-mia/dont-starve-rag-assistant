@@ -1,0 +1,21 @@
+# Celestial Orb
+
+The '''Celestial Orb''' is a portable Crafting station exclusive to ''Don't Starve Together''. It is obtained by mining a Suspicious Boulder. If dropped on the ground, the Celestial Orb can be used to access the Level 1 Celestial Filter, which unlocks the crafting recipe for some items like the Moon Rock Idol and Portal Paraphernalia. Similar to Chester's Eye Bone, it will automatically drop from the Inventory of players when leaving the game or entering the Caves. Celestial Orb will sink in the water, however, it will return to the coast afterwards.
+
+After defeating the Celestial Champion, the Celestial Orb's crafting filter will gain access to all crafts of the Celestial Altar, Tribute, and Sanctum.
+
+__NOTOC__
+  Tips
+* The Celestial Orb has a global Map icon, similar to Moonlenses. However, it is also visible if put in a container or held in a player's Inventory.
+*The Celestial Orb is required to spawn the Celestial Champion.
+
+  Trivia 
+* It gives off a small amount of light at night, but is not an appropriate light source to ward off Charlie.
+**The light radius becomes large enough to ward off Charlie after collecting it from defeating the Celestial Champion.
+
+  Gallery 
+<gallery hideaddbutton="true" captionalign="center">
+Celestial Glowing Demonstration.png|The Celestial Orb glowing in the dark (lower right corner).
+</gallery>
+vi:Cầu Thiên Thể
+Category:Crafting Stations

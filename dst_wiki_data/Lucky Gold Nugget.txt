@@ -1,0 +1,41 @@
+# Lucky Gold Nugget
+
+'''Lucky Gold Nuggets''' are items exclusive to Lunar New Year events in ''Don't Starve Together''. They are used to acquire items from the Offerings Tab at a Shrine. Each Lunar New Year event has its own unique items purchasable from its shrine, however a number of craftables are universal to the new year events and can be crafted across all Lunar New Year shrines. These items are Red Firecrackers, Red Lantern, Floating Lantern, and three separate Lucky Beast costume pieces.
+
+Each new year introduces its own quests to acquire Lucky Gold Nuggets. Different methods to acquire them are listed in the table below:
+
+{| class="article-table" cellspacing="1" cellpadding="1" border="0"
+|+Source of Lucky Gold Nugget
+|-
+! scope="col" |Year
+! scope="col" |Source
+|-
+| Year of the Gobbler
+| Dropped by  when eating or each day.
+|-
+| Year of the Varg
+| Dropped by  and .
+|-
+| Year of the Pig King
+| Participating in a Pig King Wrestling Match.
+|-
+| Year of the Carrat
+| Participating in a Carrat Race.
+|-
+|Year of the Beefalo
+| Participating in a Pageant Show.
+|-
+|Year of the Catcoon
+| Coughed up by  or participating in Hide and Seek.
+|-
+| Year of the Bunnyman
+| Participating in a Pillow Fight.
+|-
+| Year of the Dragonfly
+| Participating in a Boat Race.
+|}
+
+  Trivia 
+
+* The Lucky Gold Nugget was introduced during the Year of the Gobbler event.
+* Unlike most minerals, Lucky Gold Nuggets will not attract Moleworms.

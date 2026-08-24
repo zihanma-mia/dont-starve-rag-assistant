@@ -1,0 +1,16 @@
+# Tillweed Salve
+
+|tier = 2
+|spawnCode = "tillweedsalve"
+|stack=40}}
+
+'''Tillweed Salve''' is an Item exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' update.
+
+When used, Tillweed Salve restores 8  initially, as well as an additional 20  over 1 minute.
+
+  Trivia 
+* The Tillweed Salve was introduced in the ''Reap What You Sow'' update.
+
+
+Category:Healing
+Category:Healing Filter

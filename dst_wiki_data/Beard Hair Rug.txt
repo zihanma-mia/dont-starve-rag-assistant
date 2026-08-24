@@ -1,0 +1,35 @@
+# Beard Hair Rug
+
+<br>
+|tab = Structures
+|ingredient1 = Beard Hair
+|multiplier1 = 1
+|ingredient2 = Cut Grass
+|multiplier2 = 1<br>x2x2
+|filter = 
+|stack = 20
+|burnTime = 90/45 sec<br>15/7,5 sec
+|description= Some people just like to do art.
+|spawnCode = "turf_beard_hair"<br>"turf_beard_rug"}}
+
+'''Beard Hair Rug''' is a craftable Turf Item exclusive to the ''Hamlet'' DLC and ''Don't Starve Together''. It requires Beard Hair and Cut Grass to craft and a Science Machine to prototype. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Eyeplants cannot spawn on the Beard Hair Rug, making it a way of protecting oneself from Lureplants. When placed on the Surface World covering a large enough area, no Birds will spawn and land on these turfs.
+
+In the ''Shipwrecked'' DLC, this Turf will not spawn Puddles. Expanding Puddles can still flood this turf, however.
+
+  Trivia
+* Unlike most other craftable Turfs, plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Pine Cones, and Birchnuts can be planted on a Beard Hair Rug. This may be unintended.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Beard Hair Rug Texture.png|Beard Hair Rug texture.
+BeardRugBirb.png|A patch of Beard Hair Rug.
+</gallery>
+
+
+
+vi:Beard Hair Rug
+Category:Structures Tab
+Category:Fuel
+Category:Flammable Objects

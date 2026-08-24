@@ -1,0 +1,63 @@
+# Spear Gun
+
+|stack = Does not stack
+|description = Laterally eject your spears.
+}}
+
+The '''Spear Gun''' is a craftable ranged weapon introduced in the ''Shipwrecked'' DLC. It requires 3 Bamboo and 1 Jellyfish to craft and a Science Machine to prototype. To be fired, it needs to be loaded with a Spear, Poison Spear, Obsidian Spear, or Battle Spear by right-clicking when holding a spear over the Spear Gun in the player's inventory. Spears cannot be unloaded from a Spear Gun while in the player's inventory, however dropping the Spear Gun will drop the loaded spear separately, allowing both the Spear Gun and the spear to be retrieved without durability loss.
+
+When fired, it throws the loaded spear at the target, which deals 3 times the normal damage of the spear. The spear lands on the ground next to the attacked Mob and must be picked up and loaded again. The spears lose 10 uses when fired through the Spear Gun. The Spear Gun itself has 8 uses. Poison and fire effects of Poison Spear and Obsidian Spear apply when they are launched with a Spear Gun.
+
+{| class="article-table"
+|-
+! scope="col" |Weapon
+! scope="col" |Spear
+! scope="col" |Uses
+! scope="col" |Damage
+! scope="col" |Perk
+|-
+|
+|
+|8
+|
+|
+|-
+|
+|
+|8
+|)
+|damageAsWes = 76.5 (26 )
+|damageAsWigfrid = 127.5 (26 )
+|damageAsWolfgang = 51-204 (26 )}}
+| Poisons target
+|-
+|
+|
+|8
+|
+|damageAsWes = 114.75 - 153 
+|damageAsWigfrid = 191.25 - 255
+|damageAsWolfgang = 76.5 - 408 }}
+|Ignites target outside the Hurricane Season<br>Increased damage when charged<br>Emits light when charged
+|-
+|
+|
+|8
+|127.5 (159.375 as 24px|link=Wigfrid)
+|
+|}
+
+ Trivia
+thumb|Old Speargun version.
+*The recent version of the Spear Gun was added in the ''Release the Quacken!'' update replacing the Spearguns which used to work like Blow Darts.
+*There is a Set Piece featuring a Raft and a Spear Gun floating in the Shallow Ocean.
+*Spear Gun is one of four Weapons that can be loaded by items, others being Pew-matic Horn, Blunderbuss, and Trusty Slingshot.
+
+
+Category:Fight Tab
+Category:Weapons
+Category:Ranged Weapons
+Category:Craftable Items
+Category:Limited use
+Category:Non-Flammable
+Category:Equipable Items

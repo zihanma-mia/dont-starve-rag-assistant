@@ -1,0 +1,44 @@
+# Honey Poultice
+
+|ingredient1 = Papyrus
+|multiplier1 = 1
+|ingredient2 = Honey
+|multiplier2 = 2
+|stack= 40
+|hpRestored = 30
+|droppedBy =   
+|soldBy =  ( &times;5) 
+|spawnCode = "bandage"
+|perk = Heals the character when used.
+|description = Heal your minor wounds.}}
+
+The '''Honey Poultice''' is a Survival Item. It shares a similar function to that of the Healing Salve in that it is used for Health restoration, but heals more. Honey Poultice is a tier 3 healing item and restores 30 Health, whereas Healing Salve restores 20. It requires 1 Papyrus and 2 Honey and an Alchemy Engine to prototype.
+
+Honey Poultice is the highest tier of health-replenishing item. Moreover, Honey Poultice can be used to heal almost every in-game mob, except Chester and Monsters.
+
+32px Downloadable Content 
+In the ''Hamlet'' DLC, Honey Poultice can be bought for 5 Oincs at the Curly Tails Mud Spa in the Pig City. Three of them are also required to craft the Curly Tails Mud Spa using the Key to the City.
+
+ Usage
+
+
+ Trivia
+* This item was added in ''A Little Rain Must Fall'' update.
+* In older versions of ''Don't Starve'', it was possible to repair Walls with healing items.
+* Honey's antibiotic effect has been known since ancient times, and it is/was commonly used to treat wounds.
+* A poultice is a soft medicated mass of organic matter spread on a piece of cloth. It is placed on the skin to treat aches, pain, inflammation, and cuts.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+A Little Rain Must Fall.jpg|Honey Poultice as seen in the poster for ''A Little Rain Must Fall'' update.
+</gallery>
+
+
+de:Honigverband
+es:Cataplasma de miel
+vi:Băng Gạc Mật Ong
+Category:Healing
+Category:Survival Tab
+Category:Healing Filter
+Category:Limited use
+Category:Non-Flammable

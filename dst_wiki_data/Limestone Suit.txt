@@ -1,0 +1,33 @@
+# Limestone Suit
+
+The '''Limestone Suit''' is a craftable Armor item introduced in the ''Shipwrecked'' DLC. It requires 3 Limestone and 2 Rope to craft, and an Alchemy Engine to prototype. When worn it absorbs 70% of physical damage and restores 2 Sanity per minute. However, it reduces walking speed by 10%. It has 825 hit points.
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Limestone Suit Wilson.png|Wilson wearing a Limestone Suit.
+Limestone Suit Willow.png|Willow wearing a Limestone Suit.
+Limestone Suit Wolfgang.png|Wolfgang wearing a Limestone Suit.
+Limestone Suit Wendy.png|Wendy wearing a Limestone Suit.
+Limestone Suit WX-78.png|WX-78 wearing a Limestone Suit.
+Limestone Suit Wickerbottom.png|Wickerbottom wearing a Limestone Suit.
+Limestone Suit Woodie.png|Woodie wearing a Limestone Suit.
+Limestone Suit Wes.png|Wes wearing a Limestone Suit.
+Limestone Suit Maxwell.png|Maxwell wearing a Limestone Suit.
+Limestone Suit Wigfrid.png|Wigfrid wearing a Limestone Suit.
+Limestone Suit Webber.png|Webber wearing a Limestone Suit.
+Limestone Suit Walani.png|Walani wearing a Limestone Suit.
+Limestone Suit Warly.png|Warly wearing a Limestone Suit.
+Limestone Suit Wilbur.png|Wilbur wearing a Limestone Suit.
+Limestone Suit Woodlegs.png|Woodlegs wearing a Limestone Suit.
+Limestone Suit Wilba.png|Wilba wearing a Limestone Suit.
+Limestone Suit Wormwood.png|Wormwood wearing a Limestone Suit.
+Limestone Suit Wheeler.png|Wheeler wearing a Limestone Suit.
+</gallery>
+
+
+Category:Fight Tab
+Category:Armor
+Category:Equipable Items
+Category:Non-Flammable
+Category:Sanity Boost
+Category:Speed Loss

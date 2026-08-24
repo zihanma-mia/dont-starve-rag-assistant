@@ -1,0 +1,165 @@
+# Glossary
+
+Definitions for the erudite and articulate, to further cultivate their considerable edification. (Meanings of gaming abbreviations and phrases for people new to the game, or for people who want to extend their gaming vocabulary.)
+
+Almost all terms here are videogame jargon. Those that aren't are unique to the ''Don't Starve'' games. As such, they don't hold quite the same meaning as one would find in the ''Oxford English Dictionary''. Some definitions have been paraphrased, but footnotes provide the full and original source text.
+
+ A 
+*  (n.): '''1.''' (''Combat'') Any  which joins a fight mid-way through; reinforcements. '''2.''' (''Don't Starve'') The Battle Standards in The Forge.
+*: '''~''' (v.): Join a fight mid-way through; ''e.g., "Mid-way through fighting the Hounds, the MacTusks added to our fight"''.
+
+*  (n.): Any addition to the base game; a , an , or .
+
+*  (v.): (''Combat'') (As a ) engage in combat with another mob. ''May be triggered by anything from the target getting too close or entering its  (as with aggressive mobs) to a scripted event (as with bosses often), or it might aggro only when attacked (as with neutral mobs). See Mobs for a listing of standard mob dispositions.'' [''Contraction of "aggression" or "aggravation"''.] ''Converse of ''.
+
+*
+*:  (n.): (''Combat'') The unwillingness of a mob engaged in combat to switch targets. ''Synonymous with ''.
+
+*  (n.): '''1.''' Farthest distance from a target at which a  will choose to engage it in combat; ''e.g., if the player gets close enough to aggro a MacTusk, they've "entered its aggro radius." Picture an invisible, circular region around an aggressive mob that, when entered, triggers the mob to attack''. '''2.''' Farthest distance from an ally under attack at which a mob will come to its aid; ''e.g. how far away a Pig will see another Pig being attacked and come to help''.
+
+*  or  (n.): (''Technical'') Entire set of instructions that define a 's behaviour.
+
+*  (n.): () Acronym of the title ''A New Reign'', the free content expansion for .
+
+*  or  (n.): '''1.''' Area of the game environment where  can be subjected to a regional effect; ''e.g., the area where  can be hit by a Deerclops's swiping attack''. '''2.''' (''Combat, slang'') Actions, powers, or abilities that hit targets based on their position in the world.
+
+ B 
+*  (v.): (''Combat'') Take one or several steps backwards while facing an opponent, usually to  or  their attack. ''Compare this with ''.
+
+*  (n.): '''1.'''  A mob of which excels above all others in threat to player, bosses may also be bigger in size and or have their own theme song. In don’t starve these “bosses” are referred to as “giants”
+
+*  (n.): Bonus granted by an ability or item, usually of a limited, non-instantaneous duration; applied beneficial effect. ''Antonym of ''.
+*: '''~''' (v.): Grant such an effect.
+
+*  (n.): (''Development'') The actions taken by developers wishing to increase the power of playable characters, s, or items for game balance purposes. ''Antonym of ''.
+*: '''~''' (v.): (''Development'') Implement such a change.
+
+ C 
+*  or  (n.): '''1.''' Time limit on an action until it can be taken again. Keeps the player from  activated abilities too much. '''2.''' (''Combat'') Any action that has a significantly long cooldown.
+
+*  or  (n.): <ref>http://gamingglossary.com/games/cdr/ Gaming Glossary: CDR</ref>(''Combat'') Effect that reduces the time remaining on a , allowing the user to use it more often than usual.
+
+*  (v.): (''Combat'') Strike an enemy immediately after  its attack. This is a ''very'' effective way to fight in .
+*: '''~''' (n.): (''Combat'') Strike made immediately after a successful dodge.
+
+ D 
+*  (n.): '''1.''' Negative effect imposed on a  or player by an ability or item, usually of a limited, non-instantaneous duration; ''e.g., Poison''. ''Antonym: ''.
+*: '''~''' (v.): Impose such a negative effect.
+
+*  or  (n.): (''Development'') Extra, officially released game content that's downloaded separately from the base game; ''e.g., soundtracks, or official  like character , new levels, and new features''.
+
+*  (v.): (''Combat'') Completely move out of the way of an attack, taking no damage. Can be via player movement (as in ) or via a built-in game mechanic (''e.g., "press X to dodge"''). ''Synonym for ''.
+*: '''~''' (n.): Act of doing this.
+
+*  (n.): () Acronym for the title , the base game.
+
+*  or  (n.): (''Statistics, combat; unit'') Average amount of damage dealt in one second.
+*: Calculating this proactively can be used to compare attacks & abilities against each other: Divide the damage of a single attack by its  period.
+*: Calculating this retroactively can be used to compare players' combat capabilities against each other: Divide overall damage dealt in a fight by how long the fight lasted.
+
+*  (n.): () Acronym for the the stand-alone, multiplayer title .
+
+ E 
+*  (n.): <ref>http://t-machine.org/index.php/2007/11/11/entity-systems-are-the-future-of-mmog-development-part-2/</ref>(''Technical'') Single, discernible "thing" in a program; an individual and real unit of creation in a game; ''e.g., any single Pig with a name, the Crock Pot erected by the Campfire this morning, the particular ground tile located at (23,24), the "Play!" button you clicked on before entering the world''.
+
+*  (v.): (''Combat'') Completely move out of the way of an attack, taking no damage. Can be via player movement (as in ) or via a built-in game mechanic (''e.g., "press X to dodge"''). ''Synonym for ''.
+*: '''~''' (n.): (''Combat'') Act of doing this.
+
+ F 
+*  (v.): (''Combat'') Run away from combat, with the intent to completely disengage from it.
+
+* , , or  (n.): '''1.''' User's viewable area of the game environment, often rectangular (for 2-D games) or rectangular pyramidal (for 3-D). '''2.''' Area of the game environment, usually conical, in which changes can be "seen" by a  and might change their behaviour; a mob's own sight lines. ''See: wikipedia:Field of view in video games''
+
+*  (n.): (''Interface'') Fog or darkness that hides unseen or unexplored regions of the world, particularly in 2-dimensional games where the player gets an omniscient view of the world.
+
+ G 
+*  (v.): (''Multiplayer'') Malevolently irritate, harass, or violate another player through nonverbal means. Such harassment widely goes against the rules in ''Don't Starve Together'', and it is encouraged to report players for it. Common forms of griefing in  include hammering, setting ablaze, and otherwise destroying a player's structures and items, and leading aggressive  to unprepared bases with the intent to destroy. ''While griefing is often strictly non-verbal, ''verbal harassment'', including hate-speech, insults, or threats, and is also widely against the rules.''
+*: '''~''' (n.): Offenses made while griefing.
+
+*  (n.): (''Multiplayer'') Player who griefs.
+
+*  (n.): '''1.''' (; ''nickname'') Charlie (Night Monster), as referred to in the code before she was properly introduced. (Many players referred to her as such.) '''2.''' Monster introduced in Jack Vance's ''Dying Earth'', described as being part "ocular bat", part "unusual hoon", and part man. Vance's Grue was the inspiration for the Grue of the Infocom game ''Zork'', a creature that devours adventurers when they're in pitch darkness.
+
+ H 
+*  (n.): () Abbreviation of the title , the game's third  package.
+
+* , , or  (n.): (''Statistics, combat; unit'') Value which tracks how much damage an  can take before it is killed or removed from play.
+
+ I 
+*  (v.): (''Combat'') Deal enough damage in one hit to a fully healed target that it dies instantly; deal more damage than a target's hit point maximum.
+*: '''~''' (n.): (''Combat'') Attack which does this.
+
+ K 
+*  (v.): '''1.''' (''Combat'') Move through fighting grounds with intent to relocate the enemy; "pulling" an enemy like a kite. [''Pioneered in one of the earliest MMOs (''massively multiplayer online (game)''), titled ''Nexus, the Kingdom of the Wind.] '''2.''' (''Combat, slang'') Manoeuvre in literally any way; blanket term for , , , kiting, , , or just fighting.
+
+ L 
+*  (n.): (''Combat, technical'') The distance from a 's idle position that it's willing to pursue a target before disengaging from combat.
+
+*  (v.): (''Combat'') Lead an   to the end of its leash<sup>1</sup> so that it stops attacking and returns home. Leashing is used tactically to scrape one or more mobs away from a large fight (specifically removing those closer to the ends of their leashes<sup>1</sup>). Often, mobs would be encouraged to continue pursuit if they've dealt damage or been attacked, while those that haven't would be more inclined to disengage from the fight.
+
+ M 
+*  (n.): Diagrammatic representation of a region.
+
+*  (n.): (''Technical'') An in-game world itself.
+
+*  (n.): '''1.''' Non-player characters and monsters in a game. '''2.''' (''Technical'') Any entity that moves around the playing field, including the player. [''Abbreviation of ''mobile ''(''unit).]]
+
+*  (v.): (''Combat'') Move through the fighting ground in a certain pattern that syncs up the attacks coming from multiple <sup>1</sup>, making it easier to  or . In the  games, the easiest way of doing this is moving in circles.
+
+*  (n.):  (''Modding'') An abbreviation of the term ''modification'', mods are alterations or additions to the original content of a video game. They may present new features, player experiences, and/or tweaks to the game, making the game more enjoyable, or less enjoyable and either easier or harder. The difference between mods and DLC is that these files are primarily created by people who are not developers of the games themselves, and thus are not supported by the developers.
+*:'''~''' (v.): (''Modding'') The act of adding mods to a game.
+
+ N 
+*  or  (n.): Characters which aren't controlled by a player, instead controlled by pre-programmed instructions (as in videogames, like ) or by a human "gamemaster" (as in live roleplaying games, like D&amp;D).
+
+*  (n.): (''Development'') Change which weakens. Used when developers wish to decrease the power of playable characters, mobs, or items for game balance purposes. ''Antonym of ''.
+*: '''~''' (v.): (''Development'') Implement such a change.
+
+ O 
+*  or  (adj.): (''Development'') Unnecessarily powerful, usually by unbalanced game design; requiring a .
+
+ P 
+*  or  (n.): See [https://www.lifewire.com/what-is-proc-2483498 lifewire.com]
+*: '''~''' (v.): Occur in such an arbitrarily selected way.
+
+*  (v.): (''Combat'') Relocate one or more enemies at the very start of a fight, usually to more favourable ground; ''e.g. pulling Spiders away from their den before attacking''.
+
+*  (n.): Acronym for Player vs. Player, a world setting allowing players to attack each other.
+
+ R 
+*  (v.): (''Combat'') Move away from an attacker; ''e.g. drawing an enemy back then retalliating; entirely disengaging from a fight''. Forms of retreating include , , , and .
+
+*  (n.): () Acronym for the title , the game's first  package.
+
+*  (v.): (, The Ruins) Clear the Ruins as fast as possible. This may include repairing all Ancient Pseudoscience Stations, prototyping all Ancient Tab items, discovering the entire map, or beating the Ancient Fuelweaver in ''Don't Starve Together''. Ruins Rushing can be seen as a form of speedrunning.
+
+*  (n.): (, ''The Forge'') Player who   around the arena as a distraction so teammates can fight other mobs.
+
+ S 
+*  (v.): (''Combat'') Take one or several steps laterally while facing an opponent, usually to  or  an attack. ''Compare this with .''
+*: ''This is effective against attacks from a Clockwork Bishop''.
+
+*  (v.): (''Combat'') Incapacitate (a target) for a brief time; ''e.g., Spiders are stunned on hit''.
+
+*  (v.): (''Combat'')  (a target) repeatedly, making it unable to retaliate for an extended time. Only effective on targets that are vulnerable to stunning, and not viable targets capable of breaking stun effects. Commonly used in MMORPGs (''massively multiplayer online roleplaying games'') in player versus player combat.
+
+*  (n.): (''Don't Starve'') Acronym for the title , the game's second  package.
+
+ T 
+*  (n.): (''Combat'')  or player that can take sustained damage for a long time. Can be from damage absorption or even simply having massive amounts of health.
+*: '''~''' (v.): '''1.''' (''Combat'') Fill such a role. '''2.''' (''Combat'') Make no attempt to  oncoming attacks, instead relying on heavy armour to absorb damage.
+
+*  (n.): (''Combat'') The unwillingness of a mob engaged in combat to switch targets. ''Synonymous with ''.
+
+*  (v.): (''Combat'') Cause a  to attack. ''Converse of <sup>2</sup>''. ''Synonymous with "aggress"''.
+
+ U 
+*  or  (adj.): (''Development'') Unnecessarily weak, usually by unbalanced game design; being below the normal power curve, requiring a developmental .
+
+ V 
+*  (adj.): (''Development, '') Standard game content, unchanged by , , or .
+
+ References 
+
+Category:Content
+Category:Gameplay

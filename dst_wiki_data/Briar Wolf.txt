@@ -1,0 +1,62 @@
+# Briar Wolf
+
+|attackPeriod = 2
+|drops = ,,,,,,,,,,,
+(,,,,,,,,,,,,,,,,,,,, from )
+|spawnCode = "hedgehound"}}
+
+The '''Briar Wolf''' is a hostile Mob exclusive to ''Don't Starve Together''. It was added in ''A Little Drama'' update. Briar Wolves spawn from briars disturbed by the player. They serve as a source of Costumes needed for Stage performances, which they drop upon death. 
+
+Though they normally only spawn from Briars, Briar Wolves are also created by the stage itself if players try to start the show during a closed curtain or if players initiate a performance without wearing the required costume(s). The stage will summon three wolves, which drop various loot when they die:
+{| class="fandom-table"
+!Sets
+!Items
+|-
+|Miner
+|
+|-
+|Gardener
+|
+|-
+|Fisherman
+|
+|-
+|Tourist
+|
+|-
+|Hunter
+|
+|-
+|Meteorologist
+|
+|-
+|Tailor
+|
+|}
+
+
+Briar
+
+|renew = Yes
+|biome = 
+|spawnCode = "hedgehound_bush"
+|sanitybonus = 
+|resources = }}
+
+'''Briars''' are Plants in ''Don't Starve Together''. They are part of a unique Set Piece in which four of them surround a Marble Statue. When harvested or attacked, the Briar transforms into a Briar Wolf. Briars will respawn after one in-game day. 
+
+Briars deal 1 damage when harvested.
+
+
+ Gallery
+<gallery>
+RWP ALD Briar Wolf concept art1.png|Briar Wolf concept art from Rhymes With Play stream.
+RWP ALD Briar Wolf concept art2.png|Briar Wolf concept art from Rhymes With Play stream.
+RWP ALD Briar Wolf concept art3.png|Briar Wolf concept art from Rhymes With Play stream.
+RWP ALD Briar Wolf concept art4.png|Briar Wolf concept art from Rhymes With Play stream.
+RWP ALD Briar animation concept art1.gif|Briar Wolf concept art from Rhymes With Play stream.
+RWP ALD Briar animation concept2.gif|Briar Wolf concept art from Rhymes With Play stream.
+</gallery>
+
+
+vi:Briar Wolf

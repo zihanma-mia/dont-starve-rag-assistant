@@ -1,0 +1,234 @@
+# Shadow Maul
+
+|tier_text = 
+|sanityRestored = -3.33/min<br>-1.1/min (middle-aged)<br>0/min (elderly)
+|damage = -)}}
+|planar damage = '''Stage 0:'''<br>10 (with : 15-39)<br>'''Stage 1:'''<br>14 (with : 19-43)<br>'''Stage 2:'''<br>18 (with : 23-47)<br>'''Stage 3:'''<br>22 (with : 27-51)
+|durability = 200 uses
+|perk = *Levels up for every Boss killed.
+*Absorbs health from targets.
+*Repairable with a .
+|stack = Does not stack
+|dst = 1
+|spawnCode = "shadow_battleaxe"
+|scrapbook = It can take down both creatures and trees. You can upgrade its stats, life steal and hunger, by defeating giants.<br><br>The weapon has 3 levels, and each level requires 3 giant kills to progress.
+}}
+
+The '''Shadow Maul''' is a weapon item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be crafted at the Shadowcraft Plinth, requiring a Possessed Shadow Atrium, 5 Pure Horror, 3 Dreadstone, and 2 Dark Tatters. 
+
+  Usage 
+
+The Shadow Maul can be used as an Axe with 150% efficiency. 
+
+When used as a weapon, the Shadow Maul deals 38 damage, 10 Planar Damage, and additional 10% damage against Lunar Aligned mobs. With an equipped Void Cowl, it deals additional 10% damage and +5 planar damage. Furthermore, the Void Cowl increases the planar damage by 4 on every hit, stackable up to 6 times, for a total of 24 additional damage after 6 consecutive hits. At this point, the total damage of the Shadow Maul will be 80.8. The bonus disappears if the character removes the Void Cowl, does not attack for 3 seconds, or gets hit.
+
+ Leveling 
+
+The Shadow Maul can level up to 3 stages. To level up to the next stage, 3 Bosses have to be killed with it. The kill will count if the Shadow Maul is used within five seconds of the boss's death. 
+
+Leveling up increases its Planar Damage and Chopping Efficiency. When the Shadow Maul levels up, it will start to drain its hunger, starting from 500; the rate of hunger drain is increased with every Stage. Also, it will start to talk to the player, like Lucy the Axe. 
+
+Whenever the Shadow Maul is used to kill a mob, its hunger is restored by 50. When its hunger reaches 0, it will start to lose durability. Once the Durability drops to 0, the Shadow Maul will break without disappearing and reset to stage 0. It can be repaired with a Void Repair Kit.
+
+Every attack with a leveled Shadow Maul restores a small amount of the character's health, while losing the amount of sanity equal to 50% of the restored health.
+
+{| class="wikitable"  style="text-align:center;"
+! Stage !! Planar Damage !! Life Steal (per hit)!! Chopping Efficiency !! Hunger Drain
+|-
+| 0 || 10 ||  0   || 150% ||  0
+|-
+| 1 || 14 ||  1.7 || 175% ||  3/min
+|-
+| 2 || 18 || 2.55 || 200% ||  6/min
+|-
+| 3 || 22 ||  3.4 || 225% || 12/min
+|}
+
+When Maxwell equips the Shadow Maul, his Shadow Duelist will receive the tier 3 buff.
+
+  Quotes 
+
+
+'''Over time stage 1'''
+* "Sh-sharp."
+* "We k-kill n-now?"
+* "Ch-chop."
+* "H-hack... ha-ack? HACK!"
+'''Over time stage 2 and stage 3'''
+* "Let me axe you a question. Why aren't we killing something?"
+* "What shall we destroy next, wielder?"
+* "I know I have a rough edge. But I can still cut it."
+* "Can you hack it?"
+* "We haven't murdered something in forever."
+* "We shall commit unspeakable acts of savagery!"
+* "Mortal, do you realize what we are capable of together?"
+'''Over time stage 3'''
+* "It's been a journey, wielder."
+* "I reflect on our path of destruction with fondness."
+* "Remember how much fun we had killing things?"
+'''Over time stage 1 with Woodie'''
+* "Fo-for...get... forget h-her..."
+* "M-mi... mine."
+* "He's... m-mine."
+* "Wo... Woo... Woodie."
+'''Over time stage 2 and stage 3 with Woodie'''
+* "Heard you're an axe man."
+* "Forget your crazy axe."
+* "Sever your ties with that old battle axe."
+* "Just me and hew."
+* "I fell for you."
+'''Over time stage 3 with Woodie'''
+* "I just want a simple wielding."
+* "I'll never cleave you."
+* "Let's carve our names in a tree."
+'''Hungry stage 1'''
+* "Hungry!"
+* "F-feed me!"
+* "M-must... k-kill."
+* "Fl... fl-flesh!"
+'''Hungry stage 2 and stage 3'''
+* "So hungry."
+* "I need to fleshen up."
+* "Find us something to kill."
+* "How about some pork chops?"
+* "GASH, I'm so hungry!"
+* "You need to MEAT me halfway."
+* "I crave beast flesh!"
+* "When do we eat?"
+* "I need meat."
+'''Hungry stage 3'''
+* "You dare neglect me, mortal?"
+* "Death gives me life."
+* "Wielder, you've changed."
+'''Level Up to stage 1'''
+* "F-feel... str-strange..."
+* "Some... thing... ha-happening."
+* "Stro... str-stronger!"
+* "Aw... awa- awake."
+'''Level Up to stage 2'''
+* "I'm changing."
+* "My strength grows!"
+* "I'm evolving!"
+'''Level Up to stage 3'''
+* "RAAAAAAAAAAAAAAAAAAAAR!"
+* "Nothing can stop us now, wielder!"
+* "AXE-IMUM POWER!!!"
+'''Killed Creature stage 1'''
+* "Fun."
+* "I l-like."
+* "Want b-big... meat."
+* "Kill!"
+'''Killed Creature stage 2 and stage 3'''
+* "That was fun."
+* "Thanks for the meat!"
+* "Crunchy bones!"
+* "Time to split!"
+* "Shall we hunt bigger game?"
+* "A tasty morsel."
+* "Shall we murder something of consequence now?"
+* "Too easy."
+* "Nothing sweeter than death delivered by your hand and my face."
+* "Good times. Good times had by all."
+* "What a HACK job."
+* "It will do for now."
+* "You're a HACK!"
+* "Satisfactory."
+* "Here's your final SEVERANCE."
+* "'Twas but a snack."
+'''Killed Creature stage 3'''
+* "I'm rather insulted."
+* "That's it?"
+* "Playing it safe, wielder?"
+* "Meager."
+
+'''Chopping stage 1'''
+* "Ch- cho- chop. CHOP!"
+* "Ch- chop tree... CHOP TREE!"
+* "CHOP! CHOP! CHOP!"
+* "Swi-ing... Swing!"
+* "More..."
+'''Chopping stage 2 and stage 3'''
+* "No tree is safe from us."
+* "CHOP-CHOP!"
+* "We're in full swing now, wielder!"
+* "Chop'em down. Chop'em all down."
+* "I was meant for greater things... fleshier things."
+* "Only flesh will sustain me."
+* "Where's the challenge?"
+'''Chopping stage 3'''
+* "Every tree shall fall before us."
+* "Trees feel pain... but not enough."
+* "I prefer the mobile variety."
+'''Chopping stage 1 with Woodie'''
+* "Yes."
+* "All... m-mine."
+* "Wo... W-Woodie... i-is... mine!"
+'''Chopping stage 2 and stage 3 with Woodie'''
+* "Forget her."
+* "No one will ever split us apart."
+* "Hold me tight!"
+'''Chopping stage 3 with Woodie'''
+* "Hew and me... FOREVER."
+* "Never let me go."
+* "I love hew!"
+'''Starving stage 1'''
+* "Starv... starving!"
+* "D-dying!"
+* "F-find... fl-flesh... now!"
+* "Must h-have mmm-MEAT!"
+'''Starving stage 2 and stage 3'''
+* "Feed me, NOW."
+* "Why do you starve me, cruel mortal?"
+* "Are you trying to kill me, wretched mortal?"
+* "Feed me before it's too late!"
+* "We need to murder something, now!"
+* "Getting... weaker."
+* "I crave beast flesh!"
+* "If I'm not killing, I'm dying!"
+* "Not to be dramatic, but... I'M STARVING TO DEATH!"
+'''Starving stage 3'''
+* "Cursed mortal."
+* "Is this the end?"
+* "It can't end like this."
+* "Come too far... tasted too much..."
+'''Killed 1st Boss with stage 1'''
+* "Yes."
+'''Killed 2nd Boss with stage 1'''
+* "More... new... meat."
+'''Killed 1st Boss with stage 2'''
+* "Sumptuous! We're on the right path, wielder!"
+'''Killed 2nd Boss with stage 2'''
+* "We're on the cusp, wielder. I FEEL IT."
+'''Killed 1st Boss with stage 3'''
+* "OH YES."
+* "So juicy!"
+* "A satisfying meal."
+* "Worthy."
+* "Beautiful!"
+* "A delight!"
+* "I am satiated."
+* "A fine feast of flesh."
+* "Gluttonous!"
+* "Thank you, wielder."
+* "I'm proud of us."
+
+
+  Trivia 
+
+* The Shadow Maul was added in the ''Depths of Duplicity'' update.
+
+  Gallery 
+
+<gallery>
+Shadow Maul Dropped.png|Dropped Shadow Maul in its different stages.
+Shadow Maul Animation.gif|Animation of an leveled Shadow Maul in action.
+Shadow Maul Idle Animation.gif|Idle animation of the Shadow Maul.
+</gallery>
+
+
+
+
+Category:From Beyond
+Category:Weapon
+Category:Sanity Loss
+Category:Healing

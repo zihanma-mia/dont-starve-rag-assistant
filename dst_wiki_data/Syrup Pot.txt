@@ -1,0 +1,10 @@
+# Syrup Pot
+
+A Syrup Pot is used to transfer tree sap into syrup. Only juice can be put in the pot. The Syrup Pot can be purchased from Pipton or obtained from one of the locked safes.
+
+The syrup pot can be hung on the kettle hanger. The boiling time of the sap depends on the intensity of the flame in the fireplace and on whether Wilson is standing next to the boiler suspension. Steam starts to flow from the pot as the syrup is cooked. Unlike other containers, if you overexpose the prepared syrup on the fire, it will "run away", but there will still be one unit of syrup inside the pot, so you don't have to worry and leave the juice boiling for a long time.
+
+  Gallery 
+<gallery>
+File:Syrup Pot Full.png|Syrup pot with spoiled syrup
+</gallery>

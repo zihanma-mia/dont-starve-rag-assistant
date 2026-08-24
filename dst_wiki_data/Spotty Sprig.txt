@@ -1,0 +1,14 @@
+# Spotty Sprig
+
+|spawnCode = "quagmire_spotspice_sprig"<br>(Cannot be spawned)
+}}
+
+
+
+The '''Spotty Sprig''' is an item exclusive to The Gorge event in ''Don't Starve Together''. It can be obtained by picking a Spotty Shrub in the Sugarwood Memorial Park area for one Sprig per Shrub. 3 Spotty Sprigs are used to make '''Spot Spice''' which can be ground up at the Mealing Stone. Spot Spice can be used in a variety of Cooking Recipes exclusive to The Gorge.
+
+  Trivia 
+* Wortox and Wormwood have unimplemented quotes for Spotty Sprigs and Spot Spice.
+** For Spotty Sprigs Wortox says, "Spice! ...How nice!" and Wormwood says, "Hair from friend"
+** For Spot Spice Wortox says, "Mortals say grinding it brings out the flavor." and Wormwood says, "Makes belly stuff good"
+Category:Events

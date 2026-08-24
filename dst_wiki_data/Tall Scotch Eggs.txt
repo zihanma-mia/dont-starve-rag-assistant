@@ -1,0 +1,52 @@
+# Tall Scotch Eggs
+
+'''Tall Scotch Eggs''' are a Meat Food Item exclusive to ''Don't Starve Together''. It can be cooked in the Crock Pot by adding at least 1 Tallbird Egg and Vegetables with a value of at least 1.0. They take 40 seconds to cook and 15 Days to Spoil.
+
+When consumed, they restore 60 , 150  and 5 .
+
+Tall Scotch Eggs don't have a particularly high Crock Pot priority (10) and require two fillers to create. If care is not taken with what fillers are added, it is possible to accidentally cook something else. Adding Twigs or Ice are safe ways to ensure the creation of Tall Scotch Eggs.
+
+Adding Royal Jelly will either create Jellybeans or will result in a 50% chance to receive Taffy, depending on what fillers are used. Adding Barnacles of any kind will create Barnacle Pita.
+
+  Prerequisites 
+
+* Requires: link=Tallbird Egg
+* Requires: link=Vegetables
+* Excludes:  link=Barnacles
+
+  Recipe 
+
+
+
+ Example 
+
+
+
+
+
+
+
+
+
+
+
+  Tips 
+
+* Tall Scotch Eggs boast an extremely effective recipe in terms of optimising Hunger and Health from its ingredients and can completely fill the belly of most Characters. The massive amount of Health it restores, as well as its relatively easy to come by ingredients and decent spoilage time make it an excellent meal to bring into fierce battles. Its cheapest recipes can increase the components' hunger value by almost 300%.
+* Seasoning Tall Scotch Eggs with Seasoning Salt is one of the most efficient uses of Salt Crystals due to the meal's innately high healing ability. Each Salty Tall Scotch Egg will heal 75 Health, in comparison to Salty Pierogi, which heals 50 Health each.
+
+  Trivia 
+
+* The Dish is related to [https://en.wikipedia.org/wiki/Scotch_egg Scotch egg]. An English food, wrapping a boiled egg in sausage meat, covered in breadcrumbs and either deep-fried or baked. 
+** The dish seems to only show the egg covered in meat, which makes the outside a close resemblance to [https://en.wikipedia.org/wiki/Kofta Kofta]. 
+
+* Wickerbottom points out that the dish would be bad to one's health due to its fatty contents, even though it restores a good amount of health in-game. That hint comes from her claim that Tallbird eggs are high in cholesterol when examining a Fried Tallbird Egg.
+
+vi:Tall Scotch Eggs
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

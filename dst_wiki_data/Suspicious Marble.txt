@@ -1,0 +1,89 @@
+# Suspicious Marble
+
+The '''Suspicious Marbles''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. They can be found anywhere on the main continent.
+
+They resemble either a Clockwork Rook nose, a Clockwork Knight Head or a Clockwork Bishop Head. They cannot be put in the inventory and go directly into the chest slot if picked up. The player becomes very slow and cannot equip any item in the hand and chest slots, otherwise the Suspicious Marble is instantly dropped on ground. You cannot teleport with a Lazy Deserter or Souls when a Suspicious Marble is equipped.
+
+Their only use is to be placed on the Marble Sculptures of their respective Clockworks.
+
+ Tips
+* An easy way to carry these is to ride a Beefalo, since Beefalo are not affected by the player's speed. Walter can ride Big Woby instead, making it easy to carry Suspicious Marble when playing as him.
+* Similarly, Boats can be used to quickly transport Suspicious Marble. However, if the boat sinks the marble will sink with it and must be retrieved with the Pinchin' Winch.
+* You can travel via Worm Holes while carrying Suspicious Marble.
+* Wolfgang can carry Suspicious Marble without speed reduction when he is mighty.
+*Similar to the Worm Hole method, Wanda's Rift Watch can be used to quickly transport Suspicious Marble.
+
+  Bugs
+*There is a bug where completed marble statutes can be destroyed without dropping the suspicious marble or respective sketch, thereby locking players out of completing the Shadow Pieces and Ancient Fuelweaver fights without the use of console commands. The exact cause is unknown but it appears to have something to do with meteors so it may be best to not repair the statutes until ready to fight if your statutes are near a meteor field.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Suspicious Marble Rook Wilson.png|Wilson carrying a Rook Nose.
+Suspicious Marble Rook Willow.png|Willow carrying a Rook Nose.
+Suspicious Marble Rook Wolfgang.png|Wolfgang carrying a Rook Nose.
+Suspicious Marble Rook Wendy.png|Wendy carrying a Rook Nose.
+Suspicious Marble Rook WX-78.png|WX-78 carrying a Rook Nose.
+Suspicious Marble Rook Wickerbottom.png|Wickerbottom carrying a Rook Nose.
+Suspicious Marble Rook Woodie.png|Woodie carrying a Rook Nose.
+Suspicious Marble Rook Wes.png|Wes carrying a Rook Nose.
+Suspicious Marble Rook Maxwell.png|Maxwell carrying a Rook Nose.
+Suspicious Marble Rook Wigfrid.png|Wigfrid carrying a Rook Nose.
+Suspicious Marble Rook Webber.png|Webber carrying a Rook Nose.
+Suspicious Marble Rook Winona.png|Winona carrying a Rook Nose.
+Suspicious Marble Rook Warly.png|Warly carrying a Rook Nose.
+Suspicious Marble Rook Wortox.png|Wortox carrying a Rook Nose.
+Suspicious Marble Rook Wormwood.png|Wormwood carrying a Rook Nose.
+Suspicious Marble Rook Wurt.png|Wurt carrying a Rook Nose.
+</gallery>
+
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Suspicious Marble Knight Wilson.png|Wilson carrying a Knight Head.
+Suspicious Marble Knight Willow.png|Willow carrying a Knight Head.
+Suspicious Marble Knight Wolfgang.png|Wolfgang carrying a Knight Head.
+Suspicious Marble Knight Wendy.png|Wendy carrying a Knight Head.
+Suspicious Marble Knight WX-78.png|WX-78 carrying a Knight Head.
+Suspicious Marble Knight Wickerbottom.png|Wickerbottom carrying a Knight Head.
+Suspicious Marble Knight Woodie.png|Woodie carrying a Knight Head.
+Suspicious Marble Knight Wes.png|Wes carrying a Knight Head.
+Suspicious Marble Knight Maxwell.png|Maxwell carrying a Knight Head.
+Suspicious Marble Knight Wigfrid.png|Wigfrid carrying a Knight Head.
+Suspicious Marble Knight Webber.png|Webber carrying a Knight Head.
+Suspicious Marble Knight Winona.png|Winona carrying a Knight Head.
+Suspicious Marble Knight Warly.png|Warly carrying a Knight Head.
+Suspicious Marble Knight Wortox.png|Wortox carrying a Knight Head.
+Suspicious Marble Knight Wormwood.png|Wormwood carrying a Knight Head.
+Suspicious Marble Knight Wurt.png|Wurt carrying a Knight Head.
+</gallery>
+
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Suspicious Marble Bishop Wilson.png|Wilson carrying a Bishop Head.
+Suspicious Marble Bishop Willow.png|Willow carrying a Bishop Head.
+Suspicious Marble Bishop Wolfgang.png|Wolfgang carrying a Bishop Head.
+Suspicious Marble Bishop Wendy.png|Wendy carrying a Bishop Head.
+Suspicious Marble Bishop WX-78.png|WX-78 carrying a Bishop Head.
+Suspicious Marble Bishop Wickerbottom.png|Wickerbottom carrying a Bishop Head.
+Suspicious Marble Bishop Woodie.png|Woodie carrying a Bishop Head.
+Suspicious Marble Bishop Wes.png|Wes carrying a Bishop Head.
+Suspicious Marble Bishop Maxwell.png|Maxwell carrying a Bishop Head.
+Suspicious Marble Bishop Wigfrid.png|Wigfrid carrying a Bishop Head.
+Suspicious Marble Bishop Webber.png|Webber carrying a Bishop Head.
+Suspicious Marble Bishop Winona.png|Winona carrying a Bishop Head.
+Suspicious Marble Bishop Warly.png|Warly carrying a Bishop Head.
+Suspicious Marble Bishop Wortox.png|Wortox carrying a Bishop Head.
+Suspicious Marble Bishop Wormwood.png|Wormwood carrying a Bishop Head.
+Suspicious Marble Bishop Wurt.png|Wurt carrying a Bishop Head.
+</gallery>
+
+<gallery captionalign="center">
+Screen Shot 2016-09-02 at 8.04.12 PM.png|Wilson standing next a Rook Nose.
+Screen Shot 2016-09-02 at 7.25.49 PM.png|Wilson standing next a Knight Head.
+Screen Shot 2016-09-02 at 6.57.47 PM.png|Wilson standing next to a Bishop Head.
+</gallery>
+
+
+vi:Suspicious Marble
+Category:A New Reign
+Category:Non-Flammable
+Category:Naturally Spawning Objects
+Category:Indestructible Object
+Category:Non-Renewable

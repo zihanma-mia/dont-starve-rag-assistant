@@ -1,0 +1,20 @@
+# Black Flag
+
+()
+|stack = 40
+}}
+
+The '''Black Flag''' is an Item exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update. It can be obtained by destroying a Moon Quay Pirate Banner. Its use is to either re-create the Banner or to craft Polly Roger's Hat.
+
+Black Flags are renewable as the Sloops from Pirate Raids always have 1 banner, and the raids are occuring periodically or can be summoned with the Hostile Flare.
+
+  Usage 
+
+
+
+
+
+
+vi:Black Flag
+Category:Resources
+Category:Flammable Objects

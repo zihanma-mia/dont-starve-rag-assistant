@@ -1,0 +1,37 @@
+# Wheeler
+
+|links = Quotes<br/>Clothes
+|item ds = 
+|speed ds = 1.05× up to 1.17×
+|spawnCode ds = "wheeler"}}
+
+
+'''Maybelle Dorothea Wheeler''' is a Character exclusive to the ''Hamlet'' DLC. Wheeler is the tenth character to be unlocked via Experience, requiring 3200 XP to become available. She is an adventure-seeking aeronaut who crashed her hot air balloon and became lost in The Constant.
+
+ Trivia
+* Wheeler was officially added to the ''Hamlet'' Early Access beta branch on April 18, 2019, alongside Wagstaff.<ref>[https://forums.kleientertainment.com/forums/topic/105072-game-update-327257/ Game Update - 327257] forum post. Posted on April 18, 2019.</ref>
+* Wheeler is voiced by a ragtime piano.
+* In the roadmap forum post where she was first teased, she was described as "''a globetrotting adventurer lost and alone.''"<ref>[https://forums.kleientertainment.com/forums/topic/102877-dont-starve-hamlet-roadmap/ Forums Update: Don't Starve: Hamlet Roadmap] Posted on February 15, 2019.</ref>.
+* On the [https://store.steampowered.com/app/712640/Dont_Starve_Hamlet/ Steam page for ''Hamlet''], she is described as "''A gutsy aeronaut whose latest adventure has blown off course.''"<ref>[https://store.steampowered.com/app/712640/Dont_Starve_Hamlet// Steam Page for ''Hamlet'']</ref>.
+* Her middle name, Dorothea, may be a reference to Dorothy of ''The Wonderful Wizard of Oz''.
+* In her original in-game design, she had a frown and neutral eyebrows. In the Early Access update 329526, it was changed to give her a smile and angled eyebrows similar to her character portrait.<ref>[https://forums.kleientertainment.com/forums/topic/105544-game-update-329526/ Forum Post for Game Update 329526]. Posted on April 29, 2019.</ref> Images depicting her previous design can be found in the gallery below.
+* During the first versions of ''Hamlet'', Wheeler used to have 15 inventory slots and her base movement speed was 10% higher compared to other characters. She also used to have 10 inventory slots and 150 .
+* She has a history playing stick ball.<ref>Cork Bat: "Time for all that stick ball playing to come in handy."; Thulecite Club: "All those years playing stick ball will finally come in handy."</ref>
+* Her health is the second least in the singleplayer version of the game, the first being Maxwell's.
+* Wheeler is one of the five characters whose full name is known, the others being Maxwell, Wilson, Wendy, and Wagstaff.
+*When struck by Lightning, Wheeler is shown to have bones in her hair, much like other characters.
+*Wheeler seems to love scrambled eggs, based off of her quotes for multiple egg foods, such as Doydoy Eggs, Fried Tallbird Eggs, and Cooked Eggs.
+References
+
+ko:휠러
+zh:薇勒爾
+ja:Wheeler
+vi:Wheeler
+ru:Уилер
+pt:Wheeler
+de:Wheeler
+es:Wheeler
+fr:Wheeler
+it:Wheeler
+pl:Wheeler_(DSH)
+Category:Characters

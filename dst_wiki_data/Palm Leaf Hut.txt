@@ -1,0 +1,27 @@
+# Palm Leaf Hut
+
+A '''Palm Leaf Hut''' is a craftable Structure in the ''Shipwrecked'' DLC. It is found under the Survival Tab and requires 4 Palm Leaf, 4 Bamboo and 3 Rope to craft, and an Alchemy Engine, or a Sea Lab to prototype. As long as the player is under, it provides complete protection from Rain and 180 point protection against Overheating. A Palm Leaf Hut does not have a durability and will not expire over time, however, it still can be destroyed by Fire or by other means that destroy player structures. Despite its flimsy appearance, it is also not affected by Strong Winds.
+
+It should be noted that the protective area of the Palm Leaf Hut is quite a bit larger than the apparent size of its roof, and the players will be protected even if they appear to be just partially under it.
+
+If placed close enough to a safe source of heat (Chiminea or Firepit) one can dry off even during heavy storms
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+
+Palmleaf Hut.PNG|Wigfrid standing under a Palm Leaf Hut with Rawling.
+Palmleaf Hut Burnt.PNG|A burnt Palm Leaf Hut does not provide protection from rain.
+PalmLeafHut inRain.png|A Palm Leaf Hut protecting Wilson from rain. Notice the absence of the Wetness meter.
+Palm Leaf Hut Burnt.png|A burnt Palm Leaf Hut.
+
+</gallery>
+
+
+
+__NOTOC__
+Category:Structures
+Category:Craftable Structures
+Category:Flammable Objects
+Category:Survival Tab
+Category:Water Resistant
+Category:Cooling

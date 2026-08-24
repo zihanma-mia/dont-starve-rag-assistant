@@ -1,0 +1,9 @@
+# Floating Lantern
+
+'''Floating Lanterns''' are items exclusive to New Year events in ''Don't Starve Together''. They can be acquired in exchange for 3 Lucky Gold Nugget at a Shrine.
+
+When placed on the ground, they emit light in a small radius for a duration of 6 Days. They also float around slowly when placed in the Ocean. They spontaneously combust upon expiring.
+
+ Trivia
+* The Floating Lantern was introduced during the Year of the Carrat event.
+vi:Floating Lantern

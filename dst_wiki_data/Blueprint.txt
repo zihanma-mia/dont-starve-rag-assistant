@@ -1,0 +1,168 @@
+# Blueprint
+
+|spawnCode = "prefab name_blueprint"
+|sanityRestored = 15
+|droppedBy = ( )<br>(  )
+}}
+
+A '''Blueprint''' is an Item that lets the player learn a craftable recipe without having to prototype it first. When used, it restores 15 . Blueprints themselves do not actually create an item; they only allow the player to craft the item away from the station normally used to prototype it.
+
+Blueprints can be found in some Set Pieces and at the beginning of each world in Adventure Mode. The player can find more than one Blueprint that unlocks the same recipe, and all Blueprints will restore Sanity when used, even if the player has already researched the item.
+
+The Bundling Wrap recipe can only be obtained from a Blueprint dropped by a Bee or Killer Bee.
+__NOTOC__
+  Downloadable Content 
+In the ''Reign of Giants'' DLC, Blueprints can also be obtained by destroying Tumbleweeds in Sandbox Mode. It is possible to find Blueprints for items in the Ancient Tab, but an Ancient Pseudoscience Station will still be needed to actually craft the item. Ancient Tab Blueprints do not restore any Sanity. The Old Bell recipe can only be obtained from a Blueprint dropped by a mined Glommer's Statue.
+
+In the ''Shipwrecked'' DLC, Blueprints can be obtained from X Marks the Spot treasure chests.
+
+In the ''Hamlet'' DLC, both the Vortex Cloak and Living Artifact recipes can only be obtained from Blueprints which drop from the Ancient Herald and the Large Iron Hulk, respectively.
+
+ Rare Blueprint 
+
+
+|spawnCode = "prefab name_blueprint"
+|sanityRestored = 15
+|droppedBy = <br><br>(50%)<br><br><br><br>
+|soldBy = 
+|filter=}}
+
+In ''Don't Starve Together'', Blueprints for recipes that are already unlocked will no longer be able to be learned again. Instead, players can recycle them for Papyrus at the Cartographer's Desk.
+
+In ''A New Reign'', '''Rare Blueprints''' were introduced for crafting recipes which cannot be prototyped or crafted at a station. Many of these Blueprints drop from Boss Monsters, providing incentive for players to fight them. Generally, the recipe from the Blueprint will use the unique drop from the boss.
+
+Other sources of rare Blueprints are the Stagehand (provides Blueprint for End Table), Crumpled Packages (provide Blueprints for Desert Goggles), the Ancient Chest, Distilled Knowledge, and the Loot Stash (can provide some rare Blueprint).
+
+Below is table listing all rare Blueprint items. Unless stated otherwise, if it is a mob, it must be killed to obtain the Blueprint.
+{| class="article-table" style="text-align:center;"
+! style="text-align:center;" |Object/Mob
+! style="text-align:center;" |Blueprint recipes
+|-
+|
+|     
+|-
+|
+|,  (also traded for )
+|-
+|
+|
+|-
+|
+|
+|-
+|
+|
+|-
+| ( )
+|
+|-
+| ()
+|
+|-
+| / 
+|    <br /> (only )
+|-
+| ()
+| , 
+|-
+| ()
+|    
+|-
+| ()
+| 
+|-
+|()
+| ()<br>
+()<br>
+()
+|-
+|
+| 
+|-
+| ()
+|50% for 1 of ,  ,  ,  , ,<br> , , , 
+|-
+|()
+|
+|-
+|()
+|
+|-
+|
+|
+|-
+|
+|
+|-
+|
+|
+|-
+|()
+|
+|}
+
+ Multiple Blueprints
+
+
+|tier = 5
+}}
+Blueprints - it's a bunch of Blueprints. They are not present in the game as an item. When crafting them, the player immediately receives several Blueprints. There are two types of them in the game so far: Ruins Turf Blueprints and Imitation Ruins Turf Blueprints
+
+
+ Advert 
+
+
+
+'''Adverts''' are Items exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+Adverts are learnable like Blueprints; they unlock a specific Float for crafting. They have a fuel value of 15 seconds.
+
+ Available Adverts
+
+The following Floats can be unlocked from their corresponding Adverts:
+{| class="article-table"
+! scope="col" |Advert
+! scope="col" |Dropped by
+|-
+||| (0.22%)×2
+|-
+|||  in exchange for heavy 
+|-
+| || in exchange for heavy 
+|-
+|||  in exchange for heavy 
+|-
+| || in exchange for heavy 
+|}
+
+  Trivia 
+
+*If the player uses the console to make all recipes available, all random Blueprints spawned will be called "MISSING NAME".
+*There are currently 21 items that can only be researched through Blueprints, which are the Bundling Wrap, the Old Bell in ''Reign of Giants'', the Vortex Cloak and Living Artifact in ''Hamlet'', and the End Table, Red Funcap, Green Funcap, Blue Funcap, Glowcap, Mushlight, Napsack, Desert Goggles, Scaled Furnace, 6 Replica Relics, The Lazy Deserter, and the Strident Trident in ''Don't Starve Together''.
+*There are different console commands for each prototypical item in the game. e.g., to spawn a Blueprint for a Spear, the following command should be used: <code>c_spawn("spear_blueprint")</code>.
+*Adverts were introduced in the ''Hook, Line, and Inker'' update.
+*Adverts were changed to be learnable like blueprints instead of having to be placed into the Tackle Receptacle in the March 2022 QoL update. They were also removed from the drops of Birds, Moose/Goose, and Malbatross
+*As of the March 2022 QoL update, the Feathery Canvas, Winged Sail, and Waterfowl Can no longer require a Blueprint from Malbatross in order to craft them.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+The End is Nigh.jpg|Blueprint as seen in the poster for the ''The End is Nigh'' update.
+Valentines 2018 1.png|Blueprint as seen on the 2018 Valentine Cards.
+Blueprint ingame.png|Blueprint found near a Set Piece in Adventure Mode.
+Toadstool Dead.PNG| A dead Toadstool with a rare Blueprint near it.
+</gallery>
+
+
+
+fr:Schéma de montage
+vi:Bản Thảo
+Category:Adventure Mode
+Category:Naturally Spawning Objects
+Category:Flammable Objects
+Category:Non-Renewable
+Category:Sanity Boost
+Category:Boss Dropped Items
+Category:Fuel
+Category:A New Reign
+Category:Return of Them

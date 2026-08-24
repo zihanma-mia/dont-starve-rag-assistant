@@ -1,0 +1,49 @@
+# Seawreath
+
+|ingredient1 = Kelp Fronds
+|multiplier1 = 6
+|durability = 
+|stack = Does not stack
+|sanityRestored = -1.33/min<br>(+1.33/min link=Wurt|24px)
+|spoil = 6 days
+|perk = Lowers sanity over time.
+|spawnCode = "kelphat"
+|description = Something to agitate the nerves.}}
+
+The '''Seawreath''' is a craftable Item exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''. It requires 6 Kelp Fronds to craft and is equipped in the head slot. While worn, it lowers Sanity by 1.33 per minute. It will spoil over time like Garland.
+
+  Tips 
+*  It's effective for nightmare farming or traversing the Lunar Island, as when on the island sanity translates to lunacy. Wearing this will help combat high levels of Enlightenment.
+* Wurt gains sanity when wearing a seawreath instead of losing it.
+
+  Trivia 
+*  The Seawreath was introduced in the ''Turn of Tides'' update.
+* The tooltip is the opposite of the Garland: "Something to sooth the nerves.".
+* Its crafting cost was reduced from 12 Kelp Fronds in the March 2022 QoL update.
+
+  Gallery 
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Seawreath Wilson.png|Wilson wearing a Seawreath.
+Seawreath Willow.png|Willow wearing a Seawreath.
+Seawreath Wolfgang.png|Wolfgang wearing a Seawreath.
+Seawreath Wendy.png|Wendy wearing a Seawreath.
+Seawreath WX78.png|WX-78 wearing a Seawreath.
+Seawreath Wickerbottom.png|Wickerbottom wearing a Seawreath.
+Seawreath Woodie.png|Woodie wearing a Seawreath.
+Seawreath Wes.png|Wes wearing a Seawreath.
+Seawreath Maxwell.png|Maxwell wearing a Seawreath.
+Seawreath Wigfrid.png|Wigfrid wearing a Seawreath.
+Seawreath Webber.png|Webber wearing a Seawreath.
+Seawreath Winona.png|Winona wearing a Seawreath.
+Seawreath Warly.png|Warly wearing a Seawreath.
+Seawreath Wortox.png|Wortox wearing a Seawreath.
+Seawreath Wormwood.png|Wormwood wearing a Seawreath.
+Seawreath Wurt.png|Wurt wearing a Seawreath.
+</gallery>
+
+
+Category:Sanity Loss
+Category:Return of Them
+Category:Dress Tab
+Category:Hats
+Category:Equipable Items

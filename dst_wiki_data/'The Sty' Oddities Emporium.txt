@@ -1,0 +1,115 @@
+# 'The Sty' Oddities Emporium
+
+'''<nowiki>'</nowiki>The Sty<nowiki>'</nowiki> Oddities Emporium''' is a naturally spawning Pig Shop Structure exclusive to the ''Hamlet'' DLC. It is found in the Palace Pig City and sells a variety of rare Crafting materials to the player.
+
+If the player obtains the Key to the City, 'The Sty' Oddities Emporium also becomes craftable in the City Planning Tab, using four Boards, three Ball Pein Hammers and four Pig Skins.
+
+32px Interior
+Upon entering 'The Sty' Oddities Emporium, the player will find a variety of Items that are sold in exchange for Oincs. A Collector Pig shopkeeper works at the desk.
+
+The following items can be found on displays in the center of the shop which will be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="50%" | Name
+! width="25%" | 
+|-
+|
+|Deerclops Eyeball
+|'''50'''
+|-
+|
+|Mandrake
+|'''50'''
+|-
+|
+|Walrus Tusk
+|'''50'''
+|-
+|
+|Down Feather
+|'''10'''
+|-
+|
+|Thick Fur
+|'''40'''
+|-
+|
+|Scales
+|'''30'''
+|-
+|
+|Glow Berry
+|'''5'''
+|-
+|
+|Gears
+|'''20'''
+|-
+|
+|Beefalo Horn
+|'''5'''
+|-
+|
+|Horn
+|'''5'''
+|-
+|
+|Hound's Tooth
+|'''5'''
+|-
+|
+|Silk
+|'''5'''
+|-
+|
+|Volt Goat Horn
+|'''5'''
+|-
+|
+|Cat Tail
+|'''4'''
+|-
+|
+|Bamboo
+|'''3'''
+|}
+
+Additionally, the following items can be bought from shelves, which will not be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="30%" | Name
+! width="20%" | 
+! width="25%" | Amount
+|-
+|
+|Fake Kazoo
+|'''1'''
+|'''1'''
+|-
+|
+|Gord's Knot
+|'''1'''
+|'''1'''
+|-
+|
+|Melty Marbles
+|'''1'''
+|'''1'''
+|}
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+'The Sty' Oddities Emporium interior.png|The interior of 'The Sty' Oddities Emporium.
+</gallery>
+
+
+vi:'The Sty' Oddities Emporium
+Category:City Planning Tab
+Category:Interiors
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Naturally Spawning Objects
+Category:Flammable Objects
+Category:Hamlet

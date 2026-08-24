@@ -1,0 +1,57 @@
+# Potato
+
+)}}
+
+&times;1 &times;0-2<hr>
+'''Giant:''' &times;2.75 &times;2.25 ()<hr>
+'''Rotten:''' &times;1 (5%)<hr>
+'''Rotten giant:''' &times;3 &times;1 &times;2 ()
+|code = "farm_plant_potato"
+}}
+The '''Potato''' is a Vegetable Food Item exclusive to ''Don't Starve Together''. Potatoes can be Farmed by planting Seeds with a moderate chance of growing them, or by planting Potato Seeds.
+
+When eaten raw, Potato restores 12.5 Hunger at the cost of 5 Sanity and 3 Health. It takes 10 days to spoil. It can be used as an ingredient in several Crock Pot recipes and is required for Creamy Potato Purée, Fancy Spiralled Tubers, Grim Galette, and Puffed Potato Soufflé. Feeding a Potato to a Bird in a Birdcage will produce 1 Potato Seed.
+
+ Roasted Potato
+
+'''Roasted Potato''' is obtained by cooking an Potato over a fire. It restores 20 health instead of costing 3 health, deducts no Sanity, and restores 12.5 more hunger than a raw Potato. It takes 6 days to spoil. It has the same Crock Pot uses as its raw variant.
+
+It is Wolfgang's favorite food and consuming it will restore 15 more .
+
+ The Gorge 
+
+Potatoes are featured in The Gorge event in ''Don't Starve Together''. They grow from Fluffy Seeds, which can be bought from Sammy for one Old Coin. A patch of four potatoes can be found already grown in the Swamp Pig village. A Potato can be made into a Roast Potato by being cooked at the Campfire next to the Swamp Pig Elder. Potatoes can be used in a variety of Cooking Recipes exclusive to ''The Gorge''.
+
+ Usage
+
+
+
+
+
+
+ Recipes
+
+
+
+
+
+
+ Trivia
+
+*The Potato was originally exclusive to ''The Gorge'' event, but it was later introduced into the main game along with the Warly Character Update.
+*Winona's quote (''I just think they're neat.'') is a reference to ''[https://en.wikipedia.org/wiki/The_Simpsons The Simpsons]''.
+*Wolfgang's quote when examining a Roasted Potato (''Is golden brown! Texture like sun!'') is a reference to the song "[https://www.youtube.com/watch?v=z-GUjA67mdc Golden Brown]" by The Stranglers.
+*Winona's quote (''I've always been a meat and potatoes gal.'') for a cooked potato references the common North-American saying which means 'just the basic necessities', referencing her character as the humble factory worker who doesn't need anything fancy.
+
+
+vi:potato
+ru:Картофель
+Category:Naturally Spawning Objects
+Category:Perishables
+Category:Vegetables
+Category:Events
+Category:Healing
+Category:Health Loss
+Category:Sanity Loss
+Category:Wolfgang
+__NOTOC__

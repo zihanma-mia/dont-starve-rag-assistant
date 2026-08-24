@@ -1,0 +1,36 @@
+# Fish Cordon Bleu
+
+'''Fish Cordon Bleu''' is a Warly-specific Meat Food Item cooked in the Portable Crock Pot, exclusive to ''Don't Starve Together''. It requires two Frog Legs and Fishes with a total Fish value of 1.0 or higher, and takes 40 seconds to cook. Fillers cannot be Inedible.
+
+When consumed, it immediately sets the player's Wetness to 0, and grants Wetness immunity for 5 minutes.
+
+ Prerequisites 
+* Requires: 
+* Requires: link=Fishes
+* Exclude link=Inedible
+
+  Recipe 
+
+
+ Example 
+
+
+
+  Trivia 
+* Fish Cordon Bleu was added to ''Don't Starve Together'' in Warly's Character Update.
+*It is possible to make this dish using only drops from Merms, which would explain Wurt's scarred silence at the dish.
+*Characters have quotes when the buff starts
+
+
+*Characters have quotes when the buff ends
+
+
+
+__NOTOC__
+Category:Portable Crock Pot Recipes
+Category:Character-Specific
+Category:Perishables
+Category:Healing
+Category:Sanity Loss
+Category:Meats
+Category:Flammable Objects

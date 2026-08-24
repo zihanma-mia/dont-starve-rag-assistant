@@ -1,0 +1,100 @@
+# Pengull
+
+20%<br> 10% <br> (If one was hidden)'''
+|attackPeriod = 3
+|attackRange = 2.5
+|walkSpeed = 0.75
+|spawnCode = 
+|specialAbility = Hides 24px|link=Egg}}
+
+'''Pengulls''' are neutral Mobs that appear on shores in packs of around 7 during Winter. When killed, they may drop a Jet Feather, Morsel, or Drumstick.
+
+Pengulls are considered innocent creatures, and killing one will add 2 Naughtiness points, which can cause Krampus to appear.
+
+  Behavior 
+
+Pengulls are noisy creatures that spawn from the Ocean when the player is nearby, and walk directly to a randomly spawned "breeding ground". The breeding ground is marked by a thin layer of ice that appears as soon as the flock spawns, and is represented by a Pengull symbol on the map. Pengulls will slide away from the player when passive, but when attacked, they become aggressive towards the attacker. The entire pack will surround their foe and attack by pecking and jumping. They pursue their target by sliding on their bellies. A maximum of 6 pengull nests can spawn each winter.
+
+thumb|Multiple Pengull breeding grounds marked on the [[Map.]]
+Once they reach their breeding ground, Pengulls will occasionally lay Eggs, hiding them if the player gets too close. Upon death, this egg will be part of their loot. Pengull Eggs will usually be left to rot. A Pengull that has held onto an Egg until it rots will drop the Rotten Egg on the ground and ignore it, allowing the player to obtain Rotten Eggs without having to use a Birdcage. Occasionally, they will leave the Egg when it's stale, in which case it may be eaten. It's safe to pick up an Egg if the Pengull isn't hiding it, or while it is asleep. It can be beneficial to set up a base near a breeding ground in the Adventure chapter, "The King of Winter," for an easy food source.
+
+Pengulls spawn with limited Hunger, but they can replenish their Hunger bar by eating food. If they don't eat anything, their Hunger bar lasts 12 days, after it is depleted, they will starve to death in 3/4 days. While starving, Pengulls become aggressive and will sound an alarm when threatened, calling all nearby Pengulls to attack mobs that wander close to the herd. They can attack anything that can be destroyed or killed, so Walls are also going to be a target. The Pengulls will give chase for a reasonable distance before issuing a final indignant squawk and slowly waddling back to their temporary home. Since their lifespan is similar to the perish time of their Eggs, caution is best kept after their Eggs are stale and close to spoiling. When they die of starvation, they will leave behind their regular drops.
+
+Since there is no way to control where a Pengull breeding ground spawns, it is possible for the nesting ground to end up very near, or even at, the player's base. They will destroy any Walls directly between them and their nesting ground as they migrate, though they only "pass through" other structures such as Chests and Fire Pits. As they turn aggressive near the end of Winter, they can wreak havoc on player-built walls comparable to a grazing by Deerclops. There is no way to avoid this, apart from staying away from the Ocean near player-built walls during Winter.
+
+Pengulls will eat food left on the ground, including meat from their killed brethren,  Hatching Tallbird Eggs and even Deerclops Eyeballs. They will also eat planted Mandrakes, so players should take care and are recommended to pick them before they go to waste, as they are renewable by inconvenient means.
+
+  Reign of Giants 
+
+In the ''Reign of Giants'' DLC (and ), several Mini Glaciers will appear around Pengull breeding grounds in addition to the thin patch of ice. This makes Ice renewable, and makes Rocks renewable without having to visit the Caves.
+
+If any of the Mini Glaciers around a breeding ground are mined before Pengulls reach it, the group of Pengulls will not lay eggs, and the Pengull icon will disappear from the world map.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', players can slip and fall on the iced breeding ground of the Pengulls. Also, Pengulls can transform into Moonrock Pengulls if they are killed on Lunar Island and Lunar Archipelago.
+
+  Strategy 
+
+An effective way of obtaining drops from the Pengulls without being mobbed by the flock is to chase one away from the group until the Pengull calls can no longer be heard before attacking.
+
+Another effective strategy requires Gunpowder, even though this can be excessive since the expense in resources isn't worth the reward. One can get the Rotten Eggs from a Birdcage crafted before Winter, and the other materials from Boulders and burnt Trees. The use of Gunpowder will let the player get cooked food, but will lose the Feathers due to the fire turning them to Ashes.
+
+Another strategy to farm Pengulls, albeit mildly dangerous, is to find a Killer Bee Hive and wait for Pengulls to spawn nearby. Once a sizable amount have made their way to a close by location, the player can prod the Killer Bees to chase it, then kite them over to the Pengulls. Getting out of range of the bees will eventually set their aggro onto the flock. This can be done daily and repeatedly as the Bees will replenish in about a game day's time, as well as the Pengulls.
+
+Pengulls can be very useful as a way to eliminate Hounds when they come periodically to attack the player. All the player needs to do is run in circles around the Pengulls and wait until each Hound changes focus onto the Pengulls. With a full flock of Pengulls, this should eliminate all Hounds in small to moderate waves. From there, the player can easily kill weakened flocks. The player can usually get all dropped loot without it being immediately eaten.
+
+If playing as Wendy, she can set Abigail's aggro on the Pengulls to kill them with ease, especially at dusk or better at night.
+
+In ''Don't Starve Together'', if playing as Woodie/Don't Starve Together, he can use a Kitschy Idol to turn into his Weremoose form to get rid of Pengull packs easily.
+
+In RoG, the old bell can be used to masacer a flock of pengulls.
+
+
+
+  Trivia 
+
+* The name "Pengull" is a portmanteau of "penguin" and "seagull".
+* Pengulls will also attempt to hide Eggs from caged birds if they are left on the ground, since both Eggs are identified as the same thing.
+* If starting the game in Winter, the ice sheets of the Pengulls nesting grounds will not appear until day 6.
+* Ice sheets can run onto the ocean, but they cannot be stepped on or flown over.
+* Pengulls were originally called Penguins.
+* Pengulls do not produce Manure, although they originally produced Manure that was half the size of regular Manure, which would take regular size once picked up.
+
+  Bugs 
+
+* Sometimes Pengulls will not hide their eggs, and the eggs can be collected without being attacked by the Pengulls.
+* When fleeing from the player, a Pengull may glitch out of the land boundary and into the ocean. A few seconds later, another whole flock of Pengulls will respawn.
+* Sometimes Pengulls will leave their ice patch in the middle of Winter.
+* Sometimes Pengulls will appear to spawn from the land right next to the ocean, rather than the ocean itself. However, this can occur because of camera placement.
+* Once in a while, two Pengulls will walk into each other immediately after spawning and get stuck.
+* Sometimes Pengull's breeding grounds overlap, making massive flock sizes on a single sheet of ice.
+
+  Gallery
+
+<gallery>
+Pengull flock.jpg|A flock of Pengulls.
+Pengulls with Eggs.jpg|A group of Pengulls at their breeding grounds.
+Pack of Pengulls.png|Pengulls after their path has been interrupted.
+Ice sheet.png|Sheet of ice where Pengulls stay.
+Pengull Warcry.png|Pengull doing a war cry.
+Pengulls Sliding.png|The Pengull 'belly slide'.
+Pengulls jumping onto Shore.png|Pengulls leaping onto shore.
+LoneSleepingPengull.png|A lone sleeping Pengull.
+Powdercake(24).png|Four Pengulls heading in opposite directions, locked together.
+Pengull Anomaly.png|Two Pengull ice sheets overlapping.
+ice-sheet_PM.png|Ice sheet reaching past the ocean.
+</gallery>
+
+
+de:Pinguin
+es:Pingüino
+ru:Пинчайка
+pl:Pingwin
+Category:Animals
+Category:Birds
+Category:Neutral Creatures
+Category:Surface Creatures
+Category:Winter
+Category:Innocents
+Category:Diurnals

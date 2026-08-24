@@ -1,0 +1,116 @@
+# Disease
+
+|resources = 
+|spawnCode = None
+|renew = No}}
+
+{| align="center" border="0" cellpadding="10" cellspacing="20" class="article-table mw-collapsible mw-collapsed" style="width: 375px;"
+!colspan="4" |More Quotes
+|-
+!Plants!! Quotes
+|-
+|100px|link=Grass Tuft||
+
+
+|-
+|100px|link=Sapling|| 
+
+
+|-
+|100px|link=Berry Bush||
+
+
+|-
+|100px|link=Juicy Berry Bush||
+
+
+|-
+|Twiggy tree||
+
+|-
+|100px|link=Grass Gekko.||
+
+|-
+|100px|link=Stone Fruit Bush or Barrent Bush||
+
+
+
+|}
+'''Disease''' was a feature that affected replanted Plants in ''Don't Starve Together,'' introduced in ''A New Reign'' and removed in ''Reap What You Sow''. Diseased plants had the appearance of being surrounded by flies and became darker in color before dying and disappearing. They did not drop their specific resources, but instead yielded Rot if picked or dug up by the player with a Shovel.
+
+ Mechanics 
+After a plant had been replanted by the player, it had a timer set to 50 days. Once that timer was up, it had a 10% chance to become diseased. If the chance failed, the timer was reset to another value between 30-70 days and the process would repeat itself. If it was successful, the player's character would comment when harvesting the plants for 4-6 days to warn the player that the plant would become diseased. If it turned fully diseased, the plant's disease would begin to spread to other nearby replanted crops every 1.5-2.5 days without warning. The player could dig up the plant in its warning phase in order to manually reset the timer (or at the very least if the plant was already diseased, the player could dig it up to prevent the disease from spreading, but the diseased plant was destroyed in the process).
+
+The following table illustrates the variants available for each type of resource, note that the sources on bold were invulnerable to Disease:
+
+{| class="wikitable"
+!Resource Type
+! colspan="2" |Grass
+! colspan="2" |Twigs
+! colspan="2" |Berries
+! colspan="1" |Stone Fruit
+|- style="border-bottom-style:hidden"
+| rowspan="2" |Plant Variant
+| align="center" |
+| align="center" |
+| align="center" |
+| align="center" |
+| align="center" |
+| align="center" |
+| align="center" |
+|-
+| align="center" |'''Grass Gekko'''
+| align="center" |Grass Tuft
+| align="center" |Sapling
+| align="center" |'''Twiggy Tree'''
+| align="center" |Berry Bush
+| align="center" |Juicy Berry Bush
+| align="center" |Stone Fruit Bush
+|-
+| rowspan="2" | Specific Resource
+| colspan="2" align="center" style="border-bottom-style:hidden"|
+| colspan="2" align="center" style="border-bottom-style:hidden"|
+| align="center" style="border-bottom-style:hidden" |
+| align="center" style="border-bottom-style:hidden"|
+| align="center" style="border-bottom-style:hidden"|
+|-
+| colspan="2" align="center" |Cut Grass
+| colspan="2" align="center" |Twigs
+| align="center" | Berries
+| align="center" | Juicy Berries
+| align="center" | Stone Fruit
+|}
+
+  Trivia 
+* Disease was added to the game far before ''A New Reign'' was announced, becoming part of the latter update after the Beta release with some tweaks. Before that, Grass Gekkos and Twiggy Trees were also able to become diseased.
+* There are unused sprites for Diseased Logs, Juicy Berries and the dug version of each plant in the game's files.
+* Disease could be toggled off and on the World Customization before creating a world.
+* Disease was removed after the ''Reap What You Sow'' update on December 15th 2020.
+
+ Prevention 
+Disease was an unavoidable mechanic and there was no way to fight against it, but there were some strategies to counter it.
+# The basic resources such as saplings and grass tufts can be replaced by spiky bush/Twiggy Tree and grass gekko.
+# Wickerbottom is a very efficient character when it comes about farming resources, using her book: Applied Horticulture. It can instantly Ripen saplings, grass tufts, berry bush etc. making disease less of a scary threat. 
+# If the Bee Queen or Klaus has been killed for the Bundling Wrap blueprint and a couple of Meatbulbs, Wickerbottom can go to the Ruins where they find Cave Lichen. Place the Meatbulbs onto the lichen area and wait for eyeplant to spawn, repeatedly reading applied horticulture then killing the Meatbulb will grant a huge amount of Lichen. Make sure that you don't take your time doing this strategy and bundle them fast, as they spoil very quickly when digested by the Meatbulb.
+# Bull Kelp which are not affected by disease and don't need to be fertilized, but are not renewable make up a great vegetable/filler food source.
+# Stone Fruit Bush can possibly be a superior choice against Berry Bush, since Sprouting Stone Fruit can be mass farmed as Wickerbottom using Applied Horticulture which come from Stone Fruit and do not disease nor need to be fertilized at all.
+# Spending a bit of time at the Desert to collect Tumbleweed is a great way to get grass and twigs. Making a base there is also beneficial.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+A New Reign Updateposter1.png|Diseased Berry Bush as seen in the poster for the ''East or West, Base is Best'' update.
+Diseased Lunar Sapling.png|A Diseased Sapling on the Lunar Island.
+Diseased Leafy Berry Bush.png|A Diseased Berry Bush of the leafy variant.
+Diseased Grass Gekko.png|Removed Diseased Grass Gekko.
+704.png|A Diseased Grass Gekko running from Webber.
+Old Diseased Twiggy Tree.png|Removed Diseased Twiggy Tree.
+Unused diseased resources.png|Unused sprites for Diseased dug up resources.
+Diseased Log.png|Unused Diseased Log.
+Berries Diseased.png|Unused Diseased Juicy Berries.
+</gallery>
+
+
+Vi:Disease
+fr:Maladie
+Category:A New Reign
+zh:疾病

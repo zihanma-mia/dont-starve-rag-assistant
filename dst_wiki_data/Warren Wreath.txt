@@ -1,0 +1,38 @@
+# Warren Wreath
+
+|tier_text = 
+|sanityRestored = +1.33/min
+|spoil = 5 Days
+|drops = 
+|perk = Restores sanity over time.
+|stack = Does not stack
+|dst = 1
+|spawnCode = rabbithat
+|scrapbook = Blend in with the rabbits so they no longer flee from you in terror.
+}}
+
+The '''Warren Wreath''' is a wearable item for the head slot, exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can only be crafted when standing close to the Benevolent Rabbit King and requires 6 Cut Grass and a Rabbit to craft.
+
+  Usage 
+
+Similar to a Garland, wearing a Warren Wreath will provide 1.33 /min. It will perish after 5 days when the Rabbit dies, turning into a Morsel. Before it perishes, it can be refreshed to max by feeding it a vegetable or fruit (similar to any creature in the inventory). If the player's Sanity is low, the Rabbit will turn into a Beardling. However, this has no effect.
+
+While wearing a Warren Wreath, Rabbits will not run away, and can be safely picked up and added to the inventory.
+
+  Tips 
+
+* The Warren Wreath is easy to maintain by simply feeding it Petals or Foliage every 5 days.
+
+  Trivia  
+
+* The Warren Wreath was added in the ''Depths of Duplicity'' update.
+* When on the ground, the Rabbit in the Warren Wreath can be put to sleep. However, this does not have any purpose.
+* Also when on the ground, the Rabbit will move around and look around if approached.
+
+
+
+
+Category:From Beyond
+Category:Equipable Items
+Category:Sanity Boost
+Category:Perishables

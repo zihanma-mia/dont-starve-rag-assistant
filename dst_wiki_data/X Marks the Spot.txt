@@ -1,0 +1,210 @@
+# X Marks the Spot
+
+|resources = '''&times;2, '''
+|renew = No (Yes when playing as x32px|link=Woodlegs)}}
+
+'''X Marks the Spot''' is an object in the ''Shipwrecked'' DLC that appears only after its location has been revealed by reading a Message in a Bottle. It appears as two X-crossed bones over disturbed soil. It can be dug up with a Shovel or shot with a Boat Cannon to reveal Bone Shards and a Chest containing several pieces of treasure. Players should be cautious as one treasure preset spawns 3 Snakes when dug up.
+
+When worn, Woodlegs' Lucky Hat creates a new X Marks the Spot every 800 seconds (slightly more than 1 Day and a half). If worn by an NPC, such as a Wildbore or a Prime Ape, it only has a 66% chance to spawn a treasure.
+
+During a Volcano eruption in Dry Season, if a Dragoon Egg happens to fall on an X Marks the Spot, it will be dug up, burning the Chest and all flammable Items it contained.
+
+ Possible Treasure 
+There are fixed presets of the treasure chest loot, mixed with some random loot plus some chance loot.
+
+If the buried treasure is spawned by Woodleg's Lucky Hat, it sometimes contains Slot Machine loot instead.
+If the buried treasure is found on the "skull island", it will contain 3 Obsidian Coconades.
+
+'''Random Loot:'''
+Only one of these items is always added to the treasure chest based.
+
+'''Chance Loot:'''
+Each item in this loot table has its own independent chance of appearing, meaning they can appear in any combination or not at all.
+
+'''Standard Random Loot:'''<br />
+Most random loot outcomes have the same loot table, all equally likely:<br />
+32x32px|link="Ballphin Free" Tuna
+
+'''Standard Chance Loot:'''<br />
+Most chance loot outcomes have the same loot table:<br />
+''' (25%)  (25%)  (10%)'''
+
+{| class="wikitable"
+| '''Loot Preset'''
+| '''Random Loot'''
+| '''Chance Loot'''
+|-
+| ''' &times;3,  &times;3'''
+| ''' (~35.7%),  (~35.7%),<br /> (~0.07%), (~0.07%),<br /> (~0.07%),  (~0.07%)'''
+|
+|-
+| ''' &times;3'''
+| '''Standard'''
+| ''' (50%) (25%)<br /> (25%)  (25%)'''
+|-
+| ''' &times;5, &times;1'''
+| ''' (~45.5%),  (~45.5%),<br /> (~0.9%)'''
+|
+|-
+| ''''''
+|
+|
+|-
+| ''' &times;3'''
+|
+|
+|-
+| ''' &times;10'''
+|
+|
+|-
+| ''' &times;5,,,'''
+| '''Standard'''
+|
+|-
+| ''' &times;5, , '''
+| '''Standard'''
+|
+|-
+| ''' &times;5, , , '''
+| '''Standard'''
+|
+|-
+| ''' &times;5,32x32px|link="Ballphin Free" Tuna &times;5'''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' (Trinket)'''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;2, '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;6, '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;2, , , '''
+| '''Standard'''
+|
+|-
+| ''', , , '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;4, , '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;3, ,  &times;2, , '''
+| '''Standard'''
+|
+|-
+| ''' &times;3, ,  &times;3, '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''', , '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;2, ,  &times;2'''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;4, , , '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;3,  &times;3, '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''', , ,  &times;6'''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;5,  &times;5,  &times;2,  &times;4,  &times;2'''
+| '''Standard'''
+|
+|-
+| ''' &times;5, , , ,  &times;2'''
+| '''Standard'''
+|
+|-
+| ''', , , '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;3, ,  &times;3, '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''', ,  &times;3, '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;2,  &times;2, ,  &times;2'''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;4, , ,  &times;3, '''
+| '''Standard'''
+|
+|-
+| ''' &times;6,  &times;4, '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;4,  &times;3,  &times;4, x2,  &times;3'''
+| '''Standard'''
+|
+|-
+| ''',  &times;4,  &times;2, ,  &times;2'''
+| '''Standard'''
+|
+|-
+| ''' &times;4, , '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''', , , 32x32px|link="Ballphin Free" Tuna, '''
+| '''Standard'''
+|
+|-
+| ''' &times;4, , '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;4, '''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;3, ,  &times;2'''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;6,  &times;5'''
+| '''Standard'''
+| '''Standard'''
+|-
+| ''' &times;2, , '''
+| '''Standard'''
+| '''Standard'''
+|}
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+UnluckyTreasureChest.jpg|Wickerbottom being especially unlucky.
+</gallery>
+
+
+Category:Diggable Objects
+Category:Non-Flammable
+Category:Non-Renewable
+Category:Structures
+Category:Mob Spawning Entities
+
+zh:藏宝地

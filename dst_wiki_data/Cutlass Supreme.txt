@@ -1,0 +1,52 @@
+# Cutlass Supreme
+
+)
+|damageAsWes=51 (85 )
+|damageAsWigfrid=<hr>85 (119 )
+|damageAsWolfgang=<hr>31-136 (65-170 )
+|durability = 150 Uses
+|perk = Deals additional 34 damage against Sealnado.
+|stack = Does not stack
+|spawnCode = "cutlass"
+|ingredient1 = Dead Swordfish
+|multiplier1 = 1
+|ingredient2 = Gold Nugget
+|multiplier2 = 2
+|ingredient3 = Twigs
+|multiplier3 = 1
+|tab = Fight
+|tier = 2
+|description=Fish were harmed in the making of this.
+|droppedBy =  
+|soldBy =  ( &times;50) 
+}}
+
+The '''Cutlass Supreme''' is a craftable Weapon introduced in the ''Shipwrecked'' DLC. It requires a dead Swordfish, two Gold Nuggets and a Twig to craft, and an Alchemy Engine to prototype. A Cutlass Supreme deals 68 damage on hit, the same amount of damage as the Dark Sword, minus the sanity drain, and has 150 uses, making it more durable. It deals an additional 34 damage against Sealnado.
+__NOTOC__
+
+ Hamlet
+The Cutlass Surpreme is also included in the ''Hamlet'' DLC, however, it cannot be crafted. Instead, it can be bought for 50 Oincs at The Boar's Tusk Weapon Shop in the Pig City.
+
+ Trivia 
+* The Cutlass Supreme shares its name with an [https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme Oldsmobile] model.
+* The Cutlass Supreme deals the highest melee damage tied for the first place with the Dark Sword among all Weapons for the base damage. Only four melee weapons situationally do more damage: the Morning Star when used on wet Mobs, the Obsidian Spear (starts out at 51 but charges up to 102), the Trident when used while on a Boat, and the Alarming Clock when fueled.
+* The Cutlass Supreme's crafting description is a reversed reference to the common message seen in ads, or short films involving animals, to ensure that the animals weren't treated cruelly.
+* The noise made by the Cutlass Supreme when striking a Mob is the same noise that is made when a Swordfish attacks.
+* It is one of the only melee weapons with a special attack noise, the others being the Dark Sword, the Halberd, the Tail o' Three Cats, and the Alarming Clock.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+WXFM.png|WX-78 holding a Cutlass Surpreme.
+File:Cutlass Supreme Boat.jpg|Warly holding a Cutlass Supreme on a Boat during night.
+</gallery>
+
+
+vi:Đoản Kiếm Tối Thượng
+Category:Weapons
+Category:Melee Weapons
+Category:Limited use
+Category:Craftable Items
+Category:Fight Tab
+Category:Non-Flammable
+Category:Shipwrecked
+Category:Equipable Items

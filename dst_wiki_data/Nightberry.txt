@@ -1,0 +1,49 @@
+# Nightberry
+
+|health1 = -8
+|health2 = -3
+|hunger1 = 12.5
+|hunger2 = 18.75
+|sanity1 = -20
+|sanity2 = -5
+|spoil1 = 6 Days
+|spoil2 = 3 Days
+|stacklimit1 = 40
+|stacklimit2 = 40
+|perk = Grants night vision for 4 min (raw).
+|droppedBy = 
+|spawnCode1 = "ancientfruit_nightvision"
+|spawnCode2 = "ancientfruit_nightvision_cooked"
+}}
+<tabber>
+Raw=
+
+|-|Cooked=
+
+</tabber>
+'''Nightberries''' are fruit food items exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. They can be harvested from Gloomthorns every 12-25 days.
+
+When consumed, raw Nightberries restore 12.5  at a cost of -8  and -20 , and slow the player for a few seconds and grant night vision for 4 minutes. During this time, the player will lose ~4,4 /min (total of -17.75  over the entire duration). They take 6 days to spoil.
+
+'''Cooked Nightberries''' restore 18.75  at a cost of -3  and -5 , but do not grant night vision. They take 3 days to spoil.
+
+Both Nightberries and Cooked Nightberries can be used as ingredients in the Crock Pot, and count as 1 fruit value.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+File:Glowberry effect.png|Effect the Blueberry has on the player's vision in night
+</gallery>
+
+
+
+  Trivia 
+
+* Nightberries were added in the ''Staying Afloat'' update.
+
+
+Category:From Beyond
+Category:Items
+Category:Sanity Loss
+Category:Health Loss
+Category:Flammable Objects
+Category:Perishables

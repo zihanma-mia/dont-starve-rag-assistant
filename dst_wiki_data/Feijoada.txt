@@ -1,0 +1,36 @@
+# Feijoada
+
+'''Feijoada''' (pronounced /fejʒuˈadɐ/ or "feyzhu-A-da") is a Meat Food Item exclusive to the ''Hamlet'' DLC. It is cooked in the Crock Pot by using 3 Bean Bugs and a Meat item. Feijoada does not require Meat if at least one of the Bean Bugs has been cooked (see Bugs section below). It takes 70 seconds to cook and 8 Days to spoil.
+
+When consumed, it restores 20 , 75  and 15 .
+
+  Prerequisites 
+
+* Requires: link=Bean Bugslink=Bean Bugs
+* Requires: 400px|link=Meats
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+  Trivia 
+
+right
+* During the Pig Fiesta event, Feijoada takes on a more festive appearance.
+* The [https://en.wikipedia.org/wiki/Feijoada Feijoada] is a common dish from Brazil, Angola, Mozambique, Macau and Portugal, almost always accompanied with rice.
+
+
+__NOTOC__
+vi:Đậu Thịt Hầm
+pt:Feijoada
+Category:Crock Pot Recipes
+Category:Food
+Category:Perishables
+Category:Healing
+Category:Sanity Boost
+Category:Meats
+Category:Flammable Objects

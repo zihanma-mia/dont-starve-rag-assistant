@@ -1,0 +1,12 @@
+# Salmon
+
+()
+}}
+
+
+
+The '''Salmon''' is a Food Item exclusive to ''The Gorge'' event in ''Don't Starve Together''. It is a Fish that can be caught with a Fishing Rod used in a Salt Pond. The Fishing Rod can be bought from Billy for three Old Coins. Salmon can be cooked at the Campfire in the Swamp Pig village to produce '''Cooked Salmon'''. Salmon can also be used in a variety of Cooking Recipes exclusive to The Gorge.
+
+vi:Salmon
+Category:Events
+Category:Perishables

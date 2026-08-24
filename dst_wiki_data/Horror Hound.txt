@@ -1,0 +1,43 @@
+# Horror Hound
+
+|damage = 25
+|runSpeed = 10
+|attackRange  = 3
+|sanityaura  = -40
+|dlc=DST
+|attackPeriod = 2.5
+|health = 100
+|drops =  x2
+|image = Horror Hound.png|lunarAligned=1}}
+
+
+The '''Horror Hound''' is a Monster Mob exclusive to ''Don't Starve Together'', and introduced in ''Return of Them''.
+
+They have a 50% chance to spawn when a normal Hound dies on the Lunar Island. The Hound's corpse will stay on the screen after dying, and begin shaking before erupting into a Horror Hound after 4 to 5 seconds.
+
+  Tips 
+* If a player wants to prevent Horror Hounds from spawning, they can light Hound corpses on fire before the Horror Hound emerges.
+
+  Trivia 
+* Horror Hounds were introduced in the ''Turn of Tides'' update.
+* It's color scheme was changed within the ''Turn of Tides'' beta from a reddish hue to a more pale complexion.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Horror_Hound_All_Sides.png|Horror Hound from the front, side and back.
+Horror Hound Old.png|The old color scheme of the Horror Hound.
+RWP 276 Doodle Jam 3.png|Maxwell, Wormwood, and Wortox running away from a Horror Hound in a drawing from ''Rhymes With Play'' #276.
+Art Stream 80 Horror Hound.png|A Horror Hound as seen in a drawing from Art Stream # 80.
+Turn_Of_Tides_Trailer_7.jpg|
+Hound Corpse.png|Hound Corpse
+Horror Hound Dead.png|Dead Horror Hound.
+Horror Hound Sleeping.png|Sleeping Horror Hound.
+</gallery>
+
+
+vi:Horror Hound
+Category:Don't Starve Together
+Category:Mobs
+Category:Return of Them
+Category:Hostile Creatures
+Category:Monsters

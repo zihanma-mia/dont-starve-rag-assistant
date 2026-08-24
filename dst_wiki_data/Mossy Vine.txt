@@ -1,0 +1,24 @@
+# Mossy Vine
+
+|spawnFrom = }}
+
+The '''Mossy Vine''' is a naturally spawning object exclusive to ''Don't Starve Together'' and introduced in the ''Waterlogged'' beta. They hang from the canopy of Great Tree Trunks and Above-Average Tree Trunks. They produce Figs. After harvesting, they will regrow a new fig after 20 minutes (2.5 in-game days). They still grow during Winter.
+
+Picking a Fig from a Mossy Vine of a Great Tree Trunk will alert nearby Sea Strider Nests, causing Sea Striders to emerge and swim toward the vine to investigate.
+
+
+ Trivia 
+* The code file of Mossy Vine contains two kinds of Hanging Vines from the ''Hamlet'' DLC, their code name is "oceanvine_patch".
+* According to Wickerbottom's quote these vines aren't part of the tree itself, but are actually a separate plant. This could be in reference to the real-life plant the [https://en.wikipedia.org/wiki/Ficus_pumila creeping fig], a species of fig vine that climbs trees and walls. 
+
+ Gallery 
+<gallery>
+RWP 282 Waterlogged concept art4.png|Fig concept art from ''Rhymes With Play'' #282.<ref>[https://www.youtube.com/watch?v=x999t_areJ4 ''Rhymes With Play'' #282]</ref>
+RWP 282 Sweetish Fish concept art.png|Mossy Vine concept art from ''Rhymes With Play'' #282.
+</gallery>
+
+ References 
+
+
+
+vi:Mossy Vine

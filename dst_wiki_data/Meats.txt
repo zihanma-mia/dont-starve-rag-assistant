@@ -1,0 +1,439 @@
+# Meats
+
+''This page is about different kinds of Meats. For the item itself, see Meat.''
+
+There are 13 basic '''Meat''' food items in-game. There is one additional Meat in the ''Reign of Giants'' DLC, 11 additional Meats in the ''Shipwrecked'' DLC, two additional Meats in the ''Hamlet'' DLC, and eight additional Meats in ''Don't Starve Together''. Most meats are dropped by Mobs as loot, and fish can also be obtained from Ponds with a Fishing Rod. If a mob dies from burning, the cooked variant of meat will be dropped instead (if available). Many of the meats can be dried on a Drying Rack, resulting in Jerky, a much longer-lasting food item with different Hunger, Sanity, and Health bonuses.
+
+Mobs such as Pigs, Spiders or Hounds will eat any form of dropped meat on the ground, including Pig Skins. Additionally, Bunnymen will be aggressive towards the player if they have any item on this list.
+
+There are 10 Crock Pot recipes that require Meat. There are two additional recipes in the ''Reign of Giants'' DLC, four additional recipes in the ''Shipwrecked'' DLC, three additional recipes in the ''Hamlet'' DLC, and one additional recipe in ''Don't Starve Together''. Warly's Portable Crock Pot also has a recipe that requires meat in ''Don't Starve Together''. An Egg is counted as an egg in a Crock Pot, and as meat elsewhere. Fishes are counted as both fish and meat in a Crock Pot, and as meat elsewhere.
+
+  Usage 
+* Meats in any state of spoilage can be given to the bird in a Birdcage to produce a fresh Egg.
+* Meats can be given to Pigs to befriend them. If the Pig eats four of any of the health damaging Monster Foods, it will turn into a Werepig.
+* Meats, except for raw and cooked Monster Meat and raw and Cooked Frog Legs, can be given to the Pig King in exchange for Gold Nuggets.
+* In the ''Reign of Giants'' DLC, Moleworms can be used in the Crock Pot but do not count as Meat in any other action.
+
+
+{| class="sortable wikitable" style="text-align:center; font-weight: bold" align="center" width="100%"
+! scope="col" colspan="2" |Living
+! scope="col" colspan="2" |Dead
+! scope="col" colspan="2" |Cooked
+! scope="col" colspan="2" |Dried
+! scope="col" |DLC
+! scope="col" |Meat Value
+! scope="col" |Crock Pot
+|-
+|N/A||Batilisk||48px|link=Batilisk Wing||Batilisk Wing||48px|link=Batilisk Wing||Cooked Batilisk Wing||48px|link=Small Jerky||Small Jerky||||0.5||No (Yes )
+|-
+|N/A||Gobbler or<br>Pengull||48px|link=Drumstick||Drumstick||48px|link=Fried Drumstick||Fried Drumstick||48px|link=Small Jerky||Small Jerky||||0.5||Yes
+|-
+|||Live Eel ||48px|link=Eel||Eel||48px|link=Eel||Cooked Eel||48px|link=Small Jerky||Small Jerky||||0.5||Yes
+|-
+|||Freshwater Fish||48px|link=Fish||Fish||48px|link=Cooked Fish||Cooked Fish||48px|link=Small Jerky||Small Jerky||||0.5||Yes
+|-
+|N/A||Frog, Merm, or<br>Toadstool||48px|link=Frog Legs||Frog Legs||48px|link=Cooked Frog Legs||Cooked Frog Legs||48px|link=Small Jerky||Small Jerky||||0.5||Yes
+|-
+|N/A||Koalefant||48px|link=Koalefant Trunk||Koalefant Trunk||48px|link=Koalefant Trunk Steak||Koalefant Trunk Steak||N/A||N/A||||N/A (1 )||No<br />(Yes )
+|-
+|N/A||N/A||48px|link=Winter Koalefant Trunk||Winter Koalefant Trunk||48px|link=Koalefant Trunk Steak||Koalefant Trunk Steak||N/A||N/A||||N/A (1 )||No<br />(Yes )
+|-
+|N/A||N/A||48px|link=Leafy Meat||Leafy Meat||48px|link=Leafy Meat||Cooked Leafy Meat||N/A||N/A||||N/A (1 )||No<br/>(Yes )
+|-
+|N/A||N/A||48px|link=Meat||Meat||48px|link=Cooked Meat||Cooked Meat||48px|link=Jerky||Jerky||||1||Yes
+|-
+|N/A||N/A||48px|link=Monster Meat||Monster Meat||48px|link=Cooked Monster Meat||Cooked Monster Meat||48px|link=Monster Jerky||Monster Jerky||||1||Yes
+|-
+|N/A||N/A||48px|link=Morsel||Morsel||48px|link=Cooked Morsel||Cooked Morsel||48px|link=Small Jerky||Small Jerky||||0.5||Yes
+|-
+|N/A||N/A||48px|link=Guardian's Horn||Guardian's Horn||N/A||N/A||N/A||N/A||||N/A||Yes
+|-
+|N/A||N/A||48px|link=Deerclops Eyeball||Deerclops Eyeball||N/A||N/A||N/A||N/A||||N/A||Yes
+|-
+|48px|link=Moleworm||Moleworm||48px|link=Morsel||Morsel||48px|link=Cooked Morsel||Cooked Morsel||N/A||N/A||24px|link=Reign of Giants||0.5||Yes
+|-
+|N/A||N/A||48px|link=Dogfish||Dead Dogfish||48px|link=Fish Steak||Fish Steak||48px|link=Jerky||Jerky||24px|link=Shipwrecked||0.5||Yes
+|-
+|N/A||N/A||48px|link=Swordfish||Dead Swordfish||48px|link=Fish Steak||Fish Steak||48px|link=Jerky||Jerky||24px|link=Shipwrecked||N/A||No
+|-
+|N/A||N/A||48px|link=Dragoon Heart||Dragoon Heart||N/A||N/A||N/A||N/A||24px|link=Shipwrecked||N/A||No
+|-
+|N/A||N/A||48px|link=Eye of the Tiger Shark||Eye of the Tiger Shark||N/A||N/A||N/A||N/A||24px|link=Shipwrecked||N/A||No
+|-
+|N/A||N/A||48px|link=Neon Quattro||Neon Quattro||48px|link=Neon Quattro||Cooked Neon Quattro||N/A||N/A||24px|link=Shipwrecked||0.5||Yes
+|-
+|N/A||N/A||48px|link=Pierrot Fish||Pierrot Fish||48px|link=Pierrot Fish||Cooked Pierrot Fish||N/A||N/A||24px|link=Shipwrecked||0.5||Yes
+|-
+|N/A||N/A||48px|link=Purple Grouper||Purple Grouper||48px|link=Purple Grouper||Cooked Purple Grouper||N/A||N/A||24px|link=Shipwrecked||0.5||Yes
+|-
+|N/A||N/A||48px|link=Raw Fish||Raw Fish||48px|link=Fish Steak||Fish Steak||48px|link=Jerky||Jerky||24px|link=Shipwrecked||0.5,<br />(1)||Yes
+|-
+|N/A||N/A||48px|link=Roe||Roe||48px|link=Roe||Cooked Roe||N/A||N/A||24px|link=Shipwrecked||0.5||Yes
+|-
+|N/A||N/A||48px|link=Shark Fin||Shark Fin||N/A||N/A||N/A||N/A||24px|link=Shipwrecked||0.5||Yes
+|-
+|N/A||N/A||48px|link=Tropical Fish||Tropical Fish||48px|link=Cooked Fish Morsel||Cooked Fish Morsel||48px|link=Small Jerky||Small Jerky||24px|link=Shipwrecked||0.5||Yes
+|-
+|N/A||N/A||48px|link=Flytrap Stalk||Flytrap Stalk||N/A||N/A||48px|link=Stalking Stick||Stalking Stick||24px|link=Hamlet||N/A||No
+|-
+|N/A||N/A||48px|link=Poison Dartfrog Legs||Poison Dartfrog Legs||48px|link=Cooked Dartfrog Legs||Cooked Dartfrog Legs||48px|link=Small Jerky||Small Jerky||24px|link=Hamlet||N/A||No
+|-
+|
+|Wobster
+|
+|Dead Wobster
+|
+|Cooked Wobster
+|N/A
+|N/A
+|
+|1.0
+|Yes (Only living)
+|-
+|
+|Wobster
+|
+|Dead Wobster
+|
+|Cooked Wobster
+|N/A
+|N/A
+|
+|1.0
+|Yes (Only living)
+|-
+|48px|link=Ocean Fishes||Bitty Baitfish||||Fish Morsel||48px|link=Cooked Fish Morsel||Cooked Fish Morsel||N/A||N/A||||0.5||Yes
+|-
+|48px|link=Ocean Fishes||Needlenosed Squirt||||Fish Morsel||48px|link=Cooked Fish Morsel||Cooked Fish Morsel||N/A||N/A||||0.5||Yes
+|-
+|48px|link=Ocean Fishes||Runty Guppy||||Fish Morsel||48px|link=Cooked Fish Morsel||Cooked Fish Morsel||N/A||N/A||||0.5||Yes
+|-
+|48px|link=Ocean Fishes||Smolt Fry||||Fish Morsel||48px|link=Cooked Fish Morsel||Cooked Fish Morsel||N/A||N/A||||0.5||Yes
+|-
+| 
+| Fallounder
+| 
+| Leafy Meat
+| 
+| Cooked Leafy Meat
+| N/A
+| N/A
+|
+| 0.5 or 1
+| Yes
+|-
+| 
+| Bloomfin Tuna
+| 
+| Leafy Meat
+| 
+| Cooked Leafy Meat
+| N/A
+| N/A
+|
+| 0.5 or 1
+| Yes
+|-
+| 
+| Scorching Sunfish
+| 
+| Fish Morsel
+| 
+| Cooked Fish Morsel
+| N/A
+| N/A
+|
+| 0.5
+| Yes
+|-
+| 
+| Spittlefish
+| 
+| Fish Morsel
+| 
+| Cooked Fish Morsel
+| N/A
+| N/A
+|
+| 0.5
+| Yes
+|-
+|48px|link=Ocean Fishes||Black Catfish||||Fish Meat||48px|link=Fish Steak||Fish Steak||N/A||N/A||||1||Yes
+|-
+|48px|link=Ocean Fishes||Dandy Lionfish||||Fish Meat||48px|link=Fish Steak||Fish Steak||N/A||N/A||||1||Yes
+|-
+|48px|link=Ocean Fishes||Deep Bass||||Fish Meat||48px|link=Fish Steak||Fish Steak||N/A||N/A||||1||Yes
+|-
+|48px|link=Ocean Fishes||Mudfish||||Fish Meat||48px|link=Fish Steak||Fish Steak||N/A||N/A||||1||Yes
+|-
+| 
+| Dappled Koi
+| 
+| Fish Meat
+| 
+| Fish Steak
+| N/A
+| N/A
+|
+| 1
+| Yes
+|-
+| 
+| Golden Koi
+| 
+| Fish Meat
+| 
+| Fish Steak
+| N/A
+| N/A
+|
+| 1
+| Yes
+|-
+| 
+| Ice Bream
+| 
+| Fish Meat
+| 
+| Fish Steak
+| N/A
+| N/A
+|
+| 1
+| Yes
+|-
+| 
+| Sweetish Fish
+| 
+| Fish Meat
+| 
+| Fish Steak
+| N/A
+| N/A
+|
+| 1
+| Yes
+|-
+| N/A || N/A ||  || Barnacles ||  || Cooked Barnacles || N/A || N/A |||| 0.25 || Yes
+|-
+| N/A || N/A ||  || Naked Nostrils ||  || Charred Nostrils || N/A || N/A |||| 0.5 || Yes
+|}
+
+ Crock Pot Meals That Use Meat 
+{| style="text-align:center; font-weight: bold; width:100%" class="wikitable sortable"
+|- align="center"
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | DLC
+! rowspan="2" scope="col" | 28px|Health
+! rowspan="2" scope="col" | 28px|Hunger
+! rowspan="2" scope="col" | 28px|Sanity
+! rowspan="2" scope="col" | 28px|Perish time (days)
+! rowspan="2" scope="col" | 28px|Cook time (sec)
+! rowspan="2" scope="col" | 24px|Priority
+! colspan="2" | Recipe
+|-
+!Requirements**
+!Filler<br />Restrictions
+|-
+|48px|link=Bacon and Eggs||Bacon and Eggs|||| +20|| +75|| +5||20||40||10||32px|link=Meats&times;1.25 32px|link=Eggs&times;2.0||No 32px|link=Vegetables
+|-
+| 
+| Barnacle Linguine
+| 
+| +10
+| +75
+| +20
+| 6d
+| 40s
+| 25
+| &times;2 + &times;2.0
+|
+|-
+| 
+| Barnacle Nigiri
+| 
+| +40
+| +37.5
+| +5
+| 10d
+| 10s
+| 30
+|  +  + 
+| 
+|-
+| 
+| Barnacle Pita
+| 
+| +20
+| +37.5
+| +5
+| 15d
+| 40s
+| 25
+|  + &times;0.5
+| 
+|-
+|-
+|centre|thumb|48x48px
+|Beefy Greens
+|centre|thumb|26x26px
+|<nowiki>+40</nowiki>
+|<nowiki>+75</nowiki>
+|<nowiki>+5</nowiki>
+|6
+|40
+|25
+|  + &times;3.0
+|
+|-
+| 
+| Bunny Stew
+| 
+| +20
+| +37.5
+| +5
+| 10d
+| 10s
+| 1
+| >0 + &times;2
+| No <br>Max &times;0.75
+|-
+|48px|link=Caviar||Caviar||24px|link=Shipwrecked|| +3|| +12.5|| +33||10||40||20||32px|link=Roe&times;1 or 32px|link=Roe&times;3<br />32px|link=Vegetables&times;1.0||
+|-
+|48px|link=Feijoada||Feijoada||24px|link=Hamlet|| +20|| +75|| +15||8||70||30||32px|link=Bean Bugs&times;3 32px|link=Meats&times;0.25||
+|-
+|  48px|link=Figgy Frogwich
+| Figgy Frogwich
+| 
+| +8
+| +18.75
+| +15
+| 15d
+| 20s
+| 1
+|  + 
+|
+|-
+|  48px|link=Figkabab
+| Figkabab
+| 
+| +20
+| +25
+| +15
+| 15d
+| 20s
+| 30
+|  + &times;1.0 + 
+|
+|-
+|  48px|link=Fig-Stuffed Trunk
+| Fig-Stuffed Trunk
+| 
+| +60
+| +56.25
+| 0
+| 10d
+| 40s
+| 40
+|  + 
+|
+|-
+|48px|link=Fish Cordon Bleu||Fish Cordon Bleu||24px|link=Don't Starve Together|| +20|| +37.5|| -10||8||40||30||32px|link=Frog Legs&times;2 32px|link=Fishes&times;1.0||No 32px|link=Inedibles<br />Cooked in 
+|-
+|48px|link=Froggle Bunwich||Froggle Bunwich|||| +20|| +37.5|| +5||15||40||1||32px|link=Frog Legs&times;1 32px|link=Vegetables&times;0.5||
+|-
+|48px|link=Guacamole||Guacamole||24px|link=Reign of Giants|| +20|| +37.5||0||10||10||10||32px|link=Cactus Flesh / 32px|link=Ripe Stone Fruit&times;1 32px|link=Moleworm&times;1||No 32px|link=Fruits
+|-
+|48px|link=Honey Ham||Honey Ham|||| +30|| +75|| +5||15||40||2||32px|link=Meats&times;1.75 32px|link=Honey&times;1||No 32px|link=Inedibles
+|-
+|48px|link=Honey Nuggets||Honey Nuggets|||| +20|| +37.5|| +5||15||40||2||32px|link=Meats&times;0.25 32px|link=Honey&times;1||No 32px|link=Inedibles
+|-
+|centre|thumb|48x48px
+|Jelly Salad
+|centre|thumb|26x26px
+|0
+|<nowiki>+37.5</nowiki>
+|<nowiki>+50</nowiki>
+|6
+|40
+|50
+| &times;2 + &times;2.0
+|
+|-
+|48px|link=Kabobs||Kabobs|||| +3|| +37.5|| +5||15||40||5||32px|link=Meats&times;0.25 32px|link=Twigs&times;1||No 32px|link=Inedibles
+|-
+|centre|thumb|48x48px
+|Leafy Meatloaf
+|centre|thumb|26x26px
+|<nowiki>+8</nowiki>
+|<nowiki>+37.5</nowiki>
+|<nowiki>+5</nowiki>
+|20
+|40
+|25
+| &times;2
+|
+|-
+|48px|link=Meatballs||Meatballs|||| +3|| +62.5|| +5||10||15|| -1||32px|link=Meats&times;0.25||No 32px|link=Inedibles
+|-
+|48px|link=Meaty Stew||Meaty Stew|||| +12|| +150|| +5||10||15||0||32px|link=Meats&times;3.0||No 32px|link=Inedibles
+|-
+| 
+| Milkmade Hat
+| 
+| 0
+| +187.5 in 4 min
+| -5.3 in 4 min
+| 3d
+| 10s
+| 10
+|  +  + 
+|
+|-
+|48px|link=Monster Lasagna||Monster Lasagna|||| -20|| +37.5|| -20||6||10||10||32px|link=Monster Foods&times;2.0||No 32px|link=Inedibles
+|-
+|48px|link=Pierogi||Pierogi|||| +40|| +37.5|| +5||20||20||5||32px|link=Eggs&times;1.0 32px|link=Meats&times;0.25<br />32px|link=Vegetables&times;0.5||No 32px|link=Inedibles
+|-
+|48px|link=Shark Fin Soup||Shark Fin Soup||24px|link=Shipwrecked|| +40|| +12.5|| -10||10||10||20||32px|link=Shark Fin&times;1||
+|-
+|48px|link=Snake Bone Soup||Snake Bone Soup||24px|link=Hamlet|| +40|| +25|| +10||10||20||20||32px|link=Snake Bone&times;2 32px|link=Meats&times;2.0||
+|-
+|48px|link=Spicy Chili||Spicy Chili||24px|link=Reign of Giants|| +20|| +37.5||0||10||10||10||32px|link=Vegetables&times;1.5<br />32px|link=Meats&times;1.5||
+|-
+|48px|link=Steamed Ham Sandwich||Steamed Ham Sandwich||24px|link=Hamlet|| +40|| +37.5|| +15||6||40||5||32px|link=Meat or 32px|link=Cooked Meat&times;1<br />32px|link=Foliage&times;1 32px|link=Vegetables&times;1.0||
+|-
+| 
+| Stuffed Fish Heads
+| 
+| +20
+| +75
+| 0
+| 3d
+| 40s
+| 25
+|  + &times;1.0
+| 
+|-
+|48px|link=Surf 'n' Turf||Surf 'n' Turf||24px|link=Shipwrecked24px|link=Don't Starve Together|| +60|| +37.5|| +33||10||10||30||32px|link=Meats&times;2.532px|link=Fishes&times;1.5||No 32px|link=Ice
+|-
+|48px|link=Tropical Bouillabaisse||Tropical Bouillabaisse||24px|link=Shipwrecked|| +20|| +37.5|| +15||10||40||35||32px|link=Neon Quattro&times;1 32px|link=Pierrot Fish&times;1<br />32px|link=Purple Grouper&times;1 32px|link=Vegetables&times;1.0||
+|-
+|48px|link=Turkey Dinner||Turkey Dinner|||| +20|| +75|| +5||6||60||10||32px|link=Drumstick&times;2 32px|link=Meats&times;0.25<br />(32px|link=Vegetables or 32px|link=Fruits)&times;0.5||
+|-
+|centre|thumb|48x48px||Veggie Burger||24px|link=Don't Starve Together|| +30|| +37.5|| +33||6||40||25
+||32px|link=Leafy Meat&times;1 32px|link=Onion&times;1 32px|link=Vegetables&times;2
+|
+|}
+<nowiki>**</nowiki>All Food values are shown with decimal points.
+
+
+
+pl:Mięsa
+es:Carnes
+vi:Phẩm Thịt
+Category:Food
+Category:Items
+Category:Perishables
+Category:Non-Flammable
+Category:Flammable Objects

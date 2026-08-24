@@ -1,0 +1,14 @@
+# Grassy Thing
+
+The '''Grassy Thing''' is one of the four Things in ''Shipwrecked'' DLC. It is the ''Shipwrecked'' version of the Crank Thing. It can be used on the Wooden Platform Thing to create a portal to another ''Shipwrecked'' world.
+
+The Grassy Thing spawns naturally in its unique Set Piece with a Jungle Tree, a Machete, a One-man Band, two Bamboo Patches, and some Evil Flowers.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Grassy thing set peice.jpg|The Grassy Thing's Set Piece.
+</gallery>
+
+
+
+Category:Naturally Spawning Objects

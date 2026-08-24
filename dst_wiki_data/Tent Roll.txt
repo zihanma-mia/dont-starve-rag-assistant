@@ -1,0 +1,32 @@
+# Tent Roll
+
+)
+|filter =  
+|tier = 1
+|stack = Does not stack.
+|perk = Can place a Camper's Tent.
+|hpRestored = +2/second
+|hungerRestored = -1/second
+|sanityRestored = +1/second
+|durability = 10 uses
+|perk = Tent Roll can be placed as a Camper's Tent.<br>Restores health and sanity, reduces wetness and raises body temperature, at the expense of hunger.<br>Can be dismantled into a Tent Roll again.
+|spawnCode = "portabletent_item"<br>"portabletent"
+}}
+<tabber>
+|-|Tent Roll=
+
+|-|Camper's Tent=
+
+</tabber>
+The '''Tent Roll''' is a Character-specific Item craftable only by Walter. It requires 1 Straw Roll, 4 Twigs and 2 Ropes to craft and a Science Machine to prototype.
+
+It can be placed on the ground to build a '''Camper's Tent'''. Camper's Tent acts like a regular Tent with 10 uses. Using a Camper's Tent restores 1 /second, 2 /second and costs 1 /second (only 0.5 /second as Walter). It also reduces Wetness by 1/second, and raises Body Temperature by 1/second as long as the player's temperature is less than 40. All outside temperature sources are ignored, so the player's temperature will not increase if it is above 40. At least 26 Hunger is required before sleeping in a Tent. The Tent can protect against the environment (e.g. Wetness, Freezing) while sleeping.
+
+The Camper's Tent can be dismantled into a Tent Roll again.
+
+
+vi:Tent Roll
+Category:Healing
+Category:Sanity Boost
+Category:Flammable Objects
+Category:Craftable Structures

@@ -1,0 +1,104 @@
+# Slurper
+
+The '''Slurper''' is a creature found only in the Ruins, in Wilds, Village and rarely in the Mushtree Forest biome. It attacks by rolling to and biting the target and then jumping up and engulfing the player's head with its mouth.
+
+Contrary to popular belief, Slurpers are renewable in the base game of ''Don't Starve'', due to the Seed of Ruin, which was introduced in the April 27th, 2023 "Don't Starve Mega Update".
+
+A Slurper equips itself as an item in the head slot, draining Hunger at a rate of 1.7 per second or 5 every 3 seconds (about ten times faster than normal hunger drain). Previously equipped headgear will be dropped to the ground when the Slurper attaches itself, regardless of whether or not the player has free inventory slots. It makes a constant "slurping" noise as long as it's attached, hence its name. While attached on a head, the Slurper gives off about the same radius of light as a Miner Hat. A Slurper that is not attached to a character will give off about as much light as a dropped Light Bulb. The source of the light is its eyes, which are made of Light Bulbs.
+
+A Slurper may also attach itself to the head of a Bunnyman or Pig. Since neither Bunnymen nor Pigs have "hunger" implemented in the same way as the player, a Slurper attached to one of these creatures will drain approximately 5 health per 2 seconds instead. A Bunnyman who loses too much health from a Slurper will flee until it regains health or the Bunnyman dies. Despite the fact that Splumonkeys may also wear hats, Slurpers do not target them.
+
+Slurpers can easily be removed by attempting to unequip them from the head slot with the mouse. They always drop two Light Bulbs when killed and sometimes also a Slurper Pelt.
+__NOTOC__
+ Behavior
+Slurpers will actively hunt down the player by charging at them in a straight line, dealing damage to a struck target, followed by a lunging attack attempting to latch onto the player's head. If successful, it will begin to drain hunger from the player until removed or the player dies.
+
+Although a Slurper may attach itself to a Bunnyman or Pig, it will always try to attach itself to the player first, and it will only go for other targets if the player cannot be targeted (e.g. if the player is out of its attack range). Slurpers will attack followers even if they are not able to latch onto them. They will attack any monster (Spiders, Tentacles, Clockworks, etc.) located around a half screen away, but they will not attempt to latch onto them.
+
+It's possible for a Slurper to attempt to attach itself even if one is already feeding on a target's head. This will "drop" the already-attached Slurper and replace it with the new Slurper.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Slurpers will respawn when the Ruins regenerate, which will occur after killing the Ancient Fuelweaver, causing the Ancient Gateway to destabilize and cause an explosion that will trigger after 3 minutes. This makes Slurper Pelts renewable as the newly spawned Slurpers can be killed again.
+
+As of the ''Forgotten Knowledge'' update, Slurpers are considered monsters and are naturally targeted by Bunnymen, Pigmen, and Depth Worms. During the Nightmare Phase of the Ruins, Shadow Splumonkeys also attack any Slurper in sight.
+
+ Tips
+*Slurpers can be brought to the surface while attached to a player's head. They cannot break walls, and therefore can easily be kept as pets that provide an almost infinite light source.
+*Despite covering the character's head, an equipped Slurper will not prevent the player from eating, or reading if playing as Wickerbottom or Maxwell, or shaving their beard if playing as Webber or Wilson.
+*Caution is advised when encountering Slurpers together with Splumonkeys due to the fact that Slurpers cause equipped headgear to be dropped to the ground when they attach themselves. Dropped headgear will quickly be taken and equipped by Splumonkeys unless picked up immediately.
+*Slurpers that are aggro-ed will attempt to attack the player's original position so the player must move to a new position and land a total of 2 hits and repeat the process.
+*The Belt of Hunger has no effect on the hunger drain caused by the Slurper
+*The Slurper's insanity aura does not take effect while it is on your head
+
+ Trivia
+*Slurpers were added in the ''Hungry For Your Hunger'' update and are the reason why this update was dubbed so.
+*Before ''The Stuff of Nightmares'' update, Slurpers dropped Beard Hair instead of Slurper Pelts, and they spawned in Caves instead of the Ruins.
+*Using the Teleportato while a Slurper is on the player's head will bring it into the next world.
+*Slurpers don't appear to suck the food out of their target's mouth. It's possible to see the player character's mouth when a Sluper is latched on. Also, the player character can still eat and talk while the Slurper is attached. WX-78's quote implies that they suck the food through their victim's noses.
+*Slurpers may be a reference to Facehuggers from the ''Alien'' franchise, which attach to their victim's face and eventually lead to their death. In one movie, Facehuggers were found underground in some ancient ruins, similar to the in-game Slurpers.
+*In the beta of the ''Forgotten Knowledge'' update, Slurpers attacked each other due to them being tagged as monsters. This was fixed in the final release.<ref>[https://forums.kleientertainment.com/klei-bug-tracker/dont-starve-together-return-of-them/slurpers-attack-each-other-r25953/ Slurpers attack each other] via Forum user Electroely: "Noticed slurpers attacking each other. That's not normal and it could mess with player-made slurper pens, so I did some investigation. Turns out the latest patch made slurpers considered monsters, and since slurpers target monsters they'll target each other." Response by Scott Hansen: "Thanks for reporting, it will be fixed in the beta hotfix". Posted on October 20, 2020.</ref>
+
+ Bugs
+*Slurpers can latch onto Woodie's Werebeaver form despite the Werebeaver having no item or equipment slots. With an attached Slurper, the Werebeaver will appear to be missing limbs, usually his head and tail but sometimes his arms.
+*Slurpers sometimes do not display their sprite if they are in a world when it loads or when frozen by an Ice Staff. They can still be tracked by the light they emit when they are awake, however.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Slurper_All_Sides.png|Front, back, and side view of a Slurper.
+Slurper_Rolling_Animation.gif|Animation of Slurper rolling.
+Slurper_Sleeping_Animation.gif|Animation of Slurper sleeping.
+Slurper_Licking_Animation.gif|Animation of Slurper licking.
+Slurper_Burping_Animation.gif|Animation of Slurper burping.
+Slurper_Dying_Animation.gif|Animation of Slurper dying.
+Frozen_Slurper.png|Frozen Slurper.
+Slurper Hat.png|Slurper as a hat, when attached to a character or mob.
+Slurperonbunnyman.png|A Slurper attached to a Bunnyman.
+pigman with slurper.png|A Slurper attached to a Pig.
+HungrySlurper.png|A hungry Slurper.
+Jump.png|Slurper jumping on Wendy's head.
+Slurper sleeping.png|Sleeping Slurpers do not emit light.
+Don't_Starve:WoodieBeaver_Slurper_Bug_All.png|Werebeaver missing limbs while a Slurper is attached.
+Hungry for Your Hunger.jpg|Slurper featured in the ''Hungry for Your Hunger'' update poster.
+Slurper trailer.jpg|Slurper with its tongue waggling in the ''Hungry for Your Hunger'' update trailer.
+Art Stream 99 Slurper.png|Slurpers as seen in a drawing from Art Stream # 99.
+</gallery>
+<gallery type="slideshow" hideaddbutton="true" widths="350" position="left">
+Slurper Wilson.png|A Slurper attached to Wilson.
+Slurper Willow.png|A Slurper attached to Willow.
+Slurper Wolfgang.png|A Slurper attached to Wolfgang.
+Slurper Wendy.png|A Slurper attached to Wendy.
+Slurper WX-78.png|A Slurper attached to WX-78.
+Slurper Wickerbottom.png|A Slurper attached to Wickerbottom.
+Slurper Woodie.png|A Slurper attached to Woodie.
+Slurper Wes.png|A Slurper attached to Wes.
+Slurper Maxwell.png|A Slurper attached to Maxwell.
+Slurper Wagstaff.png|A Slurper attached to Wagstaff.
+Slurper Wigfrid.png|A Slurper attached to Wigfrid.
+Slurper Webber.png|A Slurper attached to Webber.
+Slurper Walani.png|A Slurper attached to Walani.
+Slurper Warly.png|A Slurper attached to Warly.
+Slurper Wilbur.png|A Slurper attached to Wilbur.
+Slurper Woodlegs.png|A Slurper attached to Woodlegs.
+Slurper Wilba.png|A Slurper attached to Wilba.
+Slurper Wormwood.png|A Slurper attached to Wormwood.
+Slurper Wheeler.png|A Slurper attached to Wheeler.
+Slurper Winona.png|A Slurper attached to Winona.
+Slurper Wortox.png|A Slurper attached to Wortox.
+Slurper Wurt.png|A Slurper attached to Wurt.
+</gallery>
+
+References
+
+
+
+pl:Ślizgacz
+Category:Mobs
+Category:Sanity Loss
+Category:Hostile Creatures
+Category:Ruins Creatures
+Category:Items
+Category:Equipable Items
+Category:Light Sources
+Category:Hats
+Category:Non-Renewable
+Category:Nightmare State Indicator

@@ -1,0 +1,45 @@
+# Checkerboard Flooring
+
+|ingredient1 = Marble
+|multiplier1 = 1
+|numtogive = 1<br>4 
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_checkerfloor"
+|description=Nicely checkered marble tiles.}}
+
+thumb|200px
+'''Checkerboard Flooring''' is a craftable Turf Item. It requires 1 Marble to craft and an Alchemy Engine to prototype. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Checkerboard Flooring spawns around the Wooden Thing, in the Chess biome, and in various Set Pieces. 
+
+Eyeplants cannot spawn on Checkerboard Flooring, making it an expensive and artificial way of protecting oneself from Lureplants. Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Pine Cones, and Birchnuts can't be planted on these turfs, unless they were planted before the turfs were placed.
+
+When placed on the Surface World in a large enough area, Crows are the only Birds that will spawn and land on Checkerboard Flooring.
+
+Caution is advised when looking for this type of Turf, as the Clockwork Monsters can provide a challenge to unprepared players that are attempting to collect it.
+
+In the ''Shipwrecked'' DLC, this Turf will not spawn Puddles. Expanding Puddles can still flood this Turf, however.
+
+  Trivia 
+* Checkerboard Flooring was added in the ''A Little Rain Must Fall'' update.
+* Despite being crafted from Marble, it can be used as fuel like the other Turfs.
+* When walking on Checkerboard Flooring, a distinct ambient sound can be heard, similar to the one near an assembled Wooden Thing.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Chess Turf Texture.png|Checkerboard Flooring Texture.
+</gallery>
+
+
+
+es:Suelo ajedrezado
+ru:Шахматный пол
+zh:棋盤地板
+Category:Science
+Category:Turf Items
+Category:Structures Tab
+Category:Decorations Filter
+Category:Fuel
+Category:Flammable Objects
+Category:Naturally Spawning Objects

@@ -1,0 +1,26 @@
+# Puffed Potato Soufflé
+
+'''Puffed Potato Soufflé''' is a Warly-specific Food Item cooked in the Portable Crock Pot, that is exclusive to ''Don't Starve Together''. It requires two Potatoes and an Egg, and takes 40 seconds to cook. The filler can not be Inedible or Meats.
+
+ Prerequisites 
+* Requires: link=Potato
+* Requires: link=Eggs
+* Excludes: link=Inedibles
+* Excludes: link=Meats
+
+  Recipe
+
+
+ Examples 
+
+
+  Tips 
+* When comparing the minimum ingredients required to cook it to the output, this is the least efficient dish in the game, losing even more stat points over its ingredients than the joke dish Powdercake. As such, even Warly players should opt for other uses for their potatoes; such as Fancy Spiralled Tubers for similar hunger to its ingredients and some sanity, Creamy Potato Purée for benefits similar to a cooked potato and 33 sanity (Keep in mind Warly cannot eat cooked potatoes himself), or simply hand them to other players in a multiplayer setting as potatoes cooked over a fire have great stats.
+
+ru:Картофельное суфле
+Category:Portable Crock Pot Recipes
+Category:Character-Specific
+Category:Perishables
+Category:Healing
+Category:Sanity Boost
+vi:Puffed Potato Soufflé

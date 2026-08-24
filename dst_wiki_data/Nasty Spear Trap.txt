@@ -1,0 +1,24 @@
+# Nasty Spear Trap
+
+'''Nasty Spear Traps''' are traps exclusive to the ''Hamlet'' DLC.
+
+They are found within Ancient Pig Ruins and activate periodically, when a Mob or player is in close proximity, or by pressure plates. If the pressure plate spawned with an item on it, the traps will activate when the item is taken; otherwise, they activate when the pressure plate is stepped on or weighed down.
+
+In addition to damaging anything that is on top of them when they activate, Nasty Spear Traps act as a wall, and prevent the player and most other Mobs from passing through (except Shadow Creatures).
+
+Nasty Spear Traps can be destroyed using Weapons, or instantaneously using Shears. Doing so will cause them to become '''Broken Spear Traps'''. They are not currently known to regenerate.
+
+  Tips 
+* A Ham Bat can be used to destroy Nasty Spear Traps at no cost of weapon durability.
+* A Torch can be used to destroy many activated Nasty Spear Traps at once at minimal cost.
+
+  Trivia 
+* Although the name of the trap contains "spear", it does not drop anything when it is destroyed.
+
+
+vi:Bẫy Giáo Bẩn Thỉu
+Category:Mobs
+Category:Traps
+Category:Health Loss
+Category:Flammable Objects
+Category:Non-Renewable

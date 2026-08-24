@@ -1,0 +1,44 @@
+# Spools
+
+90px|right
+The '''Spool''' system is a method of obtaining Curio Items in ''Don't Starve Together''. All items with the ''Woven'' rarity tag can be unraveled into Spools. More common items such as Profile Icons give substantially less Spools than the more valuable items such as rare Skins. The Spools can be used to weave items with the ''Woven and Inspired'' rarity modifier. The amount of Spools required to create an item is three times greater than the Spools obtained from unraveling it, meaning that Spools should be spent wisely.
+
+The number of Spools needed to weave a Curio item and the number of Spools granted upon unraveling it depends on the rarity of the item:
+{| style="width: 500px;" class="article-table" cellspacing="1" cellpadding="1" border="0"
+|-
+! scope="col" style="text-align: center;"|Rarity of item
+! scope="col" style="text-align: center;"|Cost to weave
+! scope="col" style="text-align: center;"|Spools obtained from unraveling
+|-
+| style="text-align: center;"|'''<span style="color:#97B2B9;">Common</span>'''
+| style="text-align: center;"|15
+| style="text-align: center;"|5
+|-
+| style="text-align: center;"|'''<span style="color:#415078;">Classy</span>'''
+| style="text-align: center;"|45
+| style="text-align: center;"|15
+|-
+| style="text-align: center;"|'''<span style="color:#68457C;">Spiffy</span>'''
+| style="text-align: center;"|150
+| style="text-align: center;" |50
+|-
+| style="text-align: center;"|'''<span style="color:#BA74A5;">Distinguished</span>'''
+| style="text-align: center;"|450
+| style="text-align: center;"|150
+|-
+| style="text-align: center;"|'''<span style="color:#BD4646;">Elegant</span>'''
+| style="text-align: center;"|1350
+| style="text-align: center;"|450
+|}
+
+For Curio items of '''<span style="color:#EE5D40;">Heirloom</span>''' rarity, players will gain three times the amount of Spools they receive for items of the regular rarity. For example, unraveling an Heirloom Elegant item will grant 1350 Spools instead of 450.
+
+As players can get a total of 15 Curios per week through daily gifts and random drops, they can obtain around 485.775 Spools per week at an average of 32.385 Spools per item.
+
+ Trivia
+* The Spools system was introduced alongside ''The Forge'' event in 2017 as an alternative to the Trade Inn.
+
+
+
+
+vi:Spools

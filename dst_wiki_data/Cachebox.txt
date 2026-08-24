@@ -1,0 +1,39 @@
+# Cachebox
+
+&times;1-2, &times;1-2, &times;1-2, 
+}}
+&times;1-2, &times;1-2, &times;1-2,  or
+}}
+<tabber>
+Cachebox=
+
+|-|Advanced Cachebox=
+
+</tabber>
+'''Cacheboxes''' are objects exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. They can only be found and seen by Winona after learning the Founder's Keepers I skill and wearing the Inspectacles. When a Cachebox is activated it will drop 1-2 Scrap, 1-2 Electrical Doodads, 1-2 Doohickeys and 1 Calibrated Perceiver. 
+
+After learning the Founder's Keepers II skill, there is a 25% chance an '''Advanced Cachebox''' will spawn instead of the default Cachebox. The Advanced Cachebox will drop Gizmos instead of Doohickeys and one of 2 different Unstable Transmissions as long as they have not been scanned.
+
+After activating a Cachebox a new one will spawn after 4 minutes.
+
+ Broken Cachebox 
+
+When Winona activates a broken Cachebox or Advanced Cachebox, a puzzle will pop-up. To solve the puzzle the parts need to be rotated so that every wire connects to another. When the puzzle is solved, the Cachebox will open and drop the loot.
+
+
+  Trivia 
+
+* The Cachebox and Advanced Cachebox were added in the ''Skill Spotlight: Wurt & Winona'' update.
+* Cacheboxes can't be spawned via console commands.
+
+  Gallery 
+
+<gallery>
+Cachebox Puzzle.png|A Cachebox puzzle.
+Cachebox Puzzle Solved.png|A solved Cachebox puzzle.
+</gallery>
+
+
+Category:Naturally Spawning Objects
+Category:Character-Specific
+Category:Non-Flammable

@@ -1,0 +1,77 @@
+# Monster Lasagna
+
+)
+|spoil = 10 Days
+|stack = 40
+|hpRestored = -20
+|hungerRestored = 37.5
+|sanityRestored = -20
+|cooktime = 10 sec
+|priority = 10
+|soldBy =  ( &times;2) 
+|spawnCode = "monsterlasagna"
+}}
+
+'''Monster Lasagna''' is a Meat Food item cooked in the Crock Pot by combining 2 Monster Food items, which include Monster Meat, Monster Jerky, Durians, and Jellyfish. It takes 10 seconds to cook and 10 Days to Spoil.
+
+When consumed, it restores 37.5 , but at a cost of 20  and 20 .
+
+Adding Twigs will result in Wet Goop, unless a Tallbird Egg or Fishes is also added, which will then result in Bacon and Eggs or Fishsticks, respectively.
+
+Like other Monster Foods, it restores Hunger, but damages Health and Sanity.  Webber and Wilba suffer no penalties from eating it, but the 37.5  this dish provides is less than the 39.5 of the two Monster Meat in the recipe.  The two Durian in the alternate recipe would provide 50 .  Even for those characters, this dish, like Wet Goop and Mandrake Soup, is a trap for the unwary.
+
+  Prerequisites 
+
+*Requires: link=Monster Foods
+*Excludes: link=Twigs
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+
+
+  Usage 
+
+
+
+
+
+  Tips 
+
+* While the Monster Lasagna damages health when eaten it still restores a big chunk of durability for both the Eye Mask and the Shield of Terror.
+*It is best to avoid this Crock Pot Recipe, as it restores less Hunger than most of what would be used as ingredients, and causes a bad chunk of Health and Sanity loss. Although cooked Monster Meats on their own would cause a lot less Health loss, eating two would cause the same Sanity loss as Monster Lasagna.
+*For Wilba, Monster Lasagna counts as one Monster Food towards her Werewilba transformation.
+*Because it gives more hunger while taking the same amount of health and sanity, at least in DST, Monster Tartare can be seen as a better form of this dish. 
+*In Shipwrecked, Monster Tartare is much better than this dish as it has entirely positive effects.
+
+  Trivia 
+
+* Woodie's quote may be a reference to the comic ''[https://en.wikipedia.org/wiki/Garfield Garfield]'', which revolves around a cat that loves lasagna.
+* During the Pig Fiesta event in the ''Hamlet'' DLC, Monster Lasagna takes on a more festive appearance.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Monster Lasagna in Terraria.png|Monster Lasagna in Terraria
+</gallery>
+
+__NOTOC__
+fr:Lasagne de monstre
+vi:Lasagna Thịt Quái
+de:Monsterlasagne
+Category:Monster Foods
+Category:Sanity Loss
+Category:Flammable Objects
+Category:Perishables
+Category:Health Loss
+Category:Crock Pot Recipes

@@ -1,0 +1,35 @@
+# Limpets
+
+}}
+
+'''Limpets''' are a Fish Food Item in the ''Shipwrecked'' DLC. They can be found growing naturally on Limpet Rocks, and as long as the Limpet Rock is not mined down, the Limpets will replenish themselves over 3 days. They can also be found on Wrecks and will replenish themselves over 2 days if the Wreck is not hammered. They can be used as an ingredient in several Crock Pot recipes, and give 0.5 Fish Value.
+__NOTOC__
+Cooked Limpets
+
+Cooked Limpets are obtained by cooking Limpets on a Campfire, Fire Pit, Star, Chiminea, or Obsidian Fire Pit. They do not deduct Sanity, unlike their raw counterpart, restore a tiny bit of Health, and take longer to spoil. They can also be used as an ingredient in several Crock Pot recipes, in which they will give 0.5 Fish Value.
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+ Trivia
+* Limpets are aquatic snails with a shell that is conically shaped. True limpets (in the Patellidae family) live on hard surfaces in the intertidal zone and are capable of locomotion, unlike barnacles or mussels. Such as in ''Don't Starve'', limpets are eaten as seafood in many countries.
+* Limpets make a small "splat" sound when picked.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+LimpetsRock.png|Limpets on a Limpet Rock.
+</gallery>
+
+Category:Items
+Category:Perishables
+Category:Healing
+Category:Sanity Loss
+Category:Fishes

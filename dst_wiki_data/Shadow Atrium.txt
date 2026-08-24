@@ -1,0 +1,49 @@
+# Shadow Atrium
+
+__TOC__
+ Shadow Atrium 
+<br><br> (Only if not killed in a fight)
+|stack = Does not stack
+|spawnCode = "shadowheart"
+}}
+
+The '''Shadow Atrium''' is a ''Don't Starve Together'' exclusive item, introduced in ''A New Reign''. It is dropped by killing a level 3 Shadow Piece and its only purpose is to revive the Odd Skeleton to spawn a Reanimated Skeleton.
+
+Killing the Ancient Fuelweaver will consume the Shadow Atrium used to spawn it.
+
+If the Ancient Fuelweaver dies by stepping out of the Ancient Gateway area, or by pulling the key out, he will drop the Shadow Atrium and the Fossil Fragments instead of his usual drops.
+
+ Possessed Shadow Atrium 
+
+|spawnCode = "shadowheart_infused"
+|scrapbook = A working heart that used to have a new body.
+}}
+The '''Possessed Shadow Atrium''' is a mob/item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. To receive a Possessed Shadow Atrium, a normal Shadow Atrium has to be put inside a sleeping Ornery Chest, which then have to be killed. The Possessed Shadow Atrium will lay on the ground for a few seconds and then start to run away from the characters. It can be caught with a Trap.
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+  Trivia 
+
+* The Shadow Atrium was added alongside the Shadow Pieces in the ''Arts and Crafts'' update, but it could not be used until the ''Heart of the Ruins'' update.
+* The Possessed Shadow Atrium  was added in the ''Depths of Duplicity'' update.
+* An atrium is one of the top chambers in which blood enters the Heart, which is most likely the inspiration for the Shadow Atrium's name.
+
+  Gallery 
+
+<gallery>
+DSTupdate heartoftheruins sm.png|Shadow Atrium as seen in the poster for the ''Heart of the Ruins'' update.
+Shadow Atrium Animation.gif|Animation of the Shadow Atrium.
+</gallery>
+
+
+Category:A New Reign
+Category:From Beyond
+Category:Boss Dropped Items
+Category:Mobs

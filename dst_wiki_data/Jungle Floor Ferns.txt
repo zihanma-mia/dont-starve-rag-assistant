@@ -1,0 +1,17 @@
+# Jungle Floor Ferns
+
+Jungle Floor Fern is a plant exclusive to the ''Hamlet'' DLC.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Dead Jungle Floor Ferns.png|Unused textures for Jungle Floor Ferns
+Unused Jungle Floor Ferns.png|Unused textures for Jungle Floor Ferns
+Unused dead Jungle Floor Ferns.png|Unused textures for Jungle Floor Ferns
+</gallery>
+
+
+
+
+vi:Jungle Floor Ferns
+Category:Hamlet
+Category:Plants

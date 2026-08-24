@@ -1,0 +1,30 @@
+# Seasoning Salt
+
+}}
+
+'''Seasoning Salt''' is an Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They can only be crafted by Warly in the Seasonings Tab using three Salt Crystal rocks at the Portable Grinding Mill.
+
+Seasoning Salt can be added to Crock Pot dishes in a Portable Seasoning Station for a 25% boost to their healing effects. Dishes seasoned with Seasoning Salt gain the adjective ''Salty'' before their names.
+
+ Example 
+
+
+ Tips
+* Seasoning salt can be used to counteract some of Warly's food benefit penalty. Pierogi can be seasoned with salt to heal 50 ; as he eats more, salted pierogi will heal 45, 40, 32.5, 25, and finally 15 .
+*Seasoning Salt does not affect the secondary healing effects of food like Jellybeans, so use other Seasonings or leave them unseasoned.
+
+ Trivia
+* Seasoning Salt was introduced in the ''Salty Dog'' update.
+* While it was part of the ''Return of Them'' beta branch, Seasoning Salt was called Salt Crystals. It was later renamed to help differentiate it from the resource.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Seasoning Salt (Overlay).png|Overlay for dishes seasoned with Seasoning Salt.
+Salty Meatballs Ground.png|Dishes seasoned with Seasoning Salt appear with a plate on the ground.
+</gallery>
+
+
+__NOTOC__
+Category:Seasonings Tab
+Category:Return of Them
+Category:Character-Specific

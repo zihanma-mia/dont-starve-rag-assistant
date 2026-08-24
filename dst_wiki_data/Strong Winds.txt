@@ -1,0 +1,43 @@
+# Strong Winds
+
+'''Strong Winds''' are a naturally occurring event in the ''Shipwrecked'' DLC. Strong Winds are most common in Hurricane Season but can occasionally happen in Mild Season as well. Strong Winds signal that it might start Raining soon. They can also be summoned by the Howling Conch.
+
+Effects
+Movement is slowed down when running or sailing against the winds. Many items are also blown along in the direction of the wind, potentially off the coast. Floating objects stay ashore and can be retrieved from the shoreline. Strong Winds may rarely cut harvestable plants such as Saplings, Grass Tufts, Bamboo Patches, and Viney Bushes. This will cause their resources to drop and they will turn into their harvested states. Strong winds can erode and destroy Wood Walls and Hay Walls. They also can break Palm Trees and Jungle Trees, which can result in spawning unexpected Palm Treeguards or Snakes (including poisonous snakes) respectively.
+
+Different items on the ground are affected differently by the wind. Light objects like Hail, Palm Leaves and Seeds slide away very fast, while heavier objects like Coconuts are less affected and other even heavier objects like Rocks and Logs barely move at all, depending on the wind strength. Backpacks, Tools and most other player crafted Items are unaffected by wind.
+
+Items that can be affected by Strong Winds:
+
+*  All kinds of Feather (light)
+*        All Meats (medium)
+*  Carrot (light)
+*  Berries (light)
+*  Seeds and Crop Seeds (light)
+*    Blue Cap, Green Cap and Red Cap (light)
+*   Butterfly Wings (light)
+*  Charcoal (light)
+*  Cut Grass (light)
+*  Cut Reeds (light)
+*   Petals and Dark Petals (light)
+
+ Hamlet 
+The Strong Winds are also included in the ''Hamlet'' DLC. The Strong Winds only occur naturally during the Lush Season, and not accompanied by rain. Rainforest Trees can be influenced by Strong Winds, and may drop a Jungle Burr (which can be planted to grow a new Tree) if the Strong Winds start to blow. It can also push dropped items off the edge.
+
+ Tips
+*A Sleek Hat provides 50% protection against the wind's slowing effect, while a Windbreaker completely nullifies it.
+
+ Bugs
+*After Strong Winds end, items may randomly be pushed around land and even into the Ocean.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Strong Winds In-Game.gif|Strong Winds in-game.
+</gallery>
+
+
+
+es:Vientos fuertes
+Category:Shipwrecked
+Category:Periodic Threat
+Category:Hamlet

@@ -1,0 +1,278 @@
+# Year of the Catcoon
+
+'''Year of the Catcoon''' is an event in ''Don't Starve Together'' that began on January 27, 2022<ref>[https://forums.kleientertainment.com/forums/topic/137084-dont-starve-together-roadmap-2022/ Don't Starve Together Roadmap 2022]. Posted on January 24, 2022.</ref><ref>[https://forums.kleientertainment.com/forums/topic/137152-the-year-of-the-catcoon-has-arrived/ The Year of the Catcoon has arrived!]. Posted on January 27, 2022.</ref> and ended on March 24, 2022.<ref>[https://forums.kleientertainment.com/forums/topic/137152-the-year-of-the-catcoon-has-arrived/?do=findComment&comment=1551402 Scott Hansen on the Forums]: "Year of the Catcoon will be turned off with tomorrow's update." Posted on March 23, 2022.</ref> It is inspired by the Chinese Year of the Tiger, which starts on February 1, 2022 and ends on January 21, 2023. In the Chinese zodiac, each year is related to an animal in a 12-year cycle.
+
+It is similar to the Year of the Gobbler, Year of the Varg, Year of the Pig King, Year of the Carrat, and Year of the Beefalo events, which came in the years before, and shares mechanics with them, such as the Offerings crafting tab, and most crafted items from those events. However, there are several additions and differences to be implemented into this event. Players can revisit this event by setting ''Events'' to ''Year of the Catcoon'' in the World Customization menu.
+
+Catcoon Shrine
+ 
+|tier = 0
+|perk = A feather can be placed to grant access to the Offerings tab.
+|spawnCode = "yot_catcoonshrine"}}
+
+
+The '''Catcoon Shrine''' is a crafted Structure and requires 4 Gold Nuggets and 2 Boards to craft. It is always available to craft and does not require prototyping.
+
+Offering a Feather (including Down Feathers and Malbatross Feathers) to the Catcoon Shrine will grant players access to the Offerings Filter where they are able to acquire event-specific items using Lucky Gold Nuggets. Once a single feather has been added, the Offerings Filter is opened permenantly and will never need to be replenished unless the Shrine is destroyed.
+
+
+ Kitcoons
+
+
+Kitcoons are a mob in '''Don't Starve Together''' based on Catcoons.  Their name is a portmanteau of Kitty and Catcoon, latter of which itself is a portmanteau of Cat and Racoon. 
+
+They behave similar to Critters as they serve as invincible companions, but unlike critters, they don't demand constant attention or are strictly tied to a player. There are a total of 9 Kitcoons in every world with the Year of the Catcoon event turned on. Eight of them correspond to specific biomes and the 9th is a special reward for finding all other kitcoons. Initially, they wait hidden behind almost any object spawned in the biomes corresponding to the specific kitcoon. They can be discovered by observant players as they'll show their tail wagging animation behind the object they are hiding under. Some objects, such as twigs, are much easier to find a kitcoon hidden behind due to the holes in the entity providing worse cover for the kitcoon. Additionally, any entity hiding a kitcoon will have the added command of "investigate" when hovered over them by the player. Interacting with the object (such as picking the grass, mining the boulder, or burning the tree) will also uncover the kitcoon, without the need of investigating.
+
+Due to the vast number of potential entities in the entire map, aside from the lucky encounters, the primary way to discover Kitcoon hiding spots is through the use of Ticoons. Ticoons are allied mobs that can be hired from a Catcoon Shrine for a single Lucky Gold Nugget. Upon hiring, they'll be locked on any of the hidden kitcoons in the map and will slowly walk towards their hiding spot if the player follows them as otherwise they will follow the player and will not try to leave the player's vicinity. As with other follower mobs, if left behind a significant distance, they will reappear close to the player. Once they arrive at a kitcoon's hiding spot, they will stop and wait for the player to investigate the object. Once the kitcoon is uncovered, the hired ticoon will make a happy gesture and disappear. Uncovering any kitcoon for the first time drops a large sack of four lucky golden nuggets. In order to get the initial gold nugget to hire the first ticoon, players may befriend regular catcoon by visiting a Decidious Forest biome, who pukes a sack of single gold nugget in addition to the regular paraphernalia they puke outside of the event.
+
+Kitcoons behave similar to critters by trailing behind a specific player. Unlike other critters, there isn't a limit on how many kitcoons can follow a player. Initially, a kitcoon will follow the player that uncovers it; however, kitcoons will be unbound from the player if the player dies, leaves the server, or enters the caves. Any neutral kitcoon will remain out in the open of the vicinity they were abandoned in and can be bound to another player that pets them. In fact, kitcoons switch royalty into any player that pets them even if they are bound to a certain player. As such, players can adopt any of the 9 Kitcoons at any time by simply petting them. Similarly, a player with a trailing kitcoon may choose to unbind them anytime by right-clicking on them to abandon them. If the player is close to a Kitcoon Nursery, the "abandon" option will be replaced by the "send home" option, and the kitcoon will be anchored around the nursery. They won't go far away from the nursery and will interact with each other or their toys when they are around a nursery.
+
+When there are 3 or more kitcoons anchored around a nursery, any player can initiate a game of hide and seek, where all the kitcoons briefly hide behind objects in a large radius around the nursery. There on, players will be awarded with lucky gold nuggets for finding the newly hidden Kitcoons in the limited time. Kitcoons can only play Hide and Seek once every in-game day. Bonus nuggets will appear around the nursery depending on the success of the players in seeking out the kitcoons.
+
+Finding Kitcoons
+Kitcoons are hidden in different Biomes across the Constant, they can be found in the Grasslands, Savanna, Deciduous Forest, Desert, Forest, Marsh, Mosaic and on the Lunar Island. They will be hidden behind objects such as trees, saplings, rocks, etc. and their tail will be sticking out from behind whatever they are hiding behind.
+
+The easiest way to locate Kitcoons is to summon and follow a Ticoon.
+
+{| align="center" border="0" cellpadding="10" cellspacing="20" class="article-table mw-collapsible mw-collapsed" style="width: 550px;"
+|+Kitcoon Locations  
+!Kitcoon
+!Biomes
+!Objects
+|-
+|48px|link=Year of the Catcoon
+|Deciduous Forest
+|48px|link=Birchnut Tree48px|link=Sapling48px|link=Berry Bush
+|-
+|48px|link=Year of the Catcoon
+|Forest
+|48px|link=Evergreen48px|link=Lumpy Evergreen
+|-
+|48px|link=Year of the Catcoon
+|Savanna
+|32px|link=Grass Tuft
+|-
+|48px|link=Year of the Catcoon
+|Swamp
+|48px|link=Spike Bush
+|-
+|48px|link=Year of the Catcoon
+|Grasslands
+|48px|link=Flower48px|link=Evil Flower
+|-
+|48px|link=Year of the Catcoon
+|Mosaic
+|48px|link=Boulder48px|link=Boulder48px|link=Boulder48px|link=Marble Shrub48px|link=Boulder
+|-
+|48px|link=Year of the Catcoon
+|Desert
+|48px|link=Bones48px|link=Cactus48px|link=Spike Bush
+|-
+|48px|link=Year of the Catcoon
+|Lunar Mine
+|48px|link=Boulder48px|link=Boulder48px|link=Boulder48px|link=Moon Glass
+|-
+|48px|link=Year of the Catcoon
+|Any
+|48px|link=Year of the Catcoon
+|}
+
+
+ Lucky Gold Nugget 
+
+|droppedBy = Catcoon
+Kitcoon (when found)
+|spawnCode="redpouch_yot_catcoon"}}
+
+
+'''Lucky Gold Nuggets''' are used to acquire items from the Offerings Tab and can be obtained from '''Red Pouches''', which can be obtained in these ways:
+*A Catcoon coughing up an item, whether it's befriended or not, will drop a Red Pouch in addition to the normal item drop.
+* Whenever the player finds a Kitcoon in the world, it will drop a Large Red Pouch.
+*When the player uses a Kitcoon Nursery to play Hide and Seek, they get a red pouch each time they find a kitcoon and a possible large pouch from the Kitcoon Nursery as a reward.
+
+Small Red Pouches contain 1 Lucky Gold Nugget, while Large Red Pouches contain 4.
+
+
+
+ Offerings Filter
+thumb|96px|Filter Icon
+
+A variety of different items can be obtained from the Offerings Filter when standing next to an activated Catcoon Shrine. These items cannot be prototyped; in order to craft an item under this filter, the player must always be near a Catcoon Shrine.
+
+The following items can be crafted only at the Catcoon Shrine:
+
+
+
+
+
+
+
+
+
+
+The following items were introduced in previous New Year events and can be crafted both at the Catcoon Shrine and all other Lunar New Year shrines:
+
+
+
+
+
+
+
+
+
+Ticoon
+
+|tier = 28
+|spawnCode = "ticoon"
+}}
+ (50%)<br> (5%)'''
+|spawnFrom = 
+}}
+
+'''Ticoons''' can be used to help find Kitcoons and can be summoned from an active Catcoon Shrine for 1 Lucky Gold Nugget. After they are summoned, they will start walking towards the nearest undiscovered Kitcoon and periodically stop and wait for the player to follow before continuing on. If the player goes in another direction the Ticoon will follow, but when the player stops moving they will hiss and turn back towards the direction of the Kitcoon, waiting for the player to continue following.
+
+Once the Ticoon is close to the hidden Kitcoon they will stop and stay around the area where it is located. An "Investigate" option will appear when hovering over the object it is hidden behind, and the Kitcoon will come out when found by the player, dropping a Large Red Pouch as well. After a few seconds the Ticoon will disappear and another Ticoon will need to be summoned to locate another Kitcoon.
+
+There are 9 Kitcoons in total, 8 of which can be found in the biomes listed below. Once all of the Kitcoons are found and sent to the Kitcoon Nursery, the final Kitcoon will appear next to the player.
+
+
+
+Kitcoon Nursery 
+
+|tier = 28
+|perk = Can be placed as a Structure.<br>Hosts kitcoons.
+|stack = Does not stack
+|spawnCode = "kitcoonden_kit"<br>"kitcoonden"
+}}
+
+The '''Kitcoon Nursery Kit''' can be placed to create the '''Kitcoon Nursery''' structure. The Kitcoon Nursery is where Kitcoons can be returned after the player has found them. When standing near the Nursery, a "Send Home" option will appear while hovering the mouse over any Kitcoons currently following the player. Sending a Kitcoon home will cause them to be attached to that Nursery, and they will stay wandering within a certain short range of that Nursery. A player can hover over a Kitcoon which is at home and select the option to "Pet" it, which will cause the Kitcoon to begin following that specific player.
+
+Players can click Kitcoon Nursery to play hide and seek mini game with Kitcoons.
+
+
+Kit Collar 
+
+|tier = 28
+|perk = Can be used to name a Kitcoon.
+|stack = Does not stack
+|spawnCode = "kitcoon_nametag"
+}}
+
+The '''Kit Collar''' can be crafted and used on a Kitcoon to give the Kitcoon a name. Similar to the Beefalo Bell, left clicking on a Kitcoon while holding the Kit Collar will cause an interface to appear that allows the player to enter a name for the Kitcoon, or select a pre-generated name by clicking the "Random" button. Named Kitcoons will display their given name when hovering over them instead of the word "Kitcoon".
+
+thumb|The interface to type in a name for player's Kitcoon
+
+
+
+Wind-up Mouse Toy
+
+|tier = 28
+|perk = Can be activated by Kitcoons.
+|stack = Does not stack
+|spawnCode = "cattoy_mouse"
+}}
+
+The '''Wind-up Mouse Toy''' can be crafted and placed on the ground for Kitcoons and Catcoons to play with. Kitcoons and Catcoons will occasionally walk up to the toy and interact with it, causing it to wheel back and forth for two seconds. Kitcoons will chase the toy while adult Catcoons will not. Wind-up Mouse Toys do not appear to have any other function besides allowing the player to watch Kitcoons and Catcoons play with them.
+
+
+ Gobbler Wobbler
+
+|tier = 28
+|perk = Can be placed as a Structure.<br>Can be activated by Kitcoons.
+|stack = Does not stack
+|spawnCode = "kitcoondecor1_kit"<br>"kitcoondecor1"
+}}
+
+The '''Gobbler Wobbler''' can be crafted and placed on the ground for Kitcoons and Catcoons to play with. Kitcoons and Catcoons will occasionally walk up to the toy and interact with it, causing it to wobble in place. Gobbler Wobblers do not appear to have any other function besides allowing the player to watch Kitcoons and Catcoons play with them.
+
+
+ Kit Teaser 
+
+|tier = 28
+|perk = Can be placed as a Structure.<br>Can be activated by Kitcoons.
+|stack = Does not stack
+|spawnCode="kitcoondecor2_kit"<br>kitcoondecor2
+}}
+
+The '''Kit Teaser''' can be crafted and placed on the ground for Kitcoons and Catcoons to play with. Kitcoons and Catcoons will occasionally walk up to the toy and interact with it, causing it to spin dangling arm around in one rotation. Kit Teasers do not appear to have any other function besides allowing the player to watch Kitcoons and Catcoons play with them.
+
+
+ Figure Sketches 
+
+|tier = 28
+|stack = Does not stack.
+|spawnCode = "chesspiece_kitcoon_sketch"
+}}
+
+|tier = 28
+|stack = Does not stack.
+|spawnCode = "chesspiece_catcoon_sketch"
+}}
+
+'''Kitcoon Figure Sketches''' and '''Catcoon Figure Sketches''' can be acquired at the Catcoon Shrine in exchange for 8 Lucky Gold Nuggets. They can then be given to a Potter's Wheel to sculpt Kitcoon and Catcoon Figures.
+
+
+
+ Figures
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|spawnCode = ""chesspiece_kitcoon_marble"<br>""chesspiece_kitcoon_stone"<br>""chesspiece_kitcoon_moonglass"}}
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|spawnCode = ""chesspiece_catcoon_marble"<br>""chesspiece_catcoon_stone"<br>""chesspiece_catcoon_moonglass"|filter=}}
+
+
+
+
+
+Trade Inn Kitcoon Minigame
+
+During the Year of the Catcoon event, a new minigame was added to the Trade Inn in which the player can raise a baby Kitcoon.
+
+  Tips 
+
+*Ticoon may lead the player to potentially dangerous mobs or locations, be aware of the surroundings when following them. Ticoon may also be lightly nudged in another direction, by walking into them, to avoid walking directly into danger when hunting for Kitcoons.
+*Ticoon and Catcoons do not get along, be cautious when around Catcoons or they may end up fighting and dying.
+
+  Trivia 
+
+* Kitcoons found will follow the player until they are either abandoned or sent home to a Kitcoon Nursery, though they seem similar to Critters in the fact that they avoid any combat and do not take damage. They are slightly smaller than Critters in appearance, and can follow the player in addition to a Critter.
+
+  Gallery 
+
+<gallery>
+Year of the Catcoon Promo.png|Event Promo art
+Year of the Catcoon Ubdate Promo.png|Update Promo
+DST Year of the Catcoon Update Promo.gif|Promo gif
+Finding Kitcoon.png|Finding a Kitcoon
+Kitcoons.png|All Types of Kitcoons in Their Biomes
+All Kitcoons and Some Items.png|All Kitcoons with Some Event Items
+Kittykit and Kitcoon.png|Kittykit (Left) and Kitcoon (right)
+RWP TotC Altar Concept Art.png|Altar Concept Art from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Kitcoons Concept Art.png|Kitcoons Concept Art from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Kitcoons Concept Art2.png|Final Kitcoons Concept Art from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Red Firecrackers Concept Art.png|Red Pouch Concept Art from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Kitcoon Nursery Concept Art.png|Kitcoon Nursery Concept Art from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Toys Concept Art.png|Toys Concept Art from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Figure Concept Art.png|Figure Concept Art from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Figure Concept Art2.png|Figure Concept Art from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Main menu Concept Art.png|Main menu Concept Art from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Main menu Concept Art2.png|Main menu Concept Art from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Kitcoons animation test.gif|Kitcoons animation test from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Altar animation test.gif|Altar animation test from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Hiding Kitcoons animation test.gif|Hiding Kitcoons animation test from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Hiding Kitcoons animation test2.gif|Hiding Kitcoons animation test from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Walking Kitcoons animation test.gif|Walking Kitcoons animation test from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+RWP TotC Size Kitcoons animation test.gif|Size Kitcoons from ''Rhymes With Play Dev Cast - Year of the Catcoon''
+</gallery>
+
+References
+
+
+
+vi:Year of the Catcoon
+Category:Lunar New Year Events

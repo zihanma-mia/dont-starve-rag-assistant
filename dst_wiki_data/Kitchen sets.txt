@@ -1,0 +1,12 @@
+# Kitchen sets
+
+To start cooking, you need to buy one of the kitchen sets from Mamzi. The kitchen sets are identical to the packaged supplies: each type of set contains the corresponding accessories.
+
+* The boiler set (Cookpot Kit) contains a boiler suspension and a boiler.
+* The Oven Kit contains an oven and a small brazier.
+* The Grill Kit contains a small grill.
+* The Large Grill Kit available from Pipton comes with a large grill.
+
+After unpacking the kit, the items contained in it fall to the ground; from the kit itself, no packaging remains.
+
+vi:Kitchen sets

@@ -1,0 +1,53 @@
+# Seafood Gumbo
+
+'''Seafood Gumbo''' is a Meat Food Item introduced in the ''Shipwrecked'' DLC. It can be cooked in a Crock Pot by adding more than 2.0 units of Fish. It takes 20 seconds to cook and 10 Days to Spoil.
+
+It restores 40 , 37.5  and 20 . The Health and Hunger restoration is comparable to Fishsticks, though the Sanity restoration is much higher. Seafood Gumbo can be given to the Yaarctopus in exchange for a Cloth Sail.
+
+Adding Ice will yield Ceviche instead, unless a Wobster is also added, which will yield Lobster Bisque. Adding Meats value 2.5 or higher will yield Surf 'n' Turf instead. Adding a Wobster and Butter will yield Lobster Dinner instead. Adding exactly 2 Seaweed will yield California Roll instead. Adding a Shark Fin will yield Shark Fin Soup instead. Adding Barnacles will yield Stuffed Fish Heads instead. Adding Meats value 1.5 or higher and Tallbird Egg or Fried Tallbird Egg may yield Bacon and Eggs instead. Adding more than one Monster Foods, such as Jellyfish, may yield Monster Lasagna instead. Adding Corn, single Twig or Mandrake may respectively yield Fish Tacos, Fishsticks or Mandrake Soup instead.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', using at least 1 Eel is mandatory, otherwise the resulting meal will be Surf 'n' Turf which requires 2.5 Meat value. Currently, Eel is the only Fish with a Meat value inferior to its Fish value.
+
+  Prerequisites 
+
+* Requires:link=Fishes
+
+  Recipes 
+
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+
+
+
+
+  Exchange 
+
+
+
+  Trivia 
+
+* Seafood Gumbo was introduced to ''Don't Starve Together'' in the ''Hook, Line, and Inker'' update.
+
+
+
+__NOTOC__
+fr:Gumbo de la mer
+vi:Súp Mướp Tây Hải Sản
+Category:Sanity Boost
+Category:Food
+Category:Crock Pot Recipes
+Category:Perishables
+Category:Healing
+Category:Flammable Objects

@@ -1,0 +1,12 @@
+# Weevole Carapace
+
+&times; 1
+|stack = 40
+|droppedBy = 
+|spawnCode = "weevole_carapace"}}
+
+The '''Weevole Carapace''' is an Item exclusive to the ''Hamlet'' DLC. It is dropped by Weevoles upon death.
+
+Weevole Carapace can be used to make the Weevole Mantle. Although it cannot be eaten, it can be placed in the Crock Pot in order to make Hard Shell Tacos.
+
+ Usage

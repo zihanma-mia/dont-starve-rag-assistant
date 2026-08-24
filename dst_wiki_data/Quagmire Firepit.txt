@@ -1,0 +1,3 @@
+# Quagmire Firepit
+
+Quagmire Firepit - is a structure found early in the game during the Gorge event. It is fueled by logs and is only needed so that Cooking stations can be installed on it.

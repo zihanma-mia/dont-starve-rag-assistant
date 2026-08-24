@@ -1,0 +1,37 @@
+# Neon Quattro
+
+|spawnCode1 = "fish5"
+|spawnCode2 = "fish5_cooked"
+}}
+
+'''Neon Quattro''' are a Fish Food Item introduced in the ''Shipwrecked'' DLC. They can be obtained by stocking Fish Farms with Roe, together with Purple Groupers, Pierrot Fish and Tropical Fish. They can be used in the Crock Pot, and count as 0.5 units of Meat and 1 unit of Fish. They are specifically required to cook the Tropical Bouillabaisse. Neon Quattro cannot be dried using a Drying Rack.
+
+When consumed, they will immediately lower the player's temperature by 8 degrees.
+__NOTOC__
+Cooked Neon Quattro
+A '''Cooked Neon Quattro''' is a Neon Quattro that has been cooked over a Campfire, Fire Pit, Chiminea or dwarf star  It can also be used in various Crock Pot recipes. As with the uncooked variant, Cooked Neon Quattro will lower the player's temperature by 3 degrees when consumed.
+
+ Usage
+
+
+
+
+
+ Trivia
+* Neon Quattro Fish were added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+* According to Wickerbottom, the Neon Quattro is a close relative to the neon tetra, a species of freshwater fish in real life. However, the neon tetra is much smaller than the Neon Quattro appears in the game.
+** The name "Quattro" is most likely a reference to this, with the word ''tetra'' meaning "four" in Greek, and ''quattro'' meaning "four" in Italian.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Neon Quattro on ground.png|Wigfrid standing next to a Neon Quattro and a Cooked Neon Quattro on the ground.
+Fish Farm Neon Quattro.png|A Fish Farm stocking Neon Quattro Fish, visible from the cyan fish on the small sign.
+DS Shipwrecked Home Sea Home Update.png|Neon Quattro as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+vi:Cá Nê-on
+Category:Items
+Category:Fishes
+Category:Meats
+Category:Perishables
+Category:Healing

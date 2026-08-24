@@ -1,0 +1,14 @@
+# Bile-Covered Slop
+
+'''Bile-Covered Slop''' is a Meat Food Item found in the ''Shipwrecked'' DLC. The Tiger Shark will spit some every now and then near its Den to feed Sharkittens.
+
+It can be given to Volcano Altar of Snackrifice to incur its wrath, therefore making eruptions happen sooner during Dry Season. There are many easier options for this purpose, however.
+
+  Trivia 
+* Mobs such as Sea Hounds, Sharkittens, and Doydoys will eat it, despite having no positive benefit.
+
+
+fr:Pâtée couverte de bile
+Category:Food
+Category:Non-Flammable
+Category:Health Loss

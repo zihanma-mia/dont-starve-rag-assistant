@@ -1,0 +1,152 @@
+# Slurtle
+
+)
+|damage = 25
+|attackPeriod = 4
+|attackRange = 2.5
+|walkSpeed = 3
+|drops =  &times;2 <br> (10%)
+|spawnCode = "slurtle"
+|name = Slurtle
+|spawnFrom =  (90%)
+|specialAbility = Eats Minerals.<br/>Can hide in its shell.
+}}
+
+The '''Slurtle''' is a neutral Mob that spawns from Slurtle Mounds found in Caves. They are small and slow, but they have high Health and can retreat into their shells after a number of hits, which absorbs 95% of damage, so they are very difficult to kill. When killed, they drop two Slurtle Slime and Broken Shell or Shelmet. Every once in a while they will drop slime while still alive, similar to how Beefalo drop Manure.
+
+They will consume any Mineral Item, except Marble, when left on the ground. When there aren't any of those rocks around, and the character's inventory has them, the Slurtle will attack the character. A successful hit will knock a rock out of the character's inventory onto the ground (Similar to how Frogs attack), which the Slurtle will then attempt to eat. It will also knock rocks out of a backpack left on the ground or from a nearby chest. Upon eating a rock-type item, there is a chance that it will drop slime. If the player hits a Slurtle while it is chewing its food, the mineral will be dropped back onto the ground.
+
+When consuming a mineral, a Slurtle will regenerate 10 health.
+
+Snurtle
+ &times;2 <br> (75%)
+|spawnCode = "snurtle"
+|name = Snurtle
+|spawnFrom =  (10%)
+|specialAbility = Eats minerals.<br/>Can hide in its shell.
+}}
+
+A '''Snurtle''' is an alternate version of a Slurtle with a different kind of shell, which absorbs 80% of damage. It actively flees from the player and will retreat into its shell instead of attacking back. Upon death, Snurtles drop two Slurtle Slime and sometimes a Snurtle Shell Armor or a Broken Shell. They spawn rarely from Slurtle Mounds. 
+
+As with Slurtles, they eat Minerals except Marble and can be forced out of a Slurtle Mound by hitting the mound. When ignited, a Slurtle or a Snurtle will explode in a few seconds, dealing 300 damage in a small radius. Killing it this way will make it a useful bomb; however, it will not drop any items.
+
+When consuming a mineral, a Snurtle will regenerate 10 health.
+
+
+ Hunting 
+Players can kite Slurtles: strike one a few times, then run in the opposite direction before it can snap. Try not to fight more than three at once, since they're slow and group easily. When fighting a single Slurtle, it's possible to hit it 2-3 times before it has a chance to strike.
+
+Snurtles are rarer than Slurtles but have a large chance to drop Snurtle Shell Armor. Due to their hiding ability and moderately large health, they take some time to kill. For this reason, it is a good idea to fight them when no other creatures (which might join the battle) are nearby.
+
+Like Cave Spiders, one of the easiest ways to kill Snurtles is to simply attack them each time they poke their head out of their shell until their health is worn down. Doing such is also more efficient than any other method - the player will do far less damage whilst they are in the shell, making it more taxing on one's weapons to get a kill. Slurtles will retreat into their shell when the player throws a Boomerang, mitigating most damage, yet still consuming the 10% per throw durability on the Boomerang. Using the Tail o' Three Cats will allow you to stunlock snurtles. Hit the snurtle as it is going into its shell and the whip crack will let you stunlock them with any other weapon, leading to an easy kill.
+
+If the player is not interested in its loot, the fastest, easiest way to dispose of Slurtles is simply lighting them on fire by hitting them with a Torch (doesn't work in single player) or a fire staff. Once lit, the Slurtles will burn, spreading the fire, until they explode.
+
+Below is the number of hits it takes with each weapon to kill a Snurtle or Slurtle when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+! sab="480" |
+! sab="481" |
+! sab="483" |
+! sab="483" |
+! sab="482" |
+
+
+! sab="483" |
+! sab="484" |
+! sab="485" |
+! sab="486" |
+! sab="487" |
+
+
+
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''142'''
+| sab="506" |'''45'''
+| sab="509" |'''36'''
+| sab="512" |'''23'''
+| sab="515" |'''20'''
+| sab="518" |'''17'''
+| sab="521" |'''15'''
+| sab="512" |'''11-21'''
+| sab="515" |'''9 or 14'''
+| sab="524" |'''12'''
+| sab="527" |'''11'''
+| sab="530" |'''10'''
+| sab="533" |'''9'''
+| sab="536" |'''6'''
+| sab="539" |'''1'''
+|-
+! sab="500" |No. of hits for<br />
+| sab="503" |'''48'''
+| sab="506" |'''15'''
+| sab="509" |'''12'''
+| sab="512" |'''8'''
+| sab="515" |'''7'''
+| sab="518" |'''6'''
+| sab="521" |'''5'''
+| sab="524" |'''6-11'''
+| sab="524" |'''3 or 5'''
+| sab="524" |'''4'''
+| sab="527" |'''4'''
+| sab="530" |'''4'''
+| sab="533" |'''3'''
+| sab="536" |'''2'''
+| sab="539" |'''1'''
+|}
+
+ Slime Production
+This guide contains details of what these creatures like to eat, and how this relates to how frequently they produce Slurtle Slime, while this one shows how to farm it.
+
+ Trivia
+* The name "Slurtle" is a portmanteau of "slug" and "turtle", while "Snurtle" is a portmanteau of "snail" and "turtle."
+* Maxwell doesn't remember creating either the Snurtle or Slurtles, and Wickerbottom has never encountered them in her home world, meaning that the creature's origins are a mystery.
+** According to the mural in Metheus Puzzles, this creature may be a descendant or subspecies of The Ancients.
+* Like the Slurtle, the Snurtle won't make a breaking noise (the breaking noise is when a Broken Shell is dropped) when the Shell Armor is dropped upon death.
+* Woodie's quote for the Slurtles ("He's just misunderstood.") may be a reference to his curse and how he consumes wood; similar to how Slurtles (and Snurtles) consume minerals.
+* Even if a Snurtle has no attack damage, it will still bite the other Snurtle/Slurtle each other when they are eating minerals, causing the minerals in theirs inventory to drop out.
+** If a Snurtle attacks a Slurtle that is chewing on minerals, the Snurtle will generally be defeated. 
+** However, if it is a Snurtle being attacked, they will fight over it endlessly unless the player intervenes to stop them.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Snurtleslurtle.jpg|A Slurtle Mound with a Slurtle beside it and a Snurtle fleeing from the player.
+Eatingslurtle.png|A Slurtle eating a rock.
+Slurtlegoo.png|Slurtle eating a rock and dropping Slurtle Slime.
+Slurtlethief.png|A Slurtle attacking Wilson for his Flint.
+Slurtlefight.png|Two Slurtles fighting each other.
+Slurtle Frozen.png|A frozen Slurtle.
+Dead Slurtle.jpg|A dead Slurtle and its loot.
+Snurtle help.png|Snurtles helping Wilson clean up gold.
+Snurtle Frozen.png|Frozen Snurtle.
+Dead Snurtle.png|A dead Snurtle and its loot.
+Earthquake food.png|Slurtles out to eat minerals after an Earthquake.
+Slurtle emoji from official Klei Discord server.png|Snurtle emoji from official Klei Discord server
+</gallery>
+
+
+__NOTOC__
+vi:Slurtle
+ru:Слизнепаха
+pl:Slurtle
+Category:Animals
+Category:Cave Creatures
+Category:Neutral Creatures
+Category:Hiders
+Category:Earthshakers

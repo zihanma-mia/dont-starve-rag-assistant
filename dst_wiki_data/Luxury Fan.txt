@@ -1,0 +1,42 @@
+# Luxury Fan
+
+|tier        = 2
+|durability  = 15 uses
+|perk        = Cools the character down and puts out fires
+|stack       = Does not stack
+|spawnCode   = "featherfan"
+|description = Luxuriously soft, luxuriously large.}}
+
+The '''Luxury Fan''' is a Survival item in the ''Reign of Giants'' DLC. It requires an Alchemy Engine to prototype and costs 5 Down Feathers, 2 Cut Reeds, and 2 Ropes to craft.
+
+When used, it puts out nearby Fires and reduces body temperature of the player by 50°, potentially causing the player to start Freezing if their temperature is low enough and fully dries all the characters nearby. However, it will never reduce the temperature below 2.5° in the ''Shipwrecked'' DLC.
+
+Due to the range of its effect, the Luxury Fan is a good substitute for the Ice Flingomatic to put out fires during Summer, however, if the player starts in Spring, this might be unavailable, due to the Moose/Goose not spawning unless changed in the settings.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', the Luxury Fan will cool down all nearby players when used. Additionally, it will never reduce the temperature below 2.5°.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Flamboyant Fan Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Flamboyant Fan'''<br>''Everyone will be blown away by this fancy feathered fan.''<br>See ingame
+</gallery>
+
+  Trivia 
+* The Luxury Fan used to be called the "Down Thermantidote" and was directly dropped by the Moose/Goose.
+** Thermantidote is a portmanteau of the words "Thermal" and "Antidote".
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Webber uses Thermantidote.png|Webber using the Luxury Fan.
+File:AccurateLuxuryFan.jpg|The Luxury Fan's range. 1.5 tiles or 6 walls.
+Luxury Fan Range.png|The Luxury Fan's range; a rough estimate.
+</gallery>
+
+
+Category:Items
+Category:Cooling
+Category:Survival Tab
+Category:Science
+Category:Limited use

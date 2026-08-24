@@ -1,0 +1,97 @@
+# Lamps Tab
+
+thumb|104x104px|Tab Icon.
+The '''Lamps Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab. All Lamps emit light.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Lamps Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Fringe Lamp || 32px|link=Oinc×8 || ''"A fringe benefit."'' || deco_lamp_fringe
+|-
+|colspan="4"| 
+|-
+| 32px<br>Stainglass Lamp || 32px|link=Oinc×8 || ''"No stain on your reputation."'' || deco_lamp_stainglass
+|-
+|colspan="4"| 
+|-
+| 32px<br>Downbridge Lamp || 32px|link=Oinc×8 || ''"Add some color to your light."'' || deco_lamp_downbridge
+|-
+|colspan="4"| 
+|-
+| 32px<br>Dual Embroidered Lamp || 32px|link=Oinc×8 || ''"Roses, roses all the way."'' || deco_lamp_2embroidered
+|-
+|colspan="4"| 
+|-
+| 32px<br>Ceramic Lamp || 32px|link=Oinc×8 || ''"Everything's coming up roses."'' || deco_lamp_ceramic
+|-
+|colspan="4"| 
+|-
+| 32px<br>Glass Lamp || 32px|link=Oinc×8 || ''"Glass-ic."'' || deco_lamp_glass
+|-
+|colspan="4"| 
+|-
+| 32px<br>Dual Fringes Lamp || 32px|link=Oinc×8 || ''"More fringe benefits."'' || deco_lamp_2fringes
+|-
+|colspan="4"| 
+|-
+| 32px<br>Candelabra Lamp || 32px|link=Oinc×8 || ''"Light the flames."'' || deco_lamp_candelabra
+|-
+|colspan="4"| 
+|-
+| 32px<br>Elizabethan Lamp || 32px|link=Oinc×8 || ''"Can belong to someone not named Elizabeth."'' || deco_lamp_elizabethan
+|-
+|colspan="4"| 
+|-
+| 32px<br>Gothic Lamp || 32px|link=Oinc×8 || ''"Street chic."'' || deco_lamp_gothic
+|-
+|colspan="4"| 
+|-
+| 32px<br>Orb Lamp || 32px|link=Oinc×8 || ''"Sphere-ious."'' || deco_lamp_orb
+|-
+|colspan="4"| 
+|-
+| 32px<br>Bellshade Lamp || 32px|link=Oinc×8 || ''"A gloomier light."'' || deco_lamp_bellshade
+|-
+|colspan="4"| 
+|-
+| 32px<br>Crystals Lamp || 32px|link=Oinc×8 || ''"Dire yet luminous."'' || deco_lamp_crystals
+|-
+|colspan="4"| 
+|-
+| 32px<br>Upturn Lamp || 32px|link=Oinc×8 || ''"Uplifting."'' || deco_lamp_upturn
+|-
+|colspan="4"| 
+|-
+| 32px<br>Dual Upturn Lamp || 32px|link=Oinc×8 || ''"Double the cones."'' || deco_lamp_2upturns
+|-
+|colspan="4"| 
+|-
+| 32px<br>Spool Lamp || 32px|link=Oinc×8 || ''"A timber table lamp."'' || deco_lamp_spool
+|-
+|colspan="4"| 
+|-
+| 32px<br>Edison Lamp || 32px|link=Oinc×8 || ''"Bare bones and bare bulbed."'' || deco_lamp_edison
+|-
+|colspan="4"| 
+|-
+| 32px<br>Adjustable Lamp || 32px|link=Oinc×8 || ''"Accommodating illumination."'' || deco_lamp_adjustable
+|-
+|colspan="4"| 
+|-
+| 32px<br>Right Angle Lamp || 32px|link=Oinc×8 || ''"Boxy bulbed."'' || deco_lamp_rightangles
+|-
+|colspan="4"| 
+|-
+| 32px<br>Fancy Lamp || 32px|link=Oinc×8 || ''"A dash of gold."'' || deco_lamp_hoofspa
+|-
+|colspan="4"| 
+|}
+
+Category:Game Tabs

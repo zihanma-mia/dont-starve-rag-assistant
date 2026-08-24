@@ -1,0 +1,102 @@
+# Clockwork Knight
+
+|damage = 40
+|drops = '''24px|link=Gears&times;2'''
+|attackPeriod = 2
+|walkSpeed = 5
+|spawnFrom =  ()
+|spawnCode = "knight"
+}}
+
+The '''Clockwork Knight''' is a hostile Mob that protects the Wooden Thing in Sandbox Mode or certain places in Adventure Mode. It also spawns from a mined Maxwell Statue in the Adventure Mode chapter, ''Epilogue''. It is one of the Chess Monsters guarding the Chess Biome.
+__NOTOC__
+ Behavior
+A Knight's main purpose is to guard the Wooden Thing. They are seen sleeping near it along with some Clockwork Bishops and a Clockwork Rook. When a mob or the player gets close, the Knight will stand up and stare at the creature, and if the creature gets close enough, the Knight will do a war cry and charge at it, using its springy neck to headbutt when it gets close. The Knight will then attempt to kite. If the knight is followed, it will usually try to headbutt once more, then it will do its war cry again. The Knight cannot be stun-locked and does not respawn.
+
+ Hunting 
+Unlike other Chess Pieces, there is nothing spectacular in a Clockwork Knight's abilities and it is overall the easiest one to defeat, the easiest way to kill Knights is by kiting them. When in groups, it is recommended to separate one from the rest of the group, killing it, then separating another. As they usually do their battle cry before attempting to attack again, players may find it effective to attack a Knight while it is doing this, then backing away as soon as it tries to headbutt the player.
+
+Befriending at least 5 Pigs can easily kill all the Knights and other Clockwork Monsters around the Wooden Thing. Alternatively, the attacks of the Clockwork Rook will damage them. With a bit of timing and luck, a Rook can be used to destroy the other Clockwork Monsters. When trying to kill a Knight for its Gears, a death by fire will cause it to drop Ashes.
+
+Below is the number of hits it takes with each weapon to kill Clockwork Knights when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+! sab="480" |
+! sab="481" |
+! sab="483" |
+! sab="483" |
+! sab="482" | 
+
+ 
+
+ 
+! sab="484" |
+! sab="487" |
+! sab="488" |
+! sab="489" |
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''71'''
+| sab="506" |'''23'''
+| sab="509" |'''18'''
+| sab="512" |'''12'''
+| sab="515" |'''10'''
+| sab="518" |'''9'''
+| sab="521" |'''8'''
+| sab="524" |'''6-11'''
+| sab="524" |'''5 or 7'''
+| sab="524" |'''6'''
+| sab="527" |'''5'''
+| sab="530" |'''3'''
+| sab="533" |'''2'''
+| sab="536" |'''1'''
+|}
+
+ Trivia
+* The Clockwork Knight was introduced in ''A Little Rain Must Fall'' update.
+*The Clockwork Knight has a random chance to do a battle cry before attacking.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Clockwork Front.png|Head-on view of a Clockwork Knight.
+Clockwork Back.png|Back view of a Clockwork Knight.
+Clockwork Sleeping.png|A Clockwork Knight resting.
+Chess Biome ingame.png|Willow is surrounded by eight Clockwork Knights in Adventure Mode.
+Knight Charge.jpg|A Knight charging before attacking.
+Dead Knight.jpg|A dead Knight.
+Knight Ice.jpg|A frozen Knight.
+Knights.PNG|Four Knights protecting the Wooden Thing in an old version of the game.
+A Little Rain Must Fall.jpg|Clockwork Knight as seen in the poster for ''A Little Rain Must Fall'' update.
+Art Stream 33 Clockwork Monsters.png|A Clockwork Knight as seen in a drawing from Art Stream # 33.
+Broken Clockworks before revision.jpg|Older versions of Broken Clockworks.
+Mob concept art.jpg|Clockwork knight concept art
+Don't Starve Concept Art 2.jpg|Clockwork knight concept art
+
+Don't Starve Concept Art 3.jpg|Clockwork knight concept art
+</gallery>
+
+
+Category:Monsters
+Category:Mobs
+Category:Clockwork Monsters
+Category:Hostile Creatures
+Category:Non-Renewable
+Category:Followers
+Category:Ruins Creatures
+Category:Surface Creatures
+Category:Multipage articles

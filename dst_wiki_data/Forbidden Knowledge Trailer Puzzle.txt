@@ -1,0 +1,385 @@
+# Forbidden Knowledge Trailer Puzzle
+
+In the ''Insanity!'' and ''A Winter's Tale'' trailers, clues could be found that eventually led to the (hidden at the time) ''Forbidden Knowledge'' cinematic.
+
+ Trailer Cyphers 
+In the trailer for the "Insanity" update, shots of letters occasionally flash by. In total there are three such frames in the middle of each of which there is a yellow letter (M,A,X)
+<gallery type="slideshow" position="right" hideaddbutton="true">
+letters A.png
+letters X.png
+letters M.jpg
+</gallery>
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 250px; height: 250px;"
+|
+<p style="text-align:center;">K</p>
+| style="text-align:center;" |W
+| style="text-align:center;" |U
+| style="text-align:center;" |N
+| style="text-align:center;" |V
+| style="text-align:center;" |P
+| style="text-align:center;" |G
+| style="text-align:center;" |U
+| style="text-align:center;" |E
+|-
+| style="text-align:center;" |P
+| style="text-align:center;" |E
+| style="text-align:center;" |P
+| style="text-align:center;" |K
+| style="text-align:center;" |C
+| style="text-align:center;" |D
+| style="text-align:center;" |Y
+| style="text-align:center;" |Y
+| style="text-align:center;" |P
+|-
+| style="text-align:center;" |O
+| style="text-align:center;" |I
+| style="text-align:center;" | R
+| style="text-align:center;" |I
+| style="text-align:center;" |L
+| style="text-align:center;" |M
+| style="text-align:center;" |U
+| style="text-align:center;" |T
+| style="text-align:center;" |B
+|-
+| style="text-align:center;" |L
+| style="text-align:center;" |I
+| style="text-align:center;" |P
+| style="text-align:center;" |L
+| style="text-align:center;" |Z
+| style="text-align:center;" |F
+| style="text-align:center;" |E
+| style="text-align:center;" |P
+| style="text-align:center;" |N
+|-
+| style="text-align:center;" |D
+| style="text-align:center;" |A
+| style="text-align:center;" |R
+| style="text-align:center;" |P
+| style="text-align:center;" |'''M'''
+| style="text-align:center;" |U
+| style="text-align:center;" |C
+| style="text-align:center;" |Y
+| style="text-align:center;" |N
+|-
+| style="text-align:center;" |D
+| style="text-align:center;" |R
+| style="text-align:center;" |H
+| style="text-align:center;" |M
+| style="text-align:center;" |H
+| style="text-align:center;" |V
+| style="text-align:center;" | L
+| style="text-align:center;" |A
+| style="text-align:center;" |T
+|-
+| style="text-align:center;" |V
+| style="text-align:center;" |P
+| style="text-align:center;" |O
+| style="text-align:center;" |C
+| style="text-align:center;" |T
+| style="text-align:center;" |N
+| style="text-align:center;" |F
+| style="text-align:center;" |M
+| style="text-align:center;" |X
+|-
+| style="text-align:center;" |O
+| style="text-align:center;" |D
+| style="text-align:center;" |L
+| style="text-align:center;" |N
+| style="text-align:center;" |E
+| style="text-align:center;" |P
+| style="text-align:center;" |C
+| style="text-align:center;" |I
+| style="text-align:center;" |V
+|-
+| style="text-align:center;" |C
+| style="text-align:center;" |W
+| style="text-align:center;" |G
+| style="text-align:center;" |Z
+| style="text-align:center;" |X
+| style="text-align:center;" |H
+| style="text-align:center;" |E
+| style="text-align:center;" | K
+| style="text-align:center;" |A
+|}
+
+
+
+25 seconds in
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 250px; height: 250px;"
+| style="text-align:center;" | M
+| style="text-align:center;" |M
+| style="text-align:center;" |Y
+| style="text-align:center;" |T
+| style="text-align:center;" |G
+| style="text-align:center;" |I
+| style="text-align:center;" |G
+| style="text-align:center;" |M
+| style="text-align:center;" |J
+|-
+| style="text-align:center;" |T
+| style="text-align:center;" |Y
+| style="text-align:center;" |U
+| style="text-align:center;" |B
+| style="text-align:center;" |Y
+| style="text-align:center;" |X
+| style="text-align:center;" |F
+| style="text-align:center;" |F
+| style="text-align:center;" |F
+|-
+| style="text-align:center;" |T
+| style="text-align:center;" |J
+| style="text-align:center;" |Q
+| style="text-align:center;" |I
+| style="text-align:center;" |P
+| style="text-align:center;" |A
+| style="text-align:center;" |A
+| style="text-align:center;" |Q
+| style="text-align:center;" |B
+|-
+| style="text-align:center;" |L
+| style="text-align:center;" |B
+| style="text-align:center;" |B
+| style="text-align:center;" |V
+| style="text-align:center;" |B
+| style="text-align:center;" |Z
+| style="text-align:center;" |E
+| style="text-align:center;" |W
+| style="text-align:center;" |W
+|-
+| style="text-align:center;" |S
+| style="text-align:center;" |F
+| style="text-align:center;" | L
+| style="text-align:center;" |I
+| style="text-align:center;" |
+'''A'''
+| style="text-align:center;" |K
+| style="text-align:center;" |D
+| style="text-align:center;" |W
+| style="text-align:center;" |Y
+|-
+| style="text-align:center;" |J
+| style="text-align:center;" |Q
+| style="text-align:center;" |U
+| style="text-align:center;" |Z
+| style="text-align:center;" |C
+| style="text-align:center;" |V
+| style="text-align:center;" |C
+| style="text-align:center;" |Q
+| style="text-align:center;" |V
+|-
+| style="text-align:center;" |V
+| style="text-align:center;" |N
+| style="text-align:center;" |L
+| style="text-align:center;" |B
+| style="text-align:center;" |G
+| style="text-align:center;" |Z
+| style="text-align:center;" |E
+| style="text-align:center;" |V
+| style="text-align:center;" |D
+|-
+| style="text-align:center;" |E
+| style="text-align:center;" |J
+| style="text-align:center;" |E
+| style="text-align:center;" |D
+| style="text-align:center;" |N
+| style="text-align:center;" |K
+| style="text-align:center;" |A
+| style="text-align:center;" |G
+| style="text-align:center;" |G
+|-
+| style="text-align:center;" |F
+| style="text-align:center;" | G
+| style="text-align:center;" |I
+| style="text-align:center;" |Y
+| style="text-align:center;" |V
+| style="text-align:center;" |X
+| style="text-align:center;" |H
+| style="text-align:center;" |J
+| style="text-align:center;" |H
+|}
+
+
+
+53 seconds in
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 250px; height: 250px;"
+|
+<p style="text-align:center;">M</p>
+| style="text-align:center;" |J
+| style="text-align:center;" |J
+| style="text-align:center;" |G
+| style="text-align:center;" |A
+| style="text-align:center;" |O
+| style="text-align:center;" |A
+| style="text-align:center;" |A
+| style="text-align:center;" |O
+|-
+|
+<p style="text-align:center;">O</p>
+| style="text-align:center;" |Z
+|
+<p style="text-align:center;">L</p>
+| style="text-align:center;" |B
+| style="text-align:center;" |B
+| style="text-align:center;" |B
+| style="text-align:center;" |B
+| style="text-align:center;" |F
+| style="text-align:center;" |K
+|-
+|
+<p style="text-align:center;">D</p>
+| style="text-align:center;" |G
+|
+<p style="text-align:center;">V</p>
+| style="text-align:center;" |L
+| style="text-align:center;" |Q
+| style="text-align:center;" |P
+| style="text-align:center;" |C
+| style="text-align:center;" |O
+| style="text-align:center;" |A
+|-
+|
+<p style="text-align:center;">Q</p>
+| style="text-align:center;" |W
+|
+<p style="text-align:center;">N</p>
+| style="text-align:center;" |R
+| style="text-align:center;" |M
+| style="text-align:center;" |H
+| style="text-align:center;" |F
+| style="text-align:center;" |L
+| style="text-align:center;" |L
+|-
+|
+<p style="text-align:center;">V</p>
+| style="text-align:center;" |P
+|
+<p style="text-align:center;">Y</p>
+| style="text-align:center;" |Z
+|
+<p style="text-align:center;">'''X'''</p>
+| style="text-align:center;" |D
+| style="text-align:center;" |Q
+| style="text-align:center;" |E
+| style="text-align:center;" |Z
+|-
+|
+<p style="text-align:center;">J</p>
+| style="text-align:center;" |Z
+|
+<p style="text-align:center;">E</p>
+| style="text-align:center;" |I
+| style="text-align:center;" |U
+| style="text-align:center;" |M
+| style="text-align:center;" |I
+| style="text-align:center;" |H
+| style="text-align:center;" |Z
+|-
+|
+<p style="text-align:center;">V</p>
+| style="text-align:center;" |R
+|
+<p style="text-align:center;">G</p>
+| style="text-align:center;" |F
+| style="text-align:center;" |D
+| style="text-align:center;" |P
+| style="text-align:center;" |Z
+| style="text-align:center;" |C
+| style="text-align:center;" |W
+|-
+|
+<p style="text-align:center;">Q</p>
+| style="text-align:center;" |P
+|
+<p style="text-align:center;">T</p>
+| style="text-align:center;" |P
+| style="text-align:center;" |X
+| style="text-align:center;" |K
+| style="text-align:center;" |C
+| style="text-align:center;" |K
+| style="text-align:center;" |A
+|-
+|
+<p style="text-align:center;">J</p>
+| style="text-align:center;" | D
+| 
+<p style="text-align:center;">Z</p>
+| style="text-align:center;" |N
+| style="text-align:center;" |E
+| style="text-align:center;" |Y
+| style="text-align:center;" |D
+| style="text-align:center;" |I
+| style="text-align:center;" |L
+|}
+
+Blueprint Page
+In the ''A Winter's Tale'' update trailer, Morse Code can be heard, and when translated, says "Their end is your beginning". This corresponds to the five character deaths seen near the end of the video. In order, they are.
+#We'''s'''
+#Wend'''y'''
+#WX-7'''8'''
+#Willo'''w'''
+#Wilso'''n'''
+[https://forums.kleientertainment.com/forums/topic/10073-dont-starve-update-trailer-a-winters-tale/?do=findComment&comment=91568 Kevin also suggested to the players on the forums]:"All of the playable characters' names begin with W, but their ends are all unique letters or numbers. I can't remember if that bit was intentional.""Wes was the first to die. Wilson was the last. There was stuff that happened between. And all the while the jaunty tune played on."
+By taking the last letter of each character, in order of their deaths, a link is created which leads to [https://web.archive.org/web/20130320025057/http://www.dontstarvegame.com/science/explore/me.html this page]. Take the three letters on the blueprint, and replace "me.html" with the corresponding letter to create new links: [http://www.dontstarvegame.com/science/explore/M M], [http://www.dontstarvegame.com/science/explore/A A], and [http://www.dontstarvegame.com/science/explore/X X]. These three pages each produce seemingly indecipherable, long pages of gibberish.
+center|thumb|614x614px
+
+ Deciphering the Code
+In actuality, the three pages of text are save files for the game. Loading them up will produce three worlds (in the then-incomplete Adventure Mode), each containing an odd structure of walls somewhere on the island. The walls are mostly stone, with the occasional wood wall. These structures match up with the cyphers found earlier, with each set of walls corresponding to the cypher with the same letter at its center as the link that generated the world. If the walls are oriented correctly, the letters matching up with the wood walls will spell a message when the letters are arranged in order- individual cyphers have their letters lined up from the order they are read in (in the traditional left-to-right, up-to-down format), and sets are placed in the order their cyphers came in: MAX. 
+In themselves, the player spawns on a structure that is a circle of fire pits. The required structures are in the swamps and are surrounded by a tooth traps. Next to the structure you can also find a Teleportato that teleports to the normal adventure world
+<gallery>
+Forbidden Knowledge structure M.jpg|structure on M world
+Forbidden Knowledge structure A.jpg|structure on A world
+Forbidden Knowledge structure X.jpg|structure on X world
+Forbidden Knowledge structure M.jpg|structure on M world
+Forbidden Knowledge structure A.jpg|structure on A world
+Forbidden Knowledge structure X.jpg|structure on X world
+Forbidden Knowledge map M.jpg|M world map
+Forbidden Knowledge map X.jpg|X world map
+Forbidden Knowledge Teleportato.jpg|Teleportato
+</gallery>
+This spells HOWITALLBEGAN ("How it all began"), which is for another hidden link. This link leads to [https://web.archive.org/web/20140302113655/http://www.dontstarvegame.com/science/eureka.html this page], which contains the ''Forbidden Knowledge'' video.
+
+Concept Art Page
+Another link is hidden in the scene where Wilson receives knowledge from the radio (0:40), which leads [http://www.dontstarvegame.com/science/eureka.html this page], which in turn leads to a (now taken down) page of concept art. (Web Archive link [https://web.archive.org/web/20130319113220/http://www.dontstarvegame.com/gallery/concept-art here])
+center|thumb|432x432px
+center|thumb|482x482px
+
+There is also Maxwell's message:"
+
+''My, aren’t you clever? You found all of the clues and made your way here. I am both impressed with and repulsed by your perseverance. Or maybe someone told you how to get here. In which case, I am even more impressed! Convincing others to do all of your hard work is the mark of a true intellect.''
+
+''So long as you are here, I have something to share with you. What is the point of doing anything if there is no reward attached?''
+
+''What you have seen so far isn’t the first vision of torment for poor Wilson. In fact, it’s not even the first Wilson. These things are matter of trial and error, you see. Failure and repetition. Death and... well, more death. Mostly his, thankfully.''
+
+''My “associates” at Klei Entertainment have been so kind as to provide us with these early visions of what they so quaintly call “Don’t Starve”. Some of these images did not suit the whims of my taste on a particular day. Others, I am holding in reserve for further adventures.''
+
+''Honestly, sometimes I just make them do things to watch them scurry about. You mortals are quite entertaining!''
+
+''Farewell for now, friends. I have enjoyed our little cat-and-mouse game. We shall have to do this again!''
+
+''-Maxwell''"
+
+ Gallery
+<gallery>
+Concept 1.jpg|Wilson Design
+Concept 2.jpg|Wilson Design
+Concept 3.jpg|Wilson - Before and After
+Wilson and Willow Concept Art.jpg|Concept Art - Wilson and Willow
+Concept 4.jpg|Wilson and Rats
+Concept 5.jpg|Visual Design
+Concept 6.jpg|Visual Design Crazy
+Concept 7.jpg|Visual Design 2
+Concept 8.png|The Offering
+Concept 9.jpg|Swamp Splash Screen
+Concept 10.jpg|Splash Screen
+Concept 11.jpg|Rafts and Caves
+Concept 12.jpg|Pigmen and Wilson
+Pigman Concept Art.jpg|Pigmen - Detailed
+Krampus Concept Art.jpg|Krampus Silhouettes
+Concept 13.jpg|Full of Hot Air
+Concept 14.jpg|Fast Food
+Concept 15.jpg|Creeps
+</gallery>
+Category:Supplemental material
+Category:Puzzles

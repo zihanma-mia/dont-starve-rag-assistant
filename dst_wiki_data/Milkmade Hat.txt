@@ -1,0 +1,44 @@
+# Milkmade Hat
+
+over 4 minutes.
+|sanityRestored= -1.33 / minute<br>(+1.33/min )
+|spawnCode = "batnosehat"
+|priority = 55
+|cooktime = 40 seconds
+|stack = Does not stack
+}}
+
+The '''Milkmade Hat''' is an item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is obtained by cooking 1 raw Naked Nostrils, 1 raw Kelp Fronds, 1 Dairy, and due to its high priority any filler except Collected Dust. It takes 40 seconds to cook and will only perish while equipped. 
+
+It restores 3.9  every 5 seconds for a total of 187.5 over 4 minutes at the cost of 1.33 /minute (Wurt instead receives 1.33 /minute). 
+
+Despite being a crock pot dish, it cannot be put in Warly's Portable Seasoning Station.  Wigfrid will refuse to equip it. Spore bombs thrown by Toadstool can reduce its perish time.  
+
+  Prerequisites 
+
+* Requires: link=Naked Nostrils
+* Requires: link=Kelp Fronds
+* Requires: link=Dairy
+* Excludes: link=Collected Dust
+
+  Recipe 
+
+
+
+  Tips 
+
+* Because the recipe allows every food group as a filler, except Collected Dust specifically, it's best to use a twig for simplicity 
+
+  Trivia 
+
+* The Milkmade Hat was introduced in the ''Forgotten Knowledge'' update.
+* Despite being a hat, it still counts as food. As such, Wortox will still only benefit 50% from it.
+
+
+vi:Mũ Truyền Sữa
+Category:Crock Pot Recipes
+Category:Items
+Category:Equipable Items
+Category:Sanity Loss
+Category:Sanity Boost
+Category:Food

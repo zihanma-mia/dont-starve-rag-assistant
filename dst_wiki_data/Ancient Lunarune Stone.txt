@@ -1,0 +1,26 @@
+# Ancient Lunarune Stone
+
+<tabber>
+|-|First=
+
+|-|Second=
+
+|-|Third=
+
+|-|Fourth=
+
+|-|Fifth=
+
+</tabber>
+The '''Ancient Lunarune Stones''' are Structures exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They can be found in the Ancient Archive biome. Their only purpose is to be examined by the player to reveal a part of the Ancient Civilization history.
+
+  Trivia 
+
+* The Ancient Lunarune Stones were introduced in the ''Forgotten Knowledge'' update.
+* Only Wickerbottom, Maxwell, and Wortox are able to understand the stones to some extent, and have different quotes for each.
+
+
+
+Category:Lore
+Category:Return of Them
+Category:Structures

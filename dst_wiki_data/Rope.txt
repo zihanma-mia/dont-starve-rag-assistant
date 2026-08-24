@@ -1,0 +1,216 @@
+# Rope
+
+|ingredient1 = Cut Grass
+|multiplier1 = 3
+|description= Tightly woven coils of usefulness.
+|burnTime = 90/45 sec
+|droppedByRoG = (1% &times;3)
+|droppedBySW =(  
+|droppedByHam =  (, 2%), (),()
+|stack = 20
+|spawnCode = "rope"
+}}
+
+'''Rope''' is a Refined Item crafted with 3 Cut Grass. A Science Machine is required to unlock the recipe. Ropes can be used to craft various Tools, Structures, Survival items, and Weapons. It can also be used to refuel a Fire Pit by 90 seconds or a Campfire by 45 seconds.
+
+Ropes can sometimes be found around Fallen Survivors Set Pieces.
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' DLC and ''Don't Starve Together'', Ropes can be found in Tumbleweeds.
+
+In the ''Shipwrecked'' DLC, Rope can also be acquired by Hammering Crates.
+
+In the ''Hamlet'' DLC, Rope can also be acquired by Hammering A Smashing Pot. Both kinds of Hanging Vines drop one, too.
+
+  Crafting Recipes 
+
+'''Tools''':
+
+
+
+
+
+
+
+'''Light:'''
+
+
+
+
+
+'''Survival:'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''Food:'''
+
+
+
+
+
+
+
+'''Science:'''
+
+
+
+'''Fight:'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''Structures:'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''Magic:'''
+
+
+
+
+
+
+
+'''Dress:'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''Nautical:'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''Seafaring:'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''Celestial:'''
+
+
+
+'''Spider Care:'''
+
+
+
+'''Other:'''
+
+
+
+  Trivia 
+
+* In the old research system, the research cost of a Rope was 30.
+* In older versions of the game, rope used to fuel fires with as much energy as boards would (360/180 seconds). However, that was fixed to give the same amount as 3 cut grass.
+
+
+
+Category:Fuel
+Category:Refine Tab
+Category:Refined Materials Filter
+Category:Flammable Objects
+
+zh:绳索
+de:Seil
+vi:Dây Thừng
+ru:Верёвка
+pt:Corda (Rope)

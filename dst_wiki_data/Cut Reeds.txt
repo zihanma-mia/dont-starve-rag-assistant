@@ -1,0 +1,66 @@
+# Cut Reeds
+
+)
+|hungerRestored = 4.6875
+|affectsOnly =  ()
+|burnTime = 30/15 sec
+|stack = 40
+|droppedBy = <br>( () (7%) )<br>( )
+|spawnCode = "cutreeds"
+}}
+
+'''Cut Reeds''' are an item obtained by harvesting Reeds that grow in Swamps. Reeds can be refined into Papyrus and are a crafting ingredient for a Blow Dart, Sleep Dart, Fire Dart and Pan Flute. Reeds grow back after 3 days from being picked, but they will not grow in Winter.
+
+ Downloadable Content
+
+In the ''Reign of Giants'' DLC, there is an alternative method of obtaining Cut Reeds: by destroying Tumbleweeds. There is a 1% chance of it dropping from the 3 possible drops. Also, a friendly Catcoon can gift the player Cut Reeds.
+
+In the ''Hamlet'' DLC, Cut Reeds can only be gathered by using a Boat, as Reeds grow on the water in the Lily Pond Biome.
+
+ Don't Starve Together
+
+Reeds can also be harvested from the Rocky Beach biome on the Lunar Island.
+
+Monkeytails are another source of Cut Reeds that can be transplanted near one's base for easy harvesting.
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fr:Roseaux coupés
+Category:Resources
+Category:Fuel
+Category:Flammable Objects
+Category:Beefalo Foods
+Category:Non-Survivor Foods

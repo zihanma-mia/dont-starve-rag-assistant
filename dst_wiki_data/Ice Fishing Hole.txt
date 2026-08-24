@@ -1,0 +1,18 @@
+# Ice Fishing Hole
+
+The '''Ice Fishing Hole''' is a naturally spawning object exclusive to ''Don't Starve Together''. It can be found on an Ice Floe in the Rough Ocean. When fishing in it with a Sea Fishing Rod, some Ocean Fishes can be obtained. It will also spawn the Frostjaw on the 4th fishing attempt.
+
+  Trivia 
+
+* The Ice Fishing Hole was introduced in the ''Skill Spotlight: Wigfrid & Willow'' update.
+
+  Gallery 
+
+<gallery>
+Ice Fishing Hole Animation.gif|Animation of the Ice Fishing Hole.
+Wilson fishing in an Ice Fishing Hole.png|Wilson fishing in an Ice Fishing Hole.
+</gallery>
+
+
+Category:Naturally Spawning Objects
+Category:Mob Spawning Entities

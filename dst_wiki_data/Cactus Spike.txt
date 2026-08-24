@@ -1,0 +1,21 @@
+# Cactus Spike
+
+|durability = 5 Uses
+|droppedBy = 
+|stack = Does not stack
+|spawnCode = "needlespear"
+}}
+
+The '''Cactus Spike''' is a Weapon introduced in the ''Shipwrecked'' DLC. It is obtained by destroying an Elephant Cactus, found on the Volcano. It does 17 damage per hit and only lasts 5 uses. It can also be used to craft the Cactus Armor.
+
+  Usage 
+
+
+
+
+Category:Weapons
+Category:Melee Weapons
+Category:Equipable Items
+Category:Limited use
+Category:Non-Flammable
+Category:Non-Renewable

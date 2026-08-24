@@ -1,0 +1,36 @@
+# Pierrot Fish
+
+|spawnCode1 = "fish4"
+|spawnCode2 = "fish4_cooked"
+}}
+
+'''Pierrot Fish''' are a Fish Food Item introduced in the ''Shipwrecked'' DLC. They can be obtained by stocking Fish Farms with Roe, together with Purple Groupers, Neon Quattro Fish and Tropical Fish. They can be used in the Crock Pot, and count as 0.5 units of Meat and 1 unit of Fish. They are specifically required to cook the Tropical Bouillabaisse. Pierrot Fish cannot be dried using a Drying Rack.
+
+When consumed, Pierrot Fish grant the player a speed increase of 1 and greatly accelerate the rate at which their wetness decreases for 30 seconds. The speed bonus will stack with the bonus from Purple Groupers and other sources, but will not stack with the bonus from Tropical Bouillabaisse.
+__NOTOC__
+Cooked Pierrot Fish
+A '''Cooked Pierrot Fish''' is a Pierrot Fish that has been cooked over a Campfire, Fire Pit, Chiminea or Star. It can also be used in various Crock Pot recipes. Cooked Pierrot Fish grants the same buffs as the uncooked variant.
+
+ Usage
+
+
+
+
+
+ Trivia
+* Pierrot Fish were added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+* The name is a reference to Pierrot, a stock character in ''commedia dell'arte'' - essentially a clown.  Most likely the appearance is based on a clownfish.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Pierrot Fish on ground.png|Walani standing next to a Pierrot Fish and a Cooked Pierrot Fish on the ground.
+Fish Farm Pierrot Fish.png|A Fish Farm stocking Pierrot Fish, visible from the yellow fish on the small sign.
+DS Shipwrecked Home Sea Home Update.png|Pierrot Fish as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+vi:Cá Hề
+Category:Items
+Category:Fishes
+Category:Meats
+Category:Perishables
+Category:Healing

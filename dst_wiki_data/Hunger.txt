@@ -1,0 +1,136 @@
+# Hunger
+
+thumb
+
+
+
+'''Hunger''' is one of the primary game mechanics, as it's the measurement which determines whether or not the character is starving. As a character gets hungrier, this meter will empty, and the stomach pictured will shrivel.
+
+The default maximum hunger for characters is measured at 150, though many characters have different maximum hunger amounts:
+
+* Wolfgang (300) (200 )
+* WX-78 (100-200) (150-200 )
+* Wes (113) (75 )
+* Wagstaff (225)
+* Wigfrid (120) 
+* Webber (175) 
+* Walani (200) 
+* Warly (250) 
+* Wilbur (175) 
+* Wilba (200) 
+* Wortox (175) 
+* Wurt (200-250) 
+* Walter (110) 
+* Wanda (175) 
+
+Hunger drains at 9.375 points per minute or 75 points per game day, except for: 
+* Walani , drain hunger 10% faster (10.3125 or 82.5)
+* Warly , drain hunger 33% faster (11.25 or 99.75)
+*Wilbur , drain hunger 33% faster (11.25 or 99.75) <u>only</u> when running on all fours
+*Warly , drain hunger 20% faster (11.25 or 90)
+*Wes (singleplayer only), drain hunger 25% faster (12.46875 or 93.75)
+* Wormwood , drain hunger 0%, 33%, 66%, 100% faster (9.375, 11.25, 15.5625, 18.75 or 75, 99.75, 124.6, 150)
+*Wormwood , drain hunger 0%, 6%, 13%, 20% faster (9.375, 9.9375, 10.59375, 11.25 or 75, 79.5, 84.75, 90)
+* Wolfgang (singleplayer only), drain hunger from 0 to 200% faster (from 9.375 to 28.125 or from 75 to 225)
+* Wilba in her Werepig form , drain hunger 400% faster (46.875 or 375)
+Hunger drain can also be slowed or accelerated:
+* To 60% of base rate by equipping a Belt of Hunger
+* To 75% of base rate by wearing the Hibearnation Vest 
+* To 80% of base rate by poisoning 
+* To 75% of base rate by equipping Funcap 
+* If a Slurper jumps onto the player it will start draining 3 points of hunger every 2 seconds and keep doing so, until it's detached from the head slot.
+* Walter  loses only half the normal hunger when Sleeping.
+* Winona  will drain 5 hunger when she speed-crafts something.
+*Wolfgang  has faster hunger drain when using the Mighty Gym.
+*WX-78  has 20% slower hunger drain when using the Super-Gastrogain Circuit.
+
+thumb|Wilson's belly growling|right
+When the Hunger meter is emptied, Health will begin to drain at 1.25 points per second until something is eaten or the character dies. Most food will restore the Hunger meter when eaten. The amount restored depends on the food eaten; cooked food typically restores more than raw food. Some food also has the potential to decrease Hunger, Sanity, or Health. Also, when going to sleep in a Straw Roll, Fur Roll, Tent, or a Siesta Lean-to, the character takes an immediate Hunger penalty.
+
+Below is a quick reference table for how long a character can survive on a full belly before hunger goes down to 0:
+{| class="article-table"
+!Character
+!Real-life seconds
+!Days
+|-
+|Wurt (King of the Merms alive)
+|1600
+|3.33
+|-
+|Wagstaff
+|1440
+|3.0
+|-
+|Warly 
+|1333
+|2.77
+|-
+|WX-78 (fully upgraded), Wilba, Wurt
+|1280
+|2.67
+|-
+|Wolfgang
+|1278
+|2.66
+|-
+|Warly 
+|1203
+|2.51
+|-
+|Walani
+|1164
+|2.42
+|-
+|Webber, Wilbur, Wortox, Wanda
+|1120
+|2.33
+|-
+|Wilson, Willow, Wendy, Wickerbottom,
+Woodie, Maxwell, Woodlegs, Wheeler, Winona, Wes 
+|960
+|2.0
+|-
+|Wormwood 
+|960, 720, 576, 480
+|2.0, 1.5, 1.2, 1
+|-
+|Wormwood 
+|960, 905, 849, 800
+|2.0, 1.89, 1.77, 1.67
+|-
+|Wigfrid
+|768
+|1.6
+|-
+|Wes
+|579
+|1.21
+|-
+|Wilba in her Werepig form
+|255
+|0.53
+|}
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Hunger_Badge.gif|All stages of Hunger meter.
+Starve.png|Wilson starving. The Hunger meter flashes as the Health meter quickly depletes.
+Don't Starve early Alpha.jpg|The Hunger meter in the very early alpha of ''Don't Starve''.
+Hunger Health Sanity Pins.jpg|A pin of the Hunger symbol from Klei's online store.
+</gallery>
+
+
+
+pt:Fome_(Hunger)
+pl:Głód
+ja:Hunger
+de:Hunger
+fr:Faim
+es:Hambre
+it:Fame
+ru:Сытость
+vi:Sức_Đói
+zh:飢餓
+th:ความหิว
+pl:Głód
+Category:Gameplay

@@ -1,0 +1,43 @@
+# Cactus
+
+<br>
+ (only during Summer)
+|biome = Desert
+|spawnCode = "cactus"<br>"oasis_cactus"
+|renew = No <br>Yes (World Regrowth)
+}}
+
+A '''Cactus''' is a form of flora from the ''Reign of Giants'' DLC found only in the Desert biome. Cactus Flesh can be harvested from the Cactus at the cost of 6 Health. Wearing armor will decrease the amount of damage taken. When harvested it will drop Cactus Flesh during any season, but only in Summer will it drop its Flower.
+
+Cacti cannot be dug up with a Shovel. The player will have to wait for them to regrow in 4 (3 during Spring) days to be able to harvest them again. Unlike most other plants, Cacti can grow back during winter, unaffected by the cold. Therefore, Cactus Flesh can be easily farmed and used in lieu of farmed vegetables during Winter.
+
+32px|link=Don't Starve Together Don't Starve Together
+''A New Reign'' for ''Don't Starve Together'' adds a different type of Cacti to the game. Apart from their appearance, they do not differ from the original version. Both types co-exist in regular worlds: The Oasis Cactus only appears in the Desert containing the Oasis and the Antlion, while the original one can be found in the Desert containing the Dragonfly Set Piece and Hound Mounds.
+
+ Tips  
+*Wearing a Bramble Husk in ''Don't Starve Together'' and ''Reign of Giants'' will allow the player to pick the cacti with no health loss, and also no damage to the armor itself. This makes Wormwood an effective Cactus farmer.
+* The Health lost is mostly negated by using a Football Helmet or Log Suit. With either of these equipped when picking the cactus, one takes only 2 (1.2 in ) damage and eating the cooked flesh will reduce this to 1 (0.2 in ).
+
+ Trivia
+*Although there appears to be a dug up version shown in image files, there is currently no known way to dig one up.
+*The Cactus is modeled after the typical Barrel Cactus.
+*The Oasis Cactus variant was introduced in the ''Against the Grain'' update.
+*Since the update ''The Curse of Moon Quay'', Cacti are now renewable due to regrowth.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Cactus Picked.png|Cactus after being harvested.
+Oasis Cactus Picked.png|Oasis Cactus after being harvested.
+Cactus Item Build.png|Unused dug up Cactus sprite.
+Oasis Cactus Item Build.png|Unused dug up Oasis Cactus sprite.
+Desert Goggles Worn.png|WX-78 standing next to some Oasis Cacti.
+</gallery>
+
+
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Reign of Giants
+Category:Non-Renewable
+Category:Flammable Objects
+Category:A New Reign
+__NOTOC__

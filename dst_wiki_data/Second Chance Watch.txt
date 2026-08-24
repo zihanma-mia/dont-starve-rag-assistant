@@ -1,0 +1,23 @@
+# Second Chance Watch
+
+|tier = 0
+|perk = Revive dead players.
+|stack = Does not stack
+|spawnCode = "pocketwatch_revive"}}
+
+The '''Second Chance Watch''' is a Character-specific Item which can be used to resurrect dead players. It can only be crafted by Wanda in Healing Filter and Survivor Items Filter. If Wanda dies while holding the watch, it will drop on the ground for her to haunt. Haunting the Second Chance Watch will break it, giving back half of the materials used to craft it, plus the Time Pieces. Wanda can also use it to revive Ghost Players,  setting the watch on a 4 minute cooldown. Players resurrected via a Second Chance Watch will be teleported to the place they died, and will have same stat penalty as a Life Giving Amulet.
+
+It requires 1 Time Pieces, 2 Living Log and 4 Bone Shards to craft.
+
+
+ Trivia
+* It is the only clock that drops from Wanda's body when she dies. All of the others will stay on her body, and she will have them when she respawns.
+* Wendy and WX-78 are the only characters with differing lines compared to the other watches, all characters except for them have the same examination line for the Ageless Watch.
+* Since the reviving point does not move with boats, being resurrected via the Second Chance Watch after dying on a boat that has been moved or destroyed causes the player to respawn on water and drown immediately.
+* Wanda can't use a  on Abigail.
+
+
+Category:Resurrection
+Category:Healing Filter
+vi:Second Chance Watch
+zh:第二次机会表

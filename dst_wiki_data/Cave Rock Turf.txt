@@ -1,0 +1,40 @@
+# Cave Rock Turf
+
+|numtogive = 4
+|filter = 
+|tier = 26
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|droppedBy = Cave Rock tiles ()
+|stack = 20
+|spawnCode = "turf_underrock"}}
+
+'''Cave Rock Turf''' is one of the Turf Items, acquired by digging Cave Rock Turf tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Similar in appearance to the Rocky Turf, the Cave Rock Turf is often found on Stalagmite Terrain and in Rocky Plains. The difference between Rocky Turf and Cave Rock Turf is that Cave Rock Turf has more cracks along its surface, and more importantly, Cave Rock Turf is unable to be crafted into Cobblestones.
+
+Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Pine Cones, Birchnuts, and Lureplants cannot be placed on Cave Rock turf, and Eyeplants will not grow on it. Crows are the only Birds that will land on Cave Rock turf.
+
+Cave Rock Turf has the second highest overlap priority of any turf in the game, meaning it will almost always appear "on top" when overlapping adjacent turfs. The only turf with a higher overlap priority is Mud Turf.
+
+If brought to SW, Floods can spawn on this turf.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Cave Rock Turf can be crafted and prototyped with 3 Rocks at Terra Firma Tamper in the Decorations Filter.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Rock Turf Texture.png|Rock Turf texture.
+Cave Rock Stand.jpg|Wolfgang standing on some placed Cave Rock Turf.
+Cave Rock Map.jpg|Cave Rock Turf as seen in the Map.
+</gallery>
+
+
+es:Suelo de roca de cueva
+Category:Items
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Fuel
+Category:Flammable Objects
+Category:Non-Renewable
+Category:Naturally Spawning Objects

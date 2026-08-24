@@ -1,0 +1,72 @@
+# Summer Frest
+
+|tier = 1
+|perk = Delays overheating in Summer.<br>Raises sanity over time.<br>Slightly protects from the rain.
+|waterResistance = 20% resistance
+|overheatingResistance = 120
+|droppedBy =  
+|durability = 8 days
+|sanityRestored = +2/min
+|spawnCode = "reflectivevest"
+|description = Keep cool and fresh in this stylish vest.}}
+
+The '''Summer Frest''' is a craftable Dress Item from the ''Reign of Giants'' DLC. It requires 1 Rope, 3 Crimson Feathers, and 2 Pig Skins to craft and a Science Machine to prototype. It restores 2 Sanity/min while worn and provides 120 points of protection from Overheating and slight protection from Wetness. A fresh Summer vest lasts 8 days, with a Sewing Kit repairs 62.5% of its durability.
+
+The Summer Frest can sometimes be found in the Chest of the Summer version of the Ice Box Trap set piece.
+
+  Shipwrecked 
+The Summer Frest is also included in the ''Shipwrecked'' DLC, where it is useful to deal with Overheating during the Dry Season. It works exactly as it does in the ''Reign of Giants'' DLC.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Midsummer Frest Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Midsummer Frest'''<br>''Stay cool and well-dressed in your Cawnival best.''<br>See ingame
+</gallery>
+
+  Trivia 
+* The Summer Frest used to be more expensive and require Papyrus instead of Rope to be crafted. It was also much more protective against the heat.
+
+  Gallery 
+<gallery hideaddbutton="true">
+DST Hook Line and Inker Trailer Wilson.png|The Summer Frest as seen in the ''Hook, Line, and Inker'' trailer.
+</gallery>
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Summer Frest Wilson.png|Wilson wearing a Summer Frest.
+Summer Frest Willow.png|Willow wearing a Summer Frest.
+Summer Frest Wolfgang.png|Wolfgang wearing a Summer Frest.
+Summer Frest Wendy.png|Wendy wearing a Summer Frest.
+Summer Frest WX-78.png|WX-78 wearing a Summer Frest.
+Summer Frest Wickerbottom.png|Wickerbottom wearing a Summer Frest.
+Summer Frest Woodie.png|Woodie wearing a Summer Frest.
+Summer Frest Wes.png|Wes wearing a Summer Frest.
+Summer Frest Maxwell.png|Maxwell wearing a Summer Frest.
+Summer Frest Wagstaff.png|Wagstaff wearing a Summer Frest.
+Summer Frest Wigfrid.png|Wigfrid wearing a Summer Frest.
+Summer Frest Webber.png|Webber wearing a Summer Frest.
+Summer Frest Walani.png|Walani wearing a Summer Frest.
+Summer Frest Warly.png|Warly wearing a Summer Frest.
+Summer Frest Wilbur.png|Wilbur wearing a Summer Frest.
+Summer Frest Woodlegs.png|Woodlegs wearing a Summer Frest.
+Summer Frest Wilba.png|Wilba wearing a Summer Frest.
+Summer Frest Wormwood.png|Wormwood wearing a Summer Frest.
+Summer Frest Wheeler.png|Wheeler wearing a Summer Frest.
+Summer Frest Winona.png|Winona wearing a Summer Frest.
+Summer Frest Wortox.png|Wortox wearing a Summer Frest.
+Summer Frest Wurt.png|Wurt wearing a Summer Frest.
+</gallery>
+
+
+ru:Летний свежилет
+pl:Letnia kamizelka (DLC)
+Category:Cooling
+Category:Craftable Items
+Category:Dress Tab
+Category:Equipable Items
+Category:Items
+Category:Reign of Giants
+Category:Science
+Category:Water Resistant
+Category:Limited use
+Category:Non-Flammable
+Category:Shipwrecked

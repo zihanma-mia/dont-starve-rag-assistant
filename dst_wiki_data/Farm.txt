@@ -1,0 +1,75 @@
+# Farm
+
+: ''For the farming mechanics in Don't Starve Together, see Garden Digamajig and Farm Plant.''
+
+
+A '''Farm''' or '''Farm Plot''' is a Structure used for Farming in ''Don't Starve''.
+
+Seeds planted in a Farm will grow a Fruit or Vegetable at random. Possible crops include Carrots, Corn, Eggplants, Pumpkins, Dragon Fruits, Durians and Pomegranates. Specific crops can be grown by using Crop Seeds. The speed at which the crops grow depends on the world temperature, availability of light, and Rain. Farms deplete after a number of harvests, and they need to be fertilized to grow more crops. Growing crops can be fertilized to speed up their growth. This fertilization only affects the crops, and will not affect the fertilization status of the Farm itself. During Winter, the crops will not grow, however, during the first and last few days of Winter, the temperature is warm enough to allow fertilizing the crops to work, even though they won't grow on their own. When the world temperature is over 28 degrees, the crops grow twice as fast. Crops only grow in the presence of light; at nightfall, they stop growing until the following sunrise, unless they are near a light source. If a crop has finished growing, it will not spoil in the Farm if not harvested. Like any other structure, Farms can be destroyed using a Hammer or a Deconstruction Staff.
+
+There are two kinds of Farms.
+
+The '''Basic Farm''' can be prototyped at a Science Machine and requires 8 Grass, 4 Manure, and 4 Logs to build. The Basic Farm yields 20 harvests before requiring fertilization. Crops take 32 daylight minutes to finish growing. To avoid waiting, 4 Manure, 16 Rot/Rotten Eggs, or 3 Guano can be used to fully grow a crop planted in the Basic Farm.
+
+The '''Improved Farm''' is an enhanced version of the Basic Farm. It can be prototyped at an Alchemy Engine and requires 10 Grass, 6 Manure, and 4 Rocks to build. The Improved Farm yields 30 harvests before requiring fertilization. Crops take 16 daylight minutes to grow. To avoid waiting, 2 Manure, 8 Rot/Rotten Eggs, or 2 Guano can be used to fully grow a crop planted in the Improved Farm.  
+
+  Downloadable Content 
+
+In all DLCs, Farms can catch on fire and burn down.
+
+In the ''Reign of Giants'' and ''Shipwrecked'' DLCs, Watermelons are added as a possible farming result. Crops left on farm plots in Summer or Dry Season can wilt from the heat, and are known as Wilted Crops. Both growing and fully grown crops can wilt. Crops harvested in this state will produce one Cut Grass. This can be prevented by building an Ice Flingomatic nearby and keeping it fueled.
+
+In the ''Shipwrecked'' DLC, Sweet Potatoes were introduced as crops.
+
+In the ''Hamlet'' DLC, Aloe, Asparagus and Radishes were added as possible farming results. Both kinds of Farms cannot be placed indoors.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', farming mechanics were overhauled in the ''Reap What You Sow'' update. The functionality of Farm Plots was replaced by and expanded upon with Farm Soil, a new type of turf produced by a Garden Digamajig and tilled with a Garden Hoe to grow Plant Seeds. With this update, Basic Farms and Improved Farms were no longer able to be crafted.
+
+  Tips 
+
+* Improved Farms are much more efficient for food production than Basic Farms with twice the production speed and 1.5 times the number harvests before requiring fertilization, while being only slightly more costly.
+* As long as light is available to them, they can even grow crops in Caves. Any light source will do, even the light from multiple Fireflies.
+* Since the crops do not spoil before harvesting, Farms can be used for player's advantage to have a ready food supply for later, when food supplies may be rarer, such as during Winter. However, in ''Reign of Giants'' and ''Shipwrecked,'' grown crops can wilt during Summer and Dry Season when not protected by an Ice Flingomatic.
+*In the Hamlet DLC, Wormwood can plant seeds without the need of a farm. The crop will be ready to harvest in four days. It's suggested to use "''Wormwood's farm''" or an ''Improved Farm'' and not a ''Basic Farm'' as the time it takes for a seed to grow in "''Wormwood's farm''" is pretty similar to that of a ''Basic Farm. Basic Farms'' also cost a lot of resources while "''Wormwood's farm''" doesn't cost anything. The speed of an ''Improved Farm'' however, is worth the extra resources.
+*While Wigfrid cannot eat fruits and vegetables grown on the farm directly, it is still worth building farm plots as the crops can be used for meat-based Crock Pot recipes that do accept crops, or to feed Pigs and Werepigs to produce Manure.
+
+  Trivia 
+
+* In older versions of the game, there was a third type of farm.
+* The Basic Farm used to be known as the Speedy Farm Plot and Improved Farm used to be known as the Turbo Farm Plot before their names were altered in the ''Doorway to Adventure'' update.
+* The Basic Farm has 8 sticks behind it. The stick can be spawned via console. Its code is called <code>"stick"</code>. The same applies to Improved Farms, where the spawn code is <code>"fencepost"</code>.
+* Farms cannot be hammered while a crop is growing.
+* In ''Don't Starve Together'' the players could craft these farms too, but they were removed due to the new farm mechanics in the ''Reap What You Sow'' update in December 2020. Nevertheless they can still be spawned via Console.
+
+  Bugs 
+
+* If a farm catches fire while growing and is extinguished before burning, the farm will have a "cropless crop" where the leaves behind the fruit will open as if a harvest is ready, but with no fruit to display, and the character will comment like the plant is still growing. This can be fixed by just planting another seed.
+* Farm crops can still wither in summer even within range of an active Ice Flingomatic, this happens more often if the area the farms and ice flingomatic are in are unloaded.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+BasicFarm.png|A placed Basic Farm.
+ImprovedFarm.png|A placed Improved Farm.
+Farm Pumpkin.png|A Pumpkin on an Improved Farm ready to harvest.
+Burnt Basic Farm.png|A burnt Basic Farm from the ''Reign of Giants'' DLC.
+Burnt Improved Farm.png|A burnt Improved Farm from the ''Reign of Giants'' DLC.
+Bugged Farm WX-78.png|WX-78 with a bugged, un-harvestable farm. Notice the prompt is "examine" rather than "harvest".
+Early version of farm level2.gif|Early version of farm
+Early version of farm level3.gif|Early version of farm
+Early version of farm building.gif|Early version of farm building animation
+Old Farm Screenhot.jpg|Old Farm Screenhot
+Old Farm Screenhot2.jpg|Old Farm Screenhot
+Old Farm Screenhot3.jpg|Old Farm Screenhot
+</gallery>
+
+
+__NOTOC__
+Category:Science
+Category:Structures
+Category:Food Tab
+Category:Craftable Structures
+Category:Flammable Objects
+Category:Non-Flammable

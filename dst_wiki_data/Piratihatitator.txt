@@ -1,0 +1,24 @@
+# Piratihatitator
+
+The '''Piratihatitator''' is the replacement for the Prestihatitator in the ''Shipwrecked'' DLC. The Piratihatitator requires a Science Machine to prototype, and costs 1 Parrot, 4 Boards, and 1 Pirate Hat to craft.
+
+Using the Piratihatitator to prototype an item has a 10% chance to spawn a Parrot Pirate and a Dubloon.
+
+  Tips 
+* The Piratihatitator can be destroyed when the player has a Shadow Manipulator available for placement to save resources used to build it.
+
+  Trivia 
+* The Piratihatitator shares its burnt model with the Prestihatitator.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Burnt Prestihatitator.png|A burnt Piratihatitator.
+</gallery>
+
+
+Category:Magic Tab
+Category:Structures
+Category:Prototypers
+Category:Craftable Structures
+Category:Flammable Objects
+Category:Mob Spawning Entities

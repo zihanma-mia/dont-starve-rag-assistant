@@ -1,0 +1,15 @@
+# Ash Tree
+
+|resources = 
+|renew = Yes
+|biome = Volcano
+|spawnCode = "volcano_shrub"
+}}
+
+'''Ash Trees''' are a variety of Tree found in the Volcano biome in the ''Shipwrecked'' DLC. When chopped down with an Axe, they will yield Ashes. They do not have a life cycle and do not leave a stump behind. Ash Trees are renewable, after they are destroyed, a new one has a chance to spawn at the same location during Dry Season.
+
+
+Category:Trees
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Non-Flammable

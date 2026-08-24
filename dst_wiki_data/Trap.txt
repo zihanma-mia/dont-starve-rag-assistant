@@ -1,0 +1,80 @@
+# Trap
+
+|tier = 0
+|durability = 8 uses
+|perk = Captures small Mobs.
+|droppedBy =  
+|soldBy =  ( &times;2) 
+|stack = Does not stack
+|spawnCode = "trap"}}
+
+A '''Trap''' is a Survival item used to catch small animals such as Rabbits, Frogs, and Spiders. It can be crafted at the beginning of the game with 6 Cut Grass and 2 Twigs.
+
+Once set, Traps can be baited with food items attractive to said animals. Baited or not, a Trap will trigger once a small mob moves close enough to it.
+thumb
+
+ Usage
+
+
+Traps are set by placing them on the ground and can be picked up again at any time. To bait a Trap once set, simply place a food item in it. Bait will be consumed upon a successful catch. Once a Trap has caught something, it will shake and rattle around with the animal inside.
+
+Traps do not need bait in order to catch creatures; if a creature touches the Trap for any reason, it will fall and possibly catch it. This means if a Trap is placed directly on top of a Rabbit Hole, it will attempt to catch the Rabbit when it leaves home or comes back. However, sometimes a Rabbit will disappear into its hole before the Trap falls completely, leaving no loot.
+
+When a Trap is picked up from the ground still set to catch an animal, no durability is lost, allowing it to be moved around freely. When a Trap is picked up after being triggered, it will lose durability. A Trap will lose durability whether or not it catches the animal that triggered it.
+
+Rabbits and Spiders are placed into the player's inventory when Traps are harvested. Caught Frogs instead automatically deposit the loot that would be gained from killing them normally.
+
+  Hunting 
+A hostile creature can be lured into a Trap if it is chasing the player character; Spiders for example will always try to travel in a straight line and make no effort to avoid traps or other obstacles. Traps can be used in this way to form a barrier when destroying Spider Dens, or as a great method to farm Silk.
+
+Traps are particularly useful during Winter, as they can be spread around a large area and placed atop Rabbit Holes for instant capture. In vanilla ''Don't Starve'', Chests can be built nearby Rabbit Holes and filled with Rabbits to create a food stockpile.
+
+  Downloadable Content 
+In DLCs, the creatures caught under a trap will struggle for a few days before starving to death and dropping their loot on the ground. For example, a Rabbit will starve under a trap in two days, the same time it does in the inventory. If the loot (such as a Morsel) can spoil, it will do so as normal while on the ground. The loot will also be open for any creatures to eat or steal as their normal rules. After the creature has starved to death, the trap will remain in its sprung state.
+
+In the ''Reign of Giants'' DLC, Moleworms tunneling underground will trigger Traps. Even though Flint and Rocks can be used as bait, Moleworms cannot be caught with Traps.
+
+In the ''Shipwrecked'', Crabbits, Flups and Snakes and can be caught using Traps. Placing a Trap on a Crabbit that buried itself will easily catch it.
+
+While inside a ''Hamlet'' world, Traps can be used to kill Scorpions, Pikos, Poison Dartfrogs, Rabid Beetles, Vipers and Weevoles. They can be bought for 2 Oincs at The Boar's Tusk Weapon Shop in the Pig City.
+
+  The Gorge 
+In The Gorge event for ''Don't Starve Together'', Traps function almost identically to the way they do in normal gameplay, other than the fact that they have no durability and can be used an infinite amount of times. They are used to catch Rabbits. Traps can be purchased from Billy for 4 Old Coins each.
+
+ Tips
+* Creatures that cannot be caught in the Trap can still eat food used as a bait in the Trap. Traps with baits should be placed away from Pigs (omnivore) and Gobblers (herbivore) in order for them to be more effective. 
+* Birds will fly down to Traps baited with Seeds, but they will not be caught. Bird Traps can be used to catch Birds.
+* Traps can be used to kill Spiders and Frogs without aggroing any others in close proximity. This can turn events such as Frog Rain into a way to easily obtain food without the risk of getting mobbed.
+* Caught Rabbits or Crabbits can be left to starve to death, either in the trap or in the inventory. This gives the same items as murdering them but without raising the player's Naughtiness level.
+* Traps can also be used to mark notable areas on the Map, as Trap icons appear wherever they are left.
+
+ Bugs
+thumb
+* Traps found near Skeletons as part of Set Pieces have a random amount of durability. Sometimes, a Trap may be at 0%; they can be used to trap animals infinitely and will never break, presumably because their durability cannot go down. Placing this in a chest  or equivalent can cause bugs such as Chester being unopenable, a backpack disappearing, and crashing the server when returning from caves.
+* If a Rabbit is attacked in the middle of springing a Trap, it is possible to kill the Rabbit, receiving a Morsel and still obtaining a live Rabbit from the trap.
+* When a Trap catches an animal and is picked up before it completely falls down, the prey will disappear and the Trap will lose durability as normal.
+* If a Spider Warrior leaps at the same time as being caught in a trap, it can still damage the player as if it had reached them.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Trap Bait Prompt.png|The Trap's "Bait" prompt.
+Rabbit Trap.png|A baited trap luring a Rabbit.
+Trap Catching Rabbit.gif|A baited trap capturing a Rabbit.
+Trap Shaking.gif|A Trap that has caught something.
+Trap Triggered By Moleworm.gif|A Trap triggered by a Moleworm.
+Traps.png|A Trap that has been triggered but not caught anything.
+Trap and projectile weapons vs spider Den 2.png|Traps being used to capture Spiders.
+File:A trap with 0% durability..jpg|A trap with 0% durability.
+</gallery>
+
+
+__NOTOC__
+vi:Bẫy
+ru:Ловушка
+Category:Science
+Category:Traps
+Category:Survival Tab
+Category:Tools Filter
+Category:Food & Gardening Filter
+Category:Limited use
+Category:Non-Flammable

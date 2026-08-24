@@ -1,0 +1,18 @@
+# Lava Pool
+
+|resources =    <br/>'''or'''<br/>  '''()'''
+|renew = Yes
+|spawnCode="lavapool"
+|spawnFrom =  }}
+
+'''Lava Pools''' are created when Dragoon Eggs hit land during Volcano eruptions in the Dry Season of the ''Shipwrecked'' DLC. They create light and heat while they are burning. They can ignite nearby objects and cause Overheating. They can also be used to cook Food items while they are burning. After burning 75% of the total dusk and night time, they will run out on their own. They cannot be refueled to make them last longer. If they are let to run out, they will drop 2 Rocks, 2 Ashes, and 1 Charcoal. Otherwise, they can be extinguished directly with Ice (but not Hail or other fire extinguishers), and will yield 1 Obsidian instead.
+
+Lava Pools will also be extinguished by Floods or Sprinklers in the ''Hamlet'' DLC.
+
+  Hamlet
+Lava Pools are also included in the ''Hamlet'' DLC. They can be spawned by the Ancient Herald during the Aporkalypse.
+
+
+Category:Fire Starter
+Category:Warmth
+Category:Light Sources

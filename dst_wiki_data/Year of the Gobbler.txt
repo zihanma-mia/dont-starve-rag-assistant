@@ -1,0 +1,87 @@
+# Year of the Gobbler
+
+'''Year of the Gobbler''' is an event in ''Don't Starve Together'', introduced in ''A New Reign'', that lasted from January 19 until February 14, 2017. It is inspired by the Chinese Year of the Rooster, which started from January 28, 2017, and continued until February 15, 2018. In the Chinese zodiac, each year is related to an animal in a 12-year cycle.
+
+During this event, the ''Clucky Winter Hat'' Skin was given upon opening the game. Also, the chance for Gobblers to spawn from Berry Bushes is three times higher than usual.
+
+Players can revisit this event by setting ''Events'' to ''Year of the Gobbler'' in the world creation menu. Event-only themed skins will be disabled when revisiting the event.
+__TOC__
+32px Gobbler Shrine
+  
+|tier=0
+|perk = A Berry Bush can be offered to gain access to the Offerings Tab.
+|spawnCode ="perdshrine"}}
+
+The '''Gobbler Shrine''' is a craftable Structure located in the Prototypers & Stations Filter, Structures Filter and Special Event Filter, and requires 8 Gold Nuggets and 2 Boards to craft. It is always available to craft and does not require prototyping. Offering any type of Berry Bush or a Juicy Berry Bush to the Gobbler Shrine will grant players access to the Offerings Tab where they are able to acquire event-specific items using Lucky Gold Nuggets.
+
+Gobbler Shrines attract nearby Gobblers to them and renders them passive to the player, meaning that they won't run away when approached. Gobblers will also not eat berries off of bushes while near a Gobbler Shrine. Gobblers, however, will still eat Berries lying on the ground.
+
+If the Gobbler Shrine is destroyed by Hammering it, it will drop any Berry Bush planted in it, along with its resources. Gobbler Shrines are also flammable.
+
+
+
+32px Lucky Gold Nugget
+
+|droppedBy = 32px|link=Gobbler
+|spawnCode="redpouch"}}
+
+Lucky Gold Nugget are used to acquire items from the Offerings Tab and can be obtained from '''Red Pouches''' dropped by Gobblers. Gobblers drop one Red Pouch each after eating Berries off the ground, and they can only drop a Red Pouch once every full in-game day.
+
+
+32px Offerings Filter
+
+thumb|96px|Filter Icon
+
+Items can be obtained from the '''Offerings Filter''' when standing next to an activated Gobbler Shrine, each of them having a different function. Similar to the Ancient Tab and the Ancient Pseudoscience Station, these items cannot be prototyped and then made on the go in the future; in order to craft an item under this tab, the player must always be near a Gobbler Shrine.
+
+The following items can be crafted only at the Gobbler Shrine Filter:
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Lucky Fan.png|Lucky Fan|link=#Lucky Fan
+</gallery></div>
+The following items were introduced during the Year of the Gobbler but can also be manufactured during the following New Year events.
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Red Firecrackers.png|Red Firecrackers|link=Red Firecrackers
+Red Lantern.png|Red Lantern|link=Red Lantern
+Lucky Beast Head.png|Lucky Beast Head|link=Lucky Beast Head
+Lucky Beast Body.png|Lucky Beast Body|link=Lucky Beast Body
+Lucky Beast Tail.png|Lucky Beast Tail|link=Lucky Beast Tail
+</gallery></div>
+
+
+
+Lucky Fan
+
+|tier = 12
+|durability = 6 uses
+|perk = Summons whirlwinds, cools surroundings, and puts out fires.
+|stack= Does not stack.
+|spawnCode="perdfan"}}
+
+The '''Lucky Fan''' can be acquired in exchange for 3 Lucky Gold Nuggets at the Gobbler Shrine.
+
+When used the first three times, it loses 22.2% durability per use. It summons a whirlwind that destroys nearby Structures, causing damage to nearby Mobs and also to the player. This is similar to but not the same as the function of the Weather Pain. The fan also cools players down and puts out nearby Fires similar to the Luxury Fan.
+
+When used the last three times, it loses 11.1% durability per use and does not create whirlwinds anymore.
+
+ Trivia
+* This event was first released as a sneak preview in the ''A New Reign'' beta branch.
+* The Giblet was added with the Year of the Gobbler event.
+* During the time of the event, the theme in the main menu of the game is slightly different by being mixed with Chinese instruments. Also, there are Gobblers appearing and running around in the screen.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+RedLanternScreenshot.png|Wilson holding a Red Lantern.
+OfferingGobblerShrine.png|Webber about to give a Juicy Berry Bush to a Gobbler Shrine.
+LuckyBeastCostume.png|A complete Lucky Beast Costume lying on the ground.
+LuckyFan.png|WX-78 using a Lucky Fan.
+Gobbler Shrine Bushes.png|Different types of bushes offered to the Gobbler Shrine.
+Gobbler Shrine Burnt.png|A burnt Gobbler Shrine.
+LoadingScreenYearGobblerA.png|A loading screen exclusive to the event.
+LoadingScreenYearGobblerB.png|A loading screen exclusive to the event.
+YotG_Lucky_Beast_Drawing.png|A drawing of some of the event's features from ''Rhymes with Play''.
+</gallery>
+
+
+vi:Năm Gà Tây
+Category:A New Reign
+Category:Lunar New Year Events

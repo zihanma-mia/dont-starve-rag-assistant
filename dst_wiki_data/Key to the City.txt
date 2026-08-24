@@ -1,0 +1,20 @@
+# Key to the City
+
+The '''Key to the City''' is an Item exclusive to the ''Hamlet'' DLC. It can be acquired by opening the respective Royal Gallery Exhibit with a Royal Gallery Key in the Pig Queen Palace. The Key to the City serves as a portable crafting station, unlocking the City Planning Tab when being held in the inventory or standing next to it. City Planning Tab is not accessible when one is in interior. Town Houses crafted with the Key to the City, will give 1 Oinc every 10 days, if My City Hall is built.
+
+If taken to other worlds (either forest or tropical islands), it is possible to make a pig city in these selective worlds.
+
+  Tips 
+* It is possible to farm trinkets by making 'The Sty' Oddities Emporium or the The Flying Pig Arcane Shop, buying the trinkets, and then destroying them with the Executive Hammer. As long as one has lots of pig skin, farming trinkets should be a breeze.
+
+  Bugs 
+*The Key to the City will not work if being held in backpack or any other kind of added storage.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+
+</gallery>
+
+Category:Crafting Stations
+Category:Unstealable Object
+Category:Indestructible Object

@@ -1,0 +1,20 @@
+# The Altar of Gnaw
+
+'''The Altar of Gnaw''' is a Structure exclusive to ''The Gorge'' Event in ''Don't Starve Together'', found near the Mossy Gateway in the starting area. Food Offerings can be placed on it to appease the Gnaw. Later on, the Ancient Key can be slotted into it to win the match.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Altar of Gnaw ingame.png|The Altar of Gnaw as found in The Gorge.
+Mumsy Altar Offering Gorge Cinematic.jpg|Mumsy making an offering on The Altar of Gnaw as seen in the Gorge cinematic.
+Wickerbottom Altar Offering Gorge Cinematic.jpg|Wickerbottom making an offering on The Altar of Gnaw as seen in the Gorge cinematic.
+Gorge Extension Promo.png|The Altar of Gnaw as seen in an image for the Gorge Tournament posted by Klei Entertainment on 7/6/2018.
+</gallery>
+
+
+
+vi:The Altar of Gnaw
+Category:Structures
+Category:Indestructible Object
+Category:Naturally Spawning Objects
+Category:Events

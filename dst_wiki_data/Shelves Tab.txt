@@ -1,0 +1,89 @@
+# Shelves Tab
+
+thumb|104x104px|Tab Icon.
+The '''Shelves Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab. All Shelves provide six inventory slots; each slot can only fit one item.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Shelves Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Carved Bookshelf || 32px|link=Oinc×2 || ''"A staple for bookworms."'' || shelves_wood
+|-
+|colspan="4"| 
+|-
+| 32px<br>Basic Bookshelf || 32px|link=Oinc×2 || ''"A basic bookshelf for basic books."'' || shelves_basic
+|-
+|colspan="4"| 
+|-
+| 32px<br>Cinderblock Bookshelf || 32px|link=Oinc×1 || ''"Dormitory approved."'' || shelves_cinderblocks
+|-
+|colspan="4"| 
+|-
+| 32px<br>Marble Shelf || 32px|link=Oinc×8 || ''"Classic, yet avant-garde."'' || shelves_marble
+|-
+|colspan="4"| 
+|-
+| 32px<br>Windowed Cabinet || 32px|link=Oinc×6 || ''"Elegantly curved."'' || shelves_midcentury
+|-
+|colspan="4"| 
+|-
+| 32px<br>Glass Shelf || 32px|link=Oinc×8 || ''"Breakable yet practical."'' || shelves_glass
+|-
+|colspan="4"| 
+|-
+| 32px<br>Ladder Shelf || 32px|link=Oinc×8 || ''"Use it to reach the high shelf."'' || shelves_ladder
+|-
+|colspan="4"| 
+|-
+| 32px<br>Hutch Shelf || 32px|link=Oinc×8 || ''"A place for things."'' || shelves_hutch
+|-
+|colspan="4"| 
+|-
+| 32px<br>Industrial Shelf || 32px|link=Oinc×8 || ''"Practical storage."'' || shelves_industrial
+|-
+|colspan="4"| 
+|-
+| 32px<br>Adjustable Shelf || 32px|link=Oinc×8 || ''"Flexible furnishings."'' || shelves_adjustable
+|-
+|colspan="4"| 
+|-
+| 32px<br>Wall Mounted Shelf || 32px|link=Oinc×6 || ''"Nailed it."'' || shelves_wallmount
+|-
+|colspan="4"| 
+|-
+| 32px<br>A-Frame Shelf || 32px|link=Oinc×6 || ''"A+ shelving."'' || shelves_aframe
+|-
+|colspan="4"| 
+|-
+| 32px<br>Crates Shelf || 32px|link=Oinc×6 || ''"Wholesale chic."'' || shelves_crates
+|-
+|colspan="4"| 
+|-
+| 32px<br>Fridge || 32px|link=Oinc×6 || ''"Cool."'' || shelves_fridge
+|-
+|colspan="4"| 
+|-
+| 32px<br>Floating Shelf || 32px|link=Oinc×6 || ''"Try a different angle."'' || shelves_floating
+|-
+|colspan="4"| 
+|-
+| 32px<br>Pipe Shelf || 32px|link=Oinc×6 || ''"Plumb the depths of this shelving."'' || shelves_pipe
+|-
+|colspan="4"| 
+|-
+| 32px<br>Hat Tree || 32px|link=Oinc×6 || ''"Not actually a tree."'' || shelves_hattree
+|-
+|colspan="4"| 
+|-
+| 32px<br>Pallet Shelf || 32px|link=Oinc×6 || ''"Barely palatable."'' || shelves_pallet
+|-
+|colspan="4"| 
+|}
+
+Category:Crafting_Tabs

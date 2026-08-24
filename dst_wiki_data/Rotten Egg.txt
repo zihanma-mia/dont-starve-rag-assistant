@@ -1,0 +1,54 @@
+# Rotten Egg
+
+)
+|hungerRestored = -10
+|sanityRestored = 0
+|spoil = Does not spoil
+|droppedBy =  (when spoiled)<br>( in  when given  )
+|burnTime = 
+|compost = +16
+|growthFormula = 0
+|manure = 0
+|stack = 40
+|perk = Used to craft gunpowder.
+|spawnCode = "rottenegg"
+}}
+
+A '''Rotten Egg''' is a food item produced by allowing an uncooked Egg to spoil. Unlike most foods, which turn to Rot when they spoil, Eggs become Rotten Eggs.
+
+   Gathering 
+
+Eggs come from Birds imprisoned in Birdcages. Feeding the Bird any Meat (besides raw Monster Meat except in DST) will produce an Egg. Once the Egg is allowed to spoil, it will become a Rotten Egg.
+
+Rotten Eggs can also be found lying on the ground in Pengull nesting areas at the end of Winter, a quick and safe way to obtain many Rotten Eggs.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', imprisoning a Misshapen Bird or a Moonblind Crow in a Birdcage and feeding it any Meat food will result in a Rotten Egg instead of a fresh Egg.
+
+  Usage 
+
+Rotten Eggs can be used to fertilize crops or as fuel in a Campfire or Fire Pit. Rotten Eggs can also be used to craft Gunpowder; an explosive which deals 200 damage and can destroy most structures.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Wormwood can use a Rotten Egg to restore 1 /sec over 6 seconds for a total of 6 . It can also be used on Farm Soil Turf to add Nutrients to it (+16 Compost).
+
+  Crafting Recipes 
+
+
+
+
+
+  Trivia 
+* Most of the quotes refer to the real-life characteristic smell of rotten eggs, caused by trace amounts of hydrogen sulfide, H<sub>2</sub>S.
+
+
+vi:Rotten Egg
+fr:Oeuf pourri
+Category:Fertilizer
+Category:Eggs
+Category:Fuel
+Category:Flammable Objects
+Category:Health Loss
+Category:Healing

@@ -1,0 +1,35 @@
+# Bean Bugs
+
+&times; 1
+|spawnCode1 = "jellybug"
+|spawnCode2 = "jellybug_cooked"
+|spoil1 = 40 days
+|spoil2 = 10 days
+|stacklimit1 = 40
+|stacklimit2 = 40}}
+
+'''Bean Bugs''' are a Food Item exclusive to the ''Hamlet'' DLC. They can be found under Stone Slabs. Eating them raw or cooked will restore Hunger, but at the cost of Sanity loss.
+
+Cooking three Bean Bugs and any Meat in the Crock Pot makes Feijoada.
+
+Webber and Wilba can eat Bean Bugs without the Sanity Penalty. Wilba will turn into a Werepig after eating two Bean Bugs.
+
+ Cooked Bean Bugs 
+'''Cooked Bean Bugs''' are a Food item made by Cooking Bean Bugs on a Campfire, Fire Pit, or other viable source of fire. Much like its counterpart the Gummy Slug, it is not a practical food item to cook and eat as it takes a significant amount of its superior spoil time away, still damages sanity and has inferior hunger restoration compared to the crock pot item that is made from Bean Bugs.
+
+  Usage 
+<br />
+
+ Trivia 
+
+* Bean bugs may be inspired by the real life "[https://en.wikipedia.org/wiki/Mexican_jumping_bean Mexican jumping beans]"
+* According to Wickerbottom, Bean Bugs are beans that resemble bugs
+** Despite this, Bean Bugs have a food value of 1 "bug", rather than "vegetable"
+
+vi:Bọ Đậu
+pt:Insetos Feijão (Bean Bugs)
+Category:Items
+Category:Sanity Loss
+Category:Healing
+Category:Non-Renewable
+Category:Perishables

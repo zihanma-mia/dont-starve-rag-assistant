@@ -1,0 +1,29 @@
+# Brightshade Armor
+
+|tier = 30
+|durability = 830 hp <br>1037.6true hp
+|perk = Reflects 10 damage to enemies. 10% reduced damage taken from lunar-aligned mobs.
+|protection = 80%
+|planar protection = 10 flat
+|stack = Does not stack
+|dst = 1
+|spawnCode = "armor_lunarplant"
+}}
+
+The '''Brightshade Armor''' is an Armor exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be crafted at the Brightsmithy with 4 Pure Brilliance and 4 Brightshade Husks.
+
+The Brightshade Armor provides 80% base protection and a flat 10 Planar Protection. It also provides an extra 10% protection from lunar-aligned mobs. This protection is additive with the Brightshade Helm (so 20% reduction when wearing both), applies seperately to the physical and planar damage of a hit, and applies before planar defenses. This is benefical as flat planar defenses are more effective on smaller hits. 
+
+When the Brightshade Armor is worn, enemies take 10 damage when attacking the player.
+
+When the Brightshade Armor durability is exhausted, it will not break, but instead can no longer be equipped until repaired. Using a Brightshade Repair Kit will restore the durability to 100%.
+
+  Crafting Recipes 
+
+
+
+
+vi:Brightshade Armor
+Category:From Beyond
+Category:Armor
+Category:Planar Protection

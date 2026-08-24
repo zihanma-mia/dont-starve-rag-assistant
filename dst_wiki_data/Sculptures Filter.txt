@@ -1,0 +1,59 @@
+# Sculptures Filter
+
+thumb|96px|Filter Icon
+
+'''Sculptures''' is a filter in the crafting menu for ''Don't Starve Together'', introduced in ''A New Reign''. It allows the players to craft objects using the Potter's Wheel. Similar to the Ancient Tab and the Ancient Pseudoscience Station, items under this Filter cannot be prototyped and then made on the go in the future; in order to craft an item under this Filter, the player must always be near a Potter's Wheel, no matter how many times the item has been crafted.
+
+ Craftable Items and Structures 
+
+The following items and structures can be crafted from the Sculptures Filter:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Icon Sculpt.png|Old Sculpt Tab Icon.
+</gallery>
+
+
+vi:Thẻ Điêu Khắc
+Category:A New Reign
+Category:Crafting Tabs
+Category:Return of Them

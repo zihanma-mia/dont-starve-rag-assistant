@@ -1,0 +1,22 @@
+# Flat Stone Turf
+
+'''Flat Stone Turf''' is a Turf Item exclusive to the ''Hamlet'' DLC. It can be found in the Pig City Biome. Flat Stone Turf can be crafted using one Cut Stone in the City Planning Tab if the player is holding a Key to the City.
+
+When placed on the Surface World covering a large enough area, Pigeons and Crows are the only Birds that will spawn and land on these turfs. This turf prevents BFB from landing.
+
+In the ''Shipwrecked'' DLC, this Turf will not spawn Puddles. Tides and expanding Puddles can still flood this turf, however.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Flat Stone Turf Texture.png|Flat Stone Turf texture.
+Hamlet Promotional Screenshot 1.jpg|Flat Stone Turf as seen in a promotional screenshot.
+</gallery>
+
+
+
+vi:Flat Stone Turf
+Category:Turf Items
+Category:Naturally Spawning Objects
+Category:Fuel
+Category:Flammable Objects
+Category:City Planning Tab

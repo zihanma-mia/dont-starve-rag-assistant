@@ -1,0 +1,34 @@
+# Anchor
+
+|perk = Can be placed as a Structure.<br>Can be lowered to prevent Boats from drifting.
+|tier = 20
+|stack = Does not stack
+|scrapbook = When the anchor hits the bottom of the water, it will cause drag on the boats speed usually stopping it. The deeper the water, the longer the anchor will take to hit the bottom, and longer it will be to wheel it back up.
+|spawnCode = "anchor_item"<br>"anchor"
+}}
+
+The '''Anchor Kit''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is found in the Seafaring Filter, requires two Boards, three Cut Stones and three Ropes to craft, and a Think Tank to prototype.
+
+The Anchor Kit can be deployed on a Boat. The Anchor can then be lowered to prevent the Boat from drifting, or be raised to allow it to move again. The time it takes for the Anchor to rise depends on the depth of the Ocean: 2 seconds on Coastal Ocean and Brine Shoals, 6 seconds on Swell Ocean, 8 seconds in Rough Ocean and 10 seconds in Hazardous Ocean. The time it takes for it to lower is a third of the raising time.
+
+If an Anchor is hammered, it will leave a boat leak in its place.
+
+A thing to keep in mind is that the anchor will not prevent the boat from drifting away if the sails are still open. They need to be closed, otherwise the boat will still drift away slowly.
+
+  Trivia 
+
+* The Anchor Kit was introduced in the ''Turn of Tides'' update.
+*If the Anchor is on land it clinks against the ground.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Anchor Burnt.png|A burnt Anchor.
+Anchor Lowered Stages.png|The stat of a lowered anchor depends on the depth of the ocean. At the right an anchor lowered on land.
+</gallery>
+
+
+Category:Return of Them
+Category:Seafaring Filter
+Category:Items
+Category:Craftable Items

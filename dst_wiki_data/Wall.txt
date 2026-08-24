@@ -1,0 +1,49 @@
+# Wall
+
+'''Walls''' are craftable Items and deployable Structures that prevent the player's and Mobs' movement. Depending on the material, different Walls have different maximum Health and levels of flammability. Walls can be made out of Grass, Boards, Stone, and Thulecite, in order of increasing material strength.
+
+The ''Shipwrecked'' DLC adds walls made out of Limestone. The ''Hamlet'' DLC adds Ancient Walls, which cannot be crafted. Strong Winds are also added in these DLCs, which can damage some walls. ''Don't Starve Together'' also adds Moon Rock Walls, which exhibit special behaviour in regard to player actions.
+
+Regardless of type, both Deerclops and Bearger can instantly destroy any walls, making it inadvisable to rely on them for protection against the Giants.
+{| style="margin-left: auto; margin-right: auto; text-align: center;"
+|-
+|align:center|100px|link=Hay Wall<br /><small>'''Hay Wall'''</small>
+|align:center|160px|link=Wood Wall<br /><small>'''Wood Wall'''</small>
+|align:center|100px|link=Stone Wall<br /><small>'''Stone Wall'''</small>
+|align:center|100px|link=Thulecite Wall<br /><small>'''Thulecite Wall'''</small>
+|align:center|120px|link=Limestone Wall<br /><small>'''Limestone Wall'''</small>
+|-
+|align:center|100px|link=Sea Wall<br /><small>'''Sea Wall'''</small>
+|align:center|120px|link=Ancient Wall<br /><small>'''Ancient Wall'''</small>
+|align:center|90px|link=Stone Wall<br /><small>'''Archival Stone Wall'''</small>
+|align:center|85px|link=Thulecite Wall<br /><small>'''Archival Thulecite Wall'''</small>
+|align:center|105px|link=Moon Rock Wall<br /><small>'''Moon Rock Wall'''</small>
+|-
+|align:center|100px|link=Dreadstone Wall<br /><small>'''Dreadstone Wall'''</small>
+|align:center|120px|link=Scrap Wall<br /><small>'''Scrap Wall'''</small>
+|align:center| 
+|align:center| 
+|align:center| 
+|}
+
+fr:Murs
+vi:Tường
+Category:Science
+Category:Structures Tab
+Category:Decorations Filter
+Category:Fuel
+Category:Flammable Objects
+Category:Structures
+Category:Naturally Spawning Objects
+Category:Craftable Items
+Category:Craftable Structures
+Category:Ancient Tab
+Category:Items
+category:Shipwrecked
+Category:Non-Renewable
+Category:Non-Flammable
+Category:Don't Starve Together
+Category:A New Reign
+Category:Hamlet
+Category:Infobox missing spawncodes
+Category:Return of Them

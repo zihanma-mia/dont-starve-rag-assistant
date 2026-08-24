@@ -1,0 +1,28 @@
+# Cork
+
+|spawnCode = "cork"}}
+
+'''Cork''' is a resource exclusive to the ''Hamlet'' DLC. It can be gathered by chopping down Claw Palm Trees and is required for several Crafting recipes.
+
+Cork can also be used to repair Wood Walls and to refuel Cork Candle Hats.
+
+ Usage 
+
+
+
+
+
+
+
+
+
+ Trivia
+* Cork originally had red leaves, but the color was changed in the ''Quality of Life'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Cork Old.png|The old design of Cork.
+</gallery>
+
+
+vi:Gỗ Bần

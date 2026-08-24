@@ -1,0 +1,752 @@
+# Don't Starve Together
+
+'''''Don't Starve Together (DST)''''' is the sequel to ''Don't Starve'', and features the requested multiplayer mechanics, as does the newest addition to the DS series, Don't Starve Elsewhere. (DSE)
+
+As of 2023-12-05 on Steam, DST had 294K reviews, DS 88K, Shipwrecked 3K, RoG 1.5K, and Hamlet 1.3K, indicating that DST is at least 3x as popular as DS was.  The other DLC's are relatively minor players.  Each version has its own charm, but new development takes place almost exclusively in DST.
+
+ was originally scheduled to come out in Summer 2014,<ref>[http://forums.kleientertainment.com/topic/35989-don%E2%80%99t-starve-together-multiplayer-officially-coming-summer-2014/ Forums Update: Don't Starve Together - Multiplayer Alpha Officially Coming Summer 2014] Posted on May 6, 2014.</ref> though a specific date was not given. However, sign-ups for a limited-access, closed Beta were released. It came out on Mac and Linux after being finalized on Windows.
+
+Starting December 15, 2014, ''Don't Starve Together Beta'' was in Steam Early Access, and on June 3, 2015, ''Don't Starve Together Early Access'' was released for free to owners of ''Don't Starve'' on Steam. It left early access and was fully released on April 21, 2016. ''Don't Starve'' and ''Don't Starve Together'' can be bought individually or as a bundle.
+
+For detailed information on ''Don't Starve Together''<nowiki>'</nowiki>s update history, see Version History.
+
+Features
+''Don't Starve Together'' has multiple ways to play with others: LAN, network, and matchmaking play. Many items have been balanced or removed in order to keep the game fair. PvP are optional by the server operator. Dedicated, player-hosted and LAN servers are available, and chat is global or local depending on the server admin's preference. A type of server called "Friends Only" allows a server to be created whereby the only people who can join have to be on the hosting player's Steam friends list. Many console commands have changed or been removed for DST.
+
+Game Modes
+There are three game modes: Default, Forge and Gorge.
+
+* '''Default''' is the main game content of this game.
+**We survive together, we die together!
+***Survive through the seasons and protect yourself from the world.
+***Uncover ancient secrets hidden within the shadows.
+***Grow crops, catch fish, hunt for meat. Whatever you do, don't starve.
+* '''Forge''' Is a time-limited event mode, it's a 6-player co-op challenge in an arena, combat with exclusive enemy Mobs and Bosses.
+**Prove yourself to Battlemaster Pugna in this Gate Realm.
+*** Enter the world through the Molten Gateway.
+*** No hunger or sanity.
+*** Use what you can find. No outside weapons in the Pit!
+
+* '''Gorge''' Is a time-limited event mode, it's a 3-player co-op challenge involving cooking, farming, and gathering ingredients.
+**Cook delicious dishes to appease the Eternal Gnaw in this Gate Realm.
+***Enter the world through the Mossy Gateway.
+***No nighttime.
+***Use what you can find to cook offerings for the altar!
+
+Playstyles
+
+New playstyles was added in ''A Little Drama and QOL'' update. They allow to choose different modes for the game. There are 5 game modes in total: relaxed, endless, survival, wilderness, light out.
+
+{| class="article-table"
+! class="aligncenter" |Image
+!Info
+|-
+|120px
+|'''Relaxed''' - A more relaxed playstyle with less threats from the world. Survivors will not die from starvation, freezing, overheating, or the darkness. Damage to survivors is reduced. Resurrection is always available via the Florid Postern.
+|-
+|120px
+|'''Survival''' is the default mode. It is intended to be a cooperative, more difficult mode, in which dead players become Ghost Characters (see below). When all players are dead, a 120-second timer starts, and if no players are revived in that time, the world resets.
+|-
+|120px
+|'''Wilderness''' mode spawns players in random locations across the map. Players who die are returned to the character select screen, allowing them to respawn in a new random location as a new character with their map progress wiped. No resurrection items exist, including touchstones (although their set pieces with pig heads will still be generated). The world never resets.
+|-
+|120px
+|'''Endless''' mode is intended to be a more relaxed mode that doesn't force players to cooperate. It is similar to the Survival mode, except that the world never resets, and that Ghost players may additionally resurrect themselves at the spawn portal when they die, as many times as they wish.
+|-
+|120px
+|'''Light out''' - A dark twist on the standard Don't Starve experience.
+|}
+
+Caves
+
+Caves can be activated or deactivated. This can be chosen after selecting the playstyle.
+
+{| class="article-table"
+!Image
+!Info
+|-
+|120px
+|'''Caves''' - ''"Requires more PC Power as it runs multiple servers"''
+|-
+|120px
+|'''No Caves''' - ''"Sad, but not as demanding on a computer"''
+|}
+
+Ghosts
+thumb|250px|The dialogue box that appears when everyone has died.
+
+Ghost Players are a new feature that introduces the ability to live after death, although in a downgraded state. Whenever a player dies, a skeleton spawns at their death point. Their inventory is dropped, and they become a ghost. Upon death, WX-78 also loses their upgrades. Ghosts can Haunt items and structures, possibly setting objects on fire, or affecting them in some other way.
+
+thumb|A [[Telltale Heart.]]
+
+A ghost can be resurrected using a Touch Stone, Meat Effigy, Life Giving Amulet, or the Telltale Heart. Players may also resurrect through the Florid Postern or Celestial Portal if server operator enable the "Revive At Florid Postern" Customization . When the ghost re-spawns, their inventory will be empty and their hunger and sanity are set to the same as resurrection in the base game.
+
+Being resurrected with the Telltale Heart or with the Florid Postern Portal also incurs a '''maximum health penalty''' on the player. Each resurrection adds 25% to the  penalty, which caps out at 75% (leaving the player with 25% of their maximum health). The health lost to this penalty can be restored by 25% using a Booster Shot.
+
+Once there is a player ghost in the world, other players will suffer a continuous 3.3/min  sanity drain for each ghost (up to 10/min total).
+
+Additional Content
+''Don't Starve Together'' includes almost all content of the base game and the ''Reign of Giants'' DLC. Some features from the ''Shipwrecked'' and ''Hamlet'' DLCs were also introduced over time. Additionally, several new entities were added to re-balance characters, giants, and seasonal mechanics for the multiplayer aspect of the game:
+
+
+* '''World'''
+** 3 Seasons
+*** Spring 
+*** An expanded Summer 
+*** Autumn 
+** Biomes
+*** Desert 
+*** Deciduous Forest 
+*** Waterlogged
+** Glommer's Statue 
+** Hollow Stump 
+** Mini Glacier 
+** Moleworm Burrow 
+** Moose/Goose Egg 
+** Tumbleweed 
+** Bat Cave
+** Blooming Mushtree
+**Florid Postern
+**Magma
+** Alternate variants of natural resources (Juicy Berry Bushes, Grass Gekkos, and Twiggy Trees)
+
+*'''Mechanics'''
+** Wetness 
+** Overheating 
+** Effects of Full Moons 
+**Regrowth
+**Tree Petrification
+**Celestial Tab
+**Ectoherbology Tab
+**Engineering Tab
+**Green Thumb Tab 
+**Seasonings Tab
+**Stagecraft Tab
+**Spider Care Tab
+**Shadow Tab
+* '''Characters'''
+** Wigfrid 
+** Webber 
+** Winona
+** Warly 
+** Wortox
+** Wormwood 
+** Wurt
+** Walter
+** Wanda
+* '''Mobs/Plants'''
+** Birchnut Tree 
+** Birchnutter 
+** Buzzard 
+** Cactus 
+** Catcoon 
+** Glommer 
+** Moleworm 
+** Volt Goat 
+** Varg 
+** Mosling 
+** Extra-Adorable Lavae
+** Hutch
+** Lavae
+** Pipspook
+** Nurse Spider
+** Grass Gator
+** Sea Strider
+** Sweetish Fish
+** Knobbly Tree
+** Great Tree Trunk
+** Above-Average Tree Trunk
+** Mossy Vine
+* '''Giants'''
+** Bearger 
+** Moose 
+** Dragonfly 
+* '''Items/Structures'''
+** Battle Helm 
+** Battle Spear 
+** Siesta Lean-to 
+** Luxury Fan 
+** Eyebrella 
+** Insulated Pack 
+** Endothermic Fire and Fire Pit 
+** Moggles 
+** Bucket-o-poop 
+** Ice Flingomatic 
+** Scalemail 
+** Morning Star 
+** Weather Pain 
+** Scaled Chest 
+** Fashion Melon 
+** Ice Cube 
+** Cat Cap 
+** Rain Hat 
+** Rain Coat 
+** Floral Shirt 
+** Summer Frest 
+** Hibearnation Vest 
+** Cat Tail 
+** Glommer's Flower 
+** Glommer's Wings 
+** Glommer's Goop 
+** Volt Goat Horn 
+** Down Feather 
+** Scales 
+** Thick Fur 
+** Bernie
+** Booster Shot
+** Bramble Husk 
+** Bramble Trap 
+** Celestial Orb
+** Celestial Portal
+** Chef Pouch 
+** Chili Flakes
+** Compost Wrap 
+** Directional Sign
+** Fur Tuft
+** Garlic Powder
+** Ghostly Elixirs
+** Honey Crystals
+** Kitschy Idols
+** Lavae Egg
+** Lavae Tooth
+** Moon Rock Idol
+** Mourning Glory
+** Mushroom Spore
+** Portable Crock Pot 
+** Portable Grinding Mill
+** Portable Seasoning Station
+** Portal Paraphernalia
+** Scaled Flooring
+** Sisturn
+** Soul
+** Star-Sky
+** Telltale Heart
+** Trusty Tape
+** Wardrobe
+** Water Balloon
+** Whirly Fan
+** Winona's Catapult
+** Winona's Generator
+** Winona's G.E.M.erator
+** Winona's Spotlight
+** Weaponized Warble
+** Heartrending Ballad
+** Clear Minded Cadenza
+** Bel Canto of Courage
+** Fireproof Falsetto
+** Rude Interlude
+** Startling Soliloquy
+** Tree Jam
+** New Trinkets
+* '''Food'''
+** Raw and Roasted Birchnut  
+** Raw and Grilled Watermelon  
+** Raw and Cooked Cactus Flesh  
+** Cactus Flower  
+** Electric Milk  
+** Ice  
+** Raw and Roasted Asparagus 
+** Raw and Roasted Garlic
+** Raw and Roasted Onion
+** Raw and Roasted Pepper
+** Raw and Roasted Potato
+** Raw and Roasted Tomato
+** Lesser Glow Berry
+* '''Crock Pot Recipes'''
+** Ice Cream  
+** Guacamole  
+** Spicy Chili  
+** Flower Salad  
+** Trail Mix  
+** Asparagazpacho
+** Asparagus Soup 
+** Banana Pop 
+** Bone Bouillon
+** Ceviche 
+** Creamy Potato Purée
+** Fancy Spiralled Tubers
+** Fish Cordon Bleu
+** Fresh Fruit Crepes 
+** Glow Berry Mousse
+** Grim Galette
+** Hot Dragon Chili Salad
+** Monster Tartare 
+** Moqueca
+** Puffed Potato Soufflé
+** Salsa Fresca
+** Stuffed Pepper Poppers
+** Vegetable Stinger 
+** Volt Goat Chaud-Froid
+** Figatoni
+** Fig-Stuffed Trunk
+** Figkabab
+** Figgy Frogwich
+
+* '''Tweaks/Changes to existing content'''
+** Captured small animals (Rabbits, Birds etc.) now starve to death if not fed. 
+** Deerclops can now freeze opponents and has a smaller attack range. 
+** Ghosts' attacks no longer ignore armor. 
+** Many existing equippable items now offer differing amounts of water resistance. 
+** Many existing items and structures are now flammable. 
+** Both the Piggyback and Krampus Sack are waterproof (items inside don't become wet) and the Piggyback slows the player down less. 
+** The Umbrella and the Straw Hat now lose durability when equipped. 
+** The Thermal Stone and Ham Bat can now be cooled in an Ice Box or Snow Chester. 
+** Lightning can now hit and damage the player. 
+** Food ready to be harvested on Crock Pots and Drying Racks will start to spoil and some existing meals give warmth, or cool the player down when consumed. 
+** During Spring, flowers will spawn on their own, Bees will become aggressive, and Beefalo will be constantly in heat. 
+** Many items and structures have new recipes and crafting tiers. 
+** Bones can now be hammered for Bone Shards. 
+** When the player dies, a Skeleton will be left at that location with the player's items. 
+** Weather effects now happen in Caves and Ruins too. 
+** Many items considered non-renewable can be made renewable with Tumbleweeds. This includes Thulecite (requires Thulecite to begin with), Gems, Gears, and Graveyard Trinkets. 
+** Trees now offer protection from overheating and rain. 
+** Striking a Mob with a Torch or Lighter may set it on fire. 
+** Beehives, Killer Bee Hives, Spider Dens, and Slurtle Mounds can be lit on fire directly using a Torch, Lighter, or Fire Staff. 
+** Fertilizers and Ice Staves can be used to extinguish fires directly. 
+** Feathers can now be used as fuel. 
+** Glow Berries and Deerclops Eyeballs are now stackable. 
+** The Ham Bat now does less damage as it spoils. 
+** Silks become tradable. 
+** Ground-pound attack no longer deals damage to the same target multiple times. 
+
+
+A New Reign
+thumb|220x220px|''[[A New Reign'' Release Poster.]]
+
+A free DLC originally called ''Through the Ages'' was announced for Spring 2015, and contains new content specifically made for multiplayer, such as mounting Beefalo using saddles.<ref>[http://forums.kleientertainment.com/topic/44729-dont-starve-together-roadmap/ Forums Update: Don't Starve Together Roadmap] Posted on November 25, 2014.</ref> However, due to complications with implementing Cave biomes, Klei pushed back the release date. After the Caves made their way into DST and the game went out of Early Access, the DLC was once again announced, now under the name ''A New Reign'', and was distributed through an ongoing series of updates.<ref>[http://forums.kleientertainment.com/topic/69435-a-new-reign-begins/ Forums Update: A New Reign begins!] Posted on August 8, 2016.</ref> Some of the features that are officially part of the DLC were incorporated into the game via update on December 23, 2015, much earlier than the Beta Launch of the DLC, August 11, 2016.
+
+ Return of Them 
+thumb|220x220px|''[[Return of Them'' Announcement Poster.]]
+
+''Return of Them'' is an expansion to ''Don't Starve Together'', styled similarly to ''A New Reign''. It adds many new features including sailable waters, a new Lunar Island area with new biomes, new mobs, craftable items, and more. Its beta branch was both announced and launched on May 16, 2019.<ref>[https://forums.kleientertainment.com/forums/topic/106175-upcoming-content-beta-and-roadmap-update/ Upcoming Content Beta and Roadmap Update] Posted on May 16, 2019.</ref>
+
+Rebalancing
+Don't Starve Together features Caves and Ruins, which must be toggled on via a tab in the Server Creation menu. The Caves and Ruins now share the same map level, since each map level requires a separate server.
+
+Thermal Stones now have durability, intended to represent cracks formed as a result of heating and cooling. Armor has less durability (by 30%) and can no longer be multiplicatively stacked as before; the game now uses the better armor's absorption and then divides the damage absorbed between the two worn armors weighted by their absorption. The Pan Flute now has the ability to knock other players besides the user unconscious for a short time, if PVP is enabled.
+
+Due to Gears being a less available resource, before their rework, WX-78 started with 150 health, sanity, and hunger, but each set of gears provided less of an upgrade (still bringing it to 300/400/200 overall after 15 upgrades).
+
+Maxwell now comes only with his Codex Umbra and 6 Nightmare Fuel. His Sanity boost has been reduced from 20/min to 6.67/min. The Shadow Tab was added, in which one can craft the Codex and different types of puppets. Puppets cost 2 Nightmare Fuel, a tool matching their action, and 20% (worker) or 35% (duelist) of Maxwell's maximum sanity.
+
+Many mobs have had their health increased:
+{| class="article-table mw-collapsible mw-collapsed" border="0" cellpadding="10" cellspacing="20"
+! colspan="3" | DST Health Rebalances
+|-
+! Enemy
+! DS health
+! DST health
+|-
+| Werepig
+| 350
+| 525
+|-
+| Pig Guard
+| 300
+| 600
+|-
+| Merm
+| 250
+| 500
+|-
+| MacTusk
+| 150
+| 300
+|-
+| Clockwork Knight
+| 300
+| 900
+|-
+| Clockwork Bishop
+| 300
+| 900
+|-
+| Clockwork Rook
+| 300
+| 900
+|-
+| Beefalo
+| 500
+| 1000
+|-
+| Koalefant
+| 500
+| 1000
+|-
+| Spider Warrior
+| 200
+| 400
+|-
+| Treeguard (small)
+| 1400
+| 2100
+|-
+| Treeguard (medium)
+| 2000
+| 3000
+|-
+| Treeguard (large)
+| 2500
+| 3750
+|-
+| Moose/Goose
+| 3000
+| 6000
+|-
+| Dragonfly
+| 2750
+| 27500
+|-
+| Bearger
+| 3000
+| 6000
+|-
+| Deerclops
+| 2000
+| 4000
+|-
+| Tallbird
+| 400
+| 800
+|-
+| Teenbird
+| 300
+| 600
+|-
+| Krampus
+| 200
+| 300
+|-
+| Spider Queen
+| 1250
+| 2500
+|-
+|Ancient Guardian
+|2500
+|10000
+|-
+|Slurtle
+|600
+|1200
+|-
+|Volt Goat
+|350
+|700
+|-
+|Buzzard
+|125
+|250
+|-
+|Cave Spider
+|150
+|225
+|-
+|Spitter
+|175
+|350
+|-
+|Big Tentacle
+|500
+|750
+|-
+|Rock Lobster
+|1500
+|3000
+|-
+|Mosling
+|350
+|525
+|}
+
+Sleeping
+Sleeping has been significantly changed. Normally, when going to sleep, the day would fast-forward to sunrise and replenish health and sanity at the cost of hunger upon waking up. However, when on a server, sleeping will not fast forward to sunrise but will instead leave the player unable to move and unaffected by the night monster. This will replenish health and sanity while draining hunger faster than normal over time; the rate at which will be dependent on what type of structure or item was used to sleep. When using a normal sleeping item, the player can wake themselves up by trying to move. If the player was put to sleep (pan flute, cooking a mandrake, etc.), they will reawaken after a small amount of time. The player will always wake up if hunger reaches 0.
+Pausing the server
+Server admins and local hosts can pause or un-pause the game via pause hotkey (P by default). There are also two auto pause option that can be toggled on and off that allowing auto pausing when players opening the menu (Esc by default), map or console window.
+
+The console command
+ TheSim:SetTimeScale(0)
+can stop the time in the server, and will pause the game to all players. However, the game behavior after that command may be unexpected, and trying the un-pause command
+ TheSim:SetTimeScale(1) 
+may cause the server to hang completely, forcing to close the game.
+
+Favorite Food
+
+Characters now have a favorite food, which will provide 15 extra  when consumed by the player.
+
+Exploration
+The Map has been modified to include a fog of war, preventing players to see changes to remote locations in the map. Each player's explored areas are tracked separately, however players can share their exploration with others using Map Scrolls.
+
+Communication
+Players communicate and express themselves through two chat modes: global chat (accessed via "Y" key by default) and local "whisper" chat (accessed via "U" key by default). Global chat is seen by all players, whether they are up on the Surface world or down inside Caves. Whispered messages, on the other hand, can only be seen by players who are in the vicinity of the speaker. Whispered chat looks the same as global chat, but the word "Whisper" is displayed before it.
+
+Emotes
+
+Emotes are used by entering their respective commands in chat, such as /happy, /angry, /no, /bonesaw, /dance, /facepalm, /joy, /kiss, /pose, /rude, /cry, /wave, /sit, and /squat. Each emote will trigger an animation by the player's character.
+
+There are also unlockable emotes that are Event exclusive or can only be unlocked by completing Skin ensembles.
+
+Reputation
+Attacking players, giving players items, and reviving ghosts is tracked by the game and can impact what other characters say about said player when inspecting them. For example, if Willow were to inspect a harmless Wilson she would say, "Hi (playername)!". But had he been attacking someone, she would say, "Why, (playername)... that fire in your eyes!" Or if a player has been reviving other players, she will say "(playername) won't leave anyone behind.".
+
+Curios
+
+right|180x180px
+Curios are collectable items exclusive to ''Don't Starve Together'' that can be used to customize the appearance of players' Characters, profiles, chat messages and loading screens. There are seven different types of Curios which exist of various rarities: Skins, Belongings, Emotes, Emoticons, Portrait Frames, Profile Icons and Vignettes. Their purpose is to provide a stronger sense of individuality to players.
+
+Curios are obtainable through randomly timed drops while playing the game, and when opening the game daily. Players can earn up to 15 Curios per week. The weekly reset occurs around 1pm PST every Thursday, right before Klei Entertainment's weekly [https://www.twitch.tv/kleientertainment ''Rhymes with Play'' Twitch broadcast]. Some Curios are excluded from these drops and are only obtainable through special means. They can also be bought from Klei Entertainment directly by purchasing specific Curio Chests.
+
+The Trade Inn interface can be used to exchange nine unwanted Skins or Belongings to an item of a higher rarity tier. Unwanted Curios can also be unraveled into Spools which can then be weaved into other items.
+
+For Skins specifically, there are five different categories (Head Skins, Body Skins, Hands Skins, Legs Skins and Feet Skins) which can be combined freely to change the player character's appearance. Players can choose what Skins their character will wear in the Character Select screen and ingame by using a Wardrobe. Skins are entirely cosmetic only and do not have a function ingame, all of them are non-gender-specific.
+
+Mods
+
+''Don't Starve Together'' supports mods, yet many of them that rewrite core ''Don't Starve'' code had to be updated to the new formats. In DST, there are three kinds of mods:
+
+* '''client-only''', which are enabled by each player individually and used on any server. These usually make changes to the interface.
+* '''server-only''', which must be enabled on the server, but no joining players need to download. These usually make small changes to game mechanics, such as changing the timing of things, or scaling creature stats.
+* '''all-clients''', which all players on a server need to have. The Steam Workshop automatically handles downloading and enabling these for players when they join a server with an all-clients mod enabled. These mods can change almost anything about the game.
+
+ Xbox Achievements 
+The Xbox One version of ''Don't Starve Together'' has 36 achievements.
+
+{| class="article-table" style="text-align:center; width: 100%" class="article-table mw-collapsible mw-collapsed"
+! colspan="2" style="text-align:center;" width="40%" | Achievement
+! style="text-align:center;" | Requirement
+! style="text-align:center;" width="15%" | <br />Points
+|-
+| style="text-align:left;" | 90px
+|'''Not Dead Yet'''
+|Survived 20 consecutive days.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Stayin' Alive'''
+|Survived 35 consecutive days.
+|30
+|-
+| style="text-align:left;" | 90px
+|'''I Will Survive'''
+|Survived 55 consecutive days.
+|30
+|-
+| style="text-align:left;" | 90px
+|'''I'm a Survivor'''
+|Survived 70 consecutive days.
+|60
+|-
+| style="text-align:left;" | 90px
+|'''Bachelor of Science'''
+|Built a Science Machine.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Master of Science'''
+|Built an Alchemy Machine.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Doctor of Science'''
+|Built a Shadow Manipulator.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Honorary Doctor of Science'''
+|Built a Prestihatinator [sic].
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Worming My Way In'''
+|Willingly jumped down a gross hole.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Make it Rain'''
+|Struck a deal with a large porky monarch.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''What a Lovely Day'''
+|Grew a pretty flower. Aw.
+|30
+|-
+| style="text-align:left;" | 90px
+|'''Busy Bee'''
+|Harvested some sweet, sweet honey from an overflowing beebox.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Quick and Thimble'''
+|Demonstrated your formidable sewing skills.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Pig Pen'''
+|Had six simultaneous pigman followers. What a party!
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Tough Crowd'''
+|Had four simultaneous rock lobster followers. Snappy!
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Not Your Momma'''
+|Witnessed the miracle of Tallbird motherhood.
+|30
+|-
+| style="text-align:left;" | 90px
+|'''Tree Whisperer'''
+|Soothed an enraged tree.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Open Sesame'''
+|Found a hole in the ground. Wow!
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Quakin' in My Boots'''
+|You felt the earth move under your feet and the sky tumblin' down.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Tentacle Express'''
+|Travelled in the exact opposite of style.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Turtling'''
+|Wore Snurtle Shell Armor and a Shelmet at the same time.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''We All Die Alone... Together!'''
+|Visited a public world.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''If You Build It They Will Come'''
+|Hosted a public world for 40 consecutive days.
+|30
+|-
+| style="text-align:left;" | 90px
+|'''A Giving Heart'''
+|Brought a friend back from the dead.
+|30
+|-
+| style="text-align:left;" | 90px
+|'''These Kids are our Future'''
+|Give resources to a new player after establishing yourself for 20 days.
+|30
+|-
+| style="text-align:left;" | 90px
+|'''Express Yourself'''
+|Showed everyone your true feelings with an emote.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Sunday Best'''
+|Donned a fashionable character skin.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Shifty, but Thrifty'''
+|Crafted a new clothing item with the help of a mysterious Innkeeper.
+|15
+|-
+| style="text-align:left;" | 90px
+|'''Death Perception'''
+|Defeated a Deerclops.
+|30
+|-
+| style="text-align:left;" | 90px
+|'''Insecticide Regicide'''
+|Defeated a Spider Queen.
+|30
+|-
+| style="text-align:left;" | 90px
+|'''Ancient History'''
+|Defeated an Ancient Guardian.
+|30
+|-
+| style="text-align:left;" | 90px
+|'''Gone South'''
+|Defeated a Moose. Or a Goose. Or both?
+|60
+|-
+| style="text-align:left;" | 90px
+|'''BEARserker!'''
+|Defeated a Bearger.
+|60
+|-
+| style="text-align:left;" | 90px
+|'''No Fly Zone'''
+|Defeated a Dragonfly.
+|60
+|-
+| style="text-align:left;" | 90px
+|'''Beast of the Bottomless Stomach'''
+|Domesticated a wild beefalo.
+|60
+|-
+| style="text-align:left;" | 90px
+|'''Defier of Odds'''
+|You filled your achievement case to brimming.
+|100
+|}
+
+ Cyclum Puzzles 
+
+With the official release of the game, a new comic was released in which one must complete a series of puzzles to keep following along. The story takes place right after the ending of the adventure mode, when Wilson frees Maxwell from the throne. It is revealed that Charlie saved Wilson from the throne and sent him back to the Wilderness, taking the throne for herself and thus becoming the main antagonist of ''Don't Starve Together''.
+
+ Trivia
+* The way Wilson creates the multiplayer portal (shown below) is similar to how he created Maxwell's Door, both of which bring people into the Constant. Silhouettes of Wendy, Wes, and Wolfgang can be seen in the portal.
+** The Cyclum Puzzles reveal that Maxwell assisted Wilson while creating the Jury-Rigged Portal, which was destroyed by Charlie right after being turned on and was replaced with the Florid Postern.
+* Winona is the first playable character exclusive to ''Don't Starve Together''.
+* The main menu changes depending on in-game events and updates.
+
+ Gallery
+<gallery captionalign="center" widths="200" spacing="small" hideaddbutton="true">
+Don't Starve Together Launch Trailer
+Don't Starve Together - A New Reign Trailer
+Don't Starve Together - A New Reign Part 1
+Don't Starve Together - A New Reign Part 2
+Don't Starve Together PaxPrime2014 starting screen.png|The opening screen for the Pax Prime 2014 Alpha Build Demo of ''Don't Starve Together''.
+DST_menu.png|The original main menu.
+2015-07-24_00001.jpg|A version of the main menu featuring the Jury-Rigged Portal.
+Title Screen.png|The accompanying title screen.
+Floral Postern Main Menu.jpg|A version of the main menu featuring the Florid Postern.
+Floral Postern Menu.jpeg|The accompanying title screen.
+Current Default DST Main Menu.jpg|The version of the main menu based on an early promotional art for ''Don't Starve''.
+DS Craft the Way 8.png|The announcement comic for ''Don't Starve Together''<nowiki>'</nowiki>s Early Access.
+Final.png|''A New Reign'' Beta Comic.
+Don't Starve Together Horizontalbanner.png|A banner for the announcement of ''Don't Starve Together''.
+Earlyaccesstrailer.png|''Don't Starve Together'' Early-Access advertisement on Steam.
+DST Frontier Pack Poster.gif|Frontier Pack promotional poster.
+Don't Starve Together Post-EA Anouncement Promo.png|Promo image of the characters running out of the Jury-Rigged Portal.
+DST Leaving EA Promo.png|A promotional image posted for DST leaving Early Access.
+DST Sep 14 PS4 Announcement Email.gif|PS4 Announcement.
+Don't Starve Together Steam Store Release.png|Steam home page background during April 21, 2016.
+DST New Reign Part 1.png|A New Reign: Part 1.
+DST New Reign Part 2.png|A New Reign: Part 2.
+Science Machine Badge (level 1).png|Steam Badge level 1.
+Alchemy Engine Badge (level 2).png|Steam Badge level 2.
+Preshatitator Badge (level 3).png|Steam Badge level 3.
+Shadow Manipulator Badge (level 4).png|Steam Badge level 4.
+Ancient Table Badge (level 5).png|Steam Badge level 5.
+Florid Postern Badge (Level 6).png|Steam Foil Badge.
+RWP ALD game modes concept art1.png|Playstyles concept art from Rhymes With Play stream.
+RWP ALD game modes concept art2.png|Playstyles concept art from Rhymes With Play stream.
+</gallery>
+
+References
+pl:Don't Starve: Razem (DLC)
+zh:饥荒联机
+ru:Мультиплеер Don't Starve
+Vi:Don't Starve Together
+fr:Don't Starve Together
+Category:Don't Starve Together
+Category:Games
+Category:Content
+Tiếng Việt (VN):Don't Starve Together

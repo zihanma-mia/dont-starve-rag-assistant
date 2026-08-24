@@ -1,0 +1,49 @@
+# Juicy Berries
+
+× 0.5 
+|droppedBy = 
+|spawnCode1 = "berries_juicy"
+|spawnCode2 = "berries_juicy_cooked"}}
+
+'''Juicy Berries''' are a Food Item exclusive to ''Don't Starve Together'', they can be found on Juicy Berry Bushes. Harvesting a Juicy Berry Bush yields 3 Juicy Berries, which will fall to the ground instead and need to be picked up.
+__NOTOC__
+ Roasted Juicy Berries 
+
+'''Roasted Juicy Berries''' are made when a Juicy Berry is cooked over a Campfire, Fire Pit, or a Star. As for uncooked Juicy Berries, Roasted Juicy Berries restore slightly more hunger and health than their Cooked Berry counterpart, but spoil even faster.
+
+Compared to the normal Berries, Juicy Berries provide 33% more  and additional 1  when raw, and 50% more  and 2 additional  when cooked, however they also spoil 3 times faster.
+
+Juicy Berries can be used in the same Crock Pot recipes as regular Berries. Gobblers can eat Juicy Berries off their bushes and off the ground as they do with regular Berries.
+
+ Usage
+
+
+
+
+
+  Tips
+* Since Juicy Berries spoil thrice as fast as the usual Berries, they are a good source of fertilizer under the form of Rot.
+* When making Juicy Berry farms, because the fruits spoil at a faster rate, it is possible to leave the berries on the bush and harvest them frugally. The berries will not spoil while on the bush.
+*Because of juicy berry's additional hunger gain it's slightly more efficient to eat roasted juicy berries than to make them into meatballs, however it is still an excellent way to preserve them and should still be considered for meatball's 10 day spoilage time.
+*Cooking juicy berries into fistful of jam wastes over half of its overall hunger value, however it lasts for 15 days.
+
+ Trivia
+* Juicy Berries and Juicy Berry Bushes are considered to be part of ''A New Reign'', even though they were introduced before the official start of the beta branch.
+* There is a Diseased version of Juicy Berries in the game files, even though Diseased Juicy Berry Bushes only drop Rot.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Diseased Juicy Berry Bush.png|Diseased Juicy Berries on a bush.
+Berries Diseased.png|Unimplemented Diseased Juicy Berries.
+</gallery>
+
+
+es:Bayas jugosas
+fr:Baies
+pl:Soczyste jagody (DST)
+vi:Juicy Berries
+Category:Perishables
+Category:Items
+Category:Healing
+Category:Fruits
+Category:A New Reign

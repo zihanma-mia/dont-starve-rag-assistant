@@ -1,0 +1,45 @@
+# Potter's Wheel
+
+|tier = 1
+|perk = Unlocks the Sculptures Filter.
+|spawnCode = "sculptingtable"
+|description = Marble will be like clay in your hands.
+}}
+
+The '''Potter's Wheel''' is a Crafting Station in ''Don't Starve Together'', introduced in ''A New Reign''. It requires 2 Cut Stone, 2 Boards and 4 Twigs to build, and a Science Machine to prototype. It allows players to access the Sculptures Filter and build 37 different sculptures, mostly based on the naturally-spawning Marble Sculptures and Giants. 7 of these sculptures are only available to craft during their associated seasonal Event.
+__NOTOC__
+  Usage 
+The Bubble Pipe Carving and Carved Hornucopia sculptures are available near any Potter's Wheel, while the others must be unlocked by giving the Potter's Wheel the respective Sketches, which will be returned if the Wheel is hammered.
+
+After being placed, a Potter's Wheel requires Marble, Cut Stone, or a Moon Shard to be placed on top it to work. After the chosen material is placed, the player can turn it into the chosen sculpture with 2 Rocks. Based on the material used, the sculpture will be white if Marble was used, black if Cut Stone was used, and a translucent green if a Moon Shard was used. After the sculpture is made, players can pick it up and carry it similar to Suspicious Marble.
+
+The sculpture may be broken with a hammer.
+
+  Tips 
+
+* Much like a Suspicious Marble, sculptures may be quickly moved by riding a Beefalo, as they aren't affected by the player's speed, or by riding Big Woby as Walter.
+* Sculptures may be slightly challenging to place in appropriate places. It is recommended to: 1. stand near desired spot and 2. quick drop (Shift + Right Click item, previously a mod, now in DST) OR equip a chest item.
+* These sculptures, when placed adjacent to one another, can serve as the best option for a wall against most mobs. Their pathfinding sees sculptures are separate structures, and thus try to walk between them (to no avail) rather than go around them, like walls. Thus one must only worry about those capable of destroying said structures (mostly Boss Monsters) , such as Clockwork Rook, Deerclops and Bearger.
+
+  Trivia 
+
+* The Potter's Wheel was introduced in the ''Arts and Crafts'' update.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+DSTupdate artsandcrafts.png|Potter's Wheel as seen in the poster for the ''Arts and Crafts'' update.
+Potter's Wheel Burnt.png|A burnt Potter's Wheel.
+Sculpture Slot.png|The icon for a sculpting material on the Potter's Wheel.
+</gallery>
+
+
+
+es:Mesa de Alfarero
+fr:Tour de Potier
+Category:Science Tab
+Category:Prototypers & Stations Filter
+Category:Decorations Filter
+Category:Structures Filter
+Category:A New Reign
+Category:Crafting Stations

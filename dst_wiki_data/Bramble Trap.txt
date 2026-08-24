@@ -1,0 +1,46 @@
+# Bramble Trap
+
+|tier = 0
+|durability = 10 uses
+|perk = Deals 40 damage in a radius of 1 tile when triggered.}}
+
+The '''Bramble Trap''' is a character-specific Weapon similar to the Tooth Trap, only available in the ''Hamlet'' DLC and ''Don't Starve Together''. It is craftable by Wormwood from the Green Thumb Tab using a Living Log and a Stinger. It can be placed on the ground and deals 40 damage in a radius of one Pitchfork tile when it is stepped on by a Mob, also damaging Walls. This can damage the player, but the player will not activate it by stepping over it (In ''Don't Starve Together'', Bramble Trap thorns do not damage Walls, and in non-PvP servers they also do not damage players and their followers). The splash damage can be avoided by wearing a Bramble Husk, which will negate its damage without losing any durability. Like a Tooth Trap, it has 10 uses and must be reset after each use.
+
+Bramble Trap damage will not aggro nearby mobs, nor will it increase a player's Naughtiness. Bramble Traps are also fireproof. A Bramble Trap can be picked up and placed elsewhere at any time, regardless of having been triggered or not.
+
+The following Mobs will not activate Bramble Traps:
+* Batilisks
+* Bees and Killer Bees
+* Birds
+* Butterflies
+* Chester
+* Celestial Champion (in its third phase)
+* Dragonfly
+* Glommer
+* Gnat Swarm<nowiki/>s
+* Lureplants (and their Eyeplants)
+* Mosquitoes
+* Mounted Beefalo
+* Packim Baggims
+* Poison Mosquitoes
+* Shadow Creatures
+* Vampire Bats
+
+ Tips
+* Although clustering these traps together can be dangerous, the player can avoid damage altogether from these by wearing a Bramble Husk. This makes farming large groups of enemies like Spiders simple and easy.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+RWP 241 Green Thumb Tab Concept Art.png|Concept art of the Bramble Trap (right) from ''Rhymes With Play'' #241.
+</gallery>
+
+
+vi:Bẫy Mâm Xôi
+Category:Character-Specific
+Category:Green Thumb Tab
+Category:Weapons Filter
+Category:Traps
+Category:Limited use
+Category:Health Loss
+Category:Non-Flammable
+Category:Area of Effect

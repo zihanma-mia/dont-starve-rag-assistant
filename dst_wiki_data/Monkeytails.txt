@@ -1,0 +1,42 @@
+# Monkeytails
+
+only)
+|filter = 
+|skill = 
+|burnTime = 360/180 sec
+|perk = Can be replanted
+|droppedBy = 9,4%<br> ()
+|stack = 10
+|tool = 
+|resources =  
+|renew = Yes
+|biome = Moon Quay
+|dst = 1
+|spawnCode ="monkeytail"<br>"dug_monkeytail"
+}}
+
+
+'''Monkeytails''' are harvestable Plants exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update. They can be found growing natively on Moon Quay. When harvested they produce 1 Cut Reeds. The plant can be harvested again after three days.
+
+Unlike Reeds, they can be dug up with a shovel and transplanted to another place. The transplanted bush can be harvested 5-7 times before it must be fertilized to grow again. There is a small chance to receive new Monkeytails in their item form from the Unnatural Portal.
+
+Monkeytails can also be used as fuel.
+
+ Skill Crafting 
+
+Wormwood can craft Monkeytails with 1 Cave Banana, 4 Cut Reeds, and 15  after learning the Monkeytail Crafting skill.
+
+ Gallery
+
+<gallery>
+Monkeytails Picked.png|Picked Monkeytails.
+Monkeytails Withered.png|Withered Monkeytails.
+RWP Monkeytails Concept Art.png|Concept art of the Monkeytails shown in Rhymes With Play stream.
+</gallery>
+
+
+vi:Monkeytails
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Resources
+Category:Flammable Objects

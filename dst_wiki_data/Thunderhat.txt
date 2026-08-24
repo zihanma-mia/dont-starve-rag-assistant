@@ -1,0 +1,38 @@
+# Thunderhat
+
+The '''Thunderhat''' is a craftable Dress Item exclusive to the ''Hamlet'' DLC. It is found in the Dress Tab, requires 1 Thunder Feather, 1 Gold Nuggets, and 2 Cork to craft, and an Alchemy Engine to prototype.
+
+The Thunderhat prevents the player from being shocked by lightning from Thunderbirds, weather, destroying pseudo science station or other sources of lightning strikes. Each lightning strike reduces the durability by 5% and Thunderbirds typically cause three bolts of lightning.
+
+  Trivia 
+thumb|161x161px
+* The Thunderhat appears to be modeled after Pickelhaube-style helmets common to European militaries in the 18th and 19th centuries.
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Thunderhat Wilson.png|Wilson wearing a Thunderhat.
+Thunderhat Willow.png|Willow wearing a Thunderhat.
+Thunderhat Wolfgang.png|Wolfgang wearing a Thunderhat.
+Thunderhat Wendy.png|Wendy wearing a Thunderhat.
+Thunderhat WX-78.png|WX-78 wearing a Thunderhat.
+Thunderhat Wickerbottom.png|Wickerbottom wearing a Thunderhat.
+Thunderhat Woodie.png|Woodie wearing a Thunderhat.
+Thunderhat Wes.png|Wes wearing a Thunderhat.
+Thunderhat Maxwell.png|Maxwell wearing a Thunderhat.
+Thunderhat Wagstaff.png|Wagstaff wearing a Thunderhat.
+Thunderhat Wigfrid.png|Wigfrid wearing a Thunderhat.
+Thunderhat Webber.png|Webber wearing a Thunderhat.
+Thunderhat Walani.png|Walani wearing a Thunderhat.
+Thunderhat Warly.png|Warly wearing a Thunderhat.
+Thunderhat Wilbur.png|Wilbur wearing a Thunderhat.
+Thunderhat Woodlegs.png|Woodlegs wearing a Thunderhat.
+Thunderhat Wilba.png|Wilba wearing a Thunderhat.
+Thunderhat Wormwood.png|Wormwood wearing a Thunderhat.
+Thunderhat Wheeler.png|Wheeler wearing a Thunderhat.
+</gallery>
+
+
+vi:Thunderhat
+Category:Dress Tab
+Category:Hats
+Category:Equipable Items

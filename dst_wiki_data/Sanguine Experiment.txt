@@ -1,0 +1,28 @@
+# Sanguine Experiment
+
+|tier = 17
+|perk = Restores the players' health on consumption and over time.
+|burnTime = 30/15 sec (Flask)<br>
+90/45 sec (Canteen)
+|stack = 20
+|dst = 1
+|spawnCode = "halloweenpotion_health_small"<br>
+"halloweenpotion_health_large"}}
+
+The '''Sanguine Experiment''' is a feature exclusive to the Hallowed Nights event in ''Don't Starve Together''. It can be conducted at the Mad Scientist Lab, using a Mosquito and a Red Cap, and depleting 10  for the player. The experiment has a 66% chance to result in a '''Flask of Sanguine Mixture''' and a 33% to result in a '''Canteen of Sanguine Mixture'''.
+
+Both potions restore the players' Health upon consumption and slowly over time. The Flask initially restores 8  upon consumption, while the Canteen restores 20  upon consumption. During the next minute, both potions restore 1  every two seconds, adding up to a additional restoration of 30 . Both potions can also be used as Fire Fuel.
+
+  Trivia 
+* The Mad Scientist Lab and all related craftable Items were introduced to the Hallowed Nights event in 2018.
+* When Wormwood consumes either of these potions, he does NOT receive the initial 8 / 20 , but will still restore 1  every two seconds, resulting in a total restoration of 30 .
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Hallowed Nights Experiments.png|All Hallowed Nights potions except for the Steeped Lunar Essence on the ground.
+</gallery>
+
+
+vi:Sanguine Experiment
+Category:Events
+Category:Fuel

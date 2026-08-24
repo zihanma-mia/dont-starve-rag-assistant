@@ -1,0 +1,37 @@
+# Commander's Helm
+
+)
+|skill = 
+|filter =  
+|protection = 80%
+|planar protection = 8 (with unlocked <span class="blackimage"></span>)
+|waterResistance = 35%
+|freezingResistance = 60
+|durability = 682.5 hp
+|stack = Does not stack
+|dst = 1
+|scrapbook = 
+|spawnCode = "wathgrithr_improvedhat"
+}}
+
+The '''Commander's Helm''' is a wearable Armor Item for the head slot, exclusive to ''Don't Starve Together''. It can only be crafted by Wigfrid after unlocking the Commander's Helm Skill and needs 2 Gold Nuggets, 2 Beefalo Wool and 1 Marble to craft.
+
+The Commander's Helm has a durability of 682.5 and absorbs 80% of all physical Damage. It also protects from getting knockbacked by attacks and provides 35% Wetness resistance.
+
+It is a tier 1 warm clothing, increasing the time a Character can be without a Fire during the Winter before Freezing. It has an insulation factor of 60.
+<hr>
+  Skill Upgrades 
+
+When Commander's Helm Enhancement I is unlocked,  the Helm offers +8 Planar Protection.
+
+When Commander's Helm Enhancement II is unlocked, Wigfrid's natural healing ability will repair her Commander's Helm when she continues to fight at maximum health.
+
+  Trivia 
+
+* The Commander's Helm was introduced in the ''Skill Spotlight: Wigfrid & Willow'' update.
+
+  Gallery 
+
+<gallery>
+Commander's Helm All Sides.png|Commander's Helm from all sides.
+</gallery>

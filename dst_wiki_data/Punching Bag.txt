@@ -1,0 +1,57 @@
+# Punching Bag
+
+__TOC__
+ Punching Bag 
+
+|tier = 1
+|perk = Displays the damage dealt to it.
+|spawnCode = "punchingbag"
+}}
+
+The '''Punching Bag''' is a craftable structure exclusive to ''Don't Starve Together''. It can be crafted in the Structures Filter with 3 Cut Grass and one Board.
+
+Hitting a Punching Bag shows the number of points of damage caused by the used weapon, inclusive possible damage modifiers from the used Characters, and the damage buffs from weapon affecting Armor or Chili Flakes seasoned Crock Pot dishes. The Punching Bag can also be equipped with armor, which reduces the damage rate. To remove the armor, it can be either replaced with another armor or hit with a Hammer.
+
+Punching Bags are compulsorily not targeted by any Mobs.
+
+
+
+ Shadow Boxer 
+
+|tier = 4
+|perk = Displays the damage dealt to it.
+|shadowAligned = 1
+|spawnCode = "punchingbag_shadow"
+}}
+The '''Shadow Boxer''' is a craftable structure exclusive to ''Don't Starve Together''. It can be crafted in the Structures or Shadow Magic Filter with 3 Cut Grass, 1 Board, and 1 Pure Horror.
+
+Hitting a Shadow Boxer shows the number of points of damage caused by the used weapon, inclusive possible damage modifiers from the used Characters, and the damage buffs from weapon affecting Armor or Chili Flakes seasoned Crock Pot dishes. As it is Shadow Aligned, it has Planar Entity Protection. The Shadow Boxer can also be equipped with armor, which reduces the damage rate. To remove the armor, it can be either replaced with another armor or hit with a Hammer.
+
+Shadow Boxers are compulsorily not targeted by any Mobs.
+
+
+ Bright Boxer 
+
+|tier = 4
+|perk = Displays the damage dealt to it.
+|name = Bright Boxer
+|lunarAligned = 1
+|spawnCode = "punchingbag_lunar"
+}}
+The '''Bright Boxer''' is a craftable structure exclusive to ''Don't Starve Together''. It can be crafted in the Structures or Shadow Magic Filter with 3 Cut Grass, 1 Board, and 1 Pure Brilliance.
+
+Hitting a Bright Boxer shows the number of points of damage caused by the used weapon, inclusive possible damage modifiers from the used Characters, and the damage buffs from weapon affecting Armor or Chili Flakes seasoned Crock Pot dishes. As it is Lunar Aligned, it has Planar Entity Protection. The Bright Boxer can also be equipped with armor, which reduces the damage rate. To remove the armor, it can be either replaced with another armor or hit with a Hammer.
+
+Bright Boxers are compulsorily not targeted by any Mobs.
+
+
+  Gallery 
+
+<gallery>
+Punching Bag Side and Down.png|Unused Side and Down Punching Bag texture
+Bright Boxer Side and Down.png|Unused Side and Down Bright Boxer texture
+</gallery>
+
+
+vi:Punching Bag
+Category:From Beyond

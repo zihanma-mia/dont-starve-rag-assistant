@@ -1,0 +1,13 @@
+# Cookpot
+
+The cookpot is needed for cooking. Basically, soups, pasta and other dishes that require a bowl are prepared in the cauldron. The boiler can be obtained from the boiler kit. The cauldron has 3 slots for ingredients.
+
+The cookpot can be hung on the cookpot hanger. If the cookpot is hanging over the fire, the food inside it starts to cookpot. Cooking time depends on the intensity of the fire in the fireplace and on whether Wilson is standing next to the cookpot hanger. If the ingredients inside the cauldron match one of the recipes, steam starts to flow from the cauldron, signaling that the dish is ready. However, if you overexpose a ready-made dish on fire, the food will "escape" from the cauldron, leaving gruel instead of a full-fledged dish. Also, gruel is obtained if the cooked ingredients inside the boiler do not fit any of the recipes.
+
+ Gallery 
+<gallery>
+File:Cookpot on fire.png|Cookpot on fire
+File:Cookpot pot with rotten food.png|Cookpot pot with rotten food
+</gallery>
+
+vi:Cookpot

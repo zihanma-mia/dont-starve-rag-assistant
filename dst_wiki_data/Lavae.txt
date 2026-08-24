@@ -1,0 +1,41 @@
+# Lavae
+
+'''&times; 1-5 (If frozen)'''
+|spawnCode = "lavae"
+|spawnFrom = 30px|link=Dragonfly
+|walkSpeed = 5.5
+|attackRange = 6
+|attackPeriod = 4
+}}
+
+The '''Lavae''' is a Mob exclusive to ''Don't Starve Together''. It has 500 health and spawns from the Dragonfly. Anything that comes into direct contact with or is next to a Lavae will burst into flames, including the player. The Lavae is immune to fire.
+
+Killing the Lavae will leave Ashes from its burnt drop, making it easier to get the Dragonfly back to sleep.
+
+The Lavae dies when it is frozen, dropping 1-5 Rocks upon death. Freezing is the easiest way to kill Lavae due to their high health, attack damage, and the fact that many can be spawned in a relatively short time. It takes three hits with the Ice Staff to be frozen. The Lavae will also die 30 seconds after being spawned by the Dragonfly.
+
+  Bugs 
+* Lavae will lose interest in a player who travels through a worm hole, and will not reacquire a new target until attacked by a player again.
+* Lavae will not target AI even if attacked.
+* Lavae bug out Campfires that they light, resulting in permanent fires until server restart.
+* A Debug-spawned Lavae will not attack the player and despawn after doing a backflip.
+
+  Gallery 
+<gallery captionalign="center" navigation="true">
+Spitterspawner.JPG|The Dragonfly spawning a Lavae.
+Attack.JPG|Willow being attacked by the Dragonfly and Lavae.  Notice the Lavae missing his attack and doing a faceplant underneath the Dragonfly's right eye.
+Lots.JPG|Lots of Lavae.
+Lavaeparade.JPG|Lavae following the Dragonfly that spawned them.
+Size.JPG|Difference in size betweed the Lavae (right) and the Extra-Adorable Lavae (left)|link=Extra-Adorable Lavae
+Frozenlavae.JPG|A Lavae after being frozen.
+Despawnhop.JPG|Lavae despawning after their Dragonfly has been killed.
+Lavae Sleeping.png|A Sleeping Lavae.
+DST Trailer Lavae.png|Lavae in the ''Don't Starve Together'' launch trailer.
+</gallery>
+
+
+__NOTOC__
+Category:Mobs
+Category:Fire Starter
+Category:Light Sources
+Category:Warmth

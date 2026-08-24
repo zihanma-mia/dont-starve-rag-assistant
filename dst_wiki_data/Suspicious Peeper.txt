@@ -1,0 +1,42 @@
+# Suspicious Peeper
+
+|spawnCode = "eyeofterror_mini"}}
+
+__NOTOC__
+The '''Suspicious Peeper''' is a hostile monster created by Eggs Of Terror, which are spawned by the Eye of Terror and the Twins of Terror. 
+
+ Behavior
+Suspicious Peepers attack the nearest animal or monster they can find, similiar to Hounds. Unlike Hounds, they do not attack Walls.
+When not engaged in fighting, Suspicious Peepers wander around aimlessly, eating any Meat items left on the ground and ignoring other food items like vegetables.
+If it is night time, they simply go to sleep when not doing anything else.
+
+When targeting a mob, they taunt for a short amount of time before attacking the mob. They rush forward and bite their target with their sharp teeth. 
+
+ Fighting 
+Suspicious Peepers can be kited by walking to the side. They can be stunlocked like Spiders.
+
+One can also bring other mobs near the Eggs from which the Suspicious Peepers hatch and they will attack due to their aggressive nature. However, the Eye of Terror's high damage charge attacks can easily kill the mobs used for distraction, thus making this strategy fail quickly.
+
+ Egg of Terror 
+
+
+Spawned by Eye of Terror. After some time it will spawn a Suspicious Peeper.
+
+ Trivia 
+* Suspicious Peepers are introduced in ''An Eye for An Eye'' update as collaboration content with Re-Logic's [https://terraria.fandom.com/wiki/Terraria ''Terraria''].
+* Suspicious Peepers are based on the [https://terraria.wiki.gg/wiki/Servant_of_Cthulhu Servant of Cthulhu] in ''Terraria''.
+**In ''Terraria'', Servants of Cthulhu (Suspicious Peepers) are only spawned by Eye of Cthulhu (Eye of Terror) but not  by The Twins (Twins of Terror).
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+RWP aEFaE Eye of Terror concept art.png|Suspicious Peeper concept art from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror concept art4.png|Unused robot Suspicious Peeper concept art from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE An Eye for An Eye menu concept art.png|Suspicious Peeper in menu concept art from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror menu animation.gif|Suspicious Peeper menu animation from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Suspicious Peeper animation taunt.gif|Suspicious Peeper animation taunt from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Suspicious Peeper die animation.gif|Suspicious Peeper die animation from ''Rhymes With Play'' #An Eye for An Eye
+An Eye for An Eye Ubdate promo.gif|in a promotional animation for the ''An Eye for An Eye'' update.
+</gallery>
+vi:Suspicious Peeper
+Category:Monsters
+Category:Hostile Creatures

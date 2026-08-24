@@ -1,0 +1,42 @@
+# Mush Gnome
+
+__NOTOC__
+&times;1-2, &times;3-5, &times; 2
+|sanityaura = 
+}}
+
+The '''Mush Gnome''' is a Mob exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''. They can be found in the Lunar Grotto, and are passive towards the player. They will occasionally spawn Lunar Spores when walking around. When attacked, they spin and spawn multiple explosive Lunar Spores around them. They are immune to the damage caused by the Lunar Spores. When involved in combat, they avoid most mobs and walk away from them.
+
+Upon death, they drop 1 to 2 Living Logs (with a 50% chance for the second one), 3 to 5 Lunar Spores, and 2 Moon Shrooms. They reappear 1 day after being killed.
+
+They take 3 Sleep Darts to be put to sleep and 2 blasts from an Ice Staff to be frozen.
+
+When on the surface, Mush Gnomes will sleep at night. Outside of the Lunar Grotto, they also have an insanity aura.
+
+  Combat 
+
+* A Fire Staff may be a good choice of weapon, as setting a Mush Gnome on fire will cause the explosive lunar spores it produces to be burnt. However, one should keep in mind that making it die to fire damage will cause it to only drop Ash, destroying its original drops.
+
+  Tips 
+
+* Mush Gnomes can be a good way to farm Living Logs.
+
+  Trivia 
+
+* The Mush Gnome was introduced in the ''Forgotten Knowledge'' update.
+* They are considered Monsters and are auto-attacked by Pigs, Bunnymen, or other monster-adverse creatures.
+* They glow similar to Slurpers, enough to protect the player from Charlie. The Lunar Spores may be a problem when using them as light sources.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Mush gnome.PNG|A Mush Gnome in-game.
+</gallery>
+
+
+Category:Cave Creatures
+Category:Passive Creatures
+Category:Neutral Creatures
+Category:Monsters
+Category:Light Sources
+Category:Return of Them

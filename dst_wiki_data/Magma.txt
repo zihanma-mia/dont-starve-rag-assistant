@@ -1,0 +1,34 @@
+# Magma
+
+|scrapbook = Raises the heat of Survivors nearby and will ignite nearby objects on fire.
+|spawnCode = "lava_pond"<br>"lava_pond_rock"<br>"lava_pond_rock[2-7]"
+}}
+
+'''Magma''' is an environmental feature found in the Desert biome and exclusive to ''Don't Starve Together''. These pools are a part of a Set Piece found in the Desert, which serves as a spawn point for the Dragonfly. They are used by the Dragonfly to spawn Lavae.
+
+Magma is often surrounded by small rocks, much like Ponds are surrounded by Plants or Algae. The Set Piece also has burnt Spiky Trees and Spiky Bushes, Crispy Skeletons that cannot be destroyed for resources, and numerous scorch marks on the ground.
+
+Standing too close to Magma will cause the player, mobs, and most items to catch Fire. However, it should be noted that there is a slightly larger radius in which the player will take fire damage but will not be set on fire.
+
+Magma also glows in the dark, but the pool's light radius is too small to be useful, as it doesn't reach past the "burn zone". Its heat radius is much larger than its light radius, so a player staying near one during Winter can avoid Freezing. This heat radius can warm thermal stones, which can provide light outside the "burn zone" and allow a player to survive the night with no other light sources.
+
+It is possible to Overheat from standing near a magma pool even during the winter, which can be very useful to allow for more time away from a heat source. Magma can be used to Cook Food, but the player will always catch fire in doing so. The only way to prevent this is to wear Scalemail or to play as Willow.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Dragonfly Arena.PNG|The Dragonfly's set piece at Dusk featuring pools of Magma.
+Magma fire damage.png|The player taking fire damage from standing near Magma.
+Tumbleweed on fire.png|Tumbleweed on fire after bouncing across a Magma pool.
+</gallery>
+
+
+vi:Magma
+Category:Don't Starve Together
+Category:Light Sources
+Category:Fire Starter
+Category:Warmth
+Category:Mob Spawning Entities
+Category:Indestructible Object
+Category:Health Loss
+Category:Naturally Spawning Objects

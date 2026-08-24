@@ -1,0 +1,41 @@
+# Sea Stack
+
+&times;4
+|renew = Yes
+|biome = Ocean
+|spawnCode = "seastack"
+|tool = 
+}}
+
+A '''Sea Stack''' is a naturally spawning object exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates. They are stationary obstacles located in the Ocean.
+
+When hit by a Boat, they cause damage to its hull. They might also be destroyed themselves if enough damage is done. When destroyed or mined, they drop four Rocks. Some of them may sink in the ocean and cannot be retrieved.
+
+A Sea Stack may be converted with a Sea Sprout Starter to grow a new Sea Sprout.
+
+  Pirate Sea Stacks 
+
+Near Moon Quay island, Sea Stacks can be marked with yellow and black pirate symbols to indicate that the island is in this area.
+
+
+  Trivia 
+
+* Sea Stacks were introduced in the ''Turn of Tides'' update.
+* They are renewable because the Crab King spawns a circle of them around him when you flee the fight.
+
+  Gallery 
+
+<gallery>
+Old Sea Stack.png|old texture
+Sea Stack Stages.png|All stages of the Sea Stack type 1.
+Sea Stack 2 Stages.png|All stages of the Sea Stack type 2.
+Sea Stack 3 Stages.png|All stages of the Sea Stack type 3.
+Sea Stack 4 Stages.png|All stages of the Sea Stack type 4.
+Sea Stack 5 Stages.png|All stages of the Sea Stack type 5.
+</gallery>
+
+
+vi:Sea Stack
+Category:Return of Them
+Category:Naturally Spawning Objects
+Category:Ocean

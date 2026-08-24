@@ -1,0 +1,99 @@
+# Fishermerm
+
+|spawnFrom = 
+|spawnCode = "mermfisher"
+|health = 150
+|image = Fishermerm.png
+}}
+
+
+'''Fishermerms''' are passive Mobs found in Marsh biomes in the ''Shipwrecked'' DLC. They spawn from Fishermerm's Huts in Merm Villages. Unlike Merms, they are passive creatures and will not attack the player even if provoked. They periodically fish out Tropical Fishes at Tidal Pools, though they do not eat what they catch and simply leave it on the ground. When spotting a player they will run away in random directions in the opposite direction of the player.
+
+  Fighting Strategy 
+
+
+  Names 
+Random names are given to Fishermerms. They can be viewed by mousing over the Fishermerm.
+
+'''''Possible Fishermerm names:'' '''
+
+*Blort
+*Blunser
+*Blupper
+*Brutter
+*Christian
+*Dan
+*Dave
+*Drew
+
+*Fthhhhh
+*Glert
+*Glipn
+*Gloppy
+*Glorpen
+*Glorpy
+*Glummer
+*Glunt
+
+*Glurtski
+*Gluts
+*Jon
+*Matt
+*Mropt
+*Mrwop
+*Nathan
+*Rut Rut
+
+*Sherpl
+*Shlorpen
+*Shlubber
+*Slerm
+*Sloosher
+*Slpslpslp
+*Slurnnious
+*Vic
+
+
+  Quotes 
+
+'''When too close'''
+* "Florpy glrop glop!"
+* "GLORP! GLOPRPY GLUP!"
+* "Glut glut flrop!
+'''When scared'''
+* "GLOP GLOP GLOP!"
+* "GLORRRRRP!"
+* "FLOPT! FTHRON!"
+'''About to fish'''
+* Blet blurn.
+* Blut flort.
+* Glurtsu gleen.
+
+'''Going home'''
+* Wort wort flrot.
+* Wrut glor gloppy flort.
+'''Battlecries'''
+* "GLIE, FLORPY FLOPPER!"
+* "NO! G'WUT OFF, GLORTER!"
+* "WULT FLROT, FLORPER!"
+'''When finding food'''
+* "Flut!"
+* "Glort grolt flut."
+* "Florty glut."
+
+
+  Trivia 
+*Fishermerm is a portmanteau of "Merm" and "Fisherman".
+*The trident they use to fish looks similar to the Trident weapon that can be obtained by  trawling with a Trawl Net in the Deep Ocean.
+*Fishermerm are the only type of Mobs with names and quotes that cannot be befriended.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Fishermerm_Trailer.jpg|Fishermerm as seen in the ''Shipwrecked'' trailer.
+</gallery>
+
+__NOTOC__
+fr:Pêcheur
+Category:Passive Creatures
+Category:Surface Creatures
+Category:Talkers

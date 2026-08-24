@@ -1,0 +1,24 @@
+# Deflated Balloon
+
+|resources =  
+|renew = No
+|spawnCode = "deflated_balloon"}}
+
+
+
+The '''Deflated Balloon''' is a naturally spawning structure found in ''Hamlet''-compatible worlds. Only one spawns per world, and it can be Hammered to yield two Cut Grass and two Rope. It always spawns next to a Wicker Basket which has its own Map icon, allowing it to be easily found later.
+
+ Trivia
+* It shares its texture with a part of the Crashed Balloon, which is a similar structure that appears in the spawn area of a ''Hamlet'' world.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Deflated Balloon + Wicker Basket.png|The Deflated Balloon as it's found in the world alongside the Wicker Basket.
+</gallery>
+
+
+vi:Bóng Khí Xì Hơi
+Category:Naturally Spawning Objects
+Category:Structures
+Category:Flammable Objects
+Category:Non-Renewable

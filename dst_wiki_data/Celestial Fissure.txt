@@ -1,0 +1,16 @@
+# Celestial Fissure
+
+'''Celestial Fissures''' are naturally-spawning objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are found on the Lunar Island.
+
+They produce both light and an Enlightenment-increasing aura depending on the Moon Cycle, from no light and aura at New Moon to a large light and 100 /minute at Full Moon.
+
+The Celestial Altar can be built by assembling the altar components on top of a Celestial Fissure. A Celestial Tribute can also be placed in one. Both structures access the same portion of the Celestial Crafting Tab.
+
+  Trivia 
+* Celestial Fissures were introduced in the ''Turn of Tides'' update.
+* Celestial Fissures can be thought of as the lunar counterparts to Nightmare Fissures. Both are holes in the ground that release more or less light depending on their respective cycles (Moon Cycle for Celestial Fissures, Nightmare Cycle for Nightmare Fissures), and that increase Enlightenment or Insanity respectively.
+
+
+vi:Celestial Fissure
+Category:Return of Them
+Category:Naturally Spawning Objects

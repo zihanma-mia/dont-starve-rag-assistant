@@ -1,0 +1,51 @@
+# Morning Star
+
+|tier = 2
+|damage =  - 
+|durability = 
+|perk = Emits light.<br>Does more damage to wet targets.
+|description = Morning light for a nighttime fight.
+|dischargeRate = 0.97 days
+|stack = Does not stack
+|spawnCode = "nightstick"
+}}
+
+The '''Morning Star''' is a melee weapon from the ''Reign of Giants'' DLC. It requires 1 Volt Goat Horn, 2 Electrical Doodads, and 2 Nitre to craft and an Alchemy Engine to prototype. Unlike most other weapons, the Morning Star doesn't lose durability when it strikes. Instead, it loses durability constantly while held. It also emits light while equipped. The Morning Star can do either 43.35 or 72.25 damage.
+
+  Tips 
+
+* Striking an uncharged Volt Goat with the Morning Star will charge it. This can be useful if the player is hunting for Electric Milk.
+* Because of the wetness modifier, this weapon is most useful during Spring, due to the abundance of rain.
+* During Spring, the Morning Star can prove very useful in the Caves and Ruins as it provides light and does a high amount of damage.
+* In ''Don't Starve Together'', the following enemies are permanently wet, making the Morning Star the strongest melee weapon against them regardless of weather, Volt Goat Chaud-Froid, or Wigfrid's Elding Spear:
+** Depths Worms and Great Depths Worm;
+** Sea creatures like Rockjaws and Frostjaw;
+** All varieties of Tentacles;
+** All varieties of Merms.
+* While the Morning Star is the hand-slot equippable item with the largest radius of light, it's not recommended to use it as a light source due to the supplies required to craft it. 
+
+  Trivia 
+
+* In the real world, morning stars are medieval spiked clubs resembling maces.
+* The Morning Star's base damage is 28.9, but since it's electrical, it gains a 1.5x modifier, bringing it to 43.35 damage. Additionally, if the target the player is attacking is wet (has a Wetness prefix), the damage modifier will be 2.5x. This means that the Morning Star can do either 43.35 or 72.25 damage with no other damage modifiers in play.
+* The spawn code for a Morning Star is "<code>nightstick</code>". In real life, a nightstick is a police officer's club or billy.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Wolfgang Morning Star.png|Wolfgang wielding a Morning Star. Note the light radius.
+</gallery>
+
+
+vi:Sao Mai
+Category:Light Sources
+Category:Weapons
+Category:Equipable Items
+Category:Fight Tab
+Category:Weapons Filter
+Category:Light Sources Filter
+Category:Science
+Category:Limited use
+Category:Non-Flammable
+Category:Fire Starter
+Category:Melee Weapons

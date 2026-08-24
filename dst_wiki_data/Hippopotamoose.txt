@@ -1,0 +1,28 @@
+# Hippopotamoose
+
+&times;4<br> &times;1'''
+|spawnCode = "hippopotamoose"}}
+
+The '''Hippopotamoose''' is a neutral Mob exclusive to the ''Hamlet'' DLC. It resides in or around the Lily Pond biome, entering and exiting the water at its leisure. It remains neutral toward the player until attacked.
+
+If one Hippopotamoose is attacked, nearby Hippopotamoose will become hostile and approach the player. They have a close range bite attack, as well as a long-range jumping slam attack which can knock down Trees and uproot Tall Grass, Saplings, bushes and other plants,  and destroy walls.
+
+When moving through the water, they cause small Waves to appear, which can make the player wet and damage their Boat.
+
+Hippopotamoose roam in "pairs" and reproduce periodically (1.5-2 days) as long as at least one remains.
+
+ Trivia
+* Like the Ancient Guardian, the Hippopotamoose shares the same animation model as Clockwork Rook. Unlike them, the Hippopotamoose does not attack by charging.
+* The Hippopotamoose is a combination between a hippopotamus and a moose.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Hippopotamoose asleep.png|A Hippopotamoose asleep.
+Hippopotamoose dead.png|A dead Hippopotamoose.
+Art Stream 75 Hippopotamoose.png|A Hippopotamoose as seen in a drawing from Art Stream # 75.
+</gallery>
+
+
+vi:Hippopotamoose
+Category:Neutral Creatures
+Category:Innocents

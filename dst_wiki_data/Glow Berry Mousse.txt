@@ -1,0 +1,43 @@
+# Glow Berry Mousse
+
+|hpRestored = 3
+|hungerRestored = 37.5
+|sanityRestored = 10
+|cooktime = 20
+|priority = 30
+|spoil = 8 Days
+|stack = 40
+|spawnCode = "glowberrymousse"
+|perk = Emits light upon consumption.
+}}
+
+'''Glow Berry Mousse''' is a Warly specific Food item cooked in the Portable Crock Pot that is exclusive to ''Don't Starve Together''.
+
+It requires either two Lesser Glow Berries or one Glow Berry, and a total Fruits value of 2.0 or higher. Filler can not be Meats or Inedible. Note that the two Lesser Glow Berries or one Glow Berry both count for 1 Fruit value. Adding two or more Durians may result in Monster Tartare.
+
+When eaten, it causes the consumer to generate a large amount of light (about as much as a Torch), with the light decaying slowly over the course of 2 days.
+
+ Prerequisites 
+* Requires: link=Lesser_Glow_Berry (2 units) or link=Glow_Berry(1 unit)
+* Requires: link=[[Fruit]]
+* Excludes: File:Inedible.png
+* Excludes: link=Meats
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+Category:Food
+Category:Perishables
+Category:Sanity Boost
+Category:Character-Specific
+Category:Portable Crock Pot Recipes

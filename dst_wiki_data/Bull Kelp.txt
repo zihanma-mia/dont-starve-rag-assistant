@@ -1,0 +1,59 @@
+# Bull Kelp
+
+<br> (only when picked from a beach ground)
+|renew = Yes
+|biome = Ocean <br>
+Rocky Beach
+|spawnCode = "bullkelp_plant"<br>"bullkelp_beachedroot"
+}}
+<tabber>
+Grown=
+
+|-|Harvested=
+
+</tabber>
+
+'''Bull Kelp''' is a Plant exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It grows naturally on the Coastal Ocean, but can also be found stranded in the Rocky Beach Biome on the Lunar Island and on Hermit Island.
+
+Bull Kelp can be picked to obtain Kelp Fronds. It then takes 3 full days to regrow. When picked on the beach, it additionally yields a Bull Kelp Stalk. They are not affected by Winter cold.
+
+Bull Kelp can be pushed towards the mainland with a boat to pick it from any coast without first sailing out. Picking it like that will yield the same results as picking it while on a boat, it does not count as beached.
+
+Bull Kelp can be uprooted by using a Strident Trident or Cannonball.
+
+Bull Kelp Stalk
+
+|burnTime = 30/15 sec
+|spoil = 40 days
+|durability = up to 50 uses
+|perk = Increased attack range.<br>Spoils more when used.
+|stack = 10
+|spawnCode = "bullkelp_root"
+}}
+
+The '''Bull Kelp Stalk''' is obtained by picking a beached Bull Kelp plant. It can both be planted in the Ocean to create a new Bull Kelp plant and be deployed as a Weapon. It is used as a whip and has the same damage value and extended melee range as the Tail o' Three Cats.
+
+Bull Kelp Stalks have a limited durability, and perish slowly over time. They can be stacked in the Inventory. Bull Kelp Stalks can also be used as a mediocre Fuel material for Fire.
+
+Each attack reduces the freshness by a random amount between 2 to 4%. When freshness is below 50%, each attack has a 10% chance to destroy the Bull Kelp Stalk.
+
+New Bull Kelp Stalk has a rare chance to be found in Ocean Debris.
+
+  Trivia
+
+thumb|64px|Original icon of the Bull Kelp Stalk.
+* Bull Kelp was introduced in the ''Turn of Tides'' update.
+* When the Bull Kelp Stalk was implemented, it initially used an inventory icon that was a recolored version of the Tail o' Three Cats'.
+
+
+vi:Bull Kelp
+Category:Return of Them
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Limited use
+Category:Perishables
+Category:Fuel
+Category:Weapons
+Category:Equipable Items
+Category:Melee Weapons
+Category:Ocean

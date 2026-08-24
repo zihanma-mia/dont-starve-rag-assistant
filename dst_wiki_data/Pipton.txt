@@ -1,0 +1,53 @@
+# Pipton
+
+'''Pipton, the Cognizant Bog Merm''' is a Mob exclusive to the The Gorge event in ''Don't Starve Together''. He can be found in the Sugarwood Memorial park area, selling various advanced items. Due to his location, Pipton is only accessible after purchasing the Iron Key from Sammy, making him more oriented towards the late game.
+
+  Trading 
+Pipton sells the following items:
+
+
+
+
+
+
+
+
+
+Anything bought by Wes costs one less Old Coin except those that already cost one.
+
+  Quotes 
+
+
+'''Idle, player nearby'''
+* "Good afternoon! Care to trade?"
+* "Many of our sick disappeared into the sea. Odd, that."
+* "I've only the finest goods for sale."
+* "Sammy's facilities are slipping, but you didn't hear it from me."
+* "This is a dreadful place for a kid to grow up in."
+* "Shame you couldn't see the town in its glory days."
+* "At least the sickness didn't take my moustatche. Ho ho!"
+
+'''Successful trade'''
+* "I'll not waste anymore of your time."
+* "Don't tarry now, friend."
+* "I tip my hat to you."
+* "In a hurry, then?"
+* "It's been a pleasure."
+* "Gnaw smile on you."
+
+
+
+  Gallery 
+<gallery captionalign="center">
+Pipton Cart.png|Pipton's Cart.
+Sammy and Pipton 1 Gorge Cinematic.jpg|Pipton as seen in the Gorge cinematic.
+Sammy and Pipton 2 Gorge Cinematic.jpg|Pipton as seen in the Gorge cinematic.
+Art Stream 26 Sammy and Pipton.png|Pipton as seen in a drawing from Art Stream # 26.
+</gallery>
+
+
+vi:Pipton
+Category:Mobs
+Category:Events
+Category:Talkers
+Category:Lore

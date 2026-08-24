@@ -1,0 +1,163 @@
+# Sketch
+
+|spawnCode = "(prefab name)_sketch"
+}}
+
+'''Sketches''' are items exclusive to ''Don't Starve Together'', introduced in the ''A New Reign'' updates.
+
+  Gathering 
+
+To obtain Sketches for Pawns and Queenly Figures, one needs to mine Marble Statues. For Kingly Figure Sketch, Maxwell Statue. For Rook, Bishop, and Knight Figure Sketches, Marble Sculpture of matching type (Note that Marble Sculptures need Suspicious Marble to be repaired and then to be destroyed at Full Moon to drop the sketch). 
+
+Performing each of the above actions will unlock the respective chess piece in the world. This allows for the matching trinket or sketch to be found in Tumbleweeds. Chess piece trinkets may be traded with the Pig King to obtain its corresponding sketches.
+
+The Boss Monster Sketches are dropped by the Deerclops, Bearger, Moose/Goose, Dragonfly, Malbatross, Crab King, Ancient Fuelweaver, Toadstool, Klaus, Bee Queen, Antlion, Ancient Guardian, Celestial Champion, Eye of Terror, Twins of Terror, Nightmare Werepig, Crystal Deerclops, Armored Bearger, Possessed Varg, and Frostjaw.
+
+  Usage 
+
+Sketches can be given to a Potter's Wheel to unlock a specific Chess Piece for crafting. Once the Sketch is given to a Potter's Wheel, the figure becomes available to any player near the Potter's Wheel. The Sketch itself is just about the shape of the piece to be crafted, the color of the crafted pieces will be determined based on the materials used to craft it, where using Marble results in a white piece, using Cut Stone results in a black piece, and using a Moon Shard results in a glassy blue piece. Note that destroying a Potter's Wheel which has taken any Sketches will also drop the Sketches. 
+
+Sketches can be used at a Cartographer's Desk to get one Papyrus. All Sketches have a fuel value of 15 seconds.
+
+  Available Sketches 
+
+The following Chess Pieces can be unlocked from their corresponding Sketches:
+
+{| class="article-table align1center align2center"
+!Custom
+Sketch
+! scope="col" |Sculpture 
+! scope="col" |Obtained by
+|-
+|N/A
+|||Mining , 
+|-
+|N/A
+|||Mining ,, 
+|-
+|N/A
+|||Mining , 
+|-
+|N/A
+|||Reanimating , exchanged  with 
+|-
+|N/A
+|||Reanimating , exchanged  with 
+|-
+|N/A
+|||Reanimating , exchanged  with 
+|-
+|
+| ||Crafted in,filter at  and cost 1 
+|-
+|
+|||Crafted in  filter at // or  (after defeating Celestial Champion), and cost 1 
+|-
+|
+|||Crafted in  filter at // or  (after defeating Celestial Champion), and cost 1 
+|-
+|N/A
+|||Dropped by 
+|-
+|N/A
+|||Dropped by 
+|-
+|N/A
+|||Dropped by 
+|-
+|N/A
+|||Dropped by 
+|-
+|
+|||Dropped by 
+|-
+|
+|||Dropped by 
+|-
+|N/A
+|||Dropped by 
+|-
+|N/A
+|||Dropped by 
+|-
+|N/A
+|||Dropped by 
+|-
+|N/A
+|||Dropped by 
+|-
+|N/A
+||| Dropped by 
+|-
+|N/A
+|||Dropped by 
+|-
+|
+||| Dropped by 
+|-
+|N/A
+||| Dropped by 
+|-
+|N/A
+|||Dropped by 
+|-
+|
+|
+|Dropped by 
+|-
+|N/A
+|
+|Dropped by 
+|-
+|N/A
+|
+|Dropped by 
+|-
+|N/A
+|
+|Dropped by 
+|-
+|
+|
+|Dropped by  after trading with heavy large Ocean Fish
+|-
+|
+|||Crafted in  at  and cost 8 
+|-
+|
+|||Crafted in  at  and cost 16 
+|-
+|
+|||Crafted in  at  and cost 8 
+|-
+|
+|||Crafted in  at  and cost 8 
+|-
+| 
+|||Crafted in  at  and cost 8 
+|-
+|
+|||Crafted in  at  and cost 8 
+|-
+|
+|||Crafted in  at  and cost 8 
+|-
+|  
+|||Crafted in  at  and cost 8 
+|}
+
+  Trivia 
+
+*The actual drawing on many Sketches' icons is of an unmined Bishop Sculpture. The Clay Varg figure sketch was introduced with a unique icon, and of all sketches introduced since then, only the Eye of Terror and Twins of Terror figure sketches have the same generic icon as earlier sketches.
+*Sketches were introduced in the ''Arts and Crafts'' update.
+
+
+vi:Bản Phác
+ru:Эскиз
+Category:A New Reign
+Category:Boss Dropped Items
+Category:Fuel
+Category:Seafaring Tab
+Category:Celestial Tier 2
+Category:Celestial Tab
+Category:Flammable Objects

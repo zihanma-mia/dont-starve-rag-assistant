@@ -1,0 +1,35 @@
+# Cave Banana Tree
+
+|resources = <br>(&times;2 )
+|renew = No
+|biome = Village
+|spawnCode = "cave_banana_tree"}}
+
+A '''Cave Banana Tree''' is a fruit-bearing plant which only grows in the Ruins and Caves, commonly in the Village Biome and occasionally in a Sunken Forest. It provides a Cave Banana when picked and regrows the fruit in four days.
+
+Cave Banana Trees can be chopped down with an Axe to yield two Twigs and one Log. Chopping leaves a stump, which can be dug with a Shovel for an additional Log. Setting the tree on fire, then chopping it once burned will produce one Charcoal, whether or not the Cave Banana was still on the tree when burned. Chopped or burned Cave Banana Trees do not respawn, making them a nonrenewable resource.
+
+Splumonkeys will pick the fruit on Cave Banana Trees on sight. This will not affect the regrowth rate of four days.
+
+ Trivia 
+* The Cave Banana Tree is one of the few objects in the game with examination quotes for Wilbur.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Cave Banana Tree picked.png|Harvested Cave Banana Tree.
+Cave Banana Tree burnt.png|Burnt Cave Banana Tree.
+Cave Banana Trees icons.png|Cave Banana Trees in a Sunken Forest on a Map.
+</gallery>
+
+
+
+
+}
+pl:Bananowiec jaskiniowy
+ru:Пещерное банановое дерево
+Category:Naturally Spawning Objects
+Category:Plants
+Category:Resources
+Category:Non-Renewable
+Category:Flammable Objects
+Category:Trees

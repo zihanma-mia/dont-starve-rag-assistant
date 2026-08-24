@@ -1,0 +1,31 @@
+# Terra Firma Tamper
+
+|tier = 6
+|perk = Can be used to prototype certain Turfs.
+|spawnCode = "turfcraftingstation"
+}}
+
+
+The '''Terra Firma Tamper''' is a structure exclusive to ''Don't Starve Together'' and is used to prototype certain Turfs.
+
+Its crafting Blueprint is unlocked from a Distilled Knowledge acquired from a yellow Fountain of Knowledge, after completing the Archive Orchestrina puzzle.
+
+  Trivia 
+* The Terra Firma Tamper was introduced in the ''Forgotten Knowledge'' update.
+* Terra firma translates to "firm ground" from Latin, while tamper is an English word referring to how the Terra Firma Tamper makes turf.
+* Before the March 2022 QoL update, players had to stand next to the Terra Firma Tamper every time they wanted to craft the specific turfs. This was changed to prototyping the turfs.
+
+  Gallery 
+
+<gallery>
+Terra_Firma_Tamper_Proximity_Animation.gif|Animation of the Terra Firma Tamper, when a player is standing close to it.
+</gallery>
+
+
+Category:Don't Starve Together
+Category:Return of Them
+Category:Prototypers
+Category:Prototypers & Stations Filter
+Category:Decorations Filter
+Category:Structures Filter
+Category:Non-Flammable

@@ -1,0 +1,86 @@
+# Dragonpie
+
+)
+|spoil = 15 Days
+|stack = 40
+|hpRestored = 40
+|hungerRestored = 75
+|sanityRestored = 5
+|cooktime = 40 sec
+|priority = 1
+|soldBy =  ( &times;30) 
+|spawnCode = "dragonpie"
+}}
+
+'''Dragonpie''' is a Fruit Food Item cooked in the Crock Pot by using 1 Dragon Fruit and other fillers. It takes 40 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 40 , 75  and 5 . As it is not a meat food item, Wigfrid will not eat it.
+
+Adding any Meats will result in Meatballs or other meat based recipes. Adding a Mandrake will result in Mandrake Soup. Adding 3 Sweeteners will result in Taffy. Adding more than 1 Durian will result in Monster Lasagna unless Twigs are also added. Adding an Eggplant and another Vegetable may result in Stuffed Eggplant. Adding Banana could result in a Banana Shake.
+
+  Downloadable Content 
+
+In all DLCs and in ''Don't Starve Together'', Dragonpie increases the player's perceived temperature by 1 degree per second for 10 seconds when consumed. 
+
+  Shipwrecked 
+
+In the ''Shipwrecked'' DLC, adding Banana, Ice, and Twig as fillers will result in Banana Pop instead.
+
+  Hamlet 
+
+In the ''Hamlet'' DLC, Dragonpie can be bought for 30 Oincs at The Sterling Trough Deli, making it the most expensive food from the shop. During the Pig Fiesta event, Dragonpie takes on a more festive appearance.
+
+  Prerequisites 
+
+* Requires: link=Dragon Fruit
+* Excludes: link=Meats
+* Excludes: 
+* Excludes: link=Asparagus
+
+  Recipe 
+
+
+
+ Examples 
+
+ A recipe for Dragon Pie that drastically extenuates hunger value.}}
+
+
+
+
+
+
+
+
+
+
+
+  Usage 
+
+
+
+  Tips 
+
+* This food item can heal much more Health and Hunger than most of its ingredients. Due to this, and the rarity of Dragon Fruits, it is best to cook Dragonpies rather than eating Dragon Fruits on their own.
+* In the ''Hamlet'' DLC, it is best to completely avoid buying Dragonpie from The Sterling Trough Deli, as it is nearly twice as expensive as meals such as Honey Ham which have similar stats.
+*Because Wurt will not eat meat, Dragonpies are a fairly decent substitute to Honey Ham, Beefy Greens and Bacon and Eggs, as they have a fairly identical statline of large hunger and decent healing. Dragonpie also boasts an impressive 15-day spoilage time, which can be considerably useful.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+The Starver's Carol.png|Dragonpie in the ''Winter's Feast'' update poster.
+</gallery>
+
+
+pl:Smocze ciasto
+fr: Tarte aux pitayas
+vi:Bánh Thanh Long
+Category:Food
+Category:Fruits
+Category:Healing
+Category:Sanity Boost
+Category:Crock Pot Recipes
+Category:Flammable Objects
+Category:Perishables
+Category:Warmth
+__NOTOC__

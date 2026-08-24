@@ -1,0 +1,69 @@
+# Chef Pouch
+
+<br>×4 ×4 ×2 
+|tab = Survival
+|filter =   
+|tier = 0
+|perk = + 8 (+ 6 ) inventory slots
+Contents receive 50% (75% ) spoilage rate
+|spawnCode = "spicepack"
+|stack = Does not stack
+|description=Freshen up your foodstuffs.}}
+
+The '''Chef Pouch''', also known as the '''Spice Pack''', is a Warly-specific body-slot item that functions like an Insulated Pack in , like a lesser version in . It is flammable.
+
+Despite slowing the spoilage of Food Items, the Chef Pouch does not completely work the same way as an Ice Box. Unlike the Box, the Chef Pouch will not stop the spoilage of Hail, Ice, and Ice Cubes and will not be able to freeze a Thermal Stone. It can also carry items other than perishables.
+
+Although it looks like a hat, the Chef Pouch is equipped on the body slot.  Like any body-slot item, it cannot be placed in Inventory or within other storage items and will be dropped on the ground when not equipped. Clicking a held Item on a Chef Pouch on the ground will give the 'Store' option, allowing the pack to be filled without equipping it.
+
+  Don't Starve Together 
+The Chef Pouch has only 6 item slots and contents spoil only 1.33 times slower. It is no longer a starting item for Warly but he can still craft it with 4 Cut Grass, 4 Twigs and 2 Nitre.
+
+  Shipwrecked 
+Warly begins the game with this item, and can also craft it from the Survival Tab using Cloth and Rope.  Like the Insulated Pack, it has eight inventory slots and items inside will spoil two times slower than normal.
+
+
+  Trivia 
+* The Chef Pouch was added in the ''Eye of the Tiger Shark'' update to ''Shipwrecked''.
+* Prior to the ''Release The Quacken'' update, the Chef Pouch only had four inventory slots.
+* When the player begins a ''Don't Starve'' game as Warly, the Chef Pouch is actually dropped nearby, implying that it is supposed to go into the player's Inventory, but fails, as backpacks cannot be held in the Inventory.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+
+Warly Wolly.png|A Chef Pouch spawning alongside Warly in ''Shipwrecked''.
+File:Chef Pouch Warly.png|Warly wearing the chef pouch
+File:Minimap Chef Pouch.png|chef pouch map icon
+
+</gallery>
+<gallery widths="350" hideaddbutton="true" type="slideshow" position="left">
+Chef Pouch Wilson.png|Wilson wearing a Chef Pouch.
+Chef Pouch Willow.png|Willow wearing a Chef Pouch.
+Chef Pouch Wolfgang.png|Wolfgang wearing a Chef Pouch.
+Chef Pouch Wendy.png|Wendy wearing a Chef Pouch.
+Chef Pouch WX-78.png|WX-78 wearing a Chef Pouch.
+Chef Pouch Wickerbottom.png|Wickerbottom wearing a Chef Pouch.
+Chef Pouch Woodie.png|Woodie wearing a Chef Pouch.
+Chef Pouch Wes.png|Wes wearing a Chef Pouch.
+Chef Pouch Maxwell.png|Maxwell wearing a Chef Pouch.
+Chef Pouch Wigfrid.png|Wigfrid wearing a Chef Pouch.
+Chef Pouch Webber.png|Webber wearing a Chef Pouch.
+Chef Pouch Winona.png|Winona wearing a Chef Pouch.
+Chef Pouch Warly.png|Warly wearing a Chef Pouch.
+Chef Pouch Wortox.png|Wortox wearing a Chef Pouch.
+Chef Pouch Wormwood.png|Wormwood wearing a Chef Pouch.
+Chef Pouch Wurt.png|Wurt wearing a Chef Pouch.
+Chef Pouch Walter.png|Walter wearing a Chef Pouch.
+</gallery>
+
+
+vi:Túi Đầu Bếp
+Category:Character-Specific
+Category:Equipable Items
+Category:Containers
+Category:Flammable Objects
+Category:Survival Tab
+Category:Survivor Items Filter
+Category:Storage Solutions Filter
+Category:Cooking Filter
+Category:Backpacks

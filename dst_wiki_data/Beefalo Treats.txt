@@ -1,0 +1,40 @@
+# Beefalo Treats
+
+)
+|hungerRestored = 25
+|affectsOnly = 
+|cooktime       = 40 sec
+|priority       = -4
+|spoil          = 10 Days
+|stack          = 40
+|spawnCode      = "beefalotreat"
+}}
+
+'''Beefalo Treats''' is a Food item exclusive to ''Don't Starve Together'' that can only be fed to Beefalos. It is prepared in a Crock Pot from Twigs, Birchnut seed and Forget-Me-Lots. It takes 40 seconds to cook and 10 Days to Spoil.
+
+Beefalo receive 4 times the listed healing value of any food so they restore 300 health, making them the best beefalo healing item in the game.  Additional notes on Beefalo healing and foods are listed under Beefalo - Hunger (and Health).
+
+  Prerequisites 
+
+* Requires: link=Birchnut
+* Requires: link=Twigs
+* Requires: link=Forget-Me-Lots
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+vi:Beefalo Treats
+Category:Crock Pot Recipes
+Category:Don't Starve Together
+Category:Perishables
+Category:Flammable Objects
+Category:Beefalo Foods
+Category:Non-Survivor Foods

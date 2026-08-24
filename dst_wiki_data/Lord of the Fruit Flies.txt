@@ -1,0 +1,40 @@
+# Lord of the Fruit Flies
+
+|drops= , , &times;4-8
+|spawnCode = "lordfruitfly"
+|dlc=DST}}
+
+The '''Lord of the Fruit Flies''' is an aggressive boss mob that is exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''. 
+
+To appear it needs a garden with 15 or more fully grown Farm Plants within a radius of 1.5 tiles. Then the player have to see one plant grows to its 4th and final stage to summon The Lord. 
+
+Initially, it can only appear after 35 days. Each time a farm plant rots, the timer is advanced by half a day.
+
+The Lord of the Fruit Flies spawns up to 4 '''Fruit Flies'''. It has only one melee attack and it will try to kite the player. It does not follow the player further than 7.5 tiles from its spawning point. Nearby Fruit Flies become aggressive towards the player when the Lord of the Fruit Flies is killed.
+
+Upon death, it drops 1 Leafy Meat, 4 random Plant Seeds plus up to 4 extra plant seeds with a 25% chance each. The seeds chance depends on the season. It also drops 1 Friendly Fruit Fly Fruit if there is no other Friendly Fruit Fly Fruit in the world. It can reappear after 20 days; the timer is advanced by half a day each time a farm plant rots. The Lord of the Fruit Flies will not spawn while another exists in the world.
+
+The Lord of the Fruit Flies is not a particularly powerful boss mob, as its health is lower than most bosses, its sanity aura is slow and even it and its Fruit Fly minions don’t do significant damage to the player, therefore it is one of the easiest boss mobs to deal with, even for a solo player.
+
+ Fruit Fly 
+10%
+|spawnFrom = ,<br> Rotten Giant Vegetables,<br> Rotten Farm Plant.
+|spawnCode = "fruitfly"
+|dlc=DST}}
+
+The '''Fruit Fly''' is spawned by the Lord of the Fruit Flies. It also has a 5% chance to spawn when a player picks a non-giant rotten Farm Plant. Harvesting a rotten Giant Farm Plant spawns 2 Fruit Flies.
+
+They have a weak melee attack but don't defend themselves if attacked. If the Lord of the Fruit Flies is killed, they are able to become aggressive toward the player. They will also become aggressive if they have planted a weed or have made a Farm Plant upset. They have a 10% chance to drop one Seeds when killed.
+
+The Fruit Fly flies to nearby Farm Soil where they spawn new Weeds. They also attack happy Farm Plants to make them upset (cf. Happiness Stress).
+
+  Trivia 
+
+* The Lord of the Fruit Flies and the Fruit Fly were introduced in the ''Reap What You Sow'' update.
+*The spikes on its head resemble a crown, as lords are people of noble rank.
+* Its name may be a reference to the demon Beelzebub, whose name translated from Hebrew means "Lord of the Flies".
+*Its name may also be a reference to William Golding's famous 1954 novel, ''[https://en.wikipedia.org/wiki/Lord_of_the_Flies Lord of the Flies]'', in which a group of British schoolboys are stranded on an island following a plane crash.
+
+ru:Повелитель плодовых мух
+Category:Boss Monsters
+vi:Lord of the Fruit Flies

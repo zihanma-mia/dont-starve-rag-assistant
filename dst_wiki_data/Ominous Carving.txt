@@ -1,0 +1,15 @@
+# Ominous Carving
+
+is activated.
+|spawnCode = "pugalisk_trap_door"|spawns = }}
+
+The '''Ominous Carving''' is a Structure exclusive to the ''Hamlet'' DLC. When the Magic Water is taken from the Fountain of Youth, the Pugalisk will spawn from the Ominous Carving. After the Pugalisk leaves the carving and was killed, the carving will close.
+
+
+vi:Ominous Carving
+Category:Hamlet
+Category:Naturally Spawning Objects
+Category:Indestructible Object
+Category:Structures
+Category:Non-Renewable
+Category:Non-Flammable

@@ -1,0 +1,21 @@
+# Radish
+
+The '''Radish''' is a Vegetable Food Item exclusive to the ''Hamlet'' DLC. It can most often be found growing naturally in the ground, but these won't respawn after being picked. Radish can also be Farmed by planting Seeds in a Farm. When eaten raw, Radish restore 12.5 Hunger and 1 Health. They take 15 days to spoil and can be used in a Crock Pot. Radish are required to make Spicy Vegetable Stinger.
+
+Cooked Radish
+'''Cooked Radish''' is obtained by cooking a Radish over a fire. It restores 2 more health than the raw version and takes 10 days to spoil.
+
+ Usage
+
+
+
+
+
+
+vi:Củ Cải
+ru:Редис
+Category:Food
+Category:Vegetables
+Category:Hamlet
+Category:Healing
+Category:Perishables

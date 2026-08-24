@@ -1,0 +1,26 @@
+# Fencing Sword
+
+|damage = 
+|durability = 200 Uses
+|stack = Does not stack
+|dst = 1
+|spawnCode = fence_rotator
+}}
+
+The '''Fencing Sword''' is a craftable Melee Weapon and Tool exclusive to ''Don't Starve Together''. It requires 2 Flint and 1 Spear to craft and an Alchemy Engine to prototype.
+
+The Fencing Sword deals the same amount of damage as the Spear (34), but has more durability than the Spear (at around 200). It has a greatly reduced attack speed. It can also be used to rotate Wood Fences, Wood Gates and Directional Signs.
+
+  Tips 
+
+* The Fencing Sword's reduced attack speed can be mostly negated by moving slightly after attacking.
+
+  Trivia 
+
+* The Fencing Sword uses the Spear's unused "Spear Jab" animation, where the character lunges forward with the weapon to poke the enemy.
+* The Fencing Sword was introduced alongside Wickerbottom's Character Update.
+
+
+vi:Fencing Sword
+Category:Weapons
+Category:Melee Weapons

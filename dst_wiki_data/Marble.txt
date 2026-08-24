@@ -1,0 +1,66 @@
+# Marble
+
+)
+|spawnCode = "marble"
+|filter = 
+|ingredient1 = Cut Stone
+|multiplier1 = 2 ( only)
+|skill=}}
+
+'''Marble '''is a Mineral resource. It is obtained by mining Marble Pillars, Harp Statues, and Maxwell Statues with any type of pickaxe, or by using the Touch Stone. Marble is used to make Checkerboard Flooring and the Marble Suit.
+
+Marble has the potential to fall during an Earthquake, making it an unreliably renewable resource. It is the only mineral that Rock Lobsters, Slurtles, and Snurtles do not eat.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Marble can be made into Marble Beans  (prototyped at an Alchemy Engine) and planted to grow Marble Shrubs, which can later be mined for more marble.  Additionally, it is obtained from destroying Marble Statues and Marble Sculptures. Wilson can transmute two Cut Stone into one Marble if he has "Transmute Ore Ⅲ" unlocked.
+
+Marble can be used to craft End Tables. By placing it on a Potter's Wheel, players can also sculpt white Chess Pieces and other marble sculptures.
+
+The Marble Shrub page covers marble farming.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+
+* Marble was added in ''A Little Rain Must Fall'' update.
+
+
+es:Mármol
+zh:大理石
+Category:Items
+Category:Minerals
+Category:Resources
+Category:Non-Flammable

@@ -1,0 +1,45 @@
+# Pumpkin
+
+&times;1
+|droppedBy   = 
+|soldBy      =  ( &times;3) 
+|spawnCode1  = "pumpkin"
+|spawnCode2  = "pumpkin_cooked"
+}}
+
+
+A '''Pumpkin''' is an uncommon Vegetable that can be Farmed from Farm Plots by planting Seeds for a 11% chance of growing or using Pumpkin Seeds (Sharp Seeds). It can be used as an ingredient in several Crock Pot recipes, particularly Pumpkin Cookies. In ''Don't Starve'' Feeding a Pumpkin to a Bird in a Birdcage will produce 1–2 Pumpkin Seeds, and half the time 1 regular Seeds. In ''Don't Starve Together'', you will always get 1 Pumpkin Seed.
+
+A Pumpkin can be combined with Fireflies (caught with a net) to create a Pumpkin Lantern.  Or, it can be made into a Friendly Scarecrow which is the only way to spawn Canaries for spawning Misery Toadstool or for Saffron Feathers for crafting the Captain's Tricorn.
+
+ Hot Pumpkin 
+
+'''Hot Pumpkin''' is a Vegetable food item made by Cooking a Pumpkin at a Campfire, Fire Pit, or a Dwarf Star. It restores more than double the health of its raw counterpart. It can also be used as an ingredient in several Crock Pot recipes.
+
+  Usage 
+
+
+
+
+
+  Crafting Recipes 
+
+
+
+
+
+  Crock Pot Recipes 
+
+
+
+  Trivia 
+
+* The Pumpkin Pie is an item that can be crafted during the Winter's Feast event. Despite containing pumpkin in its name, pumpkin is not used to craft it. Instead, its recipe includes Holiday Cheer, Phlegm, and Ashes
+
+
+de:Kürbisfr:Citrouillevi:Bí Ngô
+Category:Food
+Category:Vegetables
+Category:Healing
+Category:Flammable Objects
+Category:Perishables

@@ -1,0 +1,32 @@
+# Celestial Filter
+
+thumb|96px|Filter Icon
+
+'''Celestial''' is a filter in the crafting menu for ''Don't Starve Together''. Recipes in this filter cannot be prototyped, instead they can only be crafted while near the Celestial Orb or the fully assembled Celestial Altar, Celestial Tribute, or Celestial Sanctum.
+
+
+
+ Craftable Items 
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+
+* Before the Eye of the Storm update, there was technically two Celestial Tabs; One had recipes exclusive to the Celestial Orb and the other, for either the Celestial Altar, Celestial Tribute or Celestial Sanctum.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Icon Celestial.png|Old Celestial Tab Icon.
+</gallery>
+
+
+vi:Thẻ Thiên Thểzh:天文类
+Category:Return of Them

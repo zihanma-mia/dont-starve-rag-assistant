@@ -1,0 +1,46 @@
+# Creamy Potato Purée
+
+'''Creamy Potato Purée''' is a Vegetable Food item exclusive to ''Don't Starve Together''. It is cooked in the Crock Pot with 2 Potatoes, 1 Garlic and 1 filler. It takes 20 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 20 , 37.5  and 33 .
+
+Adding 1 Meat will result in Meatballs. Adding 1 Monster Meat may result in Monster Lasagna. Adding 1 Twig will result in Fancy Spiralled Tubers. Adding 1 Mandrake may result in Mandrake Soup.
+
+  Prerequisites 
+
+* Requires: 
+* Requires: 
+* Excludes: 
+* Excludes: link=Meats
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+  Trivia 
+
+* Creamy Potato Purée was added to ''Don't Starve Together'' in Warly's Character Update.
+*Woodie's quote may refer to how most DST players use meatballs as their main food.
+*Despite Warly's quote claiming that he uses butter to make this dish, butter is not a required ingredient.
+*Creamy Potato Puree is one of the most versatile foods in DST
+**Restores all 3 stats almost equally (saves inventory space that separate hunger, sanity, and healing items would take up)
+**Spoils as slowly as Trail Mix, Dragonpie, Butter Muffins, or Asparagus Soup
+**Relatively cheap to farm; the two main ingredients grow nearly year-round
+**Can be fed to a beefalo to heal 80 damage in a pinch (same as a blue cap)
+**Bunnymen will not be aggroed by it as they would with meat-based foods such as Pierogi
+
+
+vi:Bánh Kem Khoai Tây
+Category:Food
+Category:Crock Pot Recipes
+Category:Perishables
+Category:Healing
+Category:Sanity Boost
+Category:Vegetables
+Category:Flammable Objects
+__NOTOC__

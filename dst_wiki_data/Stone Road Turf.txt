@@ -1,0 +1,19 @@
+# Stone Road Turf
+
+'''Stone Road Turf''' is a Turf exclusive to the ''Hamlet'' DLC. It can be found in the Pig City Biome. Stone Road Turf can be also be crafted using Boards and two Cut Stones in the City Planning Tab if the player is holding the Key to the City.
+
+When placed on the Surface World covering a large enough area, no Birds will spawn and land on these turfs. This turf prevents BFB from landing.
+
+In the ''Shipwrecked'' DLC, this Turf will not spawn Puddles. Expanding Puddles can still flood this turf, however.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Stone Road Turf Texture.png|Stone Road Turf texture.
+</gallery>
+
+
+vi:Đường Lát Đá
+Category:Fuel
+Category:Flammable Objects
+Category:Naturally Spawning Objects
+Category:City Planning Tab

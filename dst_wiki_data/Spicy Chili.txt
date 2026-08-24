@@ -1,0 +1,64 @@
+# Spicy Chili
+
+)
+|sanityRestored = 0
+|cooktime = 10 sec
+|priority = 10
+|spoil = 10 Days
+|perk = Increases temperature by 15 degrees over 15 seconds.
+}}
+
+'''Spicy Chili''' is a Meat Food Item included in the ''Reign of Giants'' DLC. It can be cooked in the Crock Pot by combining 1.5 units of Meats and 1.5 units of Vegetables, except Peppers, which will result in Stuffed Pepper Poppers. No fillers are available for this recipe. It takes 10 seconds to cook and 10 Days to Spoil.
+
+When consumed, it restores 20  and 37.5  and increases the character's temperature by 1 degree per second for 15 seconds.
+
+Adding two Monster Foods will have a 50% chance of resulting in Monster Lasagna.
+
+  Downloadable Content 
+
+Spicy Chili is also included in the ''Shipwrecked'' and ''Hamlet'' DLCs.
+
+  Don't Starve Together 
+
+Spicy Chili is the favourite food of Willow and consuming it will restore extra 15 .
+
+  Prerequisites 
+
+* Requires: link=Meats
+* Requires: link=Vegetables
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+  Usage 
+
+
+
+  Tips 
+
+* This food is relatively cheap to make, requiring only a Morsel, Monster Meat, and two farm vegetables. It is also quick to prepare in a Crock Pot, requiring 10 seconds of cooking time. If one can manage to preserve vegetables long enough or find them quickly, this food can be particularly useful during Winter as it increases perceived temperature.
+
+
+
+__NOTOC__
+fr:chili épicé
+zh:辣椒炖肉
+fr:chili épicé
+fr:chili épicé
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Meats
+Category:Warmth
+Category:Perishables
+Category:Flammable Objects
+Category:Willow

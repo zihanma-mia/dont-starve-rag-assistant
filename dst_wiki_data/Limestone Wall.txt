@@ -1,0 +1,15 @@
+# Limestone Wall
+
+|resources = 
+|renew = Yes
+|spawnCode = "wall_limestone"
+}}
+
+The '''Limestone Wall''' is a type of wall introduced in the ''Shipwrecked'' DLC. They are crafted with two pieces of Limestone and require an Alchemy Engine to prototype. They are slightly stronger than Stone Walls with 500 maximum health. When hammered, Limestone Walls will drop one or two pieces of Coral depending on their health. They can not be repaired with Limestone or Coral.
+ Gallery
+<gallery captionalign="center">
+Limestone Wall tiers .PNG|The 5 tiers of a Limestone Wall.
+LimestoneScreenshot.png|Limestone Walls.
+</gallery>
+
+vi:Limestone Wall

@@ -1,0 +1,97 @@
+# Klaus
+
+|health = 10000 (normal)<br>27440 (enraged)
+|damage = (normal)<br>75 to mobs<br>———<br>(enraged)<br>205.8 to mobs<br>0.36x (taken)
+|attackPeriod = 3 (normal) <br>2.14 (enraged)
+|attackRange = 3 (normal)<br>4.2 (enraged)
+|walkSpeed = 2.75
+|sanityaura = -100
+|sanityauranote = (enraged)
+|dlc = DST
+|spawnCode = "klaus"
+}}
+&times;1, &times;1, &times;1,   for  (additionally &times;2 During Winter's Feast)
+|image = 
+<gallery>
+Klaus2.png|Common
+Klaus2 Winter's Feast.png|Winter's Feast
+</gallery>
+|spawnFrom = 
+|health = 5000 (normal)<br>13720 (enraged)
+|sanitydrain = 
+|spawnCode = "klaus"
+}}
+
+
+
+'''Klaus''' is a Boss Monster exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. He resembles a larger version of Krampus. He spawns after a player puts a Deer Antler in a Loot Stash, which will return Bone Shards due to it being an incorrect key. He spawns with one red and one blue Gem Deer. Killing the deer, or separating them from him by 30 units, will enrage him, allowing him to take 64% less incoming damage, increasing his damage and health by x2.744, and increasing his size. He is also able to spawn 2-6 Krampii during the fight. Using the Telelocator Staff on him is not a viable way of isolating him from his Deer, as he will get enraged when separated from them even if they are still alive,
+
+After killing him, he will be revived, losing the chains around his body, revealing a large mouth on his stomach, and gaining a new long-ranged "chomp" attack.
+
+Once he's killed again, he will drop Charcoal, a Monster Meat, and a Stag Antler, which is the proper key to use on the Loot Stash. Opening the Loot Stash will yield 4 Bundled Supplies. If the Gem Deer are still alive when he's killed, they will turn into normal No-Eyed Deer, dropping their corresponding gems. It's worth noting that during ''Winter's Feast'', Klaus is present year round and no longer provides bundled supplies, instead it will provide  6 gift boxes.
+
+  Hunting 
+Klaus can be kited, a process by which the player attacks, moves away to avoid an attack, then attacks again. It is possible to strike Klaus three times in-between attacks, four if using a Walking Cane. Any error in the player's movement can lead to heavy damage since he strikes twice.
+
+In his second phase, Klaus gains a lunge attack. However, his attacks remain mostly predictable. He usually attacks with a lunge and a subsequent regular attack. Players can still strike three times without getting hit, but only after his two attacks. His lunge attack can be avoided by staying in close quarters as he's about to attack.
+
+If Klaus uses his Gem Deer, players in the area must immediately flee. Leaving oneself exposed to Gem Deer's attacks will leave heavy damage to the player or be exposed to freezing or burning.
+
+In the rare event that one of his Gem Deer accidentally dies and Klaus turns enraged, fighting him becomes significantly harder. In almost every situation, the player should flee entirely and restart the fight. 
+
+
+
+  Trivia 
+* Klaus was introduced in the ''Winter's Feast'' update, alongside the eponymous event.
+* During the ''Winter's Feast'' event, Klaus has a slightly different appearance. His horns turn white with red stripes, and his chains are golden.
+* The name Klaus is a short form of Nikolaus, referring to Saint Nicholas, the historical origin of Santa Claus. It is also a likely pun on “claws” as evidenced by Klaus’ main attack.
+* Even though he is blind due to his eyes sewn together into a single large "X" shape, it's possible that Klaus has a keen sense of smell to track down the player. This is supported by Klaus occasionally attempting to sniff out a player.
+**This is also confirmed by Wickerbottom's examination quote.
+* Other than his eyes, Klaus' mouth seems to have been sewn together as well.
+** This means that he lacks both sight and taste; although this might not be true, as Klaus owns a pair of jaws on his abdomen. 
+* Klaus is the first boss to have two different boss battle themes; the second being the Ancient Fuelweaver, whose second theme plays when Woven Shadows are being summoned.
+* When put to sleep, Klaus covers his eyes for some reason.
+* Klaus seems to be wearing the old version of the Life Giving Amulet, as evidenced by its octagonal shape.
+* Klaus texture files contain unused hand textures.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Klaus idle.png|Klaus in his "idle" state.
+Klaus clawattack part1.png|Klaus in his normal "Attack" state, showing the first swing.
+Klaus clawattack part2.png|Klaus in his normal "Attack" state, showing the second swing.
+Klaus command.png|Klaus in his "command" state, which he uses to cast spells from his Red or Blue No-Eyed Deer.
+Klaus laugh.png|Klaus in his "laugh" state.
+Klaus transform.png|Klaus in his "transform" state, which happens when both of his No-Eyed Deer are killed, making him enraged and have triple the amount of health.
+Klaus revive.png|Klaus in his "resurrection" state, which happens after the player kill him for the first time, he will revive and has to be killed again.
+Klaus chomp open.png|Klaus in his "Chomp Attack" state's preparation part, this attack is a long-ranged jump attack.
+Klaus chomp closed.png|Klaus in his "Chomp Attack" state's bite part, this attack is a long-ranged jump attack.
+Klaus death.png|Klaus in his "death" state, he will finally drop loot which allows the player to open the Loot Stash.
+File:Klaus frozen.png|Klaus frozen by an ice staff.
+20170424143223 1.jpg|Klaus turning into his second form.
+Klaus ANR Trailer.jpg|Klaus as seen in the ''A New Reign'' trailer.
+Klaus Stomach Mouth ANR Trailer.jpg|Klaus's stomach mouth as seen in the ''A New Reign'' trailer.
+Klaus and Deer Drawing.jpg|A drawing of two No-Eyed Deer with Klaus behind them from an episode of ''Rhymes with Play''.
+Art Stream 17 Klaus.jpg|Klaus as seen in a drawing from Art Stream # 17.
+Klaus unused hand textures.png|Klaus unused hand textures
+Klaus portret from official Klei Discord server.png|Klaus portrait from official Klei Discord server
+Klaus emoji discord.png|Klaus emoji in the official Klei Discord server.
+</gallery>
+
+  Sounds 
+{| class="wikitable"
+|Klaus's battle theme during the first stage of the fight.
+|File:K1.ogg
+|-
+|Klaus's battle theme during the second stage of the fight.
+|File:K2.ogg
+|}
+
+
+fr:Klaus
+Category:A New Reign
+Category:Boss Monsters
+Category:Mob Spawning Entities
+Category:Sanity Loss
+Category:Winter
+Category:Events
+Category:Hostile Creatures

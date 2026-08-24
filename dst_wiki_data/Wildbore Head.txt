@@ -1,0 +1,22 @@
+# Wildbore Head
+
+( in Full Moon)
+|renew = No
+|tool = 24px|link=Hammer
+|spawnCode = "wildborehead"}}
+
+'''Wildbore Heads''' are decorative structures found in the ''Shipwrecked'' DLC, as a replacement of Pig Heads. Wildbore Heads are heads of Wildbores placed on bamboo poles, and Hammering them yields one Bamboo and one Pig Skin.
+
+During a Full Moon, the eyes will open and glow pure white. In this state they will drop one Nightmare Fuel (along with the normal loot) when hammered. They can only be found around Touch Stones.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+WXFM.png|Several Wildbore Heads during a full moon.
+Gloweyes.png|A Wildbore Head on a full moon and normally.
+</gallery>
+
+
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Flammable Objects
+Category:Sanity Loss

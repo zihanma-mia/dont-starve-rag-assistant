@@ -1,0 +1,36 @@
+# Sleek Hat
+
+The Sleek Hat is a craftable Hat Item in the ''Shipwrecked'' DLC. It is found in the Dress Tab, requires a Coconut, 2 Vines and a Shark Fin to craft and an Alchemy Engine to prototype. The hat, when worn, makes the Player Speed 25% faster (similar to the speed of the Walking Cane), and provides 50% resistance against Strong Winds. It lasts 3 Days when worn, a Sewing Kit repairs it to full durability. The increased speed also applies to  boats while sailing.
+
+  
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Sleek Hat Wilson.png|Wilson wearing a Sleek Hat.
+Sleek Hat Willow.png|Willow wearing a Sleek Hat.
+Sleek Hat Wolfgang.png|Wolfgang wearing a Sleek Hat.
+Sleek Hat Wendy.png|Wendy wearing a Sleek Hat.
+Sleek Hat WX-78.png|WX-78 wearing a Sleek Hat.
+Sleek Hat Wickerbottom.png|Wickerbottom wearing a Sleek Hat.
+Sleek Hat Woodie.png|Woodie wearing a Sleek Hat.
+Sleek Hat Wes.png|Wes wearing a Sleek Hat.
+Sleek Hat Maxwell.png|Maxwell wearing a Sleek Hat.
+Sleek Hat Wagstaff.png|Wagstaff wearing a Sleek Hat.
+Sleek Hat Wigfrid.png|Wigfrid wearing a Sleek Hat.
+Sleek Hat Webber.png|Webber wearing a Sleek Hat.
+Sleek Hat Walani.png|Walani wearing a Sleek Hat.
+Sleek Hat Warly.png|Warly wearing a Sleek Hat.
+Sleek Hat Wilbur.png|Wilbur wearing a Sleek Hat.
+Sleek Hat Woodlegs.png|Woodlegs wearing a Sleek Hat.
+Sleek Hat Wilba.png|Wilba wearing a Sleek Hat.
+Sleek Hat Wormwood.png|Wormwood wearing a Sleek Hat.
+Sleek Hat Wheeler.png|Wheeler wearing a Sleek Hat.
+</gallery>
+
+
+pl:Kapelusz aerodynamiczny (DSS)
+Category:Dress Tab
+Category:Items
+Category:Equipable Items
+Category:Non-Flammable
+Category:Limited use
+Category:Speed Boost
+Category:Hats

@@ -1,0 +1,70 @@
+# Froggle Bunwich
+
+)
+|hpRestored     = 20
+|hungerRestored = 37.5
+|sanityRestored = 5
+|cooktime       = 40 sec
+|priority       = 1
+|spoil          = 15 Days
+|stack          = 40
+|soldBy =  ( &times;5) 
+|spawnCode      = "frogglebunwich"
+}}
+
+'''Froggle Bunwich''' is a Meat Food Item cooked in the Crock Pot by combining 1 Frog Legs and 1 Vegetable. It takes 40 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 20 , 37.5  and 5 .
+
+Adding 2 Monster Meats will result in Monster Lasagna, while adding a Mandrake will result in Mandrake Soup. Adding exactly 1 Twig will result in Kabobs, but adding 2 will result in Froggle Bunwich. Adding Eggs or Honey will result in Pierogi or Honey Nuggets respectively unless an inedible ingredient such as a bone shard or nightmare fuel is added.
+
+  Hamlet 
+
+During the Pig Fiesta event in the ''Hamlet'' DLC, Froggle Bunwich takes on a more festive appearance.
+
+  Prerequisites 
+
+* Requires: link=Frog Legs
+* Requires: link=Vegetables
+* Excludes: link=Mandrake link=Eggs link=Sweetener
+
+  Recipe 
+
+
+
+ Examples 
+
+ A recipe for Froggle Bunwich that extenuates hunger value.
+}}
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+
+* WX-78 will refer to a Frog as a "potential bunwich".
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Froggle Bunwich in Terraria.png|Froggle Bunwich in Terraria
+</gallery>
+
+
+
+fr: Sandwich de grenouille
+vi:Bunwich Đùi Ếch
+ru:Сэндвич из лягушки
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Meats
+Category:Flammable Objects
+Category:Perishables
+__NOTOC__

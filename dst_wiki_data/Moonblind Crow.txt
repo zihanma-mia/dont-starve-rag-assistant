@@ -1,0 +1,24 @@
+# Moonblind Crow
+
+|droppedBy =  (, )
+|spawnCode = "bird_mutant"
+}}
+
+
+The '''Moonblind Crow''' is a mob exclusive to ''Don't Starve Together'', and introduced in the ''Eye of the Storm'' beta.
+
+They will land in flocks alongside Misshapen Birds inside of Moonstorms while Wagstaff is containing the storm. They will slowly move toward the Restrained Static container and attempt to attack it if within range. Regardless of if the containment succeeds or not all Moonblind Crows that spawned will remain and wander the area until they are killed.
+
+Moonblind Crows can be caught using a Trap or a Bird Trap. They can then be placed into a Birdcage or murdered for one Rot.
+
+If placed in a Birdcage, the Moonblind Crow will drop Rot instead of Crop Seeds from being fed a raw Fruit or Vegetable, and will drop a Rotten Egg instead of an Egg if fed Meats. A Moonblind Crow inside a Birdcage does not sleep at night during a Full Moon.
+
+  Gallery 
+<gallery widths="185">
+RWP280 Moonblind Crow Concept Art.png|Moonblind Crow Concept Art from ''Rhymes With Play'' #280.
+RWP280 Moon birds Concept Art.png|Moon birds Concept Art from ''Rhymes With Play'' #280.
+In the cage.jpg|Caged Moonblind Crow, producing rotten eggs
+</gallery>
+<br />
+Category:Return of Them
+vi:Moonblind Crow

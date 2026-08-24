@@ -1,0 +1,42 @@
+# Driftwood
+
+|resources  = &times;2 &times;1 (small)<br>&times;4 &times;2 (tall)
+|renew      = No
+|biome      = Rocky Beach
+|spawnCode  = "driftwood_small1"<br>"driftwood_small2"<br>"driftwood_tall"
+}}
+
+'''Driftwood''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are found in the Rocky Beach Biome on the Lunar Island admidst the Ocean.
+
+Driftwood can be chopped down with an Axe, and is a source of Driftwood Pieces and Twigs. If the taller version is felled, it leaves behind a stump, which can be dug up with a Shovel for an extra Driftwood Piece.
+
+  Trivia 
+
+* Driftwood was introduced in the ''Turn of Tides'' update.
+* There is an unused normal version of driftwood in the Don't Starve New Home files
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true" widths="120">
+Driftwood 1 burnt.png|Burnt Driftwood.
+Driftwood 2 burnt.png|Burnt Driftwood.
+Driftwood 3 burnt.png|Burnt Driftwood.
+Driftwood 3 Stump.png|The stump of the Driftwood tree.
+</gallery>
+
+<gallery type="slideshow" position="left" hideaddbutton="true">
+Driftwood Normal.png
+Driftwood Normal chop.gif|chop
+Driftwood Normal chop burnt.gif|chop burnt
+Driftwood Normal burnt.png|burnt
+Driftwood Normal fall left.gif|fall left
+Driftwood Normal fall right.gif|fall right
+Driftwood Normal burnt stump.png|burnt stump
+Driftwood Normal stump.png|stump
+</gallery>
+
+
+vi:Driftwood
+Category:Return of Them
+Category:Naturally Spawning Objects
+Category:Resources

@@ -1,0 +1,13 @@
+# Large Cookpot
+
+The Large Cookpot is an improved version of the regular boiler. It can hold 4 ingredients, which allows you to cook more complex dishes than in a conventional cauldron. You can also put only 3 ingredients inside to cook the dishes of a regular cauldron. The Large Cauldron can be bought from Pipton or obtained from one of the locked safes.
+
+Otherwise, the characteristics of a large cookpot are similar to that of a conventional cookpot.
+
+  Gallery 
+<gallery>
+File:Large Cookpot on fire.png|Large Cookpot on fire
+File:Large Cookpot with rotten food.png|Large Cookpot with rotten food
+</gallery>
+
+vi:Large Cookpot

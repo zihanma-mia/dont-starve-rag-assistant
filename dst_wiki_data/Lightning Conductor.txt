@@ -1,0 +1,35 @@
+# Lightning Conductor
+
+|perk = Lightning protection when atop a Mast.
+|tier = 20
+|stack = Does not stack
+|spawnCode = "mastupgrade_lightningrod_item"}}
+
+
+The '''Lightning Conductor''' is a craftable Item exclusive to ''Don't Starve Together'' introduced in ''Return of Them''. It is found in the Seafaring Filter and requires 5 Gold Nuggets to craft, and a Think Tank to prototype.
+
+The Lightning Conductor can be deployed on a Mast or Winged Sail. The equipped mast acts as a Lightning Rod, diverting lightning with the same protection radius and emitting light when charged (though WX-78 cannot charge from it). It is mutually exclusive with (i.e. cannot be used at the same time as) a Deck Illuminator.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Serpentine Storm Eater Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Serpentine Storm Eater'''<br>''This sea monster has an appetite for electricity.''<br>See ingame
+</gallery>
+
+  Trivia 
+* The Lightning Conductor was introduced in the ''Troubled Waters'' update.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Lightning Conductor Build.png|Base and top of a built Lightning Conductor.
+</gallery>
+
+
+vi:Lightning Conductor
+Category:Items
+Category:Craftable Items
+Category:Seafaring Tab
+Category:Light Sources
+Category:Don't Starve Together
+Category:Return of Them

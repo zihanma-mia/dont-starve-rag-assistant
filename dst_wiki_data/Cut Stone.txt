@@ -1,0 +1,87 @@
+# Cut Stone
+
+|ingredient1 = Rocks
+|multiplier1 = 3
+|craftingInfo = '''x1''' ( only)
+|stack = 10
+|spawnCode = "cutstone"
+}}
+
+'''Cut Stone''' is a Refined Item crafted with 3 Rocks. A Science Machine is required to unlock the recipe. Cut Stone is used to craft various Structures.
+
+  Don't Starve Together 
+
+Cut Stone can be used on a Potter's Wheel to produce Sculptures.
+
+Also Cut Stone can be crafted by Wilson with 1 Marble if he learned the Transmute Ore Ⅲ skill.
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Tips 
+
+* Cut Stone stacks up to 10. A full stack of Cut Stone takes a total of 30 Rocks to craft, thus it is less space-efficient than storing a full stack of Rocks (40 max).
+
+  Trivia 
+
+* Cut Stone was used to build Ice Boxes before being replaced with Gears.
+* In ''Reign of Giants'', players use Cut Stone instead of Boards in some recipes. This is to keep some structures and items nonflammable.
+* In the old research system, the Research Cost of a Cut Stone was 30.
+
+
+es:Piedra cortada
+vi:Đá Mài
+Category:Refine Tab
+Category:Refined Materials Filter
+Category:Non-Flammable

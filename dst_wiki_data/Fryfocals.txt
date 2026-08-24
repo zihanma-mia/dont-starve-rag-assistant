@@ -1,0 +1,27 @@
+# Fryfocals
+
+)
+|tab = Tinkering
+|tier = 0
+|damage = 50
+|durability = 10 uses
+|perk = Removes blurriness. <br>
+Damages and ignites Mobs. <br>
+Prevents slowdown from Heavy Fog when body slot items equipped. 
+|spawnCode = "gogglesshoothat"}}
+
+
+The '''Fryfocals''' are a Character-specific Hat Item craftable by Wagstaff through the Tinkering Tab. They are crafted with Spectoggles and a Red Gem.
+
+Fryfocals can be used to damage Mobs whilst igniting them. Be wary as the fire can spread to other flammable objects if the mob is near. Similar to the other goggles, they remove nearsightedness from Wagstaff, but also give the world a sepia tint. For any other character besides Wagstaff, the Fryfocals will still make the world sepia-toned but they cannot be used to set fire to mobs and will only give characters blurry vision.
+
+ Tips 
+* Since the Fryfocals only degrade when a fireball is shot, in contrast to the Visor, the only effect applied to the screen is a slight tint, instead of a FOV restriction.
+* Using the Fryfocals while wet will shock Wagstaff twice, dealing a total of 16 damage (affected by armor); all lightning insulating clothes such as Rain Coat and Snakeskin Jacket cannot prevent the shock damage.
+
+
+
+vi:Fryfocals
+Category:Tinkering Tab
+Category:Character-Specific
+Category:Hats

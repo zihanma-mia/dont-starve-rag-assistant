@@ -1,0 +1,25 @@
+# Ancient Guard Post
+
+.
+|spawnCode = "archive_security_desk"
+}}
+
+
+The '''Ancient Guard Post''' is a naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is common in the Ancient Archive biome.
+
+Ancient Guard Posts are activated by the Archive Switch. When activated, they send Security Pulses toward Sentrypede Husks to activate them into fully functioning Ancient Sentrypedes.
+
+
+Security Pulse
+
+The '''Security Pulse''' is emitted by Ancient Guard Post. It roams into the Ancient Archive corridor until it is absorbed by a Sentrypede Husk to reanimate it into an Ancient Sentrypede. A Security Pulse does not collide with players or structures.
+
+
+ Trivia 
+* The Ancient Guard Post was introduced in the ''Forgotten Knowledge'' update.
+
+
+Category:Caves
+Category:Naturally Spawning Objects
+Category:Indestructible Object
+Category:Return of Them

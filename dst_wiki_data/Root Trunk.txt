@@ -1,0 +1,25 @@
+# Root Trunk
+
+The '''Root Trunk''' is a craftable Structure exclusive to the ''Hamlet'' DLC. It is found in the Magic Tab, requires a Hogus Porkusator to prototype, and a Bramble Bulb, two Flytrap Stalks, and three Boards to craft.
+
+A single Root Trunk functions similar to a Chest, but with 12 storage slots. Items can be stored in a Root Trunk by dragging them onto it or by opening the Root Chest to place them in specific slots.
+
+What makes the Root Trunk special, however, is that it shares its inventory with all other Root Trunks built by the player. Therefore, it is possible to store items in them and transfer them from Root Trunk to Root Trunk instead of carrying them in the player's Inventory.
+
+Unlike regular Chests, Root Trunks do not drop their contents if they are destroyed by Fire, with a Hammer or a Deconstruction Staff. If the last one of them has been destroyed, the items inside them are stored in limbo and can only be accessed again by building another Root Trunk.
+
+Root Trunk can be opened by Pogs.
+
+ Trivia
+* Root Trunk was added in the March 18, 2019 update.
+* Root Trunk used to require only one Flytrap Stalk to craft, but it was changed in the March 28, 2019 update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Root Trunk Burnt.png|A burnt Root Trunk.
+</gallery>
+
+
+vi:Root Trunk
+Category:Magic Tab
+Category:Flammable Objects

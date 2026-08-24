@@ -1,0 +1,34 @@
+# Lichen
+
+&times; 1
+|spawnCode      = "cutlichen"
+|droppedBy = 
+}}
+
+'''Lichen''' is a Food item in ''Don't Starve''. It is classified as a Vegetable, and can only be obtained in the Ruins by harvesting Cave Lichen. Lichen cannot be cooked at a Fire Pit, Campfire, or Star Caller's Staff, but it can be used as an ingredient in a Crock Pot. Lichen regrows after 5 days.
+
+Lichen can be eaten raw and restores 3  and 12.5 , at the cost of 5 . The Sanity penalty can be avoided by using it in a Crock Pot instead. The Unagi recipe for the Crock Pot specifically requires Lichen, however, Lichen can also be used as a filler. Lichen spoils very quickly and becomes Rot 2 days after being harvested.
+
+As of the ''Eye of the Storm'' beta, Lichen can be fed to Beefalo and Pigs.
+
+  Usage 
+
+
+
+
+
+
+  Trivia 
+right
+* Lichen used to be green, but its color was changed in the ''Stuff of Nightmares'' update.
+
+
+vi:Lichen
+es:Liquen
+Category:Sanity Loss
+Category:Food
+Category:Vegetables
+Category:Items
+Category:Healing
+Category:Flammable Objects
+Category:Perishables

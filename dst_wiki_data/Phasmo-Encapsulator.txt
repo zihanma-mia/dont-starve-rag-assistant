@@ -1,0 +1,18 @@
+# Phasmo-Encapsulator
+
+|stack=Does not stack.|tier=|tab=|tool=}}
+The '''Phasmo-Encapsulator''' is a tool item exclusive to Don't Starve Together. It requires 1 Thulecite Bug Net and 2 Scrap and needs to be crafted at the Notional Fabricator. ---
+
+  Usage 
+The Phasmo-Encapsulator can be used to encapsulate Gestalts, Greater Gesalt, Grazers, or the Celestial Revenant. ---
+
+  Tips 
+
+* It is at best for the player to craft all the required Phasmo-Encapsulators, than to seperately craft and catch after each gestalt. 6 encapsulated entities are required, in total requiring 12 Thulecite, 6 Collected Dust and 12 Scrap
+
+  Gallery 
+<gallery>
+File:RWP HT Concept Arts 2.png|Phasmo-Encapsulator Concept Art from Hostile Takeover update stream from ''Rhymes with Play''.
+File:RWP HT Lunar Quest Concept Art.png|On Lunar Quest Concept Art from Hostile Takeover update stream from ''Rhymes with Play''.
+File:RWP HT Phasmo-Encapsulator Concept Animation.gif|Phasmo-Encapsulator Concept Animation from Hostile Takeover update stream from ''Rhymes with Play''.
+</gallery>

@@ -1,0 +1,16 @@
+# Nectar
+
+, 
+|stack = 40
+|spawnCode = "nectar_pod"}}
+
+'''Nectar''' is a Food Item exclusive to the ''Hamlet'' DLC, dropped by any levels of Snaptooth Seedlings and Snaptooth Flytraps.
+
+It cannot be cooked or used in the Crock Pot, however it can be placed in a Honey Chest to produce Honey after 1/10 day (48 seconds).
+
+
+
+vi:Mật Hoa
+Category:Food
+Category:Healing
+Category:Perishables

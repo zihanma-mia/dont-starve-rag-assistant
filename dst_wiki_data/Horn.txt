@@ -1,0 +1,22 @@
+# Horn
+
+(33%)
+|soldBy      =  ( &times;5) 
+|stack = 5
+|spawnCode = "ox_horn"}}
+
+A '''Horn''' is an Item introduced in the ''Shipwrecked'' DLC. It has a 33% chance to be dropped when a Water Beefalo is killed. It can be used to craft Horned Helmet and Dripple Pipes.
+
+ Usage
+
+
+
+  Trivia 
+* Horns are very similar in usage to Beefalo Horns which are obtained by killing Beefalo. Both items are used to craft head slot items and are used as parts of playable musical instruments.
+* It is the first stackable item to not stack to 10, 20 or 40.
+
+
+__NOTOC__
+vi:Sừng
+Category:Non-Flammable
+Category:Mob Dropped Items

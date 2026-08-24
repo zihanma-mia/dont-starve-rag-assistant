@@ -1,0 +1,86 @@
+# Rot
+
+)
+|sanityRestored = 0
+|burnTime = 
+|compost = +8
+|growthFormula = 0
+|manure = 0
+|perk = Fertilizer and Fuel.
+|droppedBy = Most perishable items (&times;1)<br> ()<br>
+|droppedByHam =  () (7%) <br>
+|droppedByDST =  (In Winter)<br> ()<br> () (75%)<br>Rotten Giant Crops (, &times;3)<br>&times;3-4<br>&times;2-3
+|stack = 40
+|spawnCode = "spoiled_food"
+}}
+
+'''Rot''' is produced when Food items (excluding Eggs) spoil.
+
+Some Mobs, such as Pigs or Smallish Tallbirds, will eat Rot left on the ground, but they cannot be given Rot directly. Since Rot doesn't restore any Health or Hunger to Mobs, they are able to consume an infinite amount of Rot left on the ground.
+
+Rot may appear along with other items (such as Rope and Bird Traps) in a Set Piece, near a Chest and/or Backpack. Opening either container will cause the player's perishable items to turn to Rot, though this can be avoided by dropping the items a distance away first.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Mushroom Planters will drop Rot when harvested in Winter. It is also dropped by the Amored Bearger, Possessed Varg and Crystal Deerclops.
+
+When left on the ground, Rot will dissolve in the rain after 25-35 seconds.
+
+  Usage 
+
+Rot can be used as Fertilizer for Farming (e.g. for Basic Farms, Improved Farms, Grass Tufts, and Berry Bushes) or it can be used as a source of Fuel. Rot is as effective as Manure in fertilizing transplanted Grass Tuft and Berry Bush; otherwise, Rot is inferior to Manure in all other cases as fertilizer or fuel.
+
+  Downloadable Content 
+
+In the DLCs and ''Don't Starve Together'', Rot can be used to feed Bees in the inventory.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Rot can be attached to a Sea Fishing Rod as a single-use lure. Also, Wormwood can use Rot to restore 1 /sec over 4 seconds for a total of 4 .
+
+Rot can be used on Farm Soil Turf to add Nutrients (+8 Compost).
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+  Tips 
+
+* A quick way to obtain Rot is to leave Roasted Berries or Fish in a chest as they spoil very quickly. If there are no Mobs that can eat them nearby, they may be left on the ground, as food spoils faster on the ground.
+** In ''Don't Starve Together'', Juicy Berries can be used instead of Roasted Berries, as they spoil faster even when raw.
+*WX-78 can eat spoiled food without penalties, but will still be damaged by eating Rot.
+* A Tallbird Nest near a Rabbit Hole (or other areas where weak mobs spawn) is a good source of Rot.
+* A way to obtain a large amount of Rot early on is to pick many Flowers and let them go stale.
+* If the player has access to Caves, they can also pick Light Flowers for Light Bulbs. These will rot just as fast as Petals (in 6 days).
+
+  Trivia 
+
+* Fertilizer properties: 4 Rot = 1 Manure; 5 Rot = 1 Guano.
+* Rot originally looked like a blue ball. Though the texture is now a misshapen blob, multiple characters still refer to it as a "ball".
+* Hunger level reduction caused by eating Rot may hint that the characters are throwing up after eating rotten food. However, there is no observable evidence of this in game.
+* The food with the shortest perish time is Lichen, turning to Rot after just 2 days. The food with the longest perish time is the Powdercake, which turns to Rot after 18,750 days.
+** In the ''Shipwrecked'' DLC, Brainy Matter takes 1 day to turn to Rot.
+** In ''Don't Starve Together'', Cooked Juicy Berries spoil in 1 day.
+* The Rot dissolving in rain mechanic in DST was introduced in the ''Scrappy Scavengers'' update to help preventing lags in the late game.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Rot Trap 2.png|Rot trap Set Piece.
+Rot-old.png|Old appearance of Rot.
+Rot Animation.gif|Animation of Rot washing away in Rain ().
+</gallery>
+
+
+fr:Pourriture
+pl:Zgnilizna
+Category:Fertilizer
+Category:Fuel
+Category:Flammable Objects
+Category:Health Loss

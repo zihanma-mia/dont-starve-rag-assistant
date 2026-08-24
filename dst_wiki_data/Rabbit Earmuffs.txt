@@ -1,0 +1,82 @@
+# Rabbit Earmuffs
+
+|ingredient1 = Rabbit
+|multiplier1 = 2
+|ingredient2 = Twigs
+|multiplier2 = 1
+|stack = Does not stack
+|durability = 5 days
+|freezingResistance = 60
+|spawnCode = "earmuffshat"
+|soldBy =  ( &times;5) 
+|description = A fuzzy little bit of warmth.|perk=Protects against the Queen Womant's tail-tuba attack. }}
+
+The '''Rabbit Earmuffs''' are a Hat Item found in the Dress Tab. It requires 2 Rabbits and 1 Twigs to craft and a Science Machine to prototype. Beardlings are an acceptable substitute to be used as Rabbits in the crafting recipe. A Sewing Kit repairs it to full durability.
+
+It is a ''tier 1'' warm clothing, increasing the time a character can be without a fire during the Winter before Freezing. It has an insulation factor of 60.
+
+The Rabbit Earmuffs can be given to a Pig or Bunnyman to wear, which provides no effect. It will still lose durability while worn.
+
+  Downloadable Content 
+In the ''Hamlet'' DLC, Rabbit Earmuffs can be bought for 5 Oincs at The Sow's Ear Hat Shop in the Pig City, it also has the unique perk of protecting against the Queen Womant's tuba attack, making it useful to bring to the Mant Hill when intending to fight the Queen.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', Rabbit Earmuffs do not require the Science Machine to prototype.
+
+With the '''Seasonal Starting Items''' default preset, the Rabbit Earmuffs will be given to any players joining a world for the first time, during Winter. 
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fluffy Deermuffs Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fluffy Deermuffs'''<br>''An earmuff of deer fluff.''<br>See ingame
+Sweet Beemuffs Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Sweet Beemuffs'''<br>''Stay warm, honey!''<br>See ingame
+</gallery>
+
+  Trivia 
+* The Rabbit Earmuffs were added in the ''Doorway to Adventure'' update.
+* While the Earmuffs do not prevent the Bearger's yawn from putting the player to sleep in ''Don't Starve Together'', they will prevent the Queen Womant from stunning the player with her tuba attack.
+
+  Gallery 
+<gallery hideaddbutton="true">
+Doorway to Adventure.jpg|Rabbit Earmuffs as seen in the poster for the ''Doorway to Adventure'' update.
+Christmasbetapromo png.png|Rabbit Earmuffs as seen in the ''Winter's Feast'' update poster.
+The Starver's Carol.png|Rabbit Earmuffs in the ''Winter's Feast'' update poster.
+</gallery>
+<gallery type="slideshow" widths="350" hideaddbutton="true" position="left">
+Rabbit Earmuffs Wilson.png|Wilson wearing Rabbit Earmuffs.
+Rabbit Earmuffs Willow.png|Willow wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wolfgang.png|Wolfgang wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wendy.png|Wendy wearing Rabbit Earmuffs.
+Rabbit Earmuffs WX-78.png|WX-78 wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wickerbottom.png|Wickerbottom wearing Rabbit Earmuffs.
+Rabbit Earmuffs Woodie.png|Woodie wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wes.png|Wes wearing Rabbit Earmuffs.
+Rabbit Earmuffs Maxwell.png|Maxwell wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wagstaff.png|Wagstaff wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wigfrid.png|Wigfrid wearing Rabbit Earmuffs.
+Rabbit Earmuffs Webber.png|Webber wearing Rabbit Earmuffs.
+Rabbit Earmuffs Walani.png|Walani wearing Rabbit Earmuffs.
+Rabbit Earmuffs Warly.png|Warly wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wilbur.png|Wilbur wearing Rabbit Earmuffs.
+Rabbit Earmuffs Woodlegs.png|Woodlegs wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wilba.png|Wilba wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wormwood.png|Wormwood wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wheeler.png|Wheeler wearing Rabbit Earmuffs.
+Rabbit Earmuffs Winona.png|Winona wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wortox.png|Wortox wearing Rabbit Earmuffs.
+Rabbit Earmuffs Wurt.png|Wurt wearing Rabbit Earmuffs.
+</gallery>
+
+
+__NOTOC__
+pl:Królicze nauszniki
+vi:Chụp Tai Lông Thỏ
+Category:Science
+Category:Dress Tab
+Category:Equipable Items
+Category:Hats
+Category:Warmth
+Category:Limited use
+Category:Non-Flammable
+Category:Science Tier 1

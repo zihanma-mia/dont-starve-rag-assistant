@@ -1,0 +1,13 @@
+# Coral Reefs
+
+|occasional=32px|link=Seaweed32px|link=Ballphin Palace
+|rare=
+}}The '''Coral Reefs''' is a Biome in the ''Shipwrecked'' DLC. It is characterized by a multi colored texture on the terrain, and often contain large rocks covered in Coral. Brainy Sprouts may also be found less commonly, which may be picked for Brainy Matter. Ballphin Palaces are also found in Coral Reefs. The Yaarctopus may be found in this Biome and often plenty of Shoals are around.
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Coral Reef_Ingame.png|A coral reef biome with its inhabitants.
+Ballphin Palace Coral Reef.png|A Coral Reef containing a Ballphin Palace.
+Ballphin Palace at Dusk.png|A inhabited Ballphin Palace at Dusk.
+Wickerbottom's coral reef.png|Wickerbottom mining some Coral Reefs.
+Coral Reef Terrain Texture.png|Terrain texture used for Coral Reefs.
+</gallery>

@@ -1,0 +1,46 @@
+# Forest Turf
+
+)
+|description= A chunk of forest floor.
+|ingredient1= Twigs
+|multiplier1= 1
+|ingredient2= Pine Cone
+|multiplier2= 1 
+|numtogive = 4
+|filter = 
+|tier= 26
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_forest"}}
+
+'''Forest Turf''' is one of the Turf items, acquired by digging Forest tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Pine Cones, and Birchnuts can be planted on these Turfs. It will also not stop the Lureplants' Eyeplants from spawning.
+
+When placed on the Surface World in a large enough area, Birds like Crows and Redbirds will start to spawn and land on these turfs. During Winter, Redbirds are replaced by Snowbirds.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Forest Turf can be crafted and prototyped with 1 Twigs and 1 Pine Cone at Terra Firma Tamper in the Decorations Filter.
+
+ Tips 
+* Players with very low Sanity may not be able to see Shadow Creatures on Forest Turf at dusk or night. This is especially true if one has been digging up many Graves, as they are typically found in Forests.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Forest Turf Texture.png|Forest Turf texture.
+Forest Stand.jpg|Wolfgang standing on placed Forest Turf.
+Forest Map.jpg|Forest Turf as seen on the Map.
+Forest turf while insane day.png|Shadow Creatures seen in the day with 0 Sanity.
+Forest turf shadow creatures.png|Forest turf at dusk with 0 Sanity. There are nine Crawling Horrors, but they are impossible to see.
+</gallery>
+
+
+es:Suelo de bosque
+ru:Лесной дёрн
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects

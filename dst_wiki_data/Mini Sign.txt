@@ -1,0 +1,39 @@
+# Mini Sign
+
+|tier = 1
+|stack = 10
+|burnTime = 90/45 sec
+|tool = 
+|perk = Can be placed and drawn on.
+|spawnCode = "minisign_item"
+}}
+
+The '''Mini Sign''' is a craftable Item located in the Structures Tab. 1 Board is used to craft 4 Mini Signs, requiring a Science Machine to prototype. By placing an item near a Mini Sign, the player can draw that item on it once by using a Feather Pencil.
+
+Unlike other structures, Mini Signs cannot be destroyed with a Hammer to return their crafting resources, but can be dug up with any kind of Shovel. Digging them up will not remove images that have already been drawn on them, but a new image can be drawn when they are placed.
+
+  Tips 
+
+* Mini Signs can be used to sort Chests or other containers in the players' base, as they can be placed very close to them.
+
+  Trivia 
+
+* Mini Signs were introduced to ''Don't Starve Together'' in the ''Herd Mentality'' update during ''A New Reign''. They were later added to ''Don't Starve'' in the ''Quality of Life'' update.
+* Although seems Mini Signs can picture only droppable items, uncaught Fireflies can be drawn on the sign if located near enough, even when invisible during daytime.
+* Item Skins will show on a Mini Sign.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+DST Update Herd Mentality.png|Mini Sign as seen in the poster for the ''Herd Mentality'' update.
+MiniSigns.png|Mini Signs used to sort several chests.
+MiniSign2.png|The prompt that appears while drawing a nearby item on a sign.
+</gallery>
+
+
+ru:Мини-табличка
+Category:Flammable Objects
+Category:A New Reign
+Category:Structures Tab
+Category:Decorations Filter
+Category:Fuel

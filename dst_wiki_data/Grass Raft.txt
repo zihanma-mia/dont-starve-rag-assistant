@@ -1,0 +1,26 @@
+# Grass Raft
+
+|durability = 200 
+|perk = Can be build as a kit and placed as a Structure on the Ocean.<br>Can hold multiple players.<br>Can hold structures.
+|stack = Does not stack
+|spawnCode = "boat_grass_item"<br>"boat_grass"
+}}
+
+The '''Grass Raft Kit''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update. It can be crafted with 8 Cut Grass and 2 Twigs. When placed on the Ocean, it will create a Boat. The Grass Raft is a cheaper version of the Boat and doesn't need to be prototyped.
+
+Once placed, the raft constantly loses durability at a rate of 0.2 units per second. Unlike the normal Boat, the Grass Raft cannot be pierced, and the raft's durability can only be restored with Cut Grass, which restores 13 points. It loses 30 durability when attacked by a Cookie Cutter and 50 when attacked by a Gnarwail. Each geyser of the Crab King takes away 10 durability.
+
+While moving the raft leaves behind small tufts of grass, indicating the constant destruction of the vessel. When the durability of the raft ends, it gets wet and crumbles. When completely destroyed, six tufts of grass remain on the water.
+
+A Captain's Tricorn, when worn, reduces the rate of durability loss by 2 times.
+
+  Gallery 
+
+<gallery>
+RWP Grass Raft Art.png|Concept art of Grass Raft shown in Rhymes With Play stream.
+RWP Grass Raft Art 2.png|Concept art of Grass Raft shown in Rhymes With Play stream.
+</gallery>
+
+
+vi:Grass Raft
+Category:Items

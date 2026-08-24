@@ -1,0 +1,4 @@
+# Sandbox
+
+* Sandbox Mode - referred to in-game Sandbox Mode.
+* [ Special:MyPage/Sandbox] - referred to personal sandbox for experimental edits.

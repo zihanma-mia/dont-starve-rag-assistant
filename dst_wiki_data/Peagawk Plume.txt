@@ -1,0 +1,18 @@
+# Peagawk Plume
+
+,<br> ()
+|stack=20
+|spawnCode="peagawkfeather"}}
+
+The '''Peagawk Plume''' is an Item dropped by Peagawks in the ''Hamlet'' DLC. They can be obtained either by killing the bird or by picking its feathers while it is asleep or confined. A single Peagawk can provide up to seven Plumes the first time it is picked. A Peagawk will regrow one Plume after one Day, and can never regrow more. 2 Plumes are also received when digging a Secret Bandit Camp.
+
+Four Peagawk Plumes are required to craft the Gas Mask.
+
+Peagawk Plumes can also be traded with the Beautician Pig Trader for two Oincs. The Gas Mask is usually more important. However, an extreme excess of Peagawk Plumes can be collected. Thus, this can be a source of Oincs.
+
+ Usage
+
+
+
+
+vi:Peagawk Plume

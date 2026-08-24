@@ -1,0 +1,50 @@
+# Seaweed
+
+(20%)<br> (&times;1) ( )<br>Ocean ()<br>(38.46%) (exchanged for Fishes)
+|spawnCode1 = "seaweed"
+|spawnCode2 = "seaweed _cooked"
+|stacklimit1 = 40
+|stacklimit2 = 40
+|foodValue = 32px|link=Vegetable &times; 1}}
+
+
+
+'''Seaweed''' is a Vegetable Food Item in the ''Shipwrecked'' DLC. It is harvested from Seaweed Plants in the Shallow Ocean or in Coral Reefs. Seaweed can be used in the Crock Pot and is also used in several crafting recipes. It can be dried on Drying Racks to acquire Dried Seaweed.
+__NOTOC__
+ Roasted Seaweed 
+'''Roasted Seaweed''' is a Vegetable food item acquired by cooking Seaweed on a Campfire, Fire Pit, Star, Chiminea, or Obsidian Fire Pit. It does not deduct sanity unlike its raw counterpart, restores a tiny bit more health, and takes longer to spoil. However, it cannot be used in the various Seaweed recipes, including the California Roll Crock Pot recipe.
+
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Tips
+* Since Roasted Seaweed restores 3 Health per plant consumed, eating them in bulk is an easy way to restore both Health and Hunger quickly due to their abundance.
+
+pl:Wodorosty (DSS)
+fr:Algues
+__NOTOC__
+Category:Perishables
+Category:Healing
+Category:Sanity Loss
+Category:Flammable Objects
+Category:Mob Dropped Items
+Category:Vegetables

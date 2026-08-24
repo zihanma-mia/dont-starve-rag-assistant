@@ -1,0 +1,59 @@
+# Structures Tab
+
+right|thumb|Tab Icon
+
+'''Structures''' are objects which can be built using resources found throughout the world. Most of them must be prototyped using a Science Machine or Alchemy Engine the first time they are built. This will consume the necessary resources even if the structure placement is cancelled (RMB), however placing can be done at any later time without additional costs by re-selecting the structure in Crafting Tabs. Structures can be destroyed with a Hammer or a Deconstruction Staff  to receive at least 50% or 100% of the resources used to build them respectively (except Walls, Wooden Flooring, and Signs which give 1 item only).
+
+Some structures can be naturally spawned in the world, such as Pig Houses and Stone Walls surrounding the Box Thing. In fact, many unique Set Pieces made from multiple structures can be randomly generated at world creation.
+
+32px Downloadable Content
+In the ''Reign of Giants'' DLC, the player can craft Scaled Chests and while playing as Webber, Spider Eggs in the Structures Tab.
+
+In the ''Shipwrecked'' DLC, Sea Chests, Limestone Walls, Sea Walls, Ballphin Palaces, Wildbore Houses, Prime Ape Huts, Dragoon Dens, Snakeskin Rugs, Sandbags, and Sand Castles were added to this tab.
+
+The ''Hamlet'' DLC introduces Cork Barrels, Beard Hair Rug, Lawn Turf, Cultivated Turf and Dense Turf to the Structures Tab.
+
+
+ Craftable Items and Structures 
+
+The following items and structures can be crafted in the Structures Tab:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ru:Конструкции
+vi:Thẻ Kiến Trúc
+ko:구조물 탭
+__NOTOC__

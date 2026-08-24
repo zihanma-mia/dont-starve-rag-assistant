@@ -1,0 +1,10 @@
+# Cap
+
+'''Caps''' are items found in ''Don't Starve'' and ''Don't Starve Together''. They can be harvested from Mushrooms or by cutting Mushtree. There are three types of caps, plus another one in ''Don't Starve Together'':
+
+<div style="clear:both; font-weight: bold"><gallery columns="5" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Red Cap.png|Red Cap|link=Red Cap
+Green Cap.png|Green Cap|link=Green Cap
+Blue Cap.png|Blue Cap|link=Blue Cap
+Moon Shroom.png|Moon Shroom<br>|link=Moon Shroom
+</gallery></div>

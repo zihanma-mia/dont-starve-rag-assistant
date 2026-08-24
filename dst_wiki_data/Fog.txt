@@ -1,0 +1,14 @@
+# Fog
+
+'''Fog''' is a mechanic found in the ''Shipwrecked'' (SW) and ''Hamlet'' DLCs. Fog works quite differently in both DLCs, while Ocean Fog serves as world border, Heavy Fog is a prominent mechanic during the Humid Season.
+
+It is notable that going through fog in SW will teleport you to the direct opposite side of the map. Heavy Fog will slow your movement if wearing any other item but the Pith Hat.
+
+<div style="clear:both; font-weight: bold">
+<gallery columns="5" position="center" widths="128" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Fog.PNG|Ocean Fog |link=Ocean Fog
+Hamlet Fog.jpg|Heavy Fog |link=Heavy Fog
+</gallery></div>
+zh:迷霧
+
+Category:Multipage articles

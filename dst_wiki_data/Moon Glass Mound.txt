@@ -1,0 +1,25 @@
+# Moon Glass Mound
+
+×3-5 ×2 ×2.5 ()
+|renew = No
+|spawns= 
+}}
+
+The '''Moon Glass Mound''' is a naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They spawn in the Coastal Ocean close to the shore of the Lunar Island and appear to be Wobster Mounds with Moon Glass growing out of them.
+
+Moon Glass Mounds spawn a Lunar Wobster every 2 minutes during Dusk and Night, for up to 2 Wobsters. When killed they regenerate in 90 seconds.
+
+A Moon Glass Mound can be mined for 3 Moon Shard plus two 50% chances of one extra, 2 Rocks, 2 Lunar Wobsters plus a 50% of one extra, and releasing all the inhabiting Lunar Wobsters (up to 2).
+
+ Trivia
+* The Moonglass Mound was introduced in the ''She Sells Sea Shells'' update.
+* The original name of this object was Moonglass Mound, and was changed to Moon Glass Mound as of the ''Eye of the Storm'' beta.
+
+  Animations 
+<gallery>
+Moon Glass Mound loop.gif
+</gallery>
+
+vi:Moonglass Mound
+Category:Return of Them
+Category:Ocean

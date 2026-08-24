@@ -1,0 +1,38 @@
+# Tin Fishin' Bin
+
+|tier = 9
+|perk = Refresh spoilage of Ocean Fishes placed inside.
+|spawnCode = "fish_box"}}
+
+The '''Tin Fishin' Bin''' is a craftable Structure exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+The Tin Fishin' Bin can be placed on a Boat. It can be used to store up to 20 Ocean Fishes, Wobster or Lunar Wobster. Fishes in the Tin Fishin' Bin do not spoil, instead, they regain their freshness at a rate equivalent to 33% of their spoiling rate, allowing them to fully regain freshness in 3 days, at most.
+
+They can be placed on docks.  
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Silver Tuna Tin Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Silver Tuna Tin'''<br>''Fit for only the finest fish.''<br>See ingame
+</gallery>
+
+ Trivia
+*The Tin Fishin' Bin was introduced in the ''Hook, Line, and Inker'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Tin Fishin' Bin Open.png|An opened Tin Fishin' Bin.
+Tin Fishin' Bin Burnt.png|An unused texture for a burnt Tin Fishin' Bin.
+RWP Tin Fishin' Bin concept art.jpg|Tin Fishin' Bin concept art from ''Rhymes With Play''.
+RWP UI Tin Fishin' Bin concept art.jpg|Tin Fishin' Bin UI concept art from ''Rhymes With Play''.
+RWP UI Tin Fishin' Bin concept art2.jpg|Tin Fishin' Bin UI concept art from ''Rhymes With Play''.
+</gallery>
+
+
+vi:Tin Fishin' Bin
+Category:Seafaring Filter
+Category:Storage Solutions Filter
+Category:Fishing Filter
+Category:Return of Them
+Category:Non-Flammable

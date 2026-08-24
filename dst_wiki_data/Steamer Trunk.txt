@@ -1,0 +1,59 @@
+# Steamer Trunk
+
+The '''Steamer Trunk''' is a new object introduced in ''Shipwrecked'' DLC. There are two variations of Steamer Trunks. First variation can be found in Deep Ocean Biome. There are 4 Steamer Trunks of this variation in the world, and each contains a few usable items and a Trinket that can be traded to Yaarctopus for Dubloons. The contents of these are preset, and each trunk contains a different preset. The second variation is found in the Ship Graveyard Biome. There are 4 to 8 Steamer Trunks of this variation in the world, and each contain a randomly generated set of common items in them.
+
+Both variations function like a Chest with 9 inventory slots and have a Map icon, allowing player to easily find them again after sailing away. They can be used as storage on Ocean even after original contents are removed.
+
+ Possible Contents 
+Steamer Trunks found in the Deep Ocean contain one of the following sets of items. All sets are available in different trunks around the world.
+
+{| class="wikitable"
+| '''   &times;2 '''
+|-
+| '''   &times;2 '''
+|-
+| '''   '''
+|-
+| ''' &times;2    '''
+|}
+
+For Steamer Trunks found in the Ship Graveyards, contents are randomly generated. Only a single item from each row from the following table can be found in a single chest, and items from rows with less than 100% chance may not be present at all. The durability or the amount of items vary as indicated, and all options are equally likely.
+
+{| class="wikitable"
+!Possible items
+!Chance to appear
+!Durability<br />or Amount
+|-
+| 
+|25%
+|15%-55%
+|-
+|   
+|100%
+|15%-65%
+|-
+| 
+|50%
+|1-3
+|-
+| 
+|100%
+|3-5
+|}
+
+Note that Seaweed in the trunks is created at world generation time, and if the trunk is not found quickly, it will turn to Rot.
+
+ Trivia
+* A Steamer Trunk, less commonly known as a Cabin Trunk, is a kind of travel luggage built to fit into various spaces (such as under the bed) in the cabin of steamships during the turn of the twentieth century. They are equivalent to the "carry-on luggage" in today's air travel.
+* If a Steamer Trunk is spawned via Console Commands, it will be empty.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Steamer trunk.png|Willow finding a Steamer Trunk in the Ocean.
+</gallery>
+
+
+Category:Containers
+Category:Structures
+Category:Non-Flammable
+Category:Naturally Spawning Objects

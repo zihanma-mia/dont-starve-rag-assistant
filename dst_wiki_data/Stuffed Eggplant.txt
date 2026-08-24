@@ -1,0 +1,65 @@
+# Stuffed Eggplant
+
+)
+|spoil = 15 Days
+|stack = 40
+|hpRestored = 3
+|hungerRestored = 37.5
+|sanityRestored = 5
+|cooktime = 40 sec
+|priority = 1
+|soldBy =  ( &times;4) 
+|spawnCode = "stuffedeggplant"
+}}
+
+'''Stuffed Eggplant''' is a Vegetable Food Item cooked in the Crock Pot with 1 Eggplant, 1 different vegetable and 2 fillers. It takes 40 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 3 , 37.5  and 5 . Stuffed Eggplants restore far less Health but 50% more Hunger than Braised Eggplants (20 , 25 ), and take much longer to spoil.
+
+Adding 1 Mandrake will result in Mandrake Soup. Adding 2 Monster Foods will result in Monster Lasagna. Adding 1 Butterfly Wings or 1 Dragon Fruit may result in Butter Muffin or Dragonpie respectively. Adding Frog Legs will result in Froggle Bunwich, unless any other Meats are present, which will result in Meatballs.
+
+  Downloadable Content 
+
+In all DLCs, Stuffed Eggplants increase the player's perceived temperature by 1 degrees per second for 5 seconds when consumed.
+
+In the ''Hamlet'' DLC, they can be bought for 4 Oincs at The Sterling Trough Deli.
+
+In ''Don't Starve Together'', Adding Twigs and a Potato will result in Fancy Spiralled Tubers.
+
+  Prerequisites 
+
+* Requires: link=Eggplant
+* Requires: link=Vegetables
+
+  Recipe 
+
+
+
+ Examples 
+
+ A recipe for stuffed eggplant that preserves as much useful hunger value as possible.
+}}
+
+
+
+
+  Usage 
+
+
+
+  Trivia 
+
+* During the Pig Fiesta event in ''Hamlet'', Stuffed Eggplant takes on a more festive appearance.
+
+
+
+__NOTOC__
+fr:Aubergine farcie
+vi:Cà Tím Nhồi
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Flammable Objects
+Category:Perishables
+Category:Warmth

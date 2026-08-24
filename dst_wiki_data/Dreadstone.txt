@@ -1,0 +1,64 @@
+# Dreadstone
+
+)
+|filter = 
+|skill = 
+|stack = 40
+|droppedBy=×3-4<br>×3
+|dst = 1
+|spawnCode="dreadstone"
+}}
+
+'''Dreadstone''' is an item exclusive to ''Don't Starve Together''.
+
+  Gathering 
+
+Dreadstone can be obtained by destroying the Cracked Pillars that bind the Nightmare Werepig or by harvesting the Dreadstone Outcrop that appears after the Shadow Rift has been activated. After mining away the outer Marble layer of the Cracked Pillars, the pillars are indestructible and can only be destroyed by the Nightmare Werepig's slam attack, which it only uses after losing enough HP.
+
+Dreadstone can also be mined from Dreadstone Outcrops.
+
+  Usage 
+
+With the Shadow Courtier skill, Wilson can transmute 3 Pure Horror into 1 Dreadstone, as well as transmute 1 Dreadstone back into 2 Pure Horror.
+
+Along with Pure Horror, Dreadstone is used to craft Dreadstone Helms and Dreadstone Armor. 5 Dreadstone can be offered to a Beckoning Hand after defeating the Ancient Fuelweaver in a world to summon Charlie and permanently activate the Shadow Rift Cycle.
+
+  Crafting Recipes 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+
+* Dreadstone was introduced in the ''Wilson Refresh'' update.
+** Despite being added before the introduction of the ''From Beyond'' update arc, Dreadstone was introduced as a preparation of it.
+* In the beta, the red parts of the Dreadstone texture were colored in a bright pink.
+
+  Gallery 
+
+<gallery>
+Dreadstone Old.png|Beta Dreadstone Texture
+</gallery>
+
+
+Category:From Beyond
+Category:Resources
+Category:Non-Flammable
+vi:Dreadstone

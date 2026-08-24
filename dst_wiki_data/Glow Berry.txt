@@ -1,0 +1,57 @@
+# Glow Berry
+
+|soldBy =  ( &times;5) 
+|perk           = Emits light upon consumption.
+|stack          = Does not stack<br>10 (DLCs only)
+|hpRestored     = 11
+|hungerRestored = 25
+|sanityRestored = -10
+|spoil          = 10 days
+|foodValue   = &times;1 
+|spawnCode      = "wormlight"
+}}
+
+A '''Glow Berry''' (not to be confused with a Lesser Glow Berry) is the glowing lure of a Depths Worm, dropped as loot upon its death. When eaten, it restores 11  and 25  but reduces  by 10.
+
+A Glow Berry will also cause any creature that consumes it, including Bunnymen, Pigs, Splumonkeys, Prime Apes and Gobblers, to glow. The intensity of the glowing light decreases over time and will extinguish 90 seconds after consumption. If dropped on the ground, it will glow, similar to a Light Bulb. It emits enough light to prevent an attack from Charlie.
+__NOTOC__
+  Downloadable Content 
+
+In all DLCs, Glow Berries can be stacked up to 10 in the player's Inventory.
+
+In the ''Reign of Giants'' DLC, Glow Berries can be used to craft Moggles. Additionally, they can be used to refuel Moggles, extending their durability by 33%.
+
+In the ''Hamlet'' DLC, Glow Berries can be bought for 5 Oincs at 'The Sty' Oddities Emporium.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', the glow will last longer than in ''Don't Starve'': for a total of 240 seconds after consumption. Warly can use Glow Berries to make Glow Berry Mousse in the Portable Crock Pot.
+
+  Usage 
+
+
+
+
+
+ Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Glow Berry eaten.png|Wolfgang glowing after eating the Glow Berry.
+Glow ground.jpg|A Glow Berry left on the ground, emitting enough light to prevent Charlie from attacking the player.
+Glowing Bunny.jpg|A Bunnyman after eating a Glow Berry.
+Splumonkey Glowing.png|A Splumonkey that has eaten a Glow Berry.
+Worm Lure.jpg|While attached to a Depths Worm, the Glow Berry only glows when it's being used as a lure.
+</gallery>
+
+
+
+es:Baya resplandeciente
+pl:Świetlista jagoda
+vi:Quả Phát Sáng
+Category:Food
+Category:Mob Dropped Items
+Category:Light Sources
+Category:Sanity Loss
+Category:Healing
+Category:Perishables
+Category:Fruits

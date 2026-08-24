@@ -1,0 +1,52 @@
+# Fish Morsel
+
+)
+|droppedBy = :  <br>
+:         (25%)
+|soldBy =  ( &times;1) 
+|spawnCode1 = "fish_raw_small"  "fishmeat_small" )
+|spawnCode2 = "fish_raw_small_cooked"  "fishmeat_small_cooked" 
+}}
+
+A '''Fish Morsel''' is a Food Item included in the ''Shipwrecked'' DLC.
+
+It is dropped by Crabbits and Bottlenose Ballphins when killed.
+
+It counts as 0.5 Fishes value when used in the Crock Pot.
+
+Cooked Fish Morsel
+
+A '''Cooked Fish Morsel''' is a Fish Morsel, Crabbit, or Tropical Fish that has been cooked over a Campfire, Fire Pit or Star. It can also be used in various Crock Pot recipes.
+
+ Hamlet
+Fish Morsels are also included in the ''Hamlet'' DLC. It can be bought for 1 Oinc at The Sterling Trough Deli.
+
+  Don't Starve Together 
+A Fish Morsel was introduced to ''Don't Starve Together'' in ''Return of Them''. It is dropped by Fish,
+Runty Guppy, Needlenosed Squirt, Bitty Baitfish, Smolt Fry, Scorching Sunfish, Spittlefish and Crustashine when killed.
+
+It counts as 0.5 Fishes and 0.5 Meats value when used in the Crock Pot. 
+
+  Usage 
+
+
+
+
+
+
+
+
+  Trivia 
+* Fish Morsels were added to ''Don't Starve Together'' in the ''Hook, Line, and Inker'' update.
+
+vi:Fish Morsel
+__NOTOC__
+Category:Food
+Category:Items
+Category:Non-Flammable
+Category:Mob Dropped Items
+Category:Healing
+Category:Perishables
+Category:Fishes
+Category:Return of Them
+Category:Meats

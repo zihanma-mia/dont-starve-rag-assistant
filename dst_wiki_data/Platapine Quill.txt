@@ -1,0 +1,13 @@
+# Platapine Quill
+
+|stack = 40
+|spawnCode = "bill_quill"}}
+
+'''Platapine Quills''' are Items exclusive to the ''Hamlet'' DLC which are dropped by Platapines. Three of them are required to craft the Bird Whistle.
+
+ Usage
+
+
+
+vi:Platapine Quill
+Category:Non-Flammable

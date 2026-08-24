@@ -1,0 +1,76 @@
+# Living Log
+
+|ingredient1 = Health Decrease
+|multiplier1 = 20 ( only)
+|stack = 20
+|burnTime = 
+|droppedBy = ,  (), <br>'''24px|link=Birchnut Treeguard''' 24px|link=Reign of Giants,<br>,  () 24px|link= Don't Starve: Shipwrecked<br> ,  () (0.9%) <br> 
+|soldBy =  ( &times;5) 
+|spawnCode = "livinglog"}}
+
+'''Living Logs''' are Items dropped by deceased Treeguards. They can also be obtained by chopping down Totally Normal Trees, the stump of Totally Normal Tree can be dug for another Living Log. Wormwood can always "craft" Living Logs at the cost of 20 Health. 
+
+They are used to craft several magic items, including a Shadow Manipulator, and can also be used as fuel for a Fire. Living Logs will scream when burned on a fire and when eaten by the Werebeaver form of Woodie or the Doydoy, though this has no effect on gameplay.
+__NOTOC__
+  Downloadable Content 
+In the ''Reign of Giants'' DLC, Poison Birchnut Trees also drop Living Logs.
+
+In ''Shipwrecked'', Palm Treeguards and Regular Jungle Trees are available sources of Living Logs.
+
+In the ''Hamlet'' DLC, Living Logs can be bought for 5 Oincs each at The Flying Pig Arcane Shop in the Pig City. In addition, Elder Mandrake<nowiki/>s will drop 2 Living Logs when killed. Wormwood can exclusively craft Living Logs under the Green Thumb Tab with a cost of 20 .
+
+  Don't Starve Together
+
+In ''Don't Starve Together'' the Mush Gnome drops Living Logs upon death.
+
+ Usage
+
+A Living Log may be used to repair a Wood Wall. This works in a similar fashion to using a standard log, except that the Living Log repairs three times the wall health of a standard log.
+
+A Living Log can be used to fuel a fire.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Tips 
+
+* In Don't Starve, the base game, Woodie in Werebeaver form can quickly obtain Living Logs. The Werebeaver can quickly destroy a lot of Trees, which will likely spawn Treeguards. Its powerful attacks and its ability to quickly heal by eating Logs allows the Treeguards to be dispatched with relative ease.
+
+ Trivia
+
+* The Living Log's scream was added in the ''The End of the Beginning'' update.
+
+
+
+de:Lebender Baumstamm
+es:Tronco viviente
+fr:bûche vivante
+vi:Gỗ Sống
+Category:Mob Dropped Items
+Category:Boss Dropped Items
+Category:Resources
+Category:Fuel
+Category:Flammable Objects
+Category:Green Thumb Tab
+Category:Refined Materials Filter

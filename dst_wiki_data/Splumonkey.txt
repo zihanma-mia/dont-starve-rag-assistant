@@ -1,0 +1,142 @@
+# Splumonkey
+
+__NOTOC__
+<br>Turns shadow during Nightmare Phase
+|image = <gallery>
+Splumonkey.png|Normal
+Shadow Splumonkey.png|Shadow
+</gallery>
+|imagewidth = 180px
+|spawnFrom = 30px|link=Splumonkey Pod 30px|link=Relic 28px|link=Ancient Pseudoscience Station (30px|link=Hammer)
+|drops = 24px|link=Morsel, 24px|link=Cave Banana, 24px|link=Nightmare Fuel 50%, Any stolen items in its Inventory<br>
+ (shadow only)
+}}
+
+'''Splumonkeys''' are neutral Mobs found in the Ruins. They live in Splumonkey Pods. They will follow players, stealing items on the ground and looting containers. When killed, they drop any stolen items, 1 Morsel, 1 Cave Banana, and possibly 1 Nightmare Fuel.
+
+When the Nightmare Cycle reaches the Nightmare Phase, Splumonkeys turn into '''Shadow Splumonkeys''' and become hostile to the player, all humanoids (Merms, Pigs, Bunnyman etc.), any Monster and follower in the vicinity. When killed, they drop Beard Hair in addition to their usual drops. When the Nightmare Cycle resumes the Calm Phase, Splumonkeys revert to their normal form and lose their aggression.
+
+ Behavior 
+Splumonkeys pick Bananas from Cave Banana Trees, Berries from Berry Bushes, and any Mushrooms in sight. They will harvest crops from Farm plots, steal items from Chests, Ice Boxes, Backpacks, Chester, Hutch, and Woby, plus take Food from Crock Pots. If they pick up a Hat, they will wear it. The hat will give the same benefits to the Splumonkey as a player (a Miner Hat will provide light, a Football Helmet defense, etc.), and will lose durability at the same rate a player would. 
+
+Like many other neutral mobs, if one Splumonkey is attacked, all nearby Splumonkeys will become aggressive toward the attacker. Splumonkeys defend themselves by throwing Manure at a distance or biting enemies that come within melee range. Being hit by Manure causes damage (0 health will be lost however) and lowers Sanity by 10 points. Splumonkeys can hold a maximum of three Manure, and eating Food items will replenish this count. They prefer to run from any attacker and throw any Manure they have from a distance, so the player may need to corner a Splumonkey in order to get close enough to hurt it with melee weapons.
+
+If any non-player creature attacks a Splumonkey while the player is fighting them, all other nearby Splumonkeys will attack the non-player creature instead of the player. When fighting non-player creatures, Splumonkeys will use melee instead of their manure attacks and will not run at a distance to avoid damage. For example, if Wendy attacks a Splumonkey with Abigail nearby, and Abigail attacks one, all other Splumonkeys will attack Abigail.
+
+At the onset of an Earthquake, all Splumonkeys return to their Splumonkey Pods. Once there, they will drop all the items they have (excluding worn headgear). Similarly, when a player kills one Splumonkey, all other Splumonkeys will immediately drop their carried items (again, excluding worn headgear) and run back to the Splumonkey Pods. Splumonkeys will not do this if their comrade is killed by a follower or other mob. Shadow Splumonkeys are not affected by any of these events.
+
+On occasion, Splumonkeys will follow the player, especially if the player has a Cave Banana in their inventory. Unlike other followers, Splumonkeys do not assist but only harass.
+
+Similar to Prime Apes, Splumonkeys can be distracted with Silly Monkey Ball.
+
+If Splumonkeys are on the surface and homeless or too far away from their pod, they will sleep at daytime and wake up at dusk or upon being attacked.
+
+Splumonkeys spawned with console up the surface will aid Powder Monkeys in war .
+
+Aggravated Shadow Splumonkeys will chase the player until death, until they transform back into normal ones, or until the player gets far enough away from them. Because they move faster than the player, this will require some kind of movement speed boost.
+
+
+Below is the number of hits it takes with each weapon to kill a Splumonkey. Splumonkeys take 2 blasts from the Ice Staff to be frozen and 1 Sleep Dart to be put to sleep.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+ 
+! sab="479" |
+! sab="483" |
+! sab="483" |
+! sab="480" |  
+
+ 
+
+  
+! sab="482" |
+! sab="483" |
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''30'''
+| sab="506" |'''10'''
+| sab="509" |'''8'''
+| sab="512" |'''5'''
+| sab="515" |'''4'''
+| sab="512" |'''3-5'''
+| sab="515" |'''2 or 3'''
+| sab="518" |'''3'''
+| sab="521" |'''2'''
+| sab="521" |'''1'''
+|}
+
+ Tips 
+* If a Splumonkey and a player remain idle with an item between them, the Splumonkey will forget the player and attempt to pick up the item. The window of them stealing the item can be used to kill the Splumonkey. If the player is right next to a Splumonkey while they are stealing an item, the player can get two-three free hits before they run off if not attacked by any other Splumonkeys. Attacked Splumonkeys near players will forget about stealing the item and run from all players.
+* Splumonkeys do not recognize Wilbur as their king and will not be friendly to him; Splumonkeys are different from Prime Apes.
+* Despite having low stats, their numbers, projectile attacks, and relentlessness make these creatures extremely dangerous as they are capable of stunlocking the player for an indefinite amount of time.
+* A quick way to get rid of them is to burn their pods with a Fire Staff or Torch. One can then kill them one by one or let them die to any nearby mobs.
+* In ''Don't Starve Together'', both normal and Shadow Splumonkeys are passive against Wood Fences and Wood Gates, so fencing a pod is a good way to keep the monkeys at bay without destroying their spawn.
+* Characters with abilities than can attack multiple enemies can find themselves greatly overpowering Splumonkeys. Wendy and Abigail, Woodie's Moose, and Wormwood's Bramble Husk are notable examples, however, some options are greater than others.
+* If being chased by a very large group of Shadow Splumonkeys, it may make sense to find a Damaged Rook as the rook's charge will be usually be able to easily kill almost all of them. This can be a very efficient way of killing large groups of monkeys, especially when considering how consistent it is.
+*A magiluminescence and a walking cane or lazy explorer will allow you to be fast enough to outrun them. While being extremely risky, this can be used to kite a potentially infinite amount of Shadow Splumonkeys. 
+
+  Bugs 
+
+* In ''Don't Starve Together,'' Splumonkeys can kidnap Spiders that have been befriended by Webber.
+
+  Trivia 
+* The name "Splumonkey" is a portmanteau of the words "Spelunk" and "Monkey."
+** The name may be a reference to the indie game ''Spelunky'', which has a subterranean monkey enemy that steals items from the player.
+* Their inclusion is a possible reference to the term "Underground Monkey", which is the practice of reusing mob sprites in role-playing games by placing them in different areas (placing animals in strange biomes) with the common example being a subterranean monkey enemy.
+*Before the ''The Stuff of Nightmares'' update, Splumonkeys used to spawn in Caves. They also used to spawn from Barrels, likely a reference to the phrase "more fun than a barrel of monkeys". Barrels were changed to Splumonkey Pods in ''A Moderately Friendly Update''.
+* Splumonkeys were added in response to a fan suggestion.
+* Splumonkeys were revealed during the early Beta, leading people to believe they would be implemented sooner than they were. They were not actually implemented until seven months later. The reason for the delay is unknown.
+* Splumonkeys may also be a reference to the novel ''Congo'', in which the ruins of an ancient civilization are guarded by apes who were trained to guard the civilization while it was alive.
+* In older versions of the game, Splumonkeys tried to steal items by knocking them out of the player's inventory.
+* Being hit by thrown Manure can cause armor effects to trigger at the cost of zero durability, such as the Thulecite Crown's shielding.
+* Being unfriendly to Wilbur may be a reference to the Splumonkeys disapproval of monarchies. 
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Splumonkey_All_Sides.png|Splumonkey from the front, side an back.
+Shadow_Splumonkey_All_Sides.png|Shadow Splumonkey from the front, side an back.
+Splumonkey_Frozen.png|Frozen Splumonkey.
+Splumonkey_Attacking_Animation.gif|Animation of a Splumonkey attacking.
+Shadow_Splumonkey_Attacking_Animation.gif|Animation of a Shadow Splumonkey attacking.
+Splumonkey_Running_Animation.gif|Animation of a Splumonkey running.
+Splumonkey_Interacting_Animation.gif|Animation of a Splumonkey interacting.
+Splumonkey_Taunting_Animation.gif|Animation of a Splumonkey taunting.
+Splumonkey_Sleeping_Animation.gif|Animation of a Splumonkey sleeping.
+Splumonkey_Eating_Animation.gif|Animation of a Splumonkey eating.
+Shadow_Splumonkey_Death_Animation.gif|Animation of a Shadow Splumonkey dying.
+Splumonkey and Wilson.png|A size comparison of Splumonkeys next to Wilson.
+Splumonkeys Idle.png|Two Splumonkeys, with one about to battlecry.
+Splumonkey battle cry.png|A Splumonkey's battle cry.
+Splumonkey Theft.png|A Splumonkey stealing an Ice Staff from Wilson.
+Splumonkey Bite.png|A Splumonkey using its bite attack.
+Splumonkey Dung.png|A Splumonkey throwing Manure at Wilson.
+Splumonkey Hats.png|Splumonkeys wearing stolen hats.
+Splumonkey Shadow Hats.png|Frozen Shadow Splumonkeys wearing hats.
+Shadow Splumonkey Asleep.png|A sleeping Shadow Splumonkey.
+Art Stream 85 Splumonkey.png|Splumonkeys as seen in a drawing from Art Stream # 85.
+Don't Starve Concept Art 3.jpg|Kiki concept art
+Mob concept art.jpg|Kiki concept art
+</gallery>
+
+
+Category:Mobs
+Category:Animals
+Category:Neutral Creatures
+Category:Ranged Creatures
+Category:Ruins Creatures
+Category:Hostile Creatures
+Category:Apparel
+Category:Nightmare State Indicator
+Category:Nocturnals

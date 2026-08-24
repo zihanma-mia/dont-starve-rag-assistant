@@ -1,0 +1,72 @@
+# Shadow Pieces
+
+x1-2,<br> x3-5,<br> x4-6 , , 
+|shadowAligned=1}}
+x1-2,<br> x3-5,<br> x4-6 , , 
+|shadowAligned=1}}
+x1-2,<br> x3-5,<br> x4-6 , , 
+|shadowAligned=1}}
+__NOTOC__
+The '''Shadow Pieces''' are a group of Shadow Creatures exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. They are based on the Clockwork Knight, Clockwork Bishop, and Clockwork Rook. With exception of the Shadow Knight, they have attack patterns completely different from the Mobs they are based on.
+
+They will spawn after a corresponding Marble Sculpture is mined or Chess Piece is hammered down during a New Moon. This will not work, if the Chess Piece is located in the cave or is made out of Moon Shard. 
+
+All Chess Pieces and Marble Sculptures within 15 units of a Shadow Piece will break and spawn their respective Shadow Pieces (even if the Chess Piece is still on the Potter's Wheel). Hence, when any inner of multiple shaking Chess Pieces is hammered, all other nearby Chess Pieces will instantly break and spawn their Shadow Pieces. This also happens if a Shadow Piece is near a non-shaking Chess Piece, at any time of day, regardless of the phase of the moon. 
+
+Characters will notice the shaking of the sculpture if it's examined, but Shadow Pieces themselves can not be examined, which is similar to the ordinary Shadow Creatures.
+
+They have the unique ability to level up when a different Piece of the same level as them or higher<ref><code>shadowchesspieces.lua</code>, lines 154 to 156: the first is a comment that explicitly states "<code>only level up if the source's level is equal or greater then<sup>[sic]</sup> this inst's level</code>".</ref> is killed nearby. For example: If a level 1 Shadow Rook is killed, all the level 1 Knights and Bishops in the proximity will become level 2, and the same with killing a remaining level 2 for the last to become level 3. 
+
+  Behavior 
+The Shadow Rook will ''not'' destroy structures but can damage walls. Additionally, instead of charging at the player, it will teleport right behind them and attempt a melee attack.
+
+Instead of a ranged bolt, The Shadow Bishop will turn into a swarm of shadow bats that will damage the player that stays within their range, much like the Sporecloud from Toadstool.
+
+The Shadow Knight will still attempt to do a melee attack, although its attack range is significantly longer. More effort is needed to kite these as the Shadow Knight's range is quite large, and it is significantly faster. 
+
+  Mechanics 
+Shadow Pieces have three levels, each significantly stronger than the previous. The leveling up of Shadow Pieces is best illustrated with an example.
+
+A Shadow Knight, for instance, keeps track of whether or not it has witnessed the defeat of a Shadow Rook and a Shadow Bishop. The first time that a Shadow Rook is killed within 25 units of the Knight, it will level up; the same happens the first time a Shadow Bishop is killed near it. A Shadow Piece will never level up from the death of another Shadow Piece of the same type. Consequently, to kill a Shadow Piece of level 3, which is necessary to get the Shadow Atrium, it is necessary to have at least one Piece of each type.
+
+  Tips 
+
+* Pigs can become scared of the Shadow Pieces (similar to how they act during dusk), seemingly when the Shadow Pieces are about to attack. The same effect happens to Bunnymen and Spiders.
+* None of the Pieces can be dodged in their third phase, unless the player:
+** Has speed boosts or a Beefalo.
+** Teleports with The Lazy Explorer or with Wortox's Soul Hop.
+** Is playing Wanda and uses a Backstep Watch.
+* The Shadow Rook's slow attack period allows the player to use the Bone Armor's protection to block every attack if the armor is fueled, even in the third stage, allowing an easy kill if chosen as the last piece fought. (The previous kills will have dropped Nightmare Fuel to fuel the Bone Armor, as well.)
+* The Shadow Pieces are not true shadow or nightmare creatures, as they can damage and be attacked by other mobs. They do still cost less durability when attacked with a Glass Cutter.
+* Killing a level 3 rook and its companions takes either 200% or 199% of a Dark Sword, depending on the order of killing.
+* The Shadow Pieces are invulnerable as they're leveling up.
+* The Shadow Pieces will despawn if they have no one to fight.
+* Leading them to a big herd of Beefalos in heat will cause all of them to attack the Shadow Pieces and killing them quickly.
+* Playing as Wurt, fighting Shadow Pieces in the Marsh biome will give her an advantage due to her speed boost, the help from Tentacles, Merms and Mosquitoes, and the abundant source of Tentacle Spikes.
+
+  Trivia 
+
+* Since Level 2 and 3 Shadow Pieces receive the "epic" tag when leveling up, they are actually considered boss mobs in the code.
+** Because they're boss mobs, when a Level 2 or Level 3 Shadow Piece is being fought, the same boss music will play as when fighting the Ancient Guardian.
+
+  Bugs 
+* The Shadow Knight can become stuck/frozen if attacked by multiple enemies at once in the third phase, and will not come unstuck, leaving it an easy kill.
+
+  Gallery 
+<gallery captionalign="center">
+Shadow Bishop Trailer 1.jpg|A Level 2 Shadow Bishop in the ''A New Reign: Part 2'' trailer.
+Shadow Bishop Trailer 2.jpg|A Level 3 Shadow Bishop in the ''A New Reign: Part 2'' trailer.
+Wolfgang and Shadow Bishop ANR Trailer.jpg|A Level 3 Shadow Bishop chasing Wolfgang as seen in the ''A New Reign'' trailer.
+</gallery>
+
+References
+
+
+
+vi:Shadow Pieces
+Category:A New Reign
+Category:Hostile Creatures
+Category:Monsters
+Category:Sanity Loss
+Category:Boss Monsters
+Category:Shadow Creatures

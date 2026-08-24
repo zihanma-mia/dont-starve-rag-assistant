@@ -1,0 +1,36 @@
+# Ocean Trawler Kit
+
+|tier = 20
+|spawnCode = "ocean_trawler_kit"
+|stack = Does not stack
+|description = There's plenty of fish in the sea.}}
+
+The '''Ocean Trawler Kit''' is an Item exclusive to ''Don't Starve Together'' introduced in ''The Curse of Moon Quay'' update. It can be crafted from 2 Boards, 2 Ropes and 6 Silks. It can be deployed into the Ocean.
+
+
+ Ocean Trawler 
+
+
+The '''Ocean Trawler''' automatically catches Ocean Fish after lowering the net into the water. It contains four inventory slots. If fish swims up to the device, it enters one of the slots. If a fish swims up when all four slots are filled, the net breaks, releasing all of the fish. Repairing the net takes no materials.
+
+The four inventory slots can be filled with food items (not Rot) as bait to increase the chance of catching ocean fish. With bait items, fish will intentionally swim to the net to eat it, if it matches the fish's diet. Without bait, the device still works, as fish still hit the device when swimming aimlessly.
+
+Fish inside the trawler spoil 90% slower.
+
+If the trawler is lowered into the water while completely full, it doubles the chances for Rockjaws, Skittersquids and Gnarwails to spawn nearby.
+
+
+ Gallery
+<gallery>
+RWP Ocean Trawler Concept Art.png|Concept art of the Ocean Trawler shown in Rhymes With Play stream.
+RWP Ocean Trawler Concept Art 2.png|Concept art of the Ocean Trawler shown in Rhymes With Play stream.
+RWP Ocean Trawler Concept Art 3.png|Concept art of the Ocean Trawler shown in Rhymes With Play stream.
+RWP Ocean Trawler Concept Art 4.png|Concept art of the Ocean Trawler shown in Rhymes With Play stream.
+Ezgif-3-68e04872a8.gif.93d4687752199b2b305b9400e5b739d4.gif|Concept art of the Ocean Trawler shown in Rhymes With Play stream.
+File:Thrawler Comp.png|Trawlers empty, with 1-3 items and full
+File:Thrawlers Outside Comp.png|Trawlers outside of the water empty, with 1-3 items and full
+</gallery>
+
+
+vi:Ocean Trawler Kit
+Category:Food & Gardening Filter

@@ -1,0 +1,20 @@
+# Peg Leg
+
+|durability = 50 Uses
+|droppedBy = 
+|spawnCode="peg_leg"
+|stack = Does not stack}}
+
+The '''Peg Leg''' is a Weapon exclusive to the ''Shipwrecked'' DLC. Like the Spear, it deals 34 damage, but has only 50 uses. Peg Legs can be found in X Marks the Spot chests.
+
+  Tips 
+
+* In the early days and if playing as Woodlegs while looting the first treasure chests, the player can use the Peg Leg as a temporary weapon until they find or craft a better alternative.
+
+Category:Weapons
+Category:Melee Weapons
+Category:Limited use
+Category:Equipable Items
+
+Category:Ocean
+Category:Objects

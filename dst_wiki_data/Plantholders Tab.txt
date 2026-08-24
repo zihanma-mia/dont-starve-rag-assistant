@@ -1,0 +1,94 @@
+# Plantholders Tab
+
+thumb|104x104px|Tab Icon.
+The '''Plantholders Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab. 
+All Plantholders can be rotated in multiple directions.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Plantholders Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Marble Plantholder || 32px|link=Oinc×6 || ''"Chiseled elegance."'' || deco_plantholder_marble
+|-
+|colspan="4"| 
+|-
+| 32px<br>Basic Plantholder || 32px|link=Oinc×6 || ''"Basic home decor."'' || deco_plantholder_basic
+|-
+|colspan="4"| 
+|-
+| 32px<br>WIP Plantholder || 32px|link=Oinc×6 || ''"Ready for unwrapping."'' || deco_plantholder_wip
+|-
+|colspan="4"| 
+|-
+| 32px<br>Fancy Plantholder || 32px|link=Oinc×6 || ''"For the fancy horticulturist."'' || deco_plantholder_fancy
+|-
+|colspan="4"| 
+|-
+| 32px<br>Bonsai Plantholder || 32px|link=Oinc×6 || ''"Add some zen."'' || deco_plantholder_bonsai
+|-
+|colspan="4"| 
+|-
+| 32px<br>Dishgarden Plantholder || 32px|link=Oinc×6 || ''"Succulent."'' || deco_plantholder_dishgarden
+|-
+|colspan="4"| 
+|-
+| 32px<br>Philodendron Plantholder || 32px|link=Oinc×6 || ''"Green and leafy."'' || deco_plantholder_philodendron
+|-
+|colspan="4"| 
+|-
+| 32px<br>Orchid Plantholder || 32px|link=Oinc×6 || ''"Fragrant."'' || deco_plantholder_orchid
+|-
+|colspan="4"| 
+|-
+| 32px<br>Draceana Plantholder || 32px|link=Oinc×6 || ''"Draconian."'' || deco_plantholder_draceana
+|-
+|colspan="4"| 
+|-
+| 32px<br>Xerographica Plantholder || 32px|link=Oinc×6 || ''"How's it staying in there?"'' || deco_plantholder_xerographica
+|-
+|colspan="4"| 
+|-
+| 32px<br>Birdcage Plantholder || 32px|link=Oinc×6 || ''"Hang in there."'' || deco_plantholder_birdcage
+|-
+|colspan="4"| 
+|-
+| 32px<br>Palm Plantholder || 32px|link=Oinc×6 || ''"Add a little green to your room."'' || deco_plantholder_palm
+|-
+|colspan="4"| 
+|-
+| 32px<br>ZZ Plantholder || 32px|link=Oinc×6 || ''"A touch of green."'' || deco_plantholder_zz
+|-
+|colspan="4"| 
+|-
+| 32px<br>Fernstand Plantholder || 32px|link=Oinc×6 || ''"Fine fernishing."'' || deco_plantholder_fernstand
+|-
+|colspan="4"| 
+|-
+| 32px<br>Fern Plantholder || 32px|link=Oinc×6 || ''"A hanging fern."'' || deco_plantholder_fern
+|-
+|colspan="4"| 
+|-
+| 32px<br>Terrarium Plantholder || 32px|link=Oinc×6 || ''"Caged plants."'' || deco_plantholder_terrarium
+|-
+|colspan="4"| 
+|-
+| 32px<br>Plantpet Plantholder || 32px|link=Oinc×6 || ''"Hardly needs watering."'' || deco_plantholder_plantpet
+|-
+|colspan="4"| 
+|-
+| 32px<br>Traps Plantholder || 32px|link=Oinc×6 || ''"Watch your fingers."'' || deco_plantholder_traps
+|-
+|colspan="4"| 
+|-
+| 32px<br>Pitcher Plantholder || 32px|link=Oinc×6 || ''"Eclectic ceilingware."'' || deco_plantholder_pitchers
+|-
+|colspan="4"| 
+|}
+
+Category:Crafting Tabs

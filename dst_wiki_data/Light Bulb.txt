@@ -1,0 +1,63 @@
+# Light Bulb
+
+&times;1-3, &times;2, (80%)<br>(10%), (8%) 
+, , (25%) 
+|hpRestored     = 1
+|hungerRestored = 0
+|sanityRestored = 0
+|stack          = 40
+|perk           = Provides small area of light when placed on the ground.
+|spoil          = 6 Days
+|burnTime       = 15/7.5 sec
+|spawnCode      = "lightbulb"
+|emitsLight=1}}
+
+A '''Light Bulb''' is a Food item obtained in the Caves by harvesting a Light Flower or as a drop from a Slurper or Big Tentacle (with a 80% chance).
+
+While technically a Food item (restoring 1 Health each), Light Bulbs are mainly used for other purposes. They can be used to craft the Lantern or as fuel for Miner Hats and Lanterns (extending durability by ~19.2% or 1.5 minutes per Light Bulb).
+
+Light Bulbs can be placed on the ground to be used as a Light source and will prevent an attack from Charlie.
+
+Since single Light Flowers regrow every 3 days, Light Bulbs are fully renewable, meaning an unlimited supply of fuel for Lanterns and Miner Hats. Double Light Flowers regrow every 5 days, and triple Light Flowers regrow every 6 days.
+__NOTOC__
+  Hamlet 
+
+In the ''Hamlet'' DLC, Light Bulbs can be obtained by killing Glowflies (with a 10% drop chance) and Rabid Beetles (with a 8% drop chance).
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Light Bulbs can be obtained by killing Skittersquids, and Crustashines (with a 25% drop chance) which are both on the surface. After this addition it is possible to craft Lanterns on Cave-less worlds. They also drop from Bulbous Lightbugs.
+
+  Usage 
+
+
+
+
+
+
+  Tips 
+
+* Light Bulbs spoil quickly, so it may be wise to place them inside a Bundling Wrap to preserve them indefinitely.
+** Alternatively, one can keep multiple lanterns in a chest, and refuel them all at once to have a longer-lasting supply of light.
+
+  Trivia 
+
+* The name Light Bulb is a play on words, in regards to a "light bulb" being the well-known invention popularized by Thomas Edison and "bulb" being the part of a plant where food is stored.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Bulbglow.png|A Light Bulb glowing in the dark.
+Light Bulb Protecting Wilson From Grue.png|A Light Bulb protecting Wilson from Charlie, with its small light radius.
+</gallery>
+
+
+es:Bombilla de luz
+pl:Świecąca bulwa
+Category:Light Sources
+Category:Healing
+Category:Mob Dropped Items
+Category:Food
+Category:Fuel
+Category:Flammable Objects
+Category:Perishables

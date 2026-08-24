@@ -1,0 +1,28 @@
+# Lotus Plant
+
+|spawnCode = "lotus"
+|spawns = 
+|name = Lotus Plant
+|tool = None
+|renew = Cannot be destroyed
+|biome = Lily Pond}}
+
+
+'''Lotus Plants''' are Plants exclusive to the ''Hamlet'' DLC. They are found in the Lily Pond biome (which is submerged in water and requires a boat to traverse) and can be harvested by hand to receive 1 Lotus Flower, after which they will need 5 days to regrow. They leave behind small floating leaves after being harvested. Lotus Plant can also be set on fire to turn them into nothing.
+
+Harvesting a Lotus Flower has a chance to spawn the Platapine, which will attempt to eat from any nearby unharvested Lotus Plants, which can make harvesting many Lotus Plants at once challenging. It is comparable to the Gobbler when harvesting Berries.
+
+  Trivia 
+* Lotus Plants do grow during Winter.
+
+  Tips 
+* The Platapine will sleep at night, making it much easier to harvest several Lotus Plants.
+* Wickerbottom can mass-harvest lotus flowers using Applied Horticulture.
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Lotus Plants picked.png|A picked Lotus Plant.
+</gallery>
+
+vi:Lotus Plant
+Category:Plants

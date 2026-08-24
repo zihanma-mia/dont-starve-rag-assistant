@@ -1,0 +1,71 @@
+# Waffles
+
+)
+|spoil = 6 Days
+|stack = 40
+|hpRestored = 60
+|hungerRestored = 37.5
+|sanityRestored = 5
+|cooktime = 10 sec
+|priority = 10
+|soldBy =  ( &times;10) 
+|spawnCode = "waffles"
+}}
+
+'''Waffles''' is a Food Item cooked in the Crock Pot by combining 1 Butter, 1 Egg, and 1 Berry. It takes 10 seconds to cook and 6 Days to Spoil.
+
+When consumed, it restores 60 , 37.5  and 5 .
+
+Adding a Mandrake may result in Mandrake Soup. In the ''Shipwrecked'' DLC, adding Wobster or Shark Fin will instead result in Wobster Dinner and Shark Fin Soup respectively.
+
+Waffles are a difficult food to obtain due to needing butter, which has a 2% chance of dropping from Butterflies.
+
+  Prerequisites 
+
+* Requires: link=Butter
+* Requires: link=Berries link=Juicy Berries
+* Requires: link=Eggs
+
+  Recipe 
+
+
+
+ Examples 
+
+ A recipe for Waffles that preserves as much hunger value as possible.
+}}
+
+
+
+
+
+  Usage 
+
+
+
+
+
+  Tips 
+
+* Waffles serve as a good alternative for Warly to make use of butter in the absence of honey and sufficient fruit for Fresh Fruit Crepes. In both Shipwrecked and Hamlet, certain trees will drop eggs, though in Shipwrecked Jungle Trees will also drop banana that can satisfy the fruit requirement for Crepes.
+* Fresh Fruit Crepes are somewhat an upgrade to this dish, giving more hunger and sanity while sticking with the theme.
+
+  Trivia 
+
+* During the Pig Fiesta event in the ''Hamlet'' DLC, Waffles takes on a more festive appearance.
+* Wurt can eat this, even though it requires Eggs as an ingredient.
+
+
+
+__NOTOC__
+ru:Вафли
+fr:Gauffres
+pl:Gofry
+vi:Bánh Quế
+Category:Crock Pot Recipes
+Category:Flammable Objects
+Category:Food
+Category:Fruits
+Category:Healing
+Category:Perishables
+Category:Sanity Boost

@@ -1,0 +1,149 @@
+# Lunar Altars
+
+Celestial Altar 
+
+|spawnCode = "moon_altar"
+}}
+<tabber>
+|-|Complete=
+
+|-|Incomplete=
+
+</tabber>
+The '''Celestial Altar''' is a Structure exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is created by assembling the Celestial Altar Pieces over a Celestial Fissure.
+
+When fully assembled, it grants access to the Celestial Tab while the player is standing next to it. It can be hammered to obtain the pieces again.
+
+ Celestial Altar Pieces
+)
+|stack = Does not stack
+|scrapbook = It looks like it plugs into something.
+|spawnCode = "moon_altar_glass"<br>"moon_altar_seed"<br>"moon_altar_idol"
+}}
+<tabber>
+|-|Base=
+
+|-|Orb=
+
+|-|Idol=
+
+</tabber>
+The three pieces required to assemble the Celestial Altar can be found scattered around the Lunar Mine Biome, trapped in Inviting Formations. They will be dropped when mined, and then must be placed in a Celestial Fissure in the correct order: '''Base''', '''Orb''', '''Idol'''. This will create the completed Celestial Altar. They can be carried the same way as Chess Pieces or Suspicious Marble.
+
+  Celestial Sanctum 
+
+|spawnCode = "moon_altar_astral"
+}}
+
+The '''Celestial Sanctum''' is a Structure exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is created by assembling the Celestial Sanctum Pieces over a Celestial Fissure.
+
+When fully assembled, it grants access to the Celestial Tab while the player is standing next to it, offering the same recipes as the Celestial Altar and Celestial Tribute. It can be hammered to obtain the pieces again.
+
+Assembling the Celestial Sanctum is required to spawn the Mysterious Energy.
+
+ Celestial Sanctum Pieces 
+
+}}
+<tabber>
+|-|Icon=
+
+|-|Ward=
+
+</tabber>
+The two pieces required to assemble the Celestial Sanctum can be found by using an Astral Detector. They can be carried the same way as Chess Pieces or Suspicious Marble.
+
+Both Celestial Sanctum Pieces are buried somewhere on the main island.
+
+  Celestial Tribute 
+
+|spawnCode = "moon_altar_cosmic"}}
+
+The '''Celestial Tribute''' is a Structure exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is created by placing an '''Inactive Celestial Tribute''' on a Celestial Fissure.
+
+It grants access to the Celestial Tab with the same recipes as the Celestial Altar and Celestial Sanctum. It is required to be in close proximity to the Celestial Sanctum and Celestial Altar to summon the Mysterious Energy.
+
+ Inactive Celestial Tribute 
+
+|stack = Does not stack
+|spawnCode = "moon_altar_crown"}}
+
+The '''Inactive Celestial Tribute''' is dropped by the Crab King upon death when a Pearl's Pearl had been socketed.
+
+It can be carried the same way as Chess Pieces or Suspicious Marble.
+
+  Trivia 
+
+* Each of the fully constructed lunar altars have a different crafting sound effect when crafting celestial tab items next to them.
+* The Celestial Altar was introduced in the ''Turn of Tides'' update.
+* A fully constructed Celestial Altar also shares a similar appearance to the Moon Rock Idol, possibly hinting that the Altar is honoring the physical appearance of the Moon.
+* The Celestial Tribute was introduced in the ''She Sells Sea Shells'' update.
+* When active, the Celestial Tribute looks identical to the Crescent Moon depiction found in the Metheus Puzzle murals.thumb|278x278px
+* The Celestial Sanctum was introduced in the ''Forgotten Knowledge'' update.
+* A sanctum is a sacred or safe place, which suggests the Ward could be protecting the Icon.
+
+  Gallery 
+
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Celestial Altar Base Wilson.png|Wilson carrying a Celestial Altar Base.
+Celestial Altar Base Willow.png|Willow carrying a Celestial Altar Base.
+Celestial Altar Base Wolfgang.png|Wolfgang carrying a Celestial Altar Base.
+Celestial Altar Base Wendy.png|Wendy carrying a Celestial Altar Base.
+Celestial Altar Base WX-78.png|WX-78 carrying a Celestial Altar Base.
+Celestial Altar Base Wickerbottom.png|Wickerbottom carrying a Celestial Altar Base.
+Celestial Altar Base Woodie.png|Woodie carrying a Celestial Altar Base.
+Celestial Altar Base Wes.png|Wes carrying a Celestial Altar Base.
+Celestial Altar Base Maxwell.png|Maxwell carrying a Celestial Altar Base.
+Celestial Altar Base Wigfrid.png|Wigfrid carrying a Celestial Altar Base.
+Celestial Altar Base Webber.png|Webber carrying a Celestial Altar Base.
+Celestial Altar Base Warly.png|Warly carrying a Celestial Altar Base.
+Celestial Altar Base Winona.png|Winona carrying a Celestial Altar Base.
+Celestial Altar Base Wortox.png|Wortox carrying a Celestial Altar Base.
+Celestial Altar Base Wormwood.png|Wormwood carrying a Celestial Altar Base.
+Celestial Altar Base Wurt.png|Wurt carrying a Celestial Altar Base.
+</gallery>
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Celestial Altar Orb Wilson.png|Wilson carrying a Celestial Altar Orb.
+Celestial Altar Orb Willow.png|Willow carrying a Celestial Altar Orb.
+Celestial Altar Orb Wolfgang.png|Wolfgang carrying a Celestial Altar Orb.
+Celestial Altar Orb Wendy.png|Wendy carrying a Celestial Altar Orb.
+Celestial Altar Orb WX-78.png|WX-78 carrying a Celestial Altar Orb.
+Celestial Altar Orb Wickerbottom.png|Wickerbottom carrying a Celestial Altar Orb.
+Celestial Altar Orb Woodie.png|Woodie carrying a Celestial Altar Orb.
+Celestial Altar Orb Wes.png|Wes carrying a Celestial Altar Orb.
+Celestial Altar Orb Maxwell.png|Maxwell carrying a Celestial Altar Orb.
+Celestial Altar Orb Wigfrid.png|Wigfrid carrying a Celestial Altar Orb.
+Celestial Altar Orb Webber.png|Webber carrying a Celestial Altar Orb.
+Celestial Altar Orb Winona.png|Winona carrying a Celestial Altar Orb.
+Celestial Altar Orb Warly.png|Warly carrying a Celestial Altar Orb.
+Celestial Altar Orb Wortox.png|Wortox carrying a Celestial Altar Orb.
+Celestial Altar Orb Wormwood.png|Wormwood carrying a Celestial Altar Orb.
+Celestial Altar Orb Wurt.png|Wurt carrying a Celestial Altar Orb.
+</gallery>
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Celestial Altar Idol Wilson.png|Wilson carrying a Celestial Altar Idol.
+Celestial Altar Idol Willow.png|Willow carrying a Celestial Altar Idol.
+Celestial Altar Idol Wolfgang.png|Wolfgang carrying a Celestial Altar Idol.
+Celestial Altar Idol Wendy.png|Wendy carrying a Celestial Altar Idol.
+Celestial Altar Idol WX-78.png|WX-78 carrying a Celestial Altar Idol.
+Celestial Altar Idol Wickerbottom.png|Wickerbottom carrying a Celestial Altar Idol.
+Celestial Altar Idol Woodie.png|Woodie carrying a Celestial Altar Idol.
+Celestial Altar Idol Wes.png|Wes carrying a Celestial Altar Idol.
+Celestial Altar Idol Maxwell.png|Maxwell carrying a Celestial Altar Idol.
+Celestial Altar Idol Wigfrid.png|Wigfrid carrying a Celestial Altar Idol.
+Celestial Altar Idol Webber.png|Webber carrying a Celestial Altar Idol.
+Celestial Altar Idol Winona.png|Winona carrying a Celestial Altar Idol.
+Celestial Altar Idol Warly.png|Warly carrying a Celestial Altar Idol.
+Celestial Altar Idol Wortox.png|Wortox carrying a Celestial Altar Idol.
+Celestial Altar Idol Wormwood.png|Wormwood carrying a Celestial Altar Idol.
+Celestial Altar Idol Wurt.png|Wurt carrying a Celestial Altar Idol.
+</gallery>
+<gallery>
+RWP280 Moonstorm Ubdate Concept Art.png|Concept art of Moonstorm ubdate  test from ''Rhymes With Play'' #280
+RWP280 Celestial Champion appear animations Concept Art.gif|Celestial Champion appear animations Concept Art from ''Rhymes With Play'' #280.
+RWP280 Celestial altar concept art.png|Lunar altars concept art
+</gallery>
+
+vi:Lunar Altar
+Category:Structures
+Category:Return of Them
+Category:Crafting Stations

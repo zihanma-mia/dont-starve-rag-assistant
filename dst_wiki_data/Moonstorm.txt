@@ -1,0 +1,45 @@
+# Moonstorm
+
+alt=Moonstorm Map Icon|thumb|244x244px|Moonstorms as they appear on the map.
+The '''Moonstorm''' is an ingame event exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+Moonstorms will appear over a random area of the map after the Mysterious Energy is spawned. Multiple moonstorm icons will appear on the map to indicate the area that is currently under its effect. Moonstorms will disappear 5-6 Days after spawning or after the player successfully aids Wagstaff in the creation of a Restrained Static, after which a new moonstorm will appear over a different portion of the map.
+thumb|The limited visibility in the Moonstorm
+Inside of a moonstorm, vision will be lowered and movement speed will be slowed similar to the effects of a Sandstorm during Summer. The inventory is also obstructed. This effect can be combated via the use of Desert Goggles, Astroggles or the Brightshade Helm.
+
+Moongleams will occasionally form and float around in a similar fashion to Spores.
+
+Lightning will strike frequently inside the storm, leaving Charged Glassy Rock that can be mined to obtain Infused Moon Shards. This lightning is not attracted to lightning rods and will not give WX-78 a charge.
+
+Many effects similar to those found on the Lunar Islands will also take place inside a moonstorm:
+
+* Enlightenment will replace Sanity
+* Pengull flocks will be replaced with Moonrock Pengulls
+* Regular Hounds have a chance to turn into Horror Hounds on death
+* Gestalts will spawn
+
+After the Celestial Champion is defeated, all currently active moonstorms will cease.
+
+ frameless|43x43pxBugs 
+
+* If you use a telelocator focus inside of either the sandstorm or moonstorm, and head to the other, the slowing effects will stack. Once you leave either, you will still move slowly, as if you were still in a storm.
+*Wandering outside of the storm without completing Wagstaff's quest can result in having the Enlightenment effect outside of the storm.
+
+  Trivia 
+* The Moonstorm was introduced in the ''Eye of the Storm'' update.
+
+  Gallery 
+<gallery>
+RWP280 Moonstorm Concept Art1.png|Moonstorm Concept Art from ''Rhymes With Play'' #280.
+RWP280 Moonstorm Concept Art2.png|Moonstorm Concept Art from ''Rhymes With Play'' #280.
+RWP280 Moonstorm Concept Art3.png|Moonstorm Concept Art from ''Rhymes With Play'' #280.
+RWP280 Moonstorm Concept Art4.png|Moonstorm Concept Art from ''Rhymes With Play'' #280.
+RWP280 Moonstorm Concept Art5.png|Moonstorm Concept Art from ''Rhymes With Play'' #280.
+RWP280 Moonstorm Concept Art1.gif|Moonstorm Concept Art from ''Rhymes With Play'' #280.
+RWP280 Moonstorm Concept Art2.gif|Moonstorm Concept Art from ''Rhymes With Play'' #280.
+RWP280 Moonstorm Concept Art3.gif|Moonstorm Concept Art from ''Rhymes With Play'' #280.
+RWP280 Moonstorm Concept Art4.gif|Moonstorm Concept Art from ''Rhymes With Play'' #280.
+</gallery>
+Category:Return of Them
+Category:Map Icons
+vi:Moonstorm

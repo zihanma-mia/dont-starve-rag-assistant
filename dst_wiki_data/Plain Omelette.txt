@@ -1,0 +1,37 @@
+# Plain Omelette
+
+The '''Plain Omelette''' is a Food Item exclusive to ''Don't Starve Together''. It is cooked in a Crock Pot by adding at least 3.0 Eggs, which can be fulfilled by 3 small Eggs or a Tallbird Egg. It takes 10 seconds to cook and 10 Days to Spoil.
+
+When consumed, it restores 3 , 50  and 5 .
+
+Using more than 0.5 Vegetables as filler will result in Breakfast Skillet. Combining different fillers with a Tallbird Egg can result in other dishes.
+
+  Prerequisites 
+
+* Requires: File:Eggs.png
+* Max. 0.5: File:Vegetables Crock Pot.png
+
+  Recipe 
+
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+
+vi:Plain Omelette
+Category:Crock Pot Recipes
+Category:Food
+Category:Don't Starve Together
+Category:Perishables
+Category:Flammable Objects
+Category:Healing
+Category:Sanity Boost
+Category:Eggs

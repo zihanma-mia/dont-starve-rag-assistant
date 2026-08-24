@@ -1,0 +1,52 @@
+# Flotsam
+
+'''Flotsam''' is found in the Ocean, and consists of floating debris from a shipwreck. Flotsam can be snagged using a Fishing Rod, and will yield Boards, Logs, Cut Grass, Rope, Twigs, and various new Trinkets such as: a Soaked Candle, an Old Boot, a Sextant, a Toy Boat or a Sea Worther. These trinkets can be given to the Pig King in exchange for Gold Nuggets, or traded with Wolly. 2-5 floatsam will respawn at the ocean that is close to player every 15 days, the spawn interval for each being 0.2 days. Flotsam will sink after 2 days.
+
+Flotsam can be found in both Sandbox Mode and Adventure Mode.
+
+Chances for obtaining each of the possible loots is as follows:
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 300px;"
+|-
+! scope="col" |Chance
+! scope="col" |Items
+|-
+| 17.47%
+|   
+|-
+| 8.73%
+|  
+|-
+| 7.86%
+| 
+|-
+| 6.55%
+| 
+|-
+| 5.68%
+|  
+|-
+| 4.36%
+| 
+|}
+
+  Trivia 
+* Flotsam was added to the game in the July 30, 2015 update,<ref>[https://forums.kleientertainment.com/forums/topic/56623-new-files-in-ds/?page=0&tab=comments#comment-661442 New Files in DS] from Klei forums. Posted on July 30, 2015.</ref> and accompanied Klei's official announcement of the ''Shipwrecked'' DLC.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Flotsam1.jpeg|Flotsam found in the Ocean.
+Flotsam2.jpg|A different type of Flotsam.
+Flotsam_Textures_1.png|Flotsam textures found in the game files.
+Flotsam_Textures_2.png|More Flotsam textures.
+</gallery>
+
+References
+<references/>
+
+
+
+__NOTOC__
+Category:Naturally Spawning Objects
+Category:Resources
+Category:Ocean
+Category:Non-Flammable

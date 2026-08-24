@@ -1,0 +1,12 @@
+# Whale
+
+'''Whales''' are Ocean mobs exclusive to ''Don't Starve: Shipwrecked''. They appear at the end when tracking Suspicious Bubbles. There are two species of Whale, which both leave their own Whale Carcass when killed:
+
+<div style="clear:both; font-weight: bold"><gallery columns="2" position="center" widths="x96" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Blue Whale.png|Blue Whale|link=Blue Whale
+White Whale.png|White Whale|link=White Whale
+Blue Whale Carcass.png|Blue Whale Carcass|link=Blue Whale Carcass
+White Whale Carcass.png|White Whale Carcass|link=White Whale Carcass
+</gallery></div>
+
+Category:Disambiguations

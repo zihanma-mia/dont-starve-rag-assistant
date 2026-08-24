@@ -1,0 +1,42 @@
+# Unimplemented SFXs
+
+Portal Items
+Portal Items was found in Don't Starve Together Files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Grass Portal Item.gif|grass
+Pine Portal Item.gif|pine
+Rock Portal Item.gif|rock
+Shell Portal Item.gif|shell
+</gallery>
+Dirt
+An effect found in the ''Don't Starve'' beta files. It looks like the player could dig regular dirt.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Dirt.gif
+</gallery>
+Grotto Splash
+The '''Grotto Splash''' was found in the ''Don't Starve: Newhome'' beta files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Grotto Splash.gif
+</gallery>
+Wigfrid effect
+Unused wigfrid effect from Don't Starve: Newhome files<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Unused wigfrid effect appear.gif|appear
+Unused wigfrid effect disappear.gif|disappear
+</gallery>
+Snow Heavy
+Unused snow heavy and snow heavy puff effect from Don't Starve: Newhome files<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+snow heavy.png|snow heavy
+snow heavy puff low.gif|snow heavy puff low
+snow heavy puff high.gif|snow heavy puff high
+snow heavy puff none.gif|snow heavy puff none
+snow heavy puff med.gif|snow heavy puff med
+</gallery>
+32px Fruit Dragon atk fire effect
+Was found in Don't Starve:Newhome. "fruit_dragon" is what the saladmander is called in the game files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Fruit Dragon atk fire effect.gif|
+</gallery>
+Splash spiderweb
+Was found in Don't Starve:Newhome.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Splasg spiderweb.gif 
+</gallery>
+Lavarock break
+Was found in Don't Starve:Newhome.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Lavarock break.gif 
+</gallery>

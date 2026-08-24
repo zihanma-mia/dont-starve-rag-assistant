@@ -1,0 +1,14 @@
+# Crab Meat
+
+}}
+
+
+
+'''Crab Meat''' is a Food Item exclusive to ''The Gorge'' event in ''Don't Starve Together''. It is the product of capturing and murdering a Pebble Crab. Crab Meat can be cooked at the Campfire in the Swamp Pig village to produce '''Cooked Crab Meat'''. Crab Meat can also be used in a variety of Cooking Recipes exclusive to ''The Gorge''.
+
+ Trivia
+* In the game files, Crab Meat and Cooked Crab Meat have the spawn codes "quagmire_crabmeat" and "quagmire_crabmeat_cooked". They cannot be spawned through the console.
+
+vi:Crab Meat
+Category:Events
+Category:Perishables

@@ -1,0 +1,58 @@
+# Bacon and Eggs
+
+)
+|sanityRestored = 5
+|cooktime       = 40 sec
+|priority       = 10
+|crafting       = Cooked in a Crock Pot
+|spawnCode      = "baconeggs"
+}}
+
+'''Bacon and Eggs''' is a Meat Food Item cooked in the Crock Pot by adding 2.0 units of Eggs and 1.25 units of Meats. It takes 40 seconds to cook.
+
+Adding more than 1 Monster Meat may result in Monster Lasagna, unless 1 Twig is also added; in this case, a Tallbird Egg must be added, as one normal Egg does not provide enough Egg value to create Bacon and Eggs. Adding any Vegetable will result in Pierogi.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Bacon and Eggs is Wilson's favorite food and can be consumed to get an extra 15 .
+
+When made with a Tallbird Egg, adding any Vegetable will result in Tall Scotch Eggs.
+
+  Prerequisites 
+
+* Requires: link=Meats
+* Requires: link=Eggs
+* Excludes: link=Vegetables
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+
+  Usage 
+
+
+
+
+
+es:Tocino con huevos
+fr:Oeufs au bacon
+pl:Jajka z bekonem
+Category:Meats
+Category:Healing
+Category:Sanity Boost
+Category:Crock Pot Recipes
+Category:Flammable Objects
+Category:Perishables
+Category:Eggs
+Category:Wilson
+__NOTOC__

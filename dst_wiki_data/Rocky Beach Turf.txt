@@ -1,0 +1,32 @@
+# Rocky Beach Turf
+
+|tier = 26
+|stack = 20
+|burnTime = 15/7.5 sec
+|spawnCode = "turf_pebblebeach"
+|droppedBy = Rocky Beach, Lunar Archipelago tiles ()}}
+
+'''Rocky Beach Turf''' is a Turf Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be found in the Rocky Beach and Lunar Archipelago Biome on the Lunar Island.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Pine Cones, and Birchnuts can be planted on these Turfs. It will stop Lureplants' Eyeplants from spawning.
+Rocky Beach Turf can be crafted with 1 Rocks and prototyped 1 Driftwood Piece at Terra Firma Tamper in the Decorations Filter.
+
+ Trivia
+* Rocky Beach Turf was introduced in the ''Turn of Tides'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Rocky Beach Turf Texture.png|Rocky Beach Turf texture.
+</gallery>
+
+
+Category:Don't Starve Together
+Category:Return of Them
+Category:Items
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects

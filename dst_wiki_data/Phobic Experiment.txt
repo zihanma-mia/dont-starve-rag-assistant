@@ -1,0 +1,28 @@
+# Phobic Experiment
+
+|tier = 17
+|perk = Protects players from sanity loss caused by totally normal bats.
+|burnTime = 30/15 sec (Abatement)<br>
+90/45 sec (Abrogation)
+|stack = 20
+|dst = 1
+|spawnCode = "halloweenpotion_bravery_small"<br>"halloweenpotion_bravery_large"
+}}
+
+
+The '''Phobic Experiment''' is a feature exclusive to the Hallowed Nights event in ''Don't Starve Together''. It can be conducted at the Mad Scientist Lab, using Frog Legs and a Gold Nugget, and depleting 10  for the player. The experiment has a 66% chance to result in a '''Brew of Phobic Abatement''' and a 33% to result in a '''Brew of Phobic Abrogation'''.
+
+Consuming the Brews protects the players from Sanity loss caused by totally normal bats spawned by chopping Trees or opening Chests for a limited period of time. The small Brew's effects last 4 minutes, while the large Brew's effects last 6 minutes. Both of them can also be used as Fire Fuel.
+
+  Trivia 
+* The Mad Scientist Lab and all related craftable Items were introduced to the Hallowed Nights event in 2018.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Hallowed Nights Experiments.png|All Hallowed Nights potions except for the Steeped Lunar Essence on the ground.
+</gallery>
+
+
+vi:Phobic Experiment
+Category:Events
+Category:Fuel

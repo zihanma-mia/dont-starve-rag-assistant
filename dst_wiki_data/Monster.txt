@@ -1,0 +1,242 @@
+# Monster
+
+'''Monsters''' are Mobs that will attack the player on sight (with a few exceptions), with no warning. They tend to drop useful Items, which means that despite their danger, they must eventually be sought out. Many Monsters have variants with different abilities and stronger attacking capability, such as the spider and the higher ranked spider warrior. Mobs with the "Monster" tag, including the playable characters Webber, Wortox and Werewilba, will be automatically attacked by Pigs and other friendly mobs such as Bunnymen and Catcoons.
+
+Some monsters vary depending on the season the player is currently in. For more information, check Summer, Autumn, Winter and Spring.
+
+There are also several rare Boss Monsters. Most of these creatures will drain Sanity when they are nearby.
+
+Monsters often drop Monster Meat when killed and can eat Monster Meat without taking any damage.
+
+ Vanilla 
+ Regular Monsters 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Spider.png|Spider|link=Spider
+Spider Warrior.png|Spider Warrior|link=Spider Warrior
+Swampmonster.png|Tentacle|link=Tentacle
+Hound.png|Hound|link=Hound
+Red Hound.png|Red Hound|link=Red Hound
+Blue Hound.png|Blue Hound|link=Blue Hound
+Krampus.png|Krampus|link=Krampus
+Ghost Build.png|Ghost|link=Ghost
+Clockwork Knight.png|Clockwork Knight|link=Clockwork Knight
+Clockwork Bishop.png|Clockwork Bishop|link=Clockwork Bishop
+Clockwork Rook.png|Clockwork Rook|link=Clockwork Rook
+Damaged Knight.png|Damaged Knight|link=Damaged Knight
+Damaged Bishop.png|Damaged Bishop|link=Damaged Bishop
+Damaged Rook.png|Damaged Rook|link=Damaged Rook
+Baby Tentacle.png|Baby Tentacle|link=Baby Tentacle
+Cave Spider.png|Cave Spider|link=Cave Spider
+Spitter.png|Spitter|link=Spitter
+Dangling Depth Dweller.png|Dangling Depth Dweller|link=Dangling Depth Dweller
+Batilisk.png|Batilisk|link=Batilisk
+Depths Worm.png|Depths Worm|link=Depths Worm
+Ewecus.png|Ewecus|link=Ewecus
+Crawling Horror.png|Crawling Horror|link=Crawling Horror
+Terrorbeak.png|Terrorbeak|link=Terrorbeak
+
+</gallery></div>
+
+Hostile Creatures
+Creatures that will attack on sight, but are not classified as a monster in-game:
+
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Eyeplant.png|Eyeplant|link=Eyeplant
+MacTusk.png|MacTusk|link=MacTusk
+WeeTusk.png|WeeTusk|link=WeeTusk
+Shadow Splumonkey.png|Shadow Splumonkey|link=Shadow Splumonkey
+Slurper.png|Slurper|link=Slurper
+Tallbird.png|Tallbird|link=Tallbird
+Frog.png|Frog|link=Frog
+Mosquito.png|Mosquito|link=Mosquito
+Killer Bee.png|Killer Bee|link=Killer Bee
+Guardian Pig.png|Guardian Pig|link=Guardian Pig
+Werepig.png|Werepig|link=Werepig
+Merm.png|Merm|link=Merm
+
+</gallery></div>
+
+Boss Monsters
+
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Treeguard.png|Treeguard|link=Treeguard
+Spider Queen.png|Spider Queen|link=Spider Queen
+Deerclops.png|Deerclops|link=Deerclops
+Ancient Guardian.png|Ancient Guardian|link=Ancient Guardian
+
+</gallery></div>
+
+32px|Reign of Giants Reign of Giants 
+Regular Monsters
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Warg.png|Varg|link=Varg
+Birchnutter.png|Birchnutter|link=Birchnutter
+Poison Birchnut Tree.png|Poison Birchnut Tree|link=Poison Birchnut Tree
+
+</gallery></div>
+
+Boss Monsters
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Bearger.png|Bearger|link=Bearger
+Goose.png|Moose/Goose|link=Moose/Goose
+Dragonfly.png|Dragonfly|link=Dragonfly
+
+</gallery></div>
+
+32px|Shipwrecked Shipwrecked
+Regular Monsters
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Floaty Boaty Knight.png|Floaty Boaty Knight|link=Floaty Boaty Knight
+Flup.png|Flup|link=Flup
+Poison Mosquito.png|Poison Mosquito|link=Poison Mosquito
+Sea Hound.png|Sea Hound|link=Sea Hound
+Snake.png|Snake|link=Snake
+Pirate Ghost.png|Pirate Ghost|link=Pirate Ghost
+Poison Snake.png|Poison Snake|link=Poison Snake
+Stink Ray.png|Stink Ray|link=Stink Ray
+Swordfish.png|Swordfish|link=Swordfish
+White Whale.png|White Whale|link=White Whale
+Dragoon.png|Dragoon|link=Dragoon
+Spider Warrior (Venomous).png|Spider Warrior (Venomous)|link=Spider Warrior (Venomous)
+Crocodog.png|Crocodog|link=Crocodog
+Yellow Crocodog.png|Yellow Crocodog|link=Yellow Crocodog
+Blue Crocodog.png|Blue Crocodog|link=Blue Crocodog
+Swimming Horror.png|Swimming Horror|link=Swimming Horror
+
+</gallery></div>
+
+Boss Monsters
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Palm Treeguard.png|Palm Treeguard|link=Palm Treeguard
+Tiger Shark.png|Tiger Shark|link=Tiger Shark
+Quacken.png|Quacken|link=Quacken
+Sealnado.png|Sealnado|link=Sealnado
+
+</gallery></div>
+
+32px|Hamlet Hamlet
+Regular Monsters
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Ancient Spirit.png|Ancient Spirit|link=Ancient Spirit
+Giant Grub.png|Giant Grub|link=Giant Grub
+Iron Hulk Ribs.png|Iron Hulk|link=Iron Hulk
+Rabid Beetle.png|Rabid Beetle|link=Rabid Beetle
+Scorpion.png|Scorpion|link=Scorpion
+Level 1 Snaptooth Seedling.png|Snaptooth Seedling|link=Snaptooth
+Snaptooth Flytrap.png|Snaptooth Flytrap|link=Snaptooth
+Spider Monkey.png|Spider Monkey|link=Spider Monkey
+Vampire Bat.png|Vampire Bat|link=Vampire Bat
+Viper.png|Viper|link=Viper
+Weevole.png|Weevole|link=Weevole
+Mant Warrior.png|Mant Warrior|link=Mant Warrior
+Masked Pig.png|Masked Pig|link=Masked Pig
+
+</gallery></div>
+
+Hostile creatures
+Creatures that will attack on sight, but are not classified as a monster in-game:
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Gnat Swarm.png|Gnat Swarm|link=Gnat Swarm
+Hanging Vine (mob).png|Hanging Vine|link=Hanging Vine
+Poison Dartfrog.png|Poison Dartfrog|link=Poison Dartfrog
+
+</gallery></div>
+
+Boss Monsters
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Ancient Herald.png|Ancient Herald|link=Ancient Herald
+Pugalisk.png|Pugalisk|link=Pugalisk
+Queen Womant.png|Queen Womant|link=Queen Womant
+Large Iron Hulk.png|Large Iron Hulk|link=Iron Hulk
+
+</gallery></div>
+
+32px|Don't Starve Together Don't Starve Together
+Regular Monsters
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Lavae.png|Lavae|link=Lavae
+Guardian Bee.png|Grumble Bee|link=Grumble Bee
+Red Gem Deer.png|Gem Deer|link=Gem Deer
+Cookie Cutter.png|Cookie Cutter|link=Cookie Cutter
+Horror Hound.png|Horror Hound|link=Horror Hound
+Moonrock Pengull.png|Moonrock Pengull|link=Moonrock Pengull
+Shattered Spider.png|Shattered Spider|link=Shattered Spider
+Rockjaw.png|Rockjaw|link=Rockjaw
+Terrorclaw.png|Terrorclaw|link=Terrorclaw
+Naked Mole Bat.png|Naked Mole Bat|link=Naked Mole Bat
+Ancient Sentrypede.png|Ancient Sentrypede|link=Ancient Sentrypede
+Fruit Fly.png|Fruit Fly|link=Fruit Fly
+Loyal Merm Guard.png|Loyal Merm Guard|link=Loyal Merm Guard
+Misshapen Bird.png|Misshapen Bird|link=Misshapen Bird
+Moonblind Crow.png|Moonblind Crow|link=Moonblind Crow
+Nurse Spider.png|Nurse Spider|link=Nurse Spider
+Suspicious Peeper.png|Suspicious Peeper|link=Suspicious Peeper
+Bright-Eyed Frog.png|Bright-Eyed Frog|link=Bright-Eyed Frog
+
+</gallery></div>
+
+Boss Monsters
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+Shadow Rook.png|link=Shadow Pieces|Shadow Rook
+Shadow Knight.png|link=Shadow Pieces|Shadow Knight
+Shadow Bishop.png|link=Shadow Pieces|Shadow Bishop
+Antlion.png|link=Antlion|Antlion
+Toadstool.png|link=Toadstool|Toadstool
+Bee Queen.png|link=Bee Queen|Bee Queen
+Klaus.png|link=Klaus|Klaus
+Reanimated Skeleton Caves.png|link=Reanimated Skeleton|Reanimated Skeleton
+Malbatross.png|link=Malbatross|Malbatross
+Crab King.png|link=Crab_King|Crab King
+Lord of the Fruit Flies.png|link=Lord of the Fruit Flies|Lord of the Fruit Flies
+Celestial Champion Phase 3.png|link=Celestial Champion|Celestial Champion
+Nightmare Werepig.png|link=Nightmare Werepig|Nightmare Werepig
+Eye of Terror Phase 1.png|link=Eye of Terror|Eye of Terror
+Retinazor Phase 1.png|link=Retinazor|Retinazor
+Spazmatism Phase 1.png|link=Spazmatism|Spazmatism
+File:Great Depths Worm.png|Great Depths Worm
+Armored Bearger.png|link=Armored Bearger|Armored Bearger
+Crystal Deerclops.png|link=Crystal Deerclops|Crystal Deerclops
+Possessed Varg.png|link=Possessed Varg|Possessed Varg
+</gallery></div>
+
+Event Monsters
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Gingerbread Varg.png|Gingerbread Varg<br>Only during Winter's Feast event|link=Gingerbread Varg
+Clay Hound.png|Clay Hound<br>Only during Year of the Varg event|link=Clay Hound
+Clay Varg.png|Clay Varg<br>Only during Year of the Varg event|link=Clay Varg
+Crocovile.png|Crocommander<br>Only during The Forge event|link=Crocommander
+Pit Pig.png|Pit Pig<br>Only during The Forge event|link=Pit Pig
+Venomeer.png|Scorpeon<br>Only during The Forge event|link=Scorpeon
+Tortank.png|Snortoise<br>Only during The Forge event|link=Snortoise
+
+</gallery></div>
+
+Event Boss Monsters
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Boarilla.png|link=Boarilla|Boarilla<br>Only during The Forge event
+Grand Forge Boarrior.png|link=Grand Forge Boarrior|Grand Forge Boarrior<br>Only during The Forge event
+Infernal Swineclops.png|link=Infernal Swineclops|Infernal Swineclops<br>Only during The Forge event
+Rhinocebro.png|link=Rhinocebro|Rhinocebro<br>Only during The Forge event
+
+</gallery></div>
+
+
+vi:Quái
+es:Monstruos
+fr:Monstres
+ru:Монстры
+Category:Mobs
+Category:Sanity Loss

@@ -1,0 +1,26 @@
+# Battle Paddle
+
+x1 x1()
+|damage = 
+|durability = 500 uses (Oar)<br>100 uses (weapon)
+|droppedBy = 
+|stack = Does not stack
+|dst = 1
+|spawnCode = "oar_monkey"
+}}
+
+The '''Battle Paddle''' is an item exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update. It can be obtained by killing a Prime Mate. The item can be used as an Oar or as a Melee weapon and cannot be crafted by the player. The Battle Paddle has up to 100 uses when used as a weapon or up to 500 uses when used as an oar, and the force applied to the Boat it is used on is ×0.6 units. As a weapon it does 51 damage, matching that of a Tentacle Spike.
+
+It can be deconstructed using a Deconstruction Staff for 1 Log and 1 Palmcone Scale.
+
+  Gallery 
+
+<gallery>
+RWP Battle Paddle Concept Art.png|Concept art of the Battle Paddle shown in Rhymes With Play stream.
+</gallery>
+
+
+vi:Battle Paddle
+Category:Equipable Items
+Category:Weapons
+Category:Melee Weapons

@@ -1,0 +1,15 @@
+# Petrifying Bones
+
+()
+|spawnFrom = 
+|renew = Yes
+|spawnCode = "pugalisk_corpse"}}
+
+'''Petrifying Bones''' are an object introduced in the ''Hamlet'' DLC. They appear after the Pugalisk has been killed, at the spot where its head fell to the ground. They can then be dug up with a Shovel to recieve a Pugalisk Skull. On the Map, the Petrifying Bones will be marked with a red x, similar to the Secret Bandit Camp.
+
+  Trivia 
+* Petrifying Bones was added in the ''Aporkalypse'' update.
+
+
+vi:Petrifying Bones
+Category:Boss Dropped Items

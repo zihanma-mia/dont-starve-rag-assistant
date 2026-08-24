@@ -1,0 +1,29 @@
+# Twiggy Tree Cone
+
+(, , , )
+|perk = Can be planted.
+|spawnCode = "twiggy_nut"
+|burnTime = 30/15 sec
+}}
+
+'''Twiggy Tree Cones''' are ''Don't Starve Together'' exclusive items dropped by Twiggy Trees that can be planted in order to grow a new tree, just like Pine Cones and Birchnuts. They can also be used as a low-level fuel item. 
+
+During the Winter's Feast event, Twiggy Tree Cones can be planted in the Festive Tree Planter to create a Winter's Feast Tree. Like regular Twiggy Trees, they take four stages to grow, however, once they are fully grown, they will stop their life cycle.
+
+ Trivia 
+* Twiggy Tree Cones and Twiggy Trees are considered to be part of ''A New Reign'', even though they were introduced before the official start of the beta branch.
+* There are unused sprites for a cooked and a Diseased version of the Twiggy Tree Cone in the game files.
+
+ Gallery
+<gallery captionalign="center">
+Twiggy_Tree_Cone_Build.png|Twiggy Tree Cone sprite.
+Twiggy Sapling.png|Twiggy Tree Sapling.
+Old Twiggy Sapling.png|The old sprite of the Twiggy Tree Sapling.
+Twiggy_Tree_Cone_Diseased.png|Diseased Twiggy Tree Cone (removed feature).
+Twiggy_Tree_Cone_Cooked.png|Unused sprite of a cooked Twiggy Tree Cone.
+</gallery>
+Category:Fuel
+Category:Flammable Objects
+Category:A New Reign
+Category:Sanity Boost
+Category:Don't Starve Together

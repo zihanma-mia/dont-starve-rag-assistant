@@ -1,0 +1,39 @@
+# Fossils
+
+'''Fossil Fragments''' are ''Don't Starve Together'' exclusive items, introduced in ''A New Reign''. They are dropped by Stalagmites at a 10% rate and by Spilagmites at a 100% rate. One of their uses is to repair an odd skeleton. The other use is for blocking mobs, similar to walls except fossils are unbreakable by them. 
+
+
+ Odd Skeleton 
+
+|tool = 
+|resources = &times;8
+|spawnCode="fossil_stalker"
+}}
+
+In order to build the '''Odd Skeleton''', players have to place a Fossil Fragment on the ground and then repair it using 7 additional Fossil Fragments in a process similar to the repairing of Walls. The built pile can be Hammered down to yield every single Fossil Fragments used on it, regardless of its size.
+
+There are three Odd Skeleton designs: a complete correct form, and two incorrect forms. It takes eight Fossil Fragments to completely assemble an Odd Skeleton, but the form (Correct, Wrong 1 or Wrong 2) will already be decided when the player places the fifth Fossil Fragments on the Odd Skeleton, at which point the player may want to Hammer it down to start building another one right away if the form is incorrect. It has a 60% chance to become the correct form, and a 20% chance to become one of the two wrong variations each. If built near an active Ancient Gateway and a Shadow Atrium, the correct form is guaranteed. Only the correct Odd Skeleton form can be resurrected into the Reanimated Skeleton or Ancient Fuelweaver by using a Shadow Atrium.
+
+  Tips 
+
+* Fossil Fragments are not renewable and limited by number after all Stalagmites and Spilagmites have been mined. The only renewable source as of now<ref>There are renewable sources as of April 2025</ref> is by killing the Great Depths Worm with a 0.85% chance.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+DSTupdate artsandcrafts.png|Fossil Fragment as seen in the poster for the ''Arts and Crafts'' update.
+DSTupdate heartoftheruins sm.png|Odd Skeleton as seen in the poster for the ''Heart of the Ruins'' update.
+Odd Skeletons.png|All three skeleton variants. Note that the one farthest to the right is the correct one.
+Old Fossils 1.png|Alternate version of a Fossil.
+Old Fossils 2.png|Alternate version of a Fossil.
+Old Fossils 3.png|Alternate version of a Fossil.
+</gallery>
+
+
+pl:Skamielina (DST)
+vi:Fossils
+Category:Structures
+Category:Items
+Category:Non-Flammable
+Category:Mob Dropped Items
+Category:Boss Dropped Items
+Category:Mob Spawning Entities

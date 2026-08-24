@@ -1,0 +1,28 @@
+# Meadow Turf
+
+)
+|stack = 20
+|burnTime = 90/45 sec
+|spawnCode = "turf_meadow"}}
+
+'''Meadow Turf''' is one of the Turf Items exclusive to the ''Shipwrecked'' DLC, acquired by digging Meadow tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Bamboo Roots, Viney Bush Roots, and Jungle Tree Seeds can be planted on these Turfs. It will not stop the Lureplants' Eyeplants from spawning.
+
+Flooding can start on it.
+
+When placed on the Surface World in a large enough area, Toucans are the only Birds that will spawn and land on these turfs. During Hurricane Season, there are no birds that spawn and land on these turfs.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Meadow Turf Texture.png|Meadow Turf texture.
+Meadow Stand.png|Wilson standing on Meadow Turf.
+Meadow Map.png|Meadow Turf as seen on the Map.
+</gallery>
+
+
+es:Suelo de Prado
+Category:Fuel
+Category:Flammable Objects
+Category:Naturally Spawning Objects
+Category:Non-Renewable

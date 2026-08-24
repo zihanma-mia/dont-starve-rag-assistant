@@ -1,0 +1,60 @@
+# Blue Cap
+
+&times; 0.5
+|droppedBy = ''','''  ()<br> <br> 
+|soldBy =  ( &times;3) 
+|spawnCode1 = "blue_cap"
+|spawnCode2 = "blue_cap_cooked"
+|burnTime1 = none
+|burnTime2 = 15/7.5 sec
+}}
+
+'''Blue Caps''' are Vegetable Food Items that can be harvested on Blue Mushrooms or Blue Mushtrees. Raw Blue Caps have the most positive effects of all the Mushrooms. When eaten raw, they restore 20  and 12.5  at the cost of 15 . They can also be used as Crock Pot filler with a 0.5 vegetable value.
+
+ Cooked Blue Cap 
+
+A '''Cooked Blue Cap''' is a Vegetable Food Item made by Cooking a Blue Cap on a fire (Campfire, Fire Pit, or a Dwarf Star). Unlike its raw counterpart, the Cooked Blue Cap will take away 3  and instead restore 10  when eaten, not affecting hunger at all.
+
+  Downloadable Content 
+
+In the ''Shipwrecked'' DLC, Blue Caps can be obtained by using the Slot Machine.
+
+In the ''Hamlet'' DLC, Blue Caps can be bought for 3 Oincs at the Curly Tails Mud Spa in the Pig City.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', the Toadstool has a chance to drop Blue Cap upon death. Blue Caps are required to craft Nightflyer Lures and the Blue Funcap. A Mushroom Planter can be used to grow Blue Mushrooms by planting a Blue Cap or Blue Mushroom Spores in it.
+
+  Usage 
+
+
+
+
+  Crafting Recipes 
+
+
+
+
+
+ Crock Pot Recipes
+
+
+
+  Tips 
+
+* Raw and Cooked Blue Caps can be eaten together to increase all three stats. Eating '''one''' raw Blue Cap and '''two''' cooked Blue Caps results in +14 , +12.5 , and +5 .
+* Using Blue Caps alongside Taffy is a great combo, as Taffy restores the exact amount of sanity lost from eating the Blue Cap.
+* A raw Blue Cap and a cooked Green Cap can be eaten together to provide +19 , +12.5 , and +0 .
+* Raw Blue Caps can be found in plentiful amounts around the Blue Mushtree biome in the caves, which can be used for emergency healing and hunger restoration.
+
+
+__NOTOC__
+vi:Nấm Rơm
+Category:Vegetables
+Category:Perishables
+Category:Healing
+Category:Sanity Loss
+Category:Health Loss
+Category:Sanity Boost
+Category:Mob Dropped Items
+Category:Boss Dropped Items

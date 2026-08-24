@@ -1,0 +1,136 @@
+# Vampire Bat
+
+(50%) <br>
+30px|link= Pig Skin (50%) <br>
+ (10%)
+|sanitydrain  = -40/min
+|spawnFrom = }}
+
+
+The '''Vampire Bat''' is a Mob exclusive to the ''Hamlet'' DLC. Vampire Bats are essentially the ''Hamlet'' version of Hounds: They will attack the player periodically and will come in waves where their numbers will increase the more days the player has lived. They have 130 health and can be kited in the same way as Hounds. When killed, they have a chance to drop Monster Meat, a Pig Skin? and a Batilisk Wing?.
+
+Apart from their periodic attacks, they can also be found sleeping in their den, a Cave Cleft. The Vampire Bat will seemingly stay asleep until something violent wakes it up, as a player's attack or an earthquake.
+
+ Periodic Attacks 
+The player can tell when an attack is about to happen when swooping shadows of bats overhead appear, very similar to the Buzzards in ''Reign of Giants''. They usually happen every 5 days, but it's mostly randomized. During the Aporkalypse, Vampire Bats spawn daily.
+
+{| class="article-table"
+!Day
+!Time between Vampire Bats spawns (seconds)
+|-
+|Day 1 to 20
+|3 to 8
+|-
+|Day 21 to 60
+|2 to 5
+|-
+|Day 61 to 100
+|0.5 to 3.5
+|-
+|Day 101 or more
+|0.5 to 1.5
+|}
+{| class="article-table"
+!Day
+!Special Chance
+|-
+|Day 1 to 16
+|0%
+|-
+|Day 17 to 31
+|10%
+|-
+|Day 32 to 51
+|20%
+|-
+|Day 52 to 76
+|33.3%
+|-
+|Day 77 or more
+|50%
+|}
+
+{| class="article-table" style="width: 80%; height: 100%;" border="1" cellspacing="0" cellpadding="0"
+|-
+! style="text-align: center;" scope="col" |Default setting
+! style="text-align: center;" scope="col" |Next attack
+! style="text-align: center;" scope="col" |Vampire Bats
+! style="text-align: center;" scope="col" |Advance warning (seconds)
+|-
+|Day 1 to 10
+| style="text-align: center;" |6 to 13 days
+| style="text-align: center;" |2
+| style="text-align: center;" |120
+|-
+|Day 11 to 25
+| style="text-align: center;" |6 to 13 days
+| style="text-align: center;" |3 to 4
+| style="text-align: center;" |60
+|-
+|Day 26 to 50
+| style="text-align: center;" |4 to 11 days
+| style="text-align: center;" |4 to 6
+| style="text-align: center;" |45
+|-
+|Day 51 to 100
+| style="text-align: center;" |4 to 11 days
+| style="text-align: center;" |5 to 7
+| style="text-align: center;" |30
+|-
+|Day 101 or more
+| style="text-align: center;" |3 to 8 days
+| style="text-align: center;" |7 to 10
+| style="text-align: center;" |30
+|}
+
+{| class="article-table" style="height: 100%; width: 80%;" border="1" cellspacing="0" cellpadding="0"
+|-
+! style="text-align: center;" scope="col" |Custom setting
+! style="text-align: center;" scope="col" |Next attack
+! style="text-align: center;" scope="col" |Vampire Bats
+! style="text-align: center;" scope="col" |
+
+Advance warning (seconds)
+|-
+| style="text-align: center;" |Never
+| style="text-align: center;" | --
+| style="text-align: center;" | --
+| style="text-align: center;" | --
+|-
+| style="text-align: center;" |Less
+| style="text-align: center;" |6 to 13 days
+| style="text-align: center;" |3 to 4
+| style="text-align: center;" |60
+|-
+| style="text-align: center;" |More
+| style="text-align: center;" |4 to 11 days
+| style="text-align: center;" |4 to 6
+| style="text-align: center;" |45
+|-
+| style="text-align: center;" |Lots
+| style="text-align: center;" |3 to 8 days
+| style="text-align: center;" |5 to 7
+| style="text-align: center;" |30
+|}
+
+  Tips
+* If the player enters a building when a Vampire Bat attack is about to happen, the Vampire Bats won't spawn until the player exits the room.
+* If the player waits in the building long enough the attack will be dismissed completely
+* An easy way to deal with Vampire Bats in the early days is to simply lead them to Royal Guards. However, caution must be taken to ensure that the Royal Guards don't burn down the environment, as they wield Torch at Dusk and Night.
+** As a bonus, the player can steal from nearby farms while the Royal Guards are busy fending off the Vampire Bats.
+
+* Take caution in Humid Season, as the fog greatly reduces the player's visibility, making hitting hard.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Vampire Bat Sleeping.png|A sleeping Vampire Bat.
+Vampire Bat Dead.png|A dead Vampire Bat.
+</gallery>
+
+
+vi:Dơi Hút Máu
+Category:Hamlet
+Category:Monsters
+Category:Hostile Creatures
+Category:Periodic Threat
+Category:Sanity Loss

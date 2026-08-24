@@ -1,0 +1,17 @@
+# Items
+
+'''Items''' are anything which can be picked up and carried around (as opposed to ''objects'', which are stationary). 
+Items can be found by foraging, mining, farming, fishing or killing mobs, except for a select few which are character-specific items. (Some found below) Most items have a specific function, which makes them unique; Food items restore Hunger. Clothing provides warmth, protects against damage and can boost Sanity. Other items can be used for Crafting. You can store some in storage systems, but some items cannot be stored in chests and other storage such as the eye bone 
+
+Below are lists of items for each games, which includes how the item is used, how the item is obtained, and what the item stacks to. Generally, small items can stack to 40, medium-sized items can stack to 20 and large sized items can only stack to 10. For example: Flint => 40, Logs => 20 and Boards => 10. The only exception is Horn, which stacks to 5.   
+
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="96" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Don't Starve icon.png|Items Don't Starve|link=Items Don't Starve
+Reign of Giants icon.png|Items Reign of Giants|link=Items Reign of Giants
+Shipwrecked icon.png|Items Shipwrecked|link=Items Shipwrecked
+Hamlet icon.png|Items Hamlet|link=Items Hamlet
+Don't Starve and DLCs icon.png|Items Don't Starve with DLCs|link=Items Don't Starve with DLCs
+Don't Starve Together icon.png|Items Don't Starve Together|link=Items Don't Starve Together
+</gallery></div>
+
+Category:Items

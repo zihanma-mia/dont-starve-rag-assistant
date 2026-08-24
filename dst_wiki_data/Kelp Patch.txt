@@ -1,0 +1,32 @@
+# Kelp Patch
+
+)
+|hungerRestored = 28.1
+|sanityRestored = -45<br>(0 )
+|ingredient1 = Kelp Fronds
+|multiplier1 = 3
+|tier = 0
+|filter = 
+|spoil = 10 Days
+|burnTime = 
+|stack = 20
+|dst = 1
+|spawnCode = "boatpatch_kelp"
+|scrapbook = A temporary solution for leaks. Sprung a leak? Use a kelp patch... then another... and another...
+}}
+
+The '''Kelp Patch''' is a craftable item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It is available from the beginning and needs 3 Kelp Fronds to craft.
+
+Similar to the Boat Patch, the Kelp Patch can be used to patch a leak in a Boat, but only temporarily. On small leaks, a Kelp Patch will last 6 min, on medium leaks 4 min. Every collision can destroy the Kelp Patch before the end of this time period. The Kelp Patch can also be used to repair 30  of a sinking Marotter Den's platform; however, if the den is destroyed, the leak cannot be patched.
+
+The Kelp Patch can be consumed for 28.1  at the cost of -3  and -45 . It takes 10 days to spoil.
+
+  Trivia 
+
+* The Boat Patch was added in the ''Staying Afloat'' update.
+
+
+
+Category:From Beyond
+Category:Flammable Objects
+Category:Fuel

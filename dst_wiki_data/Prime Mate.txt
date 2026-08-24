@@ -1,0 +1,27 @@
+# Prime Mate
+
+x1 x1 (20% chance) x1-2 x1 x1 x1 x1
+|spawnCode = "prime_mate"}}
+
+The '''Prime Mate''' is a Mob exclusive to ''Don't Starve Together,'' Introduced in ''The Curse of Moon Quay'' update.
+
+A Prime Mate appears as part of a Pirate raid, in which they serve as the leader, wielding a Battle Paddle which it uses to move the boat. On death it will drop 1-2 Tree Jams, their Battle Paddle, a Captain's Tricorn, a Pirate Map, a Meat, an Accursed Trinket and a Banana Shake (20% chance).
+
+  Behavior 
+A single Prime Mate paddles the Pirate Sloop while the Powder Monkeys raid the player's boat. He wears a Captain's Tricorn on his head, which allows his boat to take half damage from collisions.  Prime Mates will attack anyone except Monkeys (or Wonkey) who steps on their boat, or comes near enough to it.  Unlike the Powder Monkeys, they will not leave their own boat unless it is about to sink, at which point, they cannonball-dive into the water and are gone.
+
+ Trivia 
+* The name "Prime Mate" is a pun on word "primate", and the term "first mate", a position on ship crews.
+
+  Gallery 
+<gallery>
+RWP Main Menu Concept Art.png|Prime Mate in Main Menu Concept Art shown in Rhymes With Play stream.
+RWP Monkeys Concept Art.png|Concept art of Prime Mate shown in Rhymes With Play stream.
+RWP Monkeys Concept Art 2.png|Concept art of Prime Mate shown in Rhymes With Play stream.
+RWP Monkeys Concept Art 3.png|Concept art of Prime Mate shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 8.png|Concept art of Prime Mate shown in Rhymes With Play stream.
+</gallery>
+
+
+vi:Prime Mate
+Category:Surface Creatures

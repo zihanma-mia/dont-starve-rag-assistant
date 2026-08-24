@@ -1,0 +1,79 @@
+# Beefalo Wool
+
+(&times;3),  (&times;1 as Baby, &times;2 as Toddler and Teen)<br> (1% &times;3) 
+|filter = 
+|ingredient1 = Beard Hair
+|multiplier1 = 2 ( only)
+|skill = 
+|stack = 40
+|spawnCode = "beefalowool"
+}}
+
+'''Beefalo Wool''' is an Item obtained by either killing a Beefalo or a Baby Beefalo, or by shaving a sleeping Beefalo with a Razor (by clicking them with a Razor held by the mouse cursor). It is used to make a Saddle, Winter Hat, Beefalo Hat, Puffy Vest, and Carpeted Flooring.
+
+Beefalo Wool also makes an excellent Fuel source for Campfires and Fire Pits. A small herd of Beefalo can easily keep a Fire Pit lit for days, and as the wool grows back, this is a good short term solution.
+
+ Downloadable Content
+
+In the ''Reign of Giants'' DLC, there are alternative methods of obtaining Beefalo Wool; harvesting a Tumbleweed, or befriending a Catcoon, as friendly Catcoons may give Beefalo Wool as a gift.
+
+ Don't Starve Together 
+
+In ''Don't Starve Together'', Willow needs Beefalo Wool to craft Bernie. It is also required to craft Spinnerbait Lures and to complete the construction of the Royal Tapestry.
+
+Wilson can transmute 2 Beard Hair into Beefalo Wool after learning the Transmute Icky Ⅱ skill.
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ (only craftable by )
+}}
+
+
+
+
+
+
+
+ Trivia
+
+* Beefalo Wool is apparently what Tallbird Nests are made out of, according to Maxwell's examination quote. ("It's made of dirty beefalo hair.")
+
+
+__NOTOC__
+es:Lana de beefalo
+pl:Bawola Sierść
+fr:Laine de boeufalo
+ru:Шерсть бифало
+vi:Lông Bò Lai
+Category:Resources
+Category:Fuel
+Category:Flammable Objects
+Category:Naturally Spawning Objects

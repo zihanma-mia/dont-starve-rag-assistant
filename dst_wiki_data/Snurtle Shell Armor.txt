@@ -1,0 +1,65 @@
+# Snurtle Shell Armor
+
+|droppedBy =  ('''75%''') ()
+|stack = Does not stack
+|spawnCode = "armorsnurtleshell"
+|perk = Absorbs 60% of physical damage (100% inside)
+}}
+
+'''Snurtle Shell Armor''' is a wearable Armor that can be dropped by Snurtles.
+
+It has 1050 durability (735 in Don't Starve Together) and absorbs 60% of physical damage when worn normally. When the player is hiding inside the shell (by right-clicking on it in the inventory), it absorbs 100% of physical damage. Hiding inside the shell also absorbs freezing from Deerclops and Blue Hounds, electric shock from Volt Goats and knocking items out of the inventory from Frogs. Not considering its durability, the snurtle shell armor effectively adds 225 hp to the average survivor.
+
+It works like a Bush Hat in that aggressive mobs will not attack the player if they hide before they aggro on them. Additionally, after hiding inside the shell for around 5 seconds, all attackers will lose interest in the player and stop their attacks. This means that the shell can be used to avoid Hound attacks and Shadow Creatures.
+
+
+
+ Trivia
+* Unlike other armors which can't block more damage than they have durability left, Snurtle Shell Armor completely negates damage from hits strong enough to destroy it.
+* From the player's action of hiding into Snurtle Shell Armor, it seems that there is quite a lot of space inside it.
+** Ironically, the Snurtle Shell Armor does not have any item slots like backpack.
+* Unlike the structure of a real-world snail shell, the Snurtle Shell Armor in the game is more like an empty shell with spiral patterns.
+
+ Bugs
+* Willow, Wendy, Wigfrid, and Wilba will have their hair clip through the armor, while Webber has spider legs clip through it. This is only a visual issue, and doesn't affect gameplay.
+* If the player is attacked by Charlie while hiding inside the Shell they will receive no Health damage but the hurt animation will play making the player come out of hiding and still take the Sanity damage.
+
+
+
+
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Snurtle Shell Armor Wilson.png|Wilson wearing Snurtle Shell Armor.
+Snurtle Shell Armor Willow.png|Willow wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wolfgang.png|Wolfgang wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wendy.png|Wendy wearing Snurtle Shell Armor.
+Snurtle Shell Armor WX-78.png|WX-78 wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wickerbottom.png|Wickerbottom wearing Snurtle Shell Armor.
+Snurtle Shell Armor Woodie.png|Woodie wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wes.png|Wes wearing Snurtle Shell Armor.
+Snurtle Shell Armor Maxwell.png|Maxwell wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wagstaff.png|Wagstaff wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wigfrid.png|Wigfrid wearing Snurtle Shell Armor.
+Snurtle Shell Armor Webber.png|Webber wearing Snurtle Shell Armor.
+Snurtle Shell Armor Walani.png|Walani wearing Snurtle Shell Armor.
+Snurtle Shell Armor Warly.png|Warly wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wilbur.png|Wilbur wearing Snurtle Shell Armor.
+Snurtle Shell Armor Woodlegs.png|Woodlegs wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wilba.png|Wilba wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wormwood.png|Wormwood wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wheeler.png|Wheeler wearing Snurtle Shell Armor.
+Snurtle Shell Armor Winona.png|Winona wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wortox.png|Wortox wearing Snurtle Shell Armor.
+Snurtle Shell Armor Wurt.png|Wurt wearing Snurtle Shell Armor.
+</gallery>
+thumb|Wilson hidden in the shell, with his feet and back showing.
+
+
+vi:Snurtle Shell Armor
+Category:Armor
+Category:Items
+Category:Mob Dropped Items
+Category:Equipable Items
+Category:Limited use
+Category:Non-Flammable

@@ -1,0 +1,29 @@
+# Marble Pillar
+
+&times;2-3
+|spawnCode = "marblepillar" 
+|tool =   
+}}
+
+'''Marble Pillars''' are naturally spawning Structures found around the Wooden Thing in a Chess biome in Sandbox Mode or in various Chess biomes in Adventure Mode. Usually, there are Clockwork Monsters and Evil Flowers near them. They can be mined with a Pickaxe or the Pick/Axe to acquire 2-3 Marble pieces (2 + 33% chance to get 1 extra). The pickaxe requires 10 hits to break a Marble Pillar down, whereas the Pick/Axe only requires 8. Though it may use a lot of durability off a pickaxe, it is recommended to mine Marble Pillars so the player can make a Marble Suit for fighting.
+
+ Trivia
+* Marble Pillars were introduced in the ''A Little Rain Must Fall'' update. 
+* Marble Pillars used to spawn around Maxwell's Door in the old versions of ''Don't Starve''.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+MarbleBreakdown.jpg|The three stages of a broken down pillar.
+MArble.jpg|Wilson using his Pick/Axe on a Marble Pillar.
+Maxwell's Door old.jpg|An older version of ''Don't Starve'' showing Maxwell's Door on Carpeted Flooring surrounded by Marble Pillars.
+Chess Icon.png|Marble pillars as they appear on the map.
+Chess Biome ingame.png|An X with 4 marble pillars and several Clockwork Knights.
+</gallery>
+
+
+vi:Marble Pillar
+Category:Mineable Objects
+Category:Resources
+Category:Non-Renewable
+Category:Structures
+Category:Non-Flammable

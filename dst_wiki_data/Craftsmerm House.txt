@@ -1,0 +1,28 @@
+# Craftsmerm House
+
+|ingredient1 = Boards
+|multiplier1 = 4
+|ingredient2 = Cut Reeds
+|multiplier2 = 3
+|ingredient3 = Freshwater Fish
+|multiplier3 = 2 ()
+|spawns = 
+|spawnCode = "mermhouse_crafted"}}
+
+The '''Craftsmerm House''' is a Structure exclusive to Wurt in ''Don't Starve Together''. It is found in the Structures Filter and Survivor Items Filter, requires 4 Boards, 3 Cut Reeds, and 2 Freshwater Fishes to craft, and a Science Machine to prototype. It can only be placed on Marsh Turf.
+
+Unlike regular Mermhouses, Craftsmerm Houses can only hold one single Merm. Craftsmerm Houses don't spawn Merms in the winter. When placed in winter, Craftsmerm Houses will not spawn any merms until spring. If killed, the Merm respawns after 2 days. Merms from Craftsmerm Houses don't go back to their house.
+
+ Trivia
+* Craftsmerm Houses were introduced to ''Don't Starve Together'' in the Wurt Character Update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Craftsmerm House Burnt.png|A burnt Craftsmerm House.
+</gallery>
+
+
+Category:Structures Tab
+Category:Character-Specific
+Category:Mob Housing
+Category:Survivor Items Filter

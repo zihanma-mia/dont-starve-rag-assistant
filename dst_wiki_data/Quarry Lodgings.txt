@@ -1,0 +1,16 @@
+# Quarry Lodgings
+
+|resources = 
+|renew = No
+|spawnCode = "pighouse_mine"}}
+
+'''Quarry Lodgings''' are naturally-occurring Structures exclusive to the ''Hamlet'' DLC. It spawns in Pig Miners.
+
+The Quarry Lodgings can be destroyed with a hammer, however they do not get fully removed. They can be repaired again by the player using a hammer, or by a nearby worker Pig.
+
+To fully remove the Farm House, one must obtain the Executive Hammer from the Palace. There is currently no way to reconstruct the Quarry Lodgings.
+
+The Quarry Lodgings can be deconstructed using a Deconstruction Staff for 4 Pig Skins, 2 Pickaxes and 3 Cut Stones.
+
+
+vi:Nhà Thợ Mỏ

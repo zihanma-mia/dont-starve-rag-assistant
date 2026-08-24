@@ -1,0 +1,49 @@
+# Windows Tab
+
+thumb|104x104px|Tab Icon.
+The '''Windows Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Windows Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Round Burlap Window || 32px|link=Oinc×3 || ''"Simple natural light."'' || window_round_burlap
+|-
+|colspan="4"| 
+|-
+| 32px<br>Peaked Window || 32px|link=Oinc×3 || ''"Hard wood, soft light."'' || window_small_peaked
+|-
+|colspan="4"| 
+|-
+| 32px<br>Square Window || 32px|link=Oinc×4 || ''"Doubles as a tic-tac-toe board."'' || window_large_square
+|-
+|colspan="4"| 
+|-
+| 32px<br>Peaked Curtain Window || 32px|link=Oinc×3 || ''"Frugal and functional."'' || window_small_peaked_curtain
+|-
+|colspan="4"| 
+|-
+| 32px<br>Tall Window || 32px|link=Oinc×4 || ''"Well rounded."'' || window_tall
+|-
+|colspan="4"| 
+|-
+| 32px<br>Large Square Curtain Window || 32px|link=Oinc×5 || ''"Comes with drapery."'' || window_large_square_curtain
+|-
+|colspan="4"| 
+|-
+| 32px<br>Tall Curtain Window || 32px|link=Oinc×5 || ''"Fancy."'' || window_tall_curtain
+|-
+|colspan="4"| 
+|-
+| 32px<br>Greenhouse Wall || 32px|link=Oinc×8 || ''"Sunlight and creepers."''<br>Greenhouse Wall takes up a whole wall || window_greenhouse
+|-
+|colspan="4"| 
+|}
+
+Category:Crafting Tabs

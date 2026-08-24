@@ -1,0 +1,47 @@
+# Hard Shell Tacos
+
+)
+|spoil          = 15 days
+|stack          = 40
+|hpRestored     = 20
+|hungerRestored = 37.5
+|sanityRestored = 5
+|cooktime       = 20 sec
+|priority       = 1
+|spawnCode      = "hardshell_tacos"
+}}
+
+'''Hard Shell Tacos''' are a Vegetable Food Item exclusive to the ''Hamlet'' DLC. They can be cooked in a Crock Pot by combining exactly two Weevole Carapaces and one Vegetable. They take 20 seconds too cook and 15 Days to spoil.
+
+When consumed, they restore 20 , 37.5  and 5 .
+
+Hard Shell Tacos are counted as a vegetable dish, therefore Wigfrid cannot eat them.
+
+  Prerequisites 
+
+* Requires: link=Weevole Carapace
+* Requires: link=Vegetables
+* Excludes: link=Mandrake (Mandrake)
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+  Trivia 
+
+* During the Pig Fiesta event, Hard Shell Tacos take on a more festive appearance.
+
+
+__NOTOC__
+vi: Tacos Vỏ Cứng
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects

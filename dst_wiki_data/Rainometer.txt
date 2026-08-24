@@ -1,0 +1,41 @@
+# Rainometer
+
+|tier = 1
+|perk = Indicates the probability of Rain and Snow
+|spawnCode = "rainometer"}}
+
+The '''Rainometer''' is a craftable Structure that predicts precipitation (Rain and Snow).
+It requires 2 Boards, 2 Gold Nuggets and 2 Rope to craft and a Science Machine to prototype. 
+
+The Rainometer has 3 stages, ''Sunny'', ''Cloudy'', and ''Raining''. The arrow in the middle shows what weather is imminent or occurring at the time.
+
+  Downloadable Content 
+
+In the ''Shipwrecked'' DLC, Rainometer can be flooded. When flooded, it will visually emit sparks and cease to function.
+
+  Tips 
+
+* This Structure is most useful while playing as WX-78, who takes damage in rain.
+
+  Trivia 
+
+* The Rainometer was added in ''A Little Rain Must Fall'' update.
+
+  Gallery 
+
+<gallery captionalign="center">
+Rainometer Burnt.png|Burnt Rainometer.
+Rainometer Cloudy.png|A Rainometer in cloudy weather.
+Rainy_weather_Rainometer.jpg|A Rainometer in rainy weather.
+Burnt Rainometer.png|A burnt Rainometer from the ''Reign of Giants'' DLC.
+Flooded Rainometer.png|A flooded Rainometer in the ''Shipwrecked'' DLC.
+A Little Rain Must Fall.jpg|Rainometer as seen in the poster for ''A Little Rain Must Fall'' update.
+</gallery>
+
+
+__NOTOC__
+Category:Science
+Category:Science Tab
+Category:Structures
+Category:Weather
+Category:Flammable Objects

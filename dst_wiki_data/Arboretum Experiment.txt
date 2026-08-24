@@ -1,0 +1,28 @@
+# Arboretum Experiment
+
+|tier = 17
+|perk = Can be planted to grow into a Totally Normal Tree.
+|burnTime = 360/180 sec
+|stack = 20
+|dst = 1
+|spawnCode = "livingtree_root"}}
+
+The '''Arboretum Experiment''' is a feature exclusive to the Hallowed Nights event in ''Don't Starve Together''. It can be conducted at the Mad Scientist Lab, using a Batilisk Wing and a Living Log, and depleting 20  for the player.
+
+The experiment will result in a '''Totally Normal Root''' that can be planted to create a Totally Normal Sapling. This will grow into a Totally Normal Tree over time that can be decorated using [https://dontstarve.fandom.com/wiki/Hallowed_Nights#Halloween_Decorations Halloween Decorations]. The Totally Normal Root can also be used as Fire Fuel.
+
+  Trivia 
+* The Mad Scientist Lab and all related craftable Items were introduced to the Hallowed Nights event in 2018.
+* The Arboretum Experiment is the only Mad Science experiment to only have one possible outcome.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Hallowed Nights Experiments.png|All Hallowed Nights potions on the ground.
+Totally Normal Root planted.png|A planted Totally Normal Root.
+Totally Normal Sapling.png|A Totally Normal Sapling.
+</gallery>
+
+
+vi:Arboretum Experiment
+Category:Events
+Category:Fuel

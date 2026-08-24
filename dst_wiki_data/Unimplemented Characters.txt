@@ -1,0 +1,264 @@
+# Unimplemented Characters
+
+'''Unimplemented Characters''' are characters who have assets found in the game's files, but have not been included in the game. They may be works in progress, old iterations of existing characters, or the remnants of scrapped characters.
+
+
+Wilton
+thumb|Wilton's portrait.
+'''Wilton''' is a skeleton character originally found in the files of ''Don't Starve''. His model is identical to that of the skeleton Boons, but Wilton's assets in the game predate them. It was once possible to spawn Wilton into the game with the code <code>"wilton"</code> and his portrait once appeared if the player reached the XP cap. His voice sounds were produced with bamboo.<ref name="recap">[http://archive.li/OfRbm Archive of forum thread "What the Devs said during the live stream"], March 11, 2013</ref>
+
+Wilton was originally an iteration of Woodlegs. He would have been able to transform into a skeleton, but the developers had trouble implementing the mechanic.<ref>[https://forums.kleientertainment.com/forums/topic/110620-who-would-you-like-to-see-refreshed-or-added-as-dlc/?do=findComment&comment=1252242 Screenshots of JoeW's Discord comments shared by Canis]. "Woodlegs was originally gonna be Wilton - bit of trivia for you", "He was gonna turn into a skeleton - but some of the mechanics didn't work out". Posted on August 30, 2019.</ref>
+
+Wilton would have used special character strings instead of a full speech file. These strings consist of the following:<ref>From stringutil.lua, lines 46-53</ref>
+
+* "Ehhhhhhhhhhhhhh."
+* "Eeeeeeeeeeeer."
+* "Rattle."
+* "click click click click"
+* "Hissss!"
+* "Aaaaaaaaa."
+* "mooooooooooooaaaaan."
+* "..."
+
+Known assets include:
+* In-game character model
+* Unlock portrait
+* Silhouette
+* Sound files
+* In-game speech
+* Map icon
+* Skull
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Wilton.png
+Wilton full portrait.png|Wilton's portrait
+Wilton Silhouette.png|Wilton's silhouette.
+Wilton In-Game.png|Wilton in-game.
+WiltonTextures.png|Wilton's in-game textures.
+Wilton Map Icon.png|Wilton's Map icon.
+Wilton's Skull.png|Wilton's skull.
+Wilton loop.gif|Wilton loop
+</gallery>
+
+{| class="wikitable"
+! colspan="2"| Wilton's Sounds
+|-
+|Wilton's voice.
+|File:Wilton Voice.ogg
+|-
+|Wilton's hurt voice.
+|File:Wilton Hurt Voice.ogg
+|}
+
+
+
+Winnie
+thumb|Winnie's portrait.
+'''Winnie''' is a young female character originally found in the files of ''Don't Starve''. Kevin Forbes has described her as a "Little Bo-Peep kind of character" and suggested that she was planned to have perks related to animals and being a vegetarian.<ref>[https://www.youtube.com/watch?v=iBIf9HyAtmM Interview with Kevin Forbes by Jenesee Grey]: (8:04) "There's a very Little Bo Peep kind of character coming at some point, probably. I don't know what her schtick would be gameplay-wise, probably something to do with animals or something. I think she was going to be a vegetarian, possibly." Recorded on January 22, 2013, uploaded on February 18, 2013.</ref> Her facial features resemble Wigfrid who was added as part of the ''Reign of Giants'' DLC long after Winnie's assets were found in the game files. A yawning sound file for Winnie has been found in Wilson's audio files in ''Don't Starve Together'' since at least May 2015.<ref>[https://forums.kleientertainment.com/forums/topic/54251-winnie-coming-soon-to-dst/ Winnie coming soon to DST?]. Posted on May 21, 2015</ref>
+
+She may be a reference to Winifred "Winnie" Foster from the book ''Tuck Everlasting'' by Natalie Babbitt, because of her similar dress, shared name, and blonde hair.
+
+Known assets include:
+* In-game character model (Removed)
+* Unlock portrait
+* Silhouette
+* Sound files
+* Map icon (Removed)
+* Skull
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Winnie.png
+Winnie idle.gif|idle animation
+Winnie full portrait.png|Winnie's portrait
+Winnie Silhouette.png|Winnie's silhouette.
+Winnie In-Game.png|Winnie in-game.
+Winnie Map Icon.png|Winnie's Map icon.
+Winnie's Skull.png|Winnie's skull.
+Winnie Portrait Old.png|An older version of Winnie's portrait.
+Winnie Texture.png|Texture
+</gallery>
+
+{| class="wikitable"
+! colspan="2"| Winnie's Sounds
+|-
+|Winnie's voice.
+|File:Winnie Voice.ogg
+|-
+|Winnie's hurt voice.
+|File:Winnie Hurt Voice.ogg
+|-
+|Winnie's yawn from the DST files.
+|File:Winnie Yawn Voice.ogg
+|}
+
+
+
+Wallace
+thumb|Wallace's portrait.
+'''Wallace''' is an older male character originally found in the files for ''Don't Starve''. Developer Kevin Forbes has implied that he is Scottish.
+
+Wallace's hairstyle may be a reference to the hairstyle of Dracula in the film ''Bram Stoker's Dracula''.
+
+Known assets include:
+* Unlock portrait
+* Sound files
+* Skull
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Wallace's Skull.png|Wallace's skull.
+</gallery>
+
+{| class="wikitable"
+! colspan="2"| Wallace's Sounds
+|-
+|Wallace's voice.
+|File:Wallace Voice.ogg
+|-
+|Wallace's hurt voice.
+|File:Wallace Hurt Voice.ogg
+|}
+
+
+
+Waverly
+thumb|Waverly's portrait.
+'''Waverly''' is a witch character originally found in the files for ''Don't Starve''.
+
+Her name may be a reference to the TV show ''Wizards of Waverly Place''.
+
+Known assets include:
+* Unlock portrait
+* Skull
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Waverly's Skull.png|Waverly's skull.
+</gallery>
+
+
+
+Pyro
+thumb|Pyro's portrait
+The '''Pyro''' is a character discovered in the files for ''Don't Starve'' and is based off of the class of the same name from ''Team Fortress 2''. Pyro was originally put together by the development team for fun<ref>[https://forums.kleientertainment.com/forums/topic/32469-so-pyro-is-one-of-the-new-characters/?page=7 JoeW on the Forums]: "This thing that you guys found was just something the team was putting together (just for fun) that may or may not get put into the game in the future." March 12, 2014</ref> and was not intended to be part of another promotion with Valve.<ref>[https://forums.kleientertainment.com/forums/topic/36786-new-pictures-in-the-game-files/?page=13 JoeW on the Forums]: "There is no holding back of news, we don't know what we are going to do with it. Like I said, the team did it for the fun of it. How or when it would come out and it what form, if any has yet to be determined. There is no grand plan. It's not part of some big announcement or promotion, it was just something we thought might be fun that we thought you guys might find fun and interesting as well." June 5, 2014</ref>
+
+There were special Pyro-related items found within the game's files, such as a Balloonicorn Chester, an Axtinguisher, a Lollichop, a broken or bitten-into version of the Lollichop, and a Flare Gun. Different colour_cube files were also found under the name insane_pyro_dusk.cc, insane_pyro_day.cc, and insane_pyro_night.cc, suggesting some form of "[http://wiki.teamfortress.com/wiki/Pyrovision Pyrovision]" when this character is played.
+
+In the sound files, Pyro is called "wyro", much like how Maxwell is called "waxwell". This is because of the naming convention in which all playable characters' names begin with a "W".
+
+Animation files for Pyro were also found in DS Newhome files.
+
+Known assets include:
+* Character poster
+* Unlock portrait
+* Sound files
+* Animation files
+* colour_cube files
+* Pyro-based items
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Pyro.png|Pyro's poster.
+Pyro Map Icon.png|Pyro's Map icon.
+Pyrow.png|Pyro items.
+Balloonicorn Chester textures.png|In-game textures for the Balloonicorn Chester.
+Pyro Silhouette.png|Silhouette
+Pyro animation eat.gif|Pyro animation eat with Wilson textures
+Pyro animation eat with item in hand.gif|Pyro animation eat with item in hand with Wilson textures
+Pyro animation quick eat.gif|Pyro animation quick eat with Wilson textures
+Pyro animation quick eat with item in hand.gif|Pyro animation quick eat with item in hand with Wilson textures
+Pyro animation shoot down.gif|Pyro animation shoot down with Wilson textures
+Pyro animation shoot side.gif|Pyro animation shoot side with Wilson textures
+Pyro animation shoot up.gif|Pyro animation shoot up with Wilson textures
+</gallery>
+
+{| class="wikitable"
+! colspan="2"| Pyro's Sounds
+|-
+|Pyro's voice.
+|File:Pyro Voice.ogg
+|-
+|Pyro's hurt voice.
+|File:Pyro Hurt Voice.ogg
+|-
+|Random sanity sounds exclusive to Pyro.
+|File:Pyro Sanity Random Sounds.ogg
+|}
+
+
+
+Watricia
+'''Watricia''' is a character that was supposed to be implemented in the ''Shipwrecked'' DLC, but was later scrapped in favor of Wilbur. Her development only got as far as some concept art and prototyped game items before she was shelved.<ref>[https://forums.kleientertainment.com/forums/topic/63753-shipwrecked-build-165276-feb-4th/?do=findComment&comment=717724 Bryce on the Forums] (Page 3): "Only Woodlegs left - Watricia was replaced by Wilbur." / "She was an actual character, but only in a very rough state. We made some concept art and prototyped a couple in game items but didn't get very far." February 4, 2016</ref> The game items that were to be exclusive to her were Rawling and a Backpack called "mailpack" in her prefab file.<ref>From watricia.lua, lines 11-21</ref> Before it was removed, her in-game speech file was empty.
+
+Watricia's exclusive items being a Mail Pack and a basketball companion named Rawling seem to be references to the main character of the film ''Cast Away'', a marooned Fedex employee who makes a companion out of a volleyball he names Wilson.
+
+Known assets include:
+* In-game speech (Removed)
+* Prefab file
+
+ Mod player 
+thumb|Mod player portrait|alt=
+Was found in Don't Starve Newhome beta files and was in Don't Starve Together files. In Don't Starve Together, the icon is used as a placeholder for modded characters on the world select screen where the character icon usually sits.
+
+Known assets include:
+
+* In-game character model
+*Character filter icon (was added to Don't Starve Together files in 24 march 2022)
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Mod player.png
+Mod player Icon.png|Mod player icon.
+Mod player Texture.png|Mod player texture
+Mod player loop.gif|Mod player loop
+File:Mod player Filter.png|Mod player Filter icon
+</gallery>
+ Frog Webber 
+thumb|Frog Webber portrait|alt=
+Frog Webber - A character with Webber's ability, but at the same time having additional features. He was able to jump with a cane. Maybe frogs wouldn't attack him. The parameters of health, hunger and sanity are the same as those of Webber. He was shown on one of the streams. The [https://steamcommunity.com/sharedfiles/filedetails/?id=451023177 mod with him] was later released by Klei for DST.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Frog Webber.png
+Frog Webber Portrait big.png|Frog Webber Big Portrait
+Frog Webber Portrait2.png|Frog Webber Portrait
+Frog Webber Shadow.png|Frog Webber Shadow
+Frog Webber Map Icon.png|Frog Webber map icon.
+
+Frog Webber loop.gif|Frog Webber loop
+
+Frog Webber start jump down.png|Frog Webber start jump
+Frog Webber start jump down2.png|Frog Webber start jump with item
+Frog Webber start jump side.png|Frog Webber start jump side
+Frog Webber start jump side2.png|Frog Webber start jump with item side
+Frog Webber start jump up.png|Frog Webber start jump up
+Frog Webber start jump up2.png|Frog Webber start jump with item up
+
+Frog Webber jump down.gif|Frog Webber jump
+Frog Webber jump down2.gif|Frog Webber jump with item
+Frog Webber jump side.gif|Frog Webber jump side
+Frog Webber jump side2.gif|Frog Webber jump with item side
+Frog Webber jump up.gif|Frog Webber jump up
+Frog Webber jump up2.gif|Frog Webber jump with item up
+</gallery>
+ Trivia
+thumb|right|A screenshot of wx78.fsb that contains WX's sounds. Note how many of them are labeled "Woodrow".
+* ''Don't Starve'' sound files for a character named Woodrow were found to be identical to WX-78's sound files. Most of WX-78's sound files still have the prefix "Woodrow", suggesting that Woodrow might have been either a development name for WX-78 or a completely different character that eventually evolved into WX-78.
+* In the preview stream for the ''A Little Rain Must Fall'' update, Klei Entertainment said that all of character sounds as of March 2013 were completed,<ref name="recap"/> although only some of them were in the files.
+* On the subject of character unlocking, Kevin Forbes said: "I'm not against having a secret character unlock down in the depths of the cave, but it would probably end up being a more esoteric one, like Wortox or something else non-human".
+* In 2015, the name "wepeatski" was found in the files for ''Shipwrecked'' along with Wastien (Warly's development name), Walani, Woodlegs and Watricia.<ref>[https://forums.kleientertainment.com/forums/topic/59586-the-new-dont-starve-update-aka-lolwut/ The New Don't Starve Update] thread on Klei Forums. Posted on November 30, 2015</ref> The name Wepeatski is most likely intended to be an easter egg as it is similar to the name Repeatski, a character from ''Super Time Force'' made by Capybara Games.
+** Wepeatski reappeared in the animation files for ''Hamlet'', which includes a fan made character model from a mod for unknown reasons.<ref>Odd Discovery in Hamlet beta files: Return of Wepeatski? Blog post. Posted October 16, 2018.</ref>
+* There is a silhouette in the game files of the ''Shipwrecked'' DLC that was thought to have been for an upcoming character, however during a PAX Prime demo stream for the DLC in 2015 the silhouette was presented as a "generic shadow" placeholder and "not necessarily a peek at a new character."<ref>[https://www.twitch.tv/videos/14302834?t=20m02s ''Rhymes with Play'' host Kelly Graham]: "There is a locked shadow character there, that's just kind of a generic set of triplets. [laughs] It's just our generic shadow at the moment, not necessarily a peek at a new character." September 3, 2015</ref>
+* WX-78, Wickerbottom, Wes, Maxwell (for a short time), Woodie, Webber, Wilbur, Wilba, Wormwood, Wortox, and Wagstaff were on this page before they were implemented.
+** Wortox was on this page for the longest amount of time (from December 2012 to March 2019) before eventually coming to ''Don't Starve Together'' as a DLC character.
+** Wortox is the only unimplemented character from ''Don't Starve'' to be introduced to ''Don't Starve Together'' without being a part of ''Don't Starve''.
+* Many characters listed here have been modded into the game by the community, including Wilton, Winnie, Waverly, Walace, and Pyro.
+* In ''Don't Starve Together'', a hotfix in March 2017 accidentally added speech files for Winona, however, the files were quickly removed. On September 13th, 2017, Winona was officially added to the game.
+* Pyro's sanity sounds are a refrence to "Pyroland" a imaginary place inside of the pyro's head, and other classes can see the same things by wearing "Pyrovision Goggles", here's a list of changes when wearing the goggles: Enemy death voice lines change, Explosions are now balloons, and the fire particles are turned into different rainbow colors.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+DS Character portraits Nov 2015.png|Character portraits from ''Don't Starve'' in November 2015. Includes Wilton, Winnie, and Pyro portraits.
+Shipwrecked Unknown Silhouette.png|Generic placeholder silhouette from the  ''Shipwrecked'' DLC.
+</gallery>
+
+References
+<references/>
+
+
+fr:Personnages non implémentés
+vi:Nhân_Vật_Chưa_Thực_Hiện/Suy_Đoán

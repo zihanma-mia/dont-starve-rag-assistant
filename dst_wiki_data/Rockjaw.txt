@@ -1,0 +1,61 @@
+# Rockjaw
+
+&times;3-5<br>&times;3-5<br>&times;2-3<br>&times;1-3<br> 15%
+|spawnCode = "shark"
+}}
+
+'''Rockjaw''' is a shark-like Mob exclusive to ''Don't Starve Together'' introduced in ''Return of Them''.
+
+Every time a fish school emerges in Rough or Swell Ocean near player, there is a 7.5% chance that a Rockjaw also appears. When killed, the Rockjaw drops 3-5 Raw Fish, 3-5 Rocks, 2-3 Flint, 1-3 Barnacles, and  occasionally a Deep Bass with a chance of 15%.
+
+  Behavior 
+
+The Rockjaw is aggressive towards anything that isn't another Rockjaw, even flying Birds. When fighting Creatures on water, it simply swims up to it and bites it, dealing 30 damage, before kiting it by swimming away for about 6 seconds and attacking again.
+
+When fighting creatures located on a Boat, they jump on the Boat and perform a triple AoE attack before going back into the water. If a Rockjaw jumps on the boat three times without hitting a player with its attacks, it will lose interest and begin roaming again. Just like Beefalos and Bunnymen, a Rockjaw regenerates lost health over time, taking 3 days to regenerate its full health.
+
+If a Rockjaw is attacked, Rockjaws nearby will also join the fight. It will despawn when unloaded from the player's vicinity.
+
+  Hunting 
+
+
+
+  Trivia 
+
+* Rockjaws were introduced in the ''Troubled Waters'' update.
+* Rockjaws are considered Monsters and are auto-attacked by not only Pigs or Bunnymen, but also Gnarwails.
+* When Rockjaws are near the player, boat horn-like sounds can be heard.
+* Before the ''Scrappy Scavengers'' update, the Rockjaw was only dropping Raw Fish. Due to the name and look of the Rockjaw, Rocks, Flint and Barnacles were added to its loot.
+
+  Animations 
+<div class="mw-collapsible mw-collapsed">
+<gallery captionalign="center" hideaddbutton="true">
+Rockjaw_Swimming_Animation.gif|Animation of a Rockjaw swimming.
+Rockjaw_Attack_Animation.gif|Animation of a Rockjaw attacking.
+Rockjaw_Sleeping_Animation.gif|Animation of a Rockjaw sleeping.
+Rockjaw_Sleeping_Animation_Water.gif|Animation of a Rockjaw sleeping in the water.
+Rockjaw_Death_Animation.gif|Animation of a Rockjaw dying.
+Rockjaw_Dead_Animation.gif|Animation of a dead Rockjaw floating on the water.
+Menu Animation Troubled Waters.gif|Rockjaw's main menu animation after the ''Troubled Waters'' update.
+</gallery>
+</div>
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Rockjaw_All_Sides.png|A Rockjaw from all sides.
+RockjawSleeping.jpg.jpg|A Rockjaw sleeping in the ocean.
+Shark sleep.jpg|A Rockjaw sleeping on a boat.
+RWP 278 Rockjaw Concept Art.png|Rockjaw concept art from ''Rhymes With Play'' #278.
+RWP 278 Rockjaw Concept Art 2.png|Rockjaw concept art from ''Rhymes With Play'' #278.
+RWP 278 Rockjaw Concept Art 3.png|Rockjaw concept art from ''Rhymes With Play'' #278.
+</gallery>
+
+
+vi:Rockjaw
+zh:巨岩鯊
+Category:Return of Them
+Category:Monsters
+Category:Ocean
+__NOTOC__
+Category:Area of Effect

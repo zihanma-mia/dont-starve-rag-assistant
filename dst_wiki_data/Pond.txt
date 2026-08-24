@@ -1,0 +1,71 @@
+# Pond
+
+)
+|spawnCode = "pond"<br>
+"pond_mos"<br>
+"pond_cave"
+}}
+
+'''Ponds''' are small bodies of water that usually spawn in Grasslands, Forests, Marshes, and Ruins.
+
+There are three types of Ponds depending on the Biome they spawn in. Green Ponds appear in Grasslands and Forests and spawn Frogs during the day. Purple Ponds appear in Marshes and spawn Mosquitoes at dusk and night. Blue Ponds are found in Ruins and contains Eels instead of Fish.
+
+Using a Fishing Rod, Fish (in surface Ponds) or Eels (in Ruins Ponds) can be caught at any time of day. Fishing takes 4 seconds plus 4 seconds for each missing fish in the pond. All variations of Ponds contain up to 10 fishes/eels, and one fish/eel is regenerated every 160 seconds.
+
+Ponds on the surface will freeze in winter once the temperature is low enough, and when frozen, they won't spawn creatures. They also cannot be fished, though they can be walked over.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'' ponds in the caves can grow Nitre Formations during Acid Rain and will turn yellow until mined with a Pickaxe. Ponds can also be used to fill up Watering Cans or Mosquito Sacks to make Water Balloons as long as they aren't frozen.
+
+Moose/Goose nests will often spawn close to frog ponds that have Berry Bushes and Birchnut Trees around them (see Moose/Goose Nest Set Piece).
+
+ Plant 
+
+
+
+<tabber>
+|-|Plant=
+
+|-|Algae=
+
+</tabber>
+Ponds spawn with 2-4 '''Plants''' along their banks, which can be examined separately. They cannot be picked, but they can be set on Fire to yield Ashes. The plants will grow back every Summer. Ponds found in the Ruins are surrounded by Cave Lichen that resemble Lichen instead of the normal plants.
+
+  Tips 
+
+*When fishing, one should be wary of Frogs and Mosquitoes, as they are aggressive.
+*When fishing in a Marsh, it should be noted that the Marsh is also the native habitat of Tentacles and Merms. 
+*One may fish in Frog Ponds unbothered at dusk when the Frogs return to the water, and in the spring and fall when it is warm enough to thaw the Pond but not warm enough for Frogs to spawn. One may fish in Mosquito Ponds unbothered during the day, since Mosquitoes only come out at dusk/night.
+* Frog Ponds will sometimes show up in a small cluster. Pig houses can be built near/inside this cluster (preferably walled off) and the frogs will kill any pigs that spawn during the day but will not eat the meat. With this setup, Pig Skin and Meat can be collected regularly at dusk/night.
+
+  Trivia 
+
+*Frog Ponds and Mosquito Ponds were added in the ''A Little Rain Must Fall'' update, while the ones found in the Ruins were added in the ''Stuff of Nightmares'' update.
+*After burning the Plant or Algae, saving and reloading the game will cause them to reappear on the pond.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Mosquito Pond and Frog Pond.png|Two types of Ponds.
+Cave pond.jpg|Pond found in a Cave.
+Lotsofponds.jpg|Pond icons on the map.
+File:Freezed Pond.png|In Winter, Ponds are frozen.
+PondFrozen.png|Frozen Ponds can be walked over and stood on.
+Standing on pond.jpg|Players can stand on a pond if they're there before it melts. Wendy will be pushed back if she moves.
+Fishing in moquito pond.png|Fishing in a Marsh Pond.
+Plants on fire.png|Pondside plants can be set on fire.
+Minimap Ruins Pond.png|The map icon for the ruins pond.
+</gallery>
+
+
+
+__NOTOC__
+pl:Staw
+fr:Mare
+Category:Naturally Spawning Objects
+Category:Summer
+Category:Flammable Objects
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Indestructible Object

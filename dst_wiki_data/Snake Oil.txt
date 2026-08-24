@@ -1,0 +1,32 @@
+# Snake Oil
+
+(0.33%) (0.2%)
+ (0.33%) 
+|perk = Forces a jump animation
+|spawnCode = "snakeoil"}}
+
+
+'''Snake Oil''' is an item exclusive to the ''Shipwrecked'' DLC. It is a very rare joke drop from Snakes and Poison Snakes.
+
+It can be quaffed like Anti Venom, but this doesn't remove Poison or consume the Snake Oil. It can be removed by throwing it in a Fire Pit or Chiminea, but it has no value as Fuel either.
+
+ Hamlet
+Snake Oil is also included in the ''Hamlet'' DLC. It can be obtained rarely by killing Vipers.
+
+  Trivia 
+*"Snake oil" is an expression that refers to health products with no verifiable benefits.
+*There are 2 game files that prove that the intended use for Snake Oil is for it to have no use:
+**<code>poisonhealer.lua</code>: part of the 3rd line reads: "<code>--Used for snakeoil. We don't want it to actually do anything.</code>". "We" is referred to the developers.
+**<code>snakeoil.lua</code>: lines 23 to 27 read, which mean it is a fuel with a value of 0 and is a poison cure that does not cure at all:
+ <code>   inst:AddComponent("fuel")
+    inst.components.fuel.fuelvalue = 0
+ 
+    inst:AddComponent("poisonhealer")
+    inst.components.poisonhealer.enabled = false
+ </code>
+
+
+es:Aceite de serpiente
+Category:Mob Dropped Items
+Category:Non-Flammable
+Category:Hamlet

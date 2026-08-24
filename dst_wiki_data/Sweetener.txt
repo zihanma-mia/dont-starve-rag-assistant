@@ -1,0 +1,206 @@
+# Sweetener
+
+There are 2 basic '''Sweetening''' food items in-game (3 in ). None of them can be cooked.
+
+Royal Jelly has a Sweetener value of 3, while Honey and Honeycomb only have an Sweetener value of 1.
+
+{| align="center"
+|-
+| link=Honey — Honey
+| link=Honeycomb — Honeycomb
+| link=Royal Jelly — Royal Jelly
+|}
+
+Crock Pot Meals that require Sweeteners
+
+{| class="wikitable sortable" style="text-align:center; font-weight: bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" width="0px" | Food
+! rowspan="2" scope="col" width="150px" | Name
+! rowspan="2" scope="col" width="0px" | DLC
+! rowspan="2" scope="col" width="0px" | 28px|Health
+! rowspan="2" scope="col" width="0px" | 28px|Hunger
+! rowspan="2" scope="col" width="0px" | 28px|Sanity
+! rowspan="2" scope="col" width="0px" | 28px|Perish time (days)
+! rowspan="2" scope="col" width="0px" | 28px|Cook time (sec)
+! rowspan="2" scope="col" width="0px" | 24px|Priority
+! colspan="2" | Recipe
+|-
+! Requirements
+! Filler<br />Restrictions
+|-
+| 48px|link=Taffy
+| '''Taffy'''
+|
+| -3
+| +25
+| +15
+| 15d
+| 40s
+| 10
+| 32px|link=Sweetener×3
+| no 32px|link=Meats
+|-
+| 48px|link=Pumpkin Cookies
+| '''Pumpkin Cookies'''
+|
+| 0
+| +37.5
+| +15
+| 10d
+| 20s
+| 10
+| 32px|link=Pumpkin×1 32px|link=Sweetener×2
+|
+|-
+| 48px|link=Ice Cream
+| '''Ice Cream'''
+| 24px|link=Reign of Giants
+| 0
+| +25
+| +50
+| 3d
+| 10s
+| 10
+| 32px|link=Ice×1 32px|link=Dairy_product×1 32px|link=Sweetener×1
+| no 32px|link=Meats, no 32px|link=Vegetables, no 32px|link=Twigs, no 32px|link=Eggs
+|-
+| 48px|link=Honey Nuggets
+| '''Honey Nuggets'''
+|
+| +20
+| +37.5
+| +5
+| 15d
+| 40s
+| 2
+| 32px|link=Honey×1 32px|link=Meatsx0.5
+| maximum 32px|link=Meatsx1.5, no 32px|link=Twigs
+|-
+| 48px|link=Honey Ham
+| '''Honey Ham'''
+|
+| +30
+| +75
+| +5
+| 15d
+| 40s
+| 2
+| 32px|link=Honey×1 32px|link=Meatsx2
+| no 32px|link=Twigs
+|-
+| 48px|link=Powdercake
+| '''Powdercake'''
+|
+| -3
+| 0
+| 0
+| 18750d
+| 10s
+| 10
+| (or )x1 32px|link=Twigsx1 32px|link=Honey×1
+|
+|-
+| 48px|link=Jellybeans
+| '''Jellybeans'''
+| 24px|link=Don't Starve Together
+| +122 (over 2 minutes)
+| 0
+| +5
+| Does not spoil
+| 50s
+| 12
+| 32px|link=Royal Jellyx1
+| no 32px|link=Twigs, no 32px|link=Monster_Food
+|-
+| 
+| Fresh Fruit Crepes
+|
+| +60
+| +150
+| +15
+| 10d
+| 40s
+| 30
+| &times;1.5 &times;1 &times;1
+|
+|-
+| 
+| Gummy Cake
+| 
+| -3
+| +150
+| -5
+| 20d
+| 40s
+| 1
+|  ×1.0
+| No 
+|-
+| 
+| Tea
+| 
+| +3
+| +12.5
+| +33
+| 1d<br />()
+| 10s
+| 25
+| &times;2 &times;1.0
+| No 
+|-
+|-
+| 
+| Iced Tea
+| 
+| +3
+| +12.5
+| +33
+| 6d
+| 10s
+| 30
+| &times;2 &times;1 &times;1.0
+|
+|-
+| 
+| Volt Goat Chaud-Froid
+| 
+| +3
+| +37.5
+| +10
+| 10d
+| 40s
+| 30
+| &times;1 &times;2.0
+| No <br/>Cooked in 
+|-
+| 
+| Jelly Salad
+| 
+| 0
+| +37.5
+| +50
+| 6d
+| 40s
+| 50
+| &times;2 &times;2.0
+|
+|-
+| 
+| Soothing Tea
+| 
+| +3
+| 0
+| +15 + 30 over 1 min
+| 3d
+| 20s
+| 1
+| &times;1 &times;1.0 &times;1
+| No      
+|-
+|}
+
+
+vi:Thể loại:Đồ Ngọt
+Category:Mob Dropped Items
+Category:Perishables

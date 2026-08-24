@@ -1,0 +1,41 @@
+# Cloth
+
+|tab = Refine
+|tier = 1
+|stack = 20
+|spawnCode="fabric"
+|burnTime = 90/45 sec
+|soldBy =  ( &times;5) 
+|droppedBy =  (),  <br>
+ () 
+}}
+
+'''Cloth''' is a Refined Item introduced in the ''Shipwrecked'' DLC. It requires a Science Machine to prototype and 3 Bamboo to craft. Cloth can also be occasionally found when Hammering Crates or floating on the water in Ship Graveyards. It is used in many crafting recipes and can be used as Fuel.
+
+ Hamlet
+Cloth is also included in the ''Hamlet'' DLC, required to craft Pith Hats and Gas Masks. However, it cannot be refined from Bamboo until the blueprint has been obtained from hammering the 'A Smashing Pot' , so players must acquire Cloth through different means. A piece of Cloth can be acquired by hammering the hot air balloon debris scattered around the player's spawn point. Cloth can also be bought in the Pigg and Pigglet's General Store for 5 Oincs. 
+
+There is a small chance(around 7%) for Bamboo to be obtained from hammering the 'A Smashing Pot' and the corresponding blueprint for making cloth from it (has 4% chance). Another way for obtaining cloth, is through trawling in the hamlet ponds (1.96% chance). Also, Bamboo can be bought for 3 Oincs at 'The Sty' Oddities Emporium in the Pig City.
+
+
+ Usage 
+
+
+
+
+
+
+
+
+
+
+
+
+
+es:Tela
+pl:Tkanina (DSS)
+vi:Vải
+Category:Fuel
+Category:Flammable Objects
+Category:Refine Tab
+Category:Hamlet

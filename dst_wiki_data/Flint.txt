@@ -1,0 +1,99 @@
+# Flint
+
+|ingredient1 = Rocks
+|multiplier1 = 3
+|craftingInfo = ( only)
+|filter = 
+|skill = 
+|droppedBy = &times;2<br>
+&times;1.6 &times;1.6 &times;1.6 ()<br>
+Earthquake (75%)
+|droppedByRoG =  20% ()
+|droppedBySW = , &times;0.5 ()<br>
+&times;1-3 (25%)
+|droppedByHam =  (7-32%)<br>
+ &times;1-3≈25% ()
+|droppedByDST = &times;0.25-0.75   ()<br>
+5% ()<br>
+&times;2-3<br>
+Meteors
+|soldBy =  ( &times;1)<br>
+ ( &times;1) 
+|stack = 40
+|spawnCode = "flint"
+}}
+
+'''Flint''' is an Item used to craft basic tools. It can be found on the ground or by mining smooth or gold veined Boulders or Stalagmites with the Pickaxe. Also Rock Lobsters drop Flint upon death. Flint is not flammable and easy to find on the surface, although eventually it can be used up. More can be found by venturing into a Cave.
+
+Flint can be given to Rock Lobsters to befriend them. Like all Mineral items, they are food sources for Slurtles and Snurtles.
+
+In the base game, Flint is only renewable through Rock Lobsters and Earthquakes in the Caves.
+
+Flint is one of the first and most needed items in the game and should be sought after as soon as a new game starts. It is recommended to always have a decent number of flint at all times in the case the player needs to make basic Tools such as an Axe or a Pickaxe. Combat wise, the Spear can be built.
+
+  Downloadable Content 
+
+  Reign of Giants 
+
+In the ''Reign of Giants'' DLC, Flint has a chance to drop when digging up the Burrow from a Moleworm. As long as the belonging Moleworm isn't killed, a new Burrow will be created, making Flint renewable on the surface.
+
+  Shipwrecked 
+
+In the ''Shipwrecked'' DLC, Flint is renewable via the Slot Machine, mining or hatching Dragoon Eggs and via mining Charcoal Boulders in Dry Season. It has also a chance to drop from a Steamer Trunk found in the Ship Graveyard biome.
+
+  Hamlet 
+
+In the ''Hamlet'' DLC it's a very common drop from Dung Balls which are renewable when killing the Dung Beetle before harvesting the Dung Ball. They have a chance to drop from Stone Slabs or Gnat Mounds, and can be obtained by mining Crumbling Carved Stones and Basalt Eruptions. They can be bought at the Pigg and Pigglet's General Store for 1 Oinc each.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'' Flint is renewable via Petrified Trees, Meteors, Meteor Boulders, Moleworms' Burrows and Garden Detritus. It also drops from Rockjaws.
+
+Wilson can craft Flint with 3 Rocks if he had learned the Transmute Ore I skill.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Tips 
+
+*In '' Don't Starve Together'', when playing on a server with many other players, it is recomended to take just enough Flint to craft a pickaxe, so some Flint can stay for other players. You can get lots of Flint through Boulders, so spare some for the rest of your team.
+
+
+de:Feuerstein
+fr:Silex
+vi:Đá Lửa
+Category:Items
+Category:Mob Dropped Items
+Category:Minerals
+Category:Resources
+Category:Non-Flammable
+Category:Naturally Spawning Objects
+Category:Non-Survivor Foods

@@ -1,0 +1,33 @@
+# Cave Lichen
+
+|renew = No
+|biome = Wilds<br>Labyrinth<br>Village
+|spawnCode = "lichen"}}
+
+'''Cave Lichen''' is a harvestable fungus found in the Ruins, commonly in the Wilds and occasionally Village Biomes. A small number can also be found in the Labyrinth near the Ancient Guardian. When harvested, it yields 1 Lichen and then takes 3-5 days to become harvestable again. It does not grow during Winter.
+
+Cave Lichen cannot be relocated. They are flammable and will leave behind 1 Ashes when burned.
+
+  Tips 
+
+* Lichen counts as a vegetable and can easily be collected in large quantities facilitating certain Crock Pot recipes, due to the abundance of Cave Lichen in the Ruins.
+
+  Trivia 
+
+* Cave Lichen used to be green before it was changed in the ''Stuff of Nightmares'' update. 
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Cave Lichen old.png|Original texture of Cave Lichen.
+Lichen Picked.png|Picked Lichen 
+</gallery>
+
+
+pl:Porost jaskiniowy
+fr:Lichen des caves
+vi:Cave Lichen
+Category:Non-Renewable
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Flammable Objects

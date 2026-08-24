@@ -1,0 +1,31 @@
+# Fire Pump
+
+|perk = Can be placed as a Structure.<br>Extinguish fire.
+|tier = 20
+|stack = Does not stack
+|spawnCode = "waterpump_item"<br>"waterpump"
+}}
+
+The '''Fire Pump''' is a craftable Item exclusive to ''Don't Starve Together'' introduced in ''Return of Them''. It is found in the Seafaring Filter and requires 2 Boards and 1 Spittlefish to craft and a Think Tank to prototype.
+
+The Fire Pump item can be deployed on a Boat. When operated by a player, it spreads water bubbles within a radius of 7.5 to extinguish Fires and smoldering objects. However, it must be aimed below the sea to properly use it. If the Fire Pump is on land it will not spread any water bubbles.
+
+  Trivia 
+
+* The Fire Pump was introduced in the ''Troubled Waters'' update.
+*Both Maxwell and Winona's quote, as well as Wilson's quote for the Spittlefish, seem to imply that Wilson is the one who invented the Fire Pump.
+
+  Gallery 
+
+<gallery hideaddbutton="true">
+Fire_Pump_Animation.gif|Animation of the Fire Pump working.
+Fire_Pump_Burnt.png|A burnt Fire Pump.
+RWP 278 Fire Pump Concept Art.gif|Fire pump concept art from ''Rhymes With Play'' #278.
+RWP 278 Fire Pump Concept Art.png|Fire pump concept art from ''Rhymes With Play'' #278.
+</gallery>
+
+
+vi:Fire Pump
+Category:Return of Them
+Category:Items
+Category:Craftable Items

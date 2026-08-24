@@ -1,0 +1,50 @@
+# Skittersquid
+
+(100%)
+|health = 170
+|damage = 6.67
+|attackPeriod = 4
+|attackRange = 2
+|walkSpeed = 4
+|runSpeed = 6 (4 swimming)
+|spawnFrom = 
+|spawnCode = "squid"
+}}
+
+The '''Skittersquid''' is a neutral Monster exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+Skittersquids have a chance to appear close to Ocean Fishes. The number and spawn rates depend on the Moon Cycle. They spawn the most during the New Moon. When killed, Skittersquids will drop one Monster Meat and Light Bulb.
+
+ Behavior
+
+Skittersquids can travel both on land and in the Ocean. Skittersquids will produce light while their eye is open. When attacked, Skittersquids will launch globs of ink at players to obscure their vision, and do a spinning blade attack.
+
+ Trivia
+
+*Skittersquids were introduced in the ''Hook, Line, and Inker'' update.
+*Skittersquids allow Light Bulbs to be obtainable on servers with Caves disabled. 
+*Wickerbottom's quote for Skittersquid literally translates to "Luminous Squid". 
+*Skittersquids might have been inspired by the ''Haploteuthis ferox'' from the short story "The Sea Raiders" (H. G. Wells, 1896).
+*When a Skittersquid blinks, the light disappears.
+
+ Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Squid Water.png|A Skittersquid in the Ocean.
+Screen Inked.png|The screen after being hit by a glob of ink.
+DST Hook Line and Inker Trailer Wilson 2.png|Skittersquids in the ''Hook, Line, and Inker'' trailer.
+DST QOL Update Promo Image.png|A Skittersquid featured in a promotional image for the ''Don't Starve Together'' QOL update.
+Art Stream 97 Skittersquid.png|Skittersquids as seen in a drawing from Art Stream # 97.
+File:Skittersquid blinks.gif|Skittersquid blinks
+RWP Skittersquid concept art1.jpg|Skittersquid concept art showed in ''Rhymes With Play''
+RWP Skittersquid concept art2.jpg|Skittersquid concept art showed in ''Rhymes With Play''
+RWP Skittersquid concept art3.jpg|Skittersquid concept art showed in ''Rhymes With Play''
+RWP Skittersquid concept art4.jpg|Skittersquid concept art showed in ''Rhymes With Play''
+RWP Skittersquid and Cookie Cutter concept art.jpg|Skittersquid concept art showed in ''Rhymes With Play''
+</gallery>
+
+
+vi:Skittersquid
+Category:Mobs
+Category:Return of Them
+Category:Neutral Creatures

@@ -1,0 +1,26 @@
+# Seedshell
+
+&times; 2-3
+|stack = 20
+|spawnCode = "waterplant_bomb"
+}}
+
+The '''Seedshell''' is an Item exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates.
+
+Seedshells are dropped by Sea Weeds. Pink and White Sea Weeds drop 2 to 3 of them, while Yellow Sea Weeds drop 3 to 5.
+
+Seedshells can be used as a ranged weapon or tossed at any location, dealing 59.5 Area of Effect (AoE) damage.
+
+If PvP is enabled, Seedshells can be used to create a small leak in Boats.
+
+  Trivia 
+
+* Seedshells were introduced in the ''Troubled Waters'' update.
+* The Seedshell has the same animation and similar effects to the Sea Weed's attack.
+* Before the ''Scrappy Scavengers'' update, the Seedshell only dealt 23.8 damage. Due to the lower damage, Rabbits, Moleworms, Birds, Carrats and Wobsters on land could be stunned once hit, if not killed by the damage (for the case they had lost any health before).
+
+
+Category:Return of Them
+vi:Seedshell
+Category:Equipable Items
+Category:Area of Effect

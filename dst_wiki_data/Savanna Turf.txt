@@ -1,0 +1,37 @@
+# Savanna Turf
+
+|numtogive = 4
+|filter = 
+|tier= 26
+|droppedBy = Savanna tiles ()
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_savanna"}}
+
+'''Savanna Turf''' is one of the Turf items, acquired by digging Savanna tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile, or it can be used as fuel.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Pine Cones, and Birchnuts can be planted these Turfs. It will not also stop the Lureplants' Eyeplants from spawning.
+
+When placed on the Surface World and the area is large enough, Birds like Crows and Redbirds will start to spawn and land on these turfs. During Winter Redbirds are replaced by Snowbirds.
+
+When brought to SW, Floods can spawn on this turf.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Savannah Turf can be crafted and prototyped with 1 Cut Grass and 1 Manure at Terra Firma Tamper in the Decorations Filter.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Savanna Turf Texture.png|Savanna Turf texture.
+Savannah.png|Wilson standing on Savanna Turf.
+Savanna map.png|Savanna Turf as seen on the map.
+</gallery>
+
+
+es:Suelo de sabana
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects

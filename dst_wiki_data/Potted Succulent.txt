@@ -1,0 +1,21 @@
+# Potted Succulent
+
+|tier = 2
+|spawnCode = "succulent_potted"}}
+
+'''Potted Succulents''' are craftable Structures exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. They are found in the Decorations Filter and require 2 Succulents and 1 Cut Stone to craft and an Alchemy Engine to prototype.
+
+Potted Succulents serve only decorative purposes and there are five different varieties.
+
+  Trivia 
+* The Potted Succulent was added in the ''Against the Grain'' update.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Potted Succulent Variants.png|All variants of the Potted Succulent.
+</gallery>
+
+
+vi:Potted Succulent
+Category:A New Reign
+Category:Decorations Filter

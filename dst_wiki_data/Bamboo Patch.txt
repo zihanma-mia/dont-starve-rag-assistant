@@ -1,0 +1,33 @@
+# Bamboo Patch
+
+|resources =  
+|renew = Yes
+|biome = Jungle
+|spawnCode = "bambootree"}}
+ ( )<br>
+|spawnCode = "dug_bambootree"
+}}
+
+'''Bamboo Patches''' are plants introduced in the ''Shipwrecked'' DLC. They are found commonly in the Jungle biome and can be cut down with a Machete to yield one Bamboo. They take 4 days to regrow and not affected by Winter cold.
+
+Bamboo Patches can be dug up with a Shovel or Regal Shovel, and replanted in a new location. Doing this will give it a shorter, withered appearance, requiring the patch to be fertilized before it will regrow. Dug up Bamboo Patches can also be used as a source of Fuel.
+
+Spending Dubloons at the Slotmachine has a small chance of yielding a Bamboo Patch alongside three Bamboo, making Bamboo Patches a renewable resource.
+
+  Tips 
+* Bamboo has a chance of blowing off a bamboo patch during Strong Winds, which can be taken advantage of during Hurricane Season. Surrounding a bamboo farm with Walls (except Wood or Hay) will make it possible to collect fallen Bamboo without the need of a Machete. 
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+BottlelanternScreenshot2.png|Wilson standing in a field of Bamboo Patches.
+</gallery>
+
+
+
+es:Parcela de Bambú
+Category:Resources
+Category:Naturally Spawning Objects
+Category:Flammable Objects
+Category:Diggable Objects
+Category:Fuel
+Category:Plants

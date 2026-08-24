@@ -1,0 +1,472 @@
+# Research Points List
+
+:'''''Note''': Research points have been abandoned since the ''Insanity'' update and have been replaced by prototyping.''
+
+Research Points were acquired by putting items into a Science Machine or Alchemy Engine. Those points could be spent on unlocking new recipes, which were stored in the player's profile, thus keeping them across multiple playthroughs and worlds. As of the "Insanity!" update, research points have been removed and replaced by the prototype method.
+
+Research Points Log
+These items could be added to the science machine to gain research points.
+{| class="article-table" align="left" border="0" cellpadding="5" cellspacing="1" style="width:100%;"
+! scope="col" |Items (Tools)
+! scope="col" |Points
+! scope="col" |Last Checked
+|-
+|Axe
+|1-10
+| Nov 16
+|-
+|Pickaxe
+|1-10
+| Nov 16
+|-
+|Shovel
+|1-10
+| Nov 16
+|-
+|Fishing Rod
+|1-10
+| Nov 16
+|-
+|Bug Net
+|1-10
+| Nov 16
+|-
+|Hammer
+|1-10
+| Nov 23
+|-
+|Razor
+|1-10
+| Nov 16
+|-
+|Torch
+|1-10
+| Nov 18
+|-
+|Pan Flute
+|1-10
+| Nov 23
+|-
+|Luxury Axe
+|35(at 100%)
+| Nov 23
+|-
+|Regal Shovel
+|35(at 100%)
+| Nov 23
+|-
+|Opulent Pickaxe
+|35(At 100%)
+| Nov 23
+|}
+{| class="article-table" align="left" border="0" cellpadding="5" cellspacing="1" style="width:100%;"
+! scope="col" |Items (Food)
+! scope="col" |Points
+! scope="col" |Last Checked
+|-
+|Morsel
+|8
+| Dec 16
+|-
+|Cooked Morsel
+|12
+| Dec 24
+|-
+|Drumstick
+|5
+| Nov 18
+|-
+|Fried Drumstick
+|7
+| Nov 18
+|-
+|Monster Meat
+|8
+| Dec 10
+|-
+|Cooked Monster Meat
+|12
+| Dec 10
+|-
+|Meat
+|5
+| Nov 18
+|-
+|Cooked Meat
+|7
+| Nov 18
+|-
+|Fish
+|8
+|
+|-
+|Cooked Fish
+|12
+|
+|-
+|Frog Legs
+|8
+| Dec 16
+|-
+|Cooked Frog Legs
+|8
+| Dec 16
+|-
+|Tallbird Egg
+|80
+| Dec 8
+|-
+|Fried Tallbird Egg
+|80
+| Dec 8
+|-
+|Mandrake
+|100
+| Nov 18
+|-
+|Mandrake cooked
+|100
+| Nov 21
+|-
+|Carrot
+|1
+| Nov 18
+|-
+|Roasted Carrot
+|1
+| Nov 18
+|-
+|Seeds
+|3
+| Dec 16
+|-
+|Toasted Seeds
+|3
+| Dec 24
+|-
+|Berries
+|1
+| Nov 18
+|-
+|Roasted Berries
+|3
+| Dec 24
+|-
+|Petals
+|3
+| Dec 16
+|-
+|Honey
+|8
+|Dec 24
+|-
+|Butter
+|80
+| Nov 27
+|-
+|Hot Pumpkin
+|3
+| Dec 16
+|-
+|Dragon Fruit
+|1
+|Nov 26
+|-
+|Eggplant
+|3
+| Dec 6
+|}
+{| class="article-table" align="left" border="0" cellpadding="5" cellspacing="1" style="width:100%;"
+! scope="col" |Items (Crock Pot meals)
+! scope="col" |Points
+! scope="col" |Last Checked
+|-
+|Meaty Stew
+|30
+| Nov 27
+|-
+|Fruit Medley
+|30
+| Nov 27
+|-
+|Ratatouille
+|48
+| Jan 19
+|-
+|Wet Goop
+|1
+| Nov 22
+|-
+|Kabobs
+|48
+| Jan 19
+|-
+|Meatballs
+|48
+| Jan 19
+|-
+|Butter Muffin
+|48
+| Jan 19
+|-
+|Fist Full of Jam
+|48
+| Jan 19
+|-
+|Honey Ham
+|48
+| Jan 29
+|-
+|Monster Lasagna
+|48
+| Jan 29
+|}
+{| class="article-table" align="left" border="0" cellpadding="5" cellspacing="1" style="width:100%;"
+! scope="col" |Items (Crafting)
+! scope="col" |Points
+! scope="col" |Last Checked
+|-
+|Gold Nugget
+|15
+| Dec 16
+|-
+|Rocks
+|6
+| Dec 16
+|-
+|Cut Stone
+|27
+| Jan 3
+|-
+|Log
+|6
+| Dec 16
+|-
+|Boards
+|27
+| Dec 12
+|-
+|Grass
+|3
+| Dec 12
+|-
+|Rope
+|27
+| Dec 12
+|-
+|Reeds
+|3
+| Dec 12
+|-
+|Papyrus
+|27
+| Dec 12
+|-
+|Flint
+|3
+| Dec 16
+|-
+|Twigs
+|3
+| Dec 12
+|-
+|Silk
+|5
+| Nov 18
+|-
+|Honeycomb
+|40
+| Nov 21
+|-
+|Beard Hair
+|5
+| Nov 27
+|-
+|Beefalo Hair
+|5
+| Nov 21
+|-
+|Manure
+|3
+| Dec 16
+|-
+|Spider Eggs
+|40
+| Nov 17
+|-
+|Crimson Feather
+|5
+| Nov 17
+|-
+|Crow Feather
+|5
+| Nov 17
+|-
+|Charcoal
+|3
+| Dec 16
+|-
+|Hound's Tooth
+|3
+| Dec 16
+|-
+|Pig Skin
+|18
+| Dec 24
+|}
+{| class="article-table" align="left" border="0" cellpadding="5" cellspacing="1" style="width:100%;"
+! scope="col" |Items (Gravedigger)
+! scope="col" |Points
+! scope="col" |Last Checked
+|-
+|Amulet
+|80
+|Nov 21
+|-
+|Ball and Cup
+|80
+|Nov 21
+|-
+|Dessicated Tentacle
+|80
+|Nov 21
+|-
+|Frazzled Wires
+|80
+|Nov 21
+|-
+|Fake Kazoo
+|80
+|Nov 21
+|-
+|Gnome
+|80
+|Nov 21
+|-
+|Lying Robot
+|80
+|Nov 18
+|-
+|Gord's Knot
+|80
+|Nov 21
+|-
+|Tiny Rocketship
+|80
+|Nov 21
+|-
+|Melty Marbles
+|80
+|Nov 21
+|-
+|Second-hand Dentures
+|80
+|Nov 23
+|-
+|Hardened Rubber Bung
+|80
+|Nov 18
+|-
+|Mismatched Buttons
+|80
+|Jan 19
+|}
+{| class="article-table article-table-selected" border="0" cellpadding="1" cellspacing="1" style="width: 500px;"
+! scope="col" |Items (Dress)
+! scope="col" |Points
+! scope="col" |Last Checked
+|-
+|Beefalo Hat
+|10
+|Nov 21
+|-
+|Beekeeper Hat
+|1-10
+| Dec 24
+|-
+|Straw Hat
+|10
+| Nov 22
+|-
+|Feather Hat
+|10
+| Nov 23
+|-
+|Top Hat
+|10
+| Dec 23
+|-
+|Miner Hat
+|1-10
+| Nov 23
+|-
+|Winter Hat
+|10
+| Dec 24
+|}
+{| class="article-table" align="left" border="0" cellpadding="5" cellspacing="1" style="width:100%;"
+! scope="col" |Items (Other)
+! scope="col" |Points
+! scope="col" |Last Checked
+|-
+|Stinger
+|8
+|Dec 16
+|-
+|Pine Cone
+|3
+| Dec 16
+|-
+|Spear
+|1-10
+| Nov 18
+|-
+|Trap
+|1-10
+| Nov 23
+|-
+|Bird Trap
+|1-10
+| Dec 17
+|-
+|Tentacle Spike
+|1-10
+|Nov 23
+|-
+|Log Suit
+|1-10
+| Nov 18
+|-
+|Grass Tuft
+|20
+| Dec 24
+|-
+|Sapling
+|20
+| Dec 24
+|-
+|Berry Bush
+|20
+|Dec 24
+|-
+|Straw Roll
+|5
+|
+Nov 23
+|-
+|
+Fireflies
+|2
+|Nov 24
+|-
+|Butterfly Wings
+|8
+|Nov 27
+|-
+|Turf (any kind)
+|20
+|
+Jan 23
+|}
+Category:Science
+Category:Science Tab

@@ -1,0 +1,43 @@
+# Mushroom Planter
+
+|tier = 1
+|spawns = 
+|description = Grow some growths.
+|perk = Grows Mushrooms.
+|spawnCode = "mushroom_farm"
+|image = Mushroom Planter Build.png}}
+
+The '''Mushroom Planter''' is a craftable Structure exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It requires 8 Rot, 5 Manure, and 2 Living Logs to craft, and a Science Machine to prototype. After placing it, one can grow Red, Green, and Blue Caps or Spores on it. Mushrooms can be harvested at any time, and will yield different amounts of the mushroom depending on how much they grew. If a spore was planted, there is a 50% chance that it will release a spore when it hits the max level. Wormwood can grow Moon Shrooms on it with the Moon Shroom Cloud skill unlocked.
+
+Harvesting the Planter less than one day after planting it will only yield the one mushroom that was planted.  Planting a Mushroom can yield a maximum of 4 Mushrooms per harvest, while Mushroom Spores can produce a maximum of 6 Mushrooms. They take 3.75 days to fully grow and can be harvested 4 times before it must be replenished with Living Logs.
+
+On the surface, mushrooms can be grown through all seasons except Winter. During Winter, the mushrooms will all turn into Rot. In the Caves, however, mushrooms can be grown all year round; this makes it a reliable and sustainable method of Mushroom farming in Caves.
+
+  Tips
+* A good method of using Mushroom farming is to make camp near a green and blue Mushtree Forest, where one can collect spores of Blue Mushtrees in Winter and Green Mushtrees in Spring. This method yields lots of Blue Mushrooms for Health and Hunger and Green Mushrooms for Sanity, at a continuous cost of Living Logs.
+*Each use of  Horticulture, Abridged book increases the mushrooms count in the planter by 1 however the art only updates on 1, 2, 4 and 6 mushrooms.
+
+  Trivia
+* Mushroom Planters were introduced in the ''Arts and Crafts'' update.
+*Maxwell's quote might be in reference to his quote for an Evergreen "I've heard them described as "piney"." which is itself a reference to Wilson's quote "It's all piney."
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Mushroom Planters Stage 1.png|Mushroom Planters of all colors after one day.
+Mushroom Planters Stage 2.png|Mushroom Planters after two days.
+Mushroom Planters Stage 3.png|Mushroom Planters after three days.
+Mushroom Planters Stage 4.png|Mushroom Planters after four days if a spore was planted.
+Refueling Mushroom Planter.png|A spent Mushroom Planter with the option to refuel it using a Living Log.
+Mushroom Planter Burnt.png|A burnt Mushroom Planter.
+</gallery>
+
+
+__NOTOC__
+pl:Plantator_grzybowy_(DST)
+ru:/Грибная_плантация
+zh:蘑菇播種機
+vi:Ruộng Trồng Nấm
+Category:A New Reign
+Category:Food Tab
+Category:Food & Gardening Filter
+Category:Flammable Objects

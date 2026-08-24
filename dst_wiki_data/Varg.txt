@@ -1,0 +1,140 @@
+# Varg
+
+|damage = 50
+|attackPeriod = 3
+|attackRange = 5
+|runSpeed = 5.5
+|specialAbility = Can summon   
+|spawnCode = "warg"
+|drops = &times;1-3 &times;4-6
+|spawnFrom = 
+}}
+
+The '''Varg''', also known as the '''Warg''', is an aggressive Mob in the ''Reign of Giants'' DLC. When tracking Suspicious Dirt Piles, there is a chance for a Varg to be found instead of a Koalefant or an Ewecus. This chance starts at 2.5% on Day one, and gradually increases to 16.5% chance on Day 100. There is also a chance that a Varg can spawn in place of a hound attack in Don't Starve Together. When killed, the Varg drops around 4-6 Monster Meat and 1-3 Hound's Tooth.
+
+The Varg takes 3 hits with the Ice Staff to be frozen, and 1 Sleep Dart to be put to sleep.
+__NOTOC__
+Attack Pattern
+The Varg will howl, calling forth two Hounds to the battle. Vargs are able to summon both normal and special Hounds (based on the season), which is decided at random. It should be noted that Blue Hounds can appear in Winter and Spring while Red Hounds can appear in Summer and Autumn.
+
+A Varg's Hounds are bound to it, and will immediately aggro on whatever the Varg itself was targeting when it summoned them. Summoned Hounds will also return to their Varg if they lose interest in their current target. If engaged for long enough, the Varg will howl again to summon more Hounds.
+
+At close range it attacks by biting, with a two-hit delay. It moves slowly, but attacks quickly and has a large range for its jaws.
+
+ Usage
+The Varg can effectively be used as a way to spawn Hounds if there are no nearby Hound Mounds (or all the Hound Mounds in the current world are destroyed).
+
+One way to do this is by leading the Varg into a pen with a large gap in the side. The player should run into the pen and put the Varg to sleep once it follows inside. The player must then exit the pen and close the gap. The Varg will still summon Hounds if the player wanders too close, but it will not attack any of the walls that confine it.
+
+Below is the number of hits it takes with each weapon to kill a Varg when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+! sab="480" |
+! sab="481" |
+! sab="483" |
+! sab="483" |
+! sab="482" |
+!
+! sab="483" |
+! sab="484" |
+! sab="485" |
+! sab="486" |
+!
+! sab="487" |
+! sab="487" |
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''142'''
+| sab="506" |'''45'''
+| sab="509" |'''36'''
+| sab="512" |'''23'''
+| sab="515" |'''20'''
+| sab="518" |'''18'''
+| sab="521" |'''15'''
+| sab="512" |'''11-21'''
+| sab="515" |'''9 or 14'''
+| sab="524" |'''15'''
+|'''12'''
+| sab="527" |'''11'''
+| sab="530" |'''10'''
+| sab="533" |'''9'''
+| sab="536" |'''6'''
+|'''5'''
+| sab="539" |'''3'''
+| sab="539" |'''1'''
+|-
+!No. of hits for<br />
+32px|link=Don't_Starve_Together
+!424
+!133
+!106
+!67
+!59
+!53
+!43
+!31-61
+!25 or 42
+!43
+!36
+!31
+!30
+!27
+!18
+!15
+!9
+!N/A
+|}
+
+ Tips
+* A Varg has a limit of 6-8 Hound followers, after which it will stop summoning them. If any of its spawn dies, or moves too far away from the Varg, it will attempt to summon more.
+* Sleeping Vargs may be woken up by the barking of any nearby Hounds. They may also awaken if the player stands too close to them for too long, similar to Beefalo in heat.
+* The Varg will always howl to summon Hounds when it can do so. It is even able to do so for a brief moment after it has died after its death animation.
+*Vargs can potentially be very dangerous and are usually a threat to even the most well-armed of players. Besides their ability to be a hound farm, Vargs have little usefulness as their drops are easily obtainable by other means. As such, it is recommended to simply stay away from them, as they drop minimal loot and are extremely dangerous.
+
+ Trivia
+* The Warg is a wolf-like creature from Norse mythology. The term was used to refer to Fenrir and his offspring.
+** "Varg," as it is referred to in-game, is also the Swedish word for "wolf."
+* J. R. R. Tolkien popularized Wargs in his fantasy novels set in Middle Earth, like ''The Hobbit'' and ''The Lord of the Rings''. They are also popular in ''Dungeons & Dragons'', where they are known as "Worgs" or "Dire Wolves".
+* If a Varg is spawned in the Caves or Ruins, it will summon Depths Worms instead of Hounds.
+* Out of all the creatures that drop Monster Meat, a Varg can drop the second highest number, with a maximum of six, beaten only by the Pugalisk, which can drop up to 16.
+* Vargs were added to ''Don't Starve Together'' before the rest of the ''Reign of Giants'' DLC in the ''Stuck in the Middle with Ewe'' update.
+* Vargs were featured during the ''Year of the Varg'' event for ''Don't Starve Together'' in early 2018.
+
+ Gallery
+<gallery captionalign="center" orientation="none" hideaddbutton="true">
+Varg Howl.png|A Varg howling to summon Hounds.
+Varg Attack.png|A Varg attacking Wolfgang.
+Varg Sleeping.png|A Varg put to sleep.
+Varg Frozen.png|A frozen Varg.
+Varg Dead.png|A recently killed Varg.
+Warg Pen.png|A trapped Varg.
+steamworkshop_webupload_previewfile_122584739_preview.png|Wilson being chased by two Vargs.
+Varg_ROG_Trailer.jpg|A Varg as it appears in the ''Reign of Giants'' trailer.
+Art Stream 21 Varg.jpg|A Varg as seen in a drawing from Art Stream # 21.
+</gallery>
+
+
+vi:Varg
+ru:Варг
+Category:Reign of Giants
+Category:Mobs
+Category:Surface Creatures
+Category:Hostile Creatures
+Category:Monsters
+Category:Mob Spawning Entities
+Category:Diurnals

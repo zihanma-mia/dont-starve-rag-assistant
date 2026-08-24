@@ -1,0 +1,14 @@
+# Hippopotamoose Antler
+
+|stack = 10
+|spawnCode = "hippo_antler"}}
+
+The '''Hippopotamoose Antler''' is a ''Hamlet'' exclusive Item dropped by the Hippopotamoose. It can be used to craft the Bird Whistle.
+
+Hippopotamoose Antlers can also be traded to a Pig Hunter for five Oincs.
+
+  Usage
+
+
+
+vi:Hippopotamoose Antler

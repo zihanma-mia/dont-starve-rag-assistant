@@ -1,0 +1,263 @@
+# Portrait Frames
+
+thumb|Default Portrait Frame
+'''Portrait Frames''' are a type of Curio in ''Don't Starve Together''. They can be acquired through event Chests (either purchased through the Shop or earned by leveling up) or weaved with Spools. They cannot be traded or sold in the Steam market. Portrait Frames can be viewed and equipped through the Curio Cabinet.
+
+They have "''Equip this item to change your character's background portrait.''" as their default description and some include additional flavor text.
+
+ The Forge Portrait Frames
+* The '''<span style="color:#415078;">Woven - Classy</span>''' Portrait Frames are only obtainable during the official The Forge event.
+* The '''<span style="color:#92B45F;">Loyal</span> Flame Portrait''' Frame was awarded for playing ''Don't Starve Together'' during the The Forge event beta.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Ancient Gateway Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Ancient Gateway Portrait'''
+Autumn Birchnut Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Autumn Birchnut Portrait'''
+Battlemaster's Seat Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Battlemaster's Seat Portrait'''
+Beefalo Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Beefalo Portrait'''
+Birchnut Forest Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Birchnut Forest Portrait'''
+Boarilla Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Boarilla Portrait'''
+Campsite Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Campsite Portrait'''
+Cardinal Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Cardinal Portrait'''
+Farmland Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Farmland Portrait'''
+Florid Postern Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Florid Postern Portrait'''<br>''Wilson and Maxwell constructed the first prototype of the Florid Postern, connecting the survivors' dimensions and allowing them to band together.''
+Forest Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Forest Portrait'''
+Forest Fire Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Forest Fire Portrait'''<br>''This forest was apparently visited by Willow in recent times.''
+Forge Portal Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Forge Portal Portrait'''
+Grassland Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Grassland Portrait'''
+Lone Carrot Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Lone Carrot Portrait'''<br>''This background portrait depicts a single carrot. Just one.''
+Lumpy Tree Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Lumpy Tree Portrait'''
+Magma Golem Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Magma Golem Portrait'''
+Mermhouse Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Mermhouse Portrait'''
+Molten Lava Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Molten Lava Portrait'''
+Pengull Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pengull Portrait'''<br>''Pengulls live almost year-round at sea, only returning to the shore during winter to nest.''
+Pighouse Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pighouse Portrait'''<br>''Pigmen can be deceptively handy, under the right circumstances.''
+Rockland Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Rockland Portrait'''
+Shoreline Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Shoreline Portrait'''
+Spider Nest Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Spider Nest Portrait'''<br>''Spiders are vicious creatures that can survive nearly any climate.''
+Spiky Tree Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Spiky Tree Portrait'''<br>''Take care where you place your hands.''
+The Forge Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>''The Forge'' Portrait'''<br>''The Forge is a harsh dimension of molten lava where only the toughest survive. When the survivors activated the Ancient Gateway, they mistakenly reconnected this dimension to their own.''
+Flame Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Flame Portrait'''
+</gallery>
+
+ Winter's Feast Portrait Frames
+* These Portrait Frames are only obtainable during the official Winter's Feast event.
+* The '''<span style="color:#92B45F;">Loyal</span> Klaus Cap Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from December 12, 2019 to January 23, 2020.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Decorated Tree Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Decorated Tree'''<br>''Festering with festiveness.''
+Festive Lights Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Festive Lights'''<br>''The colored lights keep the darkness at bay.''
+Festive Winter Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Festive Winter Portrait'''
+Jolly Winter Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Jolly Winter Portrait'''
+Snowy Winter Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Snowy Winter Portrait'''
+Winter Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Winter Portrait'''<br>''Where do the birds go in spring?''
+Winter Fire Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Winter Fire Portrait'''<br>''Winters are long and harsh here, but a fire always provides solace.''
+Winter Trees Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Winter Trees Portrait'''
+Winter's Feast Foods Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Winter's Feast Foods'''<br>''Eat, drink and be merry for tomorrow you may die.''
+Wrapped Gifts Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Wrapped Gifts'''<br>''You never know what's lurking inside.''
+Klaus Cap Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Klaus Cap Portrait'''
+</gallery>
+
+ Beating Heart Portrait Frames
+* These Portrait Frames are unlocked through the Beating Heart Chest available during Valentine's Day 2018. Both of these portraits recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Luxurious Stage Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Luxurious Stage Portrait'''
+Resplendent Curtain Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Resplendent Curtain Portrait'''
+</gallery>
+
+ Year of the Varg Portrait Frames
+* These Portrait Frames are only obtainable during the official Year of the Varg event.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Hunting Tracks Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Hunting Tracks Portrait'''<br>''The hunt is on!''
+Tooth Trapped Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Tooth Trapped Portrait'''<br>''The hunt is on!''
+</gallery>
+
+ The Gorge Portrait Frames
+* The '''<span style="color:#415078;">Woven - Classy</span>''' Portrait Frames are only obtainable during the official The Gorge event.
+* The '''<span style="color:#415078;">Woven - Classy</span>''' '''Altar of Gnaw''', '''Beast of Hunger''', '''Lamp Post''', '''Mushroom''', '''Pointed Fence''', '''Sugarwood Tree''' and '''Wrought Iron''' Portrait Frames recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Cornucopia Portrait''' Frame was awarded for playing ''Don't Starve Together'' during the official The Gorge event.
+* The '''<span style="color:#92B45F;">Loyal</span> Burnished''', '''Sterling''' and '''Golden Cornucopia Portrait''' Frames were rewarded to players who placed in the top hundred places, top five places, and top three places during The Gorge Tournament, respectively.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Altar of Gnaw Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Altar of Gnaw Portrait'''<br>''The Gnaw demands regular offerings of food on the Altar of Gnaw to sate its hunger.''
+Archway Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Archway Portrait'''
+Beast of Hunger Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Beast of Hunger Portrait'''
+Broken Carriage Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Broken Carriage Portrait'''
+Gnaw Cemetery Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Gnaw Cemetery Portrait'''<br>''The lives of many goats were claimed by the Gnaw's plague. In the end, only a few remained.''
+Gnaw Worshipper Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Gnaw Worshipper Portrait'''<br>''Many residents of the Gorge turned to worshiping the Gnaw, hoping to be spared from its terrible plague.''
+Lamp Post Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Lamp Post Portrait'''
+Marble Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Marble Portrait'''
+Maw of Gnaw Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Maw of Gnaw Portrait'''<br>''Named for the hunger that gnaws eternally at its belly, no one knows what the Gnaw is or from whence it came.''
+Mossy Gateway Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Mossy Gateway Portrait'''<br>''After defeating Battlemaster Pugna and reactivating the Molten Gateway, the survivors found themselves flung into the plagued Gate Realm of the Gorge.''
+Mushroom Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Mushroom Portrait'''
+Pointed Fence Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pointed Fence Portrait'''
+Pot Hanger Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pot Hanger Portrait'''
+Pretty Pots Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pretty Pots Portrait'''
+Smashed Clock Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Smashed Clock Portrait'''
+Sugarwood Tree Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Sugarwood Tree Portrait'''
+Warm Oven Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Warm Oven Portrait'''
+Wrought Iron Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Wrought Iron Portrait'''
+Cornucopia Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Cornucopia Portrait'''
+Burnished Cornucopia Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Burnished Cornucopia Portrait'''
+Sterling Cornucopia Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Sterling Cornucopia Portrait'''
+Golden Cornucopia Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Golden Cornucopia Portrait'''
+</gallery>
+
+Side Show Collection Portrait Frames
+* The '''<span style="color:#92B45F;">Loyal</span> Amazing Ringmaster Hat Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from October 25, 2018 to November 8, 2018, and from January 31, 2019 to February 7, 2019. This portrait recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Amazing Snowball Juggler Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from March 14, 2019 to May 9, 2019.
+* The '''<span style="color:#92B45F;">Loyal</span> Big Top Umbrella Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from December 6, 2018 to December 20, 2018, and from February 21, 2019 to February 28, 2019.
+* The '''<span style="color:#92B45F;">Loyal</span> Equestrienne Headdress Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from November 8, 2018 to November 22, 2018, and from February 7, 2019 to February 14, 2019. This portrait recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Spectacular Stationary Wayfinder Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from December 20, 2018 to January 3, 2019, and from February 28, 2019 to March 7, 2019. This portrait recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> The Amazing Sideshow Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from September 27, 2018 to October 11, 2018, and from January 17, 2019 to January 24, 2019. This portrait recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> The Magnificent Rainometer Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from October 11, 2018 to October 25, 2018, and from January 24, 2019 to January 31, 2019. This portrait recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Thermal Strength Measurer Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from November 22, 2018 to December 6, 2018, and from February 14, 2019 to February 21, 2019. This portrait recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> World's Greatest Big Top Tent Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from January 3, 2019 to January 17, 2019, and from March 7, 2019 to March 14, 2019. This portrait recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+* All of the Side Show Collection Frames are available in the Klei Rewards store for 400 Klei Points each.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Amazing Ringmaster Hat Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Amazing Ringmaster Hat Portrait'''
+Amazing Snowball Juggler Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Amazing Snowball Juggler Portrait'''
+Big Top Umbrella Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Big Top Umbrella Portrait'''
+Equestrienne Headdress Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Equestrienne Headdress Portrait'''
+Spectacular Stationary Wayfinder Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Spectacular Stationary Wayfinder Portrait'''
+The Amazing Sideshow Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>The Amazing Sideshow Portrait'''
+The Magnificent Rainometer Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>The Magnificent Rainometer Portrait'''
+Thermal Strength Measurer Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Thermal Strength Measurer Portrait'''
+World's Greatest Big Top Tent Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>World's Greatest Big Top Tent Portrait'''
+</gallery>
+
+Crystalline Collection Portrait Frames
+* The '''<span style="color:#92B45F;">Loyal</span> Arcane Crystals Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from November 26, 2020 to December 15, 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Crystal Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from March 19, 2020 to April 1, 2020, from April 9, 2020 to April 23, 2020, and from February 4, 2021 to February 11, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Crystalline Furnace Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from May 28, 2020 to June 15, 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Crystalline Honeydome Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from April 23, 2020 to May 28, 2020, and from February 11, 2021 to February 18, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Crystalline Ice Box Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from July 25, 2019 to September 12, 2019, and from January 14, 2021 to January 21, 2021. This portrait recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Dark Magic Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from September 24, 2020 to October 22, 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Enchanted Crystal Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from July 16, 2020 to August 20, 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Glass Eyebrella Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from January 23, 2020 to March 19, 2020, and from January 28, 2021 to February 4, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Metamorphosed Flame Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from May 9, 2019 to July 25, 2019, and from January 7, 2021 to January 14, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Radiant Star Caller's Staff Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from September 12, 2019 to October 24, 2019, and from January 21, 2021 to January 28, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Salt Lamp Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from June 15, 2020 to July 16, 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Sorcerous Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from August 20, 2020 to September 24, 2020.
+* All of the Crystalline Collection Frames are available in the Klei Rewards store for 400 Klei Points each.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Arcane Crystals Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Arcane Crystals Portrait'''<br>''Crystals hold many unique magical properties.''
+Crystal Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Crystal Portrait'''<br>''Suddenly, it all seems so crystal clear...''
+Crystalline Furnace Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Crystalline Furnace Portrait'''
+Crystalline Honeydome Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Crystalline Honeydome Portrait'''
+Crystalline Ice Box Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Crystalline Ice Box Portrait'''
+Dark Magic Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Dark Magic Portrait'''<br>''Forbidden knowledge awaits.''
+Enchanted Crystal Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Enchanted Crystal Portrait'''
+Glass Eyebrella Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Glass Eyebrella Portrait'''
+Metamorphosed Flame Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Metamorphosed Flame Portrait'''
+Radiant Star Caller's Staff Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Radiant Star Caller's Staff Portrait'''
+Salt Lamp Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Salt Lamp Portrait'''
+Sorcerous Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Sorcerous Portrait'''<br>''Magic is not for the faint of heart.''
+</gallery>
+
+Nautical Collection Portrait Frames
+* The '''<span style="color:#92B45F;">Loyal</span> Abandoned Ship Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from June 30, 2022 to July 14, 2022. As of August 5, 2022, it is also available in the Klei Rewards shop for 400 Klei points.
+* The '''<span style="color:#92B45F;">Loyal</span> Briny Deep Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from May 5, 2021 to May 19, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Conch Torch Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from January 27, 2022 to February 10, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Fishy Bat Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from August 12, 2021 to August 26, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Leviathan Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from June 3, 2021 to June 17, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Rockjaw Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from June 24, 2021 to July 8, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Rusty Anchor Chain Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from June 2, 2022 to June 16, 2022. This portrait recieved an art refresh in the Curse of Moon Quay update released in June, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Shellbound Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from November 18, 2021 to December 2, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Silver Tuna Tin Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from April 28, 2022 to May 12, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Skittersquid Helm Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from September 9, 2021 to September 23, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Smite'ning Rod Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from March 25, 2021 to April 8, 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Storm Eater Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from March 24, 2022 to April 7, 2022.
+* All of the Nautical Collection Frames are available in the Klei Rewards store for 400 Klei Points each after their campaigns end.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Abandoned Ship Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Abandoned Ship Portrait'''
+Briny Deep Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Briny Deep Portrait'''<br>''Who knows what mysteries lie waiting beneath the briny waves.''
+Conch Torch Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Conch Torch Portrait'''
+Fishy Bat Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Fishy Bat Portrait'''
+Leviathan Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Leviathan Portrait'''
+Rockjaw Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Rockjaw Portrait'''<br>''Beware the stony maw of the Rockjaw.''
+Rusty Anchor Chain Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Rusty Anchor Chain Portrait'''
+Shellbound Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Shellbound Portrait'''<br>''There's remerkable beauty within the terrifying depths of the sea.''
+Silver Tuna Tin Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Silver Tuna Tin Portrait'''
+Skittersquid Helm Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Skittersquid Helm Portrait'''<br>''Keep a firm hand on the helm, lest you wind up joining the creatures of the deep.''
+Smite'ning Rod Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Smite'ning Rod Portrait'''<br>''Mastery over both sea and sky is no small feat.''
+Storm Eater Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Storm Eater Portrait'''
+</gallery>
+
+ Hallowed Nights Portrait Frames
+* The '''<span style="color:#68457C;">Woven - Spiffy</span>''' Portrait Frames are only obtainable during the official Hallowed Nights event.
+* The '''<span style="color:#92B45F;">Loyal</span> Bone-Chilling Firepit Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from October 24, 2019 to December 12, 2019.
+* The '''<span style="color:#92B45F;">Loyal</span> Green Ooze Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from October 22, 2020 to November 26, 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Monstrous Horror Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch starting from October 21, 2021 to November 4, 2021. As of August 5, 2022, it is also available in the Klei Rewards shop for 400 Klei points.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Cemetery Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Cemetery Portrait'''<br>''All things die. Not all things stay dead.''
+Hanging Horrors Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Hanging Horrors Portrait'''<br>''Ornaments of dread.''
+Haunted Forest Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Haunted Forest Portrait'''<br>''Celebrate this Halloween Season by decorating a monstrosity.''
+Jack O' Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Jack O' Portrait'''<br>''If you stare long into the abyss of a Jack O' Lantern mouth, it will also stare into you.''
+Mad Scientific Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Mad Scientific Portrait'''<br>''A troubled mind makes a troubled Laboratory.''
+Bone-Chilling Firepit Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Bone-Chilling Firepit Portrait'''
+Green Ooze Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Green Ooze Portrait'''
+Monstrous Horror Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Monstrous Horror Portrait'''<br>''Don’t look behind you.''
+</gallery>
+
+ Year of the Pig King Portrait Frames
+* These Portrait Frames are only obtainable during the official Year of the Pig King event.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Eight Treasures Mud Pie Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Eight Treasures Mud Pie Portrait'''<br>''Eight Treasure Mud Pies are a favorite of little piglets everywhere.''
+Empty Pig Shrine Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Empty Pig Shrine Portrait'''<br>''An empty shrine needs a sacrifice.''
+Golden Belt Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Golden Belt Portrait'''<br>''The belt color is the best indication of fighting skills.''
+Pile of Lucky Gold Nuggets Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pile of Lucky Gold Nuggets Portrait'''<br>''People, and pigs, will do anything for a pile of lucky gold.''
+Pig Fire Columns Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pig Fire Columns Portrait'''<br>''The four stacked pig heads these columns symbolize the highest number pigs can count to.''
+Pig King Head Portrait Background.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pig King Head Portrait'''<br>''The Pig King's steely eyes are very effective for controlling his subjects.''
+</gallery>
+
+ Merrymaker Collection 
+* The '''<span style="color:#92B45F;">Loyal</span> Topsy-Turvy Treehouse Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from December 16, 2021 to December 30, 2021. As of August 5, 2022, it is also available in the Klei Rewards shop for 400 Klei points.
+* The '''<span style="color:#92B45F;">Loyal</span> Winter Wardrobe Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from December 15, 2020 to January 7, 2021.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Topsy-Turvy Treehouse Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Topsy-Turvy Treehouse Portrait'''
+Winter Wardrobe Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Winter Wardrobe Portrait'''
+</gallery>
+
+ Art Nouveau Collection 
+* The '''<span style="color:#92B45F;">Loyal</span> Eclectic Glowcap Portrait''' Frame was awarded for watching 1 and a half hours of ''Don't Starve Together'' on Twitch from November 23, 2022 to December 8, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Mosaic Mushlamp Portrait''' Frame was awarded for watching 1 and a half hours of ''Don't Starve Together'' on Twitch from January 19, 2023 to February 6, 2023.
+* The '''<span style="color:#92B45F;">Loyal</span> Nouveau Club Portrait''' Frame was awarded for watching 1 and a half hours of ''Don't Starve Together'' on Twitch from April 27, 2023 to May 11, 2023.
+* The '''<span style="color:#92B45F;">Loyal</span> Nouveau Crown Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from August 4, 2022 to August 18, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Nouveau Deconstructor Portrait''' Frame was awarded for watching 1 and a half hours of ''Don't Starve Together'' on Twitch from March 16, 2023 to March 31, 2023.
+* The '''<span style="color:#92B45F;">Loyal</span> Nouveau Headpiece Portrait''' Frame was awarded for watching 1 and a half hours of ''Don't Starve Together'' on Twitch from June 15, 2023 to June 29, 2023.
+* The '''<span style="color:#92B45F;">Loyal</span> Nouveau Panflute Portrait''' Frame was awarded for watching 1 and a half hours of ''Don't Starve Together'' on Twitch from October 20, 2022 to November 3, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Nouveau Thulecite Suit Portrait''' Frame was awarded for watching 1 and a half hours of ''Don't Starve Together'' on Twitch from July 27, 2023 to August 10, 2023.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Eclectic Glowcap Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Eclectic Glowcap Portrait'''
+Mosaic Mushlamp Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Mosaic Mushlamp Portrait'''
+Nouveau Club Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Nouveau Club Portrait'''
+Nouveau Crown Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Nouveau Crown Portrait'''
+Nouveau Deconstructor Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Nouveau Deconstructor Portrait'''
+Nouveau Headpiece Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Nouveau Headpiece Portrait'''
+Nouveau Panflute Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Nouveau Panflute Portrait'''
+Nouveau Thulecite Suit Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Nouveau Thulecite Suit Portrait'''
+</gallery>
+
+ Fool's Collection 
+* The '''<span style="color:#92B45F;">Loyal</span> Salt Portrait''' Frame was awarded for watching 2 hours of ''Don't Starve Together'' on Twitch from April 1, 2020 to April 9, 2020. As of April 1, 2021, it is also available in the Klei Rewards shop for 400 Klei points.
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Salt Portrait Background.png|'''<span style="color:#92B45F;">Loyal</span><br>Salt Portrait'''<br>''Just add a pinch of salt.''
+</gallery>
+
+ Next of Kin Collection 
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Factory Portrait Background.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Factory Portrait'''<br>''The Constant has a way of drawing in those who search for answers.''
+</gallery>
+
+Unimplemented Portrait Frames
+<gallery captionalign="center" position="center" spacing="small" widths="192" hideaddbutton="true">
+Old Spider Nest Portrait Background.png|Outdated version of the<br>'''<span style="color:#415078;">Woven - Classy</span><br>Spider Nest Portrait'''
+Old Spiky Tree Portrait Background.png|Outdated version of the<br>'''<span style="color:#415078;">Woven - Classy</span><br>Spiky Tree Portrait'''
+Rubble House Portrait Background.png|'''<span style="color:#415078;">Classy</span><br>Rubble House Portrait'''
+Rubble Roof Portrait Background.png|'''<span style="color:#415078;">Classy</span><br>Rubble Roof Portrait'''
+</gallery>
+
+ Trivia 
+* The first Portrait Frames were introduced in the first season of ''The Forge'' event.
+* The Portrait Frame rewarded to Beta Testers has a unique design for the frame borders.
+
+
+vi:Portrait Frames
+Category:Curios

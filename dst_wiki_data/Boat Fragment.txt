@@ -1,0 +1,23 @@
+# Boat Fragment
+
+|resources = 
+|renew = Yes
+|spawnCode = "boatfragment03" to "05"}}
+
+'''Boat Fragments''' are objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They can be found naturally in the Hazardous Ocean, few will also appear regularly close to the player in the Ocean making them renewable.
+
+Boat Fragment can be Hammered for one Board. 
+
+ Trivia 
+* Boat Fragments were introduced in the ''Turn of Tides'' update.
+* Boat Fragments of type 1 and 2 are unused and have been removed from the game.
+*Boat Fragments can get stuck on boats and be moved this way. Should the boat sink while they are stuck to it, they are destroyed and drop 1 Board.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Boat Fragment 1.png|Type 1
+Boat Fragment 2.png|Type 2
+</gallery>
+vi:Boat Fragment
+Category:Return of Them
+Category:Ocean

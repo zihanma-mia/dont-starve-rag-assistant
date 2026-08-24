@@ -1,0 +1,69 @@
+# Tent
+
+|ingredient1 = Silk
+|multiplier1 = 6
+|ingredient2 = Twigs
+|multiplier2 = 4
+|ingredient3 = Rope
+|multiplier3 = 3
+|tab = Survival
+|filter =   
+|tier = 2
+|hpRestored = 60 (+2/second )
+|hungerRestored = -75 (-1/second )
+|sanityRestored = 50 (+1/second )
+|durability = 10 uses
+15 uses ()
+|perk = Restores health and sanity, reduces wetness and raises body temperature, at the expense of hunger.
+|spawnCode = "tent"}}
+
+The '''Tent''' is a Survival structure that can be used to sleep through dusk and night, like an immobile Straw Roll or Fur Roll. It will restore 50 Sanity and 60 Health at the cost of 75 Hunger, and set the player's body temperature to maximum when used. It requires 6 Silk, 4 Twigs, 3 Rope to craft and an Alchemy Engine to prototype. The player is also immune to any damage except fire while using the tent.
+
+Tents can be used 10 times before disappearing, or 15 times in Don't Starve Together. If the player destroys one with a Hammer, the number of resources returned is inversely proportional to number of times the player's used the Tent (the more times the Tent is used, the fewer resources it will drop when demolished).
+
+ Downloadable Content
+In the ''Reign of Giants'' and ''Shipwrecked'' DLCs, the behavior changes so that if the sleeper's temperature is below 35, then it will be set to 35. It may be more useful in Winter, where freezing is the prominent threat and dusk and night are much longer. Sleeping also reduces Wetness by 30.
+
+ Don't Starve Together
+In ''Don't Starve Together'', sleeping in a Tent affects stats over time rather than instantly. Using a Tent restores 1 /second, 2 /second and costs 1 /second. It also reduces Wetness by 1/second, and raises Body Temperature by 1/second as long as the player's temperature is less than 40. All outside temperature sources are ignored, so the player's temperature will not increase if it is above 40. At least 26 Hunger is required before sleeping in a Tent. The Tent can protect against the environment (e.g. Wetness, Freezing) while sleeping.
+
+ Tips
+* The Tent is unusable by Wickerbottom due to her insomnia.
+* Unequipping any items that lose durability while worn (e.g. Winter Hat, Miner Hat) before sleeping will save their durability.
+* In the base game, you can save some Hunger by using the Tent when your Hunger is lower than 75. If it is lower than 26 however, the character will refuse to go to sleep.
+* In DST, it is most efficient to sleep with low health and sanity, with high hunger to stay asleep longer. As well as having food prepared to eat when waking up so health isn't lost from starvation.
+* When used in tandem with a Siesta Lean-to (RoG must be enabled), the Tent can allow a player to quickly skip days or even seasons at the expense of food. This does not work in DST. Alternatively, Cursed Woodie can accomplish a similar feat by repeatedly transforming into werebeaver and letting the log meter deplete fast.
+*Even though Wormwood cannot heal from eating food, the Tent allows him to deal with this restriction by converting Hunger points to Health (and Sanity). Assuming there is an abundant supply of food, Wormwood can repeatedly replenish his health this way in order to farm valuable Living Logs.
+* Wearing a Slurper, Belt of Hunger, Hibearnation Vest or Funcap or playing as Wolfgang, Wes, or Warly doesn't change the Hunger cost of sleeping in a Tent.
+
+ Trivia
+* The Tent's original use was to allow the player to change their character. Crafting the tent cost more resources (15 Silk, 6 Twigs, and 3 Ropes), its crafting description was "''Change your skin''", and the Tent would be destroyed after one use. This functionality was changed in the 2013 ''Progress!'' update.
+
+ Bugs
+* Sometimes after a 100% torch is equipped before sleeping, after the character sleeps the torch will still have a durability of 20%, and it will not lose durability. Unequipping and equipping the torch again will fix the bug.
+* Sleeping while taking damage from Freezing may cause the edges of the screen to be stuck red. This will persist until the game is reloaded or if the character starts taking freezing damage again and warms back up.
+* Sometimes a tent may be used 7 times before disappearing.
+
+ Gallery
+<gallery captionalign="center">
+Tent Burnt.png|A burnt Tent.
+Tent_Placing_Animation.gif|Animation of placing a Tent.
+Tent_Sleeping_Animation.gif|Animation of a Tent, when someone is sleeping in it.
+Tent_Destroying_Animation.gif|Animation of a Tent, when it got destroyed.
+Beast Don't Starve.jpg|Three Tents made whilst playing as Wickerbottom.
+Screecher Tent.png|A Tent as it appears in ''The Screecher''.
+Burnt Tent.png|A burnt Tent from the ''Reign of Giants'' DLC.
+</gallery>
+
+
+__NOTOC__
+fr:Tente
+Category:Science
+Category:Sanity Boost
+Category:Survival Tab
+Category:Structures
+Category:Healing
+Category:Healing Filter
+Category:Warmth
+Category:Limited use
+Category:Flammable Objects

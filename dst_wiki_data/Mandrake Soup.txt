@@ -1,0 +1,48 @@
+# Mandrake Soup
+
+'''Mandrake Soup''' is a Vegetable Food item cooked in the Crock Pot by adding 1 Raw Mandrake. It takes 60 seconds to cook and 6 Days to Spoil.
+
+When consumed, it restores 100 , 150  and 5 .
+
+Adding 2 Raw Drumsticks and 1 Meat may result in Turkey Dinner while adding 1 Eel and 1 Lichen will result in Unagi. Adding 2 or more Monster Foods may result in Monster Lasagna.
+
+  Prerequisites 
+
+* Requires: link=Mandrake
+
+  Recipe 
+
+
+
+ Examples 
+
+ An optimal way to prepare Mandrake Soup
+}}
+
+
+
+
+  Usage 
+
+
+
+  Tips 
+
+* Mandrake Soup does not put the player to sleep upon cooking or consumption, but spoils rather quickly, unlike the Cooked Mandrake, which never spoils. Making Cooked Mandrakes over Mandrake Soups may be preferred to make use of the sleep-inducing effect.
+* Most times, it is vastly more efficient to make a Pan Flute out of a Mandrake rather than cooking it and eating it, as a Pan Flute has ten uses and can be renewed with Deconstruction Staves.
+
+
+
+vi:Mandrake Soup
+es:Sopa de mandrágora
+fr:Soupe de mandragore
+ja:Mandrake Soup
+pl:Zupa z mandragory
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Non-Renewable
+Category:Flammable Objects
+Category:Perishables
+__NOTOC__

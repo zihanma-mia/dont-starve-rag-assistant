@@ -1,0 +1,47 @@
+# Fleshy Bulb
+
+|stack = 10
+|burnTime = 
+|ingredient1 = Compost Wrap
+|multiplier1 = 2
+|ingredient2 = Leafy Meat
+|multiplier2 = 5
+|ingredient3 = Health Decrease
+|multiplier3 = 25
+|craftingInfo = ( only in )
+|filter = 
+|skill = 
+|spawnCode = "lureplantbulb"
+}}
+
+
+A '''Fleshy Bulb''' is an item dropped by Lureplants when killed. When planted by the player, it will spawn a new Lureplant. If the newly spawned Lureplant is killed, it will also drop a Fleshy Bulb. Despite being plant material, Fleshy Bulbs cannot be eaten and do not spoil.
+
+It will take 2 days for a freshly planted bulb to turn into an active Lureplant, and taking its lure will reset the Lureplant to its "just planted" state. Bulbs planted too close to each other will block the movement of the player and Mobs.
+
+Fleshy Bulbs are flammable and can be used as fuel for Campfires and Fire Pits.
+
+ Downloadable Content
+
+* In the ''Hamlet'' DLC, Fleshy Bulbs cannot be planted indoors.
+
+ Bugs
+
+* If a Fleshy Bulb is planted with the player's back to an Ocean's edge, the player may be pushed off land.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Fleshy Bulb prompts.png|Prompts that appear when holding a Fleshy Bulb.
+Fleshy Bulbs.png|Dropped Fleshy Bulb on the left, planted Fleshy Bulb (Lureplant) on the right.
+Stuck.jpg|A player who was pushed off land by planting a Fleshy Bulb.
+</gallery>
+
+es:Bulbo_de_carne
+
+
+vi:Fleshy Bulb
+Category:Fuel
+Category:Plants
+Category:Flammable Objects
+Category:Mob Spawning Entities
+__NOTOC__

@@ -1,0 +1,23 @@
+# Fiery Pen
+
+The '''Fiery Pen''' is a ranged weapon item exclusive to ''Don't Starve Together''. It can't be crafted directly, but created by reading Wickerbottom's Book Pyrokinetics Explained near burning or smoldering objects. The durability of a created Fiery Pen depends on the amount of extinguished objects: 10% are added for each extinguished burning object, 5 % for each smoldering object, up to 100 %. A Fiery Pen with less than 100 % durability in the inventory will be recharged when extinguishing additional fires with Pyrokinetics Explained.
+
+The Fiery Pen can be used like a regular Fire Staff, setting mobs and objects on fire.
+
+  Trivia 
+
+*The Fiery Pen was added in the Wickerbottom Character Update.
+
+  Gallery 
+
+<gallery>
+Fiery Pen Dropped.png|A Fiery Pen when dropped on the ground.
+RWP(August 4, 2022) Fiery Pen concept art2.png|Fiery Pen concept art for Wickerbottom Rework from ''Rhymes With Play'' August 4, 2022.
+</gallery>
+
+Category:Equipable Items
+Category:Fire Starter
+Category:Weapons
+Category:Ranged Weapons
+Category:Limited use
+Category:Non-Flammable

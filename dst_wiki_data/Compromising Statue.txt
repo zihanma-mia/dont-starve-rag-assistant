@@ -1,0 +1,35 @@
+# Compromising Statue
+
+&times;1-2,  &times;2'''
+|perk = Revives the player
+|renew = Cannot be destroyed|durability = Infinite}}
+
+The '''Compromising Statue''' is an object exclusive to the Pocket Edition of ''Don't Starve. ''When the player creates a world with the No-Sweat preset applied, it will spawn. Upon death, the statue will revive the player and will drop 1-2 Rocks, along with 2 Flint.
+32x32px|link=Nightmare Fuel Resurrection
+Below are listed player's stats upon revival.
+
+*24px|link=Health is set to 75
+*24px|link=Hunger is set to 100
+*24px|link=Sanity is set to 150
+*Penalties that normally afflict the player upon death and in other revival circumstances, such as empty inventory (items can be recovered at the place of death, as long as they haven't been destroyed by any means) and reset of most character abilities (Wilson and Webber will be beardless; WX-78 loses all Gears.)
+
+ Tips
+
+*Fighting a group of Mobs or Boss Monsters near the Compromising Statue may result in the player being killed repeatedly, as the statue resurrects them without any items.
+*Due to the Compromising Statue being able to be used infinitely without penalty, it may be plausible to intentionally die in order to regain stats if the player has either under 75 Health, 100 Hunger, or 150 Sanity, and they're also near the Compromising Statue to retrieve their items back.
+
+ Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+File:Compromising Statue on map.jpg|The Compromising Statue and Wilson on the map.
+File:Compromising Statue map icon.jpg|The Compromising Statue's map icon.
+File:Wilson reviving from Compromising Statue.jpg|Wilson being revived from a Compromising Statue.
+File:Comprosing Statue Map Icon.png|Compromising Statue Map Icon.
+</gallery>
+
+
+ja:Compromising Statue
+Category:Structures
+Category:Indestructible Object
+Category:Naturally Spawning Objects
+Category:Resurrection

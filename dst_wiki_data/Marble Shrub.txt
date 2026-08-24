@@ -1,0 +1,56 @@
+# Marble Shrub
+
+|spawnCode="marbleshrub_short"<br>"marbleshrub_normal"<br>"marbleshrub_tall"
+|tool=  
+}}
+
+|spawnCode = "marblebean_sapling"
+|tool =  
+}}
+
+A '''Marble Sprout''' is a sapling exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It grows from a Marble Bean, can be dug out by Shovel/Regal Shovel and drop a Marble Bean.
+
+A '''Marble Shrub''' is an object similar to a Tree exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It grows from a Marble Sprout and requires a Pickaxe to mine like a Marble Tree or a Petrified Tree.
+
+{| class="wikitable"
+! Size
+! colspan="4" | Drops
+|-
+| style="text-align:center" |32px|link=32px|link=32px|link=
+| colspan="4" style="text-align:center" | 1x
+|-
+| style="text-align:center" |32px|link=32px|link=32px|link=
+| colspan="3" style="text-align:center;width:46%" |1x(25%)
+|-
+| style="text-align:center" |32px|link=32px|link=32px|link=
+| colspan="2" style="text-align:center;width:46%" |1x(100%OR)
+|}
+
+There are three variants that can grow, the Round, Cubic and Pyramid.
+
+Its growth cycle is slower than an Evergreen's. It takes 0.3125-0.625 days for a Marble Sprout (planted bean) to grow to a Stage 1 Marble Shrub, then 5-6.25 days to Stage 2 and another 5-6.25 days to Stage 3.  It stays at Stage 3 for 5-6.25 days before reverting to a Stage 1 Shrub again. Growing is not affected by Seasons, but a survivor needs to be within 2-3 screens of marble during Stage 2 before Stage 3 growth can begin.  A reasonable strategy for fast growth would be to plant the marble, observe on day 7, and harvest 6 days later on day 13.
+
+ Harvesting 
+Marble shrubs are fire resistant, but can be destroyed with pickaxe or Structure-damaging features.  Destroying a Stage 3 shrub takes 10 swings of a pickaxe, 7 by a mighty Wolfgang, 5 by a player who consumed Honey Crystals, or 4 by Wolfgang with honey crystals.  A forest type Reanimated Skeleton attracted by a Shadow Thurible will serve the same purpose.  1 Gunpowder or 10 Slurtle Slime is required for exploding/harvesting a Stage 3 shrub, but such an explsion can harvest 3 or more tightly spaced shrubs at once.
+
+The fastest and cheapest ways to harvest without any tool durability loss is to get a mob to do it.
+* A Clockwork Rook can be taunted to make short work of a clump of marble shrubs, especially if the marble is planted in a tight hexagon shape (19, 37, or 61 beans will make a perfect hexagon with sides of 3, 4, or 5 beans respectively).  Many Damaged Rooks can be found in the ruins, though the Nightmare Lights are hard to work around.  If no rook exists on the Surface World, an assembled Marble Sculpture may be mined during a Full Moon to produce a rook.  A Chess Piece rook can be crafted to replace it to spawn the Shadow Pieces during a new moon, but Chess Pieces cannot be hammered during the Full Moon to produce Clockwork Monsters.
+* Wurt can befriend Merms to mine Marble Shrubs for her.
+
+  Trivia 
+*Marble Shrubs were added in the ''Cute Fuzzy Animals'' update.
+*Maxwell and Wortox's quotes for the Marble Shrub are a reference to ''Monty Python and the Holy Grail''.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+DSTupdate cutefuzzyanimals.png|The teaser poster for the ''Cute Fuzzy Animals'' update featuring Marble Shrubs.
+Marble Sprout outdated.png|The old version of a Marble Sprout.
+</gallery>
+
+es:Arbusto de mármol
+vi:Cây Bụi Cẩm Thạch
+ja:Marble Shrub
+zh:大理石灌木
+Category:A New Reign
+Category:Plants
+Category:Mineable Objects

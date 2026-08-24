@@ -1,0 +1,19 @@
+# Charged Glassy Rock
+
+&times;2-3
+|tool=    
+|spawnCode="moonstorm_glass"
+}}
+
+
+A '''Charged Glassy Rock''' is a naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They spawn from lightning strikes inside of Moonstorms. When mined with a Pickaxe they will drop 2-3 Infused Moon Shards. 
+
+Twenty seconds after spawning, a Charged Glassy Rock will explode, dropping no resources and dealing 30 damage to anything on top of it.
+
+  Trivia 
+* The Charged Glassy Rock was introduced in the ''Eye of the Storm'' update.
+
+
+Category:Return of Them
+Category:Mineable Objects
+vi:Charged Glassy Rock

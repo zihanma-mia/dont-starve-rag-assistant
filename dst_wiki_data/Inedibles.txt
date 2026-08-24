@@ -1,0 +1,162 @@
+# Inedibles
+
+In ''Don't Starve'', there is only one '''Inedible''' Item that can be used to cook in the Crock Pot nonetheless; Twigs (There is 1 additional in the ''Shipwrecked'' DLC, 1 in the ''Hamlet'' DLC and 3 in ''Don't Starve Together'').  Many Crock Pot recipes have restrictions on the amount of Inedible items they accept, while some require a specific Inedible item as ingredient.
+
+
+
+ 
+
+
+
+
+  Crock Pot Meals that require Inedible 
+
+{| class="wikitable crockpot-recipes alignright align1center align2left align3center align10left align11left sortable" style="font-weight:bold; width:100%"
+|-
+! rowspan=2 scope=col class=unsortable | Icon
+! rowspan=2 scope=col | Dish
+! rowspan=2 scope=col style="width:30px" | <span class="smaller">DLC</span>
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Hunger|class=img28
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Sanity|class=img28
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Health|class=img28
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Max perish time (days)|class=img28
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Cook time (sec)|class=img28
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Priority|class=img26
+! colspan=2 class=unsortable | Recipe
+|-
+! class="unsortable" | Ingredients
+! class="unsortable" | Notes
+|-
+|
+|Banana Pop
+|
+| class="yellow" |12.5
+| class="orange" |33
+| class="red" |20
+|3d
+|10s
+|20
+|:  +  + ×1.0<hr>:  +  + ×1.0
+|No 
+|-
+|
+|Fancy Spiralled Tubers
+|
+| class="yellow" |37.5
+| class="orange" |15
+| class="red" |3
+|10d
+|15s
+|10
+| + ×1.0
+|No <hr>Max ×2.0
+|-
+|
+|Fishsticks
+|
+| class="yellow" |37.5
+| class="orange" |5
+| class="red" |40
+|10d
+|40s
+|10
+|>0 + ×1.0
+|Fillers cannot be 
+|-
+|
+|Hard Shell Tacos
+|
+| class="yellow" |37.5
+| class="orange" | 5
+| class="red" |20
+|15d
+|20s
+|1
+| +  + ×0.5
+|
+|-
+|
+|Jelly-O Pop
+|
+| class="yellow" | 12.5
+| class="orange" |0
+| class="red" |20
+| 3d
+|10s
+|20
+|  +  + ×1.0
+|
+|-
+|
+|Kabobs
+|
+| class="yellow" |37.5
+| class="orange" |5
+| class="red" |3
+| 15d
+|40s
+|5
+|>0 + ×1.0
+|No <hr>Max ×1.0
+|-
+|
+|Melonsicle
+|
+| class="yellow" |12.5
+| class="orange" | 20
+| class="red" |3
+| 3d
+|10s
+|10
+|  +  + ×1.0
+|No 
+|-
+|
+| Powdercake
+|
+| class="yellow" |0
+| class="orange" |0
+| class="red" | -3
+|<span class="smaller" style="font-weight:400">18750d</span>
+|10s
+|10
+|(or ) +  + ×1.0
+|
+|}
+
+ Portable Crock Pot Meals that require Inedible
+
+{| class="wikitable crockpot-recipes alignright align1center align2left align3center align10left align11left sortable" style="font-weight:bold; width:100%"
+|-
+! rowspan=2 scope=col class=unsortable | Icon
+! rowspan=2 scope=col | Dish
+! rowspan=2 scope=col style="width:30px" | <span class="smaller">DLC</span>
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Hunger|class=img28
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Sanity|class=img28
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Health|class=img28
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Max perish time (days)|class=img28
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Cook time (sec)|class=img28
+! rowspan=2 scope=col data-sort-type=number style="width:30px" | 64px|Priority|class=img26
+! colspan=2 class=unsortable | Recipe
+! Special Effects
+|-
+! class="unsortable" | Ingredients
+! class="unsortable" | Notes
+!
+|-
+|48px|link=Bone Bouillon|| align="left" |'''Bone Bouillon'''||24px|link=Don't Starve Together|| +32|| +150|| +5||10||40||30
+|32px|link=Bone Shardsx2 32px|link=Onion×1
+|No 32px|link=Inedibles
+|N/A
+|-
+|48px|link=Grim Galette|| align="left" |'''Grim Galette'''||24px|link=Don't Starve Together|| +1|| +25|| +5||10||40||30
+|32px|link=Nightmare Fuel×2  
+|
+|Swaps  and  values
+|-
+|48px|link=Volt Goat Chaud-Froid|| align="left" |'''Volt Goat Chaud-Froid'''||24px|link=Don't Starve Together|| +3|| +37.5|| +10||10||40||30
+|32px|link=Volt Goat Horn×1 32px|link=Sweetener×2
+|No 32px|link=Meats
+|Converts damage dealt by player to electric type for 5 minutes
+|}
+Category:Items

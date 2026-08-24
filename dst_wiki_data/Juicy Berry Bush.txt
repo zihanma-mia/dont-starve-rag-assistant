@@ -1,0 +1,49 @@
+# Juicy Berry Bush
+
+&times;2 (24px|link= Shovel, withered)
+|renew = Yes (World Regrowth)
+|biome = Grassland<br>Forest
+|spawnCode = "berrybush_juicy"
+|spawns = 
+}}
+ only)|filter=|skill=}}
+
+
+'''Juicy Berry Bushes''' are Plants exclusive to ''Don't Starve Together''. They are a variant of Berry Bushes. When generating a new world, either all regular Berry Bushes (including those being part of Set Pieces) will be replaced by Juicy Berry Bushes, or no Juicy Berry Bushes will be present at start. The same applies to the Caves, though they do not have to share the same berry bush type as the surface world. They can also be spawned randomly on the Wilderness and Endless modes.
+
+When harvesting a Juicy Berry Bush, 3 Juicy Berries will fall to the ground, and need to be picked up to be collected. Juicy Berry Bushes need more time than regular Berry Bushes to grow their fruits back (exact time is 9-13 Days).
+
+Like regular Berry Bushes, Juicy Berry Bushes have a chance to spawn a Gobbler when being picked. They can also be dug up using a Shovel and replanted, after which they require fertilizing in the form of Manure or Rot.
+
+Juicy Berry Bushes are renewable in ''Endless'' and ''Wilderness'' Game Modes through Resource Renewal, or in the other game modes when enabling Basic Resources Regrowth in the World Customization.
+
+Wormwood can craft Juicy Berry Bushes after learning the Juicy Berry Bush Crafting skill.
+
+__NOTOC__
+ Tips
+* Juicy Berries will spoil much faster than normal Berries, only taking 2 days to rot when uncooked, and 1 day when cooked. Therefore the player should only pick Juicy Berries if they intend to eat or use them right away or very soon.
+* Even though the character will swing their tool when harvesting a Juicy Berry Bush, the tool will not lose durability.
+* Wickerbottom can use Applied Horticulture to grow the juicy berries instantly, and thereafter feed the berries to a werepig to mass produce very large quantities of Manure.
+
+ Trivia
+* Dug up Juicy Berry Bushes cannot be used to craft Bush Hats, however they can be offered to a Gobbler Shrine like regular Berry Bushes.
+* Juicy Berry Bushes are considered to be part of ''A New Reign'', even though they were introduced before the official start of the beta branch.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Juicy Berry Bush Picked.png|Juicy Berry Bush after being harvested.
+Juicy Berry Bush Item Build.png|Juicy Berry Bush after being dug up.
+Juicy Berry Bush Burnt.png|Unused burnt Juicy Berry Bush sprite.
+OfferingGobblerShrine.png|Webber in a garden of Juicy Berry Bushes.
+Screen Shot 2017-12-28 at 3.15.26 PM.png|Withered Juicy Berry Bush
+Screen Shot 2017-12-28 at 3.18.11 PM.png|Barren Juicy Berry Bush
+</gallery>
+
+
+Vi:Juicy Berry Bush
+Category:Plants
+Category:Mob Spawning Entities
+Category:Items
+Category:Flammable Objects
+Category:A New Reign
+Category:Fuel

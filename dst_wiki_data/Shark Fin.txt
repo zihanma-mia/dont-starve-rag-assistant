@@ -1,0 +1,21 @@
+# Shark Fin
+
+,  (12.5%)<br>(7.69%) (exchanged for Fishes)
+|spawnCode = "shark_fin"}}
+
+'''Shark Fins''' are a Food source introduced in the ''Shipwrecked'' DLC. They are dropped by Sea Hounds and Sharkittens, and also have a rare chance to be traded by the Yaarctopus. Shark Fins cannot be cooked but can be used in Crock Pot recipes, and have a food value of 0.5 Meat and 1 Fish. They will not be eaten by Mobs that consume edible items on the ground and cannot be fed to Wildbores. They also cannot be given to the Yaarctopus.
+
+ Usage
+
+
+
+
+
+pl:Płetwa rekina (DSS)
+fr:Aileron de requin
+Category:Mob Dropped Items
+Category:Non-Flammable
+Category:Sanity Loss
+Category:Healing
+Category:Fishes
+Category:Meats

@@ -1,0 +1,278 @@
+# Axe
+
+|ingredient1 = Twigs
+|multiplier1 = 1
+|ingredient2 = Flint
+|multiplier2 = 1
+|damage = 27.2
+|durability = 100 uses
+|droppedBy =   
+|soldBy =  ( &times;5) 
+|stack = Does not stack
+|spawnCode = "axe"
+|perk = Chops wood.
+|description = Chop down trees!}}
+
+The '''Axe''' is a Tool that can be used to chop down Trees. It can be crafted at the beginning of the game with 1 Twig and 1 Flint. An Axe can also be used as a weapon, dealing 27.2  damage on each hit. With either usage, an Axe has enough durability for 100 swings. When used to chop down Trees, Axe requires 5 chops for small, 10 for medium, and 15 for large Trees. Dead or burnt Trees require only one swing. Currently, the amount of chopping required is independent of the type of the Tree.
+
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Axe Icon.png|'''Pantomimed Axe'''
+Hunters Axe Icon.png|'''Hunters Axe'''
+Fanciful Axe Icon.png|'''Fanciful Axe'''
+Nordic Axe Icon.png|'''Nordic Axe'''
+</gallery>
+
+
+__NOTOC__
+Luxury Axe
+
+|ingredient1 = Twigs
+|multiplier1 = 4
+|ingredient2 = Gold Nugget
+|multiplier2 = 2
+|damage = 27.2
+|durability = 400 uses
+|droppedBy =  <br>Ocean () 
+|stack = Does not stack
+|spawnCode = "goldenaxe"
+|perk = Chops wood.
+|description = Chop down trees with STYLE!}}
+
+The '''Luxury Axe''' is a version of the normal Axe that has four times as much durability and requires Gold Nuggets instead of Flint, making it easily renewable. It requires 4 Twigs and 2 Gold Nuggets to craft, and an Alchemy Engine to prototype. It has 400 uses, 4 times as many as the regular Axe. When used as a weapon it deals the same amount of damage as a regular Axe. It also has the same efficiency as the regular Axe, requiring 5, 10, and 15 chops to fell trees depending on their size.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Luxury Axe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Luxury Axe'''<br>''Convey an incredibly convincing impression of an expensive axe.''<br>See ingame
+Ornate Nordic Axe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ornate Nordic Axe'''<br>''A resplendent golden axe, its design reminiscent of days of yore.''<br>See ingame
+</gallery>
+
+
+
+Moon Glass Axe
+
+
+|tier=19
+|filter = 
+|perk = Reduces the amount of chops required to chop a tree.
+Has increased uses against shadow creatures.
+|durability = 80 Uses (when chopping), 
+50 Uses (when hitting non-tree units), 
+200 Uses (when hitting shadow units)
+|stack = Does not stack
+|dst = 1
+|spawnCode = "moonglassaxe"
+}}
+
+The '''Moon Glass Axe''' is a version of the normal Axe that is exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be crafted with 2 Twigs and 3 Moon Shards, however doing so requires that the player to be close to the Celestial Altar. It is 2.5 times more efficient than the normal Axe. This means that Small Trees will take 2 hits, medium Trees will take 4 hits, and large Trees will take 6 hits to be chopped down. When used to attack shadow creatures, shadow pieces or Reanimated Skeletons it will lose less durability, and viceversa, it will lose more applications if used to attack any other unit.
+
+The Moon Glass Axe was introduced in the ''Turn of Tides'' update.
+
+
+
+ Obsidian Axe 
+
+ - 
+|perk= Reduces the amount of chops required to chop a tree.<br/>Gains charges for heat and light outside of Hurricane Season.<br>Increased damage when charged.<br>Emits light when charged.
+|droppedBy = 
+|stack = Does not stack
+|ds = 1
+|spawnCode = "obsidianaxe"
+}}
+
+The '''Obsidian Axe''' is another version of Axe exclusive to the ''Shipwrecked'' DLC. It requires 1 Axe, 1 Dragoon Heart, and 2 Obsidian to craft. The Obsidian Axe is also a possible reward from X Marks the Spot treasure chests. Like all items in the Volcanic Tab, it cannot be prototyped and the player must be wearing a Brain of Thought or be near an Obsidian Workbench to craft it again.
+
+The Obsidian Axe can be used to chop down Trees with 2.5 times the efficiency of the standard Axe, in addition to having 250 uses, which is 2.5 times of the uses for the standard version. Small Trees will take 2 hits, medium Trees will take 4 hits, and large Trees will take 6 hits to chop down.
+
+As the Obsidian Axe is used (either as a tool or a weapon), its charge level will increase. As the charge level increases, the Obsidian Axe will produce more heat and light, which protects the players from Charlie, but can cause Overheating. It can also be used as a weapon, initially dealing the same damage as the standard Axe per hit, but after gaining 75 charges, it will start igniting any target struck and deal up to 2x damage based on the number of charges. The charge level decreases over time as long as the axe isn't used and dropping it into the Ocean will completely remove its charge. An Obsidian Axe will not gain any charges during Hurricane Season. Similar to Thermal Stone, the Axe will start glowing as it gains charges.
+
+Players should take caution when using an Obsidian Axe with high levels of charge, as any Tree ignited by the Obsidian Axe can potentially ignite other nearby trees, resources or Structures. Burnt Trees can be chopped down with a single strike with any axe to obtain Charcoal, and the Obsidian Axe will not reignite the burnt tree or the Charcoal. When using this item as a weapon, players should remember that the Mobs that are killed while on fire will drop cooked variants of the food items and ashes for flammable resources they would otherwise drop. Some Mobs will also panic when on fire, running in random directions, potentially igniting other mobs, resources or Structures around them.
+
+ Downloadable Content 
+
+In the ''Shipwrecked'' DLC, Axes can be obtained from the Slot Machine and Steamer Trunk. Luxury Axes can be obtained from the Slot Machine and X Marks the Spot and by using a Trawl Net in the Ocean.
+
+In the ''Hamlet'' DLC, Axes can be bought for 5 Oincs at the Pigg and Pigglet's General Store in the Pig City. Three of them are also required to craft the Pigg and Pigglet's General Store using the Key to the City.
+
+ Comparison 
+
+{| class="article-table"
+|+Amount of chops required to cut down a tree while using available tool / unit
+(amount in parenthesis shows chops required while being affected by  )
+!
+!, ,
+, ,
+!
+!
+!, <big>*</big>
+!
+!
+!
+|-
+| (stage 1)
+|5, (3)
+|4, (2)
+|3, (2)
+|2, (1)
+|2
+|3
+|2, (1)
+|-
+|
+|6, (3)
+|5, (3)
+|3, (2)
+|3, (2)
+| -
+| -
+|2, (1)
+|-
+|
+|8, (4)
+|7, (4)
+|4, (2)
+|4, (2)
+| -
+| -
+|2, (1)
+|-
+| (stage 2), 
+|10, (5)
+|8, (4)
+|5, (3)
+|4, (2)
+|3
+|5
+|3, (2)
+|-
+|
+|12, (6)
+|10, (5)
+|6, (3)
+|5, (3)
+| -
+| -
+|3, (2)
+|-
+|
+|14, (7)
+|11, (6)
+|7, (4)
+|6, (3)
+| -
+| -
+|4, (2)
+|-
+| (stage 3), 
+|15, (8)
+|12, (6)
+|8, (4)
+|6, (3)
+|4
+|8
+|4, (2)
+|-
+|
+|16, (8)
+|13, (7)
+|8, (4)
+|7, (4)
+| -
+| -
+|4, (2)
+|-
+|
+|18, (9)
+|14, (7)
+|9, (5)
+|8, (4)
+|5
+|9
+|5, (3)
+|-
+|
+|20, (10)
+|16, (8)
+|10, (5)
+|8, (4)
+|5
+|10
+|5, (3)
+|}
+<nowiki>*</nowiki> Obsidian Axe not affected by 
+
+ Usage
+
+To chop down a Tree with the Axe, players can right-click it from the inventory to equip it and left-click the Tree (Or press "X" in the console edition). Once the player begins to chop the Tree, holding down the LMB or Spacebar will have the player character keep chopping until the Tree falls. Alternatively, one can chop faster by repeatedly clicking LMB with specific timing.
+
+In addition to chopping down trees, Axes are used in the following crafting recipes.
+
+Outside of chopping trees, the Axe can be a cheap tool to be used as a weapon for early game survival.
+
+It is better to use an axe than a picaxe as a weapon as it is cheaper.
+
+
+
+
+
+
+  The Gorge 
+
+In The Gorge event for ''Don't Starve Together'', an Axe can be found between two Fire Pits near the Mossy Gateway, next to two Logs. More Axes can be purchased from the Swamp Pig Elder for five Logs. Axes in The Gorge have infinite durability and have a Victorian-inspired appearance. This new appearance is available as a Skin.
+
+ Trivia
+
+* The Luxury Axe was added in the October 2, 2012 update.
+* The Axe used to have a value of 1-10 Science Points depending on its durability when used on a Science Machine, while the Luxury Axe gave 1-35.
+* Lucy the Axe, a character-specific item, is given to Woodie upon spawn. It acts as an infinite durability Axe that chops Trees much faster but does less damage. 
+* When the Luxury Axe is equipped, a 'ding' sound can be heard. 
+* In reality, gold is not a practical metal to be used in tools or weapons as it is a soft metal; it would easily deform and break. This is often remarked when examined by some Characters.
+* Axes deal the same amount of damage as Boomerangs.
+
+* A charged Obsidian Axe placed inside Chester, Packim Baggims, or Ro Bin will cause the follower to glow until the charge fades.
+
+  Bugs 
+
+* When playing as Woodie in ''Shipwrecked'', the Obsidian Axe can talk like Lucy.
+
+ Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Axe Dropped.png|Axe Dropped
+Luxury Axe Dropped.png|Luxury Axe Dropped
+Moon Glass Axe Dropped.png|Moon Glass Axe Dropped
+Wilson Axe.png|Wilson wielding an Axe.
+Wilson Golden Axe.png|Wilson wielding a Luxury Axe.
+Toy Woodie.png|A Woodie figurine holding a Luxury Axe.
+Wendy 0% axe.jpg|A bugged axe at 0% durability. Note how the prompt is ''Examine''.
+Axe Gorge.png|The Axe as it appears in The Gorge event.
+</gallery>
+
+
+pt:Machado
+es:Hacha
+pl:Siekiera
+it:Ascia
+de:Axt
+fr:Hache
+ja:Axe
+ru:Топор
+zh:斧頭
+vi:Axe
+ko:도끼
+
+Category:Equipable Items
+Category:Tools Tab
+Category:Tools Filter
+Category:Naturally Spawning Objects
+Category:Limited use
+Category:Non-Flammable
+Category:Shipwrecked
+Category:Fire Starter
+Category:Light Sources
+Category:Celestial Tier 2

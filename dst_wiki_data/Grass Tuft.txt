@@ -1,0 +1,68 @@
+# Grass Tuft
+
+|stack = 10
+|perk = Can be replanted
+|droppedBy =  ( )
+ ( ) () 
+|tool = 
+|resources =  
+|renew = Yes:<br>Cave Regeneration<br>World Regrowth
+|spawns =  ()
+|biome = Savanna<br>Grassland<br>Mangrove ()<br>Beach ()<br>Meadow ()<br>Cultivated ()<br>Suburbs ()
+|spawnCode = "grass"<br>"grass_water"()<br>"dug_grass"
+}}
+
+'''Grass Tufts''' are Plants commonly found in Savanna and Grasslands, but they can also appear in other biomes. They can also be found in a few Caves biomes, notably the Sunken Forest.
+
+Grass Tufts can be harvested to receive 1 Cut Grass, after which they will need three days to regrow (Rain will reduce this time).
+
+Grass Tufts can be dug up with a Shovel or Regal Shovel and replanted in a new location (typically closer to a base camp). Doing this will give it a shorter, withered appearance, requiring the tuft to be fertilized before it will regrow any new grass. It must be fertilized again after 20 harvests. Grass will not grow during Winter. Grass Tufts can't be planted on Checkerboard Floorings, Wooden Floorings, Cobblestones, Carpeted Floorings, Rocky Turfs, Sandy Turfs, and Cave Rock Turfs, unless it has been planted before these Turfs were placed.
+
+These plants are flammable and can be used as long-lasting fuel in Campfires and Fire Pits, but that is not recommended since Grass Tufts are a nonrenewable resource (however, they are renewable in the Caves by using the Seed of Ruin). When unpicked Grass Tufts are burned, they will leave behind 1 Ash and no plantable tuft. The same applies to dug-up tufts.
+
+Because they burn easily and are usually planted very close together in a large cluster, Grass Tufts are very susceptible to Lightning strikes which occur during heavy Rain. This can be prevented by building Lightning Rods near them.
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' DLC, Grass Tufts will turn into Withered Grass Tufts (with a similar appearance as those that need fertilization) during Summer. During this condition, Grass Tufts are unharvestable for their Grass, and digging these will yield 1 Cut Grass and no replantable Tuft. A way of curing or preventing these from withering is to simply apply fertilizers or build an Ice Flingomatic nearby.
+
+In the ''Shipwrecked'' DLC, Grass Tufts appear greener and can also be found in Mangrove, Beach and Meadow Biome. They will turn into Withered Grass Tufts during Dry Season unless they are growing in Mangrove Biome.
+
+In the ''Hamlet'' DLC, Grass Tufts are dropped by Tall Grass dug up by a Shovel. Unless they are planted on Wild Plains Turf, Rainforest Turf, Deep Rainforest Turf or Dense Turf, they will grow into regular Grass Tuft instead of a Tall Grass.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Grass Tufts will sometimes transform into living Grass Gekkos when being picked.
+
+Grass Tufts are renewable in ''Endless'' and ''Wilderness'' Game Modes through Resource Renewal, or in the other game modes when enabling Basic Resources Regrowth in the World Customization.
+
+  Trivia 
+
+* Grass Tufts were worth 20 research points before that feature was removed.
+* Although Grass Tufts in Hamlet are Green, Grass appears Yellow.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Grass tuft growing.png|A Grass Tuft in game.
+Grass Tufts harvested.png|Fertilized and Withered Grass Tufts.
+Grasspigtorch.jpg|Guardian Pigs guarding patches of Grass.
+Grass Tufts map.png|A Savanna with several Grass Tufts, as seen on the Map.
+SW Grass Tuft.png|A Grass Tuft in the ''Shipwrecked'' DLC.
+SW Grass Picked.png|A picked Grass Tuft in the ''Shipwrecked'' DLC.
+Grass Tuft Item SW.png|A dug Grass Tuft in ''Shipwrecked''.
+Diseased_Grass_Tuft.png|A Diseased Grass Tuft in ''Don't Starve Together''.
+Diseased_Grass_Tuft_Withered.png|A picked Diseased Grass Tuft in ''Don't Starve Together''.
+</gallery>
+
+
+fr:Herbe
+__NOTOC__
+Category:Items
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Resources
+Category:Fuel
+Category:Flammable Objects
+Category:Summer
+Category:Mob Spawning Entities

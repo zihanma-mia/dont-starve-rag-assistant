@@ -1,0 +1,29 @@
+# Spiders
+
+'''Spiders''' are common Mobs found in ''Don't Starve'' and ''Don't Starve Together''. They are hostile toward players. Webber can befriend all types of spider by giving them any kind of meat including their own Monster Meat. There are 5 types of spiders, with an additional three introduced in ''Don't Starve Together'':
+<div style="clear:both; font-weight: bold">
+<gallery columns="3" position="center" widths="x96" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Spider.png|link=Spider/Normal|Spider
+Spider Warrior.png|link=Spider/Warrior|Spider Warrior
+Cave Spider.png|link=Spider/Cave Spider|Cave Spider
+Spitter.png|link=Spider/Spitter|Spitter
+Dangling Depth Dweller.png|link=Spider/Dangling Depth Dweller|Dangling Depth Dweller
+Shattered Spider.png|link=Spider/Shattered Spider|Shattered Spider<br>
+File:Nurse Spider.png|Nurse Spider
+File:Sea Strider.png|Sea Strider 
+</gallery></div>
+fr:araignée
+ru:Паук
+
+Category:Cave Creatures
+Category:Followers
+Category:Hostile Creatures
+Category:Mobs
+Category:Monsters
+Category:Sanity Loss
+Category:Spiders
+Category:Surface Creatures
+Category:Nocturnals
+Category:Multipage articles
+Category:Disambiguations
+Category:Naturally Spawning Objects

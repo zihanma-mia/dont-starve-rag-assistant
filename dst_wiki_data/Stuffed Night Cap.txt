@@ -1,0 +1,36 @@
+# Stuffed Night Cap
+
+'''Stuffed Night Cap''' is a Meat Food Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It is cooked in the Crock Pot by combining 2 raw Moon Shrooms, 1 raw Monster Meat and a filler.
+
+The purpose of the Stuffed Night Cap is to put Meat eating Creatures to sleep. When a creature eats a Stuffed Night Cap, it will sleep for 20 seconds unless attacked. 
+
+When consumed, it restores 18.75 , but at a cost of 20  and 15 . It also puts the Character to sleep.
+
+Since there are no restrictions on what the fillers can be, it is advised to use cheap items, like Twigs. Collected Dust should be refrained from using, as it has a higher priority, in which, Amberosia will be cooked instead.
+
+  Prerequisites 
+
+* Requires: link=Moon Shroom
+* Requires: link=Monster Meat
+* Excludes: File:Collected Dust.png
+
+  Recipe 
+
+
+
+ Example 
+
+
+
+  Trivia 
+
+*Stuffed Night Cap was introduced in the ''Scrappy Scavengers'' update.
+*Weirdly, or unintentionally enough, the dish does not hurt Wormwood but for Webber. The ingredients required however, can be eaten safely by both characters. 
+*The Stuffed Night Cap is a similar practice to Euthanasia, a medical practice to intentionally ending life to reduce pain and suffering. However, since it requires multiple dishes to kill a mob, it could also be classified as a sedative. 
+
+
+Category:From Beyond
+Category:Food
+Category:Meats
+ru:Фаршированное мясо монстра
+__NOTOC__

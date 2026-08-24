@@ -1,0 +1,20 @@
+# Captain's Tricorn
+
+|perk = Reduces boat wear
+|spawnCode = "monkey_mediumhat"
+|stack = Does not stack}}
+
+The '''Captain's Tricorn''' is a Hat Item exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update that looks similar to the Pirate Hat in ''Shipwrecked''. It is obtained by killing a Prime Mate during a Pirate raid and is required to craft Polly Roger's Hat. It can be repaired with a Sewing Kit.
+
+When worn by the player, it reduces the durability loss rate of the Boat the player is on by half and reduces collision damage by half. This includes the persistent durability loss of Grass Rafts.
+
+  Usage 
+
+
+ Trivia
+* The Captain's Tricorn can be considered the Don't Starve Together equivalent to the Captain Hat in Shipwrecked as both items serve to reduce the durability loss of boats. However, it has a far more similar design to the Pirate Hat.
+
+
+vi:Captain's Tricorn
+Category:Equipable Items
+Category:Hats

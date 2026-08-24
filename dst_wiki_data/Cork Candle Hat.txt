@@ -1,0 +1,43 @@
+# Cork Candle Hat
+
+The '''Cork Candle Hat''' is a craftable Hat Item exclusive to the ''Hamlet'' DLC. It is found in the Light Tab, requires 4 Cork and 2 Iron Ore to craft, and a Science Machine to prototype. It serves as a light source providing a slightly smaller radius of light than the Torch.
+
+The greatest differences from the Torch, and what justifies the use of better ingredients, is that it can be refueled with Cork for 37.5% (45s) and be worn on the head. This allows for infinite use and frees the handslot for other Tools or Weapons.
+
+Unlike the Torch, the durability drainage is not affected by Rain, however it still provides 20% wetness resistance when equipped.
+
+ Trivia
+* Clicking the Cork Candle Hat with the Left Mouse Button rapidly while it is equipped will cause the item not to lose its durability.
+
+
+ Gallery
+<gallery type="slideshow" widths="350" position="center" hideaddbutton="true">
+Cork Candle Hat Wilson.png|Wilson wearing a Cork Candle Hat.
+Cork Candle Hat Willow.png|Willow wearing a Cork Candle Hat.
+Cork Candle Hat Wolfgang.png|Wolfgang wearing a Cork Candle Hat.
+Cork Candle Hat Wendy.png|Wendy wearing a Cork Candle Hat.
+Cork Candle Hat WX-78.png|WX-78 wearing a Cork Candle Hat.
+Cork Candle Hat Wickerbottom.png|Wickerbottom wearing a Cork Candle Hat.
+Cork Candle Hat Woodie.png|Woodie wearing a Cork Candle Hat.
+Cork Candle Hat Wes.png|Wes wearing a Cork Candle Hat.
+Cork Candle Hat Maxwell.png|Maxwell wearing a Cork Candle Hat.
+Cork Candle Hat Wagstaff.png|Wagstaff wearing a Cork Candle Hat.
+Cork Candle Hat Wigfrid.png|Wigfrid wearing a Cork Candle Hat.
+Cork Candle Hat Webber.png|Webber wearing a Cork Candle Hat.
+Cork Candle Hat Walani.png|Walani wearing a Cork Candle Hat.
+Cork Candle Hat Warly.png|Warly wearing a Cork Candle Hat.
+Cork Candle Hat Wilbur.png|Wilbur wearing a Cork Candle Hat.
+Cork Candle Hat Woodlegs.png|Woodlegs wearing a Cork Candle Hat.
+Cork Candle Hat Wilba.png|Wilba wearing a Cork Candle Hat.
+Cork Candle Hat Wormwood.png|Wormwood wearing a Cork Candle Hat.
+Cork Candle Hat Wheeler.png|Wheeler wearing a Cork Candle Hat.
+</gallery>
+
+
+vi:Cork Candle Hat
+Category:Hats
+Category:Light Tab
+Category:Light Sources
+Category:Equipable Items
+Category:Water Resistant
+Category:Craftable Items

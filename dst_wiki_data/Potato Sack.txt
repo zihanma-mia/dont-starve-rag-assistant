@@ -1,0 +1,25 @@
+# Potato Sack
+
+|resources = &times;1 &times;2
+|perk = Can be used in the Mighty Gym
+|spawnFrom =  (&times;2 on build)
+|stack = Does not stack
+|spawnCode = "potatosack"
+}}
+
+The '''Potato Sack''' is an object exclusive to Don't Starve Together, which is created when Wolfgang builds his Mighty Gym. It has a weight stat of 1, which is the lowest of all possible items. It can be carried the same way as other objects, such as Suspicious Marble. It can also be destroyed with a Hammer, dropping 1 Cut Grass and 2 Rocks.
+
+  Trivia 
+
+* The Potato Sack was added as a part of the [https://dontstarve.fandom.com/wiki/Don%27t_Starve/Version_History Wolfgang's Character Refresh Update]
+
+  Gallery 
+
+<br /><gallery>
+File:Potatosack 1.jpg|Wilson standing next to a Potato Sack.
+File:Potatosack 2.jpg|Wolfgang exercising in a Mighty Gym loaded with two Potato Sacks
+</gallery>
+Category:Objects
+vi:Potato Sack
+Category:Don't Starve Together
+Category:Wolfgang

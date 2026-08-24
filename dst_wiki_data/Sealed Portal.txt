@@ -1,0 +1,21 @@
+# Sealed Portal
+
+<tabber>
+|-|Off=
+
+|-|On=
+
+</tabber>
+The '''Sealed Portal''' is naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be found in the Ancient Archive.
+
+It appears to be the only device in the Ancient Archive that will not be activated once the Archive Switch is turned on.
+
+  Trivia 
+
+* The Sealed Portal was introduced in the ''Forgotten Knowledge'' update.
+* As of yet, the Sealed Portal has no known function.
+* Some character examines seem to imply that the Sealed Portal may be a way out of the constant.
+
+
+Category:Lore
+Category:Return of Them

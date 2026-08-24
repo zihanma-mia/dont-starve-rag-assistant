@@ -1,0 +1,23 @@
+# Box Thing
+
+The '''Box Thing''' is an Item and one of four Things used on the Wooden Thing to travel to the next world. It spawns naturally in every world in its own Set Piece. It is surrounded by Stone Walls and Evil Flowers along with a Gnome and Spear on a small patch of Rocky Turf.
+
+There are two version of it, one that spawns in Survival Mode and one in Adventure Mode, that differ from their color schemes. Players can craft a Divining Rod to help them track the Box Thing.
+
+The only purpose of the Box Thing is to be used on the Wooden Thing. It's an important gameplay Item and as such it cannot be destroyed or stolen by Mobs, e.g. Krampus or Splumonkeys.
+
+  Trivia 
+
+* The Box Thing's location resembles Stonehenge.
+* Although exclusive to the original ''Don't Starve'', some of the files in ''Don't Starve Together'' contain quotes from exclusive characters
+
+  Gallery 
+
+<gallery captionalign="center">
+Box Thing Set Piece.png|The Box Thing's Set Piece.
+Box Thing placed.png|Box Thing added to the Wooden Thing.
+</gallery>
+
+
+
+Category:Naturally Spawning Objects

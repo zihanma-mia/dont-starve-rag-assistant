@@ -1,0 +1,59 @@
+# Feather Pencil
+
+|ingredient1 = Charcoal
+|multiplier1 = 1
+|ingredient2 = Jet Feather
+|multiplier2 = 1
+|ingredient3 = Twigs
+|multiplier3 = 1
+|stack = 20
+|spawnCode = "featherpencil"}}
+
+The '''Feather Pencil''' is a craftable Item located in the Tools Tab. It requires a Science Machine to prototype and 1 Twigs, 1 Charcoal and 1 Jet Feather to craft. The Feather Pencil can be used to draw an Item on a Mini Sign, which breaks the pencil. The closest Item placed on the ground is what will be drawn on the Mini Sign when using a Feather Pencil.
+
+In ''Don't Starve Together'', the Feather Pencil can additionally be used to craft a Map Scroll and Wigfrid's Battle Songs.
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+* The Feather Pencil was introduced to ''Don't Starve Together'' in ''A Little Fixer Upper'' update during ''A New Reign''. It was later introduced to ''Don't Starve'' in the ''Quality of Life'' update.
+
+  Bugs 
+
+* If you try to use the Feather Pencil in the Nintendo Switch Edition on a Mini Sign, it will crash the game.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+DST Update Fixxer-Upper.png|Feather Pencil as seen in the poster for the ''A Little Fixer Upper'' update.
+Dropped Feather Pencil.jpg|Feather Pencil on the ground.
+Cartographer's Desk and Feather Pencil.PNG|A Feather Pencil next to a Cartographer's Desk.
+</gallery>
+
+
+
+es:Pluma Lápiz
+ko:깃펜
+Category:A New Reign
+Category:Tools Tab
+Category:Tools Filter
+Category:Decorations Filter
+vi:Feather Pencil

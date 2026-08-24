@@ -1,0 +1,218 @@
+# Nightmare Fuel
+
+( only)
+|tab = Refine
+|filter =  
+|tier = 4
+|description = Evil residue used by the foolish and crazy.
+|perk = Used for dark and ancient magic.
+|foodValue =  &times; 1 
+|droppedBy = ''See below''
+|stack = 40
+|spawnCode = "nightmarefuel"|skill=}}
+
+'''Nightmare Fuel''' is a Refined Item used in Dark and Ancient Magic. Most Shadow Aligned mobs drop it when killed, it can be prototyped with a Prestihatitator and 4 Dark Petals, or 
+Wilson can craft it from 2 Pure Horror if the player has mastered Shadow Courtier.
+
+Mobs that drop Nightmare Fuel include:
+* Shadow Creatures
+* Beardlings
+* Damaged Clockworks
+* Shadow Splumonkeys
+
+Objects that drop Nightmare Fuel include:
+* Graves - when dug using a Shovel
+* Touch Stone - when resurrected
+* Ancient Statues - when mined with a Pickaxe
+* Pig Heads - when hammered on a full moon
+* Ornate Chests (25% chance) & Large Ornate Chests (75% chance)
+
+Nightmare Fuel is used to craft various Magic items. It is also used to fuel Night Lights, Maxwell's Codex Umbra, the Magiluminescence and other objects. Chester can transform into Shadow Chester by placing Nightmare Fuel in each of his nine inventory slots on a Full Moon.
+__NOTOC__
+ Gathering 
+
+
+Nightmare Fuel is typically acquired by going insane and killing Shadow Creatures.  See that article for details.
+
+One could pick Evil Flowers and craft the fuel from Dark Petals.  Picking each costs 5 sanity.  Also, Evil Flowers have a negative sanity aura, so just moving to pick one costs sanity.  Evil Flowers do not respawn and Homeless Bee propagation is severely limited.  Each nightmare fuel crafted this way costs more than 20 sanity and many fuel are needed to craft the typical array of useful magic items.  The character will need to restore their sanity multiple times during this process or end up insane and fighting shadow creatures anyway.
+
+One could trap a number of Rabbits, lower sanity below 40% (so the Rabbits turn into Beardlings), then murder them in inventory.  This yields Monster Meat and Beard Hair in addition to nightmare fuel, but murdering too many innocent creatures quickly can advance the player's naughtiness enough to spawn Krampus.
+
+The Ruins are extremely dangerous, but filled with things that drop nightmare fuel.  In , when the Nightmare Cycle ends, all of the Shadow Creatures that spawned from the Nightmare Lights in the Ruins and Nightmare Fissures in the Caves will despawn and drop Nightmare Fuel.  In  they tend to despawn without dropping anything and must be killed before the cycle ends in order to drop fuel.
+
+  Drop table 
+{| class="article-table sortable" border="0" cellspacing="1" cellpadding="1" style="width:500px;"
+|-
+! scope="col" class="unsortable"|Source
+! scope="col"|Quantity
+! scope="col"|Chance
+|-
+|
+
+| 1-3
+|40%
+|-
+|
+| 1
+|50%
+|-
+|
+
+|1
+|60%
+|-
+|+ 
+|1
+|3.07%
+|-
+|
+|1-3
+|20%
+|-
+|(sans gems) + 
+(on resurrection)
+|1
+|100%
+|-
+|
++ +  +
+
++ +  
+
+
+|
+1 ()
+
+2 ()
+
+1-2
+|100%
+|-
+|
+|3
+|0.46%
+|-
+| +
+|1
+|0.1%
+|-
+|
+|2-4
+| 100%
+|-
+|(on Ancient Fuelweaver death)
+|1
+|100%
+|-
+|
+|5-10
+|75%
+|}
+  Downloadable Content
+In the ''Reign of Giants'' and , Nightmare Fuel can be obtained by hammering Pig Heads and Merm Heads during a Full Moon.
+
+In the ''Shipwrecked'' DLC, Nightmare Fuel can also be acquired by gambling at the Slot Machine, by hammering Wildbore Heads during a Full Moon, or by killing Crabbit Beardlings or Swimming Horrors while insane.
+
+In the ''Hamlet'' DLC, Nightmare Fuel can also be acquired by killing the Ancient Herald and a low chance from A Smashing Pot. Nightmare fuel can also be given to the End's Well for 1-3 purple gems each, as many times as you want for an endless supply of purple gems.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', all variants of the Reanimated Skeleton drop 2-4 Nightmare Fuel when killed. When the Ancient Fuelweaver is killed, all Woven Shadows will turn into Nightmare Fuel. It can also be used to refuel certain items. Unlike in DLCs, Nightmare Fuel no longer gets wet.  The Nightmare Werepig fight yields many nightmare fuel as well.
+
+{| class="sortable fandom-table"
+! class="unsortable" |Item
+!Name
+!Refuel 
+|-
+|
+|Magiluminescence
+|37.5%
+|-
+|
+|Shadow Thurible
+|33%
+|-
+|
+| Alarming Clock
+|25%
+|-
+| 
+|Bone Armor
+|25%
+|-
+| 
+|Codex Umbra
+|25%
+|-
+|
+| The Lazy Forager
+|22%
+|}
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Trivia 
+* The term "nightmare fuel" is a common phrase on the Internet used to describe works of fiction, or scenes therein, that are extremely likely to disturb and/or frighten the audience.
+* When dropped on the ground, Nightmare Fuel appears as pulsing goo.
+*Unlike Beardlings, Beardlords do not drop Nightmare Fuel.
+*Maxwell, upon examining the Ancient Guardian, says "My my, the fuel has changed you." This implies that prolonged exposure to Nightmare Fuel can alter creatures in some significant way. This is also proven by the ability to turn Chester into his shadow form via Nightmare Fuel.
+*According to Webber, Nightmare Fuel feels cold. However, according to Willow, Nightmare Fuel feels warm. This may indicate it has different properties to different people.
+*In DST, Shadow Creatures no longer drop Nightmare Fuel at the end of the Nightmare Cycle. It was stated by the developers that the drops in the original game were caused by a bug and not intended.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Nightmare Fuel animation.gif|Dropped Nightmare Fuel.
+A Closed Nightmare Fissure with Nightmare Fuel on the Ground.png|A closed Nightmare Fissure in a Cave with Nightmare Fuel on the ground, which was dropped from Shadow Creatures.
+Full Nighmare Light with Nightmare Fuel.png|A deactivated Nightmare Light in the Ruins with Nightmare Fuel dropped from Shadow Creatures.
+</gallery>
+
+
+
+pl:Koszmarne paliwo
+ru:Топливо ужаса
+Category:Craftable Items
+Category:Fuel
+Category:Mob Dropped Items
+Category:Refine Tab
+Category:Refined Materials Filter
+Category:Shadow Magic Filter
+Category:Resources
+Category:Non-Flammable
+Category:Boss Dropped Items
+Category:Lore

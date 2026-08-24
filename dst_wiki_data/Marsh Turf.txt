@@ -1,0 +1,57 @@
+# Marsh Turf
+
+, <br>Marsh tiles ()
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|ingredient1 = Cut Reeds
+|multiplier1 = 1
+|ingredient2 = Rot
+|multiplier2 = 2
+|numtogive = 4
+|tier = Always available()<br>
+|filter =  
+|description = Home is where the marsh is.
+|spawnCode = "turf_marsh"}}
+
+'''Marsh Turf''' is one of the Turf items, acquired by digging Marsh tiles with a Pitchfork. These turfs can commonly be found at the Marsh biome and rarely at the Mosaic biome. Like other Turfs, it can be placed on any bare ground tile, or it can be used as a good burning fuel for a Campfire or Fire Pit.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Pine Cones, and Birchnuts can be planted on these Turfs. It will not stop Lureplants' Eyeplants from spawning.
+
+When placed on the Surface World covering a large enough area, Crows are the only Birds that will spawn and land on these turfs.
+
+If brought to Shipwrecked, floods can spawn on this turf.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Marsh Turf can be crafted by Wurt with one Cut Reeds and two Rot in the Decorations Filter and Survivor Items Filter. 
+
+Wurt is also able to walk 30% faster on this terrain, the same speed as when walking on Cobblestones. 
+
+All of Wurt's character-specific craftable Structures, such as Craftsmerm Houses and Merm Flort-ifications, can only be placed on Marsh Turf.
+
+Other Characters can craft it via the Terra Firma Tamper.
+
+  Usage
+
+
+
+ Trivia
+* As of the ''It's Not A Rock'' update, this is the only natural Turf which is renewable in ''Don't Starve''.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Marsh Turf Texture.png|Marsh Turf texture.
+Marsh Camp Guide3.png|Some fights going on on placed Marsh Turf.
+Marsh Map.jpg|Marsh Turf as seen on the Map.
+</gallery>
+
+
+
+zh:沼澤地皮
+es:Suelo de pantano
+pl:Darń Bagienna
+Category:Turf Items
+Category:Naturally Spawning Objects
+Category:Fuel
+Category:Flammable Objects
+Category:Structures Tab
+Category:Survivor Items Filter

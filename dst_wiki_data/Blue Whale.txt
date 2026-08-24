@@ -1,0 +1,101 @@
+# Blue Whale
+
+|spawnCode = "whale_blue"
+|walkSpeed = 2
+|runSpeed = 4
+}}
+
+
+
+A '''Blue Whale''' is a neutral Ocean animal that spawns after the player has tracked it down by examining Suspicious Bubbles. Blue Whales can't swim into the Shallow Ocean and will turn away from its borders if approaching it. They are considered innocent creatures, and killing one adds 7 points to the player's naughtiness level, which can cause Krampus to appear. Blue Whales cannot be set on fire.
+
+ Behavior 
+When approached, the Blue Whale will swim away from the player, although it is slow and the player can easily catch up. When the player gets close enough to the Blue Whale it will stop and poke its head out of the water. The Blue Whale creates two large waves when it attacks, though the player can be safe at attacking distance given the spread.
+
+After it has been angered, the Blue Whale will attempt to close the distance between it and the attacker. A player can safely kite one with an attack pattern of 5-6 swings, depending on movement speed. However, if there is more than one Blue Whale on-screen then all of them will become aggressive towards the attacker until they are killed or outrun.
+
+ Hunting 
+By investigating Suspicious Bubbles, one can find a Blue Whale. These can be found randomly in the deep ocean biome. Functioning identically to the Koalefant's Suspicious Dirt Pile, these bubbles will change locations if ignored for a period of time. Once investigating Suspicious Bubbles three will pop in the same direction, if followed it will lead to another Suspicious Bubbles or the Blue Whale approximately two screens away. Upon uncovering the final bubble (there can be between 6 and 12 per hunt), the character will alert the player that the creature is close and a Blue Whale will be spawned rather than another bubble. Note that there is a chance of up to 33% that a White Whale will spawn instead, based on the number of days survived.
+
+Slain Blue Whales don't immediately drop items, instead becoming a carcass when killed. The carcass will go through 3 stages: Bloated stage 1 (recently killed, withered, and rotting), bloated stage 2 (larger, emits more smell), and bloating stage 3 (severely deformed, shaking softly). During stages 2 and 3, the Blue Whale Carcass will create a squeaking sound that can be heard from about 8 boat lengths away. The Blue Whale Carcass will take 3-5 days to fully bloat (only if it has been loaded once during that play session). When bloated, it can be popped with a Machete and it will explode, dropping 4 Raw Fish, 4 Blubber, and 9 other random items. 
+
+There is a tricky problem post-hunting: picking up all the items dropped may turn out to be difficult. The dropped Raw Fish are highly possible to trigger Sea Hound/Crocodog spawning. Player may be overwhelmed by a large amount of these monsters, and cannot pick up the raw fish and blubber before the monsters eating all of them, making all the effort paid on hunting in vain. A possible way to solve this problem is preparing Sea Wall before popping the bloated carcass. Encircle the area so that spawned monsters cannot get close. After picking up the rewards safely, one may break out of the wall, fight the monsters or simply leave if fighting is not desired. 
+
+ Possible Random Items 
+'''High quality items (rolls 2 items):'''
+{| class="wikitable"
+|
+|
+|
+|
+|
+|
+|
+|
+|}
+'''Medium quality items (rolls 3 items):'''
+{| class="wikitable"
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|
+|}
+'''Low quality items (rolls 4 items):'''
+{| class="wikitable"
+|
+|
+|
+|
+|
+|
+|
+|
+|}
+
+  Tips 
+* Being unable to enter shallow water, this allows the player to kill Blue Whales without being attacked back by simply staying on the edge of the Shallow Ocean.
+* Eating a Purple Grouper or a Tropical Bouillabaisse will prevent a player's boat from being damaged by waves, which is helpful in minimizing damage taken from hunting whales.
+* The Whales' meat drops may cause many Sea Hounds to spawn at the same time when the carcass explodes. This happens because meats dropped in the ocean have a chance to spawn them. Players should be very careful when opening the bloated Whale since they can quickly be overwhelmed by a huge amount of these mobs.
+* In the Dry Season, decomposition of the carcass can be instantly speed up by one level if it gets hit by a falling Dragoon Egg from the Volcano.
+
+Trivia
+* The "Blue" Whales are a pun on "feeling blue" which is feeling unhappy.
+**[https://en.m.wikipedia.org/wiki/Blue_whale Blue whales] (''Balaenoptera musculus'') are real marine mammals. They are grayish blue in color and are the largest animal that currently exists.
+* Blue Whales bloating is based on beached whale carcasses decomposing and becoming bloated with gases, even to the point that they can burst open.
+* Despite being marine mammals, Blue Whales drop Raw Fish. They share this trait with other mammalian creatures such as its White Whale counterpart, the Tiger Shark and Gnarwail.
+
+ Bugs
+* The Blue Whale will not attack the player back after reaching the Shallow Ocean even if the player enters deeper levels.
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Blue whale pic.jpg|A Blue Whale
+Blue whale ice.jpg|Blue Whale frozen
+Blue whale swiming.jpg|A Blue Whale swimming
+捕鲸.MP4 1473295441.gif|The player staying in the Shallow Ocean preventing the Blue Whale from attacking back
+Blue whale carcass.jpg|Blue Whale carcass
+Blue whale carcass bloated stage 1.jpg|Blue Whale carcass bloated stage 1.
+Blue whale carcass bloated stage 2.jpg|Blue Whale carcass bloated stage 2.
+Blue whale carcass about to explode.jpg|Blue Whale carcass about to explode.
+Exploding Blue whale carcass .jpg|Exploding Blue Whale carcass.
+Sleeping Blue Whale.png|A sleeping Blue Whale.
+Blue Whale Attack Promo Image.jpg|A Blue Whale as seen in a promotional screenshot for ''Shipwrecked''.
+Whale in anonce gif.gif|Whale in anonce gif
+</gallery>
+
+
+Category:Animals
+Category:Neutral Creatures
+Category:Ocean
+Category:Surface Creatures
+Category:Aquatic Mobs

@@ -1,0 +1,40 @@
+# Brightshade Shoevel
+
+|tier = 30
+|damage = -)}}
+|planar damage = 10<br>-<br>15 ()
+|durability = 250 uses
+|perk = 
+* Can dig and till soil.
+* Deals 10% damage to shadow creatures.
+* Deals 10% increased physical damage and +5 planar damage ().
+|stack = Does not stack
+|dst = 1
+|spawnCode = "shovel_lunarplant"
+}}
+
+The '''Brightshade Shoevel''' is a Tool Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be crafted at the Brightsmithy with 1 Pure Brilliance and 2 Brightshade Husks.
+
+The Brightshade Shoevel is a hybrid of both the Shovel and Garden Hoe, being able to both dig and till Farm Soil respectively.
+
+The Brightshade Shoevel deals 17.2 standard damage and 10 Planar Damage for a total of 27.2 damage. The shoevel also deals +10% more standard damage and 10% more planar damage to Shadow Creatures for a total of 29.92 damage. Planar damage pierces through the protection of worn Armor and Planar Entity Protection.
+
+If the Brightshade Helm is equipped, the Brightshade Shoevel deals +10% standard damage and an additional +5 planar damage.
+
+When the Brightshade Shoevel durability is exhausted, it will not break, but instead can no longer be equipped until repaired. Using a Brightshade Repair Kit will restore the durability to 100%.
+
+  Trivia 
+
+* The Brightshade Shoevel was previously called the Brightshade Shovel in beta testing.
+* The word "shoevel" is a combination of the words "shovel" and "hoe", and is likely pronounced "show-vel".
+
+  Gallery 
+
+<gallery>
+File:Old Brightshade Shoevel.png|Old Brightshade Shoevel Design when it was Brightshade Shovel
+File:Brightshade Shoevel on ground.png| Brightshade Shoevel on Ground
+</gallery>
+
+
+Category:From Beyond
+vi:Brightshade Shoevel

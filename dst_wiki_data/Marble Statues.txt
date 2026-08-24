@@ -1,0 +1,42 @@
+# Marble Statues
+
+|resources = &times;2.3,
+ (All except Vase)
+|perk = Unlocks  in ,<br>
+for  with Comedy and Tragedy.<br>
+for  with Pawn.
+|renew = No
+|spawnCode = "statue_marble"<br>"statue_marble_muse"<br>"statue_marble_pawn"<br>"statue_marble"
+}}
+<tabber>
+|-|Comedy=
+
+|-|Tragedy=
+
+|-|Pawn=
+
+|-|Vase=
+
+</tabber>
+'''Marble Statues''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. They are similar to Marble Pillars and Trees in that they can be mined down to yield 2 Marble or 3 (30%). Comedy or Tragedy Statues can be mined, giving the player a Queenly Figure Sketch, while the Pawn Statue can be mined to obtain a Pawn Figure Sketch.
+
+Mining the Pawn and either Tragedy or Comedy statues is a requirement for the Pawn and Queenly Figure Sketches to drop from Tumbleweeds in the world.
+
+  Trivia 
+
+* Marble Statues were added in the ''A Little Fixer Upper'' update.
+* The first two statues are references to the Comedy and Tragedy genres from classic Greece, fitting Charlie's theatrical theme.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+20160905201630 1.jpg|Comedy and Tragedy Statues in the Marble Sculptures Set Piece.
+Marble Sculptures Statues Set Piece.png|Wilson standing between Marble Statues and Sculptures.
+</gallery>
+
+
+Category:A New Reign
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Non-Flammable
+Category:Mineable Objects

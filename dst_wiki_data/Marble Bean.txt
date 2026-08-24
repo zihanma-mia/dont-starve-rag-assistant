@@ -1,0 +1,27 @@
+# Marble Bean
+
+|tier = 2
+|stack = 40
+|spawnCode = "marblebean"
+|description= Grow a marble forest.
+}}
+
+The '''Marble Bean''' is an item exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It can be crafted from the Refined Materials Filter, is prototyped with an Alchemy Engine, and requires 1 Marble to craft. Marble Beans can be planted to grow into Marble Shrubs, making Marble renewable. Marble Beans can be planted everywhere Pine Cones can.
+
+  Trivia 
+* When Marble Beans were initially released in the ''Cute Fuzzy Animals'' update, two of them could be crafted with one Marble. This was changed in a later update.
+* This item seems to be inspired by the magic bean in the ''Jack and the Beanstalk'' fairy tale. This is supported by multiple characters' quotes.
+* While the change log for the March 2022 QoL update noted that the Marble Bean was moved to the Alchemy Engine, this was already the case before the update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+DSTupdate cutefuzzyanimals.png|Marble Bean as seen in the poster for the ''Cute Fuzzy Animals'' update.
+Marble Sprout.png|A Marble Sprout grown from a bean.
+Marble Sprout outdated.png|The old texture of the Marble Sprout.
+</gallery>
+
+
+es:Frijol de mármol
+Category:A New Reign
+Category:Refine Tab
+Category:Refined Materials Filter

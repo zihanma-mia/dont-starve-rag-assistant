@@ -1,0 +1,3 @@
+# Automatically Start Dedicated Server (Linux)
+
+#REDIRECT Guides/Automatically Start Dedicated Server (Linux)

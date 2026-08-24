@@ -1,0 +1,26 @@
+# Pocket Scale
+
+|perk = Weighs Fishes.
+|tier = 1
+|burnTime=7.5
+|durability = 100 uses
+|stack = Does not stack
+|spawnCode = "pocket_scale"
+}}
+
+The '''Pocket Scale''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is crafted with one Log, one Cut Stone, and one Gold Nugget. It requires a Science Machine to prototype.
+
+The Pocket Scale is used to measure the Weight  of Fishes. It can be used to anticipate the results of the Fish Scale-O-Matic or if Crabby Hermit will accept it.
+
+This item is completely useless for Wes as instead of announcing the weight of the fish, he stands there mute and motionless.  It probably will not work if Wes is transformed into Wonkey either, since Wonky is mute when playing as Wes. Wes can still use a Fish Scale-O-Matic, Lures, or simply hand every fish to the Crabby Hermit (probably storing them in a Tin Fishin' Bin for freshness).
+
+  Trivia 
+
+* The Pocket Scale was introduced in the ''Hook, Line, and Inker'' update.
+
+
+vi:Pocket Scale
+ru:Карманные весы
+Category:Return of Them
+Category:Equipable Items
+Category:Limited use

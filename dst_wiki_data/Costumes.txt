@@ -1,0 +1,105 @@
+# Costumes
+
+'''Masks''' and '''Costumes''' are items needed to perform on stage. Performances require performers, be they players or Mannequins, to wear a matching mask and costume. Both items are dropped by the Briar Wolves which spawn in a specific set piece consisting of four of them surrounding a Overgrown Statue. Between them, the wolves drop two random costume sets when defeated, and respawn after a day. All masks and costumes can be burned.
+
+Doll
+
+|burnTime = 30/15 sec
+|stack = Does not stack
+|spawnCode = "mask_dollhat"<br>"mask_dollbrokenhat"<br>"mask_dollrepairedhat"}}
+
+|stack = Does not stack
+|spawnCode = "costume_doll_body"}}
+
+
+
+
+
+
+
+Queen
+
+|burnTime = 30/15 sec
+|stack = Does not stack
+|spawnCode = "mask_queenhat"}}
+
+|stack = Does not stack
+|spawnCode = "costume_queen_body"}}
+
+
+
+
+
+Blacksmith
+
+|burnTime = 30/15 sec
+|stack = Does not stack
+|spawnCode = "mask_blacksmithhat"}}
+
+|stack = Does not stack
+|spawnCode = "costume_blacksmith_body"}}
+
+
+
+
+
+King
+
+|burnTime = 30/15 sec
+|stack = Does not stack
+|spawnCode = "mask_kinghat"}}
+
+|stack = Does not stack
+|spawnCode = "costume_king_body"}}
+
+
+
+
+
+Mirror
+
+|burnTime = 30/15 sec
+|stack = Does not stack
+|spawnCode = "mask_mirrorhat"}}
+
+|stack = Does not stack
+|spawnCode = "costume_mirror_body"}}
+
+
+
+
+
+Fool
+
+|burnTime = 30/15 sec
+|stack = Does not stack
+|spawnCode = "mask_foolhat"}}
+
+|stack = Does not stack
+|spawnCode = "costume_fool_body"}}
+
+
+
+
+
+Tree
+
+|burnTime = 30/15 sec
+|stack = Does not stack
+|spawnCode = "mask_treehat"}}
+
+|stack = Does not stack
+|spawnCode = "costume_tree_body"}}
+
+
+
+
+
+  Gallery 
+<gallery>
+RWP ALD costumes concept art1.png|Costumes concept art from Rhymes With Play stream.
+RWP ALD costumes concept art2.png|Costumes concept art from Rhymes With Play stream.
+</gallery>
+
+
+vi:Costumes

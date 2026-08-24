@@ -1,0 +1,56 @@
+# Wood Wall
+
+|tier = 1
+|burnTime = 30/15 sec
+|health = Up to 200
+|tool = 
+|resources = 
+|renew = Yes
+|stack = 20
+|spawnCode = "wall_wood_item"<br>"wall_wood"
+}}
+<tabber>
+|-|Item=
+
+|-|Build=
+
+</tabber>
+The '''Wood Wall''' is the third strongest of the four Walls, a craftable Item, and Structure that prevents the player's and Mobs' movement. It can be crafted with 2 Boards and 1 Rope, yielding 8 Wood Walls, and requires a Science Machine to prototype. 
+
+Once built, it can be repaired or upgraded to a second tier with another piece of Wood Wall or enough Twigs, Logs, or Boards. It can be attacked and destroyed, leaving a destroyed Wood Wall. Using a Hammer on the wall will yield one Log from tier one and two Logs from tier three. It has a maximum of 200 health and begins with 100 health when first built before being upgraded.
+
+  Downloadable Content 
+
+In ''Reign of Giants'' or ''Don't Starve Together'', as Wood Walls are highly flammable, measures should be taken when fighting Red Hounds, or in the Summer regarding Wildfires.
+
+  Shipwrecked 
+
+In the ''Shipwrecked'' DLC, Strong Winds can erode and destroy Wood Walls.
+
+  Trivia 
+
+* Prior to the ''Moderately Friendly Update'', walls could be repaired using healing items, such as the Honey Poultice.
+* The Wood Wall has Character quotes for its burnt stage, though it turns to Ashes after being burnt so the quotes can't be retrieved: 
+
+
+  Gallery 
+
+<gallery captionalign="center">
+Old Wood Wall Build.png|Old Wood Wall.
+Wood Wall tiers.png|All Wood Wall tiers.
+Wall on fire.jpg|Wood Wall burning during a Hound attack.
+Walls.PNG|All types of walls (not including DLC) built next to each other. In order, from outside to inside: Stone Wall, Thulecite Wall, Wood Wall, Hay Wall.
+</gallery>
+
+
+Category:Items
+Category:Science
+Category:Science Tier 1
+Category:Structures Tab
+Category:Decorations Filter
+Category:Structures
+Category:Naturally Spawning Objects
+Category:Craftable Items
+Category:Flammable Objects
+vi:Wood Wall
+__NOTOC__

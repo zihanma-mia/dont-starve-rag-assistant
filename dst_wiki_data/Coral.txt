@@ -1,0 +1,30 @@
+# Coral
+
+()<br>Ocean ()<br> ( )<br>   <br>(23.08%) (exchanged for Fishes)
+|spawnCode = "coral"
+|stack = 40
+}}
+
+'''Coral''' is a resource in the ''Shipwrecked'' DLC. It can be obtained by mining Coral Reefs. It is also frequently obtained when using a Trawl Net. Coral is used to craft Particulate Purifiers, Anti Venom, and Mussel Beds, and can also be Refined into Limestone.
+
+ Usage
+
+
+
+
+
+
+
+
+  Tips 
+* Bottlenose Ballphins can be '''hired''' to mine coral. While they only work at daytime, befriending a few of them help efficiently mining coral without wearing out the Pickaxe's durability.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+LimestoneScreenshot.png|Coral lying on the ground.
+</gallery>
+
+
+Category:Resources
+Category:Non-Flammable
+Category:Mob Dropped Items

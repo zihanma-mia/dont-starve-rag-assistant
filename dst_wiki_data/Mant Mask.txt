@@ -1,0 +1,42 @@
+# Mant Mask
+
+The '''Mant Mask''' is a craftable Armor Item exclusive to the ''Hamlet'' DLC. It is found in the Fight Tab. It requires 5 Chitin and 1 Football Helmet to craft, and a Science Machine to prototype.
+
+It has a Durability of 450 and absorbs 80% of all physical damage. While being worn, the Mant Mask's durability will slowly decrease even when not taking damage, lasting a maximum of 10 Days if no damage is taken. A Sewing Kit will repair the Mant Mask by 50% Durability (225 HP).
+
+When worn along with a Mant Suit, it allows the player to disguise among the Mants and make them neutral. They will still defend themselves if attacked, but this way they can be approached safely. However, Mant Warriors will not be fooled by the disguise.
+
+  Tips 
+* Since the recipe accepts any durability Football Helmet, the Mant Mask is a good way to reuse old equipment.
+* Sewing Kits can be used to repair Mant Masks and Mant Suits, unlike Football Helmets and Log Suits.
+* Unlike the Football Helmet, the Mant Mask does '''not''' protect from Rain, so it may be better to keep a simple Football Helmet if it is heavily raining.
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Mant Mask Wilson.png|Wilson wearing a Mant Mask.
+Mant Mask Willow.png|Willow wearing a Mant Mask.
+Mant Mask Wolfgang.png|Wolfgang wearing a Mant Mask.
+Mant Mask Wendy.png|Wendy wearing a Mant Mask.
+Mant Mask WX-78.png|WX-78 wearing a Mant Mask.
+Mant Mask Wickerbottom.png|Wickerbottom wearing a Mant Mask.
+Mant Mask Woodie.png|Woodie wearing a Mant Mask.
+Mant Mask Wes.png|Wes wearing a Mant Mask.
+Mant Mask Maxwell.png|Maxwell wearing a Mant Mask.
+Mant Mask Wagstaff.png|Wagstaff wearing a Mant Mask.
+Mant Mask Wigfrid.png|Wigfrid wearing a Mant Mask.
+Mant Mask Webber.png|Webber wearing a Mant Mask.
+Mant Mask Walani.png|Walani wearing a Mant Mask.
+Mant Mask Warly.png|Warly wearing a Mant Mask.
+Mant Mask Wilbur.png|Wilbur wearing a Mant Mask.
+Mant Mask Woodlegs.png|Woodlegs wearing a Mant Mask.
+Mant Mask Wilba.png|Wilba wearing a Mant Mask.
+Mant Mask Wormwood.png|Wormwood wearing a Mant Mask.
+Mant Mask Wheeler.png|Wheeler wearing a Mant Mask.
+</gallery>
+
+
+vi:Mant Mask
+Category:Fight Tab
+Category:Armor
+Category:Hats
+Category:Equipable Items

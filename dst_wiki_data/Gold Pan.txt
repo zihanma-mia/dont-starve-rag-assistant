@@ -1,0 +1,16 @@
+# Gold Pan
+
+|durability = 30 uses
+|stack = Does not stack
+|ds = 1
+|spawnCode= "goldpan"
+}}
+
+The '''Gold Pan''' is an item exclusive to the ''Hamlet'' DLC. It is found in the Treasure Hunting Tab, requires a Science Machine to prototype, and 2 Iron Ores and a Hammer to craft.
+
+It is used on Sparkling Pools to get Gold Dust.
+
+
+Category:Treasure Hunting Tab
+Category:Melee Weapons
+Category:Equipable Items

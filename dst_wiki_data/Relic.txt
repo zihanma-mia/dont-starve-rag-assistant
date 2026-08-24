@@ -1,0 +1,92 @@
+# Relic
+
+'''Relics''' (and Broken Relics) are the remains of the Ancient Civilization found in the Ruins. 
+
+When destroyed, via attacking or using explosives, like Gunpowder, they can drop various items. Broken Relics can be repaired with Rocks to restore 20 sanity.
+
+Tables and chairs can drop Rocks (80%), Cut Stone (10%), and Frazzled Wires (5%), with a rare chance to drop Gears, Green Gems, Yellow Gems, Orange Gems, or Nightmare Fuel (0.2% each).
+
+A vase can drop Trinkets (10%), with a rare chance to drop Silk, Sewing Kits, Thulecite or a second Trinket (0.9% each). Breaking a Vase can also spawn a Cave Spider, Spitter, or a Splumonkey (0.45% each).
+
+Plates, Bowls, and Dishes drop nothing.
+
+
+
+ Don't Starve Together
+
+|tier = 6
+|tool =  
+|recourses = 
+|spawnCode = "ruinsrelic_table"<br>"ruinsrelic_chair"<br>"ruinsrelic_vase"<br>"ruinsrelic_plate"<br>"ruinsrelic_bowl"<br>"ruinsrelic_chipbowl"}}
+With ''A New Reign'' update, players can now craft Replica Relics in the Decorations Filter.
+
+To obtain the rare Blueprints required to prototype them, one has to insert a specific combination of items into the Ancient Chest and close it. The items must be placed into the chest in the precise order as shown, and will be consumed in the process. The valid combinations and crafting recipes for the Replica Relics are listed below:
+
+{| class="article-table"
+!Replica Relic
+!Input in Ancient Chest
+!Crafting Recipe
+|-
+| ''"A weathered-looking chair."''
+| style="text-align:center"|, , , , , 
+| style="text-align:center"|''' &times;3'''
+|-
+| ''"Don't put your elbows on it."''
+| style="text-align:center"|, , , , , 
+| style="text-align:center"|''' &times;4'''
+|-
+| ''"A faux-vintage vase."''
+| style="text-align:center"|, , , , , 
+| style="text-align:center"|''' &times;2'''
+|-
+| ''"Craft a fancy broken plate."''
+| style="text-align:center"|, , , , , 
+| style="text-align:center"|''' &times;1'''
+|-
+| ''"A distressed bowl."''
+| style="text-align:center"|, , , , , 
+| style="text-align:center"|''' &times;2'''
+|-
+| ''"Don't double dip."''
+| style="text-align:center"|, , , , , 
+| style="text-align:center"|''' &times;1'''
+|}
+
+The rare Blueprint for the Replica Relic Chair can also be obtained by killing a Resting Horror found sitting on a Relic Chair, when the Sanity is below a certain amount.
+
+With ''Return of Them'' update, Relics can now also be found in Ancient Archive biome.
+
+To obtain all of the recipes, the player needs:
+
+* 6x Cut Stone, Thulecite Medallion, Nightmare Fuel
+* 5x Petals
+* 3x Carrot, Rabbit
+* 2x Purple Gem, Berries,
+* 1x Red Gem, Crow
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Relic Table.png|Table.
+Relic Vase.png|Vase.
+Relic Plate.png|Plate.
+Relic Bowl.png|Bowl.
+Relic Chipbowl.png|Dish.
+Relic Chair Rubble.png|Broken chair.
+Relic Table Rubble.png|Broken table.
+Relic Vase Rubble.png|Broken vase.
+File:Chair with Ghost.png|A Resting Horror sit on a Relic Chair, seen with Nightvision.
+</gallery>
+
+
+pl:Pozostałości
+vi:Thánh Tích
+Category:Structures
+Category:Sanity Boost
+Category:Mob Spawning Entities
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Non-Flammable
+Category:A New Reign
+Category:Structures Tab
+Category:Decorations Filter

@@ -1,0 +1,33 @@
+# Eggplant
+
+( &times;2) 
+|spawnCode1 = "eggplant"
+|spawnCode2 = "eggplant_cooked"}}
+
+
+An '''Eggplant''' is an uncommon Vegetable that can be farmed from Basic Farms and Improved Farms by planting Seeds for a 11% chance of growing or using Eggplant Seeds (Swirly Seeds). It can be used as an ingredient in several Crock Pot recipes. Feeding an Eggplant to a bird in a Birdcage will produce 1–2 Eggplant Seeds, as well as a 50% chance to get a plain seed. In Don't Starve Together, you will always get 1 Eggplant Seed.
+
+Braised Eggplant
+
+'''Braised Eggplant''' is a Vegetable Food item made by Cooking an Eggplant on a fire (Campfire, Fire Pit, or a Dwarf Star). It restores much more health than its raw counterpart. It can also be used as an ingredient in several Crock Pot recipes. In most circumstances it is far more efficient to cook the Eggplant, as a Braised Eggplant heals 12 more health and can regenerate spoilage time.
+
+ Usage
+
+
+
+
+
+
+ Recipes
+
+
+
+
+es:Berenjena
+pl:Bakłażan
+vi:Cà Tím
+Category:Vegetables
+Category:Food
+Category:Healing
+Category:Flammable Objects
+Category:Perishables

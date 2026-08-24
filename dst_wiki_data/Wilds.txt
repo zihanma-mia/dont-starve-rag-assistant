@@ -1,0 +1,22 @@
+# Wilds
+
+<br/>
+()
+|occasional = 
+|rare = }}
+
+The '''Wilds''' is one of the biomes found in the Ruins. These are the areas on which the Ancients did not set up any structures, the only hint of their activity being paths of Runic Turf leading to other biomes and the entrance to the Ruins, with the rest of the turf being exclusively Mud Turf.
+
+Cave Lichen, Ponds, Light Flowers, Slurpers, Blue Mushrooms, and Nightmare Fissures tend to be found in the Wilds. This biome is also infested with Depths Worms scattered randomly across this biome, waiting to ambush the player.
+
+ Strategy 
+It's very easy to get overwhelmed and killed here.  Slurpers will try to remove the survivor's hat, which splumonkeys then pick up and wear.  Splumonkeys also like to loot Hutch as he passes by.  The survivor wants their belongings back, so they attack a Splumonkey which enrages the rest of them.  The monkeys throw Manure, destroying the survivor's sanity, which spawns Shadow Creatures.  If the player is not immediately killed, they may step on a Dangling Depth Dweller web.  Or they may stay too long and let the Nightmare phase begin.  At that point, the monkeys turn into shadow monkeys and switch to melee attacks.  They and the Shadow Creatures that spawn from the Fissures will chase the player without pause and will not de-aggro until the nightmare phase ends, or the player leaves the caves, or dies, or perhaps kills them all.
+
+Most explorers either race through here on a fast Beefalo, or as a weregoose or similarly use speed or teleportation to bypass most of the dangers.  An alternate strategy is to time short, careful explorations between Nightmare phases, or do some combination of the two strategies.  The rooms of the ruins proper have their own dangers, but that's much more of a burglary mission.  It's much easier/safer to go slowly there and take on a smaller number of foes at one time.
+
+  Don't Starve Together 
+This biome begins with the Lichen Meadow sub-biome in .  The Meadow is a transition zone from the Mud Biome to the Wilds.
+
+
+pl:Biom Błotnisty
+Category:Biomes

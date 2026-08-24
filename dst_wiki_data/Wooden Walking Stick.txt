@@ -1,0 +1,20 @@
+# Wooden Walking Stick
+
+)
+|description = Traverse your favorite nature trail with ease.
+|filter = 
+|skill = 
+|dst = 1
+|stack = Does not stack
+|spawnCode = "woodcarvedhat"
+}}
+
+The '''Wooden Walking Stick''' is a equipable Item exclusive to ''Don't Starve Together''. It can only be crafted by Woodie after unlocking the Cane Carving skill and needs Lucy in the inventory, and 3 Logs and 1 Charcoal to craft.
+When equipped the Wooden Walking Stick gives 15% walking speed boost. The stick can be used for 4 days or 32 minutes in total before it breaks.
+
+  Trivia 
+
+* The Wooden Walking Stick was introduced in the ''Skill Spotlight: Wormwood, Wolfgang, Woodie'' update.
+
+
+vi:Wooden Walking Stick

@@ -1,0 +1,15 @@
+# Sea Chest
+
+The '''Sea Chest''' is a craftable Structure introduced in the ''Shipwrecked'' DLC. It is found in the Structures Tab, requires a Science Machine to prototype, and 4 Boards and 1 Tar to craft. It works similar to a regular Chest, but can only be placed on the Ocean.
+
+Because Krampus cannot spawn in the sea, he cannot break or steal items from Sea Chests.
+
+ Trivia
+* The Sea Chest was added to ''Shipwrecked'' more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+* The Sea Chest shares its appearance with the Octopus Chest.
+
+
+vi:Sea Chest
+Category:Structures Tab
+Category:Ocean
+Category:Containers

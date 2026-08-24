@@ -1,0 +1,73 @@
+# Pumpkin Cookies
+
+)
+|spoil          = 10 Days
+|stack          = 40
+|hpRestored     = 0
+|hungerRestored = 37.5
+|sanityRestored = 15
+|cooktime       = 40 sec
+|priority       = 10
+|soldBy         =  ( &times;3) 
+|spawnCode      = "pumpkincookie"
+}}
+
+A '''Pumpkin Cookie''' is a Food Item cooked in a Crock Pot by combining 1 Pumpkin and 2 Honey (or Honeycombs). It takes 40 seconds to cook and 10 Days to Spoil.
+
+When consumed, it restores 37.5  and 15 .
+
+Using 3 Honey or Honeycombs may result in Taffy instead. Adding 1 Mandrake may result in Mandrake Soup.
+
+Pumpkin Cookies restore the same amount of Sanity as Taffy, but lose hunger over its own ingredients, restoring the same hunger as a raw or cooked pumpkin while lacking the small health boost from either.
+
+  Prerequisites 
+
+* Requires: link=Sweetener link=Pumpkin
+
+  Recipe 
+
+
+
+ Examples 
+
+ A recipe for Pumpkin Cookies that preserves as much hunger value as possible
+}}
+
+
+
+
+  Usage 
+
+
+
+
+
+  Tips 
+
+* Practically, eating a Cooked Pumpkin alongside Taffy is more beneficial than eating Pumpkin Cookies. Since a Cooked Pumpkin restores 8 , it effectively cancels Taffy's Health penalty as well as restoring some Health back, while restoring more Hunger than a Pumpkin Cookie.
+*With 1 Pumpkin, 3 Honey, and 1 Twig, the Player can restore a total of 5 , 62.5 , and 15  from 1 Taffy and 1 Cooked Pumpkin, compared to 3 , 47 , and 15  from 1 Pumpkin Cookie and 1 Honey.
+* However, if your honey reserves are running very low, then Pumpkin Cookies do provide more sanity per unit of honey, 15  per two honey vs Taffy's 15  per three honey.
+*It is inadvisable to use this recipe as a sanity source, as the sanity gain is the same as a single cooked green cap while costing at least 18.75  and 9  over its ingredients.
+
+  Trivia 
+
+* Pumpkin Cookies were added in the ''Insanity!'' update.
+* During the Pig Fiesta event in the ''Hamlet'' DLC, Pumpkin Cookies take on a more festive appearance, resembling a fortune cookie.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Insanity!.jpg|Pumpkin Cookies as seen in the poster for the ''Insanity!'' update.
+</gallery>
+
+
+
+__NOTOC__
+fr:Cookie à la citrouille
+vi:Bánh Quy Bí Ngô
+Category:Food
+Category:Crock Pot Recipes
+Category:Sanity Boost
+Category:Vegetables
+Category:Perishables
+Category:Flammable Objects

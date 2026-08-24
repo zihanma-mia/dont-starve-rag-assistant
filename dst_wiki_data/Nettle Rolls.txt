@@ -1,0 +1,57 @@
+# Nettle Rolls
+
+)
+|hpRestored = 20
+|hungerRestored = 25
+|sanityRestored = 5
+|stack = 40
+|spawnCode = "nettlelosange"
+|cooktime = 10 seconds
+|priority = 0
+|spoil = 6 Days
+|perk = Negates the effects of Hay Fever for 720 seconds.
+}}
+
+'''Nettle Rolls''' are a Crock Pot dish introduced in the ''Hamlet'' DLC. They require at least 3 Nettles to cook, and a filler, which cannot be a Mandrake. Adding Vegetables as filler may result in Ratatouille, while adding Fruits as filler may result in Fist Full of Jam. It takes 10 seconds too cook and 6 Days to spoil.
+
+When consumed, it restores 20 , 25  and 5 .
+
+Nettle Rolls temporarily alleviate Hay Fever without the need of a Gas Mask for 720 seconds (or one and a half days).
+
+  Prerequisites 
+
+* Requires : 
+* Excludes : 
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+  Tips 
+
+* Wigfrid is unable to eat Nettles or Nettle Rolls, so the player will need to rely on <u>Meated Nettles</u> or have a Gas Mask prepared before the Lush Season begins to avoid Hay Fever.
+* The player will need to amass 24 raw Nettles to sustain each Lush Season.
+* The player should keep in mind that Nettle Rolls alleviates Hay Fever for 120 seconds longer than its raw counterpart (3 raw Nettles alleviate hay fever for 600 seconds total) and restores a tiny bit of . However, Nettle Rolls spoil, heal 10  less, and fills 5 less  than its 3 raw counterparts.
+**Alternatively, the player can use the insulated pack's ability to slow food spoilage to carry around all the Nettle Rolls they will need for the season around with them. Assuming the player cooks them all at the start of the season, only two or three will become stale before the hay fever ends. The player will need seven or eight Nettle Rolls to get through the season, depending on how much they plan to utilize the Gas Mask.
+
+  Trivia 
+
+* During the Pig Fiesta event, Nettle Rolls take on a more festive appearance.
+
+
+
+__NOTOC__
+ru:Роллы из крапивы
+vi:Tầm Ma Cuộn
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects

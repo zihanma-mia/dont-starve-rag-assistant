@@ -1,0 +1,47 @@
+# Battle Spear
+
+)
+|tab = Fight
+|filter =  
+|tier = 0
+|damage = 
+|stack = Does not stack
+|spawnCode = "spear_wathgrithr"
+}}
+
+The '''Battle Spear''' is a melee Weapon added in the ''Reign of Giants'' DLC. It can only be crafted by Wigfrid, and she starts the game with it in her Inventory, along with the Battle Helm. The Battle Spear requires 2 Twigs, 2 Flint, and 2 Gold Nugget to craft and is available to craft at the beginning of the game.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Nordic Battle Spear Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nordic Battle Spear'''<br>''A fierce weapon favored by Viking warriors.''<br>See ingame
+Ultimate Spear Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ultimate Spear'''<br>''Let them try to wrestle this away from you.''<br>See ingame
+Winged Spear Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Winged Spear'''<br>''Sure to soar straight and true to its target.''<br>See ingame
+</gallery>
+
+ Tips
+
+* In ''Don't Starve Together'', Wigfrid is allowed to give both the Battle Helm and Battle Spear to other players, making her an important asset to the team.
+* Spawning with a decent weapon allows easy hunting in early game.
+
+ Trivia 
+
+*In single player, attempting to spawn this item in with a console command or crafting it with a modded crafting recipe when not playing as Wigfrid will result in the item instantly disappearing from the game.
+
+
+pl:Bitewna włócznia (DLC)
+pt:Lança de Batalha (Battle Spear)
+ru:Боевое копьё
+Category:Fight Tab
+Category:Weapons Filter
+Category:Survivor Items Filter
+Category:Character-Specific
+Category:Items
+Category:Craftable Items
+Category:Equipable Items
+Category:Weapons
+Category:Reign of Giants
+Category:Limited use
+Category:Non-Flammable
+Category:Melee Weapons

@@ -1,0 +1,46 @@
+# Light Flower
+
+__NOTOC__
+&times;1-3
+|renew = Yes:<br>Cave Regenertion<br>World Regrowth
+|biome = Wilds<br>Light Flower Swamp<br>Lunar Grotto .
+|spawnCode = "flower_cave"<br>"flower_cave_double"<br>"flower_cave_triple"
+}}
+
+'''Light Flowers''' are plants that serve as sources of light that can normally be found in Caves and Ruins. They are generated all over the caves but mostly spawn in Cave Swamp, and Wilds in the Ruins. 
+
+Light Bulbs can be picked from Light Flowers. There are three types of light flowers, each yielding a different number of Light Bulbs.
+
+ Behavior 
+The Light Flower is a small light source, capable of protecting the player from Charlie's attacks. It ceases to act as a light source once picked. The double- and triple-bulb plants yield 2 and 3 bulbs respectively when picked. It takes 3 days for a flower with one bulb to regrow, 4–5 days for a two-bulbed flower, and 6 days to spawn a three-bulbed flower.
+
+Light Flowers cannot be relocated elsewhere with a shovel, and are thus limited to their natural habitat in Caves and Ruins.
+
+ Don't Starve Together
+In ''Don't Starve Together'', the Light Flowers are lit when another light source is present. They remain on for 94 to 98 seconds and then enter a dormant phase where they do not produce light. The dormant phase lasts from 114 to 128 seconds, after which they can be turned on again.
+
+They are also renewable through Regrowth. The Reanimated Skeleton also creates a trail of Light Flowers as it walks, which can be picked for their bulbs. However, these Light Flowers disappear after a few seconds.
+
+In the ''Forgotten Knowledge'' update, Light Flowers in Lunar Grotto release Bulbous Lightbugs upon harvesting. When the Lightbug returns to the plant, it returns to normal. (Any Light Flower can be turned into version that releases Bulbous Lightbug by mutating it with Lunar Experiment).
+
+  Trivia 
+* Light Flowers were added in the ''Underground'' update.
+
+ Gallery
+<gallery captionalign="center">
+File:Light Flower examined.png|Wilson examining a Light Flower.
+Light Flowers map.png|Map icons of multiple Light Flowers.
+Setpiece-CaveFridge.jpg|Multi-bulb Light Flowers in a Cave Set Piece.
+bugged_light_flower.jpg|A bugged Light Flower.
+</gallery>
+
+
+
+es:Flor de Luz
+pl:Świecący kwiat
+ru:Цветок света
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Light Sources
+Category:Flammable Objects
+Category:Caves

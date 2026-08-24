@@ -1,0 +1,17 @@
+# Mannequin
+
+|perk = Trying on items equipped by the character
+|spawnCode = "sewing_mannequin"
+}}
+
+The '''Mannequin''' is a craftable structure exclusive to ''Don't Starve Together'' introduced in ''A Little Drama and QOL'' update. Crafted in the structure filter with 2 Silks, 2 Boards, and 3 Cut Grass, and can also be found near the scene. When used, it equips items that were equipped by the character. Can participate as one of the roles on Stage, during performances, replacing another player.
+
+ Gallery
+<gallery>
+RWP ALD Mannequin concept art1.png|Mannequin concept art from Rhymes With Play stream.
+RWP ALD Mannequin concept art2.png|Mannequin concept art from Rhymes With Play stream.
+RWP ALD Mannequin animation1.gif|Mannequin concept art from Rhymes With Play stream.
+</gallery>
+
+
+vi:Mannequin

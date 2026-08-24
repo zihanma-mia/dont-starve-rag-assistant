@@ -1,0 +1,28 @@
+# Striking Statue
+
+|resources = ''' ()<br> &times;3-4 ()'''
+|renew = No
+|biome = Ancient Pig Ruins
+|perk = Rotates.<br>Shoots Blow Darts when triggered.
+|spawnCode = "pig_ruins_dart_statue"}}
+
+'''Striking Statues''' are variants of the Striking Carving Trap in the ''Hamlet'' DLC that take the form of a small pig. Like those, they are only found in the Ancient Pig Ruins and triggered when Lost Relics in the room are chiseled or mined, or when the player steps on a Pressure Plate. In addition to shooting Blow Darts which have 34 damage each, these statues start to rotate clockwise when triggered.
+
+Striking Statues can be disarmed using Disarming Tools and dropping a Blow Dart, but can also be destroyed with a Hammer, dropping a few Rocks. Attempting to hammer a trap will trigger it, if it has not been triggered already.
+
+ Gallery
+thumb|The dart the statue spews at characters.
+<gallery captionalign="center" hideaddbutton="true">
+Striking Carving Statues.png|WX-78 in a room with two Striking Statues that have already been triggered.
+</gallery>
+
+ Trivia
+* Striking Statue was added in the March 18, 2019 update.
+
+
+vi:Tượng Nổi Bật
+Category:Non-Flammable
+Category:Traps
+Category:Health Loss
+Category:Naturally Spawning Objects
+Category:Structures

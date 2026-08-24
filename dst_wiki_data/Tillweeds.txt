@@ -1,0 +1,18 @@
+# Tillweeds
+
+|stack = 40
+|spawnCode = "tillweed"
+}}
+
+'''Tillweeds''' are a Vegetable Food exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''.
+
+Tillweeds can be harvested from a Tillweed. They are used to prepare Tillweed Salve.
+
+ Usage
+
+
+ Trivia 
+* Tillweeds were introduced in the ''Reap What You Sow'' update.
+
+
+Category:Healing

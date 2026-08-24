@@ -1,0 +1,504 @@
+# Unimplemented Mechanics and Animations
+
+Animations 
+
+ Mobs 
+Various unused textures and animations for possible mechanics have been found in the game files. 
+
+* Originally in Wolfgang's rework update for ''Don't Starve Together'', it was planned for Wolfgang to be able to carry a Beefalo.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Moose laying an egg.gif|Moose laying an egg animation.
+Spider Queen distress animation.gif|Spider Queen in distress animation.
+Trimed Water Beefalo.gif|32px Trimmed Water Beefalo animation.
+Shipwrecked Concept Art 9.jpg|32px Trimmed Water Beefalo as seen in concept art.
+Peagawk appear animation.gif|32px Animation of a Peagawk appearing from the ground.
+Beefalo carry down.gif|32px Animation of a Beefalo being carried in the downward direction.
+Beefalo carry side.gif|32px Animation of a Beefalo being carried on the side.
+Beefalo carry up.gif|32px Animation of a Beefalo being carried the upward direction.
+Tallbird holding something in its cheeks.gif|Tallbird holding something in its cheeks.There are many animations where the tallbird has something behind its cheeks.
+Maxwell smoke.gif|Old Unused Maxwell smoke animation
+Maxwell smoke new.gif|Unused Maxwell smoke animation
+Bird Egg hatch.gif|Bird Egg hatch unused animation
+Ewecus hair growth.gif|Ewecus hair growth
+Ewecus growth pre.gif|Ewecus growth pre
+Chester Chomp.gif|Chester Chomp
+Chester Lick.gif|Chester Lick
+Glommer bored interact active down.gif|32pxinteract active down
+Glommer bored interact active up.gif|32pxinteract active up
+Glommer bored interact passive down.gif|32pxinteract passive down
+Glommer bored interact passive up.gif|32pxinteract passive up
+Puffin Eat.gif|Puffin Eat
+Crab_King_unused_die.gif|32pxUnused Death animation for Crab King
+</gallery>
+
+ 32px Canary  Volatile animations 
+Canary  Volatile had a lot of unused animations<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Canary  Volatile glide.gif|glide
+Canary  Volatile idle loop1 downside.gif|idle loop1 downside
+Canary  Volatile idle loop1 side.gif|idle loop1 side
+Canary  Volatile idle loop1 upside.gif|idle loop1 upside
+Canary  Volatile idle loop2 side.gif|idle loop2 side
+Canary  Volatile idle pre downside.gif|idle pre downside
+Canary  Volatile idle pre side.gif|idle pre side
+Canary  Volatile idle pre upside.gif|idle pre upside
+Canary  Volatile idle pst downside.gif|idle pst downside
+Canary  Volatile idle pst side.gif|idle pst side
+Canary  Volatile idle pst upside.gif|idle pst upside
+Canary  Volatile land2.gif|land2
+Canary  Volatile land3 downside.gif|land3 downside
+Canary  Volatile land3 side.gif|land3 side
+Canary  Volatile land3 upside.gif|land3 upside
+Canary  Volatile land1 cough1.gif|land cough1
+Canary  Volatile land cough2.gif|land cough2
+Canary  Volatile takeoff pre downside.gif|takeoff pre downside
+Canary  Volatile takeoff pre side.gif|takeoff pre side
+Canary  Volatile takeoff pre upside.gif|takeoff pre upside
+</gallery>
+
+ 32px Dead Ocean Fishes 
+All DST Ocean Fishes has Dead Animations.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Runty Guppy Dead.png|Dead Runty Guppy
+Needlenosed Squirt Dead.png|Dead Needlenosed Squirt
+Bitty Baitfish Dead.png|Dead Bitty Baitfish
+Smolt Fry Dead.png|Dead Smolt Fry
+Popperfish Dead.png|Dead Popperfish
+Fallounder Dead.png|Dead Fallounder
+Bloomfin Tuna Dead.png|Dead Bloomfin Tuna
+Scorching Sunfish Dead.png|Dead Scorching Sunfish
+Spittlefish Dead.png|Dead Spittlefish
+
+Mudfish Dead.png|Dead Mudfish
+Deep Bass Dead.png|Dead Deep Bass
+Dandy Lionfish Dead.png|Dead Dandy Lionfish
+Black Catfish Dead.png|Dead Black Catfish
+Corn Cod Dead.png|Dead Corn Cod
+Dappled Koi Dead.png|Dead Dappled Koi
+Golden Koi Dead.png|Dead Golden Koi
+Ice Bream Dead.png|Dead Ice Bream
+Sweetish Fish Dead.png|Dead Sweetish Fish
+</gallery>
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Runty Guppy Death.gif|Death Runty Guppy
+Needlenosed Squirt Death.gif|Death Needlenosed Squirt
+Bitty Baitfish Death.gif|Death Bitty Baitfish
+Smolt Fry Death.gif|Death Smolt Fry
+Popperfish Death.gif|Death Popperfish
+Fallounder Death.gif|Death Fallounder
+Bloomfin Tuna Death.gif|Death Bloomfin Tuna
+Scorching Sunfish Death.gif|Death Scorching Sunfish
+Spittlefish Death.gif|Death Spittlefish
+
+Mudfish Death.gif|Death Mudfish
+Deep Bass Death.gif|Death Deep Bass
+Dandy Lionfish Death.gif|Death Dandy Lionfish
+Black Catfish Death.gif|Death Black Catfish
+Corn Cod Death.gif|Death Corn Cod
+Dappled Koi Death.gif|Death Dappled Koi
+Golden Koi Death.gif|Death Golden Koi
+Ice Bream Death.gif|Death Ice Bream
+Sweetish Fish Death.gif|Death Sweetish Fish
+</gallery>
+
+ 32px Peagawk Bush 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Peagawk bush dead.png|Dead Peagawk Bush
+Peagawk bush dead2.png|Dead Peagawk Bush
+Peagawk bush dug.png|Dug up texture.
+</gallery>
+
+ Plants and Structures 
+<gallery>
+Playbill unused animation.gif|32px Unused Playbill animation
+Florid Postern Closed.png|32px Unused Closed Florid Postern
+File:Dead Jungle Floor Ferns.png|32px Unused textures for Jungle Floor Ferns
+</gallery>
+
+ Berry Bush Blown animation 
+<gallery>
+Berry_Bush_blown_loop_idle1.gif|Berry Bush blown idle
+Berry Bush blown loop idle2.gif|Berry Bush blown idle
+Berry Bush dead blown loop idle1.gif|Berry Bush dead blown idle
+Berry Bush dead blown loop idle2.gif|Berry Bush dead blown idle
+</gallery>
+
+ Dug animations 
+<gallery>
+Dug animations grass animation.gif|grass
+Dug animations sapling animation.gif|sapling
+Dug animations reeds animation.gif|reeds
+Dug animations monkeytails animation.gif|monkeytails
+Dug animations spiky bush animation.gif|spiky bush
+Dug animations berry bush animation.gif|berry bush
+Dug animations berry bush2 animation.gif|berry bush
+Dug animations juicy berry bush animation.gif|juicy berry bush
+Dug animations stone fruit bush animation.gif|stone fruit bush
+Dug animations coffeebush animation.gif|coffeebush
+Dug animations viney bush animation.gif|viney bush
+</gallery>
+
+ 32px Unnatural Portal 
+Unused "In" animation
+<gallery>
+Moon_Quay_Unnatural_Portal_In.png
+</gallery>
+
+ Items 
+
+ Torches Side and Back textures 
+The torch and all torch skins have unused textures on the side and back.<gallery>
+File:Torches Side and Back textures.png
+</gallery>
+
+ Player 
+Animations of unused actions for the player character have been found in the game files of the ''Hamlet'' DLC.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Player Sneaky.gif|Animation of the player sneaking.
+Player Sneaky with item.gif|Animation of the player sneaking while holding an item.
+Player Tornado.gif
+File:Player stage unused animation.gif|Player stage unused animation
+File:Player stage unused animation with item.gif|Player stage unused animation with item
+</gallery>
+
+ Mysterious Curio Collector 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Mysterious Curio Collector unused animation.gif|Unused Mysterious Curio Collector open animation 
+</gallery>
+
+ Mysterious Curio Collector in festive costume 
+Mysterious Curio Collector was found in the ''A Little Drama and QOL'' update files.
+<gallery>
+Unused Mysterious Curio Collector in festive costume.png
+Unused Mysterious Curio Collector in festive costume talk.gif|talk
+Unused Mysterious Curio Collector in festive costume disappear.gif|disappear
+Unused Mysterious Curio Collector in festive costume idle.gif|idle
+Unused Mysterious Curio Collector in festive costume open.gif|open
+Unused Mysterious Curio Collector in festive costume appear.gif|appear
+Unused Mysterious Curio Collector in festive costume snap.gif|snap
+</gallery>
+Textures
+
+ Mobs 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Beargear head.png|Unused Bearger head texture.
+</gallery>
+
+ Plants and Structures 
+<gallery>
+Crockpot unused texture.png|Unused crock pot texture
+Crockpot arhive unused texture.png|32px Unused arhive crock pot texture
+File:Trap unbaited.png|Unused texture
+</gallery>
+
+ Destroyed Pig Houses 
+There are textures for unbuilt and destroyed Pig Houses in the game files. The destroyed Pig Houses were eventually implemented in The Gorge event for ''Don't Starve Together'' and destroyed Town House for the ''Hamlet'' DLC.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Pig House Unbuilt.png
+Pig House Rubble.png
+</gallery>
+ Rundown Town Houses 
+All pig houses have their more broken version and burnt version of the broken house
+ Pink House 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Pink Pig Tower Rundown.png|Rundown
+Pink Pig Tower Rundown Snow.png|Rundown With Snow
+Pink Pig Tower Rundown Feast.png|Rundown Feast
+Pink Pig Tower Rundown Snow Feast.png|Rundown and Feast With Snow
+Pig Tower Rundown Burnt.png|Burnt
+</gallery>
+ Green House 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Green Pig Tower Rundown.png|Rundown
+Green Pig Tower Rundown Snow.png|Rundown With Snow
+Green Pig Tower Rundown Feast.png|Rundown Feast
+Green Pig Tower Rundown Snow Feast.png|Rundown and Feast With Snow
+Pig Tower Rundown Burnt.png|Burnt
+</gallery>
+ Brown House 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Brown Pig Tower Rundown.png|Rundown
+Brown Pig Tower Rundown Snow.png|Rundown With Snow
+Brown Pig Tower Rundown Feast.png|Rundown Feast
+Brown Pig Tower Rundown Snow Feast.png|Rundown and Feast With Snow
+Pig Tower Rundown Burnt.png|Burnt
+</gallery>
+ White House 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+White Pig Tower Rundown.png|Rundown
+White Pig Tower Rundown Snow.png|Rundown With Snow
+White Pig Tower Rundown Feast.png|Rundown Feast
+White Pig Tower Rundown Snow Feast.png|Rundown and Feast With Snow
+White Pig Tower Rundown Burnt.png|Burnt
+</gallery>
+ Beige House 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Beige Pig Tower Rundown.png|Rundown
+Beige Pig Tower Rundown Feast.png|Rundown Feast
+Beige Pig Tower Rundown Burnt.png|Burnt
+</gallery>
+ Red House 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Red Pig Tower Rundown.png|Rundown
+Red Pig Tower Rundown Feast.png|Rundown Feast
+Red Pig Tower Rundown Burnt.png|Burnt
+</gallery>
+
+ Swinesbury City Hall 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Swinesbury City Hall Burnt.png|Burnt
+Swinesbury City Hall Burnt With Snow.png|Burnt With Snow
+Swinesbury City Hall Rundown Burnt.png|Rundown Burnt
+Swinesbury City Hall Rundown Burnt With Snow.png|Rundown Burnt With Snow
+Swinesbury City Hall Rundown.png|Rundown
+Swinesbury City Hall Rundown With Snow.png|Rundown Burnt With Snow
+Swinesbury City Hall Rundown Fiesta.png|Rundown Fiesta
+</gallery>
+
+ Burnt Objects 
+There are textures for various burnt objects in the game files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Burnt flower.png|Flower
+Burnt Ice Box.png|Ice Box
+Burnt Sapling.png|Sapling
+Burnt Bush.png|Bush
+Burnt Grass Tuft.png|Grass Tuft
+Peagawk bush burnt.png|16pxPeagawk Bush
+Burnt Magic Flower.png|16pxMagic Flower
+File:Palace City Flag Burnt Unused.png|16px Palace City Flag
+File:Swinesbury Flag Burnt Unused.png|16px Swinesbury Flag
+File:Queen Flag Burnt Unused.png|16px Queen Flag
+File:Character Flag Burnt Unused.png|16px Character Flag
+Florid Postern Burnt.png|16pxFlorid Postern
+</gallery>
+
+ Alternative Items 
+
+ 32px Diseased Items 
+There are textures for various diseased items and structures in the game files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Unused diseased resources.png|Diseased dug up resources.
+Diseased Log.png|Diseased Log.
+Berries Diseased.png|Diseased Berries.
+File:Twiggy Tree Cone Stages.png|Twiggy Tree Cone Diseased
+</gallery>
+
+ 32px Cooked Twiggy Tree Cone 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+File:Twiggy Tree Cone Stages.png|Twiggy Tree Cone Cooked
+</gallery>
+
+ 32px Cooked Stone Egg 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Cooked Stone Egg.png
+</gallery>
+
+ 32px Flags 
+Flags have many usable variations.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+File:Flag1 Unused.png|Unused Flag
+File:Flag1 Unused Hit.gif|Unused Flag Hit Animation
+File:Flag1 Unused Idle.gif|Unused Flag Idle Animation
+File:Flag1 Unused Place.gif|Unused Flag Place Animation
+File:Flag1 Burnt Unused.png|Unused Burnt Flag
+</gallery>
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+File:Flag2 Unused.png|Unused Flag
+File:Flag2 Unused Hit.gif|Unused Flag Hit Animation
+File:Flag2 Unused Idle.gif|Unused Flag Idle Animation
+File:Flag2 Unused Place.gif|Unused Flag Place Animation
+File:Flag2 Burnt Unused.png|Unused Burnt Flag
+</gallery>
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+File:Flag3 Unused.png|Unused Flag
+File:Flag3 Unused Hit.gif|Unused Flag Hit Animation
+File:Flag3 Unused Idle.gif|Unused Flag Idle Animation
+File:Flag3 Unused Place.gif|Unused Flag Place Animation
+File:Flag3 Burnt Unused.png|Unused Burnt Flag
+</gallery>
+Shadow Flag
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+File:Shadow Flag Unused.png|Unused Shadow Flag
+Shadow Flag Unused Hit.gif|Unused Shadow Flag Hit Animation
+Shadow Flag Unused Idle.gif|Unused Shadow Flag Idle Animation
+Shadow Flag Unused Place.gif|Unused Shadow Flag Place Animation
+File:Shadow Flag Burnt Unused.png|Unused Burnt Shadow Flag
+</gallery>
+
+ Mechanics 
+
+ 32px Playbill "Write On" mechanic 
+
+If you spawn a Playbill with a command, and then hover over it, the prompt "Write On Playbill" will appear. If you try to interact with it, the game will crash<gallery>
+Playbill Write On unused mechanick.png
+</gallery>
+
+ Splumonkey Pod Craft Recipe 
+An unused Splumonkey Pod Craft Recipe was found in the game files.
+
+Other
+
+ Rock Light 
+
+
+
+
+
+
+
+Was originally supposed to be added to the ''Reign of Giants'' DLC and somehow related to the lava pit. It is not known what it was originally supposed to be. Speech code of it was also added to ''Don't Starve Together''. 
+
+ Arrow Indicator 
+Might have been intended to be a clue.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Arrow Indicator.png
+Arrow Indicator idle.gif|idle
+Arrow Indicator pre.gif|pre
+Arrow Indicator pst.gif|pst
+Arrow Indicator swirl pre.gif|swirl pre
+Arrow Indicator swirl idle.gif|swirl idle
+
+</gallery>
+
+ 32px Blizzard 
+The '''Blizzard''' overlay was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Blizzard overlay.gif
+</gallery>
+
+ 32px WX-78 Mech 
+The ''WX-78 Mech'', with the spawn code "wx_mech_basic", was found in the ''Don't Starve: Newhome'' beta files. According to Joe, one of the developers, this is an abandoned concept since 2019, when they were just starting to figure out what the character reworks would be like.<ref>[https://forums.kleientertainment.com/forums/topic/131247-dst-leaks-like-new-wx-refresh/?do=findComment&comment=1473431 JoeW on the forums]: "Abandoned concept from 2019 from when we very first starting working out what the refreshes could be. But, WX doesn't have a refresh coming up - we haven't started or decided the next refresh yet." Posted on June 26, 2021.</ref><gallery>
+Wx mech basic.png
+Wx mech basic2.png
+Wx mech basic3.png
+RWP WX-78 Refresh early concept art1.png|From concept art showed in ''Rhymes With Play WX-78's Refresh''
+</gallery>
+
+ Backgrounds 
+These '''Backgrounds''' were found in the ''Don't Starve: Newhome'' beta files.
+<gallery>
+Unused Background1.png
+Unused Background2.png
+</gallery>
+
+ Music 
+It is not known what it was originally intended for.
+<gallery>
+music unused animation.gif
+</gallery>
+
+ 32px Splashpage DST animatedtitle 
+The '''Splashpage DST animatedtitle''' textures were found in the ''Don't Starve: Newhome'' beta files.
+<gallery>
+Splashpage DST animatedtitle.gif
+Splashpage DST animatedtitle texture1.png
+Splashpage DST animatedtitle texture2.png
+Splashpage DST animatedtitle texture3.png
+Splashpage DST animatedtitle texture4.png
+Splashpage DST animatedtitle texture5.png
+</gallery>
+
+ 32px Splashpage DST 
+The '''Splashpage DST''' textures were found in the ''Don't Starve: Newhome'' beta files.
+<gallery>
+Splashpage DST1.gif
+Splashpage DST2.gif
+Splashpage DST3.gif
+Splashpage DST texture1.png
+Splashpage DST texture2.png
+</gallery>
+
+ 32px Сoins 
+The '''Сoins''' were found in the ''Don't Starve: Newhome'' beta files.
+<gallery>
+Unused Сoins.png
+</gallery>
+
+ 32px Skinparcel popup 
+The '''Skinparcel popup''' assets were found in the ''Don't Starve: Newhome'' beta files.
+<gallery>
+Skinparcel popup idle.png|idle
+Skinparcel popup loop.gif|loop
+Skinparcel popup appear.gif|appear
+Skinparcel popup open.gif|open
+Skinparcel popup open pre.gif|open pre
+Skinparcel popup open shake1.gif|shake
+Skinparcel popup open shake2.gif|shake
+Skinparcel popup open shake3.gif|shake
+Skinparcel popup skin loop.gif|skin loop
+Skinparcel popup skin out.gif|skin out
+Skinparcel popup twirl effect.gif|twirl effect
+Skinparcel popup sparks effect.gif|sparks effect
+Skinparcel popup orbradiate effect.gif|orbradiate effect
+Skinparcel popup swap effect.gif|swap effect
+Skinparcel popup spiral effect.gif|spiral effect
+Skinparcel popup Shine.gif|shine
+Skinparcel popup Shine2.gif|shine
+</gallery>
+
+ 32px Previous skin image 
+The '''Previous skin''' texture sheet was found in the ''Don't Starve: Newhome'' beta files.
+<gallery>
+Previous skin image.png
+</gallery>
+
+
+32px Random skin
+
+The '''Random skin''' texture was found in the ''Don't Starve: Newhome'' beta files. 
+<gallery>
+Unused Random skin.png
+</gallery>
+
+ Player Mount Skin 
+The '''Player Mount Skin''' was found in the ''Don't Starve: Newhome'' beta files. 
+<gallery>
+Player Mount Skin.png
+</gallery>
+
+ 32px Other Mysterious Curio Collector 
+The developers originally were going to change the Curio Collector for ''The Forge'' event, but decided otherwise. Leftover strings can be still found in the game files .
+
+
+
+'''Special Deal'''
+* "The special deals are cheaper than tha normal ones, but ya gotta give me the exact things I'm lookin' for."
+* "These're my special deals. Gimme the stuff I'm looking for and I'll give ya a better item in exchange."
+* "I'm lookin' for some particular things right now. If ya can give 'em to me, I'll give ya a new one of higher quality."
+
+'''Some Special Items Placed'''
+* "I just need tha rest of the items on tha list. Bang 'em on in tha machine an' it'll spit out a higher quality item for ya."
+* "Ya got the rest of tha stuff I'm lookin' for? If not, come back in a few days an' there might be a new deal."
+
+'''Examining Special Deals List'''
+* "Take a look at tha list. Get me all tha things on it and I'll give ya a better item."
+* "Ya got tha items on tha list? Stick 'em in there and ya'll get a better item out 'o tha machine."
+* "If ya give me tha items on tha list, I'll give ya a higher quality item in exchange."
+
+'''Greeting (Forge version)'''
+* "Greetings, mortal. Have you brought chests? I'll be happy to reveal your gifts, if so."
+* "Greetings, mortal. I sense a chest in your possession! Please, be my guest."
+* "Greetings, mortal. Come to receive gifts from the Shadow realm? You need only open your chests."
+
+'''Greeting (no items, Forge version)'''
+* "Greetings, mortal. No chests today? A shame."
+* "Greetings, mortal. Chests to find their way to you on your travels. I'll be here, until then."
+* "Greetings, mortal. I sense you have no chests. You have been adventuring, yes?"
+
+'''Idle (Forge version, Shadow Trader)'''
+* "[The shadow murmurs something, but you cannot comprehend the words.]"
+* "Be at ease, mortal. We exist outside time, here."
+* "[Chortle] Have you met her yet?"
+* "I'll admit, I've always found Chesters endearing."
+* "It seems you've a few admirers lurking in the shadows."
+* "Do you ever tire of that ratty old mortal body?"
+* "You're a long way from home are you not, little mortal?"
+* "Your realm is a bit frazzled around the edges, hm?"
+* "Tell me, have you traveled through the Gateway yet?"
+* "[Chortle] You mortals have been quite enamored with the throne, haven't you?"
+* "[Sigh] Immortality is such a burden."
+* "Fear the dark, little mortal."
+* "You must recount your corporeal stories to me some time, mortal."
+
+
+ 32px Sketches in Wilson's Skill Tree 
+
+There are many sketches in the Skill Tree texture. Among them one you can see a clock that is in the upper right corner of the screen, a eye bone, beard hair x4, twigs x10, an Alchemy Engine, melted marbles and gold nugget out of the grave with a shovel, boards x4, crafting purple gem, a morsel and an egg (which apparently can be replaced with a tall bird egg) for a crock pot, a trumpet with a plug (which Wilson speaks), a drawing of Wilson looking into Chester and some chemical structure.<gallery>
+File:Skill Tree Textures.png
+</gallery>
+
+ Soundtracks 
+center|thumb

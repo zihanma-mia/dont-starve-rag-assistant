@@ -1,0 +1,23 @@
+# "Ballphin Free" Tuna
+
+()  <br>( )
+|stack=Does not stack
+|spawnCode="tunacan"
+}}
+
+'''"Ballphin Free" Tuna''' is an item found in the ''Shipwrecked'' DLC. When opened, it gives the player a Fish Steak. It cannot be crafted, but can be found either in treasure chests from Messages in Bottles or from breaking Crates with a Hammer for a small chance to drop.
+
+32px Downloadable Content 
+
+In the ''Hamlet'' DLC, there is a chance for "Ballphin Free" Tuna to spawn in a Secret Bandit Camp.
+
+ Tips
+* The food contained can be preserved by not opening the item until needed as a good emergency food source or left near Meat Effigies to be used after a resurrection.
+
+ Trivia
+* The item's name is a reference to Dolphin safe labels on real-life tuna cans, substituting "Dolphin" with the in-game equivalent, the Bottlenose Ballphin.
+Category:Shipwrecked
+Category:Food
+Category:Meats
+Category:Non-Flammable
+Category:Hamlet

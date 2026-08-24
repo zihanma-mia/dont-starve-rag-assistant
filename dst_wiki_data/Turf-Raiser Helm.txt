@@ -1,0 +1,24 @@
+# Turf-Raiser Helm
+
+|waterResistance = 20%
+|durability = 400 uses
+|perk = Automatically dig and place turf
+|stack = Does not stack
+|scrapbook = The wearer will dig up turf they are standing on and place turf when it is loaded with turf items.
+|spawnCode = "antlionhat"
+}}
+
+The '''Turf-Raiser Helm''' is a piece of clothing exclusive to ''Don't Starve Together''. It was added in ''A Little Drama'' update. It is a head slot item that can be crafted with a Rare Blueprint that drops after killing an Antlion or giving her a Beach Toy Trinket (drops the Lazy Deserter as well as the Turf-Raiser Helm Blueprint). The trinket can be found inside of Crumpled Packages which are fished from the Oasis during Summer. 
+
+When equipped, the helmet automatically digs up turfs the survivor wearing the helm moves over. The helmet also comes with a slot that accepts turf. When turf is placed in this slot, the helm will place that turf item when a survivor moves over bare ground. The helmet spends 1% durability for every 4 tiles of turf dug or laid, allowing the helm to alter 400 cells in total.
+
+  Gallery 
+
+<gallery>
+RWP ALD Turf-Raiser Helm concept art1.png|Turf-Raiser Helm concept art from Rhymes With Play stream.
+RWP ALD Turf-Raiser Helm concept art2.png|Turf-Raiser Helm concept art from Rhymes With Play stream.
+</gallery>
+
+
+vi:Turf-Raiser Helm
+zh:刮地皮头盔

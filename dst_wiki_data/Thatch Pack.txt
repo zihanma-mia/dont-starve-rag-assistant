@@ -1,0 +1,33 @@
+# Thatch Pack
+
+The '''Thatch Pack''' is a Backpack from the ''Shipwrecked'' DLC used to expand the player's Inventory. It has only 4 inventory slots, however it does not need to be prototyped and can be crafted from the start. It requires 4 Palm Leaves to craft and is flammable. Its capacity is less than that of the backpack, and thus is it not a useful item long-term, but it can be very useful to craft early-game if the player cannot find any gold nuggets on the first island or two they explore.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Thatch Pack Wilson.png|Wilson wearing a Thatch Pack.
+Thatch Pack Willow.png|Willow wearing a Thatch Pack.
+Thatch Pack Wolfgang.png|Wolfgang wearing a Thatch Pack.
+Thatch Pack Wendy.png|Wendy wearing a Thatch Pack.
+Thatch Pack WX-78.png|WX-78 wearing a Thatch Pack.
+Thatch Pack Wickerbottom.png|Wickerbottom wearing a Thatch Pack.
+Thatch Pack Woodie.png|Woodie wearing a Thatch Pack.
+Thatch Pack Wes.png|Wes wearing a Thatch Pack.
+Thatch Pack Maxwell.png|Maxwell wearing a Thatch Pack.
+Thatch Pack Wagstaff.png|Wagstaff wearing a Thatch Pack.
+Thatch Pack Wigfrid.png|Wigfrid wearing a Thatch Pack.
+Thatch Pack Webber.png|Webber wearing a Thatch Pack.
+Thatch Pack Walani.png|Walani wearing a Thatch Pack.
+Thatch Pack Warly.png|Warly wearing a Thatch Pack.
+Thatch Pack Wilbur.png|Wilbur wearing a Thatch Pack.
+Thatch Pack Woodlegs.png|Woodlegs wearing a Thatch Pack.
+Thatch Pack Wilba.png|Wilba wearing a Thatch Pack.
+Thatch Pack Wormwood.png|Wormwood wearing a Thatch Pack.
+Thatch Pack Wheeler.png|Wheeler wearing a Thatch Pack.
+</gallery>
+
+
+Category:Backpacks
+Category:Craftable Items
+Category:Equipable Items
+Category:Containers
+Category:Survival Tab

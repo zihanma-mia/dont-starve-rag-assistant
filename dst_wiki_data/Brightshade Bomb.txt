@@ -1,0 +1,27 @@
+# Brightshade Bomb
+
+|tier = 30
+|planar damage = 200
+|stack = 20
+|spawnCode = "bomb_lunarplant"
+}}
+
+The '''Brightshade Bomb''' is a ranged Weapon Item exclusive to ''Don't Starve Together'', introduced in ''From Beyond''. It is crafted at the Brightsmithy with 4 Pure Brilliance, 4 Brightshade Husks and 1 Infused Moon Shard.
+
+Each craft of the Brightshade Bomb yields 6 bombs. Upon right-clicking with the Brightshade Bomb equipped, the Character will throw the bomb, dealing 200 Planar Damage to enemies and destroying any structures in the explosion. Planar damage pierces through the protection of worn Armor and Planar Entity Protection.
+
+  Tips 
+
+* In the same manner as the Scaled Flooring, each individual bomb can be deconstructed and thus duplicating the Infused Moon Shard, mass-producing the item even when the Moonstorm is not active.
+
+  Trivia 
+
+* Grazers are immune to Brightshade Bombs.
+* Regardless of if PvP is enabled or not, it cannot damage other players, but it can still damage the thrower. Because the bomb deals planar damage, this is enough to instantly kill even most armored Characters, only excluding ones with more than 200 HP or possessing significant planar protection.
+
+
+
+vi:Brightshade Bomb
+Category:From Beyond
+Category:Weapons
+Category:Planar Protection

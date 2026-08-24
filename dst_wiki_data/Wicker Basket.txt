@@ -1,0 +1,21 @@
+# Wicker Basket
+
+|resources =  
+|renew = No
+|spawnCode = "deflated_balloon_basket"
+}}
+
+
+The '''Wicker Basket''' is a naturally spawning Structure found in ''Hamlet''-compatible worlds. Only one spawns per world, and it can be Hammered to yield one Can of Silly String and Boards. It always spawns next to a Deflated Balloon. The Wicker Basket has its own Map icon, allowing it to be easily found later. It is the only way to build the Skyworthy outside of a ''Hamlet'' world.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Deflated Balloon + Wicker Basket.png|The Wicker Basket as it's found in the world alongside the Deflated Balloon.
+</gallery>
+
+
+vi:Wicker Basket
+Category:Naturally Spawning Objects
+Category:Structures
+Category:Flammable Objects
+Category:Non-Renewable

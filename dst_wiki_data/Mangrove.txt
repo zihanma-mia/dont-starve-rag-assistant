@@ -1,0 +1,21 @@
+# Mangrove
+
+|occasional=
+|rare=
+}}
+
+'''Mangroves''' are a Biome found in the ''Shipwrecked'' DLC.
+
+It is characterized by water covering a green terrain texture. It is considered an island biome, but the player must be on a boat or raft to navigate it. Both Grass Tufts and Mangrove Trees grow on this terrain and can only be accessed by boat. Water Beefalo and Shoals are usually found in or around this biome.
+
+The Grass growing in Mangrove Biomes will not wilt down during Dry Season and cannot be dug up or burnt.
+
+  Gallery 
+<gallery captionalign="center">
+Mangrove Water Beefalo Wolfgang Fishing Screenshot.jpg|Wolfgang fishing in a Mangrove biome.
+</gallery>
+
+
+
+es:Manglar
+Category:Shipwrecked

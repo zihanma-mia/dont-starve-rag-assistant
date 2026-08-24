@@ -1,0 +1,78 @@
+# Elder Mandrake
+
+&times;2'''
+|image = Elder Mandrake.png
+|spawnFrom = }}
+
+'''Elder Mandrake''' is a hostile Mob exclusive to the ''Hamlet'' DLC. They spawn from Mandrake Hills found in the Deep Rainforest biome on the island containing the Palace. When killed, they will drop two Living Logs. After being killed, they will respawn the next day.
+
+They are active during Dusk/Night, and will retreat to their Hills during the Day. During the Full Moon or Aporkalypse, Elder Mandrakes become neutral, their facial expression changes from a frown to a smile, and they can be befriended with raw Vegetables.
+
+A small group of Mandrakes can be found in the middle of a Set Piece containing three Mandrake Hills.
+
+They are considered innocent creatures and killing them will add 3 naughtiness points. When one is killed, nearby Mobs (including other Elder Mandrakes) will fall asleep.
+
+  Names 
+
+* Allium
+* Asclepias
+* Bambuseae
+* Betula
+* Brassica oleracea
+* Castanea
+* Cirsium arvense
+* Cornus
+* Cucumis sativus
+
+* Daucus carota
+* Fabaceae
+* Juniperus
+* Pisum sativum
+* Quercus
+* Rubus
+* Thymus
+* Trifolium
+
+
+  Quotes 
+
+'''Attacking'''
+* ROT!
+* SOIL!
+* COMPOST!
+* MOLD
+
+'''Attacking (Mandrake)'''
+* THIEF!
+* ROBBER!
+* CROOK!
+* CHEAT!
+
+'''Running away (giving up)'''
+* WHAT DOING?
+* TIRED
+* SLEEPY
+* WORN
+
+'''Running away (low health)'''
+* AWAY!
+* HURT!
+* HOME!
+* RUN!
+
+
+  Trivia 
+*The Elder Mandrake drop neither Mandrake nor Leafy Meat, may be its overly tough and heavily lignified body tissues, which is much like aged plants rich in lignin and cellulose that indigestible fro humans in reality.
+**For certain reasons, most players in the community are confused by this.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Image 077.png|Happy Elder Mandrake during Full Moon
+</gallery>
+
+
+vi:Elder Mandrake
+Category:Hostile Creatures
+Category:Nocturnals
+Category:Innocents
+Category:Talkers

@@ -1,0 +1,35 @@
+# Pepper
+
+The '''Pepper''' is a Vegetable Food item in Don't Starve Together.  Pepper can also be Farmed by planting Seeds for a chance of growing them or by using Pepper Seeds (Lumpy Seeds). When eaten raw, Pepper restores 9.5 Hunger. In addition, it reduces Health by 20 and Sanity by 15. They take 15 days to spoil and can also be used by Warly to produce Chili Flakes in the Portable Grinding Mill.
+
+ Roasted Pepper 
+
+'''Roasted Pepper''' is obtained by cooking a Pepper over a fire. It deducts 17 less Health and 5 less Sanity than the raw version and still takes 15 days to spoil.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+ Crock Pot Recipes 
+
+
+
+
+
+  Trivia 
+
+* Peppers were introduced in the Warly Character Update.
+
+
+Category:Health Loss
+Category:Sanity Loss
+Category:Perishables
+Category:Vegetables
+vi:Pepper
+zh:辣椒

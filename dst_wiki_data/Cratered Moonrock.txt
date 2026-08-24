@@ -1,0 +1,19 @@
+# Cratered Moonrock
+
+|tier = 2
+|stack = Does not stack
+|spawnCode = "moonrockcrater"
+|description = A rock for marking your territory.}}
+
+The '''Cratered Moonrock''' is a craftable ''Don't Starve Together'' item, introduced in ''A New Reign''. It is available in the Refined Materials Filter and requires an Alchemy Engine to craft.
+
+Its only purpose is to act as a socket for Gems, turning it into a Moonlens. The Iridescent Gem cannot be socketed.
+
+  Trivia 
+* Cratered Moonrocks were introduced in the ''East or West, Base is Best'' update.
+
+
+Category:Refine Tab
+Category:Refined Materials Filter
+Category:A New Reign
+pt:Cratered_Moonrock

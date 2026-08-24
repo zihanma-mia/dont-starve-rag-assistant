@@ -1,0 +1,39 @@
+# Moonrock Pengull
+
+25%;  50%
+|attackPeriod = 3
+|attackRange = 2.5
+|sanitydrain= -25/minute
+|walkSpeed = 0.75
+|lunarAligned = 1
+|spawnCode = "mutated_penguin"
+}}
+
+The '''Moonrock Pengull''' is a hostile Pengull variant exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates. It is found on the Lunar Island during Winter when a player walks near the Ocean.
+
+Being especially grotesque, these moon mutated Pengulls will drain Sanity when near and attack other Mobs similarly to Hounds. This excludes other Pengulls or Moonrock Pengulls.
+
+Just like normal Pengulls, they have a hunger bar that lasts for 12 days. They will take damage from starvation and will eventually die. The Moonrock Pengull drops Ice and Monster Meat upon being killed.
+
+  Trivia 
+
+* Moonrock Pengulls were introduced in the ''Turn of Tides'' update.
+* Due to its appearance and its drops, it can be inferred that its flesh has been replaced with ice.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Moonrock_Pengull_Walking_Animation.gif|Animation of a walking Moonrock Pengull.
+Moonrock_Pengull_Eating_Animation.gif|Animation of an eating Moonrock Pengull.
+Moonrock_Pengull_Sleeping_Animation.gif|Animation of a sleeping Moonrock Pengull.
+Turn_Of_Tides_Trailer_7.jpg|A Moonrock Pengull as seen in the ''Turn of Tides'' trailer.
+Art Stream 81 Moonrock Pengull.png|A Moonrock Pengull as seen in a drawing from Art Stream # 81.
+</gallery>
+
+
+
+vi:Moonrock Pengull
+Category:Hostile Creatures
+Category:Return of Them
+Category:Innocents
+Category:Don't Starve Together

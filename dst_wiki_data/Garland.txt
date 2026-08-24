@@ -1,0 +1,89 @@
+# Garland
+
+|ingredient1 = Petals
+|multiplier1 = 12
+|stack = Does not stack
+|sanityRestored = +1.33/min<br>(-1.33/min link=Wurt|24px)
+|spoil = 6 days
+|perk=Restores sanity over time.
+|droppedBy =  
+|soldBy =  ( &times;2) 
+|spawnCode = "flowerhat"
+|description = Something to soothe the nerves.}}
+
+The '''Garland''' is a wearable Dress item for the head slot. It requires 12 Petals to craft. It is easy to make and can help maintain Sanity early on, as it is available to craft from the beginning of the game.
+
+It restores 1.33 Sanity/min while worn, but in Don't Starve Together, Wurt loses 1.33 Sanity/min instead.
+
+The Garland spoils over time, like Food, spoiling 25% slower in Winter. When it is completely spoiled, it disappears without leaving any Rot. Its Sanity restoration stays constant over time despite the spoilage level of the Garland, meaning it does not need to be replaced until completely worn out.
+
+  Downloadable Content 
+In the ''Shipwrecked'' DLC, Garlands can be obtained from the Slot Machine.
+
+In the ''Hamlet'' DLC, Garlands can be bought for 2 Oincs at the Miss Sow's Floral Arrangements in the Pig City.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Holly Wreath Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Holly Wreath'''<br>''A jolly holly laurel to wear on your head. How winter-y!''<br>See ingame
+Ribbon Wreath Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Ribbon Wreath'''<br>''Get in the seasonal spirit by wreathing your head in lovely ribbons!''<br>See ingame
+Feathered Wreath Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Feathered Wreath'''<br>''This feather hat is so luxurious to the touch!''<br>See ingame
+Life Blossom Garland Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Life Blossom Garland'''<br>''This lovely wreath of Life Blossoms have lost their magic, but they still look divine.''<br>See ingame
+Thorned Laurel Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Thorned Laurel'''<br>''Laurels ought rest on you, not the other way around.''<br>See ingame
+</gallery>
+
+  Tips 
+
+* In all DLCs and ''Don't Starve Together'', wearing a Wet Garland is actually more damaging to Sanity than it is helpful. In the base game this is not an issue since items do not get wet.
+
+  Trivia 
+* The Garland was added in the ''Insanity!'' update.
+* The Garland was a fan suggestion.
+* Garlands used to be edible in the older versions of ''Don't Starve''.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Wendy and Garland Pig.png|Friendly Pig wearing a Garland.
+Screenshot 4.png|A Bunnyman wearing a Garland.
+File:Befriended Dangling Depth Dwellers wearing Garland.png|Friendly Dangling Depth Dwellers wearing a Garland. 
+Garland in Terraria.png|Garland in Terraria
+</gallery>
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Garland Wilson.png|Wilson wearing a Garland.
+Garland Willow.png|Willow wearing a Garland.
+Garland Wolfgang.png|Wolfgang wearing a Garland.
+Garland Wendy.png|Wendy wearing a Garland.
+Garland WX-78.png|WX-78 wearing a Garland.
+Garland Wickerbottom.jpg|Wickerbottom wearing a Garland.
+Garland Woodie.png|Woodie wearing a Garland.
+Garland Wes.png|Wes wearing a Garland.
+Garland Maxwell.png|Maxwell wearing a Garland.
+Garland Wagstaff.png|Wagstaff wearing a Garland.
+Garland Wigfrid.png|Wigfrid wearing a Garland.
+Garland Webber.png|Webber wearing a Garland.
+Garland Walani.png|Walani wearing a Garland.
+Garland Warly.png|Warly wearing a Garland.
+Garland Wilbur.png|Wilbur wearing a Garland.
+Garland Woodlegs.png|Woodlegs wearing a Garland.
+Garland Wilba.png|Wilba wearing a Garland.
+Garland Wormwood.png|Wormwood wearing a Garland.
+Garland Wheeler.png|Wheeler wearing a Garland.
+Garland Winona.png|Winona wearing a Garland.
+Garland Wortox.png|Wortox wearing a Garland.
+Garland Wurt.png|Wurt wearing a Garland.
+</gallery>
+
+
+__NOTOC__
+es:Corona de flores
+pl:Wianek
+vi:Vòng Hoa
+Category:Science
+Category:Sanity Boost
+Category:Hats
+Category:Equipable Items
+Category:Perishables
+Category:Dress Tab
+Category:Limited use
+Category:Non-Flammable

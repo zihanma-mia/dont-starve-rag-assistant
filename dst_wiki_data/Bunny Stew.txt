@@ -1,0 +1,43 @@
+# Bunny Stew
+
+'''Bunny Stew''' is a Crock Pot recipe exclusive to ''Don't Starve Together'' introduced in the ''An Eye for An Eye'' update. It requires 2 Ice and Meat with total value less than 1. Using 1 full meat value or higher, or using less than two Ice will result in Meatballs. It takes 10 seconds to cook and 10 Days to Spoil.
+
+When consumed, it restores 20 , 37.5  and 5 , and increases the player's perceived temperature by 1 degree per second for 5 seconds.
+
+  Prerequisites 
+
+* Requires: 400px|link=Meats
+* Requires: link=Ice
+* Excludes: 180px|link=Inedibles
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+  Tips 
+
+* Bunny Stew is an ideal dish for Winter, due to the scarcity of some foods and the abundance of ice in the form of Mini Glaciers. Because Bunny Stew heals the consumer and warms them up, it can be used to, paradoxically, save the player from Freezing to death.
+* While, on paper, Bunny Stew appears to be a recipe intended to prevent players from creating Meatballs with only one Morsels and three Ice, it is nonetheless a useful recipe for very cheaply restoring Health, if eggs and vegetables are not readily available for Pierogi.
+
+  Trivia 
+
+* [https://terraria.wiki.gg/wiki/Bunny_Stew Bunny Stew] is an item in ''Terraria''.
+* Wilson's quote ("''This one's luck has run out.''") is a reference to the tooltip in ''Terraria''.
+* Ironically, The Bunny Stew doesn’t necessarily require a morsel from rabbit.
+** Unlike the Wobster, the Rabbit can’t be put into the Crock Pot alive.
+
+
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Warmth
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

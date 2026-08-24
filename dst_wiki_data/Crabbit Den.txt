@@ -1,0 +1,23 @@
+# Crabbit Den
+
+'''Crabbit Dens''' are naturally occurring objects from the ''Shipwrecked'' DLC. Crabbits spawn from the dens, and roam near them during the day and run to their den at dusk. Unlike Rabbits, they do not go back to their dens when being chased, instead burrowing into Shifting Sands. Crabbits go to sleep when they are outside of their dens at night and may be attacked.
+
+Much like Rabbit Holes during Spring, most Crabbit Dens will collapse after the first rain in Monsoon Season, making Crabbits unavailable for the rest of the season.
+
+ Tips
+* Putting a Trap directly above a Crabbit Den will ensure a captured Crabbit most of the time.
+* To attack a Crabbit, the player can walk up to it during the day and let it run (without following it) until it stops. Once the Crabbit has stopped, the player can walk up to the Crabbit without it burrowing and kill it.
+* It is possible to force a Crabbit out of its den by digging the den up with a Shovel; however, this will destroy the den and prevent any more Crabbits from spawning there.
+* It is also possible to force a Crabbit out of its den by digging up the Shifting Sands or Sandy Piles.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Crab Den on land.png|Wilson and a Crab Den.
+</gallery>
+
+
+Category:Mob Housing
+Category:Diggable Objects
+Category:Mob Spawning Entities
+Category:Non-Renewable
+Category:Non-Flammable

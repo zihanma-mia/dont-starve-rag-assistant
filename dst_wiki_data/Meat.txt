@@ -1,0 +1,90 @@
+# Meat
+
+( &times;5) 
+|spawnCode1 = "meat"
+|spawnCode2 = "cookedmeat"
+|filter = 
+|ingredient1 = Morsel
+|multiplier1 = 3 ( only)|skill=}}
+:''This page is about the food item, for other uses see: Meats.''
+
+
+'''Meat''' is a Food item dropped by numerous fleshy creatures (Pigs, Beefalo, Deerclops etc.) It can be used to make the Ham Bat, or as an ingredient in multiple Crock Pot Recipes. It also can be dried on a Drying Rack for 2 days to make Jerky. Its less-filling alternative is a morsel, which only provides 12.5 hunger.
+
+''See general meat uses.''
+
+Cooked Meat
+
+'''Cooked Meat''' is Meat that has been cooked on a Campfire, Fire Pit, or Star. It can also be used in multiple Crock Pot recipes. Mobs that ordinarily drop Meat and die from being set on fire will drop Cooked Meat instead. Cooked Meat is required to make Meat Effigies.
+
+  Don't Starve Together 
+In ''Don't Starve Together'' Meat can be crafted by Wilson if he got "Transmute Icky Ⅰ"
+Drop Table
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Mob(s)/Structure(s)
+! scope="col" | Chance
+! scope="col" | Quantity
+|-
+|
+|75%
+37.5% (DST)
+|1
+|-
+|<br />
+|75%
+|1
+|-
+|<br />  <br /> <br /> <br /> 
+|100%
+|1
+|-
+|<br />  
+|100%
+|2
+|-
+|<br /> <br /> 
+|100%
+|3
+|-
+|<br />  <br /> <br /> 
+|100%
+|4
+|-
+| 
+|100%
+|6
+|-
+|  
+|100%
+|7
+|-
+|   <br />  
+|100%
+|8
+|}
+
+ Usage
+
+
+
+
+
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+A Little Rain Must Fall.jpg|Meats as seen in the poster for ''A Little Rain Must Fall'' update.
+</gallery>
+
+
+ 
+ru:Мясо
+fr:Viande
+vi:Thịt
+Category:Meats
+Category:Sanity Loss
+Category:Boss Dropped Items
+Category:Healing
+Category:Perishables
+Category:Non-Flammable

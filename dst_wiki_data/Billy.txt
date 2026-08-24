@@ -1,0 +1,86 @@
+# Billy
+
+'''Billy''' (or '''Billiam''') is a Mob exclusive to the The Gorge event in ''Don't Starve Together'' and Mumsy's son. He can be found in the city ruins area, selling various resource gathering equipment.
+__NOTOC__
+  Trading 
+Billy sells the following equipment:
+
+
+
+
+
+
+
+
+
+Anything bought by Wes costs one less Old Coin or Sapphire Medallion, except for items bought with Red Marks.
+
+  Quotes 
+
+
+'''Start, before first trade with Mumsy'''
+* "Go talk to my mum. Baa."
+* "Can you ask my mum before we play?"
+* "Go ask Mumsy if we can play. Baa."
+* "I'll only talk to you if Mumsy says it's okay."
+
+'''Idle, player nearby'''
+* "Our house used to be around here, baa."
+* "I like playing with the pebble crabs."
+* "Sammy was a goat before, like mum and I."
+* "Mumsy says my friends can't come out to play."
+* "I wish my bike still worked, baa."
+* "Mumsy tells me not to look at the sky."
+* "Pipton lets me have sweets, when Mumsy says it's okay."
+
+'''Successful trade'''
+* "We're friends now, right?"
+* "Baa, thanks!"
+* "Tradesies are fun."
+* "Baaaa! My favorite!"
+* "Oh, thanks!"
+* "Baa!"
+* "Mumsy says always to say "thank-you"."
+
+
+  Trivia 
+* The name Billy is a reference to billy goat, the name of a male goat.
+* When the event was first released, several characters' quotes implied that Billy was female. The quotes have since been changed.
+* Billy was originally designed to be a deer, as revealed in ''Rhymes with Play'' #201.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Watching Gnaw Gorge Cinematic.jpg|Billy as seen in The Gorge cinematic.
+Billy and Mumsy Loading Screen.png|Billy in a Vignette learning how to chop vegetables from his Mumsy.
+Gorge Thank You Item.png|The image accompanying the gift of a special Profile Frame for playing The Gorge, featuring Mumsy and Billy.
+Gorge Concept Art 8.png|Concept art of Billy from ''Rhymes with Play'' #201.
+</gallery>
+
+ Animations
+<gallery>
+
+File:Billy cheer loop.gif|cheer loop
+File:Billy give item.gif|give item
+File:Billy idle happy.gif|idle happy
+File:Billy idle loop down.gif|idle loop down
+File:Billy idle loop side.gif|idle loop side
+File:Billy idle loop up.gif|idle loop up
+File:Billy walk loop down.gif|walk loop down
+File:Billy walk loop side.gif|walk loop side
+File:Billy walk loop up.gif|walk loop up
+
+</gallery>
+
+ Sounds
+{| class="wikitable"
+|Billy's voice.
+|File:Gorge Billy Voice.ogg
+|}
+
+
+vi:Billy
+Category:Mobs
+Category:Lore
+Category:Events
+Category:Talkers
+Category:Passive Creatures

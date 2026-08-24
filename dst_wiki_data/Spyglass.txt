@@ -1,0 +1,54 @@
+# Spyglass
+
+<br>Ocean ()<br> (exchanged for )<br>( )}}
+
+The '''Spyglass''' is a craftable Nautical Tab Item in the ''Shipwrecked'' DLC. It requires a Science Machine to prototype and is crafted using 1 Empty Bottle, 1 Pig Skin, and 1 Gold Nugget. It is also a reward from the Yaarctopus in exchange for Ceviche.
+
+When equipped, it can be peered through to reveal a cone-shaped portion of the map in the direction the player clicks with Right Mouse Button (RMB).
+
+The range Spyglass will reveal changes by the time of Day, farthest being during day time. The range is also reduced on boats, and during Hurricane Season.
+__NOTOC__
+
+Super Spyglass
+
+|stack = Does not stack
+|spawnCode = "supertelescope"
+|description = See across more sea.}}
+
+The '''Super Spyglass''' is a better version of the Spyglass with doubled map reveal range. It can be crafted using a Spyglass, an Eye of the Tiger Shark and a Gold Nugget. It requires a Science Machine to prototype and can be blown away by Strong Winds.
+
+The range reduction while on a boat doesn't apply to it, but the range is still affected by the time of day.
+
+Either version can be found in X Marks the Spot treasure chests.
+
+32px Downloadable Content 
+In the ''Hamlet'' DLC, there is a chance for Spyglass to spawn in a Secret Bandit Camp. 
+
+  Usage 
+
+
+  Tips 
+* The distance revealed by the Spyglass can be sailed in a short amount of time with boats, so it is recommended to use it to peek towards other directions that the player does not travel into.
+
+  Bugs 
+* On console editions, having a Boat Lantern equipped prevents the use of Spyglasses while at sea. Removing the lantern will allow normal use of the spyglass. This bug also affects other hand-held equipment that have a cursor (such as the Volcano Staff) from being used while on a boat.
+
+  Trivia 
+thumb|Old Super Spyglass icon.
+* The art for the Super Spyglass was changed in the ''Eye of the Tiger Shark'' update to reflect it being craftable with an Eye of the Tiger Shark.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Spyglass Range Comparison.jpg|Range Comparison<br>(Normal Spyglass on the left and Super Spyglass on the right)
+Spyglass Wilson.png|Wilson holding a Spyglass.
+Super Spyglass Wilson.png|Wilson holding a Super Spyglass.
+Wilson using Spyglass.png|Wilson using a Spyglass.
+Wilson using Super Spyglass.png|Wilson using a Super Spyglass.
+Walani_Using_Super_Spyglass_Trailer.jpg|Walani using a Super Spyglass, as seen in the ''Shipwrecked'' trailer.
+SW Update Eye of the Tiger Shark.png|Super Spyglass as seen in the poster for the ''Eye of the Tiger Shark'' update.
+</gallery>
+
+
+Category:Nautical Tab
+Category:Limited use
+Category:Non-Flammable

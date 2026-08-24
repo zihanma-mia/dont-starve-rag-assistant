@@ -1,0 +1,29 @@
+# Wildbore House
+
+|biome = Beach
+|spawnCode = "wildborehouse"
+|description = Pig out!}}
+
+'''Wildbore Houses''' replace Pig Houses in the ''Shipwrecked'' DLC. They are occasionally encountered in the Beach biome. Each house contains a single Wildbore, which will roam around the house during day time. A new Wildbore will spawn from the house in 4 days, if the previous occupant is killed. Similar to Pig Houses, Wildbore Houses emit light at night if they are occupied, but it will go out if the player gets too close to the house. The houses can be crafted using 8 Bamboos, 5 Palm Leaves, and 4 Pig Skins, and requires the Alchemy Engine to prototype.
+
+Similar to Pigs, Wildbores will always head to their houses at dusk, unless they are in combat when the day changes to dusk. Unlike Pigs, Wildbores will attempt to protect their houses if they see the player destroying it with a Hammer.
+
+If a ''Shipwrecked''-compatible world is created, there is a small chance of having several Wildbore Houses spawn within a Pig Village, making them accessible in worlds that have not been connected to a ''Shipwrecked'' world.
+
+  Trivia 
+* In the pre-release version of ''Shipwrecked'', Strong Winds could destroy Wildbore Houses. This behavior has been removed from the game in the ''Seas the Day'' update.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Wildbore House Burnt.png|A burnt Wildbore House.
+Wildborehouses.jpg|A group of Wildbore Houses in a ''Reign of Giants'' world.
+</gallery>
+
+
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Naturally Spawning Objects
+Category:Structures
+Category:Flammable Objects
+Category:Craftable Structures
+Category:Structures Tab

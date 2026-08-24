@@ -1,0 +1,28 @@
+# Eye of the Tiger Shark
+
+|hpRestored = 60
+|hungerRestored = 75
+|sanityRestored = -15
+|spoil = Does not spoil}}
+
+The '''Eye of the Tiger Shark''' is a Food Item introduced in the ''Shipwrecked'' DLC. It is dropped by the Tiger Shark and can be used to craft the Super Spyglass. When eaten, it will restore 60 Health, and 75 hunger at the cost of 15 Sanity. It is considered Meat, therefore if left on the ground, nearby Wildbores, Spiders and Snakes will be attracted to it and will eat it.
+
+  Usage 
+
+
+  Tips
+* If the player wishes to deliberately spawn Crocodogs or Sea Hounds, dropping the Eye of the Tiger Shark in the ocean repeatedly is the quickest way of doing so due to its high hunger value. Each time it is dropped, there is a 37.5% chance of spawning the mobs.
+
+  Trivia 
+* The name might be a reference to the song ''Eye of the Tiger''.
+* Food-wise, this item can be considered the ''Shipwrecked'' counterpart to the Deerclops Eyeball.
+
+
+
+ru:Глаз тигровой акулы
+Category:Food
+Category:Mob Dropped Items
+Category:Sanity Loss
+Category:Boss Dropped Items
+Category:Meats
+Category:Healing

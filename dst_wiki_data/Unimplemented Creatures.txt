@@ -1,0 +1,1023 @@
+# Unimplemented Creatures
+
+32px Chicken 
+
+The '''Chicken''' is an unimplemented, yet fully functional Mob in the ''Hamlet'' DLC. It can be spawned via console using the code <code>"chicken"</code>. The Chicken is passive and drops a Drumstick upon death. It also has an unused animation for flying up and down similar to Moslings. 
+
+
+
+ 32px Clockwork Boats
+The game's data contains art assets of mobs that resemble the Clockwork Bishop and Clockwork Rook, except with boats for bodies. Their animations reveal that they were meant to use the same attacks as their land equivalents. These are similar to how the Floaty Boaty Knight is the ''Shipwrecked'' DLC's equivalent of a Clockwork Knight.
+ Floaty Boaty Bishop 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Floaty Boaty Bishop.png
+Floaty Boaty Bishop textures.png
+Floaty Boaty Bishop atk down.gif|atk down
+Floaty Boaty Bishop atk side.gif|atk side
+Floaty Boaty Bishop atk up.gif|atk up
+Floaty Boaty Bishop frozen.gif|frozen
+Floaty Boaty Bishop frozen pst.gif|frozen pst
+Floaty Boaty Bishop hit.gif|hit
+Floaty Boaty Bishop idle down.gif|idle down
+Floaty Boaty Bishop idle side.gif|idle side
+Floaty Boaty Bishop idle up.gif|idle up
+Floaty Boaty Bishop sleep.gif|sleep
+Floaty Boaty Bishop sleep pre.gif|sleep pre
+Floaty Boaty Bishop sleep pst.gif|sleep pst
+Floaty Boaty Bishop taunt.gif|taunt
+Floaty Boaty Bishop walk down.gif|walk down
+Floaty Boaty Bishop walk side.gif|walk side
+Floaty Boaty Bishop walk up.gif|walk up
+Floaty Boaty Bishop death.gif|death
+Shipwrecked Concept Art 2.jpg|Concept art from 2016 of the nautical Bishop and Rook.
+</gallery>
+
+ Floaty Boaty Rook 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Floaty Boaty Rook.png
+Floaty Boaty Rook textures.png
+Floaty Boaty Rook atk down.gif|atk down
+Floaty Boaty Rook atk side.gif|atk side
+Floaty Boaty Rook atk up.gif|atk up
+Floaty Boaty Rook walk down.gif|walk down
+Floaty Boaty Rook walk side.gif|walk side
+Floaty Boaty Rook walk up.gif|walk up
+Floaty Boaty Rook frozen.gif|frozen
+Floaty Boaty Rook frozen pst.gif|frozen pst
+Floaty Boaty Rook hit.gif|hit
+Floaty Boaty Rook paw down.gif|paw down
+Floaty Boaty Rook paw side.gif|paw side
+Floaty Boaty Rook paw up.gif|paw up
+Floaty Boaty Rook gore down.gif|gore down
+Floaty Boaty Rook gore side.gif|gore side
+Floaty Boaty Rook gore up.gif|gore up
+Floaty Boaty Rook sleep.gif|sleep
+Floaty Boaty Rook sleep pre.gif|sleep pre
+Floaty Boaty Rook sleep pst.gif|sleep pst
+Floaty Boaty Rook idle down.gif|idle down
+Floaty Boaty Rook idle side.gif|idle side
+Floaty Boaty Rook idle up.gif|idle up
+Floaty Boaty Rook taunt.gif|taint
+Floaty Boaty Rook death.gif|death
+Shipwrecked Concept Art 2.jpg|Concept art from 2016 of the nautical Bishop and Rook.
+</gallery>
+
+Maxwell's Head
+
+'''Maxwell's Head''' is an unimplemented feature. Its original purpose was to speak to the player while they go through Adventure Mode.<ref>[https://forums.kleientertainment.com/forums/topic/38818-fireside-chats-with-a-video-game-designer-july-22-2014/?do=findComment&comment=515190 Bryce on the Forums] (Page 2): "The head was originally made as a way for Maxwell to speak to you as you moved through the adventure levels. I think some of the strings are still in the strings.lua file under "MAXWELL_ADVENTURE_HEAD"." Posted on July 23, 2014.</ref> Upon being spawned via the console, Maxwell's Head will say, "You forgot to set a speech", and then, "Go do it.", using Maxwell's speech sound files. Its spawn code is <code>"maxwellhead"</code>. Unimplemented Adventure Mode speech lines for Maxwell's Head can be found in the game's strings.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Maxwell_Head.png
+Maxwell's Head.jpg
+</gallery>
+
+'''''Quotes'''''
+
+Archipelago
+* "Fine. Just remember that you chose this."
+
+Checkmate
+* "We're not so different, you and I."
+* "That's why I brought you here."
+* "That's why I brought all of them here."
+* "Oh, did you think you were the first?"
+* "HA!"
+* "It's just that..."
+* "I've become accustomed to winning."
+
+ 32px Peep Hen 
+
+
+
+
+
+
+The '''Peep Hen''' is an unimplemented Mob in the ''Hamlet'' DLC that can be spawned via console using the code <code>"peekhenspawner"</code>. It acts similar to Buzzards by circling the skies and swooping down to gather food, attacking the player if they try to steal it from them. It also uses the Buzzard's sounds. Character quotes imply that the Peep Hen may be related to the Peagawk.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Peekhen.png
+Peekhen textures.png
+Peep Hen Hamlet.png
+Peep Hen Shadow.png
+Peep Hen atk down.gif|atk down
+Peep Hen atk side.gif|atk side
+Peep Hen atk up.gif|atk up
+Peep Hen caw.gif|caw
+Peep Hen death.gif|death
+Peep Hen flap loop.gif|flap loop
+Peep Hen glide.gif|glide 
+Peep Hen hit.gif|hit
+Peep Hen hop down.gif|hop down
+Peep Hen hop side.gif|hop side
+Peep Hen hop up.gif|hop up
+Peep Hen idle down.gif|idle down
+Peep Hen idle side.gif|idle side
+Peep Hen idle up.gif|idle up
+Peep Hen peck.gif|peck
+Peep Hen land.gif|land
+Peep Hen sleep loop.gif|slee loop
+Peep Hen takeoff diagonal.gif|takeoff diagonal
+Peep Hen takeoff vertical.gif|takeoff vertical
+Peep Hen taunt.gif|taint
+</gallery>
+
+32px Piglets
+'''Piglets''' are unimplemented mobs exclusive to the ''Hamlet'' DLC.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Piglet piglet 000 anim 000.png.eb1461f58926f4891bdfbee5ba1a16ef.png
+Piglet piglet 000 anim 001.png.e02c1481b910d71f9c569e5e85632e63.png
+Piglet piglet 001 anim 001.png.a5e496f20574b88d65a81916822536c1.png
+Piglet piglet 001 anim 000.png.fe784cfcd6253606d3a022e20daf9cbb.png
+Piglet piglet 002 anim 001.png.608ffc3a86e99e42b6985f3664d41cce.png
+Piglet piglet 002 anim 000.png.62aea1ee89b55006fecc5627ba0dbede.png
+Piglet piglet anim 000.png.2b52f34135792b4b63715b49f0081ac0.png
+Piglet piglet anim 001.png.6f855b0e7bd56a375dcac7c560bdda9a.png
+</gallery>
+
+
+32px Poison Frog
+
+The '''Poison Frog''' is an unimplemented Mob in the ''Shipwrecked'' DLC, that can be spawned into the game using the spawn code <code>"frog_poison"</code>. Poison Frogs are fully functional, able to Poison the player and other mobs by attacking them, and have their own texture. A similar Mob, the Poison Dartfrog, was introduced in the ''Hamlet'' DLC, overriding the existing prefab.
+<gallery columns="dynamic" position="center" captionalign="center" widths="70" spacing="small" hideaddbutton="true" bordersize="none">
+Frog Poison.png
+</gallery>
+
+32px Kelpy 
+The '''Kelpy''' is an unimplemented Mob in the ''Shipwrecked'' DLC. Art assets for the creature can be found in the game's data under the name <code>"kelpy"</code>. There is also concept art from 2016.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" spacing="small" hideaddbutton="true" bordersize="none">
+Seaweed Monster.png
+Seaweed Monster textures.png
+Shipwrecked Concept Art 1.jpg|Concept art of the Sea Weed Monster from 2016.
+
+File:Kelpy basic.thumb.gif.2c518ca3a6906c8441eeaff75a255597.gif|idle down
+Kelpy idle loop side.gif|idle side
+Kelpy idle loop up.gif|idle up
+File:Kelpy basic walk down.thumb.gif.1b287203356cbed021ac7934b3ea48fb.gif|walk dowm
+Kelpy walk side.gif|walk side
+Kelpy walk up.gif|walk up
+
+Kelpy atk down.gif|atk down
+Kelpy atk side.gif|atk side
+Kelpy atk up.gif|atk up
+
+
+Kelpy death.gif|death
+
+Kelpy hit down.gif|hit down
+Kelpy hit side.gif|hit side
+Kelpy hit up.gif|hit up
+
+Kelpy taunt.gif|taunt
+
+Klepy sleep.gif|sleep
+Klepy sleep pre.gif|sleep pre
+Klepy sleep pst.gif|sleep pst
+</gallery>
+
+
+Shopkeeper
+The '''Shopkeeper''' is an unimplemented feature that can be spawned using the console. It was intended to be an in-game vendor that players could buy recipes and resources from, but ultimately the concept was shelved because it "ruined the mood" of the game.<ref>[https://forums.kleientertainment.com/forums/topic/8751-complete-list-of-files-which-are-unimplemented-in-dont-starve/?tab=comments#comment-76889 Kevin Forbes on the Forums]: "The shop files were for in-game vendors who would sell you recipes and resources. Thankfully we decided against that idea Soon after seeing it in game. They totally ruined the mood." Posted on February 11, 2013.</ref>
+
+Clicking on the Shopkeeper will result in crashing the game. Its spawncode is <code>"basic_shop"</code>, however, it was removed in the ''Reign of Giants'' DLC. There are textures for several different shops in the game files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Shopkeeper.png
+Shop tool.png
+Shop survival.png
+Shop pig.png
+Shop farm.png
+Shopkeeper team.png
+Shopkeeper icon.png
+Official game screenshots from early builds of the game Shop.png|Shop menu from official game screenshots of early builds of the game which could be related with Shopkeeper
+</gallery>
+ Survival Shop 
+Copy of Basic Shop but with HD textures
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Basic Shop.png|Basic Shop
+Survivol Shop.png|Survival Shop
+Survivol Shop idle.gif|idle
+Survivol Shop purchase.gif|purchase
+Survivol Shop symbol.png|symbol
+</gallery>
+ Farm Shop 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Farm Shop.png
+</gallery>
+ Pig Shop 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Pig  Shop.png
+</gallery>
+ Tools Shop 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Tools Shop.png
+</gallery>
+
+ 32px Snap Dragon 
+
+The '''Snap Dragon''' is an unimplemented Mob in the ''Hamlet'' DLC that can be spawned via console using the code <code>"snapdragon"</code>. It is a neutral Mob spawning Flowers every so often. It is not fully functional yet as it uses the Beefalo's sound effects and crashes the game upon attacking.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Snapdragon.png
+Snapdragon textures.png
+SnapDragon Hamlet.png
+Snapdragon idle.gif|idle
+Snapdragon walk.gif|walk
+Snapdragon taunt and atk.gif|taunt and atk
+Snapdragon hit and sleep.gif|hit and sleep
+Snapdragon death.gif|death
+</gallery>
+
+32px Treeguards
+In the game files of ''Don't Starve'', art assets of a Treeguard resembling a Jungle Tree can be found. Concept art from 2016 shows that there was also Mangrove Treeguards being considered. In addition, there is concept art of a "Treeguard" that more closely resembles Krampus wearing a cloak of nautical plant life.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" spacing="small" hideaddbutton="true" bordersize="none">
+Jungle Tree Guard.png
+Jungle Tree Guard textures.png
+Shipwrecked Concept Art 8.jpg|Concept art from 2016 of Mangrove and Jungle Tree Treeguards.
+Shipwrecked Concept Art 7.jpg|Concept art from 2016 of a "Treeguard".
+Jungle Tree Guard idle down.gif|idle down
+Jungle Tree Guard idle side.gif|idle side
+Jungle Tree Guard idle up.gif|idle up
+
+Jungle Tree Guard death.gif|death
+Jungle Tree Guard panic.gif|panic
+
+Jungle Tree Guard transfrom from tree.gif| transfrom from tree
+Jungle Tree Guard transfrom from tree mad.gif| transfrom from tree mad
+Jungle Tree Guard transfrom to tree.gif| transfrom to tree
+
+Jungle Tree Guard atk down.gif|atk down
+Jungle Tree Guard atk side.gif|atk side
+Jungle Tree Guard atk up.gif|atk up
+
+Jungle Tree Guard hit down.gif|hit down
+Jungle Tree Guard hit side.gif|hit side
+Jungle Tree Guard hit up.gif|hit up
+
+Jungle Tree Guard pluck.gif|pluck
+
+
+Jungle Tree Guard throw down.gif|throw down
+Jungle Tree Guard throw side.gif|throw side
+Jungle Tree Guard throw up.gif|throw up
+
+Jungle Tree Guard throw down pre.gif|throw down pre
+Jungle Tree Guard throw side pre.gif|throw side pre
+Jungle Tree Guard throw up pre.gif|throw up pre
+
+Jungle Tree Guard walk down.gif|walk down
+Jungle Tree Guard walk side.gif|walk side
+Jungle Tree Guard walk up.gif|walk up
+</gallery>
+
+32px Zeb
+
+The '''Zeb''' is an unimplemented, yet fully functional Mob in the ''Hamlet'' DLC. It can be spawned via console using the code <code>"zeb"</code>. The Zeb is neutral and uses the Clockwork Knight's animations and attack, however, it has its own sound files. The scripting implies Zeb were meant to live in herds similar to Volt Goats.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Zeb.png
+Zeb textures.png
+Zeb Hamlet.png
+</gallery>
+
+32px Prism Peagawk
+The '''Prism Peagawk''' is an unimplemented Mob in the ''Hamlet'' DLC. Can drop Prism Peagawk Plume.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Peagawk Prism.png
+Peagawk Prism Hit.gif|hit
+Peagawk Prism Take.gif|take
+Peagawk Prism Misc.gif|misc
+Peagawk Prism Emerge.gif|misc
+Peagawk Prism Old Texture.png|Early texture
+</gallery>
+
+ 32px Unnamed Bird Mob (Sporkbill) 
+Art assets for an unused bird type resembling a Spoonbill are found in the ''Hamlet'' animation files under the name "toucan_hamlet_build".
+
+
+32px Otter 
+The '''Otter''' model and texture was found in the ''Don't Starve: Newhome'' beta files. The '''Otter''' sounds was found in the '''Don't Starve Together''' Hook, Line, & Inker update sounds file. This creature is no longer unimplimented, as it has finally been added to Don't Starve Together as the Marotter.
+
+
+{| align="center" border="0" cellpadding="10" cellspacing="20" class="article-table mw-collapsible mw-collapsed" style="width: 375px;
+!colspan="4" |        Otter sounds
+|-
+|Otter taunt 1
+|File:Otter 1 voice.mp3
+|-
+|Otter taunt 2
+|File:otter 2 voice.wav
+|-
+|Otter taunt 3
+|File:otter 3 voice.mp3
+|-
+|Otter sleep loop out 1
+|File:Otter sleep loop out1.wav
+|-
+|Otter sleep loop out 2
+|File:Otter sleep loop out2.wav
+|-
+|Otter sleep loop out 3
+|File:Otter sleep loop out3.wav
+|-
+|Otter sleep loop out 4
+|File:Otter sleep loop out4.wav
+|-
+|Otter sleep loop out 5
+|File:Otter sleep loop out5.wav
+|-
+|Otter sleep loop out 6
+|File:Otter sleep loop out6.wav
+|-
+|Otter sleep loop out 7
+|File:Otter sleep loop out7.wav
+|-
+|Otter sleep loop out 8
+|File:Otter sleep loop out8.wav
+|-
+|Otter sleep loop out 9
+|File:Otter sleep loop out9.wav
+|-
+|Otter sleep loop out 10
+|File:Otter sleep loop out10.wav
+|-
+|Otter sleep loop in 1
+|File:Otter sleep loop in1.wav
+|-
+|Otter sleep loop in 2
+|File:Otter sleep loop in2.wav
+|-
+|Otter sleep loop in 3
+|File:Otter sleep loop in3.wav
+|-
+|Otter sleep loop in 4
+|File:Otter sleep loop in4.wav
+|-
+|Otter sleep loop in 5
+|File:Otter sleep loop in5.wav
+|-
+|Otter sleep loop in 6
+|File:Otter sleep loop in6.wav
+|-
+|Otter hit 1
+|File:Otter hit1.wav
+|-
+|Otter hit 2
+|File:Otter hit2.wav
+|-
+|Otter hit 3
+|File:Otter hit3.wav
+|-
+|Otter hit 4
+|File:Otter hit4.wav
+|-
+|Otter hit 5
+|File:Otter hit5.wav
+|-
+|Otter hit 6
+|File:Otter hit6.wav
+|-
+|Otter hit 7
+|File:Otter hit7.wav
+|-
+|Otter hit 8
+|File:Otter hit8.wav
+|-
+|Otter hit 9
+|File:Otter hit9.wav
+|-
+|Otter hit 10
+|File:Otter hit10.wav
+|-
+|Otter hit 11
+|File:Otter hit11.wav
+|-
+|Otter hit 12
+|File:Otter hit12.wav
+|-
+|Otter hit 13
+|File:Otter hit13.wav
+|-
+|Otter death 1
+|File:Otter death1.wav
+|-
+|Otter death 2
+|File:Otter death2.wav
+|-
+|Otter death 3
+|File:Otter death3.wav
+|-
+|Otter death 4
+|File:Otter death4.wav
+|-
+|Otter death 5
+|File:Otter death5.wav
+|-
+|Otter attack 1
+|File:Otter attack1.wav
+|-
+|Otter attack 2
+|File:Otter attack2.wav
+|-
+|Otter attack 3
+|File:Otter attack3.wav
+|-
+|Otter attack 4
+|File:Otter attack4.wav
+|-
+|Otter attack 5
+|File:Otter attack5.wav
+|-
+|Otter attack 6
+|File:Otter attack6.wav
+|-
+|Otter attack 7
+|File:Otter attack7.wav
+|-
+|Otter attack 8
+|File:Otter attack8.wav
+|}
+
+{| align="center" border="0" cellpadding="10" cellspacing="20" class="article-table mw-collapsible mw-collapsed" style="width: 375px;
+!colspan="4" |        Background Otter sounds
+|-
+|Otter taunt 1
+|File:Background Otter 1 taunt.wav
+|-
+|Otter taunt 2
+|File:Background Otter 2 taunt.wav
+|-
+|Otter taunt 3
+|File:Background Otter 3 taunt.wav
+|-
+|Otter taunt 4
+|File:Background Otter 4 taunt.wav
+|-
+|Otter taunt 5
+|File:Background Otter 5 taunt.wav
+|-
+|Otter taunt 6
+|File:Background Otter 6 taunt.wav
+|-
+|Otter sleep pre 1
+|File:Background Otter sleep pre1.wav
+|-
+|Otter sleep pre 2
+|File:Background Otter sleep pre2.wav
+|-
+|Otter sleep pre 3
+|File:Background Otter sleep pre3.wav
+|-
+|Otter sleep pre 4
+|File:Background Otter sleep pre4.wav
+|-
+|Otter sleep pre 5
+|File:Background Otter sleep pre5.wav
+|-
+|Otter footstep 1
+|File:Background Otter footstep1.wav
+|-
+|Otter footstep 2
+|File:Background Otter footstep2.wav
+|-
+|Otter footstep 3
+|File:Background Otter footstep3.wav
+|-
+|Otter footstep 4
+|File:Background Otter footstep4.wav
+|-
+|Otter footstep 5
+|File:Background Otter footstep5.wav
+|-
+|Otter footstep 6
+|File:Background Otter footstep6.wav
+|-
+|Otter footstep 7
+|File:Background Otter footstep7.wav
+|-
+|Otter footstep 8
+|File:Background Otter footstep8.wav
+|-
+|Otter footstep 9
+|File:Background Otter footstep9.wav
+|-
+|Otter footstep 10
+|File:Background Otter footstep10.wav
+|-
+|Otter eat pst 1
+|File:Background Otter eat pst1.wav
+|-
+|Otter eat pst 2
+|File:Background Otter eat pst2.wav
+|-
+|Otter eat pst 3
+|File:Background Otter eat pst3.wav
+|-
+|Otter eat pst 4
+|File:Background Otter eat pst4.wav
+|-
+|Otter eat pst 5
+|File:Background Otter eat pst5.wav
+|-
+|Otter eat pst 6
+|File:Background Otter eat pst6.wav
+|-
+|Otter eat pre 1
+|File:Background Otter eat pre1.wav
+|-
+|Otter eat pre 2
+|File:Background Otter eat pre2.wav
+|-
+|Otter eat pre 3
+|File:Background Otter eat pre3.wav
+|-
+|Otter eat pre 4
+|File:Background Otter eat pre4.wav
+|-
+|Otter eat pre 5
+|File:Background Otter eat pre5.wav
+|-
+|Otter death woosh 1
+|File:Otter death woosh1.wav
+|-
+|Otter death woosh 2
+|File:Otter death woosh2.wav
+|-
+|Otter death woosh 3
+|File:Otter death woosh3.wav
+|-
+|Otter death woosh 4
+|File:Otter death woosh4.wav
+|-
+|Otter death woosh 5
+|File:Otter death woosh5.wav
+|-
+|Otter death impact 1
+|File:Otter death impact1.wav
+|-
+|Otter death impact 2
+|File:Otter death impact2.wav
+|-
+|Otter death impact 3
+|File:Otter death impact3.wav
+|-
+|Otter death impact 4
+|File:Otter death impact4.wav
+|-
+|Otter death impact 5
+|File:Otter death impact5.wav
+|-
+|Otter bite 1
+|File:Otter bite1.wav
+|-
+|Otter bite 2
+|File:Otter bite2.wav
+|-
+|Otter bite 3
+|File:Otter bite3.wav
+|-
+|Otter bite 4
+|File:Otter bite4.wav
+|-
+|Otter bite 5
+|File:Otter bite5.wav
+|-
+|Otter bite 6
+|File:Otter bite6.wav
+|-
+|Otter bite 7
+|File:Otter bite7.wav
+|-
+|Otter attack 1
+|File:Background Otter attack1.wav
+|-
+|Otter attack 2
+|File:Background Otter attack2.wav
+|-
+|Otter attack 3
+|File:Background Otter attack3.wav
+|-
+|Otter attack 4
+|File:Background Otter attack4.wav
+|-
+|Otter attack 5
+|File:Background Otter attack5.wav
+|-
+|Otter attack 6
+|File:Background Otter attack6.wav
+|-
+|Otter attack 7
+|File:Background Otter attack7.wav
+|-
+|Otter attack 8
+|File:Background Otter attack8.wav
+|-
+|Otter attack 9
+|File:Background Otter attack9.wav
+|-
+|Otter attack 10
+|File:Background Otter attack10.wav
+|-
+|Otter attack 11
+|File:Background Otter attack11.wav
+|-
+|Otter attack 12
+|File:Background Otter attack12.wav
+|}
+
+ Wubbin 
+The '''Wubbin''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+32px Wargfant 
+The '''Wargfant''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+ 32px Grotto Mowlth 
+The '''Mowlth''' found in the ''Don't Starve: Newhome'' beta files.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Mowlth.png
+Mowlth idle down.gif|idle down
+Mowlth idle side.gif|idle side
+Mowlth idle up.gif|idle up
+Mowlth run down.gif|run down
+Mowlth run side.gif|run side
+Mowlth run up.gif|run up
+Mowlth walk down.gif|walk down
+Mowlth walk side.gif|walk side
+Mowlth walk up.gif|walk up
+</gallery>
+
+32px Grotto Grub 
+The '''Grub''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+
+ 32px Grotto Bug Lamp 
+The '''Bug Lamp''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Grotto Bug Lamp.png
+Grotto Bug Lamp idle.gif|idle
+</gallery>
+
+32px Sea Anemone
+The '''Sea Anemone''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+
+ 32px Giant Edge Hand 
+The '''Giant Edge Hand''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+ Puffer 
+The '''Puffer''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+ Snowman 
+The '''Snowman''' is an unimplemented, craftable mob originally planned as part of the winter update for ''Don't Starve''. The first mention in game files dates back to February 26, 2013 with the release of the "A Winter's Tale" update. After about a year, it was completely removed from the game files. It would have been capable of throwing snowballs.<ref>[https://forums.kleientertainment.com/ipb4/index.php?app=forums&module=forums&controller=topic&id=9488&tab=comments#comment-82934 Kevin in the thread Upcoming Winter Stuff]: "There are three more working days left for the Winter update. Here are some frosty things that we've been working on:Periodic snow + ground accumulation.Warmth mechanic (like dapperness, but you can freeze to death).Scottish Walrus Nobleman Father and Son Hunting Party.Deerclops.Ice Hounds.Stuff that might have to wait for the next update:Pengull swarms.Angry, craftable snowmen who throw snowballs.Fun times!" February 16, 2013.</ref> It was later planned to be added to the game post launch.<ref>[http://archive.li/OfRbm Archive of forum thread "What the Devs said during the live stream"]: "There will be a snowman (Probably post launch)" March 11, 2013</ref>
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Snowman atk down.gif|atk down
+Snowman atk side.gif|atk side
+Snowman atk up.gif|atk up
+Snowman dead.gif|death
+Snowman hit.gif|hit
+
+
+Snowman idle.gif|idle down
+Snowman idle side.gif|idle side
+Snowman idle up.gif|idle up
+
+
+Snowman shoot down.gif|shoot down
+Snowman shoot side.gif|shoot side
+Snowman shoot up.gif|shoot up
+
+
+Snowman sleep.gif|sleep
+Snowman sleep pre.gif|sleep pre
+Snowman sleep pst.gif|sleep pst
+
+Snowman appear.gif|appear
+Snowman taunt.gif|taunt
+Snowman.png|txture
+Snowball pile.png|pile (dead)
+Snowball.png|snowball
+Snowball texture.png|snowball texture
+</gallery>
+
+ 32px Cyber ​​Pig 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Cyber ​​Pig.png
+</gallery>
+
+ 32px Guard Pigs 
+Unused guard pigs in the game.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Unused guard pigs1.png
+Unused guard pigs2.png
+Unused guard pigs3.png
+</gallery>
+
+ 32px Brightmare Alterego 
+The '''Brightmare Alterego''' was found in the ''Don't Starve: Newhome'' beta files. It looks like the creature had to parody the player in some way. Files of all implemented gestalts in DST are marked with "brightmare", so this seems to be related.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Brightmare Alterego in game.gif|in game
+Brightmare Alterego in game2.gif|in game
+Brightmare Alterego Texture.png|texture
+Brightmare Alterego.png
+Brightmare Alterego emerge fast.gif|emerge fast
+Brightmare Alterego emerge slow.gif|emerge slow
+Brightmare Alterego idle down.gif|idle down
+Brightmare Alterego idle side.gif|idle side
+Brightmare Alterego idle up.gif|idle up
+Brightmare Alterego walk down.gif|walk down
+Brightmare Alterego walk side.gif|walk side
+Brightmare Alterego walk up.gif|walk up
+Brightmare Alterego posess player.gif|posess player
+Brightmare Alterego melt.gif|melt
+</gallery>
+
+ 32px Brightmare Amoeba 
+The '''Brightmare Amoeba''' was found in the ''Don't Starve: Newhome'' beta files. Files of all implemented gestalts in DST are marked with "brightmare", so this seems to be related. The animation files of this creature are incomplete.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Brightmare Amoeba.png
+Brightmare Amoeba walk.gif|walk
+Brightmare Amoeba idle down.gif|idle down
+Brightmare Amoeba idle side.gif|idle side
+Brightmare Amoeba idle up.gif|idle up
+</gallery>
+
+ 32px Brightmare Melty 
+The '''Brightmare Melty''' was found in the ''Don't Starve: Newhome'' beta files. Files of all implemented gestalts in DST are marked with "brightmare", so this seems to be related
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Brightmare Melty.png
+Brightmare Melty appear.gif|appear
+Brightmare Melty disappear.gif|disappear
+Brightmare Melty hit.gif|hit
+Brightmare Melty idle downside.gif|idle downside
+Brightmare Melty idle side.gif|idle side
+Brightmare Melty idle upside.gif|idle upside
+Brightmare Melty taunt.gif|taunt
+Brightmare Melty walk downside.gif|walk downside
+Brightmare Melty walk side.gif|walk side
+Brightmare Melty walk upside.gif|walk upside
+</gallery>
+
+
+32px Slipstor and Slip
+The '''Slipstor''' or '''Slip''' is an unimplemented Mob exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. There were several artworks and animations showing that it was supposed to transform into a bigger and smaller version of itself.<ref>[https://forums.kleientertainment.com/forums/topic/49526-what-is-this/ Forum Thread about Slipstor/Slip discovery] including video demonstration of animation. January 21, 2015</ref>. It was also found in ''Don't Starve: Newhome'' beta files.
+
+
+Spring Snake
+The '''Spring Snake''' was found in the ''Don't Starve: Newhome'' beta files. 
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Spring Snake.png
+Spring Snake die.gif|die
+Spring Snake frozen.gif|frozen
+Spring Snake taunt.gif|taunt
+Spring Snake hit.gif|hit
+Spring Snake eat.gif|eat
+Spring Snake walk.gif|walk
+Spring Snake idle.gif|idle
+Spring Snake sleep.gif|sleep
+Spring Snake walk and atk.gif|walk and atk
+</gallery>
+
+32px Brrrd
+The '''Brrrd warm''', '''Brrrd cold''' and '''Brrrd log''' was found in the ''Don't Starve: Newhome'' beta files. Apparently Pyre Nest and egg is a Brrrd nest. Also in DST there are Brrrd audio files.
+Brrrd warm
+
+
+Brrrd cold
+
+
+
+Brrrd log
+
+
+Effects
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Brrrd effect fire cough downside.gif|fire cough downside
+Brrrd effect fire cough side.gif|fire cough side
+Brrrd effect fire cough upside.gif|fire cough upside
+Brrrd effect fire transform.gif|fire transform
+Brrrd effect ice.png|ice
+Brrrd ice drip.gif|ice drip
+</gallery>
+
+ Balloonicorn 
+The '''Balloonicorn''' is a creature found in the ''Don't Starve: Reign of Giants'' files. It stands on a par with things intended for the unimplemented character Pyro. It can be assumed that Balloonicorn would have followed a player holding a bitten-into version of the Lollichop. The model of this creature is very similar to the Chester model.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Balloonicorn Chester textures.png|Texture
+Balloonicorn Chester Map Icon.png|Map icon
+</gallery>
+{| align="center" border="0" cellpadding="10" cellspacing="20" class="article-table mw-collapsible mw-collapsed" style="width: 375px;
+!colspan="4" |        Balloonicorn sounds
+|-
+|Balloon squeak 1
+|File:Balloon squeak 1.wav
+|-
+|Balloon squeak 2
+|File:Balloon squeak 2.wav
+|-
+|Balloon squeak 3
+|File:Balloon squeak 3.wav
+|-
+|Balloon squeak 4
+|File:Balloon squeak 4.wav
+|-
+|Balloon squeak 5
+|File:Balloon squeak 5.wav
+|-
+|Balloon squeak 6
+|File:Balloon squeak 6.wav
+|}
+
+Catmandoo
+The '''Catmandoo''' was found in the ''Don't Starve: Newhome'' beta files. This creature was originally created by one of the developers as a joke.<ref>[https://forums.kleientertainment.com/forums/topic/120733-i-think-nome-spoiled-us-a-new-feature/?do=findComment&comment=1360351| JoeW on forums]</ref>
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Catmandoo textures.png|Texture
+Catmandoo.png
+Catmandoo1.gif
+Giant cat.gif
+Giant cat going back.gif
+</gallery>
+
+32pxFumeagator
+The '''Fumeagator''' was found in the ''Don't Starve: Newhome'' beta files. According to Joe, Fumeagator planed for release a long time ago and over time, the leg files were erased or lost. Also in DST there are Fumeagator audio files. On the forms, JoeW said "I think the only one of those that survived is the concept of the gator. THAT gator though, not so much."<ref>[https://forums.kleientertainment.com/forums/topic/131247-dst-leaks-like-new-wx-refresh/?do=findComment&comment=1473455| JoeW said on forums]</ref>
+
+
+32px Kator 
+The '''Kator''' was found in the ''Don't Starve: Newhome'' beta files. It uses the same animations as Deerclops.
+
+ Pig Spotted 
+Found in ''Don't Starve'' beta files. Differs from Pig only in skin tone.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Pig Spotted.png
+</gallery>
+
+ 32px Quackette 
+Might have been a Quacken henchman
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Quackette.png
+Quackette Texture.png
+Quackette idle.gif
+Quacken Quick Sketch.png|In an early sketch of The Quacken.
+</gallery>
+
+ 32px Rats 
+Initially, the rats were supposed to steal the beds from the player. Concept art was made by Floriane Grivillers.<ref>[https://www.behance.net/gallery/52289817/Dont-Starve-Shipwrecked-Concept-arts-and-Animation Floriane Grivillers' concept art and animations for Shipwrecked]</ref> They can be found in the game files under the name "ratswarm.zip".
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Shipwrect birds and rats concept art by Floriane Grivillers.jpg
+Cormorant and rats eat garden by Floriane Grivillers.gif
+Ratwarm texture.png
+</gallery>
+
+ Unnamed Slug Mob 
+Found in the ''Don't Starve: Hamlet'' files. Apparently he could capture and live in a trap.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Slug atk down.gif|atk down
+Slug atk side.gif|atk side
+Slug atk hide side.gif|atk hide side
+Slug atk up.gif|atk up
+Slug death.gif|death
+Slug eat loop.gif|eat
+Slug eat pre.gif|eat pre
+Slug emerge.gif|emerge side
+Slug hide side.gif|hide side
+Slug hit out side.gif|hit out side
+Slug hit shield side.gif|hit shield side
+Slug hop down.gif|hop down
+Slug hop side.gif|hop side
+Slug hop up.gif|hop up
+Slug idle.gif|idle
+Slug sleep loop.gif|sleep loop
+Slug sleep pre.gif|sleep pre
+Slug taunt.gif|taunt
+Slug walk down.gif|walk down
+Slug walk side.gif|walk side
+Slug walk up.gif|walk up
+</gallery>
+
+ 32px Red Mant 
+This red version of Mant was found in ''Hamlet'' files under the name "antman_build.zip". Unlike the green version, this one has no arms.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Mant Red.png
+Mant Red side.png
+Mant Red up.png
+Antman build.png.f8713802dc260c41f5f13f8ac1e9886b.png
+</gallery>
+
+ 32px Spider Monkey 
+Possibly the original version of Spider Monkeys that better resemble other monkey mobs like Splumonkeys rather than gorillas.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Spider Monkey Unused.png
+Spider Monkey Unused eat.gif|eat
+Spider Monkey Unused frozen pst.gif|frozen pst
+Spider Monkey Unused hit.gif|hit
+Spider Monkey Unused downside.gif|downside
+Spider Monkey Unused side.gif|side
+Spider Monkey Unused upside.gif|upside
+Spider Monkey Unused interact.gif|interact
+Spider Monkey Unused refuse.gif|refuse
+Spider Monkey Unused sleep.gif|sleep loop
+Spider Monkey Unused taunt.gif|taunt
+Spider Monkey Unused throw downside.gif|throw downside
+Spider Monkey Unused throw side.gif|throw side
+Spider Monkey Unused throw upside.gif|throw upside
+Spider Monkey Unused walk downside.gif|walk downside
+Spider Monkey Unused walk side.gif|walk side
+Spider Monkey Unused walk upside.gif|walk upside
+</gallery>
+ 32px Ant-Chovy 
+Ant-Chovy (not the item) was found in the Don't Starve: Newhome beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Ant-Chovy catch.gif|catch
+Ant-Chovy idle_loop.gif|idle loop
+Ant-Chovy idle_loop pre.gif|idle loop pre
+Ant-Chovy idle_loop pst.gif|idle loop pst
+Ant-Chovy walk loop pre.gif|walk loop pre
+Ant-Chovy walk loop.gif|walk loop
+Ant-Chovy walk loop pst.gif|walk loop pst
+
+Ant-Chovy catch pre.gif|catch pre
+Ant-Chovy group pre.gif|group pre
+Ant-Chovy group loop.gif|group loop
+Ant-Chovy group loop 2.gif|group loop
+Ant-Chovy group pst.gif|group pst
+Ant-Chovy group pst 2.gif|group pst
+
+Ant-Chovy mouseover.png|mouseover
+</gallery>
+
+ 32px HotSpring gecko 
+Most likely an early version of salamander. Was found in Don't Starve Newhome files. Apparently, the [https://dontstarve.fandom.com/wiki/Unimplemented_Features#Fruit_Dragon_tail tail] was supposed to fall out of his ripe version
+ Normal 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+HotSpring gecko death.gif|death
+HotSpring gecko eat.gif|eat
+HotSpring gecko hit.gif|hit
+HotSpring gecko idle down.gif|idle down
+HotSpring gecko idle side.gif|idle side
+HotSpring gecko idle up.gif|idle up
+HotSpring gecko run down.gif|run down
+HotSpring gecko run side.gif|run side
+HotSpring gecko run up.gif|run up
+HotSpring gecko tail growth.gif|tail growth
+
+HotSpring gecko sleep.gif|sleep
+HotSpring gecko sleep pre.gif|sleep pre
+HotSpring gecko sleep pst.gif|sleep pst
+
+HotSpring gecko walk down.gif|walk down
+HotSpring gecko walk side.gif|walk side
+HotSpring gecko walk up.gif|walk up
+
+</gallery>
+ Ripe 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+HotSpring gecko Ripe death.gif|death
+HotSpring gecko Ripe eat.gif|eat
+HotSpring gecko Ripe hit.gif|hit
+HotSpring gecko Ripe idle down.gif|idle down
+HotSpring gecko Ripe idle side.gif|idle side
+HotSpring gecko Ripe idle up.gif|idle up
+HotSpring gecko Ripe run down.gif|run down
+HotSpring gecko Ripe run side.gif|run side
+HotSpring gecko Ripe run up.gif|run up
+HotSpring gecko Ripe tail growth.gif|tail growth
+
+HotSpring gecko Ripe sleep.gif|sleep
+HotSpring gecko Ripe sleep pre.gif|sleep pre
+HotSpring gecko Ripe sleep pst.gif|sleep pst
+
+HotSpring gecko Ripe walk down.gif|walk down
+HotSpring gecko Ripe walk side.gif|walk side
+HotSpring gecko Ripe walk up.gif|walk up
+
+</gallery>
+
+ 32pxDisease Grass Gekkos 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Diseased Grass Gekko.png
+</gallery>
+ From Concept arts 
+Here are all the mobs that were not found in the game files, but were shown as concept art
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Clockwork Pawn.png|Clockwork Pawn
+Catman.png|Unused mob with pig model
+Gorilla.png|Unused mob with pig model
+Brown Seagull.png|32px Unused seagull from Shipwrect
+Brown Crocodog.png|32px Unused Crocodog from Shipwrect
+Unused shrimp.png|32px Unused shrimp from Shipwrect
+RWP 278 Fish Concept Art.jpg|32pxUnused Fish from Return of Them Update
+RWP aEFaE Mechanical Eye concept art.png|32pxUnused Mechanical Eye from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE True Eye of Cthulhu concept art.png|32pxUnused True Eye of Cthulhu from ''Rhymes With Play'' #An Eye for An Eye
+Warms Eye of the Storm.png|32pxUnused Warm and Warm forest from Eye of the Storm Update
+RWP 273 YotC Carrat clothing concept art.png|32px Unused carrats for Year of The Carrat Event
+Unused kitcoons.png|32pxUnused kitcoons for Year of The Catcoon Event
+Alive Forge Trap.png|32px Unused Forge Trap for Event The Forge
+Sciplash.png|32pxSciplash - unused mob for Event The Forge
+RWP 282 Water lily creature concept art.gif|32px Lily creature, it would have spawned in the Waterlogged biome
+Water lily creature concept art.png|32px Lily creature, it would have spawned in the Waterlogged biome
+Water Moss-Jellifish creature concept art.png|32px Moss-Jellifish, it would have spawned in the Waterlogged biome
+Water Skittersquid and Moss-Jellifish creature concept art.png|32px Skittersquid and Moss-Jellifish, it would have spawned in the Waterlogged biome
+</gallery>

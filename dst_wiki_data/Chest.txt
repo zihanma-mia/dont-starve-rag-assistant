@@ -1,0 +1,83 @@
+# Chest
+
+|tier = 1
+|tool = 
+|resources = , Anything contained within
+|renew = Yes
+|perk = Can hold up to 9 items
+|spawnCode = "treasurechest"
+}}
+
+A '''Chest''' is a storage Structure. It requires 3 Boards to build and a Science Machine to prototype. It has 9 storage slots. Items can be stored in a Chest by dragging them onto it or by opening the Chest to place them in specific slots. Chests help keep items better organized than by dropping them on the ground. Animals also cannot eat Food kept in Chests except for Splumonkeys, who can knock items out of them as well as Bearger. Also, Krampus is able to break Chests in order to steal the items inside.
+
+Backpacks, Piggybacks, and Krampus Sacks cannot be stored in Chests, even if the containers are empty. However, they can be used as an alternative storage space if for some reason the player is unable to craft a Chest.
+
+In both Sandbox Mode and Adventure Mode, Chests are occasionally found pre-built in the world. These are natural Set Pieces and they may contain traps set by Maxwell, causing various effects such as:
+*Spontaneous combustion (Character and surrounding objects burst into flames).
+*Summer or Winter suddenly occurs.
+*All food in the player's inventory immediately Spoil.
+
+  Downloadable Content 
+
+In ''Reign of Giants'', during Summer, Chests, as with many structures, can spontaneously combust. A smoking effect will appear, in which time the player must either extinguish the smouldering. Using one's hands causes damage. If this is not done in time, the object will combust and burn. The alternative way to solve this is by using a Scaled Chest.
+
+As with Backpacks, an Insulated Pack cannot be placed in a Chest.
+
+In ''Shipwrecked'', Thatch Packs, Sea Sacks, Booty Bags, and Warly's Chef Pouch cannot be placed inside a Chest.
+
+In ''Hamlet'', Pogs can open Chests and empty them by taking all of the items stored. If they find any food in them, they will eat it. Like other Backpacks, the Vortex Cloak cannot be placed inside a Chest.
+
+ Tall Chest 
+
+
+|resources = , Anything contained within
+|ingredient1 = Elastispacer
+|craftingInfo = (using on a Chest)
+|renew = Yes
+|perk = Can hold up to 9 items. The chest no longer has a stacksize limit
+|spawnCode="treasurechest_upgraded"
+}}
+
+The '''Tall Chest''' is an upgraded version of the Chest, exclusive to ''Don't Starve Together'', and introduced in the ''From Beyond'' updates. To receive the Tall Chest an Elastispacer has to be used on a Chest. The Tall Chest has still 9 inventory slots, but these do not have a stacksize limit anymore, making it possible to store an unlimited amount of 9 different Items (for safety reasons, this amount is capped at 4,294,967,296 items). The number above a stack will show 999+, if there are 1000 or more items in the stack. The Tall Chest has a slightly different, taller design with some more details.
+
+Taking an item from a slot of a Tall Chest will give the maximum stack amount of the item, making it impossible to move the whole stack to another slot at once, if the amount of the item is above its stacksize limit.
+
+If the Tall Chest is hammered or destroyed, up to a single stack of each item stored inside along with an Enlightened Shard and a single Boards will drop. The rest of the items will be stored in the Tall Chest Remains, which can be repaired using the shard and three boards. The items can be taken from the remains by rummaging through them, much like a Junk Pile can be rummaged. Through rummaging, player will obtain a single stack of a random item stored in the chest. When the chest remains are empty, they will be destroyed, leaving a single Boards behind.  
+
+Exploding Tall Chest will cause a shockwave that throws away nearby players. 
+
+
+  Trivia 
+
+* In the old research system, the cost of a Chest was 100 Research Points.
+* The Tall Chest was introduced in the ''Scrappy Scavengers'' update.
+* Before the ''600904'' hotfix, there was no stacksize limit for Tall Chests. The amount was capped at 4,294,967,296, for safety reasons.
+
+  Bugs 
+
+* If a Chest is burned, the option to open it may appear, and if the player tries to open it the game will crash.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Chest open.jpg|An open Chest.
+Chest store.png|"Store" appears when a storable item is dragged over a Chest.
+Ice Box Trap 1.png|A Set Piece trap with a Chest that, when opened, has a chance to cause Winter to immediately arrive.
+Bones Trap 1.png|A Set Piece with a Chest that has a chance to catch fire when opened.
+Burnt Chest.png|A burnt Chest from the ''Reign of Giants'' DLC.
+Tall Chest Burnt.png|Tall Chest burnt.
+Tall_Chest_Animation.gif|Animation of Tall Chest opening and closing.
+Chest emoji from official Klei Discord server.png|Unused Chest emoji from official Klei Discord server.
+Engry Chest emoji from official Klei Discord server.png|Unused Engry Chest emoji from official Klei Discord server.
+</gallery>
+
+
+fr:coffre
+Category:Science
+Category:Containers
+Category:Structures Tab
+Category:Storage Solutions Filter
+Category:Structures
+Category:Naturally Spawning Objects
+Category:Flammable Objects
+__NOTOC__

@@ -1,0 +1,25 @@
+# Asparagazpacho
+
+'''Asparagazpacho''' is a Warly-specific food item cooked in the Portable Crock Pot, exclusive to ''Don't Starve Together''. It requires two Asparagus and two Ice or Ice Bream to cook.
+
+When consumed, it restores 25 , 3  and 10 , and decreases the Character's body temperature by up to 20° below ambient for 5 minutes. 
+
+Asparagazpacho is the only food item which can provide Overheating protection comparable to 240 insulation (starting at 35°).
+
+Prerequisites
+
+* Requires: link=Asparagus
+* Requires: link=Ice or link=Ice Bream
+
+  Recipe 
+
+
+
+ Trivia 
+
+* The name of the dish is a portmeanteau on gazpacho, a Spanish cold soup, and asparagus. Wickerbottom's quote references this fact.
+
+
+Category:Portable Crock Pot Recipes
+Category:Character-Specific
+Category:Perishables

@@ -1,0 +1,19 @@
+# Lunar Spore
+
+The '''Lunar Spore''' is a naturally spawning object and player hazard in ''Don't Starve Together''. They are produced by Mush Gnomes periodically and in large numbers when attacked, and by Lunar Mushtrees when chopped with an Axe. After hanging in the air for a few seconds, Lunar Spores rapidly shake back and forth and then pop, dealing 10 damage in a radius of 3 units. Lunar Spores will enter their shaking state and quickly pop when a player gets too close.
+
+Unlike Mushroom Spores, they cannot be caught with a Bug Net.
+<br />
+
+ Trivia 
+* The Lunar Spore was introduced in the ''Forgotten Knowledge'' update.
+* Players can quickly get rid of Lunar Spores without taking damage by approaching them and subsequently retreating once they begin to shake.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Lunar spore ingame.PNG|A Lunar Spore produced by chopping a Lunar Mushtree.
+</gallery>
+
+
+Category:Caves
+Category:Return of Them

@@ -1,0 +1,36 @@
+# Harp Statue
+
+|renew = No
+|biome = Chess
+|resources = ''' &times;2-3'''
+|spawnCode = "statueharp"}}
+
+The '''Harp Statue''' is a Structure that can be mined with a Pickaxe for 2-3 Marble. It looks like a headless angel with a harp in its hands.
+
+Players may find a Harp Statue around the Wooden Thing in Sandbox Mode and easily in the Adventure Mode world, ''The Game is Afoot'', as there is a large Chess Biome there.
+
+ Overgrown Statue 
+Overgrown Statue is a variation of Harp Statue. Sometimes they can spawn instead of all Harp Statues. He also appears in the structure with 4 briars.
+
+ Trivia 
+* There is a head included in the TEX files. However, it's not used in-game.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+harp mined.png|The Harp Statue when mined.
+harp broken.png|The Harp Statue when mined, almost broken.
+Harp Statue Head.png|Statue with its head as found in the game's files.
+Chess set piece whorl.jpg|A Set Piece the Statue is found in.
+
+Don't Starve Concept Art 3.jpg|Harp Statue concept art
+</gallery>
+
+
+vi:Harp Statue
+pl:Statua Harfy
+Category:Mineable Objects
+Category:Naturally Spawning Objects
+Category:Resources
+Category:Non-Renewable
+Category:Non-Flammable
+Category:Structures

@@ -1,0 +1,61 @@
+# Glommer's Goop
+
+|hpRestored = 40<br>2 + 4 over 4 sec ( )
+|hungerRestored = 9.375
+|sanityRestored =-50<br>N/A ( )
+|compost = +8
+|growthFormula = +8
+|manure = +8
+|burnTime = 
+|stack = 20
+|spawnCode = "glommerfuel"
+}}
+
+'''Glommer's Goop''' is an item exclusive to the ''Reign of Giants'' DLC and ''Don't Starve Together''. It is dropped by Glommer every 2-4 Days (or on death).
+
+  Usage 
+
+Glommer's Goop can be eaten for 9.4  -50  40 . Like other generic foods, Wigfrid won't eat it.
+
+It can be used as Fuel, burning for 360 seconds in a Fire Pit, the same as Boards or 4 Logs.
+
+Glommer's Goop can used as a Fertilizer for growing crops or healing Wormwood. It speeds Farm Plant growth, just like Manure.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', it provides 8 units of each nutrient: Compost, Growth Formula, and Manure.
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+  Tips 
+
+* Wormwood uses it to fertilize himself instead of eating it, which heals him without lowering sanity or satisfying hunger.
+* The sanity penalty is helpful to
+** pass an Insanity Obelisk
+** Gather Nightmare Fuel, though there are many cheaper and more renewable ways to lower sanity.
+** prevent Enlightenment in ''DST'' (especially while fighting Celestial Champion since it heals as much as a Pierogi).
+* Because a world can never gain more than one goop every 3 days (on average) and Glommer is only available on nights with a full moon, many players make a point of picking Glommer's Flower on day 11 in , bringing Glommer to base, and protecting Glommer from Hounds and other threats.
+
+  Trivia 
+
+* The first ever crafting recipe for this item was Glomglom added in DST.
+* When eaten by Walter, he will sing a special song.
+
+
+
+fr:Glue de glommer
+Category:Items
+Category:Mob Dropped Items
+Category:Sanity Loss
+Category:Healing
+Category:Fertilizer
+Category:Fuel
+Category:Reign of Giants
+Category:Food
+Category:Flammable Objects

@@ -1,0 +1,23 @@
+# Archive Orchestrina
+
+.}}
+The '''Archive Orchestrina''' is a naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be found in the Ancient Archive biome.
+
+The Archive Orchestrina is initially nonfunctioning until activated by the Archive Switch. A player can drop a Distilled Knowledge in the center circle to activate a puzzle.
+
+The puzzle consists of walking onto the 8 outer edge circles in the correct order. The order is numerical, with lights corresponding to the number flashing on the circle once the player steps on it. The order is randomized and must be guessed by trial and error.
+
+Once the puzzle is solved, the Distilled Knowledge is consumed and the player can learn the associated recipe.
+
+  Trivia 
+* The Archive Orchestrina was introduced in the ''Forgotten Knowledge'' update.
+* The circles on the outer edge could represent phases of the moon.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+archive orchestrina ingame.PNG|The Archive Orchestrina in-game, with a Distilled Knowledge placed in its center.
+</gallery>
+
+
+Category:Return of Them
+vi:Archive Orchestrina

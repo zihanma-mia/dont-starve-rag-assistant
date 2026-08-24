@@ -1,0 +1,38 @@
+# Suspicious Moonrock
+
+|resources=&times;1.5
+|spawns=/
+|spawnCode="gargoyle_werepigatk",<br>"gargoyle_werepigdeath",<br>"gargoyle_werepighowl"<br>"gargoyle_houndatk",<br>"gargoyle_hounddeath"
+}}
+
+
+'''Suspicious Moonrocks''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. They are Moon Rock-made sculptures shaped like Werepigs and Hounds and can be found scattered around the Moon Stone set piece. Mining them with a Pickaxe will yield one Moon Rock plus 50% to get one extra.
+
+Additionally, after placing a Star Caller's Staff onto the Moon Stone during a Full Moon, several Werepigs and Hounds will spawn and attack the Staff. After breaking the base, all of them will turn into Suspicious Moonrock sculptures. They will turn once again into the corresponding Mobs if the base is fixed and the staff is put back on it.
+
+There are three different appearances for the Werepig, corresponding to its attack-, death and howl-animations, and two different appearances for the Hound, corresponding to its attack- and death-animations.
+
+ Tips 
+* One should mine down all Suspicious Moonrocks before attempting to use the Moon Stone again, as it will keep spawning more enemies along with the ones from previous attempts.
+
+  Trivia 
+* Suspicious Moonrocks were introduced in the ''A Little Fixer Upper'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+MoonStoneSetPiece.png|The Moon Stone set piece featuring several Suspicious Moonrocks.
+Moonrock Werepigs.png|The three different appearances of the Moonrock Werepig.
+Moonrock Hounds.png|The two different appearances of the Moonrock Hound.
+Beauty 'n grace.png|A petrified Werepig next to the Moon Stone.
+Moonrock_Werepig_Varieties.png|All three Werepig types.
+Moonrock_Hound_Varieties.png|Both Hound types.
+Suspicious_Werepig_Moonrock_Trailer.jpg|A Werepig Moonrock, as seen in the ''A New Reign: Part 1'' trailer.
+Suspicious_Moonrock_Trailer.jpg|Suspicious Moonrock sculptures as seen in the ''A New Reign'' trailer.
+</gallery>
+
+
+vi:Suspicious Moonrock
+Category:A New Reign
+Category:Mob Spawning Entities
+Category:Naturally Spawning Objects
+Category:Mineable Objects

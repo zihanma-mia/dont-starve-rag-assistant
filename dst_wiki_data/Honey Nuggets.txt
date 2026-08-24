@@ -1,0 +1,66 @@
+# Honey Nuggets
+
+)
+|spoil = 15 Days
+|stack = 40
+|hpRestored = 20
+|hungerRestored = 37.5<br>52.5 ()
+|sanityRestored = 5
+|cooktime = 40 sec
+|priority = 2
+|soldBy =  ( &times;5) 
+|spawnCode = "honeynuggets"
+}}
+
+'''Honey Nuggets''' is a Meat Food item cooked in the Crock Pot by combining 1 Honey and any Meats. However, adding more than 1.5 unit of Meats will result in Honey Ham instead. It takes 40 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 20 , 37.5  and 5 .
+
+Adding more than 1 Monster Meat will result in Monster Lasagna, adding 1 Twig will result in Kabobs, but adding any other Inedibles will result in Wet Goop.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Honey Nuggets is Woodie's favorite food thus it restores 15 more  if consumed by him.
+
+  Prerequisites 
+
+* Requires: link=Honey
+* Requires: link=Meats
+* Excludes: link=Inedibles
+
+  Recipe 
+
+
+
+ Examples 
+
+ A recipe for Honey Nuggets that produces positive stats from mostly harmful ingredients
+}}
+
+
+
+
+
+
+
+
+
+  Tips 
+* In most cases, replacing one of the fillers with more meat items, such as adding Monster Meat to a recipe using only one Frog Legs, will instead create Honey Ham, which heals significantly more Health and Hunger. However, in situations where there is a large amount of meat available, such as after a Frog Rain or immediately after a Hound attack, mass-producing Honey Nuggets will allow your meat supply to last longer, at the cost of large amounts of honey.
+** If playing as Woodie, it is almost always better to cook Honey Nuggets en masse as opposed to Honey Ham; as his favorite food, it is a very efficient way for him to heal large amounts of Hunger using ingredients that are relatively easy to come across year-round.
+
+  Trivia 
+
+* During the Pig Fiesta event in the ''Hamlet'' DLC, Honey Nuggets take on a more festive appearance.
+* Wilson's quote can be a reference to the fact that Honey Nuggets don't have any chicken inside, because chickens don't exist in-game anymore.
+
+
+
+__NOTOC__
+fr:Nuggets au miel
+vi:Bánh Cốm Mật Ong
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Flammable Objects
+Category:Perishables

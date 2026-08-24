@@ -1,0 +1,26 @@
+# Nitre Formation
+
+|resources = x3-4
+|renew = Yes
+|spawnCode = "nitre_formation"
+}}
+'''Nitre Formations''' are objects exclusive to ''Don't Starve Together'', introduced within the ''From Beyond'' updates. They grow on Ponds in the Caves during Acid Rain. Mining Nitre Formations with a Pickaxe will disintegrate them into 3-4 Nitre. They will regrow as long as acid rain is falling.
+
+  Trivia 
+
+* Nitre Formations were added in the ''Terrors Below'' update.
+* Although Nitre Formations can be spawned via Console Commands, they can't be mined or destroyed, purposing only as a decorative effect. Also, spawning it on a pond won't connect the formation to it, even if there are already Nitre Formations on said pond.
+
+  Gallery 
+
+<gallery>
+Nitre Formations on Pond.png|Nitre Formations on a pond.
+</gallery>
+
+
+vi:Nitre Formation
+Category:From Beyond
+Category:Don't Starve Together
+Category:Mineable Objects
+Category:Resources
+Category:Naturally Spawning Objects

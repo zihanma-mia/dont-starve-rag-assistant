@@ -1,0 +1,107 @@
+# Ghost
+
+'''<br>       (during Aporkalypse)}}
+
+'''Ghosts''' are aggressive mobs that can appear with a 10% chance when digging up a Grave with the Shovel or Regal Shovel, or when all the graves are dug in Maxwell's Graveyard. They make unique whispering noises when attacked or defeated. They do not attack like regular mobs, instead inflicting damage whenever next to the player or mob. This damage comes in the form of small attacks that are dealt very quickly over time. Ghosts don't drop anything upon "death".
+
+32px Downloadable Content
+In the ''Reign of Giants'' DLC, every Grave in the world will spawn a ghost during a Full Moon. These ghosts despawn when nighttime ends, this counts as a death for the purposes of summoning Abigail.
+
+
+In the ''Shipwrecked'' DLC, '''Pirate Ghosts''' replace Ghosts. Aside from looking like a Pirate, Pirate Ghosts are identical to Ghosts. Pirate Ghosts can spawn when a Wreck is hammered or a Watery Grave is fished. Additionally they will spawn from unfished Watery Graves during a Full Moon.
+
+
+In the ''Hamlet'' DLC, '''Ancient Spirits''' replace Ghosts. Aside from looking like a Pig, Ancient Spirits are identical to Ghosts. An Ancient Spirit will spawn when the player mines certain statues or when looting inside of the Ancient Pig Ruins, particularly when stealing items from pedestals in a hidden room. During the Aporkalypse, every room in the Ruins will contain multiple hostile Ancient Spirits. Ancient Spirits do not trigger pressure plates in Ancient Pig Ruins.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Ghosts cannot be revived with a Telltale Heart, and attempting to do so will result in a unique quote from the player character.
+
+  Behavior 
+Ghosts are fairly slow, and the player can easily outrun them. They have a very large insanity aura, so they can be noticed pursuing the player via the aura while they're not visible on screen. Ghosts will attack anything in their path, often killing small animals in a single blow, so they can be led to mobs if the player wants to lose them.
+
+A Ghost will have a sad appearance, similar to Abigail, when at low health.
+
+In ''Don't Starve Together'', Ghosts are neutral towards Wendy.
+
+  Strategy 
+Below is the number of hits it takes with each weapon to kill Ghosts when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+! sab="480" |
+! sab="481" |
+! sab="483" |
+! sab="483" |
+! sab="482" | 
+
+
+
+ 
+! sab="483" |
+! sab="484" |
+! sab="485" |
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''Immune'''
+| sab="503" |'''48'''
+| sab="506" |'''15'''
+| sab="509" |'''12'''
+| sab="512" |'''8'''
+| sab="515" |'''7'''
+| sab="518" |'''6'''
+| sab="521" |'''5'''
+| sab="524" |'''4-7'''
+| sab="524" |'''3 or 5'''
+| sab="524" |'''4'''
+| sab="527" |'''3'''
+| sab="530" |'''2'''
+| sab="533" |'''1'''
+|}
+
+ Tips
+*Because Ghosts will disappear after a while and do not drop anything, it is best to just let them be. The easiest way to kill a Ghost is by luring it to a few Pigs or a Beefalo; this way the Pigs or Beefalo will kill the Ghost.
+*A Ghost can also be used as a grinder; let it kill whatever enemy it comes across, then take the drops.
+*Ghosts are very slow and can be easily outrun. After the player has run a distance, the pursuing Ghost will likely have found another mob to be aggressive against.
+*Despite levitating above the ground, Ghosts are not immune to Tooth Traps.
+
+ Bugs 
+* Ghosts try to kill planted Mandrakes, despite them being invulnerable while planted; this causes them to simply hover above it.
+* In ''Don't Starve'', it's possible for a Ghost to damage the player even after being killed.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Spawner ghost cemetery.png|Ghosts spawned in Maxwell's Graveyard Set Piece.
+Wilson examining a Ghost and stating that offends him.png|Ghost lured to Mandrakes.
+red ghost.jpg|A ghost attacking the player.
+Don't_Starve_Promo_2.png|A Ghost among other monsters chasing Wilson in a promotional image for ''Don't Starve''.
+im.png|Pirate Ghost.
+Ghost emoji from official Klei Discord server.png|Unused Ghost emoji from official Klei Discord server.png
+</gallery>
+
+
+
+pl:Duch
+__NOTOC__
+Category:Light Sources
+Category:Monsters
+Category:Sanity Loss
+Category:Mobs
+Category:Hostile Creatures
+Category:Surface Creatures
+Category:Non-Flammable
+Category:Area of Effect

@@ -1,0 +1,36 @@
+# Barnacle Linguine
+
+'''Barnacle Linguine''' is a Crock Pot recipe exclusive to ''Don't Starve Together'' introduced in ''Return of Them''. It is made of 2 Barnacles or Cooked Barnacles and at least 2.0 Vegetable. It takes 40 seconds to cook and 6 Days to Spoil.
+
+When consumed, it restores 30 , 75  and 20 .
+
+  Prerequisites 
+
+* Requires: link=Barnacle
+* Requires: 400px|link=Vegetables
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+  Trivia 
+
+* Barnacle Linguine was introduced in the ''Troubled Waters'' update.
+* The appearence of Barnacle Linguine seemly based on Clam Pasta.
+
+
+vi:Linguine Hà Biển
+Category:Return of Them
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

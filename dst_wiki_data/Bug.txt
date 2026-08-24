@@ -1,0 +1,42 @@
+# Bug
+
+'''Bug''' is a Food category added in the ''Hamlet'' DLC. There are currently only 2 items in this category: Bean Bugs and Gummy Slugs.
+
+Both of these items can only be obtained by flipping Stone Slabs. after 8 in-game days the Stone Slab<nowiki/>s will regenerate their loot, making these items renewable
+
+Each of these items has one Crock Pot recipe associated with it, however, they both require numerical amounts of one of the specific items, not a decimal amount of bugs. Due to this, the category is never used for determining the produced crockpot dish.
+
+{| class="wikitable" style="text-align:center; font-weight: bold" align="center"
+! scope="col" colspan="2" |Raw
+! scope="col" colspan="2" |Cooked
+! scope="col" | Bug Value
+! scope="col" |Crock Pot
+|-
+|48px|link=Bean Bugs||Bean Bugs||48px|link=Cooked Bean Bugs||Cooked Bean Bugs||1||Yes
+|-
+|48px|link=Gummy Slug||Gummy Slug||48px|link=Cooked Gummy Slug||Cooked Gummy Slug||1||Yes
+|-
+|}
+
+Crock Pot Meals That Use Bugs
+
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | 28px|Health
+! rowspan="2" scope="col" | 28px|Hunger
+! rowspan="2" scope="col" | 28px|Sanity
+! rowspan="2" scope="col" | 28px|Perish time (days)
+! rowspan="2" scope="col" | 28px|Cook time (sec)
+! rowspan="2" scope="col" | 24px|Priority
+! colspan="2" | Recipe
+|-
+!Requirements**
+!Filler<br/>Restrictions
+|-
+|48px|link=Feijoada||Feijoada||+20||+75||+15||6||5||-2||32px|link=Bean Bugs&times;3 32px|link=Meat&times;0.5||
+|-
+|48px|link=Gummy Cake||Gummy Cake||-3||+150||-5||20||40||1||32px|link=Gummy Slug&times;1 32px|link=Sweetener&times;1||No 32px|link=Meats 32px|link=Mandrake
+|-}
+ **All Food values are shown with decimal points.

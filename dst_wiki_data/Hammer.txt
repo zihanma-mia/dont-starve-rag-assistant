@@ -1,0 +1,84 @@
+# Hammer
+
+)
+|tab = Tools
+|filter = 
+|perk = Deconstructs structures
+|ingredient1 = Twigs
+|multiplier1 = 3
+|ingredient2 = Rocks
+|multiplier2 = 3
+|ingredient3 = Cut Grass
+|multiplier3 = 6<br>×3 ×3 ×2 
+|damage = 17
+|durability = 75 uses
+|droppedBy =  
+|stack = Does not stack
+|spawnCode = "hammer"
+|description = Smashes all kinds of things.}}
+
+The '''Hammer''' is a Tool that can be used to demolish Structures. The Hammer requires 3 Rocks, 3 Twigs, and 2 Rope to craft and a Science Machine to prototype.
+
+Hammers can break down any player-made Structures and most naturally occurring Structures such as Pig Houses, yielding at least 50% of the materials used to create the Structure in most cases. 
+
+If the player strikes a container such as a Chest or Crock Pot, all items within will fly out but remain undamaged. It also can be used on an Ancient Pseudoscience Station and Ornate Chest, both of which are found in the Ruins, to make random effects and objects appear.
+
+ Downloadable Content
+In all DLCs, the Hammer is tweaked so that it can be crafted without a device to prototype and requires 6 Cut Grass instead of 2 Rope to craft. This also applies to Don't Starve Together.
+
+Bones can be hammered for Bone Shards, and hammering a Merm Head, a Pig Head, or a Wildbore Head during a Full Moon will yield Nightmare Fuel, as well as their usual items. The Hammer can also be used to "whack" Moleworms, which will stun them.
+
+ Usage
+thumb|Wilson holding a Hammer.
+
+The Hammer can be used to break down structures by equipping it then right-clicking a structure. After the first right click, left mouse button or space bar can be held down to continue hammering until the structure breaks.
+
+The Hammer can be used as a weapon, dealing 17 damage per strike. It has 75 uses, meaning each use will reduce 1.33% of its durability, whether it was used as a weapon or to deconstruct objects.
+
+Using the Hammer on a Structure that has "uses" (e.g. the Tent) may return less than 50% of the materials used to craft it, based on how many times the Structure has been used. For structures that have usage, the amount returned for each type of ingredient is:
+ <code>amount_returned = original_amount * percent_uses_left * 0.5</code>
+Hammering a structure will always yield at least one of each of the crafting materials, with the exception of Walls, which drop their main component instead. If the main component of the Wall is a Refined item, its base components are dropped instead. For example, a Sign which requires 1 Boards to craft will drop 1 Boards when hammered, a Hay Wall crafted from Cut Grass and Twigs will only drop Cut Grass, and a Wood Wall crafted from Boards and Rope will only drop Logs. Light Tab Structures will drop Ashes in addition to their components.
+
+
+
+
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Hammer Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Hammer'''<br>''Convey an incredibly convincing impression of a hammer.''<br>See ingame
+Forging Hammer Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Forging Hammer'''<br>''Watch out for the spikey bits.''<br>See ingame
+File:Prybar Hammer Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Prybar Hammer'''<br>''A mighty man hammers with a crowbar''<br>See ingame
+Hammush Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>Hammush'''<br>''Make mush with mush.''<br>See ingame
+</gallery>
+
+ Trivia
+* The Hammer used to cost 30 Science Points to craft, and it used to have a value of 1-10 Science Points depending on its durability when used on a Science Machine.
+* Before the ''Caves'' update, the Hammer was used with a left-click. It was changed to right-click so fewer accidents would happen, such as hammering Chests.
+* A wooden Hammer is the icon used for the Structures Tab.
+* Sometimes when hammering certain Structures, the resources will be shot out of the structure instead of being dropped normally.
+* In the ''Reign of Giants'' DLC, it's possible to find a Hammer Blueprint, which cannot be learned by the player as the recipe for the Hammer is always available.
+* Wilson's quote for the item may be a reference to the line "Stop! It's hammer time." (Please confirm original location)
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Wolfgang Figurine.png|Wolfgang figurine holding a Hammer.
+Wilson Hammer.jpg|Wilson standing next to a Hammer, while holding one.
+Pig Torch hammer.png|Wolfgang standing next to a Pig Torch with a Hammer prompt.
+</gallery>
+
+
+
+__NOTOC__
+Category:Items
+Category:Equipable Items
+Category:Science
+Category:Tools Tab
+Category:Tools Filter
+Category:Limited use
+Category:Non-Flammable
+
+zh:锤子
+ko:망치
+ru:Молот

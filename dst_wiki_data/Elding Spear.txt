@@ -1,0 +1,37 @@
+# Elding Spear
+
+)
+|skill = 
+|filter =  
+|damage =   </span>, only )}}
+|planar damage = 20 (with unlocked <span class="blackimage"></span> and charged, only )
+|durability = 150<br>200 (charged)
+|perk = Deals 50% more damage to wet targets<br>Can be upgraded with skills to add walking speed bonus, special attack, self-repair and planar damage.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "spear_wathgrithr_lightning"
+}}
+
+The '''Elding Spear''' is a Melee Weapon Item exclusive to ''Don't Starve Together''. It can only be crafted by Wigfrid after unlocking the Elding Spear Skill and needs 2 Twigs, 2 Volt Goat Horns and 1 Beefalo Wool to craft.
+
+The Elding Spear deals 59.5 Damage to dry targets and 89.25 Damage to wet targets.
+<hr>
+  Skill Upgrades 
+
+When Elding Spear Enhancement I is unlocked,  Wigfrid can perform a special attack similar to the one with the Pith Pike in The Forge, rushing forward and hitting every enemy in the way, dealing 68 damage. This attack has a cooldown of 3 seconds. Also, when charged it repairs itself by 2% on every hit or 4% when hitting multiple targets. For this the following Skill has to be unlocked too and the Spear upgraded.
+
+When Elding Spear Enhancement II is unlocked, the Elding Spear can be upgraded with a Restrained Static changing it to the Charged Elding Spear and adding 20 Planar Damage to it. This also gives Wigfrid a 20% speed bonus when equipped and activates the self-repair perk from the previous upgrade. Also the cooldown of the special attack is reduced to 1.5 seconds.
+
+  Usage 
+
+
+
+  Trivia 
+
+* The Elding Spear was introduced in the ''Skill Spotlight: Wigfrid & Willow'' update.
+* At the beginning of the beta, the Elding Spear was called "Lightning Spear".
+
+
+ru:Молниеносное копьё
+Category:Weapons
+Category:Melee Weapons

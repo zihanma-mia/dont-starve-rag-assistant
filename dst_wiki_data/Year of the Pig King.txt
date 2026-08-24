@@ -1,0 +1,162 @@
+# Year of the Pig King
+
+'''Year of the Pig King''' is an event in ''Don't Starve Together'' that began on January 24, and ended on March 7, 2019<ref>[https://forums.kleientertainment.com/forums/topic/102144-game-update-welcome-to-the-year-of-the-pig-king-304366/ Game Update - Welcome to the Year of the Pig King (304366)] Posted January 24, 2019.</ref>. It is inspired by the Chinese Year of the Pig, which starts from February 5, 2019, and ends on January 24, 2020. In the Chinese zodiac, each year is related to an animal in a 12-year cycle.
+
+It is similar to the Year of the Gobbler and the Year of the Varg events, which came in the years before, and shares mechanics with them, such as the Offerings crafting tab, and most craftable items from those events. However, there are several additions and differences implemented into this event, especially concerning the obtainment of Lucky Gold Nuggets. Players can revisit this event by setting ''Events'' to ''Year of the Pig King'' in the World Customization menu.
+
+During the official Year of the Pig King event, the Pig King Hat Skin was given to players upon opening the game. Spring Chests had a chance of dropping in place of Classy items as part of the weekly skin drops.
+
+
+  Pig Shrine
+  
+|tier = 0
+|perk = Meat or Jerky can be offered to gain access to the Offerings Tab.
+|spawnCode = "pigshrine"}}
+
+The '''Pig Shrine''' is a craftable Structure located in the Prototypers & Stations Filter, Structures Filter and Special Event Filter, and requires 8 Gold Nuggets and 2 Boards to craft. It is always available to craft and does not require prototyping. Offering a Meat or Jerky to the Pig Shrine will grant players access to the Offerings Filter where they are able to acquire event-specific items using Lucky Gold Nuggets.Pig shrines are less useful than other shrines since the meat will rot.
+
+
+32px Lucky Gold Nugget
+
+
+Lucky Gold Nuggets are used to acquire items from the Offerings Filter and can be obtained from '''Red Pouches''' dropped by the Pig King after completing the ritual. They can contain up to 1, 2, or 4 Lucky Gold Nuggets.
+
+
+32px Pig King Wrestling Match
+ (Traded for  or )<br>( for 20px|link=Marble Sculptures 20px|link=Marble Sculptures 20px|link=Marble Sculptures (Traded for ) )
+|biome = Pig Village
+|spawnCode = "pigking"}}Competing in a '''Pig King Wrestling Match''' is the only method of obtaining Lucky Gold Nuggets during the event. It can be initiated by giving the Pig King a Golden Belt, however there are some conditions for the minigame to start.
+* The Pig King must be awake.
+* There must be more than two minutes until nighttime.
+* The area around the Pig King must be free of structures, objects and minigame items.
+* It must not be Hound warning phase.
+* The player must not be smoldering or burning.
+* Nothing around the Pig King must have a combat target.
+* There must not be a minigame underway.
+If all of the conditions above are met, the minigame will start. All the Obelisks will temporarily be removed and four Elite Pigs will be spawned. The minigame consists of ten rounds, lasting six seconds each. During each round, the Pig King will throw out Signs and Lucky Gold Nuggets. The Elite Pigs will pick up the gold and try to smack the contenders with the signs. If a player or Pig is hit with a sign, they will drop a Lucky Gold Nugget from their Inventory, unless they are holding a Sign, in which case they will drop that instead. The goal of the minigame is to pick up and retain as many Lucky Gold Nuggets as possible. The Pig King will award the player with additional Lucky Gold Nuggets based on the percentage of the Lucky Gold Nuggets the player(s) picked up.
+
+Outside of the Year of the Pig King event, Gold Nuggets replace Lucky Gold Nuggets during the minigame, and rewards consist of Gold Nuggets and Clout Snouts.
+
+{| class="wikitable" style="text-align:center; font-weight: bold; width:50%"
+! scope="col" | Amount of Gold picked up
+! scope="col" | Reward (During event)
+! scope="col" | Reward (outside of event)
+|-
+|Above 60% ||  &times;8 || ×10 ×6
+|-
+|Above 30% ||  &times;4 || ×8 ×4
+|-
+|Above 10% ||  &times;2 || ×6 ×2
+|-
+|Above 0% ||  &times;1 || ×4
+|}
+
+It is not possible to trade with the Pig King or build anything around the Pig King during the game. Periodic Hound attacks are paused during the minigame.
+
+Some creatures will start to spectate if they are close enough.
+* Abigail
+* Bunnymen
+* Chester
+* Extra-Adorable Lavae
+* Mandrakes
+* Merms
+* Gobblers
+* Pigs
+* Smallish Tallbirds and Smallbirds
+* MacTusk
+* Wee MacTusk
+Spectators that are able to talk will comment on the players' and Elite Pigs' performance during the minigame. Attacking the Elite Pigs, putting them to sleep using a Pan Flute, or setting anything in the area on Fire is considered cheating and will be called out by the spectators as such.
+
+
+32px Golden Belt
+ (50% event)<br> (1% outside event)
+|perk = Initiates a Pig King wrestling match.}}
+
+
+The '''Golden Belt''' is used to initiate the Pig King Wrestling Match. The belt can only be given to the Pig King during the day or at least two minutes before sunset.
+
+It has a 50% chance to spawn on a Pig during the event, and a 1% chance to spawn outside the event. The Pig will drop the belt if it is either killed or fed enough to reach maximum loyalty. An easy method of obtaining the Golden Belt is to feed the pig an Eight Treasure Mud Pie. After a Pig exits the Pig House in the morning, it can regain the Golden Belt with the same probability as mentioned above. This makes it less efficient to farm the Golden Belt with Pig genocide, as it will have a four days respawn cooldown.
+
+
+
+Elite Pigs
+
+<tabber>
+|-|Wade=
+
+|-|Ignatius=
+
+|-|Dmitri=
+
+|-|Sawyer=
+
+</tabber>
+The '''Elite Pigs''' are the opposing contenders in the Pig King Wrestling Match. There are four individual Pigs, differentiated by the color of their clothing and body coloring: Wade (blue), Ignatius (red), Dmitri (white), and Sawyer (green).
+
+
+
+32px Offerings Filter
+
+thumb|96px|Filter Icon
+Items can be obtained from the '''Offerings Filter''' when standing next to an activated Pig Shrine, each of them having a different function. Similar to the Ancient Tab and the Ancient Pseudoscience Station, these items cannot be prototyped and then made on the go in the future; in order to craft an item under this filter, the player must always be near a Pig Shrine.
+
+The following items can be crafted only at the Pig Shrine:
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Tribute Roast.png |Tribute Roast |link=#Tribute Roast
+Eight Treasure Mud Pie.png |Eight Treasure Mud Pie |link=#Eight Treasure Mud Pie
+Fish Heads on a Stick.png |Fish Heads on a Stick |link=#Fish Heads on a Stick
+</gallery></div>
+
+The following items were introduced in previous New Year events and are craftable at the Pig Shrine:
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Red Firecrackers.png|Red Firecrackers|link=Red Firecrackers
+Red Lantern.png|Red Lantern|link=Red Lantern
+Lucky Beast Head.png|Lucky Beast Head|link=Lucky Beast Head
+Lucky Beast Body.png|Lucky Beast Body|link=Lucky Beast Body
+Lucky Beast Tail.png|Lucky Beast Tail|link=Lucky Beast Tail
+</gallery></div>
+
+
+
+Tribute Roast
+
+|tier = 18}}
+
+'''Tribute Roast''' can be acquired at the Pig Shrine in exchange for 6 Lucky Gold Nuggets. It is a food item, and has the exact same stats as the Meaty Stew.
+
+
+
+Eight Treasure Mud Pie
+
+|tier = 18}}
+
+'''Eight Treasure Mud Pie''' can be acquired at the Pig Shrine in exchange for 1 Lucky Gold Nugget. It is a food item, and has the exact same calorie value as the Meaty Stew, however it is not edible for characters. Similar to the Eternal Fruitcake, it can only be given to other creatures. If it is given to a Pig wearing a Golden Belt, it will drop on the ground for the player to pick up.
+
+
+
+Fish Heads on a Stick
+
+|tier = 18}}
+
+'''Fish Heads on a Stick''' can be acquired at the Pig Shrine in exchange for 4 Lucky Gold Nuggets. It is a food item, and restores a day worth of calories for most characters. In contrast to most prepared foods, it only grants one sanity point upon consumption.
+
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Pig Shrine Burnt.png|Burnt Pig Shrine.
+Elite Pigs Loading Screen.png|A Loading Screen specific to the Year of the Pig King event which is also used as a promotional image.
+Pig Shrine Meats.png|Pig Shrine with Meat, Cooked Meat, Jerky, and a burned Pig Shrine.
+RWP 222 YoTPK Pig Shrine Concept Art.png|Concept art of the Pig Shrine from ''Rhymes With Play'' #222.
+RWP 222 YoTPK Pig King Concept Art.png|Concept art of the Pig King from ''Rhymes With Play'' #222.
+RWP 222 YoTPK Pig King Concept Art 2.png|Concept art of the Pig King from ''Rhymes With Play'' #222.
+Art Stream 53 Elite Pigs.png|The Elite Pigs as seen in a drawing from Art Stream # 53.
+RWP 222 poster.png|Post for ''Rhymes With Play'' #228 where discussed concept art for Year of the Pig King
+</gallery>
+
+References
+<references />
+
+vi:Year of the Pig King
+Category:Food
+Category:Lunar New Year Events

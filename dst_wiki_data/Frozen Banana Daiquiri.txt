@@ -1,0 +1,43 @@
+# Frozen Banana Daiquiri
+
+Frozen Banana Daiquiri is a Crock Pot recipe exclusive to ''Don't Starve Together'' introduced in the ''An Eye for An Eye'' update. It is made from 1 Banana, 1 Ice, and 2 filler.
+
+Using Twigs as filler will result in a Banana Pop. Adding any additional Bananas may result in Banana Shake. Adding more than 1 Durian will result in Monster Lasagna.
+
+This item is classified under "Goodies," meaning that Wigfrid is able to consume it. However, a Beefalo will not. 
+
+  Prerequisites 
+
+Requires:link=Banana
+
+Requires: link=Ice
+
+Excludes: link=Twigs
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+  Trivia 
+
+* The [https://terraria.fandom.com/wiki/Frozen_Banana_Daiquiri Frozen Banana Daiquiri] is an item in ''Terraria''.
+** Wilson's quote "Yellow and mellow!" is a reference to its tooltip in ''Terraria''.
+** WX-78's quote "POTASSIUM" may be a reference to Deltarune.
+
+
+vi:Frozen Banana Daiquiri
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+Category:Cooling
+__NOTOC__

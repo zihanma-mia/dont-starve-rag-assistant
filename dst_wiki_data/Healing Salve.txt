@@ -1,0 +1,39 @@
+# Healing Salve
+
+|tier        = 1
+|hpRestored  = 20
+|perk        = Heals the character when used.
+|soldBy =  ( &times;4) 
+|stack       = 40
+|spawnCode   = "healingsalve"
+|description = Disinfectant for cuts and abrasions.}}
+
+'''Healing Salve''' is a healing item that recovers 20 Health. It requires 1 Spider Gland, 2 Ashes, and 1 Rock to craft. It is a tier 2 healing item.
+
+Healing Salve may be easier to craft than Honey Poultice, depending on one's resources, as the recipe for the Honey Poultice require Reeds, which are only found in the Marsh biome. Honey Poultice is a tier 3 healing item and heals 30 Health.
+ Usage 
+
+
+ Downloadable Content
+In the ''Hamlet'' DLC, Healing Salve can be bought for 4 Oincs at the Curly Tails Mud Spa in the Pig City.
+
+ Trivia 
+*The Healing Salve was added in the ''Doorway to Adventure'' update.
+* According to Wilson, the healing salve stings when applied.
+*A [https://en.wikipedia.org/wiki/Salve salve] is a medical ointment used to protect and promote healing of the skin.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Doorway to Adventure.jpg|Healing Salve as seen in the poster for the ''Doorway to Adventure'' update.
+</gallery>
+
+
+de:Heilsalbe
+es:Ungüento curativo
+vi:Thuốc Cầm Máu
+Category:Science
+Category:Healing
+Category:Survival Tab
+Category:Healing Filter
+Category:Non-Flammable
+Category:Limited use

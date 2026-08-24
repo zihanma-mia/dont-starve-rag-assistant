@@ -1,0 +1,239 @@
+# Sewing Kit
+
+|perk = Repairs degraded clothing
+|durability = 5 uses
+|droppedBy =   <br> 
+|stack = Does not stack
+|spawnCode = "sewing_kit"
+|description = Fix up degraded clothing items.}}
+
+The '''Sewing Kit''' is a Dress Tab Item that allows the player to restore 5 Days of Durability per use on certain items, up to their maximum, lengthening the duration that they can be used. It requires an Alchemy Engine to prototype, and costs 8 Silk, 2 Hound's Tooth, and 1 Log to craft. The Sewing Kit has 5 uses.
+
+The Sewing Kit is used by selecting it in the inventory, then right-clicking on the item to be repaired. Items can be repaired while they are equipped, in the inventory, resting on the ground, or in a container. It should be noted that items do not lose durability while they are in an inventory or container, only when equipped.
+
+ 32px Downloadable Content 
+
+In all DLCs, Umbrella can be repaired with Sewing Kit. 
+
+In the ''Shipwrecked ''DLC, Sewing Kit can be obtained from Slot Machine and Steamer Trunk. It can also be used to repair any kinds of Sail. 
+
+In the ''Hamlet'' DLC, there is a chance for Sewing Kit to spawn in a Secret Bandit Camp. Sewing Kit can also be used to repair Stalking Stick which cannot be crafted. 
+
+ Eligible Items 
+thumb|right|Prompt that appears over a repairable item.
+The Sewing Kit may be used to repair the following items:
+{| class="article-table sortable" border="0" cellpadding="1" cellspacing="1"
+|+
+|-
+! scope="col" class="unsortable" width="40px" |
+! scope="col" |Name
+! scope="col" width="80px" |Durability Repaired
+|-
+|
+|Rabbit Earmuffs
+|100%
+|-
+|
+|Beefalo Hat
+|50%
+|-
+|
+|Feather Hat
+|62.5%
+|-
+|
+|Fashion Goggles 
+|50%
+|-
+|
+|Desert Goggles 
+|50%
+|-
+|
+|Winter Hat
+|50%
+|-
+|
+|Tam o' Shanter
+|20%
+|-
+|
+|Top Hat
+|62.5%
+|-
+|
+|Dapper Vest
+|50%
+|-
+|
+|Breezy Vest
+|33.3%
+|-
+|
+|Puffy Vest
+|33.3%
+|-
+|
+|Belt of Hunger
+|63%
+|-
+|
+|Hibearnation Vest  
+|71%
+|-
+|
+|Umbrella    
+|83%
+|-
+|
+|Eyebrella  
+|55.5%
+|-
+|
+|Rain Hat 
+|50%
+|-
+|
+|Rain Coat 
+|50%
+|-
+|
+|Cat Cap 
+|50%
+|-
+|
+|Summer Frest 
+|62.5%
+|-
+|
+|Straw Hat    
+|100%
+|-
+|
+|Thermal Stone 
+|100%
+|-
+|
+|Bernie  
+|100%
+|-
+|
+|Thatch Sail 
+|100%
+|-
+|
+|Cloth Sail 
+|100%
+|-
+|
+|Snakeskin Sail  
+|100%
+|-
+|
+|Feather Lite Sail 
+|100%
+|-
+|
+|Captain Hat 
+|100%
+|-
+|
+|Pirate Hat 
+|100%
+|-
+|
+|Particulate Purifier 
+|50%
+|-
+|
+|Snakeskin Hat  
+|62.5%
+|-
+|
+|Snakeskin Jacket  
+|62.5%
+|-
+|
+|Blubber Suit 
+|62.5%
+|-
+|
+|Windbreaker 
+|33.3%
+|-
+|
+|Dumbrella 
+|41%
+|-
+|
+|Sleek Hat 
+|100%
+|-
+|
+|Lucky Hat  
+|50%
+|-
+|
+|Gas Mask 
+|100%
+|-
+|
+|Pith Hat 
+|62.5%
+|-
+|
+|Thunderhat 
+|100%
+|-
+|
+|Mant Suit 
+|50%
+|-
+|
+|Stalking Stick 
+|100%
+|-
+|
+|Pinetree Pioneer Hat  
+|50%
+|-
+|
+|Astroggles 
+|100%
+|-
+|
+|Chirpy Scarf 
+|100%
+|-
+|
+|Chirpy Cloak 
+|100%
+|-
+|
+|Chirpy Capelet 
+|100%
+|}
+
+ Usage
+
+
+  Trivia 
+* The Sewing Kit was added in the ''The End of the Beginning'' update.
+* Before the ''Underground'' update, clothing had to be removed to be repaired by the Sewing Kit.
+* Wilson's quote is actually a pun, as "darning" is a sewing technique.
+* In the ''Shipwrecked'' DLC, Sand Castles used to be repairable with Sewing Kits. This bug was removed in the ''Seas the Day'' update.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+If You Build It They Will Come.jpg|In "If You Build It They Will Come" achivment
+</gallery>
+
+
+de:Nähzeug
+pl:Przybory do szycia
+fr:Set de couture
+Category:Science
+Category:Dress Tab
+Category:Tools Filter
+Category:Limited use
+Category:Non-Flammable

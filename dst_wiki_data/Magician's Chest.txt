@@ -1,0 +1,17 @@
+# Magician's Chest
+
+}}
+
+The Magician's Chest is a unique Maxwell building added in Don't Starve Together. Crafted from Silk, Boards, and Nightmare Fuel in structure and Maxwell filters.
+
+The Magician's Chest gives the characters access to the shadow dimension, which has an inventory of 12 slots. In addition, things can be put into and taken from the shadow dimension through the Magician's Top Hat, other Magician's Chests, and Shadow Chester. Edible items in the shadow dimension rot 1.5 times faster. The Magician's Chest cannot store irreplaceable items. If the container is lost (cylinder wear, cabinet burning or destruction, death of Shadow Chester), the items remain in the shadow dimension, in order to gain access to them again, a player must build another container with access to the shadow dimension. There can only be one shadow dimension per server: one on the Surface, one in Caves (due to Caves being a separate server).
+
+Unlike the Magician's Top Hat, the Magician's Chest can be used by all characters.
+  Gallery 
+<gallery>
+RWP MaxwellCR Magician's Chest concept art1.png|Magician's Chest concept art from ''Rhymes with Play "Maxwell's Character Refresh"''
+RWP MaxwellCR Magician's Chest concept art2.png|Magician's Chest concept art from ''Rhymes with Play "Maxwell's Character Refresh"''
+RWP MaxwellCR Magician's Chest concept art3.png|Magician's Chest concept art from ''Rhymes with Play "Maxwell's Character Refresh"''
+RWP MaxwellCR Magician's Chest UI animation concept.gif|Magician's Chest UI animation concept from ''Rhymes with Play "Maxwell's Character Refresh"''
+</gallery>
+vi:Magician's Chest

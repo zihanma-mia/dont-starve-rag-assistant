@@ -1,0 +1,74 @@
+# Sunken Chest
+
+|resources = ×3 (x5 with ),<br>Random Items (See Below)
+|spawnCode = "sunkenchest"
+}}
+
+'''Sunken Chests''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates.
+
+A Sunken Chest appears in the Ocean in the form of Underwater Salvageable after the player read a Message in a Bottle. It can be retrieved from water with a Pinchin' Winch and have to be hammered to drop its contents plus 3 Broken Shells. A Sunken Chest has 9 slots, so it can drop up to 9 different kind of items. 
+
+Using a Deconstruction Staff on a Sunken Chest will drop its loot and 5 Broken Shells.
+
+ Contents 
+
+Below is a table of the possible Sunken Chest loots (only one of the rows will drop from a chest).
+{| class="article-table mw-collapsible-content" style="text-align:center;"
+! style="text-align:center"| Chance
+! style="text-align:center"| Contents
+|-
+|30%
+| ×5-8 ×4-6 ×2-4 ×0-1 <br />
+1 of (50%, 50%)
+|-
+|30%
+| ×4-10 ×4-8 ×2-5 ×1-4 ×0-2 ×0-1  <br />
+1 of (50%, 10%, 10%, (for )10%, 10%, 10%)
+|-
+|20%
+| ×3-6 ×3-6 ×3-6 ×3-6 ×0-1 <br />
+1 of (50%, 20%, 20%, 10%)
+|-
+|10%
+| ×4-8 ×3-5 ×2-4 ×0-3    <br />
+1 of (75%, 25%)
+|-
+|10%
+| ×4-8 ×1-2 ×0-1   <br />
+1 of (50%, 50%)<br />
+1 of (90%, 10%)
+|}
+
+Besides the loots above, if there is a slot left, there is a chance it will contain a Surprising Seed. The chance is 10% on day 1 and slowly increases up to 60% on day 150.
+
+There is an additional 2% chance of a random trinket among: <br> , , , , , , , , and .
+
+  Trivia 
+
+* The Sunken Chest was introduced in the ''She Sells Sea Shells'' update.
+* If the chest will drop a Thermal Stone, it will be always fully heated in Winter or fully cooled in Summer.
+
+  Animations 
+
+<div class="mw-collapsed mw-collapsible">
+<gallery>
+Sunken_Chest_Hit_Animation.gif|Animation of a Sunken Chest getting hit.
+Sunken_Chest_Unlock_Animation.gif|Unused animation of a Sunken Chest getting unlocked.
+Sunken_Chest_Open_Animation.gif|Unused animation of a Sunken Chest opening.
+</gallery>
+</div>
+
+  Gallery 
+
+<gallery>
+Sunken_Chest_Burnt.png|Unused build of a burnt Sunken Chest.
+Sunken_Chest_Unlocked.png|Unused build of an unlocked Sunken Chest.
+Sunken_Chest_Open.png|Unused build of an open Sunken Chest.
+</gallery>
+
+
+vi:Sunken Chest
+zh:海底寶箱
+Category:Return of Them
+Category:Ocean
+__NOTOC__

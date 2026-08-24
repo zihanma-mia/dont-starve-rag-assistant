@@ -1,0 +1,25 @@
+# Lavae Egg
+
+The '''Lavae Egg''' is an Item exclusive to ''Don't Starve Together''. It has a 33% chance of being dropped by a slain Dragonfly. It may also be acquired when opening a Loot Stash with Klaus' Stag Antler.
+
+It is similar to a Tallbird Egg, and can be hatched into a Extra-Adorable Lavae by keeping it near a fire for 2 Days. If it becomes too cold, it will change colors and break, dropping Rocks. Unlike a Tallbird Egg, it cannot be eaten.
+
+It will drop a Lavae Tooth when it hatches which, much like Chester's Eye Bone and Glommer's Flower, will cause the Lavae to follow the players as long as the Lavae Tooth is in their inventory.
+
+ Bugs 
+Sometimes when examining the egg, the character says "It's a... thing." This may occur when the egg is hatching. This quote is used several times in the game when it doesn't know the item or state that is being inspected.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Hatching Lavae Egg.png|A Hatching Lavae Egg.
+Cold Hatching Lavae Egg.png|A cold Hatching Lavae Egg.
+</gallery>
+
+
+vi:Lavae Egg
+fr:Oeuf de Larvae
+Category:Don't Starve Together
+Category:Items
+Category:Mob Dropped Items
+Category:Mob Spawning Entities
+Category:Boss Dropped Items

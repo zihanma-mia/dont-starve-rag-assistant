@@ -1,0 +1,32 @@
+# Treasury
+
+The '''Treasury''' is a repository for Chests in ''Don't Starve Together'', accessed through the Item Collection option in the Main Menu. Chests contain 4 random Curios each, which correspond with their respective Events.
+
+Curio Chests
+Curio Chests drop in place of items matching their rarity during certain periods. Pugna's War Chests and The Gnaw's Chests can also be earned by leveling up during The Forge and The Gorge events, respectively.
+
+<gallery captionalign="center" hideaddbutton="true">
+Classic Curio Chest.png|'''<span style="color:#97B2B9;">Common</span><br>Classic Curio Chest'''<br>Default
+Pugna's War Chest.png|'''<span style="color:#97B2B9;">Common</span><br>Pugna's War Chest'''<br>The Forge<br>''This chest contains 4&times; Forge Event curios.''
+Winter's Feast Chest.png|'''<span style="color:#415078;">Classy</span><br>Winter's Feast Chest'''<br>Winter's Feast (2017 and after)<br>''This chest contains 4&times; Winter's Feast curios.''
+Spring Chest.png|'''<span style="color:#415078;">Classy</span><br>Spring Chest'''<br>Year of the Varg<br>''This chest contains 4&times; spring curios.''
+The Gnaw's Chest.png|'''<span style="color:#97B2B9;">Common</span><br>The Gnaw's Chest'''<br>The Gorge<br>''This chest contains 4&times; Gorge Event curios.''
+</gallery>
+
+Proof of Purchase Chests
+These Chests always contain a partial or complete Skin set, which varies depending on the event. They are acquired by directly purchasing from Klei Entertainment.
+
+<gallery captionalign="center" hideaddbutton="true">
+Forge Chest.png|A chest that contains some or all of the skins from The Forge.
+Winter Feast Chest.png|A chest that contains all of 2017's Winter's Feast Snowfallen skins.
+Beating Heart Chest.png|A chest that contains all the Valentine's event items.
+Year of the Varg Chest.png|A chest that contains all of 2018's Year of the Varg Verdant skins.
+Gorge Chest.png|The Survivors and Belongings Chest from The Gorge.
+Hallowed Nights Chest.png|A chest for Hallowed Nights items introduced in 2018.
+Year of The Pig King Chest.png|A chest for Year of the Pig King items introduced in 2019.
+Industrial Chest.png|A chest with DLC Characters and items for Reworked Characters
+</gallery>
+
+
+vi:Treasury
+Category:Interface

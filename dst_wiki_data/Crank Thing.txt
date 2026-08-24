@@ -1,0 +1,28 @@
+# Crank Thing
+
+<br />
+
+
+
+The '''Crank Thing''' is an Item and one of four Things used on the Wooden Thing to travel to the next world. It spawns naturally in every world in its own Set Piece. It is surrounded by Evil Flowers in a small patch of Savanna Turf along with a Pig House surrounded by 3 Spiky Trees and an Axe at 100%.
+
+There are two versions of it, one that spawns in Survival Mode and one in Adventure Mode, that differ from their color schemes. Players can craft a Divining Rod to help them track the Crank Thing.
+
+The only purpose of the Crank Thing is to be used on the Wooden Thing. It's an important gameplay Item and as such it cannot be destroyed or stolen by Mobs, e.g. Krampus or Splumonkeys.
+
+  Trivia 
+
+* Although exclusive to the original Don't Starve, Don't Starve Together files contain quotes from exclusive characters
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Crank Thing Set Piece.png|The Crank Thing's Set Piece.
+Carnk Thing placed.png|Crank Thing added to the Wooden Thing.
+</gallery>
+
+
+
+
+de:Kurbel-Ding
+pl:Korbowata Rzecz
+Category:Naturally Spawning Objects

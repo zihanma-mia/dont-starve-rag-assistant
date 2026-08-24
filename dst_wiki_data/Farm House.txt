@@ -1,0 +1,22 @@
+# Farm House
+
+|biome = Cultivated
+|renew = No
+|spawnCode = "pighouse_farm"}}
+
+
+A '''Farm House''' is a Structure exclusive to the ''Hamlet'' DLC.
+
+The Farm House can be destroyed with a hammer, however they do not get fully removed. They can be repaired again by the player using a hammer, or by a nearby worker Pig.
+
+To fully remove the Farm House, one must obtain the Executive Hammer from the Palace. There is currently no way to reconstruct the Farm House.
+
+The Farm House can be deconstructed using a Deconstruction Staff for 4 Pig Skins, 6 Seeds, Pitchfork and 3 Cut Stones.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Farmhouse.jpg|A Farm House in the top left corner.
+</gallery>
+
+
+vi:Farm House

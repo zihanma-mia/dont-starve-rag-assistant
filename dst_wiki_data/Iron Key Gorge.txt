@@ -1,0 +1,5 @@
+# Iron Key Gorge
+
+The Iron Key is an item added during the temporary event The Gorge. Can be bought from Sammy. Grants access to the Sugarwood Tree Memorial Park, making it useful later in the game
+
+vi:Iron Key Gorge

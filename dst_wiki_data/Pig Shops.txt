@@ -1,0 +1,65 @@
+# Pig Shops
+
+thumb|Interior of The Sterling Trough Deli.
+
+'''Pig Shops''' are naturally spawning Structures exclusive to the ''Hamlet'' DLC, where the player can use Oincs to buy items. Each shop specializes in a different category of goods. Some Pig Shops can only be found in Swinesbury Pig City on the first island, others only in the Palace City on the second island. If the player obtains the Key to the City, all Pig Shops becomes craftable in the City Planning Tab, except for special buildings such as Swinesbury Academy and the Palace.
+
+32px Interior
+Shopkeepers inside of the Pig Shops restock items as soon as the player buys anything. Every morning there is 16% chance that item on the pedestal will be replaced. Each item has the same chance of appearing. Items that have been stolen by the player will not be replaced.
+
+Pig Shops are a safe place to hide from Vampire Bat waves, Darkness, and Rain. When the player are in a shop, there is no loss of Sanity from Dusk and Night time. Pig Shops close at Night, which means one cannot enter a shop during this period, but if the player is already inside, then they can stay overnight.
+
+Attacking shopkeepers will spawn two Pig Guards with Halberds. They will keep attacking the player until they are disposed of, and will remain present even if the player leaves and then enters the building again.
+
+32px Overview
+The following Pig Shops and buildings can be found in Swinesbury:
+<div style="clear: both;"><gallery position="center" columns="4" widths="110" captionalign="center" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+The Sterling Trough Deli Map Icon.png|'''The Sterling Trough Deli'''<br>Sells Crock Pot foods.|link=The Sterling Trough Deli
+Miss Sow's Floral Arrangements Map Icon.png|'''Miss Sow's Floral Arrangements'''<br>Sells various Farming utensils.|link=Miss Sow's Floral Arrangements
+Pigg and Pigglet's General Store Map Icon.png|'''Pigg and Pigglet's General Store'''<br>Sells Tools, Survival items and Crafting materials.|link=Pigg and Pigglet's General Store
+Curly Tails Mud Spa Map Icon.png|'''Curly Tails Mud Spa'''<br>Sells various Healing items.|link=Curly Tails Mud Spa
+Swinesbury Fine Grocer's Map Icon.png|'''Swinesbury Fine Grocer's'''<br>Sells various Food items.|link=Swinesbury Fine Grocer's
+Swinesbury Mineral Exchange Map Icon.png|'''Swinesbury Mineral Exchange'''<br>Allows the exchange of Oincs. Sells Minerals.|link=Swinesbury Mineral Exchange
+City Hall Map Icon.png|'''Swinesbury City Hall'''<br>Sells Housing permits and Security Contracts.|link=Swinesbury City Hall
+Swinesbury Academy Map Icon.png|'''Swinesbury Academy'''<br>Buys Lost Relics in exchange for Oincs.|link=Swinesbury Academy
+</gallery>
+
+The following Pig Shops and buildings can be found in the Palace City:
+<div style="clear: both;"><gallery position="center" columns="4" widths="110" captionalign="center" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+'The Sty' Oddities Emporium Map Icon.png|''''The Sty' Oddities Emporium'''<br>Sells rare Crafting materials.|link='The Sty' Oddities Emporium
+The Flying Pig Arcane Shop Map Icon.png|'''The Flying Pig Arcane Shop'''<br>Sells Magic items.|link=The Flying Pig Arcane Shop
+The Boar's Tusk Weapon Shop Map Icon.png|'''The Boar's Tusk Weapon Shop'''<br>Sells Weapons and Traps.|link=The Boar's Tusk Weapon Shop
+The Sow's Ear Hat Shop Map Icon.png|'''The Sow's Ear Hat Shop'''<br>Sells various Hats.|link=The Sow's Ear Hat Shop
+The Tinkerer's Tower Map Icon.png|'''The Tinkerer's Tower'''<br>Sells Blueprints.|link=The Tinkerer's Tower
+Palace  Map Icon.png|'''Palace'''<br>Contains Queen Malfalfa and the Royal Gallery.|link=Palace
+</gallery>
+
+  Bugs
+*Dying in a different world (any of the three DLC realms, as well as caves, ruins, and the volcano) and respawning from a Meat Effigy or Magic Flower that was placed inside any Hamlet DLC interior (Slanty Shanty etc.) will cause the player to be respawned out in the void of the world holding the respawn structure. It is recommended to use the command c_warp("''prefab''") to teleport the character back into the world, as walking back in can be problematic for world types such as Shipwrecked.
+
+  Tips 
+* Using a Pan Flute inside a Pig Shop will cause the shopkeeper to fall asleep, enabling the player to steal goods. Not only will this prevent the affected displays from being restocked, but it will also increase the player's Naughtiness and may spawn Krampus outside the shop.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Miss Sow's Floral Arrangements interior.png|Interior of Miss Sow's Floral Arrangements.
+Pigg and Pigglet's General Store interior.png|Interior of Pigg and Pigglet's General Store.
+Curly Tails Mud Spa interior.png|Interior of Curly Tails Mud Spa.
+Swinesbury Fine Grocer's interior.png|Interior of the Swinesbury Fine Grocer's.
+Swinesbury Mineral Exchange interior.png|Interior of the Swinesbury Mineral Exchange.
+Swinesbury City Hall interior.png|Interior of the Swinesbury City Hall.
+Swinesbury Academy interior.png|Interior of the Swinesbury Academy.
+'The Sty' Oddities Emporium interior.png|Interior of 'The Sty' Oddities Emporium.
+The Flying Pig Arcane Shop interior.png|Interior of The Flying Pig Arcane Shop.
+The Boar's Tusk Weapon Shop interior.png|Interior of The Boar's Tusk Weapon Shop.
+The Sow's Ear Hat Shop interior.png|Interior of The Sow's Ear Hat Shop.
+The Tinkerer's Tower interior.png|Interior of The Tinkerer's Tower.
+Palace interior 1.png|Interior of the Palace's Throne Room.
+Palace interior 2.png|Interior of the Palace's Royal Gallery.
+Palace interior 3.png|Interior of the Palace's Souvenir Shop.
+</gallery>
+
+
+vi:Cửa Hàng Lợn
+__NOTOC__
+Category:Interiors

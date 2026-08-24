@@ -1,0 +1,56 @@
+# Renovate Tab
+
+thumb|104x104px|Tab Icon.
+The '''Renovate Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is only accessible while standing inside Slanty Shanty.
+
+ Craftable Items and Structures 
+
+The following items and structures can be acquired in the Renovate Tab:
+
+
+
+
+ Subordinate Tabs 
+
+The following tabs can be found under the Renovate Tab:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+
+thumb|right
+* The Wood Panelling texture resembles the walls of Wilson's house as seen in the short ''Forbidden Knowledge''.
+
+  Bugs 
+
+* Spawning most items and structures in this tab using the Console will crash the game.
+
+  Gallery 
+
+<gallery captionalign="center" spacing="small" widths="192" hideaddbutton="true">
+Rope wall panneling texture.png|Rope Wall Panneling texture.
+Wood panelling texture.png|Wood Paneling texture.
+Wood wall wilson home.png|Wood Paneling looks similar to Wilson's house walls.
+Floral wall paper texture.png|Floral Wall Paper texture.
+</gallery>
+
+
+Category:Hamlet
+Category:Crafting Tabs
+zh:翻新类
+vi:Thẻ Cải Tạo Nhà
+ko:개조 탭
+__NOTOC__

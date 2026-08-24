@@ -1,0 +1,71 @@
+# Surf 'n' Turf
+
+)
+|sanityRestored = 33
+|cooktime       = 20 sec
+|priority       = 30
+|spoil          = 10 Days
+|stack          = 40
+|spawnCode      = "surfnturf"
+}}
+
+'''Surf 'n' Turf''' is a Meat Food Item introduced in the ''Shipwrecked'' DLC. It is cooked in the Crock Pot by adding any Meats and Fishes with a total Fish/Seafood value of 1.5 or higher and a total Meat value of all the ingredients of 2.5 or higher. It takes 20 seconds to cook and 10 Days to Spoil.
+
+When consumed, it restores 60 , 37.5 , and 33 . Surf 'n' Turf can be given to the Yaarctopus in exchange for a Boat Lantern.
+
+Because of the high requirements, this recipe requires either using a Wobster, which has fish value of 2, or using at least one ingredient that has both fish and meat values, such as Tropical Fish, Fish, Dogfish, Shark Fin, Raw Fish, Eel, or Swordfish, all of which have a fish value of 1 and meat value of 0.5. Multiple Monster Meats can be used in the recipe (as long as the recipe requirements are met) without the fear of making Monster Lasagna, since Surf 'n' Turf recipe has a higher priority than Monster Lasagna.
+
+  Don't Starve Together 
+
+Surf 'n' Turf is also included in ''Don't Starve Together'', and was introduced in ''Return of Them''. Since Freshwater Fish and Fish Morsel now have a meat value of 0.5, combining them with a single meat with meat value 1.0 is sufficient to cook the dish. As referenced by Willow and Wickerbottom's quotes, this is the Favorite Food of Wickerbottom, and consuming it will give her an extra 15 .
+
+  Prerequisites 
+
+* Requires:link=Meats
+* Requires:link=Fishes
+* Excludes:link=Ice
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Exchange 
+
+
+
+  Trivia 
+
+* Surf 'n' Turf was introduced to ''Don't Starve Together'' in the ''Hook, Line, and Inker'' update.
+* Surf and turf is a meal that combines seafood with meat, typically beef steak and lobster.
+* Surf 'n' Turf is also present in ''Oxygen Not Included'', another game developed by Klei Entertainment.
+* Giving more hunger but the same health and sanity, Moqueca could be seen as a better form of this dish.
+
+
+
+Vi:Surf 'n' Turf
+fr:Terre et mer
+ru:Жаркое
+Category:Food
+Category:Crock Pot Recipes
+Category:Perishables
+Category:Healing
+Category:Sanity Boost
+Category:Flammable Objects
+__NOTOC__

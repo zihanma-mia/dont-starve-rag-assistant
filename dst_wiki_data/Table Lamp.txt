@@ -1,0 +1,27 @@
+# Table Lamp
+
+|tier = 32
+|durability = Doesn't break
+|stack = Does not stack
+|perk = Provides light.<br>
+Can be placed on a Wooden Table and on the ground.<br>
+Can be turned on and off.<br>
+Can be refueled.
+|dst = 1
+|spawnCode = "decor_lamp"
+}}
+
+The '''Table Lamp''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be crafted in the Decorations Filter with 2 Twigs, 2 Cat Tails and 2 Light Bulbs and requires a Sawhorse to prototype. 
+
+It can be placed on a Wooden Table or on the ground and works similarly to a Lantern, but cannot be equipped when in the inventory. It takes 8 minutes for a Table Lamp's light to die out, but it can be refueled with Light Bulbs (for 90 seconds each), Fireflies (for 180 seconds each) and Slurtle Slime (for 45 seconds each). It can be turned off by right-clicking on it or by picking it up. Like a Fire Pit, as fuel is depleted, the light radius gradually becomes smaller. The Table Lamp does not disappear when its light dies out, but instead needs to be refueled to emit light again.
+
+  Trivia 
+
+* The Table Lamp was introduced in the ''Host of Horrors'' update.
+
+
+Category:Don't Starve Together
+Category:Decorations Filter
+Category:Light Sources
+Category:Flammable Objects
+Category:From Beyond

@@ -1,0 +1,44 @@
+# Eye Mask
+
+__NOTOC__
+
+|waterResistance = 20% resistance
+|drops= x3 x2 ()}}
+
+The '''Eye Mask''' is a wearable head slot Armor exclusive to ''Don't Starve Together'' and introduced in the ''An Eye for An Eye'' update. It's dropped from the Eye of Terror upon death.
+
+It has a durability of 315 and absorbs 80% of all physical damage. Its durability can be repaired by feeding it any food item. Although it can be repaired, it will just break as per normal when its durability reaches zero.
+
+Durability repair calculations have a number of rules.
+
+* Absolute value is calculated. Monster Meat or Red Caps, which provide -20 , are calculated as if were positive 20. 
+* Health has a multiplier of 4.
+* Hunger has a multiplier of 1.75.
+* Sanity values are ignored.
+
+A Monster Meat can repair the Eye Mask by 112.8125 durability. 
+ math.abs(-20)*4+math.abs(18.75)*1.75
+
+  Tips 
+*If a player gives the Eye Mask any glow-related food it will glow without the need to wear a light-related item, perfect for exploration during night or in caves.
+*In caves during Nightmare Phase Eye Mask start glowing red similar to Thulecite Medallion
+
+  Trivia 
+*The Eye Mask is introduced in the ''An Eye for an Eye'' update, as a crossover collaboration with Re-Logic's ''Terraria''.
+*The Eye Mask is a reference to the [https://terraria.wiki.gg/wiki/Masks Eye of Cthulhu Mask] item from ''Terraria.''
+**In ''Terraria'', the Eye of Cthulhu Mask is an exclusive drop from the Eye of Cthulhu, which only serves as a vanity item.
+*When fed while the item is placed on the ground, it plays a little animation.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+RWP aEFaE Eye Mask concept art.png|Eye Mask concept art from ''Rhymes With Play'' #An Eye for An Eye
+</gallery>
+
+Category:Equipable Items
+Category:Armor
+Category:Hats
+Category:Water Resistant
+Category:Non-Flammable
+zh:眼面具
+vi:Eye Mask
+Category:Boss Dropped Items

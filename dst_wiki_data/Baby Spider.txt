@@ -1,0 +1,9 @@
+# Baby Spider
+
+'''Baby Spiders''' are allies added to ''The Forge'' in ''Don't Starve Together''.
+The Little Spiders appears only when Webber is in the game. They are greatly reduced in size from normal spiders.
+
+They can't be attacked and are periodically damaging enemies. If Webber dies, the spiders go to sleep. They always appear in a group of 3.
+
+
+vi:Baby Spider

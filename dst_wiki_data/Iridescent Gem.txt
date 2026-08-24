@@ -1,0 +1,60 @@
+# Iridescent Gem
+
+|droppedBy =  ()<br>
+
+|stack = 40
+|spawnCode = "opalpreciousgem"
+|filter = 
+|ingredient1 = Yellow Gem
+|ingredient2 = Orange Gem
+|ingredient3 = Green Gem
+|ingredient4 = Purple Gem
+|ingredient5 = Red Gem
+|ingredient6 = Blue Gem
+|multiplier1 = 1
+|multiplier2 = 1
+|multiplier3 = 1
+|multiplier4 = 1
+|multiplier5 = 1
+|multiplier6 = 1    ( only)
+|skill=}}
+
+The '''Iridescent Gem''' is a ''Don't Starve Together'' exclusive item, introduced in ''A New Reign''. It can be acquired in three ways: by using a Deconstruction Staff on the Moon Caller's Staff, by picking them from the naturally-spawning Ornate Pedestals in the Ancient Archive biome, or by crafting it through Wilson's alchemy.
+
+The Iridescent Gem can be fed to Rock Lobsters, Slurtles and Snurtles, socketed into the Crab King (for the effects of one of each gem), or placed upon an Ornate Pedestal to power the Ancient Archive. It cannot be used to craft the Moon Caller's Staff.
+
+  Usage 
+
+
+
+  Trivia 
+
+* The Iridescent Gem was introduced in the ''A Little Fixer Upper'' update.
+* The gem bears a strong resemblance to an opal, having a white hue with a colorful tint. This is also indicated by the gem's spawn code.
+* A way to obtain the Iridescent Gem needed to power the Ancient Archive without going into the Ruins (for a Star Caller's Staff) is playing as Wilson and defeating Dragonfly. As Dragonfly is guaranteed to drop at least one of each gem, the player can then craft them into an Iridescent Gem (provided they have the Transmute Gems III skill unlocked). 
+* This gem is the only item that is obtained exclusively by destroying something with a Deconstruction Staff, as well as being the only gem that is not destroyed by the Deconstruction Staff.
+* Unlike other Gems, the Iridescent Gem cannot be socketed into Cratered Moonrock or into Winona's G.E.M.erator. Trying to do so in either case will trigger a failure announcement:
+
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Opals.jpg|Willow next to a bunch of Iridescent Gems.
+OpalDecon.jpg|Willow after destroying a Moon Caller's Staff.
+OpalPersp.jpg|Willow using a Deconstruction Staff to acquire an Iridescent Gem.
+Gems emoji from official Klei Discord server.png|Gems emoji from official Klei Discord server.
+</gallery>
+
+
+__NOTOC__
+Category:Items
+Category:Resources
+Category:Non-Flammable
+Category:Minerals
+Category:Gems
+Category:Don't Starve Together
+Category:A New Reign
+Category:Non-Survivor Foods
+
+vi:Đá Quý Ánh Kim

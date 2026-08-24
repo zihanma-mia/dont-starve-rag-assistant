@@ -1,0 +1,55 @@
+# Marble Sculptures
+
+/  /  in .
+|renew = No
+|resources=,  (raw)
+|tool=   (raw),<br>
+24px|link= Suspicious Marble|Suspicious Marble(Rook Nose) / 24px|link= Suspicious Marble|Suspicious Marble(Bishop Head) 
+/ 24px|link= Suspicious Marble|Suspicious Marble(Knight Head) (mined).
+| spawns= <br>
+ /  /  at ,<br>
+24px|Shadow Pieces / x28px|Shadow Pieces / 24px|Shadow Pieces  at .
+|spawnCode="sculpture_rookbody"<br>"sculpture_bishopbody"<br>"sculpture_knightbody"
+}}
+
+
+
+'''Marble Sculptures''' are naturally spawning structures in ''Don't Starve Together'', introduced in ''A New Reign''. They spawn in some Set Pieces that can be found anywhere in the world, alongside several Marble Statues.
+
+The player can mine the statues with a Pickaxe, causing them to drop marble and become deformed (Missing pieces, broken, etc.) and begin to look like Clockwork Monsters. Suspicious Marbles can be found anywhere in the world and be placed on the sculptures, repairing them.
+
+When a Full Moon occurs, each repaired Sculpture can be mined with a Pickaxe to drop a Sketch, Marble, and spawn its corresponding Clockwork Bishop, Clockwork Knight, or Clockwork Rook. If Full Moon ends, mining the sculpture will simply return the Suspicious Marble.
+
+Alternatively, when a New Moon occurs, each repaired sculpture can be mined with a Pickaxe to drop a Sketch, Marble and spawn its corresponding Shadow Piece. Since the Sculptures are not renewable, players must turn to Chess Pieces to spawn more Shadow Pieces.
+
+Reanimating the sculpture during either moon phase will unlock the respective Trinkets to drop in Tumbleweeds.
+
+
+  Trivia
+* Marble Sculptures were added in the ''A Little Fixer Upper'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Marble Rook.png|A mined Marble Rook.
+Sculpture_Rookbody_Repaired.png|A repaired Marble Rook with its nose.
+Sculpture Bishopbody Sculpted.png|A mined Marble Bishop.
+Sculpture Bishopbody Repaired.png| repaired Marble Bishop with its head.
+Sculpture Knightbody Sculpted.png|A mined Marble Knight.
+Sculpture Knightbody Repaired.png|A repaired Marble Knight with its head.
+20160905201630_1.jpg|Wilson standing in a Marble Sculptures setpiece.
+revived.jpg|Marble Sculptures on full moon.
+Mapmarble.jpg|The setpiece on the map.
+DST Update Fixxer-Upper.png|Marble Sculpture as seen in the poster for the ''A Little Fixer Upper'' update.
+DSTupdate artsandcrafts.png|Marble Sculptures as seen in the poster for the ''Arts and Crafts'' update.
+</gallery>
+
+
+__NOTOC__
+pl:Marmurowe_rzeźby_(DST)
+Category:A New Reign
+Category:Structures
+Category:Non-Flammable
+Category:Mineable Objects
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Mob Spawning Entities

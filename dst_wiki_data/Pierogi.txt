@@ -1,0 +1,68 @@
+# Pierogi
+
+)
+|spoil          = 20 Days
+|stack          = 40
+|hpRestored     = 40
+|hungerRestored = 37.5
+|sanityRestored = 5
+|cooktime       = 20 sec
+|priority       = 5
+|soldBy         =  ( &times;10) 
+|spawnCode      = "perogies"
+}}
+
+'''Pierogi''' are a Meat Food Item cooked in the Crock Pot by adding 1 Meats, 1 Egg, and 1 Vegetable. It takes 20 seconds to cook and 20 Days to Spoil.
+
+When consumed, it restores 40 , 37.5  and 5 .
+
+Adding 2 Monster Foods will result in Monster Lasagna. Adding 1 Mandrake will result in Mandrake Soup. Adding 1 Twig will result in Kabobs.
+
+Using Pepper as the vegetable or filler will instead result in Stuffed Pepper Poppers.
+
+  Prerequisites 
+
+* Requires: 400px|link=Meats
+* Requires: link=Eggs
+* Requires: link=Vegetables
+* Excludes: link=Twigslink=Mandrake
+
+  Recipe 
+
+
+
+ Examples 
+
+ A recipe for Pierogi that extenuates a lot of useful hunger value.
+}}
+
+
+
+
+
+
+
+  Trivia 
+
+* During the Pig Fiesta event in the ''Hamlet'' DLC, Pierogi takes on a more festive appearance, resembling a [https://en.wikipedia.org/wiki/Dumpling#East_Asian Steamed Dumpling].
+* In Poland, "Pierogi" is a dish similar to the Asian dumplings. The Pierogi image in the ''Don't Starve'' game files is called "perogies" (another try on pierogi), but the in-game item is based on the polish version of the dish.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Lunarpromo.png|Webber and Wickerbottom cooking Pierogi in a Lunar New Year promo image.
+</gallery>
+
+
+pl:Pierogi
+ru:Вареники
+fr:Pierogi
+vi:Sủi Cảo
+de:Piroggen
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

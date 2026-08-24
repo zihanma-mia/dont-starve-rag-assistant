@@ -1,0 +1,48 @@
+# Cactus Armor
+
+The '''Cactus Armor''' is a craftable Armor introduced in the ''Shipwrecked'' DLC. It can be crafted with 1 Log Suit and 3 Cactus Spike, and requires an Alchemy Engine or Sea Lab to prototype.
+
+It has 450 durability and absorbs 80% of physical damage like the Log Suit used to craft it. Whenever a Character wearing the Cactus Armor is hit by a Mob, it will deal 17 damage to the attacker, even if the attack was projectile such as those used by MacTusk or Clockwork Bishop. This damage is not affected by characters with damage modifiers. Unlike the Log Suit, the Cactus Armor is non-flammable. Wearing the armor will cause the Elephant Cactus to ignore the player, and grants immunity to its attack, but attacking it with a Melee Weapon still does damage to the player.
+
+  Tips 
+* Cactus Armor's ability is not useful while on a boat, since the vessel is the one that takes full damage. This means critters such as Stink Rays, Ballphins, Floaty Boaty Knights or Crocodogs won't get hurt when attacking the armored player on the sea.
+** This even includes Jellyfish, despite being the only sea critter that can harm the player's health directly.
+* Shadow Creatures do take damage when attacking the player. However, they won't disappear and respawn in the proximity of the player when successfully hit, as they usually do.
+
+  Trivia 
+* The Cactus Armor was added in the ''Release the Quacken'' update.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Cactus Armor Wilson.png|Wilson wearing Cactus Armor.
+Cactus Armor Willow.png|Willow wearing Cactus Armor.
+Cactus Armor Wolfgang.png|Wolfgang wearing Cactus Armor.
+Cactus Armor Wendy.png|Wendy wearing Cactus Armor.
+Cactus Armor WX-78.png|WX-78 wearing Cactus Armor.
+Cactus Armor Wickerbottom.png|Wickerbottom wearing Cactus Armor.
+Cactus Armor Woodie.png|Woodie wearing Cactus Armor.
+Cactus Armor Wes.png|Wes wearing Cactus Armor.
+Cactus Armor Maxwell.png|Maxwell wearing a Cactus Armor.
+Cactus Armor Wagstaff.png|Wagstaff wearing Cactus Armor.
+Cactus Armor Wigfrid.png|Wigfrid wearing Cactus Armor.
+Cactus Armor Webber.png|Webber wearing Cactus Armor.
+Cactus Armor Walani.png|Walani wearing Cactus Armor.
+Cactus Armor Warly.png|Warly wearing Cactus Armor.
+Cactus Armor Wilbur.png|Wilbur wearing Cactus Armor.
+Cactus Armor Woodlegs.png|Woodlegs wearing Cactus Armor.
+Cactus Armor Wilba.png|Wilba wearing Cactus Armor.
+Cactus Armor Wormwood.png|Wormwood wearing Cactus Armor.
+Cactus Armor Wheeler.png|Wheeler wearing Cactus Armor.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+SW Update Release the Quacken.png|Cactus Armor as seen in the poster for the ''Release the Quacken'' update.
+</gallery>
+
+
+fr:Armure épineuse
+Category:Equipable Items
+Category:Armor
+Category:Fight Tab
+Category:Non-Flammable
+Category:Limited use
+Category:Non-Renewable

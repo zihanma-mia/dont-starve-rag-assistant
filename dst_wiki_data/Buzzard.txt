@@ -1,0 +1,143 @@
+# Buzzard
+
+|damage = 15
+|attackPeriod = 2
+|attackRange = 2
+|walkSpeed = 4
+|runSpeed = 8
+|drops = , 33%,<br>&times;1-2 <br>33% 
+}}
+
+'''Buzzards''' are neutral Mobs from the ''Reign of Giants'' DLC. Buzzards are found in the Desert and Rockyland biomes. They circle the skies in search of Meats, appearing as shadows on the ground.
+
+When a circling Buzzard spots meat, it will land and begin to eat it. Once done eating all Meats, Seeds, Rot, Glommer's Goop, or unharvested Mandrakes in its vicinity, it will take off again. If the player approaches a Buzzard while it is eating, it will squawk in anger and peck at the player, causing Damage. The Buzzard will not, however, pursue the player. 
+
+A Buzzard will come down for meats during the day or dusk. Killed Buzzards take 1-2 segments to respawn from their map markers, although the Buzzard shadows will not reflect this.
+
+If a starving player enters their vicinity, buzzards will land and watch the player, waiting for them to die. They will still fly away if attacked.
+
+A Buzzard that has landed and is moving around does not trigger Sticky Webbing.
+
+  Reign of Giants 
+
+In ''Reign of Giants'', Buzzards will spawn during all seasons. 
+
+When killed, a Buzzard drops 1 Drumstick, 1-2 Morsels, and possibly 1 Jet Feather.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Buzzards do not spawn during winter. 
+
+When killed, a Buzzard drops 1 Drumstick, possibly 1 Morsel, and possibly 1 Jet Feather.
+
+If a Rabbit is in the vicinity of a Buzzard it will attack the Rabbit on sight, though the Rabbit will likely escape this because Buzzards are slower than rabbits.
+
+ Hunting 
+
+ Attracting 
+
+When a piece of meat is placed in the vicinity of a Buzzard shadow, it is possible one might fly down next to the meat. If the Buzzard is far away from it, it will hop slowly (like Rabbits do) towards the meat. Buzzards that are approached preemptively will fly away. When attacked before squawking in anger, Buzzards will either fly away or fight back.
+
+Buzzards can take anywhere from 0.5 – 30 seconds to eat a single piece of meat, so caution must be taken if the player is hunting with little bait. If low on meat, one can use a single piece of meat surrounded by Seeds. If a Buzzard eats the meat very quickly, they will stick around for the nearby Seeds.
+
+Alternatively, a player can place a piece of meat on the ground and use a Bush Hat to camouflage themselves right next to the bait. The player should wait until the vulture is within melee distance and then attack once the vulture has begun eating.
+
+  Attacking 
+
+It is recommended to melee the Buzzard only once to get its peck on cooldown unless the player is positioned just right to hit the Buzzard an additional two times while it is landing. After it has landed one can then kite it with two hits in between pecks. Boomerangs and other ranged weapons are a safe bet as the Buzzards will not flee when attacked while eating.
+
+Buzzards that are near each other will become hostile and peck each other to death. This can happen naturally when they land or be intentionally caused by the player pushing them. If the Buzzards are not within pecking distance, they will stand around squawking at each other ''indefinitely''.
+
+Below is the number of hits it takes with each weapon to kill Buzzards when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+
+ 
+! sab="480" |
+! sab="483" |
+! sab="483" |
+! sab="481" | 
+
+
+
+ 
+! sab="482" |
+! sab="482" |
+! sab="483" |
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''30'''
+| sab="506" |'''10'''
+| sab="509" |'''8'''
+| sab="512" |'''5'''
+| sab="515" |'''4'''
+| sab="518" |'''3'''
+| sab="524" |'''3-4'''
+| sab="524" |'''2 or 3'''
+| sab="521" |'''3'''
+| sab="521" |'''2'''
+| sab="521" |'''2'''
+| sab="521" |'''1'''
+|}
+Buzzards take 2 blasts from the Ice Staff to be frozen and 4 Sleep Darts to be put to sleep. Killing Buzzards does not add to the player's naughtiness.
+
+ Trivia
+
+* "Buzzard" can either refer to a number of broad-winged hawks or, usually in North America, a New World vulture, typically a turkey vulture. Since Klei is located in Canada, Buzzards of ''Don't Starve'' are based on the latter, and they appear to be and behave like vultures rather than hawks.
+* Wickerbottom refers to it as ''Cathartes'', which is a genus of New World vultures which includes the turkey vulture (aka buzzard), the lesser yellow-headed vulture, and the greater yellow-headed vulture.
+* Real buzzards hiss instead of squawk since they lack vocal chords.
+
+ Bugs
+
+* Buzzards may be seen one or two layers higher than the player. They cannot be attacked, but will still move around like normal and can fly off. This makes them appear very large as they can be very close to the camera.
+* Debug spawning a Buzzard causes a crash when the Buzzard flies from the spot it was spawned. This is likely because each buzzard is attached to a shadow, but the spawned ones do not. When the buzzard flies away, the game searches for it's shadow, but since it has none it cannot save so the game crashes.
+* Buzzards may spawn in the middle of the ocean, depending on how many spawn locations there are on the map.
+* Occasionally, a lot of Buzzard Shadows will circle in a certain spot of the desert.
+
+ Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Buzzards Circling.png|Buzzards circling overhead.
+Buzzard Feeding.png|A Buzzard eating.
+Buzzard Glare.png|A Buzzard glaring at Wilson when he gets too close to its food.
+Buzzard Flight.png|A Buzzard mid-flight.
+Buzzard Frozen.png|A frozen Buzzard.
+Buzzard Sleeping.png|A sleeping Buzzard.
+Dead Buzzard.png|A dead Buzzard.
+Buzzard-icons.png|Buzzard icons on a map.
+buzzard glitch.png|A glitched Buzzard that is hopping towards the land after spawning in the ocean.
+Buzzards-bug.jpg|Two Buzzards are shown on layers above the player, making them appear large.
+Buzzards fighting3.jpg|Buzzards fighting each-other for food.
+buzzardvulture.png|A buzzard (left) compared to a turkey vulture (right). The in-game mob more closely resembles the latter.
+image.jpg|A buzzard standing in the sky.
+Buzzard Shadows Bug.jpg|A large number of glitched buzzard shadows.
+Buzzard_Trailer.jpg|A Buzzard, as seen in the ''Reign of Giants'' trailer.
+Art Stream 104 Buzzards.png|Buzzards as seen in a drawing from Art Stream # 104.
+</gallery>
+
+
+vi:Buzzard
+fr:Vautour
+Category:Animals
+Category:Neutral Creatures
+Category:Surface Creatures
+Category:Flying Creatures
+Category:Birds
+Category:Reign of Giants
+Category:Diurnals
+__NOTOC__

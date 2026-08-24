@@ -1,0 +1,19 @@
+# Dock Piling Kit
+
+|tier = 11
+|spawnCode = "dock_woodposts_item"
+|stack = 20
+|description = Nothing says "structurally sound" like adding some posts as an afterthought.}}
+
+A '''Dock Piling Kit''' is a craftable item exclusive to ''Don't Starve Together'' introduced in ''The Curse of Moon Quay'' update.
+
+It is used to install a Dock Piling on a Dock. A blueprint for learning the recipe can be obtained from the Queen of Moon Quay.
+
+
+ Dock Piling 
+
+A '''Dock Piling''' is a decorative item for Docks with no further purpose. They can be found on the existing docks on Moon Quay.
+
+
+Category:Decorations Filter
+vi:Dock Piling Kit

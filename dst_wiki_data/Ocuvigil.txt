@@ -1,0 +1,38 @@
+# Ocuvigil
+
+|tier = 4
+|perk = Marks a spot on the Map.<br/>Reveals the Fog of War in the area around it.
+|spawnCode = "sentryward"
+|name = Ocuvigil}}
+
+An '''Ocuvigil''' is a ''Don't Starve Together'' exclusive Structure, introduced in ''A New Reign''. It is found in the Tools Filter and Shadow Magic Filter, requires a Purple Moonlens, a Compass and 2 Boards to craft, and a Prestihatitator to prototype. It serves as a Map marker and is also used for revealing the Fog of War in a certain location to all players. Contrary to popular belief, it does not keep the area around it loaded.
+
+  Tips 
+*Placing Ocuvigil next to Bee Queen's hive will keep the players informed whenever she respawns. There are multiple similar uses of this structure such as keeping an eye on the spider dens, the Ruins awaiting to respawn.
+*Placing Ocuvigil on a Boat moving with an open Mast results in a slow but automatic exploration of ocean lines (the same is no longer possible by simply pushing it with an Oar since the Waterlogged Update, in which boats ceased maintaining their momentum nearly indefinitely after being rowed once).
+ Trivia
+*The Ocuvigil was added in the ''East or West, Base is Best'' update.
+*It's referred to as a "sentryward" in the game files. Also, a similar structure with the same name and function exists in multiple MOBAs.
+*The name "Ocuvigil" is a portmanteau of "oculus" and "vigil".
+*It used to be crafted with a Yellow Moonlens, that was replaced by a Purple Moonlens in a later update, as Yellow Gems are not easily available in worlds without Caves.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Ocuvigil screenshot.png|The Ocuvigil glowing.
+Burnt Ocuvigil.png|The Ocuvigil when burnt.
+Ocuvigil_new map.PNG|The Ocuvigil as seen on the Map.
+Ocuvigil old.png|The old Ocuvigil crafting icon.
+Ocuvigil Build old.png|The old Ocuvigil.
+Ocuvigil on map.jpg|The old Ocuvigil as seen on the Map.
+A New Reign Updateposter1.png|Ocuvigil as seen in the poster for the ''East or West, Base is Best'' update.
+</gallery>
+
+
+vi:Mắt Đá Mặt Trăng
+Category:Structures
+Category:Craftable Structures
+Category:Magic Tab
+Category:Tools Filter
+Category:Shadow Magic Filter
+Category:A New Reign
+Category:Flammable Objects

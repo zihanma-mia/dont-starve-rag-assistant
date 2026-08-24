@@ -1,0 +1,29 @@
+# Vine
+
+()<br> <br>   ()
+|spawnCode = "vine"}}
+
+'''Vines''' are a resource in the ''Shipwrecked'' DLC. They are dropped from chopping a Viney Bush with a Machete or by digging one up with a Shovel. Vines are used in several crafting recipes.
+
+ Hamlet
+Vines are also included in the ''Hamlet'' DLC, it can  be obtained by killing Snaptooth Seedlings, Snaptooth Flytraps and Bramble Blooms. Using a Shears on a Viney Bush will result in 2 '''Vines''' instead of the usual one.
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+
+pl:Winorośl (DSS)
+vi:Cành Leo
+Category:Items
+Category:Flammable Objects
+Category:Resources
+Category:Fuel
+Category:Mob Dropped Items

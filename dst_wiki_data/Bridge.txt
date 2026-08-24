@@ -1,0 +1,24 @@
+# Bridge
+
+thumb|300px
+'''Bridges''' are rare tiles that spawn over the ocean, forming long narrow strips of land that connect larger landmasses. The turfs underneath cannot be moved with a Pitchfork.
+
+Bridges connected rounded islands in the older versions of the worlds in ''Don't Starve''. They are less common in the newer versions when the rougher map generation was introduced, though they can still be found in Caves and in certain levels of Adventure Mode.
+
+Bridges in new versions usually appear whenever a Road or Trail has generated itself near the ocean.
+
+  Tips
+* In ''Don't Starve Together'', Boats can be used as craftable bridges to connect landmasses if the boats are kept in place, usually with an Anchor. Docks can also be used, as long as the landmasses are in Coastal waters.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Bridge Edge.png|A small bridge appearing at the edge of the ocean.
+Bridge small.jpg|A small bridge connecting two pieces of the island.
+Bridges map.jpg|Bridges on a Map.
+</gallery>
+
+
+vi:Bridge
+Category:Gameplay
+Category:Indestructible Object
+Category:Naturally Spawning Objects

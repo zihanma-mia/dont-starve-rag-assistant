@@ -1,0 +1,45 @@
+# Asparagus
+
+&times;1 &times;0-2<hr>
+'''Giant:''' &times;2.75 &times;2.25 ()<hr>
+'''Rotten:''' &times;1 (5%)<hr>
+'''Rotten giant:''' &times;3 &times;1 &times;2 ()
+|code = "farm_plant_asparagus"
+}}
+'''Asparagus''' is a Vegetable Food Item introduced in the ''Hamlet'' DLC. It can both be found growing naturally in the world and be obtained through Farming. Asparagus restores 12.5 Hunger when eaten raw, compared to 25 Hunger eaten cooked, which makes it a much better item cooked than raw (as both restore 3 health anyway). The only disadvantage is that the spoilage time is cut in half after being cooked, which makes it advisable to cook asparagus when around halfway through its perishing time to preserve the beneficial properties of cooked asparagus for as long as possible.
+
+ Cooked Asparagus 
+
+'''Cooked Asparagus''' is a Vegetable food item created by Cooking Asparagus using any structures or items that turn raw foods into their independently cooked counterparts, such as Campfires, Fire Pits, Dwarf Stars, etc.
+
+  Don't Starve Together
+Asparagus is also present in ''Don't Starve Together'' where it can only be obtained through Farming. Planting a Tubular Seed will produce Asparagus. Warly requires Asparagus to cook Asparagazpacho in his Portable Crock Pot.
+
+  Usage 
+
+
+
+
+
+
+  Recipes 
+
+
+
+
+
+
+
+  Trivia 
+
+* Asparagus was introduced to ''Don't Starve Together'' in the Warly Character Update.
+
+
+vi:Măng Tây
+__NOTOC__
+Category:Items
+Category:Vegetables
+Category:Naturally Spawning Objects
+Category:Don't Starve Together
+Category:Healing
+Category:Perishables

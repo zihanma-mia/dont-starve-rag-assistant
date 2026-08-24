@@ -1,0 +1,40 @@
+# Enlightened Crown
+
+|scrapbook = When sanity is above 85%, Attacking will summon a minor Gestalt that also attacks the target for 42 damage, but costs 1 sanity each attack.<br><br>It is a source of light when worn. Spores stored in the hat can alter its light color.
+|spawnCode = "alterguardianhat"
+}}
+
+
+The '''Enlightened Crown''' is an item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is dropped by the Celestial Champion. If a Deconstruction Staff is used to break this item, it will drop five Enlightened Shards.
+
+It restores 10  per minute while worn. When worn by a player with Sanity above 85%, it provides constant light. It will also produce a Minor Gestalt with each hit that will attack the target for 42.5 damage, at the cost of one  per hit. Players wearing it will not be attacked by naturally spawned Gestalts.
+
+The Enlightened Crown has five inventory slots that will each accept one of any color of Mushroom Spore. The color of the spores inside the crown influences the color of light emitted by the crown while worn, similar to a Glowcap. Any spores inside the crown will not be affected by spoilage. Any spores inside a crown will be dropped on the ground when deconstructed.
+
+  Skins 
+
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Last Prisms Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>Last Prisms'''<br>''An otherworldly spectrum of light dances around your head.''<br>See ingame
+</gallery>
+
+  Trivia 
+
+* The Enlightened Crown was introduced in the ''Eye of the Storm'' update.
+
+  Gallery 
+
+<gallery>
+RWP280 Enlightened Crown animation test.gif|Enlightened Crown animation test from ''Rhymes With Play'' #280.
+RWP280 Enlightened Crown animation test2.gif|Enlightened Crown animation test from ''Rhymes With Play'' #280.
+</gallery>
+
+
+Category:Return of Them
+vi:Enlightened Crown
+zh:启迪之冠
+Category:Light Sources
+Category:Boss Dropped Items
+Category:Hats
+Category:Equipable Items

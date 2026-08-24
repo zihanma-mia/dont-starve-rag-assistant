@@ -1,0 +1,65 @@
+# Banana Pop
+
+)
+|sanityRestored = 33
+|cooktime       = 10 sec
+|priority       = 20
+|spoil          = 3 Days
+|perk           = Lowers temperature by 10 degrees over 10 seconds.
+|stack          = 40
+|spawnCode      = "bananapop"
+}}
+
+'''Banana Pop''' is a Crock Pot recipe introduced in the ''Shipwrecked'' DLC. It is made from 1 Raw Banana, 1 Ice, and 1 Twig or Dorsal Fin. It is a great Sanity restoring food, as Ice can be plentiful from refining Hail during the Hurricane Season or using an Ice Maker 3000.
+
+Its cooking ingredients cannot contain any kind of Meats or Fish. Adding Wobster, Shark Fin, Jellyfish, Fishes or Meats will result in Lobster Bisque, Shark Fin Soup, Jelly-O Pop, Fishsticks and Kabobs respectively.
+
+It restores 20 , 12.5 , and 33 , and reduces body temperature by 1 degree per second for 10 seconds. 
+
+As a non-meat item, Wigfrid cannot eat it.
+
+  Don't Starve Together 
+
+Banana Pop is also included in ''Don't Starve Together''. Apart from accepting either raw or cooked Bananas, the recipe is the same as the ''Shipwrecked'' version. It is also the favorite food of Wendy, restoring an additional 15  when she consumes them.
+
+  Prerequisites 
+
+* Requires: link=Banana <big>(link=Banana )</big>
+* Requires:File:Twigs.png 
+* Requires: link=Ice
+* Excludes: link=Meats
+* Excludes: link=Fishes
+
+  Recipe 
+
+
+
+
+
+ Examples 
+
+ A recipe for Banana Pop that improves hunger value over its components}}
+
+
+
+
+
+  Trivia 
+
+* Banana Pop with adjusted recipe was added to ''Don't Starve Together'' in the Warly Character Update.
+* The Banana Pop is one of the few items in the game with examination quotes for Wilbur.
+
+
+es:Palito de banana
+fr:sucette de banane
+__NOTOC__
+Category:Food
+Category:Perishables
+Category:Healing
+Category:Sanity Boost
+Category:Cooling
+Category:Crock Pot Recipes
+Category:Flammable Objects
+Category:Items
+vi:Banana Pop
+Category:Wendy

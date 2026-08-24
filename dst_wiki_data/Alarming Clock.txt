@@ -1,0 +1,50 @@
+# Alarming Clock
+
+|tier = 3
+|perk = Can be refueled with Nightmare Fuel.
+|damage = 81.6 (young)<br>97.92(middle-aged)<br>142.8(elderly)<br>27.2 (when out of fuel)
+|range = 2
+|durability = 96 Uses
+|stack = Does not stack
+|dst = 1
+|spawnCode = "pocketwatch_weapon"
+}}
+
+The '''Alarming Clock''' is a whip-like weapon exclusive to ''Don't Starve Together''. It can only be crafted and used by Wanda, and requires 3 Time Pieces, 4 Marble and 8 Nightmare Fuel to craft, and a Shadow Manipulator to prototype. 
+
+The Alarming Clock has an increased range like the Tail o' Three Cats or Bull Kelp Stalk. While fueled, it has a base damage of 81.6 and counts as a Shadow Weapon, meaning middle-aged Wanda will do 97.92 damage and old Wanda will do 142.8 damage per hit. It does not break upon reaching 0% durability, instead becoming a non-shadow weapon with a base damage of 27.2 (meaning old Wanda does 13.6 damage per swing) until refueled. It has 96 uses, and can be refueled with Nightmare Fuel to restore 25% of its durability (24 uses).
+
+The Alarming Clock's attack speed is 15% slower than melee weapons, but has 4% more damage per second than the Dark Sword when used by Wanda. However, elderly Wanda's max damage per second is 11% less than mighty Wolfgang with a dark sword, although this is somewhat offset by the Alarming Clock's longer reach.
+
+  Tips 
+
+* When positioned correctly, the Alarming Clock's longer range can effectively keep Wanda out of attacking range of many bosses.
+** Celestial Champion's third phase's melee attack has a trigger range slightly longer than the Alarming Clock's max range, meaning that when aligned correctly you can practically stunlock the boss.
+** Klaus can be defeated without him using his melee or casting a spell even once, if Wanda continually does 2-3 hits and immediately steps back throughout the entire fight. This even works during second phase, although players will have to be more wary of his pounce attack.
+
+
+  Trivia 
+
+* When Wanda is in the different age phases, the Alarming Clock will have corresponding attacking animations. The Alarming Clock also has a shadow particles special effect while it has fuel.
+* If Wanda holds a fueled Alarming Clock while in the Lunar Grotto, Greater Gestalts will become hostile to her.
+* Like all of her watches, only Wanda can use the Alarming Clock.
+* Walter's examination quote for the Alarming Clock references his "hook-hand man" [https://dontstarve.fandom.com/wiki/Walter_quotes#Base_Game_30 campfire story], in which the aforementioned hook-hand man lives in the woods, and "has a clock for every one of his victims".
+** Walter was the last character added before Wanda, so whether this was intentional foreshadowing to her addition or a complete coincidence is unclear.
+
+  Gallery 
+
+<gallery captionalign="center" spacing="small" widths="192" hideaddbutton="true">
+RWP263 Alarming Clock Concept Art.png|Concept art of the Alarming Clock from ''Rhymes With Play'' #282.
+RWP263 Alarming Clock use animation concept.gif|Alarming Clock use animation concept from ''Rhymes With Play'' #282.
+RWP263 Alarming Clock use animation concept2.gif|
+RWP263 Alarming Clock use effect animation concept.gif|Alarming Clock use effect animation concept from ''Rhymes With Play'' #282.
+</gallery>
+
+
+Category:Weapons
+Category:Weapons Filter
+Category:Shadow Magic Filter
+vi:Alarming Clock
+zh:警告表
+Category:Equipable Items
+Category:Melee Weapons

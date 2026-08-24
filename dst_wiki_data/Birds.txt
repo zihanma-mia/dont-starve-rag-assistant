@@ -1,0 +1,465 @@
+# Birds
+
+__TOC__
+'''Birds''' are passive Mobs. They can be found in every Biome during the Day and Dusk. They fly down from off-screen and peck the ground for a few moments, then fly away. When they take flight, there is a chance that Seeds are left behind, unless it's Winter or in Interiors. Birds will also be attracted to Seeds left on the ground. If the player or most other mobs get too close, birds will be frightened away. Birds won't land on Sticky Webbing and will swiftly fly away if they already lands.
+
+When killed, birds drop a Morsel or a Feather, and all other birds nearby will fly away. They are considered innocent creatures and killing them directly adds points to the player's Naughtiness level, which causes Krampus to appear. Killing a Crow adds 1 point to the player's naughtiness level while killing a Redbird or Snowbird adds 2 points to the player's naughtiness level.
+
+  Downloadable Content 
+
+In all DLCs, Birds inside the player's inventory will starve in 2 days unless they are fed Seeds.
+
+In the ''Shipwrecked'' and ''Hamlet'' DLCs, Birds take 100 Poison damge per interval instead of normal 2. Birds won't land on Flooding tiles, and will swiftly fly away if they already lands and the flooding spreads.
+
+  Don't Starve Together
+
+In ''Don't Starve Together,'' birds can drop a variety of basic resources instead of seeds to help new players when they fly away. If the world is younger than 3 days, seeds will drop instead of other items. These common items are randomly chosen, and a given item won't drop if there is already a type of the same item within a radius of 2 tiles. Items will also not drop if 2 of same type of items are within a radius of 5 tiles. The item depends on the age of the oldest player within a 5 tiles radius:
+{|class = "article-table"
+! Player age
+! Birds Item
+|-
+| < 1 day
+| 13%, 3.5%, 2.3%, 1.2%
+|-
+| 1 day
+| 15%, 2.5%, 1.7%, 0.8%
+|-
+| 2 days
+| 17%, 1.5%, 1%, 0.5%
+|-
+| ≤ 20 days*
+| 20%
+|-
+| ≤ 1 year
+| 16%
+|-
+| > 1 year
+| 12%
+|}
+<nowiki>*</nowiki>The actual value is the duration of Autumn, which is 20 days in the default settings.
+
+  Hunting 
+
+Birds can be caught using a Bird Trap. Placing the trap on the ground will eventually catch a bird even without bait. Adding bait such as Seeds or Berries will greatly decrease the time it takes to catch one. They can be Murdered by right-clicking them in inventory to produce a Feather or Morsel, or be cooked on a fire for a Cooked Morsel. Birds in the player's inventory can be dropped on the ground and will flop on the ground belly-up for a short while before flying off. They can also be imprisoned in Bird Cages.
+
+Hunting Birds requires a ranged weapon such as a Boomerang. Birds will not land within melee range (even if bait is placed on the ground) and will fly away when the player approaches. However, if they are put to sleep when using characters with a normal damage modifier, they can be killed in 1 hit with a sufficient melee weapon.
+
+If a bird is in flight while in range of a sleeping item's effect, it will plummet to the ground and can be picked up as an item.
+
+Wearing a Feather Hat will increase the number of Birds spawning as well as decreasing the time between spawns. Using ''Birds of the World'' (while playing as Wickerbottom) will also cause a large number of them to land.
+
+One can send a Smallbird to attack a Bird. This can be done without the bird getting frightened and without raising naughtiness.
+
+They take one blast from the Ice Staff to be frozen and one Sleep Dart to be put to sleep.
+
+ Summary 
+
+{| class="article-table" style="text-align:center;"
+|-
+! style="text-align:center;" | Bird
+! style="text-align:center;" | Name
+! style="text-align:center;" | DLC
+! style="text-align:center;" | Loot
+|-
+| 
+| Crow
+| 
+| 50%, 50%
+|-
+| 
+| Redbird
+|
+| 50%, 50%
+|-
+| 
+| Snowbird
+|
+| 50%, 50%
+|-
+| 
+| Parrot
+| 
+| 50%, 50%
+|-
+| 
+| Seagull
+| 
+| 50%, 50%
+|-
+| 
+| Toucan
+| 
+| 50%, 50%
+|-
+| 
+| Cormorant
+| 
+| 50%, 50%
+|-
+| 
+| Kingfisher
+| 
+| 50%, 50%
+|-
+| 
+| Parrot (Hamlet)
+| 
+| 50%, 50%
+|-
+| 
+| Pigeon
+| 
+| 50%, 50%
+|-
+| 
+| Canary
+| 
+| 91%, 9%
+|-
+| 
+| Canary (Volatile)
+| 
+| &times;1-2 in cave<br>&times;5-6 at surface
+|-
+| 
+| Puffin
+| 
+| 50%, 50%
+|-
+| 
+| Pigeon
+| 
+| &times;1
+|}
+
+ Bird List 
+
+ Crow 
+<hr>
+'''50%''', '''50%'''
+|specialAbility = Drops and eats 
+|spoil = 2 days  <br>5 days 
+|stack = Does not stack
+|tool = 
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|spawnCode = "crow"
+}}
+<tabber>
+|-|Mob=
+
+|-|Item=
+
+</tabber>
+'''Crows''' are birds that appear in any season and are common in most Biomes.
+
+
+
+ Redbird 
+<hr>
+'''50%''', '''50%'''
+|specialAbility = Drops and eats 
+|spoil = 2 days <br>5 days 
+|stack = Does not stack
+|tool = 
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|spawnCode = "robin"
+}}
+<tabber>
+|-|Mob=
+
+|-|Item=
+
+</tabber>
+Redbirds appear only in Summer and land mostly on Grassland. In the ''Reign of Giants'' DLC as well as ''Don't Starve Together'', Redbirds will also appear in Autumn and Spring.
+
+
+ Snowbird 
+<hr>
+'''50%''', '''50%'''
+|specialAbility = Drops and eats 
+|spoil = 2 days <br>5 days 
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+|spawnCode = "robin_winter"
+}}
+<tabber>
+|-|Mob=
+
+|-|Item=
+
+</tabber>
+Snowbirds appear only in Winter and land mostly on Grassland.
+
+
+ Parrot (Red)  
+<hr>
+
+|drops = '''50%''', '''50%'''
+|spawnCode= "parrot"
+|spoil = 2 Days
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+}}
+
+In the ''Shipwrecked'' DLC, Parrots replace Redbirds, in that they will drop the same type of feather. Parrot Pirates are variants that may spawn instead of standard parrots. Parrots will only spawn and land on Jungle Turf. They do not appear during Hurricane Season.
+
+
+
+ Seagull  
+<hr>
+
+|drops = '''50%''', '''50%'''
+|spoil = 2 Days
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+|spawnCode= "seagull"
+}}
+<tabber>
+|-|Mob=
+
+|-|Item=
+
+</tabber>
+In the ''Shipwrecked'' DLC, Seagulls replace Snowbirds, in that they will drop the same type of feather. In all seasons, seagulls can be encountered on the Ocean at locations marked by a Map icon. During Hurricane Season, seagulls are also the only birds that appear on land, spawning on ground with no Turf. Unlike any other birds, Seagulls are omnivores. They can eat food left on the ground and Ocean. During Hurricane Season, they can pick Limpet Rocks, too.
+
+
+
+ Toucan  
+<hr>
+
+|drops = '''50%''', '''50%'''
+|spoil = 2 Days
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+|spawnCode= "toucan"
+}}
+
+In the ''Shipwrecked'' DLC, Toucans replace Crows, in that they will drop the same type of feather. Toucans will spawn and land on most Turfs, similar to Crows. They do not appear during Hurricane Season.
+
+
+
+ Cormorant  
+<hr>
+ Drops and eats 
+|drops = '''50%''', '''50%'''
+|spoil = 2 Days
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+|spawnCode= "seagull_water"
+}}
+
+Cormorants can be encountered in the Shallow Ocean. They drop Roe instead of Seeds and eat Roe left on Ocean.
+
+
+ Kingfisher  
+<hr>
+<br>
+Drops and eats 
+|drops = '''50%''', '''50%'''
+|spoil = 2 Days
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+|spawnCode = "kingfisher"
+}}
+
+The Kingfisher spawns and lands on most turfs, and unlike other birds, it can eat both Meats and Seeds. In addition, it has a chance to drop Fish instead of Seeds.
+
+
+ Parrot (Blue)  
+<hr>
+
+|drops = '''50%''', '''50%'''
+|spoil = 2 Days
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+|spawnCode = "parrot_blue"
+}}
+
+In the ''Hamlet'' DLC, there is also a blue variety of the '''Parrot''', which drops Azure Feather and land on all kinds of Rainforest.
+
+
+ Pigeon  
+<hr>
+
+|drops = '''50%''', '''50%'''
+|spoil = 2 Days
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+|spawnCode = "pigeon"
+}}
+
+The Pigeon only lands at the Flat Stone Turf, usually in groups. 
+
+
+ Canary  
+<hr>
+
+|drops =   '''91%''',  '''9%'''
+|spoil = 5 Days
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+|spawnCode = "canary"
+}}
+<tabber>
+|-|Mob=
+
+|-|Item=
+
+</tabber>
+In ''Don't Starve Together'', Canaries spawn instead of Crows near Friendly Scarecrows. It has a 9% chance of dropping Saffron Feathers when killed. 
+
+When placed in a Bird Cage in Caves while the Toadstool is alive, the Canary gets poisoned after 6-12 minutes, giving a '''Canary (Volatile)'''.
+
+
+ Canary (Volatile)  
+<hr>
+<br>
+Can be used to summon 
+|drops =  (killed)<br>
+'''&times;1-2''' (exploded in Caves) <br>
+'''&times;5-6''' (freed in Forest)<br>
+ (picked)
+|spoil = 5 Days
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+|spawnCode = "canary_poisoned"
+}}
+
+When placed in a Bird Cage in Caves while the Toadstool is alive, the Canary gets poisoned after 6-12 minutes, giving a '''Canary (Volatile)'''.
+
+The player can then take the bird back on the surface and free it. The Canary then drops 5-6 Saffron Feathers and flies away. Dropping a volatile Canary on the ground in the Caves will make it explode and drop 1-2 Saffron Feathers. The explosion can turn a nearby Toadstool into a Misery Toadstool. Murdering a volatile Canary only drops 1 Rot. Volatile Canaries can also be used to craft Napsacks.
+
+
+ Puffin  
+<hr>
+
+|drops = '''50%''' '''50%'''
+|spoil = 5 Days
+|stack = Does not stack
+|perk = Can be imprisoned in a Bird Cage.<br>Can be murdered in inventory.
+|tool = 
+|spawnCode = "puffin"
+}}
+<tabber>
+|-|Mob=
+
+|-|Item=
+
+|-|Sleeping=
+
+</tabber>
+Puffins were added in ''Return of Them'' and behave identically to other Birds, but will only spawn on the Ocean.
+
+
+
+ Pigeon (The Gorge)  
+<hr>
+      <br>
+|drops = 
+|spoil = ??
+|stack = Does not stack
+|perk = Can be murdered in inventory.
+|tool = 
+|spawnCode = Cannot be spawned
+}}
+
+Pigeons are an exclusive bird Mob found in ''The Gorge'' event for DST. They can be caught with Bird Traps that can be purchased from Billy for five Old Coins. Alternatively, they can be purchased alive from Billy for three Old Coins. Pigeons can be Murdered to yield one Meat Scrap which can be used in a variety of recipes to satiate The Gnaw.
+
+
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Tips 
+
+* When bait-trapping Birds for their Feathers, players should make sure to do so on Turf in which specific Birds will spawn, so that they get specific Feathers. Redbirds and Snowbirds spawn most commonly on Grass Turf, while Crows spawn on Rocky Turf and all player-made turfs.
+* If one can manage to bring a Damaged Bishop from the Ruins, their ranged blasts are an effective tool to hunt birds without expending resources on Bird Traps or Boomerangs.
+* If the player doesn't want any Feathers from the Birds, cooking them alive provides a guaranteed Cooked Morsel.
+*If the player character has a damage modifier < 1, Boomerangs will not kill birds with one hit, allowing them to flee. Alternatively, the player can use an Ice Staff to freeze the bird then use melee to kill them.
+*If placed in a ''Hamlet'' interior, birds will flop around on the floor, upside down. They will not fly away and can be picked up again.
+
+  Trivia 
+
+* Before the ''Naughty and Nice'' update, the Redbird was called "Red Bird".
+* Cormorants were added to SW more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+* Canaries were introduced in the ''Warts and All'' update.
+* Puffins were introduced in the ''Turn of Tides'' update.
+* Meat such as Morsels previously attracted Crows. However, Morsels can no longer be used as a bait in traps and will not attract Crows to their location.
+* The Snowbird is referenced as a "Winter Robin" or "Junco" in game files. A [https://en.wikipedia.org/wiki/Junco junco] is a small North American bird, unrelated to the robin.
+* The Snowbird's coloration and crest are reminiscent of the Blue Jay (a member of the crow's family, Corvidae).
+* The red parrot appears to be based on the green-winged macaw.
+* The Toucan appears to be based in part on yellow-throated toucans.
+* The Redbird is referenced as "Robin" in game files, and uses real-life robin sounds, but the artwork is inspired by a cardinal.
+* Woodie strongly dislikes birds. He says they are evil and should be punished.
+* Maxwell mentions that he doesn't know how the Crows got to the island and does not recognize the Snowbird. He says that the Redbird comes from "the fire lands", possibly meaning that there are other worlds in the Constant.
+**It is revealed in the animated short C’est La Vie that crows were unintentionally brought into the Constant along with Wes.
+*Wickerbottom refers to several of the birds by their scientific names.
+**Crow: ''Corvus brachyrhynchos,'' the American Crow. If all the crows in the Constant are descended from the ones brought along with Wes, and the animated short C’est La Vie takes place in France, then the crows would most likely actually be ''Corvus corone'', or [https://en.wikipedia.org/wiki/Carrion_crow Carrion Crows], which are native to western Europe. However, it is possible that Wickerbottom simply mistook them, as the most distinguishable difference between these two species is their call.
+**Redbird and Snowbird: ''Cardinalis'', a genus of New World cardinals. Real-life cardinals' plumage does not generally change color seasonally, hence her surprise at the Snowbird's coloration.
+**Cormorant: Phalacrocoracidae, the [https://en.wikipedia.org/wiki/Cormorant cormorant family].
+**Seagull: "Laridae Birdus family". Laridae is the real-world family containing [https://en.wikipedia.org/wiki/Laridae gulls and terns].
+**Kingfisher: ''Chloroceryle amazona,'' the [https://en.wikipedia.org/wiki/Amazon_kingfisher Amazon kingfisher].
+**the blue Parrot from Hamlet: "Psittaciformes Norwegianae". Psittaciformes is the real-world order containing all [https://en.wikipedia.org/wiki/Psittaciformes parrots]. "Norwegianae" is likely a reference to the fictional Norwegian Blue parrot from [https://en.wikipedia.org/wiki/Dead_Parrot_sketch Monty Python's famous comedy sketch].
+**Pigeon: Columbidae, the [https://en.wikipedia.org/wiki/Columbidae pigeon and dove family].
+**Canary: ''Serinus canarius'', the [https://en.wikipedia.org/wiki/Atlantic_canary Atlantic canary], which is the most common canary in captivity.
+**Puffin: ''Fratercula corniculata,'' the [https://en.wikipedia.org/wiki/Horned_puffin horned puffin].
+*Crows have a lower Naughtiness level than the other birds. This might be due to the common belief of Crows representing bad omens.
+* In RoG, upon examination of a Redbird, Wilson will say, "Does that mean winter is gone?" instead of "Does that mean spring is coming?".
+* Parrot Pirates, upon being caught, will have a name and will occasionally speak from the inventory as red text appearing above the player's head.
+* When stunned, Birds can be stolen by Prime Apes and stored in their inventories.
+* Real-life canaries are extremely sensitive to oxygen deprivation. In-game Canaries getting poisoned when in caves is a reference to their historical use, warning miners that air was running out by dying.
+* Pigeons in ''Hamlet'' have different sprites than Pigeons from ''The Gorge''.
+* A red version of the Blue Parrot is seen in the animated short ''Lunar Roots'', however they cannot be found in game.
+* Puffins are the only birds that don't sink when dropped in the ocean in DST.
+* In DST, birds no longer drop Adverts as of the March 2022 QoL update.
+
+  Bugs 
+
+* If SW is installed, on a RoG world, Redbirds may spawn during Winter. Birds may also drop Seeds during Winter.
+* Birds can sometimes "land on" objects and mobs that are otherwise obstacles, such as Campfires, the Pig King or the Lake.
+
+  Gallery 
+
+
+
+
+
+fr:Oiseaux
+vi:Chim
+Category:Birds
+Category:Flying Creatures
+Category:Items
+Category:Passive Creatures
+Category:Summer
+Category:Surface Creatures
+Category:Winter
+Category:Innocents
+Category:Mob Dropped Items
+Category:Diurnals
+Category:A New Reign

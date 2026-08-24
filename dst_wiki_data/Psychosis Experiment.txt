@@ -1,0 +1,28 @@
+# Psychosis Experiment
+
+|tier = 17
+|perk = Restores the players' sanity on consumption and over time.
+|burnTime = 30/15 sec (Dram)<br>
+90/45 sec (Tumblerful)
+|stack = 20
+|dst = 1
+|spawnCode = "halloweenpotion_sanity_small"<br>
+"halloweenpotion_sanity_large"
+}}
+
+The '''Psychosis Experiment''' is a feature exclusive to the Hallowed Nights event in ''Don't Starve Together''. It can be conducted at the Mad Scientist Lab, using a Crow and Dark Petals, and depleting 10  for the player. The experiment has a 66% chance to result in a '''Dram of Psychic Fortitude''' and a 33% to result in a '''Tumblerful of Psychic Fortitude'''.
+
+Both potions restore the players' Sanity both upon consumption and slowly over time. The Dram initially restores 5  upon consumption, while the Tumblerful restores 15  upon consumption. During the next minute, both potions restore 1  every two seconds, adding up to a additional restoration of 30. Both potions can also be used as Fire Fuel.
+
+  Trivia 
+* The Mad Scientist Lab and all related craftable Items were introduced to the Hallowed Nights event in 2018.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Hallowed Nights Experiments.png|All Hallowed Nights potions except for the Steeped Lunar Essence on the ground.
+</gallery>
+
+
+vi:Psychosis Experiment
+Category:Events
+Category:Fuel

@@ -1,0 +1,15 @@
+# Telipad
+
+The '''Telipad''' is a Character-exclusive Structure craftable only by Wagstaff. It is found in the Tinkering Tab, and requires Gears, an Electrical Doodad and two Cut Stones to craft.
+
+The Telipad is used in conjunction with the Telebrella to be able to teleport. It is placed at a set location and can be teleported to as long as the player is within a certain range, indicated by the blinking light on top of the Telebrella. In the base game, only a limited number of Telipad can be built per world, as Gears are a non-renewable resource. In DLCs gears are renewable through multiple ways.
+
+  Gallery 
+<gallery>
+Along Came A Spider Telipad.png|Telipad in a short film ''Along Came A Spider''
+</gallery>
+
+
+vi:Telipad
+Category:Tinkering Tab
+Category:Character-Specific

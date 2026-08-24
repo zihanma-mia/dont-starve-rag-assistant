@@ -1,0 +1,94 @@
+# Pickaxe
+
+|ingredient1 = Twigs
+|multiplier1 = 2
+|ingredient2 = Flint
+|multiplier2 = 2
+|damage = 27.2
+|durability = 33 uses
+|droppedBy =  
+|soldBy =  ( &times;5) 
+|stack = Does not stack
+|spawnCode = "pickaxe"
+|perk = Mines rocks.
+|description = Break down rocks.}}
+
+The '''Pickaxe''' is a Tool that can be used to mine Mineable objects. It can be crafted at the beginning of the game with 2 Twigs and 2 Flint. It takes 6 strikes to completely mine down a Boulder. It has 33 uses, and each strike will reduce its durability by 3%. Pickaxes can also be used as a weapon, dealing 27.2 damage per strike. Each strike as a weapon also counts as one use.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Pickaxe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Pickaxe'''<br>''Convey an incredibly convincing impression of a pickaxe.''<br>See ingame
+Hunters Pickaxe Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hunters Pickaxe'''<br>''The pickaxe of the self-reliant adventurer.''<br>See ingame
+Fanciful Pickaxe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fanciful Pickaxe'''<br>''"An elegantly engraved silver pickaxe."''<br>See ingame
+Nordic Pickaxe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nordic Pickaxe'''<br>''A rustic, sturdy pickaxe.''<br>See ingame
+Reavershark Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>Reavershark'''<br>''Not many realize the sharpest part of the shark is actually its jawline.''<br>See ingame
+Rusted Scythe Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Rusted Scythe'''<br>''A terrible scythe to behold.''<br>See ingame
+</gallery>
+
+
+Opulent Pickaxe
+
+|ingredient1 = Twigs
+|multiplier1 = 4
+|ingredient2 = Gold Nugget
+|multiplier2 = 2
+|damage = 27.2
+|durability = 132 uses
+|droppedBy =  
+|stack = Does not stack
+|spawnCode = "goldenpickaxe"
+|perk = Mines rocks
+|name = Opulent Pickaxe
+|image = File:Opulent Pickaxe.png
+|description = Break down rocks like a boss.}}
+
+The '''Opulent Pickaxe''' is a variant of the normal Pickaxe that has four times as much durability and requires Gold instead of Flint, allowing Flint to be saved for other uses. It requires 2 Gold Nuggets and 4 Twigs to craft and an Alchemy Engine to prototype. Opulent Pickaxe has 132 uses, 4 times as many as the normal Pickaxe. It has the same mining efficiency (6 hits per boulder) and damage (27.2 damage per strike) as the normal Pickaxe.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Opulent Pickaxe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Opulent Pickaxe'''<br>''Convey an incredibly convincing impression of an expensive pickaxe.''<br>See ingame
+Ornate Nordic Pickaxe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ornate Nordic Pickaxe'''<br>''A resplendent golden pickaxe, its design reminiscent of days of yore.''<br>See ingame
+</gallery>
+
+
+__NOTOC__
+ Usage
+To mine an object with the Pickaxe, right-click it from the inventory to equip it and left-click on the object. Once the character begins to mine, hold down the LMB or Spacebar to keep mining until the object breaks. Alternatively, one can mine faster by repeatedly clicking LMB with specific timing.
+
+
+
+
+ Trivia
+* The Opulent Pickaxe was added in the October 2nd, 2012 update.
+* The Pickaxe used to have a value of 1-10 Science Points depending on its durability while the Opulent Pickaxe had 1-35.
+* When the Opulent Pickaxe is equipped, a 'ding' sound can be heard.
+* In reality, gold is not a practical metal to be used in tools or weapons as it is a soft metal; it would easily deform and break. This is often remarked when examined by some Characters.
+** Maxwell breaks the fourth wall upon examining the Opulent Pickaxe when he states, "This must be game logic".
+** Despite gold's softness, low-purity gold would still be rather tough; almost certainly tougher than flint. Gold would also be repairable, whereas flint would have to be replaced.
+
+ Bugs
+* There is a glitch where the Pickaxe (and other tools) can have 0% durability and remain equipped in the weapon slot instead of breaking. It disappears when the player opens and closes the map, unequips the tool, or quits and resumes the game. Trying to mine something with the bugged Pickaxe will often crash the game or will only cause the player to examine the rock.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Wilson Pickaxe.png|Wilson wielding a Pickaxe.
+Wilson Golden Pickaxe.png|Wilson wielding an Opulent Pickaxe.
+Wilson mining with Pickaxe.png|Mining a Stalagmite with a Pickaxe.
+DSTupdate artsandcrafts.png|Pickaxe as seen in the poster for the ''Arts and Crafts'' update.
+</gallery>
+
+
+de:Spitzhacke
+pl:Kilof
+vi:Cuốc
+ko:곡괭이
+Category:Equipable Items
+Category:Tools Tab
+Category:Tools Filter
+Category:Naturally Spawning Objects
+Category:Limited use
+Category:Non-Flammable

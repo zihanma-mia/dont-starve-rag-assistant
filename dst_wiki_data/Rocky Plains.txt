@@ -1,0 +1,15 @@
+# Rocky Plains
+
+|rare=  
+|image = Boulder Biome.png|occasional=}}
+
+The '''Rocky Plains''' is an environment that can be found inside the Caves. These areas serve as a habitat for Rock Lobsters. Just like Stalagmite Terrain, the entire area is covered by two types of turfs, namely Cave Rock Turf and Guano Turf. There are no known plants that can be found in this biome. Additionally, the player can rarely find Nightmare Fissures.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Rocktyplains Biome.png|Rocky Plains with Boulders and Rock Lobsters.
+</gallery>
+
+
+vi:Đồng Bằng Đá
+Category:Biomes

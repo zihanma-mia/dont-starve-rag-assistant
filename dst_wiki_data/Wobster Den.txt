@@ -1,0 +1,29 @@
+# Wobster Den
+
+|renew = No
+|biome = Shallow Ocean
+|spawnCode = "lobsterhole"
+}}
+
+'''Wobster Dens''' are a naturally occurring structure from the ''Shipwrecked'' DLC. They are the home and spawning place for Wobsters, found only in the Shallow Ocean. Wobsters will come out of their holes at Dusk, staying into the night until dawn. They will retreat back if frightened. When a Wobster is captured or killed, another will respawn from the hole in a half to one and a half days.
+
+  Don't Starve Together 
+
+Wobsters were added into ''Don't Starve Together'' as part of the ''Return of Them'' updates. They spawn from Wobster Mound.
+
+  Tips 
+
+* Putting a Sea Trap directly above a Wobster Den will ensure a captured Wobster most of the time.
+* Wobster Dinner has been added as Maxwell's favourite food, as of the Quality of Life updates within the Return of Them.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Wobster Den at sea.png|Wilson and a Wobster Den.
+</gallery>
+
+
+Category:Mob Housing
+Category:Structures
+Category:Naturally Spawning Objects
+Category:Mob Spawning Entities

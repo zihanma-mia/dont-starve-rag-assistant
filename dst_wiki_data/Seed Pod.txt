@@ -1,0 +1,21 @@
+# Seed Pod
+
+A '''Seed Pod''' is a Food Item exclusive to the ''Hamlet'' DLC, which drops from Tea Trees, and which can be replanted to grow another one.
+
+Eating a Seed Pod can temporarily negate the effects of Hay Fever for 60 seconds.
+
+Seed Pod and Cooked Seed Pod cannot be used in a Crock Pot.
+
+  Cooked Seed Pod 
+'''Cooked Seed Pod''' is a Food item made by Cooking a '''Seed Pod''' on a Campfire, Fire Pit, or other viable source of fire.
+
+Cooked Seed Pods have better restoring values than its raw counterpart, as it restores 10 hunger and 3 health, and will prevent sneezing for 120 seconds (instead of 60) when eaten. However, its spoilage time is much shorter (6 days).
+
+  Tips 
+* Wigfrid is currently unable to eat Seed Pods, so the player will want to have a Gas Mask prepared before the Lush Season begins to avoid hay fever. Wormwood is immune to Hay Fever, so he doesn't need to eat Seed Pod.
+* Utilizing nothing but raw Seed Pods the player will need to amass 96 of them to sustain each Lush Season. In actual fact this number is slightly lower due to the slight delay of Hay Fever's effects.
+* Utilizing nothing but cooked Seed Pods the player will need to amass 48 of them to sustain each Lush Season. In actual fact this number is slightly lower due to the slight delay of Hay Fever's effects.
+
+vi:Hạt Bình
+Category:Perishables
+Category:Healing

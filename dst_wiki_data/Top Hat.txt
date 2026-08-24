@@ -1,0 +1,81 @@
+# Top Hat
+
+|ingredient1 = Silk
+|multiplier1 = 6
+|durability = 8 days
+|stack = Does not stack
+|perk = Restores sanity over time when worn.
+|sanityRestored = +3.3/min
+|spawnCode = "tophat"
+|waterResistance = 20% resistance
+|description=The classiest hat of all.
+|droppedBy =     
+|soldBy =  ( &times;10) }}
+
+The '''Top Hat''' is a Hat Item found in the Dress Tab. It requires 6 Silk to craft and a Science Machine to prototype. The Sewing Kit repairs 62.5% of its Durability.
+
+It restores 3.3 Sanity per minute while worn.
+
+The Top Hat can also be used to create the Prestihatitator, which is a Tier 1 Magic research station.
+
+The Top Hat can be given to a Pig, Bunnyman or, if you're playing as Webber, a spider to wear, which provides no effect. It will still lose durability while worn.
+
+  Downloadable Content 
+In all DLCs, the Top Hat provides 20% Wetness resistance.
+
+In the ''Hamlet'' DLC, Top Hats can be bought for 10 Oincs at the Sow's Ear Hat Shop in the Pig City. Two of them are also required to craft The Sow's Ear Hat Shop using the Key to the City.
+
+  Usage 
+
+
+Craftable by Maxwell only (DST)
+
+
+  Trivia 
+
+* The Top Hat used to cost 200 Research Points to craft and had a value of 10 Research Points when used on a Science Machine.
+* The Top Hat once required the Alchemy Engine to craft. That was changed in the ''Hungry for Your Hunger'' update due to the addition of the Prestihatitator, which requires one Top Hat in the recipe and is prototyped with the Science Machine.
+* The Dress Tab's icon is a teal version of the Top Hat.
+* If playing as Wendy, a Top Hat will almost completely negate the effects of night sanity drain in normal conditions due to her lesser fear of night.
+** Note that despite Wendy's sanity icon not displaying an arrow going down, the Top Hat will not completely negate said effects.
+* Wickerbottom and Winona have ''almost'' the exact same quote. The only difference is their spelling of bourgeoisie.
+
+  Gallery 
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Top Hat Wilson.png|Wilson wearing a Top Hat.
+Top Hat Willow.png|Willow wearing a Top Hat.
+Top Hat Wolfgang.png|Wolfgang wearing a Top Hat.
+Top Hat Wendy.png|Wendy wearing a Top Hat.
+Top Hat WX-78.png|WX-78 wearing a Top Hat.
+Top Hat Wickerbottom.png|Wickerbottom wearing a Top Hat.
+Top Hat Woodie.png|Woodie wearing a Top Hat.
+Top Hat Wes.png|Wes wearing a Top Hat.
+Top Hat Maxwell.png|Maxwell wearing a Top Hat.
+Top Hat Wagstaff.png|Wagstaff wearing a Top Hat.
+Top Hat Wigfrid.png|Wigfrid wearing a Top Hat.
+Top Hat Webber.png|Webber wearing a Top Hat.
+Top Hat Walani.png|Walani wearing a Top Hat.
+Top Hat Warly.png|Warly wearing a Top Hat.
+Top Hat Wilbur.png|Wilbur wearing a Top Hat.
+Top Hat Woodlegs.png|Woodlegs wearing a Top Hat.
+Top Hat Wilba.png|Wilba wearing a Top Hat.
+Top Hat Wormwood.png|Wormwood wearing a Top Hat.
+Top Hat Wheeler.png|Wheeler wearing a Top Hat.
+Top Hat Winona.png|Winona wearing a Top Hat.
+Top Hat Wortox.png|Wortox wearing a Top Hat.
+Top Hat Wurt.png|Wurt wearing a Top Hat.
+</gallery>
+
+
+__NOTOC__
+pl:Cylinder
+vi:Mũ Chóp Cao
+Category:Dress Tab
+Category:Equipable Items
+Category:Hats
+Category:Sanity Boost
+Category:Science
+Category:Water Resistant
+Category:Limited use
+Category:Non-Flammable
+Category:Science Tier 1

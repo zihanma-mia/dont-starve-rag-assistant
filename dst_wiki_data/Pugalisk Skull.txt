@@ -1,0 +1,18 @@
+# Pugalisk Skull
+
+()
+|stack = Does not stack
+|spawnCode = "pugalisk_skull"}}
+
+The '''Pugalisk Skull''' is an Item exclusive to the ''Hamlet'' DLC. The Pugalisk Skull is dropped when the player uses a Shovel to dig up the Petrifying Bones dropped by the Pugalisk. It can be used to craft the Pugalisk Wand.
+
+  Usage 
+
+
+  Trivia 
+* The Pugalisk Skull was added in the ''Aporkalypse'' update.
+
+
+
+vi:Pugalisk Skull
+Category:Boss Dropped Items

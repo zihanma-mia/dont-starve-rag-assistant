@@ -1,0 +1,26 @@
+# Inviting Formation
+
+|resources  =  ()<br>
+ ()<br>
+ ()
+|renew      = No
+|biome      = Lunar Mine
+|spawnCode  = "moon_altar_rock_glass"<br>"moon_altar_rock_seed"<br>"moon_altar_rock_idol"
+}}
+
+'''Inviting Formations''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. One of each type will spawn on the Lunar Island in the Lunar Mine biome.
+
+They can be mined to obtain the different pieces of the Celestial Altar.
+
+Their positions can be indicated by the Astral Detector.
+
+ Trivia
+* The Inviting Formations were introduced in the ''Turn of Tides'' update.
+
+
+
+
+vi:Inviting Formation
+Category:Naturally Spawning Objects
+Category:Mineable Objects
+Category:Return of Them

@@ -1,0 +1,56 @@
+# Raw Fish
+
+: (&times;8), (&times;2-3) (&times;4), (&times;4), <br>
+: Medium Ocean Fishes (&times;1), (&times;4) (&times;4)
+|health1 = 1 (8 )
+|health2 = 20 (8 )
+|hunger1 = 25
+|hunger2 = 25
+|sanity1 = 0
+|sanity2 = 0
+|spoil1 = 3 Days
+|spoil2 = 6 Days
+|stacklimit1 = 40
+|stacklimit2 = 40
+|spawnCode1 = "fish_raw"<br>"fishmeat"
+|foodValue = &times;1<br>&times;0.5 (&times;1 )
+|spawnCode2 = "fish_med_cooked"<br>"fishmeat_cooked"
+}}
+
+'''Raw Fish''' is a Food Item found in the ''Shipwrecked'' DLC and ''Don't Starve Together''. Both White Whales and Blue Whales drop 4 Raw Fish upon death. Also, the Tiger Shark drops 8 Raw Fish when killed.
+
+It can be used in multiple Crock Pot recipes, giving both a Fish Value and a half Meat Value. It is especially useful for the Surf 'n' Turf recipe since it complements both of its requirements, thus the remaining ingredients can be filled flexibly with whatever is more abundant. Raw Fish can also be dried on a Drying Rack to acquire Jerky.
+__NOTOC__
+ Fish Steak 
+
+'''Fish Steak''' is Raw Fish, a Dogfish, or a Swordfish that has been cooked on a Campfire, Fire Pit, Chiminea, or Star. Additionally, "Ballphin Free" Tuna drops a Fish Steak when opened. It can also be used in multiple Crock Pot recipes.
+
+  Don't Starve Together 
+Raw Fish and Fish Steak were added to ''Don't Starve Together'' in the ''Return of Them'' beta branch. Any large Ocean Fish variant will drop Raw Fish. Additionally, Gnarwails and Rockjaws drop 4 Raw Fish when killed.
+
+  Usage 
+
+
+
+
+
+
+  Tips 
+* Because of the fast spoilage time of Raw Fish and the fact it takes only a 1 Day to become Jerky, it is highly recommended to dry it on a Drying Rack if the player does not intend to consume it early.
+
+  Trivia 
+* Raw Fish was introduced to ''Don't Starve Together'' in the ''Hook, Line, and Inker'' update.
+* Despite the name and appearance of Raw Fish in-game, a high majority of the mobs that drop the item are mammalian creatures; Whales and Gnarwails are actually marine mammals and the Tiger Shark is mainly mammalian despite also having shark traits. The only purely fish creatures that drop Raw Fish are the Ocean Fish.
+
+fr:Viande de poisson
+vi:Cá Sống
+__NOTOC__
+Category:Items
+Category:Food
+Category:Mob Dropped Items
+Category:Meats
+Category:Perishables
+Category:Healing
+Category:Fishes
+Category:Boss Dropped Items
+Category:Return of Them

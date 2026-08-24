@@ -1,0 +1,27 @@
+# Cave Light
+
+Cave Lights occur where light from the surface penetrates the caves.  They are the largest and longest-lasting sources of free light in the caves.  They can be as small as a tile or two, or over 10 tiles across.  Unlike other sources of illumination, under a Cave Light the player's day timer dial shows a clock-hand pointing to the current day segment, just like on the surface.
+
+Cave lights are not represented on the map but are associated with many set pieces and biomes.  They can be found centered on every
+* Stairway (these are often the biggest)
+* Rabbit City, Town, or Hermit
+* Sunken Forest. In DST, the darker patch in the center that looks like a moist spot usually has the most reliable light.
+
+Randomly sized and shaped cave lights can also be found scattered about the Slimy Biome, Underground Marsh, and Lunar Grotto.  Sometimes several smaller lights overlap, making differently shaped larger illuminated areas.  Sometimes cave lights that spawn in one biome may spill over into a biome that never has cave lights of its own.
+
+ Gardening 
+Farm Plants can be grown in cave light areas the same as on the surface.  Farm plants will also grow in a cave light in the Lunar Grotto at night, instead of during the daytime, which is especially useful in a Lights Out world.  The area with enough illumination for farm plants may not exactly correspond to the area where the day dial shows up, and not every plant in that area is guaranteed to recieve equal growing hours of illumination, so garden in the center, or experiment to find the edges.
+
+Gardening in the caves avoids wildfires and overheating in the summer.  Plus, cave ponds don't freeze in winter.  Unfortunately, the player's sanity drains all day the way it does at dusk on the surface.
+
+ Bee Keeping 
+Bees will fly during the day even in the dimmer light of the caves, but Flowers need the same amount of natural light as Farm Plants.  Place Bee Boxes and their flowers near the center of large Cave Lights.
+
+ Tips 
+* The Ruins tend to be the most visited cave location (for crafting at an Ancient Pseudoscience Station) and their entrance is usually close to the center of the caves.  One of the two Rabbit Hermits is typically the closest cave light to the ruins and often generates right next to this entrance.  For gardening, proximity to a Pond or Vitreoasis is also helpful.
+* Other sources of light in caves include Light Flowers, Mushtrees, Mysterious Plants, Nightmare Lights, and standing right next to an Ancient Pseudoscience Station, but none of these are suitable for gardening.
+* A Dwarf Star or Lux Aeterna can be used to grow crops anywhere, but a cave light is free and never needs to be replenished.
+
+Category:Light Sources
+Category:Naturally Spawning Objects
+Category:Indestructible Object

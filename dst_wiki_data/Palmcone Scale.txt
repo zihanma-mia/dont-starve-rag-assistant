@@ -1,0 +1,16 @@
+# Palmcone Scale
+
+x2 ()
+x1 ()
+|spawnCode = "palmcone_scale"
+|stack = 20
+|burnTime=90/45 sec}}
+
+'''Palmcone Scales''' are a resource exclusive to ''Don't Starve Together'' introduced in the ''The Curse of Moon Quay'' update. They are dropped from fully grown Palmcone Trees. They are used to build Dock Kits and Cannon Kits.
+
+  Usage 
+
+
+
+
+vi:Palmcone Scale

@@ -1,0 +1,29 @@
+# Archive Switch
+
+The '''Archive Switch''' is a Set Piece exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be found in the Ancient Archive biome.
+
+It is composed of three Ornate Pedestals. Initially, two of them contain an Iridescent Gem each and the last one is empty. Attempting to place other gems will result in a failure announcement, but placing another Iridescent Gem will activate the switch and power Archive Chandeliers, the Archive Orchestrina, Ancient Guard Posts, and the Fountains of Knowledge. This also spawns Nightmare Ramparts in the Lunar Grotto. The power can be cut again by removing an Iridescent Gem.
+
+ Ornate Pedestal 
+.
+|scrapbook = How many Survivors does it take to change a lightbulb?
+|spawnCode = "archive_switch"
+}}
+<tabber>
+|-|Normal=
+
+|-|Activated=
+
+</tabber>
+'''Ornate Pedestals''' are elements of the Archive Switch. Iridescent Gems can be placed in each of the three Ornate Pedestals to activate it.
+
+  Trivia 
+
+* The Archive Switch was introduced in the ''Forgotten Knowledge'' update.
+* Outwardly very similar to Ancient Beacon.
+
+
+Category:Return of Them
+Category:Naturally Spawning Objects
+Category:Non-Flammable
+Category:Indestructible Object

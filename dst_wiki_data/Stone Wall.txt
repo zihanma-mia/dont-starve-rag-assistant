@@ -1,0 +1,32 @@
+# Stone Wall
+
+|tier = 2
+|stack = 20
+|spawnCode = "wall_stone_item"
+|description = Stone wall segments.}}
+|resources = 
+|renew = Yes
+|spawnCode = "wall_stone"
+|description = Stone wall segments.
+}}
+|resources = 
+|spawnCode = "wall_stone"
+|description = Stone wall segments.
+}}The '''Stone Wall''' is the second strongest of the four walls, second only to the Thulecite Wall. It is crafted as an Item and deployed as a Structure that prevents movement by both creatures and characters. A Stone Wall is first built in its second tier but can be repaired (upgraded) into a third or fourth tier by adding another piece of Stone Wall or enough Rocks or Cut Stone. It can be attacked to reduce it to first tier and then destroyed, leaving a destroyed Stone Wall. Hammering the wall will yield two Rocks from fourth tier and one Rock from other tiers. It has 200 health when first built and a maximum of 400 health. In repairs, one rock will add considerably less health to the wall than one stone wall will.  Since it ultimately takes six rocks to make six stone walls, using rocks directly to repair a wall is very inefficient.  Likewise using cut stone is a loss versus using another piece of stone wall.  In addition, the cost to fully repair a completely destroyed wall is much higher than just breaking the wall down with a hammer, and starting fresh.  Once they are broken down completely it can take eight or nine pieces of wall to completely build back up to a top level wall, due to the way the repair function works.
+ Archival Stone Wall
+The '''Archival Stone Wall''' is a version of Stone Wall present in the Ancient Archive. It behaves exactly as Stone Wall.
+
+ Trivia
+*Prior to the ''Moderately Friendly Update'', walls could be repaired using healing items, such as the Honey Poultice.
+ Gallery
+<gallery captionalign="center">
+Old Stone Wall Build.png|Old Stone Wall Build
+Stone Wall tiers.png|The 5 tiers of a Stone Wall.
+Wall repair prompt.png|Prompt that appears when a Wall can be repaired, in this case a Stone Wall with Rocks.
+Walls.PNG|All types of walls (not including DLC) built next to each other. In order, from outside to inside: Stone Wall, Thulecite Wall, Wood Wall, Hay Wall.
+Progress!.jpg|Walls as seen in the poster for the ''Progress!'' update.
+Walls in the game files before adding them.png|Stone walls in the game files before adding them
+</gallery>
+
+
+vi:Stone Wall

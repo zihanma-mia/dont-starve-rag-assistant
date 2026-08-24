@@ -1,0 +1,68 @@
+# Dairy
+
+There are 3 basic '''Dairy''' food items in-game, none of which have a cooked version.
+
+<div style="clear: both; font-weight: bold"><gallery position="center" columns="6" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Butter.png|link=Butter|Butter
+Electric Milk.png|link=Electric Milk|Electric Milk<br>
+File:Milky Whites.png|link=Milky Whites|Milky Whites<br>
+</gallery></div>
+
+There is also 1 Crock Pot recipe that requires Dairy products to be made. (There is 1 additional recipe in the ''Reign of Giants'' DLC  and 3 additional recipes (and one in which Dairy is optional) in the ''Shipwrecked'' DLC .)
+
+{| class="wikitable sortable" style="text-align:center; font-weight: bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" width="0px" | Food
+! rowspan="2" scope="col" width="150px" | Name
+! rowspan="2" scope="col" width="0px" | DLC
+! rowspan="2" scope="col" width="0px" | 28px|Health
+! rowspan="2" scope="col" width="0px" | 28px|Hunger
+! rowspan="2" scope="col" width="0px" | 28px|Sanity
+! rowspan="2" scope="col" width="0px" | 28px|Perish time (days)
+! rowspan="2" scope="col" width="0px" | 28px|Cook time (sec)
+! rowspan="2" scope="col" width="0px" | 24px|Priority
+! colspan="2" | Recipe
+|-
+!Requirements*
+!Filler<br />Restrictions
+|-
+|48px|link=Coffee|| '''Coffee'''||24px|link=Shipwrecked|| +3|| +9.375|| -5||10||10||30
+|32px|link=Roasted Coffee Beans×3
+|Only  or 32px|link=Roasted Coffee Beans
+|-
+|48px|link=Fresh Fruit Crepes|| '''Fresh Fruit Crepes'''||24px|link=Shipwrecked|| +60|| +150|| +15||10||20||30
+|32px|link=Fruit×1.5 32px|link=Butterx1 32px|link=Honeyx1
+|Cooked in 
+|-
+|48px|link=Ice Cream|| '''Ice Cream'''||24px|link=Reign of Giants||0|| +25|| +50||3||10||10
+|×1.0 ×1 32px|link=Sweetener×1
+|No 32px|link=Meats32px|link=Eggs32px|link=Vegetables32px|link=Twigs
+|-
+|48px|link=Lobster Dinner|| '''Wobster Dinner'''||24px|link=Shipwrecked|| +60|| +37.5|| +50||15||20||25
+|32px|link=Wobster ();  ()32px|link=Butter
+|No 32px|link=Meats32px|link=Ice
+|-
+| 
+| Milkmade Hat
+| 
+| 0
+| 187.5 in 4 min
+| -5.3 in 4 min
+| 3d
+| 10s
+| 10
+|  +  + 
+| 
+|-
+|48px|link=Waffles|| '''Waffles'''|| || +60|| +37.5|| +5||6||10||10
+|32px|link=Butter×1 32px|link=Eggs×1.0 32px|link=Berries×1
+|
+|}
+
+
+es:Lácteos
+pl:Nabiał (DSS)
+vi:Phẩm Sữa
+Category:Reign of Giants
+Category:Mob Dropped Items
+Category:Perishables

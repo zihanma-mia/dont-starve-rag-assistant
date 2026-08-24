@@ -1,0 +1,34 @@
+# Healing Glop
+
+|ingredient1 = Honey
+|multiplier1 = 2
+|ingredient2 = Ash
+|multiplier2 = 2
+|ingredient3 = Silk
+|multiplier3 = 2
+|stack = 20
+|burnTime =  
+|perk = 
+|spawnCode = "spider_healer_item"
+|description = Gross, gooey, and good for you!
+|range = 
+|durability = 1 use}}
+
+The '''Healing Glop''' is an item which can only be crafted by Webber, exclusive to ''Don't Starve Together''. When used, it will heal Webber for 8 HP, along with other spiders in an area around the player for 80 HP.
+
+  Trivia 
+* The Healing Glop was added as part of Webber's Character Refresh Update.
+
+  Gallery 
+<gallery>
+RWP 281 using Healing Glop animation varianr1.gif|Using Healing Glop animation variant from ''Rhymes With Play'' #281.
+RWP 281 using Healing Glop animation varianr2.gif|Using Healing Glop animation variant from ''Rhymes With Play'' #281.
+RWP 281 Healing Glop animation.gif|Healing Glop animation from ''Rhymes With Play'' #281.
+RWP 281 Healing Glop concept art.png|Healing Glop concept art from ''Rhymes With Play'' #281.
+</gallery>
+
+
+Category:Character-Specific
+Category:Don't Starve Together
+Category:Healing Filter
+vi:Healing Glop

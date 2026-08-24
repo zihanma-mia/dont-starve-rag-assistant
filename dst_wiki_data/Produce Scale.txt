@@ -1,0 +1,23 @@
+# Produce Scale
+
+|tier = 2
+|perk = Weight vegetable
+|spawnCode = "trophyscale_oversizedveggies"}}
+
+
+The '''Produce Scale''' is a structure exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''. It is crafted at an Alchemy Engine with four Boards and four Cut Grass.
+
+Players can submit a Vegetable to the Produce Scale to display its Weight. All vegetables can be placed, but only Giant Vegetables have a weight.  If the new vegetable is heavier than the current vegetable, the new vegetable takes its place and the old one is dropped next to the Produce Scale. Examining the Produce Scale also tells the day of the vegetable's harvest. Vegetables placed on the Produce Scale have their rot timer paused. Vegetables preserved with Beeswax cannot be placed on the Produce Scale.
+
+In addition to this, if the player sets their own personal record by a giant vegetable on the scale, it will show it in the Compendium in the form of a photograph. It will show the player's character posing beside it wearing whatever skin they were wearing at the time of harvest.
+
+ Trivia 
+* The Produce Scale was introduced in the ''Reap What You Sow'' update.
+
+  Models in the game 
+<gallery columns="6" position="center" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Produce Scale Burnt.png|Burnt
+</gallery>
+Category:Decorations Filter
+Category:Food & Gardening Filter
+vi:Produce Scale

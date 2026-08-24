@@ -1,0 +1,109 @@
+# Spitter
+
+|damage = 20
+|attackPeriod = 6
+|attackRange = 8
+|walkSpeed = 4
+|runSpeed = 5
+|sanitydrain = 
+|spawnCode = "spider_spitter"
+|spawnFrom = 42px|link=Spilagmite<br>32px|link=Relic 28px|link=Ancient Pseudoscience Station(30px|link=Hammer)
+|drops = '''24px|link=Monster Meat (50%) or 24px|link=Silk (25%) or 24px|link=Spider Gland25%'''
+|sanityaura = |Webber = 0}}
+}}
+
+'''Spitters''' are a Cave-dwelling variety of Spiders, which can spit web-projectiles as well as bite. They spawn from Spilagmites along with Cave Spiders. Like Cave Spiders, Spitters will utter low pitched roars as opposed to other spiders high pitched gurgling cries.
+
+Spitters have the same drops as all spiders: Spider Gland, Silk, or Monster Meat. They take one hit from the Ice Staff to be frozen.
+__NOTOC__
+  Behavior 
+Spitters are unique among Spiders because they have the ability to shoot webbed balls at the player very rapidly. This makes spelunking very dangerous as it is hard to get within melee range. The projectiles can be dodged, but they are very fast and have a small splash radius.
+
+As with regular Spiders and Spider Warriors, when the player or another enemy is close, instead of shooting, Spitters will instead snap at their target, making them easier to kill. Also like other small spiders, they have a scared-looking animation when they're exposed to a large light source.
+
+Spitters cannot be stun-locked, which makes them very dangerous to try to kill without armor or when there's more than one.
+ 32px Reign of Giants 
+In the ''Reign of Giants'' DLC, Spitters are neutral to Webber and can be befriended with Meats by him.
+
+  Hunting 
+Because of Spilagmites' low spider count and the spitter's low damage output, the player can simply tank the attacks and kill the spider with a Log Suit or better.
+
+However, if the player desires to avoid any damage, the best way to dodge a Spitter's webbed spit is to run at right angles to it, though they will still sometimes hit the character anyway if the Spitter is close enough.
+
+It is recommended to use a ranged weapon on Spitters, to give the player more time to dodge the webbing. However, it may be easier to kite with a melee weapon if there is only one Spitter to fight, treating it as a Spider Warrior. Dodge its bite, then hit it a few times before it bites again.
+
+Spitters (and all other Spiders) can be caught by Traps and will drop their normal loot when murdered. If kept in the inventory for enough time, they will die.
+
+Spitters along with other Spiders will follow a character that is currently wearing a Spiderhat. However, caution must be taken as the Spiderhat decreases Sanity, which can be difficult to manage since it is always considered 'Night' underground. Also, it is important to watch the Spiderhat's durability level as the Spitters and Cave Spiders will become hostile when it runs out.
+
+Below is the number of hits it takes with each weapon to kill Spitters when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+
+ 
+! sab="480" |
+! sab="483" |
+! sab="483" |
+! sab="481" | 
+
+
+
+ 
+! sab="482" |
+! sab="482" |
+! sab="483" |
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''42'''
+| sab="506" |'''13'''
+| sab="509" |'''11'''
+| sab="512" |'''7'''
+| sab="515" |'''6'''
+| sab="518" |'''5'''
+| sab="524" |'''3-6'''
+| sab="524" |'''3 or 4'''
+| sab="521" |'''4'''
+| sab="521" |'''3'''
+| sab="521" |'''2'''
+| sab="521" |'''1'''
+|}
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Spitterspider.png|A Spitter.
+spiderspitter2.png|A Spitter in motion.
+spiderspitter.png|Two Spitters spitting at Wilson.
+Frozen Spitter.png|Frozen Spitter.
+Dead Spitter.jpg|A dead Spitter.
+Sleeping Spitter.png|A sleeping Spitter.
+Underground.jpg|Spitter as seen in the poster for the ''Underground'' update.
+Art Stream 105 Spitter.png|Spitter, as seen in a drawing from Art Stream # 105.
+RWP 281 Happy Spiders concept art.png|Happy Spitter concept art from ''Rhymes With Play'' #281.
+</gallery>
+
+
+ru:Плевун
+Category:Cave Creatures
+Category:Followers
+Category:Hostile Creatures
+Category:Mobs
+Category:Monsters
+Category:Sanity Loss
+Category:Spiders
+Category:Ranged Creatures
+Category:Nocturnals

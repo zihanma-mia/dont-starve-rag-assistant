@@ -1,0 +1,34 @@
+# Landscaping Tab
+
+thumb|Tab Icon.
+
+The '''Landscaping Tab''' is a ''Don't Starve Together'' exclusive tab that lets the player craft various Turfs. It is accessed by standing next to a placed Terra Firma Tamper.
+
+ Craftable Items 
+The following items can be crafted in the Landscaping Tab:
+
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+
+Forest Turf.png|link=Forest Turf|Forest Turf
+Grass Turf.png|link=Grass Turf|Grass Turf
+Savanna Turf.png|link=Savanna Turf|Savanna Turf
+Deciduous Turf.png|link=Deciduous Turf|Deciduous Turf
+Sandy Turf.png|link=Sandy Turf|Sandy Turf
+Rocky Turf.png|link=Rocky Turf|Rocky Turf
+Rocky Beach Turf.png|link=Rocky Beach Turf|Rocky Beach Turf
+Guano Turf.png|link=Guano Turf|Guano Turf
+Cave Rock Turf.png|link=Cave Rock Turf|Cave Rock Turf
+File:Slimy Turf.png|Slimy Turf
+Mud Turf.png|link=Mud Turf|Mud Turf
+Fungal Turf.png|link=Fungal Turf|Fungal Turf (Blue)
+Fungal Turf Red.png|link=Fungal Turf|Fungal Turf (Red)
+Fungal Turf Green.png|link=Fungal Turf|Fungal Turf (Green)
+
+</gallery></div>
+
+  Trivia 
+* The Landscaping Tab was introduced in the ''Forgotten Knowledge'' beta.
+
+
+__NOTOC__
+Category:Return of Them

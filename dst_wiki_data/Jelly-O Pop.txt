@@ -1,0 +1,34 @@
+# Jelly-O Pop
+
+'''Jelly-O Pop''' is a Crock Pot dish exclusive in the ''Shipwrecked'' DLC. It is made from any form of Jellyfish (Dead/Cooked Jellyfish and Dried Jellyfish), 1 Ice and 1 Inedible.
+
+Adding a Wobster will yield Lobster Bisque instead. Adding an extra 1.0 unit of fish may yield Ceviche instead. Adding Shark Fin may yield Shark Fin Soup instead. Despite Jellyfish being a Monster Food, adding another Monster Food like Monster Meat will not yield Monster Lasagna because the Crock Pot Priority of this recipe is higher than Monster Lasagna.
+
+It restores 20  and 12.5 , and reduces body temperature by 1 degree per second for 10 seconds. Jelly-O Pop is similar to Banana Pop, but without the Sanity gain.
+
+  Recipes 
+
+
+
+
+  Examples 
+
+
+
+
+
+
+  Exchange 
+
+
+ Tips 
+*Cooked Jellyfish restores more hunger than Jelly-O-Pop, however it restores half the health. Therefore this recipe is more useful for healing, but eating the Jellyfish directly after cooking is more useful for hunger.
+
+
+__NOTOC__fr:sucette de méduse
+Category:Food
+Category:Perishables
+Category:Healing
+Category:Cooling
+Category:Crock Pot Recipes
+Category:Non-Flammable

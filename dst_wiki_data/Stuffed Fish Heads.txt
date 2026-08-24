@@ -1,0 +1,39 @@
+# Stuffed Fish Heads
+
+'''Stuffed Fish Heads''' is a Meat Food Item exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates. It can be cooked in the Crock Pot by adding 1 Barnacles and at least 1 other Fishes with a total value of at least 1, filler can be anything. It takes 40 seconds and 3 Days to Spoil.
+
+When consumed, it restores 20  and 75 . Unlike most other Crock Pot dishes, this one does not increase sanity, however, it restores more Health and Hunger than most of it's ingredients.
+
+Adding any Vegetables may result in Barnacle Pita.
+
+  Prerequisites 
+
+* Requires: link=Barnacle
+* Requires: link=Fishes
+
+
+  Recipe 
+
+
+
+ Recipes 
+
+
+
+
+
+
+  Trivia 
+
+* Stuffed Fish Heads were introduced in the ''Troubled Waters'' update.
+
+
+
+vi:Đầu Cá Nhồi
+Category:Return of Them
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

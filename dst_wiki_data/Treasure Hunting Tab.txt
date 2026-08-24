@@ -1,0 +1,22 @@
+# Treasure Hunting Tab
+
+<br>
+thumb|104x104px|Tab Icon.
+
+
+The '''Treasure Hunting Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It contains all Items required to safely hunt treasures in the Ancient Pig Ruins, the Rainforest and the Painted Biome. They can be prototyped with a Science Machine or an Alchemy Engine.
+
+ Craftable Items 
+
+The following items can be crafted in the Treasure Hunting Tab:
+
+
+
+
+
+
+
+
+Category:Crafting Tabs
+vi:Thẻ Săn Kho Báu
+ko:보물찾기 탭

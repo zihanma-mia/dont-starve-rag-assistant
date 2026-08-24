@@ -1,0 +1,136 @@
+# Floats
+
+'''Floats''' are Items exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are crafted in the Fishing Filter and can be combined with a Sea Fishing Rod to improve the casting range and accuracy of the landing. They can be crafted and at Tackle Receptacle, some can also be obtained by Crabby Hermit in exchange with Empty Bottles.
+
+The Hardened Rubber Bung Trinket can also be used as a Float, however, it can't be crafted.
+
+Below is a table of the performance statistics for all Floats.
+{| class="article-table sortable" style="text-align:center"
+! scope="col" style="text-align:center" class=unsortable|Float
+! scope="col" style="text-align:center"|Max Range
+! scope="col" style="text-align:center"|Range deviation <br/>from casting point
+! scope="col" style="text-align:center"|Angle deviation <br/>from casting point
+|-
+| None || 5 || 30% || 40°
+|-
+|  || 7 || 20% || 30°
+|-
+|  || 9 || 20% || 20°
+|-
+|  || 11 || 20% || 20°
+|-
+|  || 13 || 20% || 30°
+|-
+|     || 9 || 15% || 15°
+|-
+|   || 13 || 5% || 5°
+|}
+
+ Craftable Floats 
+ Wooden Ball Bobber 
+
+|tier = 22
+|stack = 40
+|perk = Increases Sea Fishing Rod casting range and accuracy.
+|spawnCode = "oceanfishingbobber_ball"}}
+
+The '''Wooden Ball Bobber''' can be crafted at Tackle Receptacle with 1 Log.
+
+
+ Hardened Slip Bobber 
+
+|tier = 22
+|stack = 40
+|perk = Increases Sea Fishing Rod casting range and accuracy.
+|spawnCode = "oceanfishingbobber_oval"}}
+
+The '''Hardened Slip Bobber''' can be crafted at Tackle Receptacle with 1 Driftwood Piece.
+
+
+ Jet Quill Float 
+
+|tier = 22
+|stack = 40
+|soldBy =  lvl.3 (×1)
+|perk = Increases Sea Fishing Rod casting range and accuracy.
+|spawnCode = "oceanfishingbobber_crow"}}
+
+The crafting recipes for the '''Jet Quill Float''' can be crafted at Tackle Receptacle with 1 Jet Feather.
+
+
+ Crimson Quill Float 
+
+|tier = 22
+|stack = 40
+|soldBy =  lvl.3 (×1)
+|perk = Increases Sea Fishing Rod casting range and accuracy.
+|spawnCode = "oceanfishingbobber_robin"}}
+
+The crafting recipes for the '''Crimson Quill Float''' can be crafted at Tackle Receptacle with 1 Crimson Feather.
+
+
+ Azure Quill Float 
+
+|tier = 22
+|stack = 40
+|soldBy =  lvl.3 (×1)
+|perk = Increases Sea Fishing Rod casting range and accuracy.
+|spawnCode = "oceanfishingbobber_robin_winter"}}
+
+The crafting recipes for the '''Azure Quill Float''' can be crafted at Tackle Receptacle with 1 Azure Feather.
+
+
+ Saffron Quill Float 
+
+|tier = 22
+|stack = 40
+|soldBy =  lvl.3 (×1)
+|perk = Increases Sea Fishing Rod casting range and accuracy.
+|spawnCode = "oceanfishingbobber_canary"}}
+
+The crafting recipes for the '''Saffron Quill Float''' can be crafted at Tackle Receptacle with 1 Saffron Feather.
+
+
+ Down Quill Float 
+
+|tier = 22
+|stack = 40
+|soldBy =  lvl.8 (×1)
+|perk = Increases Sea Fishing Rod casting range and accuracy.
+|spawnCode = "oceanfishingbobber_goose"}}
+
+The crafting recipes for the '''Down Quill Float''' can be crafted at Tackle Receptacle with 1 Down Feather.
+
+ Malbatross Quill Float 
+
+|tier = 22
+|stack = 40
+|soldBy =  lvl.8 (×1)
+|perk = Increases Sea Fishing Rod casting range and accuracy.
+|spawnCode = "oceanfishingbobber_malbatross"}}
+
+The crafting recipes for the '''Malbatross Quill Float''' can be crafted at Tackle Receptacle with 1 Malbatross Feather.
+
+
+
+  Usage 
+
+
+
+  Trivia 
+
+* Floats were introduced in the ''Hook, Line, and Inker'' update.
+* The Hardened Rubber Bung is the only trinket that can also be used as a float.
+* Before the 2022 March QOL Update, the crafting recipes for the '''Jet''', '''Crimson''', '''Azure''', '''Saffron''', '''Down''', and the '''Malbatross Quill Float''' are unlocked by giving their corresponding Adverts to a Tackle Receptacle.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Wooden Ball Bobber old.png|An old version of Wooden Ball Bobber found in the game files
+Wooden Ball Bobber old item.png|An old version of Wooden Ball Bobber as item found in the game files
+</gallery>
+
+
+vi:Floats
+Category:Return of Them
+Category:Fishing Filter

@@ -1,0 +1,24 @@
+# Slingshot Ammo Tab
+
+thumb|104x104px|Tab Icon.
+
+
+
+The '''Slingshot Ammo Tab''' was a ''Don't Starve Together'' exclusive tab that was only available to Walter.
+
+As of the March 2022 QoL update, the Slingshot Ammo Tab has been removed from ''Don't Starve Together''.
+
+ Craftable Items and Structures 
+The following items could be crafted in the Slingshot Ammo Tab:
+
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Pebbles.png|Pebbles|link=Slingshot Ammo#Pebbles
+Gold Rounds.png|Gold Rounds|link=Slingshot Ammo#Gold Rounds
+Marbles.png|Marbles|link=Slingshot Ammo#Marbles
+Poop Pellets.png|Poop Pellets|link=Slingshot Ammo#Poop Pellets
+Freeze Rounds.png|Freeze Rounds|link=Slingshot Ammo#Freeze Rounds
+Slow-Down Rounds.png|Slow-Down Rounds|link=Slingshot Ammo#Slow-Down Rounds
+Cursed Rounds.png|Cursed Rounds|link=Slingshot Ammo#Cursed Rounds
+</gallery></div>
+
+vi:Slingshot Ammo Tab

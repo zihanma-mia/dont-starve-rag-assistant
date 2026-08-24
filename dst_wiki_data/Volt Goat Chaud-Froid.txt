@@ -1,0 +1,43 @@
+# Volt Goat Chaud-Froid
+
+'''Volt Goat Chaud-Froid''' is a Warly-specific Food Item cooked in the Portable Crock Pot, exclusive to ''Don't Starve Together''. It requires a Volt Goat Horn and two Sweeteners, and takes 40 seconds to cook.
+
+Consuming Volt Goat Chaud-Froid turns all damage caused by the player to electrical damage for five minutes. This grants a damage boost of x1.5 (x2.5 when target is wet).
+
+Prerequisites
+* Requires: link=Volt Goat Horn
+* Requires: link=Sweetener
+* Excludes: link=Meats
+
+ Recipe
+
+
+Examples
+
+
+
+
+
+ Tips
+*Volt Goat Chaud-Froid can be a useful food when fighting off Depths Worm attacks in the Caves, because of the x2.5 damage multiplier against wet mobs.
+*Being a crock pot dish, it can be seasoned with Chili Flakes to deal an additional x1.2 damage multiplier. This comes to a total x3 damage multiplier against wet mobs. (x1.8 damage multiplier for dry mobs)
+*Damage dealt while riding a Beefalo is affected by the damage multiplier from Volt Goat Chaud-Froid.
+* Volt Goat Chaud-Froid, while not being a meat item, can still be eaten by Wigfrid.
+
+ Trivia
+*Chaud-Froid, also know as Aspic, is a savory gelatin made from broth or meat stock.
+*Characters' quotes when the electric buff starts:
+
+
+*Characters' quotes when the electric buff ends:
+
+
+*Webber's quote for the electric buff starting is most likely a reference to the famous line in ''Spider-Man'', "With great power comes great responsibility".
+*Maxwell's quote for the electric buff starting might be a reference to Emperor Palpatine's same line from ''Star Wars: Episode III - Revenge of the Sith''.
+*Adding the fact that Maxwell is also an older, somewhat manipulative man, it makes the quote fit him well.
+
+
+
+Category:Portable Crock Pot Recipes
+Category:Character-Specific
+Category:Perishables

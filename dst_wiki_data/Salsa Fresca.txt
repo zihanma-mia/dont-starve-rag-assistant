@@ -1,0 +1,43 @@
+# Salsa Fresca
+
+'''Salsa Fresca''' is a Vegetable Food Item exclusive to ''Don't Starve Together''. It is cooked in the Crock Pot by combining a Toma Root, an Onion and two fillers. Fillers cannot be Meats, Inedibles, or Eggs. Salsa Fresca takes 10 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 3 , 25  and 33 .
+
+  Prerequisites 
+
+* Requires: link=Toma Root
+* Requires: link=Onion
+* Excludes: link=Eggs
+* Excludes: link=Inedibles
+* Excludes: link=Meats
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+  Tips 
+
+* If there is a Warly player in the server, it is highly recommended to use the Toma Root and Onion, along side a single fish, to make Moqueca instead, as it provides 4.5 times more hunger and 20 times more health, while restoring the same amount of sanity.
+
+  Trivia 
+
+* Salsa Fresca was added to ''Don't Starve Together'' in Warly's Character Update.
+
+
+
+__NOTOC__
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Vegetables
+Category:Flammable Objects

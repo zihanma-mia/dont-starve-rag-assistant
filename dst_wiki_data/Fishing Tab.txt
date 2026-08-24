@@ -1,0 +1,39 @@
+# Fishing Tab
+
+thumb|Tab Icon.
+
+'''Fishing''' '''Tab''' is a crafting tab exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is accessible by standing near the Tackle Receptacle. It is used to craft various items for fishing.
+
+ Craftable Items and Structures 
+The following items and structures can be crafted in the Fishing Tab:
+
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Wooden Ball Bobber.png|Wooden Ball Bobber|link=Floats
+Hardened Slip Bobber.png|Hardened Slip Bobber|link=Floats
+Sunrise Spinnerbait.png|Sunrise Spinnerbait|link=Lures
+Dusky Spinnerbait.png|Dusky Spinnerbait|link=Lures
+Nightflyer Spinnerbait.png|Nightflyer Spinnerbait|link=Lures
+Sunrise Spoon.png|Sunrise Spoon|link=Lures
+Dusky Spoon.png|Dusky Spoon|link=Lures
+Nightflyer Spoon.png|Nightflyer Spoon|link=Lures
+Rainy Day Lure.png|Rainy Day Lure|link=Lures
+Snow Day Lure.png|Snow Day Lure|link=Lures
+Stupefying Lure.png|Stupefying Lure|link=Lures
+Heavy Weighted Lure.png|Heavy Weighted Lure|link=Lures
+Jet Quill Float.png|Jet Quill Float|link=Floats
+Crimson Quill Float.png|Crimson Quill Float|link=Floats
+Azure Quill Float.png|Azure Quill Float|link=Floats
+Saffron Quill Float.png|Saffron Quill Float|link=Floats
+Down Quill Float.png|Down Quill Float|link=Floats
+Malbatross Quill Float.png|Malbatross Quill Float|link=Floats
+navigation="true">
+</gallery></div>
+
+
+ Trivia
+* The Fishing Tab was introduced in the ''Hook, Line, and Inker'' update.
+
+
+
+vi:Fishing Tab
+Category:Return of Them

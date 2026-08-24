@@ -1,0 +1,83 @@
+# Lost Relics
+
+The '''Lost Relics''' are Items exclusive to the ''Hamlet'' DLC. The Lost Idol, Lost Totem and Relic Fragment can be found in various locations while exploring the world, and can be sold for a Tenpiece Oinc. None of the relics stack in the player's Inventory. Lost Relics sink in water and become '''Sunken Object'''. 
+ 
+Lost Idol, Lost Totem and Relic Fragment are renewable since Peculiar Object are renewable as well. However, Blue Sow, Jeweled Truffle, Royal Crown and Royal Scepter are irreplaceable.
+
+The Blue Sow and The Jewelled Truffle can only be found in a room of an Ancient Pig Ruins that leads to another island, found in the ruins to the third and second islands respectively. The room will be filled with pressure plates that trigger dart traps, being fully illuminated during the day. The Regal Scepter can be found on the BFB island, and the Royal Crown is dropped by the Queen Womant (returning the crown to Queen Malfalfa will unlock Wilba for players who have not yet unlocked her). Attempting to sell any of these relics to any trader other than the Pig Queen will result in rejection and one of the following comments:
+* NO 'TIS PRICELESS!
+* IT IS FOUND! MUST FIND QUEEN
+* I CANNOT TAKE, BELONG TO ROYALTY
+
+A player can give any and all of them to the Queen for a Royal Gallery Key, which will allow players to take one rare item (the Can of Silly String, which can be used to make the Skyworthy, the Key to the City, which allows players to build their own Hamlet structures, or Executive Hammer, which is the only way to destroy Hamlet structures).
+
+{| class="article-table" width="100%"
+!Can be found
+!Can be sold to
+|-
+|
+* Directly on the ground in the Deep Rainforest Biome.
+* Attached to a statue (obtainable with ).
+** Tempting Idol
+** Erroding Totem
+** Crumbling Visage
+* Inside a Peculiar Object (examined with ).
+* As a Sunken Object in the Lily Pond Biome ( or  ).
+* Rarely under Stone Slabs in the Deep Rainforest Biome.
+* On the top of some statues in the Ancient Pig Ruins.
+|
+* The Professor at the<br />Swinesbury Academy
+* The characters aforementioned,<br />directly in the street.
+* The Pig Queen (only 24px<br />and 24px, The Regal Scepter, and Royal Crown) at the Palace.
+|}
+__NOTOC__
+   
+The '''Lost Idol''' can be found atop a Tempting Idol statue. Its spawn code is <code>"relic_1"</code>.
+
+
+
+   
+The '''Lost Totem''' can be found atop an Eroding Totem. Its spawn code is <code>"relic_2"</code>.
+
+
+
+   
+The '''Relic Fragment''' is the nose of a Crumbling Visage. Its spawn code is <code>"relic_3"</code>.
+
+
+
+   
+
+'''The Blue Sow''' is a rare relic that can be exchanged for a Royal Gallery Key with the Pig Queen. It can be found in the Ancient Pig Ruins that leads to the Fountain of Youth. 
+
+Its spawn code is <code>"relic_4"</code>.
+
+
+
+   
+
+'''The Jeweled Truffle''' is a rare relic that can be exchanged for Royal Gallery Key with Pig Queen. The Jeweled Truffle can be found in Ancient Pig Ruins that leads to the Palace.
+
+Its spawn code is <code>"relic_5"</code>.
+
+
+
+  Trivia 
+* Prior to the ''Aporkalypse'' update, the Blue Sow and Jeweled Truffle were unnamed relics that could be spawned in and traded with the Pig Collector for a Tenpiece Oinc.
+* Aside from the Pig Queen, Wilba, before being unlocked as a playable character, is the only other character that will accept both the Blue Sow and Jeweled Truffle; however, she will not reward the player for either relic.
+
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Sunken Object bubbling.gif|Example of bubbling animation above a Sunken Relic.
+UFO2.png|The two rare Lost Relics on the ground.
+The Blue Sow (Statue).png|The Blue Sow as it appears on its pedestal.
+The Jeweled Truffle (Statue).png|The Jeweled Truffle as it appears on its pedestal.
+</gallery>
+
+
+vi:Lost Relics
+Category:Items
+Category:Non-Renewable
+Category:Naturally Spawning Objects

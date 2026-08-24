@@ -1,0 +1,64 @@
+# Batilisk Wing
+
+__NOTOC__
+ 25%<br> 10% 
+|Box title = Batilisk Wing / Cooked Batilisk Wing
+|image1 = Batilisk Wing
+|image2 = Cooked Batilisk Wing
+|health1 = 3
+|health2 = 8
+|hunger1 = 12.5
+|hunger2 = 18.75
+|sanity1 = -10
+|sanity2 = 0
+|spoil1 = 6 Days
+|spoil2 = 10 Days
+|stacklimit1 = 20
+|stacklimit2 = 20
+|foodValue   = ×0.5 
+|spawnCode1 = "batwing"
+|spawnCode2 = "batwing_cooked"}}
+
+A '''Batilisk Wing''' is a Meat Food Item dropped by Batilisks when killed. It can be cooked to make a Cooked Batilisk Wing or dried on a Drying Rack for 2 days to give Small Jerky. It can be traded to the Pig King for a Gold Nugget. It is also the essential item in crafting the Bat Bat.
+
+They can also be used as a Crock Pot ingredient with a 0.5 Meats value.
+
+Cooked Batilisk Wing
+
+'''Cooked Batilisk Wing''' is made by cooking a Batilisk Wing over a Campfire, Fire Pit or Dwarf Star. It cannot be used in the Crock Pot. However, it can be given to Pig King for a Gold Nugget. When cooked, the amount of health and hunger that it restores slightly increases, the sanity penalty is eliminated, and it spoils more slowly. It provides the same amount of health as small jerky and fills more hunger making it slightly better if sanity is not needed at the moment plus being quicker to make than small jerky.
+
+ Downloadable Content
+In the ''Hamlet'' DLC, Vampire Bats will drop an item called '''Batilisk Wing?''' (question mark included). It looks identical to the regular Batilisk Wing. Both types of Batilisk Wings will combine together in one stack. The Batilisk Wing?'s spawn code is <code>"vampire_bat_wing"</code>.
+
+Pogs and Snaptooths will eat Batilisk Wings left on the ground.
+
+ Don't Starve Together
+In ''Don't Starve Together'' Batilisk Wings have a 25% chance to drop from Batilisks. 
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+
+ Gallery
+<gallery hideaddbutton="true" captionalign="center">
+Ground Batwing.png|A Batilisk Wing on the ground.
+</gallery>
+
+
+fr:Aile de chauve-souris
+vi:Cánh Dơi Tử Xà
+ru:Крыло мышелиска
+pt:Asa de Morcegolisco (Batilisk Wing)
+Category:Meats
+Category:Sanity Loss
+Category:Food
+Category:Healing
+Category:Perishables

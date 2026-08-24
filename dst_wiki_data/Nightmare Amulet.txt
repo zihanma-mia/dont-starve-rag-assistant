@@ -1,0 +1,75 @@
+# Nightmare Amulet
+
+|ingredient1 = Gold Nugget
+|multiplier1 = 6
+|ingredient2 = Nightmare Fuel
+|multiplier2 = 4
+|ingredient3 = Purple Gem
+|multiplier3 = 2
+|droppedBy = 
+|soldBy =  ( &times;50) 
+|perk = Induces insanity effects.
+|stack = Does not stack
+|durability = 3 min 12 sec
+|sanityRestored = -3.33/min
+|spawnCode = "purpleamulet"
+|description = Induce insanity.}}
+
+The '''Nightmare Amulet''' is a craftable item found in the Magic Tab. It costs 6 Gold Nuggets, 4 Nightmare Fuel, and 2 Purple Gems to craft and requires a Shadow Manipulator to prototype. It can also be dropped by an Ancient Pseudoscience Station when it is damaged with a Hammer, Gunpowder, etc. It can be equipped in the chest slot and lasts for 3 minutes and 12 seconds (2/5th of an in-game day).
+
+While it's equipped, the Nightmare Amulet allows the player to experience the effects of 0 Sanity without actually setting the character's Sanity to 0. The screen will become distorted with the usual low Sanity effects, and Shadow Creatures will spawn. While under effects of the Nightmare Amulet, more Shadow Creatures will spawn and more frequently, compared to the player being insane without the amulet. During this time, the player's Sanity will start dropping by 3.33  per minute.
+__NOTOC__
+ Downloadable Content 
+In the ''Hamlet'' DLC, Nightmare Amulets can be bought for 50 Oincs at The Flying Pig Arcane Shop in the Pig City.
+
+  Tips 
+* This item can be useful for collecting items that are only available at low Sanity levels, such as Beard Hair and Nightmare Fuel, while still being able to opt out of the dangers of insanity at will.
+* This item can be especially useful when playing as Maxwell, since not only does his Sanity regeneration make it hard to go insane the normal way, but it also mitigates the Sanity loss caused by the Amulet.
+* Using the Nightmare Amulet to its full potential to farm Nightmare Fuel can yield around 20-24 Nightmare Fuel.
+* The Nightmare Amulet will almost always spawn a Shadow Creature upon equipping it. Paired with a low Sanity level, this can be utilized to spawn Shadow Creatures, and unequipping the amulet will not despawn them. This can be used to obtain more Nightmare Fuel.
+* The Nightmare amulet can be used to lower your lunacy on the lunar island.
+
+  Trivia 
+* The Nightmare Amulet shares the same in-game model with Magiluminescence, but its gem is purple instead of yellow.
+* Prior to the ''The Stuff Of Nightmares'' update, the Nightmare Amulet actually restored 2 Sanity per minute, instead of reducing it.
+* This item was previously crafted from the Gemology Tab before the latter was removed from the game.
+* The gem in the Nightmare Amulet has eight corners, however the Purple Gems used to craft it only have six.
+* According to Wickerbottom and Maxwell, the Nightmare Amulet communicates with the shadows.
+* Eating a Grim Galette while wearing a Nightmare Amulet will instantly kill the player due to its effects.
+
+  Gallery 
+<gallery hideaddbutton="true" widths="350" type="slideshow" position="left">
+Nightmare Amulet Wilson.png|Wilson wearing a Nightmare Amulet.
+Nightmare Amulet Willow.png|Willow wearing a Nightmare Amulet.
+Nightmare Amulet Wolfgang.png|Wolfgang wearing a Nightmare Amulet.
+Nightmare Amulet Wendy.png|Wendy wearing a Nightmare Amulet.
+Nightmare Amulet WX-78.png|WX-78 wearing a Nightmare Amulet.
+Nightmare Amulet Wickerbottom.png|Wickerbottom wearing a Nightmare Amulet.
+Nightmare Amulet Woodie.png|Woodie wearing a Nightmare Amulet.
+Nightmare Amulet Wes.png|Wes wearing a Nightmare Amulet.
+Nightmare Amulet Maxwell.png|Maxwell wearing a Nightmare Amulet.
+Nightmare Amulet Wagstaff.png|Wagstaff wearing a Nightmare Amulet.
+Nightmare Amulet Wigfrid.png|Wigfrid wearing a Nightmare Amulet.
+Nightmare Amulet Webber.png|Webber wearing a Nightmare Amulet.
+Nightmare Amulet Walani.png|Walani wearing a Nightmare Amulet.
+Nightmare Amulet Warly.png|Warly wearing a Nightmare Amulet.
+Nightmare Amulet Wilbur.png|Wilbur wearing a Nightmare Amulet.
+Nightmare Amulet Woodlegs.png|Woodlegs wearing a Nightmare Amulet.
+Nightmare Amulet Wilba.png|Wilba wearing a Nightmare Amulet.
+Nightmare Amulet Wormwood.png|Wormwood wearing a Nightmare Amulet.
+Nightmare Amulet Wheeler.png|Wheeler wearing a Nightmare Amulet.
+Nightmare Amulet Winona.png|Winona wearing a Nightmare Amulet.
+Nightmare Amulet Wortox.png|Wortox wearing a Nightmare Amulet.
+Nightmare Amulet Wurt.png|Wurt wearing a Nightmare Amulet.
+</gallery>
+
+
+pl:Koszmarny amulet
+vi:Bùa Ác Mộng
+zh:夢魘護符
+Category:Equipable Items
+Category:Sanity Loss
+Category:Magic Tab
+Category:Shadow Magic Filter
+Category:Limited use
+Category:Non-Flammable

@@ -1,0 +1,28 @@
+# Boaraudience
+
+Boaraudience - pigs that are behind the Forge and are spectators of the fight.
+  Trivia 
+* The boaraudience files have a texture of their body, but with shorts that say "hams"
+ Gallery
+<gallery>
+Boaraudience with unused texture.png|Boaraudience with unused texture
+</gallery>
+  Animations 
+<gallery>
+Boaraudience eats with the right hand.gif
+Boaraudience eats with the left hand.gif
+Boaraudience boo animation.gif
+Boaraudience communicates with a neighbor.gif
+Boaraudience cheer2.gif
+Boaraudience cheer1.gif
+Boaraudience cheer3.gif
+Boaraudience is worth.gif
+Boaraudience2 eats with the right hand.gif
+Boaraudience2 eats with the left hand.gif
+Boaraudience2 boo animation.gif
+Boaraudience2 communicates with a neighbor.gif
+Boaraudience2 cheer2.gif
+Boaraudience2 cheer1.gif
+Boaraudience2 cheer3.gif
+Boaraudience2 is worth.gif
+</gallery>

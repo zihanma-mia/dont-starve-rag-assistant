@@ -1,0 +1,48 @@
+# Sea Sack
+
+The '''Sea Sack''' is a Backpack introduced in the ''Shipwrecked'' DLC, used to expand the character's inventory. It reduces the rate of spoilage of perishable items contained within by 50% (making such items last twice as long). It requires 5 Seaweeds, 2 Vines, and 1 Shark Gills to craft and an Alchemy Engine to prototype. The Sea Sack functions identically to the Insulated Pack from the ''Reign of Giants'' DLC except that it can float on the ocean.
+
+As with all backpacks, the Sea Sack cannot be placed in inventory or Chests but can be dropped on the ground and used for storage. Like the Piggyback and Krampus Sack, it is not flammable. Holding an item over a Sea Sack that is on the ground will give the 'Store' option, allowing the Sack to be filled without equipping it.
+
+Despite slowing the spoilage of Food items by the same degree, the Sea Sack does not work exactly like an Ice Box. It will not stop the spoilage of Ice and Ice Cubes and will not cool a Thermal Stone.
+
+  Tips 
+* The Sea Sack could be used as a temporary storage for food in case of the players Ice Boxes malfunctioning due to flooding during the Monsoon Season.
+** Alternatively, it can be used as a "sea Ice Box" if the player intends to fish with Trawl Nets multiple times in a row, and the fishing spot is far away from their base.
+
+  Trivia 
+* Sea Sacks were introduced in the ''Release the Quacken'' update.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Sea Sack Wilson.png|Wilson wearing a Sea Sack.
+Sea Sack Willow.png|Willow wearing a Sea Sack.
+Sea Sack Wolfgang.png|Wolfgang wearing a Sea Sack.
+Sea Sack Wendy.png|Wendy wearing a Sea Sack.
+Sea Sack WX-78.png|WX-78 wearing a Sea Sack.
+Sea Sack Wickerbottom.png|Wickerbottom wearing a Sea Sack.
+Sea Sack Woodie.png|Woodie wearing a Sea Sack.
+Sea Sack Wes.png|Wes wearing a Sea Sack.
+Sea Sack Maxwell.png|Maxwell wearing a Sea Sack.
+Sea Sack Wagstaff.png|Wagstaff wearing a Sea Sack.
+Sea Sack Wigfrid.png|Wigfrid wearing a Sea Sack.
+Sea Sack Webber.png|Webber wearing a Sea Sack.
+Sea Sack Walani.png|Walani wearing a Sea Sack.
+Sea Sack Warly.png|Warly wearing a Sea Sack.
+Sea Sack Wilbur.png|Wilbur wearing a Sea Sack.
+Sea Sack Woodlegs.png|Woodlegs wearing a Sea Sack.
+Sea Sack Wilba.png|Wilba wearing a Sea Sack.
+Sea Sack Wormwood.png|Wormwood wearing a Sea Sack.
+Sea Sack Wheeler.png|Wheeler wearing a Sea Sack.
+</gallery>
+
+
+
+pl:Morska torba (DSS)
+Category:Items
+Category:Craftable Items
+Category:Equipable Items
+Category:Containers
+Category:Survival Tab
+Category:Flammable Objects
+Category:Backpacks

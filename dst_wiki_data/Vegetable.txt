@@ -1,0 +1,322 @@
+# Vegetable
+
+There are 12 basic '''Vegetable''' Food items in-game — eight with a cooked version, and then Petals, Foliage, Lichen and Glow Berries, which are also counted as vegetables. There are two additional Vegetables in the ''Reign of Giants'' DLC, two additional Vegetables in the ''Shipwrecked'' DLC, three additional Vegetables in the ''Hamlet'' DLC, and ten additional Vegetables in ''Don't Starve Together''.
+
+There are 11 Crock Pot recipes that require Vegetables. There are three additional recipes in ''Reign of Giants'', three additional recipes in ''Shipwrecked'', four additional recipes in ''Hamlet'', and four additional recipes in ''Don't Starve Together''. Warly's Portable Crock Pot also has nine recipes that require Vegetables: three in ''Shipwrecked'' and six in ''Don't Starve Together''. Crock Pot recipes differentiate ingredients between Fruits and Vegetables. Petals, Foliage, Succulents, Cooked Mandrakes, Glow Berries cannot be used in a Crock Pot. The cooked version of a vegetable almost always rots faster than the non-cooked version, except for Mushrooms, Corn, and Seaweed. All farmable vegetables last the same amount of time when raw.
+
+Corn, Pumpkin, Eggplant, Toma Roots, Potatoes, Peppers, Onions, and Garlic can only be found through Farming by planting Seeds, while the rest of the Vegetables can be found throughout the world. Carrots, Sweet Potatoes, Aloe, Asparagus, and Radishes can also be farmed.
+
+{| class="sortable wikitable" style="text-align:center; font-weight: bold" align="center"
+! scope="col" colspan="2" |Raw
+! scope="col" colspan="2" |Cooked
+! scope="col" colspan="2" |Dried
+! scope="col" | DLC
+! scope="col" | Vegetable Value
+! scope="col" | Crock Pot
+|-
+|48px|link=Carrot||Carrot||48px|link=Roasted Carrot||Roasted Carrot||N/A||N/A||||1||Yes
+|-
+|48px|link=Corn||Corn||48px|link=Popcorn||Popcorn||N/A||N/A||||1||Yes
+|-
+|48px|link=Eggplant||Eggplant||48px|link=Braised Eggplant||Braised Eggplant||N/A||N/A||||1||Yes
+|-
+|48px|link=Pumpkin||Pumpkin||48px|link=Hot Pumpkin||Hot Pumpkin||N/A||N/A||||1||Yes
+|-
+|48px|link=Blue Mushroom||Blue Cap||48px|link=Cooked Blue Cap||Cooked Blue Cap||N/A||N/A||||0.5||Yes
+|-
+|48px|link=Green Mushroom||Green Cap||48px|link=Cooked Green Cap||Cooked Green Cap||N/A||N/A||||0.5||Yes
+|-
+|48px|link=Red Mushroom||Red Cap||48px|link=Cooked Red Cap||Cooked Red Cap||N/A||N/A||||0.5||Yes
+|-
+|link=Mandrake (item)||Mandrake||48px|link=Cooked Mandrake||Cooked Mandrake||N/A||N/A||||1||Yes
+|-
+|48px|link=Petals||Petals||N/A||N/A||N/A||N/A||||N/A||No
+|-
+|48px|link=Dark Petals||Dark Petals||N/A||N/A||N/A||N/A||||N/A||No
+|-
+|48px|link=Foliage||Foliage||N/A||N/A||N/A||N/A||||N/A*||No*
+|-
+|48px|link=Glow Berry**||Glow Berry||N/A||N/A||N/A||N/A||||N/A||No
+|-
+|48px|link=Lichen||Lichen||N/A||N/A||N/A||N/A||||1||Yes
+|-
+|48px|link=Cactus Flesh||Cactus Flesh||48px|link=Cooked Cactus Flesh||Cooked Cactus Flesh||N/A||N/A||24px|link=Reign of Giants||1||Yes
+|-
+|48px|link=Cactus Flower||Cactus Flower||N/A||N/A||N/A||N/A||24px|link=Reign of Giants||0.5||Yes
+|-
+|48px|link=Seaweed||Seaweed||48px|link=Roasted Seaweed||Roasted Seaweed||link=Dried Seaweed||Dried Seaweed||24px|link=Shipwrecked||1||Yes
+|-
+|48px|link=Sweet Potato||Sweet Potato||48px|link=Cooked Sweet Potato||Cooked Sweet Potato||N/A||N/A||24px|link=Shipwrecked||1||Yes
+|-
+|48px|link=Aloe||Aloe||48px|link=Cooked Aloe||Cooked Aloe||N/A||N/A||24px|link=Hamlet||1||Yes
+|-
+|48px|link=Asparagus||Asparagus||48px|link=Cooked Asparagus||Cooked Asparagus||N/A||N/A||24px|link=Hamlet||1||Yes
+|-
+|48px|link=Radish||Radish||48px|link=Cooked Radish||Cooked Radish||N/A||N/A||24px|link=Hamlet||1||Yes
+|-
+|48px|link=Petals#Succulent||Succulent||N/A||N/A||N/A||N/A||24px|link=Don't Starve Together||N/A||No
+|-
+|48px|link=Kelp Fronds||Kelp Fronds||48px|link=Cooked Kelp Fronds||Cooked Kelp Fronds||48px|link=Dried Kelp Fronds||Dried Kelp Fronds||24px|link=Don't Starve Together||0.5||Yes
+|-
+|48px|link=Ripe Stone Fruit||Ripe Stone Fruit||48px|link=Cooked Stone Fruit||Cooked Stone Fruit||N/A||N/A||24px|link=Don't Starve Together||1||Yes
+|-
+|48px|link=Garlic||Garlic||48px|link=Roasted Garlic||Roasted Garlic||N/A||N/A||24px|link=Don't Starve Together||1||Yes
+|-
+|48px|link=Onion||Onion||48px|link=Roasted Onion||Roasted Onion||N/A||N/A||24px|link=Don't Starve Together||1||Yes
+|-
+|48px|link=Pepper||Pepper||48px|link=Roasted Pepper||Roasted Pepper||N/A||N/A||24px|link=Don't Starve Together||1||Yes
+|-
+|48px|link=Potato||Potato||48px|link=Roasted Potato||Roasted Potato||N/A||N/A||24px|link=Don't Starve Together||1||Yes
+|-
+|48px|link=Toma Root||Toma Root||48px|link=Roasted Toma Root||Roasted Toma Root||N/A||N/A||24px|link=Don't Starve Together||1||Yes
+|-
+|48px|link=Ocean Fishes||Popperfish||48px|link=Popcorn||Popcorn||N/A||N/A||24px|link=Don't Starve Together||1||Yes
+|-
+|48px|link=Ocean Fishes||Corn Cod||48px|link=Popcorn||Popcorn||N/A||N/A||24px|link=Don't Starve Together||1||Yes
+|-
+|48px|link=Moon Shroom||Moon Shroom||48px|link=Cooked Moon Shroom||Cooked Moon Shroom||N/A||N/A||24px|link=Don't Starve Together||0.5||Yes
+|}
+<nowiki>*</nowiki>In the ''Hamlet'' DLC, Foliage has a Vegetable value of 1 and can be used in the Crock Pot.
+
+<nowiki>**</nowiki>In DST, Glow Berries count as Fruit, not Vegetables.
+
+Crock Pot Meals That Use Vegetables
+Note that many of these recipes require some form of Meat. They will cause Bunnymen to attack and can be eaten by Wigfrid but not Wurt.
+
+<div style="overflow-x: scroll">
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | DLC
+! rowspan="2" scope="col" | 28px|Health
+! rowspan="2" scope="col" | 28px|Hunger
+! rowspan="2" scope="col" | 28px|Sanity
+! rowspan="2" scope="col" | 28px|Perish time (days)
+! rowspan="2" scope="col" | 28px|Cook time (sec)
+! rowspan="2" scope="col" | 24px|Priority
+! colspan="2" | Recipe
+|-
+!Requirements**
+!Filler<br />Restrictions
+|-
+|48px|link=Asparagazpacho||Asparagazpacho||24px|link=Don't Starve Together|| +3|| +25|| +10||15||10||30||32px|link=Asparagus&times;2 32px|link=Ice&times;2||Cooked in 
+|-
+|48px|link=Asparagus Soup||Asparagus Soup||24px|link=Hamlet24px|link=Don't Starve Together|| +20|| +18.75|| +5||15||10||10||32px|link=Asparagus&times;1<br />32px|link=Vegetables&times;0.5 (&times;1.5 24px|link=Don't Starve Together)||No 32px|link=Meats 32px|link=Inedibles (24px|link=Don't Starve Together)
+|-
+| 
+| Barnacle Linguine
+| 
+| +10
+| +75
+| +20
+| 6
+| 40
+| 25
+| &times;2 + &times;2.0
+|
+|-
+| 
+| Barnacle Nigiri
+| 
+| +40
+| +37.5
+| +5
+| 10
+| 10
+| 30
+|  +  + 
+| 
+|-
+| 
+| Barnacle Pita
+| 
+| +20
+| +37.5
+| +5
+| 15
+| 40
+| 25
+|  + &times;1.0
+| 
+|-
+| 
+| Beefy Greens
+| 
+| +40
+| +75
+| +5
+| 6
+| 40
+| 25
+|  + &times;3.0
+| 
+|-
+|48px|link=Bone Bouillon||Bone Bouillon||24px|link=Don't Starve Together|| +32|| +150|| +5||10||40||30||32px|link=Bone Shards&times;2 32px|link=Onions&times;1||No 32px|link=Inedibles<br />Cooked in 
+|-
+|48px|link=Butter Muffin||Butter Muffin|||| +20|| +37.5|| +5||15||40||1||32px|link=Butterfly Wings&times;1 / 32px|link=Moon Moth Wings&times;1<br />32px|link=Vegetables&times;0.5||No 32px|link=Meats
+|-
+|48px|link=California Roll||California Roll||24px|link=Shipwrecked24px|link=Don't Starve Together|| +20|| +37.5|| +10||10||10||20||32px|link=Seaweed&times;2 / 32px|link=Kelp Fronds&times;2<br />32px|link=Fishes&times;1.0||
+|-
+|48px|link=Caviar||Caviar||24px|link=Shipwrecked|| +3|| +12.5|| +33||10||40||20||32px|link=Roe&times;1 or 32px|link=Roe&times;3<br />32px|link=Vegetables&times;1.0||
+|-
+|48px|link=Creamy Potato Purée||Creamy Potato Purée||24px|link=Don't Starve Together|| +20|| +37.5|| +33||15||20||20||32px|link=Potatoes&times;2 32px|link=Garlic&times;1||No 32px|link=Meats 32px|link=Inedibles
+|-
+|48px|link=Fancy Spiralled Tubers||Fancy Spiralled Tubers||24px|link=Don't Starve Together|| +3|| +37.5|| +15||10||15||10||32px|link=Potatoes&times;1 32px|link=Twigs&times;1||No 32px|link=Meats<br />Maximum<br />32px|link=Inedibles&times;1, 32px|link=Monster Food&times;1
+|-
+|  48px|link=Figatoni
+| Figatoni
+| 
+| 30
+| 56.25
+| 15
+| 6d
+| 40s
+| 30
+|  + &times;2.0
+| No 
+|-
+|48px|link=Fish Tacos||Fish Tacos|||| +20|| +37.5|| +5||6||10||10||32px|link=Fishes&times;0.25 32px|link=Corn&times;1||
+|-
+|||Flower Salad||24px|link=Reign of Giants|| +40|| +12.5|| +5||6||10||10||&times;1 &times;2.0||No 32px|link=Fruit 32px|link=Meats 32px|link=Eggs 32px|link=Sweetener 32px|link=Inedibles
+|-
+|48px|link=Froggle Bunwich||Froggle Bunwich|||| +20|| +37.5|| +5||15||40||1||32px|link=Frog Legs&times;1 32px|link=Vegetables&times;0.5||
+|-
+|48px|link=Grim Galette||Grim Galette||24px|link=Don't Starve Together|| +1|| +25|| +5||10||40||30||32px|link=Nightmare Fuel&times;2 32px|link=Potato&times;1 32px|link=Onions&times;1||Cooked in 
+|-
+|48px|link=Guacamole||Guacamole||24px|link=Reign of Giants|| +20|| +37.5||0||10||10||10||32px|link=Cactus Flesh&times;1 / 32px|link=Stone Fruit#Ripe Stone Fruit&times;1<br />32px|link=Moleworm&times;1||No 32px|link=Fruits
+|-
+| 
+| Hard Shell Tacos
+| 
+| +20
+| +37.5
+| +5
+| 15
+| 20
+| 1
+| &times;2 &times;0.5
+|
+|-
+|-
+|48px|link=Hot Dragon Chili Salad||Hot Dragon Chili Salad||24px|link=Don't Starve Together|| -3|| +25|| +10||15||15||30||32px|link=Dragon Fruit&times;1 32px|link=Pepper&times;1||No 32px|link=Eggs 32px|link=Inedibles 32px|link=Meats<br />Cooked in 
+|-
+|48px|link=Mandrake Soup||Mandrake Soup|||| +100|| +150|| +5||6||60||10||32px|link=Mandrake&times;1||
+|-
+|-
+| 
+| Milkmade Hat
+| 
+| 0
+| +187.5 in 4 min
+| -5.3 in 4 min
+| data-sort-value=9999999999 | Never
+| 10
+| 10
+| &times;1 &times;1 &times;1
+|-
+|48px|link=Monster Tartare||Monster Tartare||24px|link=Shipwrecked|| +3|| +37.5|| +10||10||20||30||32px|link=Monster Foods&times;2.0 32px|link=Eggs&times;1.0 32px|link=Vegetables&times;0.5||Cooked in 
+|-
+|48px|link=Moqueca||Moqueca||24px|link=Don't Starve Together|| +60|| +112.5|| +33||8||40||30||32px|link=Toma Root&times;1 32px|link=Onion&times;1 32px|link=Fishes&times;0.25||No 32px|link=Inedibles<br />Cooked in 
+|-
+|  48px|link=Mushy Cake
+| Mushy Cake
+| 
+| 0
+| +25
+| +10
+| 15
+| 20
+| 55
+|  +  +  +  
+| 
+|-
+
+|48px|link=Mussel Bouillabaise||Mussel Bouillabaise||24px|link=Shipwrecked|| +20|| +37.5|| +15||10||20||30||32px|link=Mussel&times;2 32px|link=Vegetables&times;2.0||Cooked in 
+|-
+|48px|link=Pierogi||Pierogi|||| +40|| +37.5|| +5||20||20||5||32px|link=Eggs&times;1.0 32px|link=Meats&times;0.25 32px|link=Vegetables&times;0.5||No 32px|link=Inedibles
+|-
+|48px|link=Powdercake||Powdercake|||| -3||0||0||18750||10||10||32px|link=Corn&times;1 32px|link=Honey&times;1 32px|link=Twigs&times;1||
+|-
+|48px|link=Puffed Potato Soufflé||Puffed Potato Soufflé||24px|link=Don't Starve Together|| +20|| +37.5|| +15||10||40||30||32px|link=Potatoes&times;2 32px|link=Eggs&times;1||No 32px|link=Meats 32px|link=Inedibles<br />Cooked in 
+|-
+|48px|link=Pumpkin Cookie||Pumpkin Cookie||||0|| +37.5|| +15||10||40||10||32px|link=Pumpkin&times;1 32px|link=Sweetener&times;2||
+|-
+|48px|link=Ratatouille||Ratatouille|||| +3|| +25|| +5||15||20||0||32px|link=Vegetables&times;0.5||No 32px|link=Meats 32px|link=Inedibles
+|-
+|48px|link=Salsa Fresca||Salsa Fresca||24px|link=Don't Starve Together|| +3|| +25|| +33||15||10||20||32px|link=Toma Roots&times;1 32px|link=Onions&times;1||No 32px|link=Meats 32px|link=Inedibles
+|-
+|48px|link=Spicy Chili||Spicy Chili||24px|link=Reign of Giants|| +20|| +37.5||0||10||10||10||32px|link=Vegetables&times;1.5 32px|link=Meats&times;1.5||
+|-
+|48px|link=Spicy Vegetable Stinger||(Spicy) Vegetable Stinger||24px|link=Hamlet24px|link=Don't Starve Together|| +3|| +25|| +33||15||10||15||(32px|link=Asparagus or 32px|link=Radish or 32px|link=Toma Root)&times;1<br />32px|link=Vegetables&times;1.5 32px|link=Ice&times;1||
+|-
+|-
+| 
+| Steamed Ham Sandwich
+| 
+| +40
+| +37.5
+| +15
+| 6
+| 40
+| 5
+| &times;1 &times;1 ×1.0
+| No <br/>———<br/> or 
+|-
+|48px|link=Stuffed Eggplant||Stuffed Eggplant|||| +3|| +37.5|| +5||15||40||1||32px|link=Eggplant&times;1 32px|link=Vegetables&times;0.5||
+|-
+|48px|link=Stuffed Pepper Poppers||Stuffed Pepper Poppers||24px|link=Don't Starve Together|| +30|| +25|| -5||15||40||20||32px|link=Peppers&times;1 32px|link=Meats&times;0.25||No 32px|link=Inedibles<br />Maximum 32px|link=Meats&times;1.5 total
+|-
+|48px|link=Sweet Potato Souffle||Sweet Potato Souffle||24px|link=Shipwrecked|| +20|| +37.5|| +15||10||20||30||32px|link=Sweet Potato&times;2 32px|link=Eggs&times;2.0||Cooked in 
+|-
+|48px|link=Tropical Bouillabaisse||Tropical Bouillabaisse||24px|link=Shipwrecked|| +20|| +37.5|| +15||10||40||35||32px|link=Purple Grouper&times;1 32px|link=Pierrot Fish&times;1<br />32px|link=Neon Quattro&times;1 32px|link=Vegetables&times;1||
+|-
+|48px|link=Turkey Dinner||Turkey Dinner|||| +20|| +75|| +5||6||60||10||32px|link=Drumstick&times;2 32px|link=Meats&times;0.25<br />(32px|link=Vegetables or 32px|link=Fruits)&times;0.5||
+|-
+|48px|link=Unagi||Unagi|||| +20|| +18.75|| +5||10||10||20||32px|link=Eel&times;1 32px|link=Lichen&times;1||
+|-
+| 
+| Veggie Burger
+| 
+| +30
+| +37.5
+| +33
+| 6
+| 40
+| 25
+|  +  + &times;1.0
+| 
+|-
+|48x48px
+|Tall Scotch Eggs
+|
+| +60
+| +150
+| +5
+|20
+|20
+|1
+|32x32pxx132x32pxx1
+|
+|-
+|48x48px
+|Breakfast Skillet
+|
+| +20
+| +37.5
+| +5
+|20
+|20
+|1
+|32x32px×1.0 32x32px×1.0
+|
+|}
+</div>
+<nowiki>**</nowiki>All Food values are shown with decimal points.
+
+
+vi:Rau Quả
+zh:蔬菜
+Category:Items
+Category:Food
+Category:Vegetables

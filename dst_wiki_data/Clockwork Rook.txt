@@ -1,0 +1,113 @@
+# Clockwork Rook
+
+|damage = 45 (hit)<br>200 (charge, mobs only)
+|attackPeriod = 2
+|walkSpeed = 5
+|runSpeed = 16
+|specialAbility = Ram charges destroying structures in its path.
+|spawnCode = "rook"
+|drops = '''24px|link=Gears&times;2'''
+|spawnFrom    =  
+}}
+
+The '''Clockwork Rook''' is the third monster in the Chess Monster collection. Like the Clockwork Knight and Bishop, the Rook is a mechanical creature generally found around Maxwell's parts of the world (Chess terrain and the Wooden Thing). The Clockwork Rook is the combination of a rhino and a rook chess piece.
+__NOTOC__
+  Behavior 
+Clockwork Rooks stare at players coming close to them. If too close, a Clockwork Rook will raise its front leg and slam on the ground several times before charging at and ramming the player. It will also destroy anything that stands in between it and the player, including other clockwork pieces. This is useful, as Clockwork Rooks will often kill other chess pieces in a couple of hits. Their attacks can be used to destroy structures as well, similar to Deerclops and Krampus. When the Rook hits a Tree, Boulder, or Beehive for example, it will quickly demolish it and leave the resources behind. This can be useful for helping to get Marble from Marble Trees without a Pickaxe.
+
+Clockwork Rooks are not only naturally aggressive towards players, but also towards Pigs, Merms, Chester, Hutch, Mandrakes, Rock Lobsters, MacTusk and his son, Bunnymen and any monsters except other Clockwork Monsters and Ancient Guardians that wander too close to them.
+
+Below is the number of hits it takes with each weapon to kill Clockwork Rooks when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+! sab="480" |
+! sab="481" |
+! sab="483" |
+! sab="483" |
+! sab="482" | 
+
+
+
+
+! sab="484" |
+! sab="487" |
+! sab="488" |
+! sab="489" |
+|- sab="499"
+! sab="500" |No. of hits for<br /> 
+| sab="503" |'''71'''
+| sab="506" |'''23'''
+| sab="509" |'''18'''
+| sab="512" |'''12'''
+| sab="515" |'''10'''
+| sab="518" |'''9'''
+| sab="521" |'''8'''
+| sab="524" |'''6-11'''
+| sab="524" |'''5 or 7'''
+| sab="524" |'''6'''
+| sab="527" |'''5'''
+| sab="530" |'''3'''
+| sab="533" |'''2'''
+| sab="536" |'''1'''
+|}
+
+ Tips
+* A simple (albeit time-consuming) way to deal with Clockwork Rooks without taking damage is to let one chase the character into a nearby forest and let it destroy some Trees. This will eventually spawn a Treeguard, who will attack the Rook and usually kill it due to its superior health and damage output. This method is also useful for chopping down large amounts of trees and farming Logs and Pine Cones with little to no effort. (The leftover Treeguard can be used to deal with Deerclops or other bosses later on.)
+* Note that the above strategy does not work well with Birchnut Trees as both Poison Birchnut Trees and the Birchnutters they summon will be easily obliterated by the Rook's charge in seconds. This, however, allows for much larger-scale farming since the Rook will take little to no damage each time. 
+*Rooks exclusively deal 200 damage to mobs that come in their way, making them very effective against hordes of low-hp enemies. A Clockwork Rook can kill entire groups of weaker mobs like Spiders in a single charge.
+
+  Trivia 
+* The Clockwork Rook was implemented in the ''Hungry For Your Hunger'' update.
+* The mob's design draws inspiration from the castle (or rook) in chess, which also can only charge ahead in straight lines.
+* The Clockwork Rook was originally called a Clockwork Castle.
+* The Clockwork Rook looks very similar to the Ancient Guardian, even possessing identical feet, possibly implying that it was made to imitate the guardian.
+* It is best to have a Rook destroy all nearby monsters and marble trees before killing it.
+* If the player dies and respawns, any items on the ground from death can be destroyed by the Clockwork Rook's charge.
+* It's entirely possible Maxwell repaired the robots from the ruins and brought them to the surface. This may mean that all clockwork machines were built by the Ancient Civilization, and not Maxwell. Further proof to this is that the Clockwork Robots seem to instinctively obey whoever repairs/makes them, thus explaining why the machines are loyal to Maxwell.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+
+Castle.png|Original design of the Clockwork Rook, as seen in ''A Little Rain Must Fall'' trailer puzzle.
+Sleeping castle.png|A Rook sleeping.
+Frozen Rook.png|Frozen Rook.
+Ancient Guardian.png|Ancient Guardian, which looks very similar to a Clockwork Rook.
+Rook Charge.jpg|A Rook being manipulated into attacking one of its allies.
+Rook Charging.jpg|A Rook during its charging attack.
+Dead Rook.jpg|A dead Rook.
+Art Stream 33 Clockwork Monsters.png|A Clockwork Rook as seen in a drawing from Art Stream # 33.
+Broken Clockworks before revision.jpg|Older versions of Broken Clockworks.
+
+Don't Starve Concept Art 3.jpg|Clockwork rook concept art
+Mob concept art.jpg|Clockwork Rook concept art
+Don't Starve Concept Art 2.jpg|Clockwork Rook concept art
+</gallery>
+
+
+
+es:Torre de relojería dañada
+Category:Followers
+Category:Monsters
+Category:Mobs
+Category:Clockwork Monsters
+Category:Hostile Creatures
+Category:Ruins Creatures
+Category:Non-Renewable
+Category:Surface Creatures
+Category:Object Destroyers
+Category:Multipage articles

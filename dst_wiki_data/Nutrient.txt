@@ -1,0 +1,217 @@
+# Nutrient
+
+'''Nutrients''' are a feature exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''. Nutrients are present in the ground of Farm Soil. They are important components in the growth of Farm Plants. 
+
+There are 3 types of nutrients: 
+
+{| class="article-table"
+!Icon
+!Name
+|-
+| 
+| Compost
+|-
+| 
+| Growth Formula
+|-
+| 
+| Manure
+|}
+
+The amount of each nutrient in the soil can be inferred from the presence of small brown particles on the farm soil. A Premier Gardeneer Hat can be used to color the particles and make them easier to see. The number of particles changes at 0, 1, 25, 50 and 100 nutrient points.
+
+ Cycle 
+
+Each tile can contain up to 100 points of each nutrient. The initial value is random, between 20 to 40 points for each nutrient.
+
+Farm plants consume one type of nutrient and produces the other two in return (cf. Farm Plant). The cycle conserves the total amount of nutrient but the relative quantities of each nutrient will change depending on the consumption or production.
+
+Weeds consume nutrients when growing but they do not produce nutrients in return (cf. Weeds). They decrease the total amount of nutrients.
+
+ Fertilizer 
+
+Fertilizer can be used to increase the amount of nutrients in the ground. One farm tile can hold up to 100 units of nutrients (or 12.5 "arrows").
+
+{| class="wikitable sortable" style="text-align:center;"
+! rowspan=2 class="unsortable"| Fertilizer
+! rowspan=2 class="unsortable" | Name
+! rowspan=2 | Uses
+! colspan=3 | Nutrients
+! colspan=2 | 
+|-
+! Compost
+! Growth<br> Formula
+! Manure
+! 
+! Bloom added in 3rd Stage
+|-
+| 
+| Manure
+| 1
+| 
+| 
+| 8 (↓)
+| 2
+|
+|-
+|
+| Bucket-o-poop
+| 10
+| 
+| 
+| 16 (↓↓)
+| 3
+|
+|-
+| 
+| Guano
+| 1
+| 
+| 
+| 16 (↓↓)
+| 3
+|
+|-
+| 
+| Compost
+| 1
+| 24 (↓↓↓)
+|
+| 
+| 8<br>(over 8 sec)
+|
+|-
+| 
+| Rotten Egg
+| 1
+| 16 (↓↓)
+|
+| 
+| 6<br>(over 6 sec)
+|
+|-
+| 
+| Rot
+| 1
+| 8 (↓)
+|
+| 
+| 4<br>(over 4sec)
+|
+|-
+| 
+| Growth Formula Starter
+| 1
+|
+| 8 (↓)
+| 
+|
+| 1 minute
+|-
+| 
+| Fermenting Growth Formula
+| 1
+|
+| 16 (↓↓)
+| 
+|
+| 2 minutes
+|-
+| 
+| Fermented Growth Formula
+| 1
+|
+| 32 (↓↓↓↓)
+| 
+|
+| 4 minutes
+|-
+| 
+| Super Growth Formula
+| 5
+|
+| 32 (↓↓↓↓)
+| 
+|
+| 4 minutes
+|-
+| 
+| Spoiled Fish
+| 1
+|
+| 16 (↓↓)
+| 
+|
+| 2 minutes
+|-
+| 
+| Spoiled Fish Morsel
+| 1
+|
+| 8 (↓)
+| 
+|
+| 1 minute
+|-
+| 
+| Compost Wrap
+| 1
+| 32 (↓↓↓↓)
+| 24 (↓↓↓)
+| 24 (↓↓↓)
+| 8 + 32<br>(over 32 sec)
+| 3 minutes
+|-
+|  
+| Glommer's Goop
+| 1
+| 8 (↓)
+| 8 (↓)
+| 8 (↓)
+| 2 + 4<br>(over 4 sec)
+| 1 minute
+|-
+|  
+| Tree Jam
+| 1
+| 32 (↓↓↓↓)
+| 8 (↓)
+| 8 (↓)
+| 2 + 32<br>(over 32 sec)
+| 1 minute
+|-
+|  
+| Fertilizzzer
+| 1
+| 12 (↓↓)
+| 12 (↓↓)
+| 12 (↓↓)
+| 3 + 6<br>(over 6 sec)
+| 1.5 minutes
+|-
+|center|thumb|48x48px
+|[https://dontstarve.wiki.gg/wiki/Nutribrick Nutribrick]
+|1
+|
+|32 (↓↓↓↓)
+|
+|
+|
+|}
+
+  Trivia 
+
+* The Nutrients were introduced in the ''Reap What You Sow'' update.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Growth Formula Overlay Full.png|Full growth formula overlay, as seen with a Premier Gardeneer Hat.
+Compost Overlay Full.png|Full compost overlay, as seen with a Premier Gardeneer Hat.
+Manure Overlay Full.png|Full manure overlay, as seen with a Premier Gardeneer Hat.
+</gallery>
+
+vi:Nutrient
+zh:養分
+Category:Fertilizer
+__NOTOC__

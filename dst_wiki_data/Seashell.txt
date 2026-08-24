@@ -1,0 +1,29 @@
+# Seashell
+
+( ,1% )<br>(23.08%) (exchanged for Fishes)}}
+
+A '''Seashell''' is a resource found in the ''Shipwrecked'' DLC. They are used in the crafting of several recipes. They can be found frequently in Beach biome, near the shore. Once picked, it will be eligible to regenerate at its original spawn point after 2 days, and will then regenerate when the Tides at night reach that spot. If the spawn location of the Seashell is Flooded during Monsoon Season, the Seashell will not spawn.
+
+Picking up Seashells increases Sanity (+5) in the same way picking Flowers does.
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+es:Concha
+fr:Coquillage
+Category:Items
+Category:Non-Flammable
+Category:Sanity Boost

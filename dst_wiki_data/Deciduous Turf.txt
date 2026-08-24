@@ -1,0 +1,41 @@
+# Deciduous Turf
+
+|numtogive = 4
+|filter = 
+|tier= 26
+|droppedBy = Deciduous Forest tiles ()
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_deciduous"}}
+
+
+'''Deciduous Turf''' is one of the Turf items that appears in the ''Reign of Giants'' DLC, acquired by digging Deciduous Forest tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Pine Cones, and Birchnuts can be planted these Turfs. It will not also stop the Lureplants' Eyeplants from spawning.
+
+When placed on the Surface World in a large enough area, Crows are the only Birds that will spawn and land on these turfs.
+
+In the ''Shipwrecked'' DLC, Floods can start on this turf.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Deciduous Turf can be crafted and prototyped with 1 Twigs and 1 Birchnut at Terra Firma Tamper in the Decorations Filter.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Deciduous Turf Texture.png|Deciduous Turf texture.
+Deciduous Turf In-Game.png|Wilson standing on Deciduous Turf.
+Deciduous Turf Map.png|Deciduous Turf as seen on the Map.
+</gallery>
+
+
+es:Suelo de Hojas Secas
+pl:Darń liściasta (DLC)
+Category:Items
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects
+Category:Reign of Giants

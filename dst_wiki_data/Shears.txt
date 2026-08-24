@@ -1,0 +1,37 @@
+# Shears
+
+|perk = Cuts Tall Grass, Hanging Vines, Creeping Vines. Spear Traps and Hedges
+|durability = 20 uses
+|stack = Does not stack
+|ds = 1
+|spawnCode = "shears"
+}}
+
+'''Shears '''are a tool exclusive to the ''Hamlet '' DLC. They can be crafted in the Tools Tab using 2 Twigs and 2 Iron Ore. They can be used to trim a variety of things, including:
+* Tall Grass, giving two Cut Grass
+* Hedges, giving two Clippings
+* Hanging Vine, giving a Rope
+* Creeping Vine, 3 clips to open a ruin and 2 clips each to open doors inside
+* Spear Traps, destroying it
+
+The main benefits of Shears are the increased yield and decreased harvesting time when used compared to a Machete and Razor.
+
+Shears are more effective than its counterparts:
+
+* Tallgrass - Shears clip once and give two cut grass, a machete strikes 3 times for 1 cut grass.
+* Hedges - Shears give two clippings, a razor gives one clippings but the razor has infinite durability.
+* Creeping vines - Shears clip 3 times for outside vines and 2 times for inside vines, a machete strikes 12 times for outside vines and 4 times for inside vines.
+
+The materials for crafting shears are renewable. The shears are also obtainable from trawling in the Lily Ponds with a small chance(1.96%).
+
+ Shipwrecked
+
+If bought from a connected Hamlet world, they can be used to shear things including:
+* Bamboo Patch, giving two Bamboo
+* Viney Bush, giving two Vines
+
+
+vi:Kéo Tỉa Cỏ
+Category:Tools Tab
+Category:Melee Weapons
+Category:Equipable Items

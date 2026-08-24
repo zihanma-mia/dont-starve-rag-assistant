@@ -1,0 +1,24 @@
+# Books Tab
+
+right
+
+ 
+
+
+The '''Books Tab''' is a special tab that is only available to Wickerbottom. It allows the player to craft Books, which can be used to activate several events at the cost of Sanity. Each book has multiple uses.
+
+ Craftable Items 
+
+The following items can be crafted in the Books Tab:
+
+
+
+
+
+
+
+
+
+
+Category:Crafting Tabs
+Category:Character-Specific

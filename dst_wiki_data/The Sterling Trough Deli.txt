@@ -1,0 +1,104 @@
+# The Sterling Trough Deli
+
+'''The Sterling Trough Deli''' is a naturally spawning Pig Shop Structure exclusive to the ''Hamlet'' DLC. It is found in Swinesbury Pig City and sells a variety of Food items to the player.
+
+If the player obtains the Key to the City, The Sterling Trough Deli also becomes craftable in the City Planning Tab using four Boards, a Honey Ham and four Pig Skins.
+
+During Pig Fiesta, It will have re-skinned food, though the food maintains the same values.
+
+32px Interior
+Upon entering The Sterling Trough Deli, the player will find a variety of Items that are sold in exchange for Oincs. A Storeowner Pig shopkeeper works at the desk.
+
+The following items can be found on displays in the center of the shop which will be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width="45%;"
+! width="25%" | Item
+! width="50%" | Name
+! width="25%" | 
+|-
+|32px|link=Dragonpie
+|Dragonpie
+|'''30'''
+|-
+|32px|link=Honey Ham
+|Honey Ham
+|'''20'''
+|-
+|32px|link=Meatballs
+|Meatballs
+|'''10'''
+|-
+|32px|link=Pierogi
+|Pierogi
+|'''10'''
+|-
+|32px|link=Turkey Dinner
+|Turkey Dinner
+|'''10'''
+|-
+|32px|link=Waffles
+|Waffles
+|'''10'''
+|-
+|32px|link=Froggle Bunwich
+|Froggle Bunwich
+|'''5'''
+|-
+|32px|link=Honey Nuggets
+|Honey Nuggets
+|'''5'''
+|-
+| 32px|link=Stuffed Eggplant
+|Stuffed Eggplant
+|'''4'''
+|-
+|32px|link=Pumpkin Cookies
+|Pumpkin Cookies
+|'''3'''
+|-
+|32px|link=Ratatouille
+|Ratatouille
+|'''3'''
+|-
+|32px|link=Monster Lasagna
+|Monster Lasagna
+|'''2'''
+|}
+
+Additionally, the following items can be bought from shelves which will not be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width="45%;"
+! width="25%" | Item
+! width="30%" | Name
+! width="20%" | 
+! width="25%" | Amount
+|-
+|
+|Egg
+|'''1'''
+|'''2'''
+|-
+|
+|Fish Morsel
+|'''1'''
+|'''2'''
+|-
+|
+|Frog Legs
+|'''1'''
+|'''2'''
+|}
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+The Sterling Trough Deli interior.png|The interior of The Sterling Trough Deli.
+</gallery>
+
+
+__NOTOC__
+vi:The Sterling Trough Deli
+Category:City Planning Tab
+Category:Interiors
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Flammable Objects

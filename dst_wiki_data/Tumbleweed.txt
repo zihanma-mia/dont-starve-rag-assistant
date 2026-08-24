@@ -1,0 +1,131 @@
+# Tumbleweed
+
+A '''Tumbleweed''' is a form of flora found in the ''Reign of Giants'' DLC. They spawn from an invisible spawner in the Desert biome and can be found tumbling around, often in groups; they may also tumble from a Desert into nearby biomes. Catcoons can also spit up Tumbleweeds. When the player is near a Tumbleweed, it will make a musical sound.
+
+The player can harvest a Tumbleweed to get 3 random items generated on the ground. If the generated item is a non-passive Mob, it will attack the player character. Each item is generated independently, therefore it is possible to get more than one of an item from a single Tumbleweed. Possible items include Gems and other previously non-renewable items, making them renewable. Food items gathered from Tumbleweed have full freshness.
+
+The following table lists the items that can be generated when a Tumbleweed has been harvested:
+{| class="wikitable sortable" border="1"
+|-
+!Drop Chance
+!Items
+|-
+|40%
+|
+|-
+|2%
+|
+|-
+|1%
+|<br><br><br><br><br>
+|-
+|0.5%
+|
+|-
+|0.33%
+|
+|-
+|0.1%
+|<br>
+|-
+|0.04%
+|
+|-
+|0.02%
+|<br>
+|-
+|0.01%
+|
+|}
+
+ Don't Starve Together
+In ''Don't Starve Together'', Tumbleweeds are '''only''' found in the Desert biome containing the Dragonfly Set piece and Hound mounds, the second desert, Oasis, containing Antlion will '''not''' spawn Tumbleweeds, these can easily be distinguished by the shape of the Cacti (Tumbleweed shaped Cacti are the Tumbleweed biome). Tumbleweeds also provide a backup source of Chess Piece Sketches - either directly in the form of sketches themselves, or indirectly in the form of Chess Trinkets. These will drop only if each piece was unlocked in the world. Rook, Knight and Bishop trinkets are unlocked by reanimating each of the repaired Marble Sculptures during a Full Moon or New Moon. The Pawn and Queenly sketches are unlocked by mining their respective Marble Statues, while the Kingly sketch is unlocked by mining the Maxwell Statue.
+
+Additionally, Saffron Feathers can drop from Tumbleweeds, chance of Seeds drop was reduced and Blueprint recipes restricted. In general, Tumbleweeds can only spawn recipes that can be prototyped at an Alchemy Engine or Shadow Manipulator, including the low-tier recipes unlocked by Science Machine and Prestihatitator. However, blueprints for turfs such as forrest or savanna turf are also rarely generated. 
+
+{| class="wikitable sortable" border="1"
+|-
+!Drop Chance
+!Items
+|-
+|40%
+|
+|-
+|1%
+|<br><br><br><br><br> (0.1% for each of )
+|-
+|0.5%
+|
+|-
+|0.33%
+|
+|-
+|0.25%
+|
+|-
+|0.1%
+|<br>
+|-
+|0.1% after unlocking
+|(,,)
+|-
+|0.04%
+|
+|-
+|0.02%
+|
+|-
+|0.01%
+|
+
+|}
+
+ Tips
+
+*It is recommended for players to have a weapon prepared when harvesting large amounts of Tumbleweeds as hostile Mobs can spawn on occasion.
+*Tumbleweeds can catch on fire if they touch unprotected fires, or spontaneously during Summer like other flammable objects. Burning Tumbleweeds will continue to roll with the same speed, and can ignite anything they come in contact with. Players should make sure their bases or structures are protected by not creating unprotected fires (like Campfires) where Tumbleweeds can spawn. Protected fires, such as a Firepit will not ignite nearby flammable objects.
+*The Magma Pools found in the Dragonfly Desert can cause Tumbleweeds to catch fire. It's advisable to build away from the magma pools, or to encase either the Tumbleweed Spawners in walls, or the Magma Pools with walls if you're building anything flamable, and unprotected.
+*As Tumbleweeds make Gears and Rare Gems renewable, living close to a desert may provide these items, although they still are extremely rare.
+**This makes the Desert an ideal choice for WX-78 to set up camp early in the game, since they can collect gears without fighting Clockworks until they are prepared to do so.
+**However, rare Gems are also available by killing the Dragonfly in ''Don't Starve Together'', as she drops at least 1 Gem of every type.
+* Even without rarer items, Tumbleweeds are a good source of Twigs and Cut Grass during Winter.
+*If a player can manage to find the spawn point of the Tumbleweeds, a player can build a "Tumbleweed Farm" by placing walls around the Tumbleweed spawn point, thereby trapping the Tumbleweeds so that the player can collect them.
+**This can be done by creating enclosures randomly in the Desert. Rarely, Tumbleweeds will spawn onscreen, making it easy to locate their spawn point.
+**The prefab code of the spawner is <code>tumbleweedspawner</code>.
+
+ Trivia
+
+*Tumbleweeds used to be a possible source of Fireflies. #103865 revision patch removed this functionality.
+*The speed at which Tumbleweeds hop around is relative to the player's current movement speed. This can easily be seen if the player uses console commands to increase their speed.
+*Although Tumbleweeds appear to be blown by wind, two nearby Tumbleweeds will not always be blown in the same direction.
+*Musical sound made by the Tumbleweeds is reminiscent of piano tunes in Western movies.
+*Tumbleweeds in real life are created when a part of a plant breaks off from its stem and rolls.
+
+ Bugs
+*Webber's quote is the exact same as Wilson's.
+
+ Gallery
+<gallery captionalign="center">
+Tumbleweeds moving.png|Tumbleweeds in motion.
+Tumbleweed prompt.png|"Pick Tumbleweed" prompt.
+Tumbleweed on fire.png|A Tumbleweed on Fire after bouncing across Magma.
+</gallery>
+
+  Animations 
+<gallery>
+Tumbleweed idle.gif|idle
+Tumbleweed hit.gif|hit
+Tumbleweed break.gif|break
+Tumbleweed move down.gif|move down
+Tumbleweed move side.gif|move side
+Tumbleweed move up.gif|move up
+</gallery>
+<br />
+vi:Tumbleweed
+es:Pasto rodante
+pl:Kłębowisko (DLC)
+Category:Mob Spawning Entities
+Category:Naturally Spawning Objects
+Category:Plants
+Category:Flammable Objects
+Category:Don't Starve Together

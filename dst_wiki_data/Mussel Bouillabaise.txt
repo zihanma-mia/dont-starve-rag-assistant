@@ -1,0 +1,37 @@
+# Mussel Bouillabaise
+
+'''Mussel Bouillabaise''' is a Warly specific Food item exclusive to the ''Shipwrecked'' DLC. It is cooked in the Portable Crock Pot by adding 2 Raw Mussels and 2.0 units of Vegetables and takes 40 seconds to cook.
+
+ Prerequisites 
+* Requires: link=Mussel
+* Requires: link=Vegetables
+
+ 32px|link= Recipe 
+
+
+Examples
+
+
+
+
+
+
+
+
+  Trivia
+* Bouillabaisse is a traditional Provençal fish stew originating in the city of Marseille, the second largest city in France. It usually consists of bony fish, shellfish or other sea life, and vegetables.
+*The Mussel Bouillabaisse seems to be the food featured in Warly's short, and the attached vignette.
+
+
+
+__NOTOC__
+Category:Food
+Category:Perishables
+Category:Healing
+Category:Sanity Boost
+Category:Flammable Objects
+Category:Character-Specific
+Category:Portable Crock Pot Recipes
+
+fr:Bouillabaisse de moules
+zh:红薯舒芙蕾

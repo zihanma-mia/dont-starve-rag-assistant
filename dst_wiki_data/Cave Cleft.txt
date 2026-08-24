@@ -1,0 +1,39 @@
+# Cave Cleft
+
+|spawnCode = "vampirebatcave"}}
+
+
+The '''Cave Cleft''' is a naturally spawning Structure exclusive to ''Hamlet'' DLC.
+
+ 32px Interior 
+Within, only a single room is able to be explored unlike Ancient Pig Ruins and Mant Hills. The room is dark with the exception of some light near the exit during Day and Dusk.
+
+Upon entering a Cave Cleft, the player will find some structures such as Stalagmites and Unimportant Pillars which can be mined with a Pickaxe or Opulent Pickaxe. One can also find some Fern, Mushrooms on the ground, and sometimes Flint. At the center of the room, a Spooky Hole will be found.
+
+Only one Cave Cleft per world will lead to another area. After the player is flown to the fourth island by the BFB, the cave entrance from that island will lead to an exit blocked by a Stone Plug. Mining this Plug will unlock the exit, which leads to a random Cave Cleft on any of the other 4 islands. This entrance does not have to be re-mined in order to travel through it again.
+
+It is possible to find one or more Vampire Bat(s) sleeping inside. They will remain asleep unless intentionally woken up either by attacking it or from being hit with debris from a cave-in.
+
+While inside a Cave Cleft, the character loses no Sanity because of the darkness.
+
+  Bugs
+*Dying in a different world (any of the three DLC realms, as well as caves, ruins, and the volcano) and respawning from a Meat Effigy or Magic Flower that was placed inside any Hamlet DLC interior (Slanty Shanty etc.) will cause the player to be respawned out in the void of the world holding the respawn structure. It is recommended to use the command c_warp("''prefab''") to teleport the character back into the world, as walking back in can be problematic for world types such as Shipwrecked.
+
+
+ Tips 
+* It is advised to visit these caves in the very early stages of the game to obtain Gold Nuggets to build  a Science Machine or Alchemy Engine.
+*Killing sleeping Vampire Bats will reduce the size of upcoming Vampire Bat attack waves.
+<references />
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+RWP 237 Hamlet Cave Cleft concepts.png|Concept art of the Cave Cleft from ''Rhymes With Play'' #237.
+Bat cave floor.png|Bat cave floor
+Bat cave wall.png|Bat cave wall
+</gallery>
+
+
+vi:Cave Cleft
+Category:Naturally Spawning Objects
+Category:Caves
+Category:Interiors

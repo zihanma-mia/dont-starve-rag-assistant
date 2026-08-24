@@ -1,0 +1,22 @@
+# Ornery Chest
+
+×3-6, ×0-2<br>+its current inventory
+|shadowAligned = 1
+|perk = Infused Shadow Atrium.
+|spawnCode = "chest_mimic" <br> "chest_mimic_revealed"
+|scrapbook = A heartless monster. It craves the taste of loot, and flesh.
+}}
+
+The '''Ornery Chest''' is a neutral mob exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It mimics an Ornate Chest and can be revealed by opening it.
+
+Ornery Chests only appear when Shadow Rifts are active. Every time a rift opens, an Ornate Chest will turn into an Ornery Chest. It will keep the loot of the Ornate Chest. 
+
+  Behavior 
+
+Once revealed, the Ornery Chest will start to attack, knock out items of the players' inventory and eat them, adding the items to its inventory. When killed, it drops 3-6 Pure Horror, 0-2 Hound's Tooth, and its current inventory. 
+
+When a Shadow Atrium is placed in a sleeping Ornery Chest, it will drop a Possessed Shadow Atrium upon death.
+
+  Trivia 
+
+* The Ornery Chest was added in the ''Depths of Duplicity'' update.

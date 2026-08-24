@@ -1,0 +1,25 @@
+# Bird Whistle
+
+The '''Bird Whistle''' is a craftable Item exclusive to the ''Hamlet'' DLC. It is found in the Survival Tab, requires a Hippopotamoose Antler, three Platapine Quills, and a Flint to craft, and a Science Machine to prototype. The Bird Whistle is a required component for crafting the Nightmarish Bird Whistle.
+
+Using the Bird Whistle causes the BFB to appear in the sky, eventually landing. This can be used to get to the fourth ''Hamlet'' island earlier than normal, and at will. This also allows Dung Piles to be easily renewed as the BFB drops several during its descent.
+
+Using it in a ''Reign of Giants'' or ''Shipwrecked'' world won't work.
+<br />
+
+ Usage
+
+
+  Bugs
+* Before an update on November 30th, 2018, using the item would cause the game to crash.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+BirdWhistle.png|Wickerbottom standing next to a Bird Whistle.
+</gallery>
+
+
+vi:Bird Whistle
+Category:Limited use
+Category:Survival Tab
+Category:Non-Flammable

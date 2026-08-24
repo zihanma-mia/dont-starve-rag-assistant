@@ -1,0 +1,30 @@
+# Desert Stone
+
+|stack      = 10
+|spawnCode  = "townportaltalisman"}}
+
+
+'''Desert Stones''' are Items exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. They are given by the Antlion in exchange for Trinkets and Eggs and can be used to craft The Lazy Deserter.
+
+They can also be used by players to teleport themselves to each other and will be consumed in the process.
+
+In order to teleport using Desert Stones, one must right click on the stone whilst another player is channeling the Lazy Deserter.
+
+  Usage 
+
+
+  Trivia 
+* Desert Stones were added in the ''Against the Grain'' update.
+* According to Wickerbottom, Desert Stones are the Antlion's bezoars, which are stones found in an animal's stomach and were traditionally believed to be able to cure poison.
+* According to Maxwell, Desert Stones are impure Orange Gems, which makes sense since Orange Gems themselves are also used for teleportation.
+* Both Maxwell and Wickerbottom's quotes suggest that Antlion could be the source of orange gems in the constant, possibly refining stone, sand and rocks over time into the orange gems, leading to the Antlion expelling them once complete into the caves.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Desert_Stone_Active.png|An active Desert Stone, with its "spikes" extended.
+</gallery>
+
+
+__NOTOC__
+Category:A New Reign
+Category:Boss Dropped Items

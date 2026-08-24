@@ -1,0 +1,34 @@
+# Wood Fence
+
+|health = 1
+|perk = Can be crafted as an Item that can be placed as a Structure.<br>Blocks paths.
+|stack = 20
+|spawnCode = "fence_item"<br>"fence"
+}}
+
+'''Wood Fences''' are wall-like Structures located in the Structures Tab. 3 Twigs and 1 Rope are required to craft 6 Wood Fences. They are flammable and can be destroyed with a Hammer or any weapon. Together with Wood Gates, they can be used both for decorative uses and for making a cage for a Mob. However, flying Mobs cannot be trapped using Wood Fences, as they will simply fly over it.
+
+Fences seem to try to connect to adjacent fences, and rotate by a 45 degree angle every time. This allows for more practical placement.
+
+  Trivia 
+
+* Wood Fences were introduced to ''Don't Starve Together'' in the ''Cute Fuzzy Animals'' update during ''A New Reign''. They were later added to ''Don't Starve'' in the ''Quality of Life'' update.
+* Willow's quote for the wood fence is likely a reference to the book ''The Adventures of Tom Sawyer''.
+* It is the first stackable item to get a Skin.
+** Skinned fences and not skinned ones do not stack in the Inventory.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+DSTupdate cutefuzzyanimals.png|Wood Fence as seen in the poster for the ''Cute Fuzzy Animals'' update.
+Fence Ingame.png|Wilson standing next to a Wood Fence.
+Fence Ingame2.png|A fence with Wood Gates used to pen some Rabbits.
+</gallery>
+
+
+Category:Structures
+Category:Craftable Structures
+Category:Flammable Objects
+Category:Structures Tab
+Category:Decorations Filter
+Category:A New Reign

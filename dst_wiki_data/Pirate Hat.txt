@@ -1,0 +1,55 @@
+# Pirate Hat
+
+<br> (exchanged for )
+|spawnCode = "piratehat"
+|description = It's a pirate's life for ye!}}
+
+The '''Pirate Hat''' is a craftable Hat Item in the ''Shipwrecked'' DLC that looks similar to the Captain's Tricorn in ''Don't Starve Together''. It can be found in the Nautical Tab, requires 2 Bone Shards, 1 Rope and 2 Silk to be crafted, and a Science Machine to prototype. It is also a reward from the Yaarctopus in exchange for Wobster Bisque, and can be found as part of a Set Piece.
+
+When equipped, it will increase the Map reveal range while Sailing, provide 20% water resistance and restore Sanity over time. Sewing Kits repair its durability by 100%.
+
+The Pirate Hat is also required to craft the Piratihatitator, the first tier Magic research station in ''Shipwrecked'', replacing the Prestihatitator from the base game.
+
+  Usage 
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+CVWfktIU8AA8Hqh.png|Willow sailing on a Row boat with a thatch sail while holding an Obsidian machete, wearing a Pirate Hat and Backpack.
+DSSW early access.png|Pirate Hat on the official ''Shipwrecked'' promo art.
+Wilson in SW Launch Trailer.png|Pirate Hat on the ''Shipwrecked'' launch trailer.
+</gallery>
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Pirate Hat Wilson.png|Wilson wearing a Pirate Hat.
+Pirate Hat Willow.png|Willow wearing a Pirate Hat.
+Pirate Hat Wolfgang.png|Wolfgang wearing a Pirate Hat.
+Pirate Hat Wendy.png|Wendy wearing a Pirate Hat.
+Pirate Hat WX-78.png|WX-78 wearing a Pirate Hat.
+Pirate Hat Wickerbottom.png|Wickerbottom wearing a Pirate Hat.
+Pirate Hat Woodie.png|Woodie wearing a Pirate Hat.
+Pirate Hat Wes.png|Wes wearing a Pirate Hat.
+Pirate Hat Maxwell.png|Maxwell wearing a Pirate Hat.
+Pirate Hat Wagstaff.png|Wagstaff wearing a Pirate Hat.
+Pirate Hat Wigfrid.png|Wigfrid wearing a Pirate Hat.
+Pirate Hat Webber.png|Webber wearing a Pirate Hat.
+Pirate Hat Walani.png|Walani wearing a Pirate Hat.
+Pirate Hat Warly.png|Warly wearing a Pirate Hat.
+Pirate Hat Wilbur.png|Wilbur wearing a Pirate Hat.
+Pirate Hat Woodlegs.png|Woodlegs wearing a Pirate Hat.
+Pirate Hat Wilba.png|Wilba wearing a Pirate Hat.
+Pirate Hat Wormwood.png|Wormwood wearing a Pirate Hat.
+Pirate Hat Wheeler.png|Wheeler wearing a Pirate Hat.
+</gallery>
+
+
+Category:Shipwrecked
+Category:Nautical Tab
+Category:Equipable Items
+Category:Sanity Boost
+Category:Water Resistant
+Category:Limited use
+Category:Flammable Objects
+Category:Mob Dropped Items
+Category:Hats
+
+zh:海盗帽

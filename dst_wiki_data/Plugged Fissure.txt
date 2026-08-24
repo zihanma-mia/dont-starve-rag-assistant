@@ -1,0 +1,12 @@
+# Plugged Fissure
+
+'''Plugged Fissure''' are naturally-spawning objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are found on the Hermit Island.
+
+Contrary to Celestial Fissure they do not emit any light or sanity aura and the player cannot interact with them. They occasionally emit a short sound.
+
+ Trivia
+* The Plugged Fissure was introduced in the ''She Sells Sea Shells'' update.
+
+
+vi:Plugged Fissure
+Category:Return of Them

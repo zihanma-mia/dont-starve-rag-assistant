@@ -1,0 +1,45 @@
+# Brain of Thought
+
+The '''Brain of Thought''' is a craftable Hat Item from the ''Shipwrecked'' DLC. It requires an Alchemy Engine or Sea Lab to prototype, and 1 Brainy Matter, 1 Jellyfish, and 2 Ropes to craft. It is used to access hidden crafting recipes that have not been prototyped, including Volcanic Tab and Ancient Tab items, which cannot be prototyped and typically require being near an Obsidian Workbench or Ancient Pseudoscience Station to craft, respectively. A Brain of Thought can be used to craft 4 items and /or Structures, after which it will disappear. Crafting a recipe with a Brain of Thought will not count as prototyping.
+
+ Tips 
+* It can be helpful as a replacement for science or magic stations during Monsoon Season if they become flooded and non-functional.
+* In the ''Hamlet'' DLC, a Brain of Thought allows access to Ancient Tab, Volcanic Tab and City Planning Tab recipes at the same time, no matter in which world the player currently is.
+* In a ''Hamlet''-compatible ''Reign of Giants'' or ''Shipwrecked'' world, the player can utilize the Brain of Thought to build Town Houses, My City Hall and most of the Pig Shops without ever entering ''Hamlet'' world through the Skyworthy.
+*Because you usually need to be near an Ancient Pseudoscience station to craft items in the Ancient Tab, this can be used as an alternative.
+
+  Trivia 
+* The name may be a pun on the common saying "I lost my train of thought.".
+
+  Gallery 
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Brain of Thought Wilson.png|Wilson wearing a Brain of Thought.
+Brain of Thought Willow.png|Willow wearing a Brain of Thought.
+Brain of Thought Wolfgang.png|Wolfgang wearing a Brain of Thought.
+Brain of Thought Wendy.png|Wendy wearing a Brain of Thought.
+Brain of Thought WX-78.png|WX-78 wearing a Brain of Thought.
+Brain of Thought Wickerbottom.png|Wickerbottom wearing a Brain of Thought.
+Brain of Thought Woodie.png|Woodie wearing a Brain of Thought.
+Brain of Thought Wes.png|Wes wearing a Brain of Thought.
+Brain of Thought Maxwell.png|Maxwell wearing a Brain of Thought.
+Brain of Thought Wagstaff.png|Wagstaff wearing a Brain of Thought.
+Brain of Thought Wigfrid.png|Wigfrid wearing a Brain of Thought.
+Brain of Thought Webber.png|Webber wearing a Brain of Thought.
+Brain of Thought Walani.png|Walani wearing a Brain of Thought.
+Brain of Thought Warly.png|Warly wearing a Brain of Thought.
+Brain of Thought Wilbur.png|Wilbur wearing a Brain of Thought.
+Brain of Thought Woodlegs.png|Woodlegs wearing a Brain of Thought.
+Brain of Thought Wilba.png|Wilba wearing a Brain of Thought.
+Brain of Thought Wormwood.png|Wormwood wearing a Brain of Thought.
+Brain of Thought Wheeler.png|Wheeler wearing a Brain of Thought.
+</gallery>
+
+es:Sabelotodo
+
+
+Category:Equipable Items
+Category:Dress Tab
+Category:Science
+Category:Limited use
+Category:Non-Flammable
+Category:Hats

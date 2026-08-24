@@ -1,0 +1,41 @@
+# Clout Snout
+
+|durability = 1
+|perk = Summon an Elite Pig
+|stack = 40
+|spawnCode = "pig_coin"
+}}
+
+The '''Clout Snout''' is an Item exclusive to ''Don't Starve Together''. They are obtained by playing the Pig King Wrestling Match.
+
+Clout Snouts can be used to summon a random Elite Pig.
+
+
+Elite Pig
+
+|spawnCode="pigelitefighter1" to 4
+}}
+
+
+
+
+The '''Elite Pigs''' are Mobs exclusive to ''Don't Starve Together''. They are summoned by using a Clout Snout. They follow the player for 10 seconds before disappearing. Elite Pigs have improved combat abilities compared to regular Pigs.
+
+ 32px|link= Quotes 
+'''Summoned'''
+* I HELP!
+* SMASHY! SMASHY!
+* PUNCH TIME!
+* WHERE I SMASH?
+
+'''Leaving'''
+* PIGGY, AWAY!
+* I PUNCHED!
+* I GO NOW!
+* SEE YA!
+
+  Trivia 
+* The Pig King Wrestling Match and Elite Pigs originated as a part of the Year of the Pig King event, but they were later added to the main game.
+
+
+vi:Clout Snout

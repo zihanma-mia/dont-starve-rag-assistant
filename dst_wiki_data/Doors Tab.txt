@@ -1,0 +1,52 @@
+# Doors Tab
+
+thumb|104x104px|Tab Icon.
+The '''Doors Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab. House Expansion Permit and Demolition Permit can be used on doors.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Doors Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Hardwood Door || 32px|link=Oinc×10 || ''"Crowning achievement in crown molding."'' || wood_door
+|-
+|colspan="4"| 
+|-
+| 32px<br>Stone Archway || 32px|link=Oinc×10 || ''"The keystone to good living space."'' || stone_door
+|-
+|colspan="4"| 
+|-
+| 32px<br>Forest Door || 32px|link=Oinc×15 || ''"It just grew that way."'' || organic_door
+|-
+|colspan="4"| 
+|-
+| 32px<br>Wrought Iron Door || 32px|link=Oinc×15 || ''"An ornamental ingress."'' || iron_door
+|-
+|colspan="4"| 
+|-
+| 32px<br>Gothic Door || 32px|link=Oinc×20 || ''"Bats were harmed in the making of this."'' || pillar_door
+|-
+|colspan="4"| 
+|-
+| 32px<br>Curtained Door || 32px|link=Oinc×15 || ''"Offers little in sound proofing."'' || curtain_door
+|-
+|colspan="4"| 
+|-
+| 32px<br>Round Doorway || 32px|link=Oinc×20 || ''"Includes a curtain of teeth."'' || round_door
+|-
+|colspan="4"| 
+|-
+| 32px<br>Industrial Door || 32px|link=Oinc×15 || ''"For the metal lover."'' ||  plate_door
+|-
+|colspan="4"| 
+|}
+32px Gallery
+<gallery captionalign="center" spacing="small" widths="192" hideaddbutton="true">
+RWP237 Doors concept art.png|Doors concept art from ''Rhymes With Play'' #237
+</gallery>
+Category:Crafting Tabs

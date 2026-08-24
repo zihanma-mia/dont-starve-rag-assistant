@@ -1,0 +1,29 @@
+# Ancient Beacon
+
+<tabber>
+|-|Off=
+
+|-|Activated=
+
+</tabber>
+The '''Ancient Beacon''' is an Indestructible Structure exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It is found in the Atrium Biome. When the Ancient Key is inserted into the Ancient Gateway, all Ancient Beacons will light up, however they will not do so according to the Nightmare Cycle. Ancient Beacons do not drain any Sanity or spawn Shadow Creatures.
+
+  Trivia 
+
+* Outwardly very similar to Ornate Pedestal
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Am.png|Ancient Beacons on the Map in the Atrium.
+GlowingAncientBeacon.png|An activated Ancient Beacon.
+</gallery>
+
+vi:Ancient Beacon
+Category:Indestructible Object
+Category:Light Sources
+Category:Don't Starve Together
+Category:A New Reign
+Category:Non-Flammable
+Category:Structures
+Category:Naturally Spawning Objects

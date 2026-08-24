@@ -1,0 +1,68 @@
+# Nightmare Throne
+
+The '''Nightmare Throne''' is an indestructible structure only found in the epilogue of Adventure Mode. It is a black throne with many spikes, which traps whoever is sitting on it. Attacking it will break the player's weapon and hit them with a weak Lightning bolt.
+
+Originally, Maxwell is found sitting on the throne. If the player chooses to unlock the Nightmare Lock with a Divining Rod, Maxwell will be released, momentarily stretch, then wither into a skeleton and fade away into dust. Then, two big shadowy hands will come up from the ground and pull the player's character underground. The chair will reappear with the character trapped on it, while the Gramaphone next to it will start playing music as the screen fades to black and the story ends.
+
+Canonically, Wilson was the one to release Maxwell from the Nightmare Throne and become trapped himself. However, his imprisonment did not last forever, as Charlie had released him from it before throwing him aside in her Night Monster form and combined her two personalities, becoming the new ruler of the Constant.
+Maxwell's speech
+When players approach Maxwell in the throne, he will say a line. Players have to click on him to read all the lines. Once he says all the lines listed below, excluding the Gramaphone ones, all he will say is "...".
+thumb|300px|Maxwell sitting on the Nightmare Throne
+# ''"Is this what you were expecting?" / "Is this how it ends?"''
+# ''"Forgive me if I don't get up."''
+# ''"You've been an interesting plaything, but I've grown tired of this game."''
+# ''"Or maybe They've grown tired of me."''
+# ''"Heh. Took them long enough."''
+# ''"They'll show you terrible, beautiful things."''
+# ''"It's best not to fight it."''
+# ''"There wasn't much here when I showed up."''
+# ''"Just dust. And the Void. And Them."''
+# ''"I've learned so much since then. I've built so much."''
+# ''"But even a King is bound to the board."''
+# ''"You can't change the rules of the game."''
+# ''"I don't know what they want. They... they just watch."''
+# ''"Unless you get too close... Then..."''
+# ''"Well, there's a reason I stay so dapper."''
+# ''"What year is it out there? Time moves differently here."''
+# ''"Go on, stay a while. Keep us company."''
+# ''"Or put the key in the box. It's your decision."''
+# ''"Either way, you're just delaying the inevitable."''
+# ''"Reality is like that, sometimes."''
+# ''"I think I've said enough."''
+# If the Gramaphone is turned off, then Maxwell will say: ''"Thank you, I've been listening to that song for an eternity."''
+# If the Gramaphone is then turned back on, Maxwell then states: ''"I suppose I deserve that."''
+# If the player activates the hidden Teleportato, Maxwell will say: ''"Don't you think I've tried that?"'', followed by ''"This is the end of the line. We have no escape."''
+# If the player attacks Maxwell, he will say: "''The throne won't allow that. I've tried.''"
+
+ Trivia
+thumb|Wolfgang alongside another Wolfgang, sitting on the Throne.
+* There was an older design for the Nightmare Throne that appeared in the game. However, it was removed and replaced with the current one. The Shadow Key originally was going to unlock Maxwell, but the Divining Rod replaced it.
+* There is a fully operational Wooden Thing located somewhere in the map. Players can try to use it, but it will simply drop them back at Maxwell's throne. Maxwell will comment that he tried the same.
+* It's possible to see two of the same character by playing Adventure Mode twice as that character. One of them will be stuck on the throne, while the second has the option to swap places.
+* Maxwell's 7th line used to be: "''It will change you, like it did me.''"
+* According to a ''Rhymes with Play'' livestream, "between zero and zero" people sat on the Shadow Throne before Maxwell (meaning that he was the first to sit on the Throne), but that many people came after him.
+* When Maxwell is on the Nightmare Throne, it may seem like he cannot be killed thanks to the lightning removing your weapon. However, Maxwell actually has 10,000,000 health and it's possible to kill him, but it serves no purpose.
+* It is possible for the player to kill Maxwell using WX-78. Since WX regenerates health (but loses sanity) with lightning, a player will only need to hit Maxwell for an enormous period of time until he dies, but you will be bothered by Nightmare Creatures afterwards.
+*When finishing Adventure Mode with Wagstaff and then reaching the epilogue again, he will no longer be on the Nightmare Throne. This is because Wagstaff himself is not really in the Constant.
+*While many characters retain their usual appearance when bound to the Nightmare Throne, Maxwell will revert back to his NPC appearance on the throne if he is the one to complete Adventure Mode.
+
+ Bugs 
+*When trying to attack Maxwell while on the throne as Woodie using Lucy the Axe, Lucy will be destroyed. If Woodie pities Maxwell and takes his place, upon being strapped to the throne, the throne will be turned around. This same glitch can happen to Willow if the player used the Console to complete Adventure Mode.
+*If Bigfoot is summoned to smash Maxwell while he's on the Nightmare Throne, the game will crash.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Epilogue early version.png|Temporary art of Maxwell on the Nightmare Throne in an early version of the epilogue found in April 2013. Also includes the removed Deadly Feast item.
+Charlie with Nightmare Throne Cinematic.jpg|Charlie with the Nightmare Throne, as seen in the ''A New Reign'' cinematic.
+Nightmare Throne 1 Cinematic.jpg|A version of the Nightmare Throne, as seen in the ''A New Reign'' cinematic.
+Nightmare Throne 2 Cinematic.jpg|A version of the Nightmare Throne, as seen in the ''A New Reign'' cinematic.
+File:Shadow throne after Maxwell's death.jpg| The Shadow Throne after Maxwell's death.
+</gallery>
+
+
+Category:Adventure Mode
+Category:Structures
+Category:Lore
+Category:Indestructible Object
+Category:Non-Flammable
+Category:Naturally Spawning Objects

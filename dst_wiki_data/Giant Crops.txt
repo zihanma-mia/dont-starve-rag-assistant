@@ -1,0 +1,137 @@
+# Giant Crops
+
+'''Giant Crops''' are objects obtained by harvesting Giant Farm Plants. They can be smashed with a Hammer to drop 
+* two pieces of produce of the corresponding type plus a 75% chance for another one (2.75 pieces of produce on average);
+* two Plant Seeds of the corresponding type plus a 25% chance for another one (2.25 seeds on average).
+
+They can be weighed with a Produce Scale. They are moved in a similar manner as other large objects, such as Suspicious Marble.
+
+Giant Crops spoil 4 times slower than their corresponding regular sized crops. Once rotten, they can be hammered for three Rot, one corresponding plant seed, and two spawned Fruit Flies.
+
+Giant Crops can be waxed with a Beeswax to stop spoilage of its structure. Rotten Giant Crops will stay as a rotten structure without the need for any waxing. Waxed Giant Crops can be hammered for one rot.
+
+Crops
+Giant Carrots
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "carrot_oversized"
+}}
+
+
+
+Giant Corn
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "corn_oversized"
+}}
+
+
+
+Giant Potato
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "potato_oversized"
+}}
+
+
+
+Giant Toma Root
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "tomato_oversized"
+}}
+
+
+
+Giant Asparagus
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "asparagus_oversized"
+}}
+
+
+
+Giant Eggplant
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "eggplant_oversized"
+}}
+
+
+
+Giant Pumpkin
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "pumpkin_oversized"
+}}
+
+
+
+Giant Watermelon
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "watermelon_oversized"
+}}
+
+
+
+Giant Dragon Fruit
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "dragonfruit_oversized"
+}}
+
+
+
+Giant Durian
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "durian_oversized"
+}}
+
+
+
+
+Giant Garlic
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "garlic_oversized"
+}}
+
+
+
+Giant Onion
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "onion_oversized"
+}}
+
+
+
+Giant Pepper
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "pepper_oversized"
+}}
+
+
+
+Giant Pomegranate
+
+|resources = &times;2.75 &times;2.25
+|spawnFrom= 
+|spawnCode = "pomegranate_oversized"
+}}

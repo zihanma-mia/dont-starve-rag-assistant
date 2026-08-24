@@ -1,0 +1,36 @@
+# Slurtle Mound
+
+(x3), 
+|renew = No
+|spawnCode = "slurtlehole"
+|spawns = 30px|link= Slurtle (90%), 30px|link= Slurtle#Snurtle|Snurtle (10%)
+|health = 350}}
+
+A '''Slurtle Mound''' is a large, slimy rock pillar found in Caves which spawns Slurtles (90%) and Snurtles (10%) when hit or after an Earthquake. Slurtles/Snurtles emerge from the mound after earthquakes to eat the fallen Rocks, Flint, Nitre, Gold, and Gems. Snurtles rarely spawn from the Mound and flee immediately instead of attacking the player. Snurtles, when given the opportunity, will eat Earthquake items in the same fashion as the Slurtle.
+
+When destroyed, the mound yields Slurtle Slime, which can be used to fuel Lanterns or act as an alternative to Gunpowder, dealing 50 damage per explosion.
+
+ Strategy
+* Slurtles, when attacked, will either strike back or hide in their shells. Their Mounds can be destroyed by using a group of Bunnymen or Rock Lobsters, or even kite them away and attack.
+* One can make an explosive farm with Slurtle Mounds. Both Slurtles and Snurtles are flammable and explosive, and they'll follow the player if they have any minerals. Guiding them to any dangerous monster and making them explode with the Fire Staff can take out the larger monsters.
+
+  Gallery 
+<gallery captionalign="center">
+Slurtle.png|A Slurtle, which can spawn from a Slurtle Mound.
+Snurtle.png|A Snurtle, which can also spawn, although more rarely, from a Slurtle Mound.
+Some mounds.png|Some Slurtle Mounds.
+Destroyed Slurtle Mound.png|A destroyed Slurtle Mound.
+</gallery>
+
+
+
+vi:Slurtle Mound
+fr:Monticule de limascargot
+Category:Non-Renewable
+Category:Structures
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Flammable Objects
+Category:Earthshakers
+Category:Naturally Spawning Objects
+Category:Caves

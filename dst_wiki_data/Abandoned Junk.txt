@@ -1,0 +1,25 @@
+# Abandoned Junk
+
+|resources =  40%<br>
+ 75%<br>
+ 10%<br>
+ x 1 (+ 75% chance for another one)<br>
+ 15%<br>
+ 1%
+|renew = Yes
+|spawnCode = "wagstaff_machinery"
+}}
+
+'''Abandoned Junk''' are Structures in ''Don't Starve Together'', introduced in the ''From Beyond'' updates.
+
+They will start spawning every 4-7 days in a group of three in the Junk Yard Set Piece after activating Lunar Rifts. When they spawn, Wagstaff will appear near the player and point them in the direction of the Abandoned Junk.
+
+Abandoned Junk can be destroyed using a Hammer, dropping 1 Scrap with a 75% chance for a second one, a Cut Stone with a 75% chance, Frazzled Wires with a 15% chance, an Electrical Doodad with a 10% chance and Second-hand Dentures with a 1% chance. It also has a 40% chance to drop a rare Blueprint for either the Auto-Mat-O-Chanic, the W.A.R.B.I.S. Head Gear or the W.A.R.B.I.S. Armor.
+
+  Trivia 
+
+* Abandoned Junk was introduced in the ''Host of Horrors'' update.
+
+
+Category:Don't Starve Together
+Category:From Beyond

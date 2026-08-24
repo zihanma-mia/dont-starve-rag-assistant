@@ -1,0 +1,44 @@
+# Scrap
+
+() x 1 (15% chance for a second)<br>
+
+
+
+() (25%)<br>
+
+
+ 
+
+
+(25%)<br>
+ ×4<br>
+() ×2   
+ () ×3
+|stack = 40
+|spawnCode = "wagpunk_bits"
+}}
+
+'''Scrap''' is an Item in ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be obtained by hammering down Abandoned Junk and Junky Fence. Found after rummaging a Junk Piles or killing Scrappy Werepig. Scrap can be used to craft the Auto-Mat-O-Chanic, Elastispacer, W.A.R.B.I.S. Head Gear,W.A.R.B.I.S. Armor and build Lunar Siphonator after learning their corresponding Blueprint.
+
+Like Gears, 3 Scrap can be used to repair Broken Clockworks in the Ruins.
+
+ Usage 
+
+
+
+
+
+
+
+
+
+ Trivia
+
+*Scrap was introduced in the ''Host of Horrors'' update.
+*At the beginning of the ''Host of Horrors'' Beta, Scrap could be eaten by WX-78, giving them 60 Health, 75 Hunger and 50 Sanity. This was changed in a later update, as it wasn't intended.
+*For building Lunar Siphonator player requires Scrap: 4 for Phase 1 (aka crafting the Lunar Siphonator) and 4 for Phase 2 (total 8 Scrap).
+
+
+Category:Ressources
+Category:Don't Starve Together
+Category:From Beyond

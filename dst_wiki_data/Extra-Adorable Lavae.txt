@@ -1,0 +1,44 @@
+# Extra-Adorable Lavae
+
+(if frozen)
+}}
+
+The '''Extra-Adorable Lavae''' is a follower exclusive to ''Don't Starve Together''. It has 250 health and can be hatched from the Lavae Egg. The Lavae will follow the tooth that dropped from the same egg as it spawned from. It will provide light, heat and allows food to be cooked on it, like a Campfire and Dwarf Star. The Extra-Adorable Lavae is smaller than the hostile Lavae, allowing them to be distinguished a little easier. Extra-Adorable Lavae is immune to fire.
+
+Lavae eat Ashes and Charcoal and will starve if they don't eat enough. If a Lavae gets very hungry it will set things on fire on its own so it can eat, ignoring the player. Like Smallbirds, Lavae will starve to death (after 2 days, or 16 real minutes) if they can't find anything to eat, so it must be constantly fed. Ashes and Charcoal both restore 20% of Lavae's hunger or 3.2 min of life.
+
+If a Lavae is frozen, it will turn into a rock and die after a while unless it is hit. It takes 3 hits from the Ice Staff to be frozen. Upon death, Lavae's Tooth will turn to Ashes. The Lavae will then become a Chilled Lavae.
+
+ Tips
+* Packing the Lavae Tooth in Bundling Wrap will also package the Extra-Adorable Lavae, halting its hunger depletion and loss of warmth, saving it from potential attackers until the bundling wrap is reopened.
+* Feeding the Lavae either charcoal or ash will heal it for 20 health each.
+* Lavae are very useful in Winter as they are essentially walking campfires, though they produce less light.
+* The heat Lavae radiate is enough to set objects on fire, so caution is advised.
+* Inspecting Lavae will tell where her hunger currently resides. (Ex: Webber says "It's my friend!" at 100%-76%, "Happy Lavae" at 75%-51%, "Poor hungry Lavae" at 51%-26%, and "It's starving!" under 26%)
+* The Lavae is one of the few companions that can follow the player between the Caves and the overworld.
+*The Scaled furnace does not heat it up.
+
+ Trivia
+* The name Lavae is a portmanteau of lava, and the plural of larva (larvae), a juvenile stage of some insects.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Hungrylavae.JPG|A starving Lavae.
+Hungrylavaeseed.JPG|A hungry Lavae burning Seeds to eat its Ashes.
+Veryhungrylavaetree.JPG|A group of hungry Lavae burning Lumpy Evergreen Trees.
+Huggylavae.JPG|A Lavae nuzzling the player.
+Happy Lavae.png|A happy Lavae bouncing around.
+Sleepylavae.JPG|A sleeping Lavae.
+Frozenlavae.JPG|A Lavae after being frozen.
+Size.JPG|The difference in size between the Extra-Adorable Lavae (left) and the enemy Lavae (right).
+Lavae.jpg|Sleeping Lavae with its Lavae Tooth.
+Lavae burn.jpg|Burn Radius.
+</gallery>
+
+
+Category:Mobs
+Category:Followers
+Category:Light Sources
+Category:Warmth
+Category:Fire Starter
+Category:Passive Creatures

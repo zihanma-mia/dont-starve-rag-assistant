@@ -1,0 +1,46 @@
+# Sea Strider
+
+|drops =  '''50% or 25% or 25%'''
+|attackPeriod = 3
+|attackRange = 2
+|walkSpeed = 3, 1.5 (ocean)
+|runSpeed = 7, 10 (ocean)
+|spawnCode = "spider_water"
+|specialAbility = Can move on water
+|spawnFrom=
+}}
+
+
+The '''Sea Strider''' is a mob exclusive to ''Don't Starve Together'' and introduced in the ''Waterlogged'' beta.
+
+Sea Striders are capable of moving on the surface of the Ocean, and can jump to and from Boats or dry land.
+
+At Dusk Sea Striders will emerge from their Sea Strider Nests by descending from the canopy above. Sea Striders will also emerge to investigate when a nearby Mossy Vine is picked or the Great Tree Trunk the nest is connected to is rammed by a boat. They will climb back to their nest during daytime if they are not in fight or investigation.
+
+Like every other variety of Spider Sea Striders will seek out and consume any type of Meat left on the ground, including any Ocean Fish in the water. They will come out from their nest to eat fishes that are swimming close to the nest.
+
+Webber can use any Meats to befriend with Sea Strider, and use Strider Switcherdoodle to turn other type of spiders into Sea Striders.
+
+<br />
+
+
+  Trivia
+* The Sea Spider’s design combines characteristics of water striders and harvestmen.
+* Unused concept designs depict rabbit-shaped heads inspired by ''Neokayania bicolumnata''.
+
+  Gallery 
+<gallery>
+RWP 282 Waterlogged concept art4.png|Sea Strider concept art from ''Rhymes With Play'' #282.<ref>[https://www.youtube.com/watch?v=x999t_areJ4 ''Rhymes With Play'' #282]</ref>
+RWP 282 Sea Strider concept art1.png|Sea Strider concept art from ''Rhymes With Play'' #282.
+RWP 282 Sea Strider concept art2.png|Sea Strider concept art from ''Rhymes With Play'' #282.
+RWP 282 Sea Strider concept art3.png|Sea Strider concept art from ''Rhymes With Play'' #282.
+</gallery>
+
+ References 
+
+
+
+Category:Spiders
+vi:Sea Strider
+Category:Ocean
+Category:Followers

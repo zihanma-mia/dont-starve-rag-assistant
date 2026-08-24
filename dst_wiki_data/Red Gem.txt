@@ -1,0 +1,70 @@
+# Red Gem
+
+|droppedBy =  (20%) <br> ()<br>,  ( )<br>   ()<br>Earthquake (5%)<br>( (0.02% x3) )<br>(  )<br>
+( 10% )<br>
+( 15% )<br>
+( ()  ( (0.2%) )<br> <br>Ocean () )<br>( () (0.9%) )<br>( (34.9%) )
+|stack = 40
+|spawnCode = "redgem"
+|filter = 
+|ingredient1 = Blue Gem
+|multiplier1 = 2 ( only)
+|skill=}}
+
+
+The '''Red Gem''' is an Item used to craft several Magical items. It can be used to craft the Fire Staff, Night Light, Life Giving Amulet, and Purple Gem.
+
+Red Gems can be obtained from Graves, as a drop from Red Hounds, from trading a Sextant to Wolly, from Earthquakes and Stalagmites in Caves, and from Ancient Statues, Broken Clockworks, and Ornate Chests in Ruins. They can also be found as a single, one time drop from hammering the Sunken Boat.
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' DLC, Red Gems have a 0.02% chance to be dropped by Tumbleweeds.
+
+In the ''Shipwrecked'' DLC, Fishing with Trawl Net in deep Ocean has a small chance to catch a red gem. The chance is higher during Hurricane Season and Dry Season. Magma Piles in Magma Field biomes also have a chance to drop them.
+
+In ''Hamlet'', Red Gems can be obtained by hammering A Smashing Pot, killing the Pugalisk, trawling in the Lily Ponds, finding them atop pedestals in Ancient Pig Ruins, and mining the Petrified Eggs in the BFB's nest.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', the Dragonfly drops 2 Red Gems upon death. Red Gem Deer also drops one of them if killed or if Klaus is killed. Sunken Chests have a chance of 15% to drop Red Gems when they are being hammered. Red Gems can be used to craft a Scaled Furnace or be inserted into Cratered Moonrocks to acquire a Red Moonlens. They can also be used to power Winona's G.E.M.erator.
+
+Also Red Gem can be crafted by Wilson if he got "Transmute Gems Ⅰ"
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Czerwone kryształy.png|Old Red Gem texture
+Red Gem emoji from official Klei Discord server.png|Medal red emoji from official Klei Discord server.
+</gallery>
+
+
+
+de:Roter Edelstein
+pl:Czerwony kryształ
+vi:Ngọc Đỏ
+ru:Красный самоцвет
+Category:Naturally Spawning Objects
+Category:Items
+Category:Gems
+Category:Mob Dropped Items
+Category:Minerals
+Category:Resources
+Category:Boss Dropped Items
+Category:Non-Flammable
+Category:Non-Survivor Foods
+__NOTOC__

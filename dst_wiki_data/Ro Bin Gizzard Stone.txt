@@ -1,0 +1,13 @@
+# Ro Bin Gizzard Stone
+
+The '''Ro Bin Gizzard Stone''' is an Item exclusive to the ''Hamlet'' DLC that spawns from the hatched Stone Egg along with Ro Bin. As long as the Gizzard Stone is in the player's Inventory, the Ro Bin will always follow them, similar to the Eye Bone attracting Chester.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Ro Bin Gizzard Stone (dead).png|The Gizzard Stone after Ro Bin has died.
+</gallery>
+vi:Ro Bin Gizzard Stone
+Category:Non-Renewable
+Category:Non-Flammable
+Category:Unstealable Object
+Category:Indestructible Object

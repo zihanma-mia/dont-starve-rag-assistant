@@ -1,0 +1,1672 @@
+# Belongings
+
+'''Belongings''' are a type of Curio in ''Don't Starve Together'' that allow the players to apply cosmetic Skins to certain Items, Structures and Followers such as Critters. The skins can be applied at the time of Crafting and changed afterward by using a Clean Sweeper. This is also the only way to apply skins to items that cannot be crafted, such as the Tam o' Shanter. They are stored in the Curio Cabinet, where the player can view their collection and preview skins not yet obtained.
+
+Belongings are, alongside Skins, the only Curios that can be used in the Trade Inn interface, where a player can exchange nine unwanted Belongings for a skin of higher Rarity. '''<span style="color:#BA74A5;">Distinguished</span>''', '''<span style="color:#BD4646;">Elegant</span>''', '''<span style="color:#92B45F;">Loyal</span>''', '''<span style="color:#6cc17e;">Timeless</span>''', '''<span style="color:#B49400;">Event</span>''' or '''<span style="color:#007A4D;">Proof of Purchase</span>''' Belongings, as well as those with a '''Woven''' modifier, cannot be traded in.
+
+
+ Body Items 
+<tabber>
+Log Suit=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Jagged Wood Armor''', '''Silken Wood Armor''' and '''Wood Armor''' skins were introduced during the official The Forge event in 2017.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Roman Wood Armor''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Jagged Wood Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Jagged Wood Armor'''<br>''The fangs are purely decorative. They're not even real!''<br>See ingame
+Roman Wood Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Roman Wood Armor'''<br>''Battle-ready wooden armor, inspired by warriors of old.''<br>See ingame
+Silken Wood Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Silken Wood Armor'''<br>''This silken wood armor provides no additional protection, but at least it stops the splinters.''<br>See ingame
+Wood Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Wood Armor'''<br>''This wood armor is a fresh decorative take on a timeless functional design.''<br>See ingame
+</gallery>
+Compatible skins for Scalemail:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Jagged Wood Armor - Scalemail Icon.png|'''Jagged Dragonfly Armor'''<br>Scalemail made from Jagged Wood Armor.<br>''This look is inspired by the visage of the mighty beast from which it's made.''<br>See ingame
+Roman Dragonfly Armor - Scalemail Icon.png|'''Roman Dragonfly Armor'''<br>Scalemail made from Roman Dragonfly Armor.<br>See ingame
+Silken Wood Armor - Scalemail Icon.png|'''Dragonfly Haramaki'''<br>Scalemail made from Silken Wood Armor.<br>''Flawlessly polished Dragonfly scales compose this Haramaki, accented with a yellow silken sash.''<br>See ingame
+Wood Armor - Scalemail Icon.png|'''Dragonfly Body Armor'''<br>Scalemail made from Wood Armor.<br>''Running your hand down this armor is smooth one way and sharp the other.''<br>See ingame
+</gallery>
+|-|
+Grass Suit=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Feathered Grass Armor''' and '''Woven Grass Armor''' skins were introduced during the official The Forge event in 2017.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Feathered Grass Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Feathered Grass Armor'''<br>''This delicately woven cloak is an excellent decorative piece.''<br>See ingame
+Woven Grass Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Woven Grass Armor'''<br>''Extra care and craftsmanship was put into weaving this grass armor.''<br>See ingame
+</gallery>
+|-|
+Marble Suit=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Marble Plate Mail''' and '''Marble Splint Armor''' skins were introduced during the official The Forge event in 2017.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Marble Plate Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Marble Plate Armor'''<br>''This armor is the fastest way there is to get chiseled abs.''<br>See ingame
+Marble Splint Mail Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Marble Splint Mail'''<br>''This splint mail is crafted of many marble slabs chained together.''<br>See ingame
+Marble Victory Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Marble Victory Armor'''<br>''This armor may be heavy, but it makes your warrior's spirit soar.''<br>See ingame
+</gallery>
+|-|
+Night Armor=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Corrupted Cloak''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Corrupted Cloak Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Corrupted Cloak'''<br>''Black suits you.''<br>See ingame
+Cursed Cloak Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cursed Cloak'''<br>''This cloak clings to you like your own shadow.''<br>See ingame
+Shadowy Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Shadowy Armor'''<br>''The darkness will protect you.''<br>See ingame
+</gallery>
+|-|
+Thulecite Suit=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Jagged Grand Suit''', '''Silken Grand Suit''', '''Steadfast Grand Suit''', and '''Whispering Grand Suit''' skins were introduced during the official The Forge event in 2018.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Jagged Grand Suit Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Jagged Grand Suit'''<br>''Whatever you do, don't look down!''<br>See ingame
+Silken Grand Suit Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Silken Grand Suit'''<br>''Don't let the delicate belt fool you, this plate is robust as any.''<br>See ingame
+Steadfast Grand Suit Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Steadfast Grand Suit'''<br>''Staunch and unyielding. As formidable, as it is rare.''<br>See ingame
+Whispering Grand Suit Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Whispering Grand Suit'''<br>''This suit of armor is keeping an eye out for your well-being.''<br>See ingame
+</gallery>
+|-|
+Bone Armor=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Shadow Scalemail''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Shadow Scalemail Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Shadow Scalemail'''<br>''These shadows will hide your body from harm.''<br>See ingame
+</gallery>
+|-|
+Hibearnation Vest=
+* The '''<span style="color:#92B45F;">Loyal</span> Winter Hibearnation Vest''' skin was awarded for playing ''Don't Starve Together'' during the official Winter's Feast events in 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Winter Hibearnation Vest Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Winter Hibearnation Vest'''<br>''Snuggle up for a warm winter nap.''<br>See ingame
+</gallery>
+|-|
+Summer Frest=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Midsummer Frest Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Midsummer Frest'''<br>''Stay cool and well-dressed in your Cawnival best.''<br>See ingame
+</gallery>
+|-|
+Backpack=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Carrat Pack''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#007A4D">Proof of Purchase</span> Crabpack''', '''Deerclops Duffel''', '''Glommer Pack''', '''Meepsack''', and '''Chester Backpack''' skins are obtained by purchasing the Crab Plushie, Deerclops Plushie, Glommer Plushie, Mandrake Plushie, and Chester Plush Replica V2.0 respectively, from the [https://shop.klei.com/ Klei Store].
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Catcoon Blue Backpack Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Backpack'''<br>''Carry your stuff in a 'catcoon blue' colored backpack.''<br>See ingame
+Forever Green Backpack Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Backpack'''<br>''Carry your stuff in a 'forever green' colored backpack.''<br>See ingame
+Dismal Gray Buckled Backpack Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Buckled Backpack'''<br>''A 'dismal gray' colored backpack with a big, curved buckle.''<br>See ingame
+Monastral Blue Buckled Backpack Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Buckled Backpack'''<br>''A 'monastral blue' colored backpack with a big, curved buckle.''<br>See ingame
+Rook Red Buckled Backpack Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Buckled Backpack'''<br>''A 'rook red' colored backpack with a big, curved buckle.''<br>See ingame
+Subaqueous Megafauna Green Rucksack Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Rucksack'''<br>''A rustic rucksack in a 'subaqueous megafauna green' color.''<br>See ingame
+Carrot Orange Rucksack Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Rucksack'''<br>''A rustic rucksack in a 'carrot orange' color.''<br>See ingame
+Koalefant Trunk Red Rucksack Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Rucksack'''<br>''A rustic rucksack in a 'koalefant trunk red' color.''<br>See ingame
+
+Carrat Pack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Carrat Pack'''<br>''A cute carrot critter to carry your stuff.''<br>See ingame
+Koalefant Knapsack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Koalefant Knapsack'''<br>''It's an adorable portable item trunk.''<br>See ingame
+Mini Beefalo Carryall Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Mini Beefalo Carryall'''<br>''This cute fresh-faced backpack is just begging for you to carry it!''<br>See ingame
+Splumonkey Sack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Splumonkey Sack'''<br>''You can fill this backpack's head with crazy thoughts and useful items.''<br>See ingame
+
+Back Bat Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Back Bat'''<br>''Behold, a batty black bat-shaped backpack. Bat.''<br>See ingame
+Beefalo Carryall Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Beefalo Carryall'''<br>''A backpack made in the shape of a little beefalo. It's so cute and fluffy!''<br>See ingame
+Catcoon Carryall Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Catcoon Carryall'''<br>''Squirrel away your items with this catcoon-shaped carryall.''<br>See ingame
+Hound Haversack Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Hound Haversack'''<br>''Don't worry, it doesn't bite. Hard.''<br>See ingame
+Poop Pouch Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Poop Pouch'''<br>''A bag shaped like feces. Obviously it was designed by somebody who enjoys sophomoric humor.''<br>See ingame
+Rabbit Rucksack Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Rabbit Rucksack'''<br>''Go down the rabbit hole with this rabbit-shaped backpack.''<br>See ingame
+Scorching Satchel Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Scorching Satchel'''<br>''Dragon flier burning bright, in the desert quite a sight. What equipment is required to quench thy fearsome scorching fires?''<br>See ingame
+Smallbird Satchel Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Smallbird Satchel'''<br>''This smallbird won't ever grow up and reject you like a real smallbird would.''<br>See ingame
+Spider Sack Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Spider Sack'''<br>''Wearing this backpack will let you make an arachnophobe's day a little bit worse. Or, you could ask yourself 'What would Willow do?' and burn it! Burn it with fire!''<br>See ingame
+
+
+
+Chester Backpack Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Chester Backpack'''<br>''He's a chest! He's a backpack! Chester is a lad of many talents.''<br>See ingame
+Crabpack Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Crabpack'''<br>''Watch out, this snappy backpack can get a little snippy!''<br>See ingame
+Deerclops Duffel Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Deerclops Duffel'''<br>''A backpack shaped like Deerclops. It's surprisingly cute!''<br>See ingame
+Glommer Pack Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Glommer Pack'''<br>''This pack is shaped like a friend.''<br>See ingame
+Meepsack Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Meepsack'''<br>''Keep this lil guy quiet by shoving some delicious loot in his mouth!''<br>See ingame
+</gallery>
+|-|
+Krampus Sack=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Voidbag''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Hampered Basket Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Hampered Basket'''<br>''Its heavy load pales in comparison to the weight on your conscience.''<br>See ingame
+Voidbag Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Voidbag'''<br>''Shimmering stardust sparkles vividly inside this unnaturally vast sack.''<br>See ingame
+</gallery>
+|-|
+Piggyback=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Piggy Backpack''' skin was introduced during the official Year of the Carrat event in 2020 in the ''Survivalist's Belongings Chest.'' Its appearance resembles a Pigman and its buckle references the Golden Belts introduced in the Year of the Pig King.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Elephant Pack''' skin was introduced with the Wolfgang Refresh in December 2021 through the ''Musclebound Chest''. Its appearance references the circus elephant Wolfgang used to pretend to lift in his animated short.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Elephant Pack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Elephant Pack'''<br>''It really puts the "pack" in pachyderm!''<br>See ingame
+Piggy Backpack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Piggy Backpack'''<br>''This little piggy will carry your things all the way home.''<br>See ingame
+</gallery>
+|-|
+Seed Pack-It=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Homespun Seed Pouch Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Homespun Seed Pouch'''<br>''Sturdily hand-stitched for rambunctious gardeners.''<br>See ingame
+</gallery>
+|-|
+Life Giving Amulet=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Clairvoyant Life Amulet''' skin was introduced during the official The Forge event in 2017.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Clement Life Amulet''' skin was introduced during the official Year of the Varg event in 2018.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Clairvoyant Life Amulet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Clairvoyant Life Amulet'''<br>''This Life Giving Amulet was crafted in Battlemaster Pugna's Forge.''<br>See ingame
+Clement Life Amulet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Clement Life Amulet'''<br>''All hearts can be mended with time and care.''<br>See ingame
+</gallery>
+|-|
+Magiluminescence=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Mind's Eye Amulet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Mind's Eye Amulet'''<br>''Authors are always in need of bright ideas to achieve their vision.''<br>See ingame
+</gallery>
+</tabber>
+ Head items 
+<tabber>
+Winter Hat=
+* The '''<span style="color:#68457C;">Spiffy</span> Festive Stocking Cap''' skin is only obtainable during the official Winter's Feast event.
+* The '''<span style="color:#6cc17e;">Timeless</span> Clucky Winter Hat''' skin was originally awarded for playing ''Don't Starve Together'' during the official Year of the Gobbler event in 2017. As of February 11, 2021, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#6cc17e;">Timeless</span> Knitted Puppy Hat''' skin was originally awarded for playing ''Don't Starve Together'' during the official Year of the Varg event in 2018. As of February 11, 2021, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#007A4D">Proof of Purchase</span> Black Winter Hat''' and '''Pink Winter Hat''' skins are obtained by purchasing Winter Hats from the [https://shop.klei.com/ Klei Store].
+* The '''<span style="color:#B49400;">Event</span> Plum Pudding Cap''' skin does not drop normally. Instead, it is usable by everyone during the official Winter's Feast event.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Forest Guardian Green Festive Stocking Cap Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Festive Stocking Cap'''<br>''One might wear this 'forest guardian green' winter hat on a cozy night around a campfire. Or, hey, they might not.''<br>See ingame
+Clucky Winter Hat Collection Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Clucky Winter Hat'''<br>''This winter hat is strangely reminiscent of a small feathered friend.''<br>See ingame
+Knitted Puppy Hat Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Knitted Puppy Hat'''<br>''Happiness is a warm puppy hat.''<br>See ingame
+Plum Pudding Cap Icon.png|'''<span style="color:#B49400;">Event</span><br>Plum Pudding Cap'''<br>''This plum pudding hat contains no plums. Just a bunch of raisins.''<br>See ingame
+Black Winter Hat Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Black Winter Hat'''<br>''A dark winter hat for the dark winter months.''<br>See ingame
+Pink Winter Hat Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Pink Winter Hat'''<br>''Doesn't keep your head any warmer than a regular winter hat, but gosh if it isn't just the cutest.''<br>See ingame
+</gallery>
+|-|
+Cat Cap=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Puppy Cap''' skin was introduced during the official Year of the Varg event in 2018.
+* The '''<span style="color:#BA74A5;">Distinguished</span> Tied Trapper Hat''' and '''Trapper Hat''' skins are only obtainable during the official Year of the Gobbler event.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Puppy Cap Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Puppy Cap'''<br>''Not made of real puppies.''<br>See ingame
+Tied Trapper Hat Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Tied Trapper Hat'''<br>''This trapper hat appears to have been permanently tied up. Luckily it looks stylish that way.''<br>See ingame
+Trapper Hat Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Trapper Hat'''<br>''This trapper hat is soft and cozy, but the ends don't seem to tie up anymore.''<br>See ingame
+</gallery>
+|-|
+Beefalo Hat=
+* The '''<span style="color:#92B45F;">Loyal</span> Klaus Cap''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from December 12, 2019 to January 23, 2020. On December 16, 2021, this skin was made available in the [accounts.klei.com/account/rewards Klei Rewards] shop for 1,200 Klei Points.
+* The '''<span style="color:#6cc17e;">Timeless</span> Pig King Hat''' skin was originally awarded for playing ''Don't Starve Together'' during the official Year of the Pig King event in 2019. As of February 11, 2021, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fantasmical Fur Hat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fantasmical Fur Hat'''<br>''Look the part of a horned creature of legend.''<br>See ingame
+Klaus Cap Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Klaus Cap'''<br>''A frightfully festive cap.''<br>See ingame
+Pig King Hat Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Pig King Hat'''<br>''The lingering Pig King smell is actually quite pleasant.''<br>See ingame
+</gallery>
+|-|
+Rabbit Earmuffs=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Fluffy Deermuffs''' skin was introduced during the official Winter's Feast event in 2019.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fluffy Deermuffs Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fluffy Deermuffs'''<br>''An earmuff of deer fluff.''<br>See ingame
+Sweet Beemuffs Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Sweet Beemuffs'''<br>''Stay warm, honey!''<br>See ingame
+</gallery>
+|-|
+Tam o' Shanter=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cawnival Tammie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cawnival Tammie'''<br>''This bonny cap will have you crowing with delight.''<br>See ingame
+Seabreeze Tammie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Seabreeze Tammie'''<br>''Trade in your old moth-eaten Tam o' Shanter for a new moth-eaten Tam o' Shanter!''<br>See ingame
+</gallery>
+|-|
+Pinetree Pioneer Hat=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Adventurer's Kerchief Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Adventurer's Kerchief'''<br>''It's like a cape for your head!''<br>See ingame
+Buzzy Boy Cap Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Buzzy Boy Cap'''<br>''This hat will really help you get into a bee’s head.''<br>See ingame
+Cap o' Flage Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cap o' Flage'''<br>''One of the first rules of survival is knowing when to stay out of sight.''<br>See ingame
+Chatty Hatty Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Chatty Hatty'''<br>''Hats off to another chilling tale well told!''<br>See ingame
+Cozy Cap Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cozy Cap'''<br>''The pom-pom is actually very practical and necessary.''<br>See ingame
+Deerstalker Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Deerstalker'''<br>''The most effective headwear for hunting down clues... or deer.''<br>See ingame
+Lunar Scout Cap Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Lunar Scout Cap'''<br>''The perfect hat for sailing through the stars.''<br>See ingame
+Paperboy Cap Hat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Paperboy Cap'''<br>''Any other cap is simply old news.''<br>See ingame
+Pine Leader Hat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Pine Leader Hat'''<br>''The one in charge is usually the one wearing the biggest hat.''<br>See ingame
+</gallery>
+|-|
+Garland=
+* The '''<span style="color:#68457C;">Spiffy</span> Holly Wreath''' and '''Ribbon Wreath''' skins are only obtainable during the official Winter's Feast event.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Feathered Wreath''' and '''Life Blossom Garland''' skins were introduced during the official The Forge event in 2017.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Holly Wreath Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Holly Wreath'''<br>''A jolly holly laurel to wear on your head. How winter-y!''<br>See ingame
+Ribbon Wreath Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Ribbon Wreath'''<br>''Get in the seasonal spirit by wreathing your head in lovely ribbons!''<br>See ingame
+Feathered Wreath Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Feathered Wreath'''<br>''This feather hat is so luxurious to the touch!''<br>See ingame
+Life Blossom Garland Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Life Blossom Garland'''<br>''This lovely wreath of Life Blossoms have lost their magic, but they still look divine.''<br>See ingame
+Thorned Laurel Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Thorned Laurel'''<br>''Laurels ought rest on you, not the other way around.''<br>See ingame
+</gallery>
+|-|
+Moggles=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Moggles 2.0 Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Moggles 2.0'''<br>''Two noses are better than one.''<br>
+</gallery>
+|-|
+Top Hat=
+* The '''<span style="color:#EE5D40;">Heirloom Elegant</span> Catty Costume Cap''', '''Cheeky Chester Cap''', '''Glommy Head Guise''' and '''Hutch Head Disguise''' skins were only obtainable during official Hallowed Nights events until 2020.
+* The '''<span style="color:#BD4646;">Elegant</span> Fiery Witch's Hat''' skin is obtained by purchasing the Willow and Bernie Funko Pop! figure set, e.g. from the [https://shop.klei.com/ Klei Store].
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Merchant Hat''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BA74A5;">Inspired - Distinguished</span>''' initially, but received change in August 19, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Amazing Ringmaster Hat''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from October 25, 2018 to November 8, 2018, and from January 31, 2019 to February 7, 2019. It is also available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#B49400;">Event</span> Jingly Tophat''' skin does not drop normally. Instead, it is usable by everyone during the official Winter's Feast event.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Merchant Hat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Merchant Hat'''<br>''This hat lets everyone know that you have useful wares for sale.''<br>See ingame
+Catty Costume Cap Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Catty Costume Cap'''<br>''Is that really a cap with a catcoon's face? You've gotta be kitten me!''<br>See ingame
+Cheeky Chester Cap Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Cheeky Chester Cap'''<br>''They say that imitation is the sincerest form of flattery.''<br>See ingame
+Dark Wizard's Hat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Dark Wizard's Hat'''<br>''Every self-respecting wizard requires a tall pointy hat.''<br>See ingame
+Fool's Hat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fool's Hat'''<br>''Jest for the fun of it!''<br>See ingame
+Head Chef's Hat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Head Chef's Hat'''<br>''The customary chapeau for the head of a Head Chef.''<br>See ingame
+Glommy Head Guise Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Glommy Head Guise'''<br>''The goopiness inside the rim makes it glom to your head that much better!''<br>See ingame
+Hutch Head Disguise Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Hutch Head Disguise'''<br>''It's a Hutch hatch, for your head!''<br>See ingame
+Showman's Shadow Hat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Showman's Shadow Hat'''<br>''This hat is filled to the brim with dapper darkness.''<br>See ingame
+Bowler Hat Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Bowler Hat'''<br>''Demonstrate your impeccable style with this dapper bowler hat.''<br>See ingame
+Fiery Witch's Hat Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Fiery Witch's Hat'''<br>''A symbol of stake-burnt sisterhood.''<br>See ingame
+Amazing Ringmaster Hat Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Amazing Ringmaster Hat'''<br>''Come one, come all.''<br>See ingame
+Firehound Red Jingly Tophat Icon.png|'''<span style="color:#B49400;">Event</span><br>Jingly Tophat'''<br>''A festive 'firehound red' colored tophat.''<br>See ingame
+</gallery>
+Compatible skins for Prestihatitator:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Merchant Hat - Prestihatitator Icon.png|'''Merchantator'''<br>Prestihatitator made from Merchant Hat.<br>See ingame
+Catty Costume Cap - Prestihatitator Icon.png|'''Presticatator'''<br>Prestihatitator made from Catty Costume Cap.<br>See ingame
+Cheeky Chester Cap - Prestihatitator Icon.png|'''Chestihatator'''<br>Prestihatitator made from Cheeky Chester Cap.<br>See ingame
+Dark Wizard's Hat - Prestihatitator Icon.png|'''Prestiwizhatator'''<br>Prestihatitator made from Dark Wizard's Hat.<br>See ingame
+Fool's Hat - Prestihatitator Icon.png|'''Prestifoolinator'''<br>Prestihatitator made from Fool's Hat.<br>See ingame
+Head Chef's Hat - Prestihatitator Icon.png|'''Chefihatator'''<br>Prestihatitator made from Head Chef's Hat.<br>See ingame
+Glommy Head Guise - Prestihatitator Icon.png|'''Prestihataglommer'''<br>Prestihatitator made from Glommy Head Guise.<br>See ingame
+Hutch Head Disguise - Prestihatitator Icon.png|'''Prestihutchatator'''<br>Prestihatitator made from Hutch Head Disguise.<br>See ingame
+Showman's Shadow Hat - Prestihatitator Icon.png|'''Showy Prestishadowtator'''<br>Prestihatitator made from Showman's Shadow Hat.<br>See ingame
+Bowler Hat - Prestihatitator Icon.png|'''Prestibowlerhatator'''<br>Prestihatitator made from Bowler Hat.<br>See ingame
+Fiery Witch's Hat - Prestihatitator Icon.png|'''Prestiwitchatator'''<br>Prestihatitator made from Fiery Witch's Hat.<br>See ingame
+Amazing Ringmaster Hat - Prestiringmastatator Icon.png|'''Prestiringmastatator'''<br>Prestihatitator made from Amazing Ringmaster Hat.<br>See ingame
+Jingly Tophat - Prestihatitator Icon.png|'''Jingly Prestihatator'''<br>Prestihatitator made from Jingly Tophat.<br>See ingame
+</gallery>
+|-|
+Captain's Tricorn=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Gold-Trimmed Tricorn Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Gold-Trimmed Tricorn'''<br>''Judging by the smell, that "gold" stitched into the brim might actually be bits of banana peel...''<br>See ingame
+Weathered Tricorn Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Weathered Tricorn'''<br>''Let's see how pristine YOU look after a few weeks at sea.''<br>See ingame
+</gallery>
+|-|
+Pirate's Bandana=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Beaded Bandana Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Beaded Bandana'''<br>''You probably should have tried putting the necklace on before the bandana.''<br>See ingame
+Belted Bandana Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Belted Bandana'''<br>''A look that says "I ripped my pants, but didn't want to see them go to waste".''<br>See ingame
+</gallery>
+|-|
+Straw Hat=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Cowboy Straw Hat''' skin was introduced during the official Year of the Pig King event in 2019.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cowboy Straw Hat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cowboy Straw Hat'''<br>''Puts the "cool" in cool and dry.''<br>See ingame
+Straw Bonnet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Straw Bonnet'''<br>''Sometimes you want to feel like the heroine of a Jane Austen novel.''<br>See ingame
+Floppy Straw Hat Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Floppy Straw Hat'''<br>''Be like a little British lady in your garden!''<br>See ingame
+</gallery>
+Compatible skins for Miner Hat and Rain Hat:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cowboy Straw Hat - Miner Hat Icon.png|'''Cowboy Headlamp'''<br>Miner Hat made from Cowboy Straw Hat.<br>See ingame
+Cowboy Straw Hat - Rain Hat Icon.png|'''Cowboy Rain Hat'''<br>Rain Hat made from Cowboy Straw Hat.<br>See ingame
+Bonny Headlamp - Miner Hat Icon.png|'''Bonny Headlamp'''<br>Miner Hat made from Straw Bonnet.<br>See ingame
+Rain Bonnet - Rain Hat Icon.png|'''Rain Bonnet'''<br>Rain Hat made from Straw Bonnet.<br>See ingame
+Floppy Straw Hat - Miner Hat Icon.png|'''Frilly Headlamp'''<br>Miner Hat made from Floppy Straw Hat.<br>See ingame
+Floppy Straw Hat - Rain Hat Icon.png|'''Floppy Rain Hat'''<br>Rain Hat made from Floppy Straw Hat.<br>See ingame
+</gallery>
+|-|
+Feather Hat=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Feather Trimmed Hat''' skin was introduced during the official Year of the Beefalo event in 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Equestrienne Headdress''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from November 8, 2018 to November 22, 2018, and from February 7, 2019 to February 14, 2019. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Feather Trimmed Hat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Feather Trimmed Hat'''<br>''A fine hat for someone of affluence.''<br>See ingame
+Flamboyant Headpiece Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Flamboyant Headpiece'''<br>''Give your head some feathered flair.''<br>See ingame
+Equestrienne Headdress Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Equestrienne Headdress'''<br>''Enter the ring.''<br>See ingame
+</gallery>
+|-|
+Eyebrella=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Victorian Eyebrella''' skin was introduced during the official Year of the Beefalo event in 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Glass Eyebrella''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from January 23, 2020 to March 19, 2020, and from January 28, 2021 to February 4, 2021. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Beastly Eyebrella Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Beastly Eyebrella'''<br>''You can't shake the feeling that a terrifying creature has its eye on you.''<br>See ingame
+Victorian Eyebrella Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Victorian Eyebrella'''<br>''You feel the most comforting sensation that something's watching over you.''<br>See ingame
+Glass Eyebrella Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Glass Eyebrella'''<br>''Somewhere in the Constant there's a Deerclops missing her contact lens.''<br>See ingame
+</gallery>
+|-|
+Fashion Melon=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Fashion Pumpkin''' skin was introduced during the official Hallowed Nights event in 2018.
+* The '''<span style="color:#92B45F;">Loyal</span> Banandana''' skin is available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fashion Pumpkin Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fashion Pumpkin'''<br>''Fashionable accessory for those forced to wander this world on Halloween Night.''<br>See ingame
+Banandana Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Banandana'''<br>''Headwear so a-peeling, it's bananas.''<br>See ingame
+</gallery>
+|-|
+Bush Hat=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cawnival Shrub Hat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cawnival Shrub Hat'''<br>''Sparkling shrubbery might not have been the best choice of camouflage.''<br>See ingame
+</gallery>
+|-|
+Football Helmet=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Barbed Helmet''' and '''Nox Helmet''' skins were introduced during the official The Forge event in 2017 and 2018, respectively.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Warhound Helm''' skin was introduced during the official Year of the Varg event in 2018.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Barbed Helmet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Barbed Helmet'''<br>''Who wouldn't be intimidated by this fearsome helm?''<br>See ingame
+Hockey Helmet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Hockey Helmet'''<br>''I'm gonna score a hat trick!''<br>See ingame
+Nox Helmet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nox Helmet'''<br>''Behold its terrifying curly horns!''<br>See ingame
+Warhound Helm Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Warhound Helm'''<br>''BEWARE OF DOG.''<br>See ingame
+</gallery>
+|-|
+Battle Helm=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Golden Helm''' skin was introduced during the official Year of the Pig King event in 2019.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Golden Helm Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Golden Helm'''<br>''A golden helm fit for a golden warrior.''<br>See ingame
+Winged Helm Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Winged Helm'''<br>''A battle helm for a warrior whose head is comfortable in the clouds.''<br>See ingame
+</gallery>
+|-|
+Beekeeper Hat=
+* The '''<span style="color:#BD4646;">Elegant</span> Mourning Veil''' skin is obtained by purchasing the Wendy and Abigail Funko Pop! figure set, e.g. from the [https://shop.klei.com/ Klei Store].
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Bee Bonnet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Bee Bonnet'''<br>''A tasteful veil keeps the bees from getting in.''<br>See ingame
+Mourning Veil Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Mourning Veil'''<br>''For the fashionably morose.''<br>See ingame
+</gallery>
+|-|
+Bee Queen Crown=
+* The '''<span style="color:#92B45F;">Loyal</span> Nouveau Crown''' skin was awarded for watching 3 hours of ''Don't Starve Together'' on Twitch from October 20, 2022 to November 3, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cawnival Crown Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cawnival Crown'''<br>''Dress like Cawnival royalty.''<br>See ingame
+Nouveau Crown Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Nouveau Crown'''<br>''Royal tradition meets artistic expression.''<br>See ingame
+</gallery>
+|-|
+Bone Helm=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Shadow Helmet''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Shadow Helmet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Shadow Helmet'''<br>''Thick shadows for thick skulls.''<br>See ingame
+</gallery>
+|-|
+Thulecite Crown=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Arcane Headpiece''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Arcane Headpiece Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Arcane Headpiece'''<br>''The ancient secrets it holds have been lost to time.''<br>See ingame
+</gallery>
+|-|
+Enlightened Crown=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Last Prisms''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Last Prisms Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Last Prisms'''<br>''An otherworldly spectrum of light dances around your head.''<br>See ingame
+</gallery>
+
+</tabber>
+
+ Weapons Skins 
+<tabber>
+Spear=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Nordic Spear''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Pith Pike''' and '''Spiral Spear''' skins were introduced during the official The Forge event in 2018.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Refined Spear Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Refined Spear'''<br>''A rudimentary weapon, sharp and ready for a quarrel.''<br>See ingame
+Weathered Spear Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Weathered Spear'''<br>''This spear has seen more than its fair share of battles.''<br>See ingame
+
+Hockey Stick Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Hockey Stick'''<br>''The Canadian weapon of choice.''<br>See ingame
+Nordic Spear Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nordic Spear'''<br>''A rustic, sturdy spear.''<br>See ingame
+Pith Pike Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Pith Pike'''<br>''Jagged and sharp are fine qualities for a weapon in battle.''<br>See ingame
+Spiral Spear Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Spiral Spear'''<br>''Keep the drill pointed toward your foes and you'll be triumphant.''<br>See ingame
+
+Bumble Spear Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Bumble Spear'''<br>''It doesn't hit harder than a regular spear, although it certainly still stings.''<br>See ingame
+Rose Pike Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Rose Pike'''<br>''No sharper than any other spear, though much lovelier.''<br>See ingame
+</gallery>
+Compatible skins for Fire Staff and Ice Staff:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Hockey Stick - Fire Staff Icon.png|'''Fiery Sportsmanship Staff'''<br>Fire Staff made from Hockey Stick.<br>See ingame
+Hockey Stick - Ice Staff Icon.png|'''Icy Sportsmanship Staff'''<br>Ice Staff made from Hockey Stick.<br>See ingame
+Nordic Spear - Fire Staff Icon.png|'''Nordic Fire Staff'''<br>Fire Staff made from Nordic Spear.<br>See ingame
+Nordic Spear - Ice Staff Icon.png|'''Nordic Ice Staff'''<br>Ice Staff made from Nordic Spear.<br>See ingame
+Pith Pike - Fire Staff Icon.png|'''Fiery Pith Staff'''<br>Fire Staff made from Pith Pike.<br>See ingame
+Pith Pike - Ice Staff Icon.png|'''Icy Pith Staff'''<br>Ice Staff made from Pith Pike.<br>See ingame
+Spiral Spear - Fire Staff Icon.png|'''Fiery Spiral Staff'''<br>Fire Staff made from Spiral Spear.<br>See ingame
+Spiral Spear - Ice Staff Icon.png|'''Icy Spiral Staff'''<br>Ice Staff made from Spiral Spear.<br>See ingame
+Bumble Spear - Fire Staff Icon.png|'''Fiery Bumble Staff'''<br>Fire Staff made from Bumble Spear.<br>See ingame
+Bumble Spear - Ice Staff Icon.png|'''Icy Bumble Staff'''<br>Ice Staff made from Bumble Spear.<br>See ingame
+Rose Pike - Fire Staff Icon.png|'''Rose Fire Staff'''<br>Fire Staff made from Rose Pike.<br>See ingame
+Rose Pike - Ice Staff Icon.png|'''Rose Ice Staff'''<br>Ice Staff made from Rose Pike.<br>See ingame
+</gallery>
+|-|
+Battle Spear=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Nordic Battle Spear''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Ultimate Spear''' skin was introduced during the official Year of the Pig King event in 2019.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Nordic Battle Spear Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nordic Battle Spear'''<br>''A fierce weapon favored by Viking warriors.''<br>See ingame
+Ultimate Spear Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ultimate Spear'''<br>''Let them try to wrestle this away from you.''<br>See ingame
+Winged Spear Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Winged Spear'''<br>''Sure to soar straight and true to its target.''<br>See ingame
+</gallery>
+|-|
+Boomerang=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Bananarang''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Bananarang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Bananarang'''<br>''An appealing weapon to those who'd rather not part with their snacks.''<br>See ingame
+Tiger Boomerang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Tiger Boomerang'''<br>''Grab this tiger boomerang by the tail.''<br>See ingame
+</gallery>
+|-|
+Ham Bat=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Pugna's Ham Bat''' skin was introduced during the official The Forge event in 2017.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Pot Roastbat''' skin was introduced during the official The Gorge event in 2018.
+* The '''<span style="color:#92B45F;">Loyal</span> Fishy Bat''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from August 12, 2021 to August 26, 2021.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pot Roastbat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Pot Roastbat'''<br>''Delicious, delicious murder.''<br>See ingame
+Pugna's Ham Bat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Pugna's Ham Bat'''<br>''This ham bat was fashioned after the scepter of the great Battlemaster Pugna.''<br>See ingame
+Fishy Bat Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Fishy Bat'''<br>''This portly pufferfish is trying to pass itself off as pork.''<br>See ingame
+</gallery>
+|-|
+Bat Bat=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Bat Scythe''' skin was introduced during the official Hallowed Nights event in 2018.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Bat Scythe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Bat Scythe'''<br>''Reap some grim bodies with this bat scythe.''<br>See ingame
+Fantasmical Bat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fantasmical Bat'''<br>''Alas, we may never know what wondrous creature this wing might have once belonged to.''<br>See ingame
+</gallery>
+|-|
+Dark Sword=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Corrupted Blade''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Lightsbane''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> The Lamb's Blade''' skin was introduced in the ''Cult of the Lamb Crossover'' update in 2023, as a crossover collaboration with Cult of the Lamb. Collection: Flock's Collection
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Corrupted Blade Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Corrupted Blade'''<br>''Show them no mercy.''<br>See ingame
+Cursed Sabre Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cursed Sabre'''<br>''Your enemies are usually slain before the curse can take effect. A pity, really.''<br>See ingame
+Lightsbane Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Lightsbane'''<br>''A sword born of darkest pitch with blades of blackest shade.''<br>See ingame
+Twisted Dagger Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Twisted Dagger'''<br>''Try not to listen to its whispers...''<br>See ingame
+The_Lamb's_Blade_Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Lamb's Blade'''<br>''This blade will shear through anything that opposes you.''
+</gallery>
+|-|
+Glass Cutter=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Terraprisma''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Terraprisma Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Terraprisma'''<br>''Strike true with hallowed beauty.''<br>See ingame
+</gallery>
+|-|
+Thulecite Club=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Gatekeepers' Club''' skin was introduced during the official The Forge event in 2018.
+* The '''<span style="color:#92B45F;">Loyal</span> Nouveau Club''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from April 12, 2023 to May 11, 2023.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Gatekeepers' Club Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gatekeepers' Club'''<br>''Lacerate with a cursed blade.''<br>See ingame
+Whispering Mace Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Whispering Mace'''<br>''A weapon favored by forgotten warriors of old.''<br>See ingame
+Nouveau Club Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Nouveau Club'''<br>''Beauty can be found everywhere, even in blunt force.''<br>
+</gallery>
+|-|
+Tail o' Three Cats=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Snapthorn''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Snapthorn Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Snapthorn'''<br>''Harness the fury of the jungle.''<br>See ingame
+</gallery>
+|-|
+Fire Staff=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Infernal Fire Staff''' skin was introduced during the official The Forge event in 2017.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Flamelash''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Flamelash Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Flamelash'''<br>''Always fight fire with fire.''<br>See ingame
+Infernal Fire Staff Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Infernal Fire Staff'''<br>''This fire staff is strangely reminiscent of the Infernal Staff found in The Forge.''<br>See ingame
+</gallery>
+|-|
+Ice Staff=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Icerod''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Icerod Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Icerod'''<br>''Give your enemies much more than the cold shoulder.''<br>See ingame
+</gallery>
+|-|
+Bee Mine=
+* The '''<span style="color:#92B45F;">Loyal</span>''' '''"Will You Bee Mine?"''' skin was awarded for playing ''Don't Starve Together'' around Valentine's Day 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Exploding Jar of Bees Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Exploding Jar of Bees'''<br>''Disguise your beemine as a jar of preserves.''<br>See ingame
+Will You Bee Mine Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Will You Bee Mine?'''<br>''It's full of warm, fuzzy, stinging, and angry feelings.''<br>See ingame
+</gallery>
+|-|
+Tooth Trap=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Tiger Fang Trap Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Tiger Fang Trap'''<br>''No tigers were harmed in the making of this trap. But some humans were.''<br>See ingame
+</gallery>
+</tabber>
+
+ Tools Skins 
+<tabber>
+Axe =
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Fanciful Axe''' skin was introduced during the official The Gorge event in 2018.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Nordic Axe''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Hunters Axe''' skin is available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Axe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Axe'''<br>''Convey an incredibly convincing impression of an axe.''<br>See ingame
+Hunters Axe Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hunters Axe'''<br>''An axe for the self-reliant adventurer.''<br>See ingame
+Fanciful Axe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fanciful Axe'''<br>''An elegantly engraved silver axe.''<br>See ingame
+Nordic Axe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nordic Axe'''<br>''A rustic, sturdy axe.''<br>See ingame
+</gallery>
+|-|
+Pickaxe=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Nordic Pickaxe''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Fanciful Pickaxe''' skin was introduced during the official Year of the Beefalo event in 2021.
+* The '''<span style="color:#6cc17e;">Timeless</span> Rusted Scythe''' skin was originally awarded for playing ''Don't Starve Together'' during the official Hallowed Nights event in 2019. As of March 24, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Reavershark''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Pickaxe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Pickaxe'''<br>''Convey an incredibly convincing impression of a pickaxe.''<br>See ingame
+Hunters Pickaxe Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hunters Pickaxe'''<br>''The pickaxe of the self-reliant adventurer.''<br>See ingame
+Fanciful Pickaxe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fanciful Pickaxe'''<br>''"An elegantly engraved silver pickaxe."''<br>See ingame
+Nordic Pickaxe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nordic Pickaxe'''<br>''A rustic, sturdy pickaxe.''<br>See ingame
+Reavershark Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Reavershark'''<br>''Not many realize the sharpest part of the shark is actually its jawline.''<br>See ingame
+Rusted Scythe Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Rusted Scythe'''<br>''A terrible scythe to behold.''<br>See ingame
+</gallery>
+|-|
+Shovel=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Fanciful Shovel''' skin was introduced during the official The Gorge event in 2018.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Nordic Shovel''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Hunters Shovel''' skin is available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Shovel Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Shovel'''<br>''Convey an incredibly convincing impression of a shovel.''<br>See ingame
+Hunters Shovel Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hunters Shovel'''<br>''A shovel for the self-reliant adventurer.''<br>See ingame
+Fanciful Shovel Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fanciful Shovel'''<br>''A lovely shovel with decorative silver engravings.''<br>See ingame
+Nordic Shovel Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nordic Shovel'''<br>''A rustic, sturdy shovel.''<br>See ingame
+</gallery>
+|-|
+Pitchfork=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Pitchfork Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Pitchfork'''<br>''Convey an incredibly convincing impression of a pitchfork.''<br>See ingame
+</gallery>
+|-|
+Garden Hoe=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Garden Hoe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Garden Hoe'''<br>''Convey an incredibly convincing impression of a garden hoe.''<br>See ingame
+Homespun Garden Hoe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Homespun Garden Hoe'''<br>''It seems to have been left neglected for some time.''<br>
+Koalefant Can Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Koalefant Can'''<br>''Can your watering can water as well as a Koalefant can?''<br>
+</gallery>
+|-|
+Hammer=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Forging Hammer''' skin was introduced during the official The Forge event in 2018.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Prybar Hammer''' skin was introduced during the official Year of the Pig King event in 2019.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Hammush''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Hammer Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Hammer'''<br>''Convey an incredibly convincing impression of a hammer.''<br>See ingame
+Forging Hammer Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Forging Hammer'''<br>''Watch out for the spikey bits.''<br>See ingame
+Hammush Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Hammush'''<br>''Make mush with mush.''<br>See ingame
+File:Prybar Hammer Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Prybar Hammer'''<br>''A mighty man hammers with a crowbar''<br>See ingame
+</gallery>
+|-|
+Oar=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Oar Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Oar'''<br>''Convey an incredibly convincing impression of an oar.''<br>See ingame
+</gallery>
+|-|
+Luxury Axe=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Ornate Nordic Axe''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Luxury Axe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Luxury Axe'''<br>''Convey an incredibly convincing impression of an expensive axe.''<br>See ingame
+Ornate Nordic Axe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ornate Nordic Axe'''<br>''A resplendent golden axe, its design reminiscent of days of yore.''<br>See ingame
+</gallery>
+|-|
+Opulent Pickaxe=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Ornate Nordic Pickaxe''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Opulent Pickaxe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Opulent Pickaxe'''<br>''Convey an incredibly convincing impression of an expensive pickaxe.''<br>See ingame
+Ornate Nordic Pickaxe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ornate Nordic Pickaxe'''<br>''A resplendent golden pickaxe, its design reminiscent of days of yore.''<br>See ingame
+</gallery>
+|-|
+Regal Shovel=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Ornate Nordic Shovel''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Regal Shovel Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Regal Shovel'''<br>''Convey an incredibly convincing impression of an expensive shovel.''<br>See ingame
+Ornate Nordic Shovel Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ornate Nordic Shovel'''<br>''A resplendent golden shovel, its design reminiscent of days of yore.''<br>See ingame
+</gallery>
+|-|
+Snazzy Pitchfork=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Snazzy Pitchfork Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Snazzy Pitchfork'''<br>''Convey an incredibly convincing impression of an expensive pitchfork.''<br>See ingame
+</gallery>
+|-|
+Splendid Garden Hoe=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Splendid Garden Hoe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Splendid Garden Hoe'''<br>''Convey an incredibly convincing impression of an expensive garden hoe.''<br>See ingame
+</gallery>
+|-|
+Driftwood Oar=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Driftwood Oar Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Driftwood Oar'''<br>''Convey an incredibly convincing impression of a driftwood oar.''<br>See ingame
+</gallery>
+|-|
+Pick/Axe=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Pickaxe Axe''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pickaxe Axe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Pickaxe Axe'''<br>''How much could a pickaxe axe?''<br>See ingame
+</gallery>
+|-|
+Umbrella=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Lover's Umbrella''' skin was introduced during the official Year of the Pig King event in 2019.
+* The '''<span style="color:#BD4646;">Elegant</span> Webrolly''' skin is obtained by purchasing the Webber and Spider Warrior Funko Pop! figure set, e.g. from the [https://shop.klei.com/ Klei Store].
+* The '''<span style="color:#92B45F;">Loyal</span> Big Top Umbrella''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from December 6, 2018 to December 20, 2018, and from February 21, 2019 to February 28, 2019. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Baleful Lace Parasol Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Baleful Lace Parasol'''<br>''The previous owner must not have liked the sun.''<br>See ingame
+Lover's Umbrella Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Lover's Umbrella'''<br>''Lovers love to walk in the rain.''<br>See ingame
+Webrolly Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Webrolly'''<br>''This itsy bitsy spider has no fear of rain.''<br>See ingame
+Big Top Umbrella Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Big Top Umbrella'''<br>''Keeping dry is the main attraction.''<br>See ingame
+</gallery>
+|-|
+Pretty Parasol=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Rosy Posy Parasol Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Rosy Posy Parasol'''<br>''"April showers bring May flowers."''<br>See ingame
+</gallery>
+|-|
+Bug Net=
+* The '''<span style="color:#007A4D">Proof of Purchase</span> Ravenous Spidernet''' and '''Cavernous Spidernet''' skins are obtained by purchasing the black Spider Plush V2.0 and white Spider Plush V2.0 respectively, from the [https://shop.klei.com/ Klei Store].
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Lavaproof Bugnet''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Froggy Bug Net Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Froggy Bug Net'''<br>''A closed mouth catches no flies.''<br>See ingame
+Lavaproof Bugnet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Lavaproof Bugnet'''<br>''For when things get too hot to handle.''<br>See ingame
+Cavernous Spidernet Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Cavernous Spidernet'''<br>''It's nice not to be the one getting eaten for a change.''<br>See ingame
+Ravenous Spidernet Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Ravenous Spidernet'''<br>''This lil guy can't get enough! Don't worry though, he'll share everything he catches with you.''<br>See ingame
+</gallery>
+|-|
+Sea Fishing Rod=
+* The '''<span style="color:#6cc17e;">Timeless</span> Ice Fishing Rod''' skin was originally awarded for playing ''Don't Starve Together'' during the official Winter's Feast event in 2019. As of March 24, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Hotline Fishing Rod''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Hotline Fishing Rod Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Hotline Fishing Rod'''<br>''Give em' the ol' hook n' cook.''<br>See ingame
+Ice Fishing Rod Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Ice Fishing Rod'''<br>''Try not to catch a cold.''<br>See ingame
+</gallery>
+|-|
+Watering Can=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Homespun Watering Can Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Homespun Watering Can'''<br>''With a little care and attention, it could be good as new.''<br>See ingame
+Cactus Water Can Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cactus Water Can'''<br>''A prickly pear with water to spare.''<br>See ingame
+</gallery>
+|-|
+Clean Sweeper=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Spectre Paintbrush''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span>''' '''Lovely Bouquet''' skin was awarded for playing ''Don't Starve Together'' around Valentine's Day 2023.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Spectre Paintbrush Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Spectre Paintbrush'''<br>''Nothing like a fresh coat of spectral paint.''<br>See ingame
+Lovely Bouquet Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Lovely Bouquet'''<br>''Begin your Valentine's Day decorating with a bouquet of fresh flowers.''<br>See ingame
+</gallery>
+|-|
+Luxury Fan=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Flamboyant Fan''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Flamboyant Fan Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Flamboyant Fan'''<br>''Everyone will be blown away by this fancy feathered fan.''<br>See ingame
+</gallery>
+|-|
+Razor=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Scissors''' skin is available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Scissors Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Scissors'''<br>''They're a shear delight.''<br>See ingame
+Straight Razor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Straight Razor'''<br>''Get ready for another close shave.''<br>See ingame
+Barber's Razor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Barber's Razor'''<br>''Cutting-edge barbering technology!''<br>
+</gallery>
+|-|
+Pan Flute=
+* The '''<span style="color:#92B45F;">Loyal</span> Nouveau Panflute''' skin was awarded for watching 3 hours of ''Don't Starve Together'' on Twitch from October 20, 2022 to November 3, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Foolish Flute Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Foolish Flute'''<br>''As whimsical as it is musical.''<br>See ingame
+Nouveau Panflute Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Nouveau Panflute'''<br>''A flute tuned for the winds of change.''<br>See ingame
+</gallery>
+|-|
+Torch=
+* The '''<span style="color:#EE5D40;">Heirloom Elegant</span> Hallowed Light''' skin was only obtainable during official Hallowed Nights events until 2020.
+* The '''<span style="color:#6cc17e;">Timeless</span> Carrat Torch''' skin was originally awarded for playing ''Don't Starve Together'' during the official Year of the Carrat event in 2020. As of February 11, 2021, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#6cc17e;">Timeless</span> Carved Stone Torch''' skin was awarded for pre-ordering ''Don't Starve Together'' on [https://www.wegame.com/store/2000004?t=0.9135516328513429&from=store_filter.game_list Wegame], and the '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#92B45F;">Loyal</span> Conch Torch''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch starting from January 27, 2022 to February 10, 2022.
+* The '''<span style="color:#6cc17e;">Timeless</span> Tragic Torch''' skin was awarded for solving the Cyclum Puzzles and could only be obtained before May 16, 2016, while the '''<span style="color:#92B45F;">Loyal</span>''' variant was awarded after this date. This skin is required to start the Metheus Puzzles.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Hallowed Light Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Hallowed Light'''<br>''Repel the dark these Hallowed Nights with a dreadful beacon of most Hallowed Light.''<br>See ingame
+Rustic Torch Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Rustic Torch'''<br>''A torch made from untrimmed twigs.''<br>See ingame
+
+Weatherbeaten Torch Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Weatherbeaten Torch'''<br>''Give your torch some visual flare with these hastily wrapped, desiccated rags. Smoky!''<br>See ingame
+
+Carved Stone Torch Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Carved Stone Torch'''<br>''Doesn't burn any brighter or last any longer, but goodness-gosh if it isn't just the fanciest.''<br>See ingame
+Conch Torch Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Conch Torch'''<br>''If you listen closely you can hear the sea.''<br>See ingame
+
+Carrat Torch Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Carrat Torch'''<br>''A torch made in honor of the clever carrat.''<br>See ingame
+Tragic Torch Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Tragic Torch'''<br>''At first glance this torch appears menacing, but holding it makes you feel quite sad.''<br>See ingame
+
+Oil Torch Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Oil Torch'''<br>''Keep burning the midnight oil.''<br>
+
+</gallery>
+|-|
+Willow's Lighter=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cursed Sterling Lighter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cursed Sterling Lighter'''<br>''The fire from this lighter burns across all planes of existence simultaneously.''<br>See ingame
+</gallery>
+|-|
+Lantern=
+* The '''<span style="color:#BD4646;">Elegant</span> Tesla Coil Lantern''' skin is obtained by purchasing the Wilson and Chester Funko Pop! figure set, e.g. from the [https://shop.klei.com/ Klei Store].
+* The '''<span style="color:#6cc17e;">Timeless</span> Monstrous Lantern''' skin was originally awarded for playing ''Don't Starve Together'' during the official Hallowed Nights event in 2020. As of March 24, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+* The '''<span style="color:#92B45F;">Loyal</span> Salt Lamp''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from June 15, 2020 to July 16, 2020. It is also available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#6cc17e;">Timeless</span> Winter's Feast Lantern''' skin was originally awarded for playing ''Don't Starve Together'' during the official Winter's Feast events in 2018 and 2020. As of December 16, 2021, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+* The '''<span style="color:#6cc17e;">Timeless</span> Paper Lantern''' skin was originally awarded for playing ''Don't Starve Together'' between May 5, 2021, the release day of the ''Eye of the Storm'' update, and June 3, 2021. As of March 24, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Electrified Lantern Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Electrified Lantern'''<br>''A powerful light, with only a negligible risk of electrocution.''<br>See ingame
+Gothic Lantern Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gothic Lantern'''<br>''Somehow, even the light feels gloomy.''<br>See ingame
+Tesla Coil Lantern Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Tesla Coil Lantern'''<br>''An electrical resonant transformer circuit that provides light.''<br>See ingame
+Monstrous Lantern Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Monstrous Lantern'''<br>''It's certainly eye-catching!''<br>See ingame
+Paper Lantern Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Paper Lantern'''<br>''A lightweight lantern to brighten your disposition.''<br>See ingame
+Salt Lamp Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Salt Lamp'''<br>''It radiates a warm, soothing glow.''<br>See ingame
+Winter's Feast Lantern Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Winter's Feast Lantern'''<br>''A lovely stained glass lantern to illuminate your winter nights.''<br>See ingame
+</gallery>
+|-|
+Walking Cane=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Candy Cane''' skin was introduced during the official Winter's Feast event in 2019.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Corrupted Cane''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Goatshead Cane''' skin was introduced during the official The Gorge event in 2018.
+* The '''<span style="color:#6cc17e;">Timeless</span> Ancient Cane''' skin is awarded for solving the Metheus Puzzles, along with the Ancient King's Chest.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Candy Cane Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Candy Cane'''<br>''Put some pep(permint) in your step.''<br>See ingame
+Corrupted Cane Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Corrupted Cane'''<br>''Let them fear you. They should.''<br>See ingame
+Fool's Marotte Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fool's Marotte'''<br>''A scepter for the king of fools.''<br>See ingame
+Goatshead Cane Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Goatshead Cane'''<br>''A cane to accompany you on your afternoon stroll.''<br>See ingame
+Ancient Cane Icon.png|'''<span style="color:#6cc17e;">Timeless</span><br>Ancient Cane'''<br>''To tread ancient paths, long forgotten.''<br>See ingame
+</gallery>
+Compatible skins for The Lazy Explorer:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Candy Cane - The Lazy Explorer Icon.png|'''Candy Explorer'''<br>The Lazy Explorer made from Candy Cane.<br>See ingame
+Corrupted Cane - The Lazy Explorer Icon.png|'''Corrupted Staff'''<br>The Lazy Explorer made from Corrupted Cane.<br>See ingame
+Fool's Marotte - The Lazy Explorer Icon.png|'''Foolish Explorer'''<br>The Lazy Explorer made from Fool's Marotte.<br>See ingame
+Goatshead Cane - The Lazy Explorer Icon.png|'''Fanciful Explorer'''<br>The Lazy Explorer made from Goatshead Cane.<br>See ingame
+Ancient Cane - The Lazy Explorer Icon.png|'''The Ancient Explorer'''<br>The Lazy Explorer made from Ancient Cane.<br>See ingame
+</gallery>
+|-|
+Telelocator Staff=
+* The '''<span style="color:#92B45F;">Loyal</span> Sorcerer's Staff''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from August 20, 2020 to September 24, 2020. It is also available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Shadowbeam''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Shadowbeam Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Shadowbeam'''<br>''Do as a shadow and leave no trace behind.''<br>See ingame
+Sorcerer's Staff Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Sorcerer's Staff'''<br>''All it takes is a bit of dark magic to travel in style!''<br>See ingame
+</gallery>
+|-|
+The Lazy Explorer=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Rod of Discord''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Rod of Discord Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Rod of Discord'''<br>''Imbue your skips with chaotic charm.''<br>See ingame
+</gallery>
+|-|
+Deconstruction Staff=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Clockwork Deconstruction Staff''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Clockwork Deconstruction Staff Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Clockwork Deconstruction Staff'''<br>''A construct of deconstruction.''<br>See ingame
+The Nouveau Deconstructor Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Nouveau Deconstructor'''<br>''Artfully break down old concepts to create something new.''<br>
+</gallery>
+|-|
+Star Caller's Staff=
+* The '''<span style="color:#92B45F;">Loyal</span> Radiant Star Caller's Staff''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from September 12, 2019 to October 24, 2019, and from January 21, 2021 to January 28, 2021. It is also available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Star Staff''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Star Staff Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Star Staff'''<br>''Call on the power of otherworldly stars.''<br>See ingame
+Radiant Star Caller's Staff Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Radiant Star Caller's Staff'''<br>''A blindingly beautiful staff, filled with the magic of stars.''<br>See ingame
+</gallery>
+Compatible skins for Moon Caller's Staff:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Star Staff - Moon Caller's Staff Icon.png|'''Moon Staff'''<br>Moon Caller's Staff made from Star Staff.<br>See ingame
+Radiant Star Caller's Staff - Moon Caller's Staff Icon.png|'''Prismatic Moon Caller's Staff'''<br>Moon Caller's Staff made from Radiant Star Caller's Staff.<br>See ingame
+</gallery>
+|-|
+Trap=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Basket Trap''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Basket Trap Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Basket Trap'''<br>''Show off your arts and crafts skills.''<br>See ingame
+Stainless Steel Trap Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Stainless Steel Trap'''<br>''Partake in some industrialized hunting.''<br>See ingame
+</gallery>
+
+
+</tabber>
+ Books 
+<tabber>
+Applied Silviculture=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Accursed Silviculture''' skin was added on March 30, 2023 in honor of the upcoming 1st April.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Accursed Silviculture Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Accursed Silviculture'''<br>''For the more adventurous arborists.''<br>
+</gallery>
+|-|
+Sleepytime Stories=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Theater Schedule''' skin was added on March 30, 2023 in honor of the upcoming 1st April.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Theater Schedule Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Theater Schedule'''<br>''An exhaustive list of showtimes for upcoming stage performances.''<br>
+</gallery>
+|-|
+The End is Nigh!=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> The End is Nigh: Gilded Edition''' skin was introduced during the official The Forge event in 2017.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+The End is Nigh Gilded Edition Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The End is Nigh: Gilded Edition'''<br>''The lettering inside is exquisitely calligraphed.''<br>See ingame
+</gallery>
+|-|
+Tempering Temperatures=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Tempering Temperatures''' skin was added on March 30, 2023 in honor of the upcoming 1st April.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Mermio and Pigliet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Mermio and Pigliet'''<br>''Will their hot-and-cold forbidden romance last? The Constant's #1 best-seller!''<br>
+</gallery>
+|-|
+Overcoming Arachnophobia=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Overcoming Arachnophobia''' skin was added on March 30, 2023 in honor of the upcoming 1st April.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Monstrous Tome Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Monstrous Tome'''<br>''This handy guide will have you seeing monsters with new eyes.''<br>
+</gallery>
+|-|
+The Everything Encyclopedia=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> The Everything Encyclopedia''' skin was added on March 30, 2023 in honor of the upcoming 1st April.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Survival for Geniuses Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Survival for Geniuses'''<br>''Everything you certainly already knew about how to survive in the wild.''<br>
+</gallery>
+</tabber>
+
+ Other Items Skins 
+<tabber>
+Bundling Wrap=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cawnival Wrapping Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cawnival Wrapping'''<br>''Keep the memories of the Cawnival fresh in your mind, even after it wraps up.''<br>See ingame
+Gloomy Wrapping Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gloomy Wrapping'''<br>''Somehow, even the bow can't make it cheery.''<br>See ingame
+Parchment Paper Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Parchment Paper'''<br>''This floral parchment wrap keeps goods as fresh as a daisy.''<br>See ingame
+</gallery>
+|-|
+Deck Illuminator=
+* The '''<span style="color:#92B45F;">Loyal</span> Shellbound Deck Illuminator''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from November 18, 2021 to December 2, 2021.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Shellbound Deck Illuminator Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Shellbound Deck Illuminator'''<br>''The beauty of the sea will guide your way with this iridescent lamp.''<br>See ingame
+</gallery>
+|-|
+Fur Roll=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Bumbling Honey Orange Patchwork Quilt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Patchwork Quilt'''<br>''Nothing says "bedtime" quite like a bunch of little fabric squares sewn into one bigger, 'bumbling honey orange' fabric square.''<br>See ingame
+Redbird Red Patchwork Quilt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Patchwork Quilt'''<br>''Nothing says "bedtime" quite like a bunch of little fabric squares sewn into one bigger, 'redbird red' fabric square.''<br>See ingame
+Forest Guardian Green Patchwork Quilt Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Patchwork Quilt'''<br>''Nothing says "bedtime" quite like a bunch of little fabric squares sewn into one bigger, 'forest guardian green' fabric square.''<br>See ingame
+High Elevation Blue Patchwork Quilt Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Patchwork Quilt'''<br>''Nothing says "bedtime" quite like a bunch of little fabric squares sewn into one bigger, 'high elevation blue' fabric square.''<br>See ingame
+Houndbone White Patchwork Quilt Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Patchwork Quilt'''<br>''Nothing says "bedtime" quite like a bunch of little fabric squares sewn into one bigger, 'houndbone white' fabric square.''<br>See ingame
+Potato Nap Sack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Potato Nap Sack'''<br>''Sleeping on a potato sack usually leads to potato-filled dreams.''<br>See ingame
+</gallery>
+|-|
+Lightning Conductor=
+* The '''<span style="color:#92B45F;">Loyal</span> Serpentine Storm Eater''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch starting from March 24, 2022 to April 7, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Serpentine Storm Eater Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Serpentine Storm Eater'''<br>''This sea monster has an appetite for electricity.''<br>See ingame
+</gallery>
+|-|
+Saddle=
+* The '''<span style="color:#6cc17e;">Timeless</span> Festive Saddle''' skin was originally awarded for playing ''Don't Starve Together'' during the official Year of the Beefalo event in 2021. As of January 27, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Festive Saddle Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Festive Saddle'''<br>''The best seat in the house for beefalo-related festivities.''<br>See ingame
+</gallery>
+|-|
+Spectackler Box=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Shellacked Spectackler Box Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shellacked Spectackler Box'''<br>''An excellent shellection.''<br>See ingame
+</gallery>
+|-|
+Tackle Box=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Shellacked Tackle Box Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shellacked Tackle Box'''<br>''Made with the finest shells the sea could provide.''<br>See ingame
+</gallery>
+|-|
+Telltale Heart=
+* The '''<span style="color:#6cc17e;">Timeless</span> Cherub's Heart''' skin was originally awarded for playing ''Don't Starve Together'' around Valentine's Day 2017. As of February 11, 2021, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#6cc17e;">Timeless</span> Daggered Heart''' skin was originally awarded for playing ''Don't Starve Together'' around Valentine's Day 2018. As of February 11, 2021, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#6cc17e;">Timeless</span> Staked Heart''' skin was originally awarded for playing ''Don't Starve Together'' around Valentine's Day 2019. As of February 11, 2021, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#6cc17e;">Timeless</span> Stolen Heart''' skin was originally awarded for playing ''Don't Starve Together'' around Valentine's Day 2020. As of February 11, 2021, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Life Crystal''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Life Crystal Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Life Crystal'''<br>''A shimmering, life-giving crystal.''<br>See ingame
+Cherub's Heart Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Cherub's Heart'''<br>''The slings and arrows of fate have taken their toll on this poor, afflicted heart.''<br>See ingame
+Daggered Heart Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Daggered Heart'''<br>''Alas, some daggers through the heart are more literal than others.''<br>See ingame
+Staked Heart Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Staked Heart'''<br>''A stake in your heart that actually heals the undead.''<br>See ingame
+Stolen Heart Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Stolen Heart'''<br>''A heart, ripped out and offered to another.''<br>See ingame
+</gallery>
+|-|
+Thermal Stone=
+* The '''<span style="color:#92B45F;">Loyal</span> Metamorphosed Flame''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from May 9, 2019 to July 25, 2019, and from January 7, 2021 to January 14, 2021. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Charmed Heatstone Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Charmed Heatstone'''<br>''A warm glow radiates from deep within the crystal.''<br>See ingame
+Metamorphosed Flame Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>The Metamorphosed Flame'''<br>''A vibrant flame extracted in crystallized form from a passionate soul.''<br>See ingame
+</gallery>
+</tabber>
+
+ Structure Skins 
+<tabber>
+Alchemy Engine=
+* The '''<span style="color:#92B45F;">Loyal</span> Arcane Crystalarium''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from November 26, 2020 to December 15, 2020. It is also available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Alchemy Table''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Alchemy Pod Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Alchemy Pod'''<br>''This pod uses space-age printing technology to perform unspace-age alchemy. How stylish!''<br>See ingame
+Alchemy Table Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Alchemy Table'''<br>''Everything a potion maker needs.''<br>See ingame
+Gothic Alchemical Kiln Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gothic Alchemical Kiln'''<br>''A moody design for broody alchemists.''<br>See ingame
+Arcane Crystalarium Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Arcane Crystalarium'''<br>''Crystals have long been thought to hold transformative powers, perfect for alchemical experiments.''<br>See ingame
+</gallery>
+|-|
+Science Machine=
+* The '''<span style="color:#92B45F;">Loyal</span> Terrible Ooze Machine''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from October 22, 2020 to November 26, 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Celebratory Science Machine''' was given out to everyone in honor of the decade of ''Don't Starve'' from April 27, 2023.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Experimentation Apparatus Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Experimentation Apparatus'''<br>''What will you do in the name of progress?''<br>See ingame
+Gothic Scientific Instrument Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gothic Scientific Instrument'''<br>''A little pipe organ music in the background really helps the science flow.''<br>See ingame
+Terrible Ooze Machine Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Terrible Ooze Machine'''<br>''It's positively oozing with scientific potential!''<br>See ingame
+Celebratory Science Machine Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Celebratory Science Machine'''<br>''Celebrate a decade of survival... with some science!''<br>
+</gallery>
+|-|
+Think Tank=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Lighthouse Think Tank Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Lighthouse Think Tank'''<br>''A beacon of nautical knowledge.''<br>See ingame
+</gallery>
+|-|
+Shadow Manipulator=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Ancient Sigil''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Enchanted Crystal''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from July 16, 2020 to August 20, 2020. It is also available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#92B45F;">Loyal</span> Monstrous Horror''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from October 21, 2021 to November 4, 2021. As of August 5, 2022, it is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Ancient Sigil Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ancient Sigil'''<br>''You have the most unnerving feeling that you're being watched.''<br>See ingame
+Reclaimed Relic Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Reclaimed Relic'''<br>''Something dark seems to have taken root...''<br>See ingame
+Enchanted Crystal Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Enchanted Crystal'''<br>''Specially designed to conduct magical energy... and look very fancy.''<br>See ingame
+Monstrous Horror Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Monstrous Horror'''<br>''This evil monstrosity will aid you in bringing horror to the world.''<br>See ingame
+</gallery>
+|-|
+Potter's Wheel=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Gothic Artificer's Table Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gothic Artificer's Table'''<br>''Sculpt intricate stonework to your heart's content.''<br>See ingame
+</gallery>
+|-|
+Ice Flingomatic=
+* The '''<span style="color:#92B45F;">Loyal</span> Amazing Snowball Juggler''' was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from March 14, 2019 to April 2019. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fling-o-Tron 4000 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fling-o-Tron 4000'''<br>''Fires never had a chance.''<br>See ingame
+Amazing Snowball Juggler Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Amazing Snowball Juggler'''<br>''Look and be amazed by the incredible automatic snowball juggling machine!''<br>See ingame
+</gallery>
+|-|
+Lightning Rod=
+* The '''<span style="color:#92B45F;">Loyal</span> Smite'ning Rod''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from starting from March 25, 2021 to April 8, 2021. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Electrobolt Diffuser 300X Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Electrobolt Diffuser 300X'''<br>''Divert lightning bolts away from your body in style with the Electrobolt Diffuser 300X!''<br>See ingame
+Experimental Energy Siphon Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Experimental Energy Siphon'''<br>''Lightning - the energy source of the future!''<br>See ingame
+Gothic Thundercaller Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gothic Thundercaller'''<br>''Call down lightning from dark, brooding storm clouds.''<br>See ingame
+Smite'ning Rod Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Smite'ning Rod'''<br>''Woe to this poor fish in particular.''<br>See ingame
+</gallery>
+|-|
+Rainometer=
+* The '''<span style="color:#92B45F;">Loyal</span> The Magnificent Rainometer''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from October 11, 2018 to October 25, 2018, and from January 24, 2019 to January 31, 2019. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+The Magnificent Rainometer Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>The Magnificent Rainometer'''<br>''Guess the rainfall.''<br>See ingame
+</gallery>
+|-|
+Thermal Measurer=
+* The '''<span style="color:#92B45F;">Loyal</span> Thermal Strength Measurer''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from November 22, 2018 to December 6, 2018, and from  February 14, 2019 to February 21, 2019. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Thermal Strength Measurer Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Thermal Strength Measurer'''<br>''Step right up.''<br>See ingame
+</gallery>
+|-|
+Siesta Lean-to=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cawnival Siesta Spot Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cawnival Siesta Spot'''<br>''Between all those Cawnival games, a quick siesta might be just the ticket.''<br>See ingame
+</gallery>
+|-|
+Tent=
+* The '''<span style="color:#92B45F;">Loyal</span> World's Greatest Big Top Tent''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from January 3, 2019 to January 17, 2019, and from March 7, 2019 to March 14, 2019. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Beach Tent Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Beach Tent'''<br>''Take a nap in the shade after a long day at the beach.''<br>See ingame
+Frondly Tent Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Frondly Tent'''<br>''So cozy, you'll never want to leaf!''<br>See ingame
+World's Greatest Big Top Tent Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>World's Greatest Big Top Tent'''<br>''Have the World's Greatest Dreams.''<br>See ingame
+</gallery>
+|-|
+Wardrobe=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Lover's Wardrobe''' skin was introduced during the official Year of the Pig King event in 2019.
+* The '''<span style="color:#92B45F;">Loyal</span> Brambleberry Wardrobe''' skin was awarded for [https://accounts.klei.com/account/settings merging Klei accounts] of different platforms.
+* The '''<span style="color:#92B45F;">Loyal</span> Crystallized Cabinet''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from March 19, 2020 to April 1, 2020, from April 9, 2020 to April 23, 2020, and from February 4, 2021 to February 11, 2021. It is also available in the Klei Rewards shop for 1,200 Klei points.
+*The '''<span style="color:#92B45F;">Loyal</span> Winter Wardrobe''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from December 15, 2020 to January 7, 2021.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Gothic Wardrobe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gothic Wardrobe'''<br>''You could have sworn you heard a disapproving growl from deep within when you tried to hang up a Hawaiian shirt.''<br>See ingame
+Lover's Wardrobe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Lover's Wardrobe'''<br>''Love the new look.''<br>See ingame
+Shared Armoire Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Shared Armoire'''<br>''Extra roomy, and indispensable in a game of hide and seek.''<br>See ingame
+Brambleberry Wardrobe Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Brambleberry Wardrobe'''<br>''This thorny wardrobe will have you looking sharp.''<br>See ingame
+Crystallized Cabinet Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Crystallized Cabinet'''<br>''Give your clothes that extra sparkle.''<br>See ingame
+Winter Wardrobe Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Winter Wardrobe'''<br>''The perfect storage for sweater weather.''<br>See ingame
+</gallery>
+|-|
+Meat Effigy=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Neat Effigy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Neat Effigy'''<br>''You wouldn't be caught dead with uncoiffed hair!''<br>
+</gallery>
+|-|
+Telelocator Focus=
+* The '''<span style="color:#92B45F;">Loyal</span> Sorcerer's Circle''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from September 24, 2020 to October 22, 2020. It is also available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Hallow Pylon''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Hallow Pylon Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Hallow Pylon'''<br>''Let whimsy guide you home.''<br>See ingame
+Sorcerer's Circle Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Sorcerer's Circle'''<br>''Some people would give an arm and a leg for this kind of power.''<br>See ingame
+</gallery>
+|-|
+Produce Scale=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fieldflower Farm Scale Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fieldflower Farm Scale'''<br>''This hardy bloom is ready to weigh all your farm-fresh veggies.''<br>
+</gallery>
+|-|
+Fish Scale-O-Matic=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Seaworthy Scale Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Seaworthy Scale'''<br>''What waits to be weighed'neath the waves?''<br>
+</gallery>
+</tabber>
+
+ Seafaring Skins 
+<tabber>
+Boat=
+* The '''<span style="color:#92B45F;">Loyal</span> Abandoned Ship''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from June 30, 2022 to July 14, 2022. As of August 5, 2022, it is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Scrap Metal Boat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Scrap Metal Boat'''<br>''Why use wood when you can build a boat with sturdy, dependable metal?''<br>See ingame
+Abandoned Ship Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Abandoned Ship'''<br>''No one knows how long this boat has been lost at sea, or what became of its crew.''<br>See ingame
+</gallery>
+|-|
+Mast=
+* The '''<span style="color:#6cc17e;">Timeless</span> Roseate Sail''' skin was originally awarded for playing ''Don't Starve Together'' between August 15, 2019, the release day of the ''Turn of Tides'' update, and August 29, 2019. As of March 24, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+* The '''<span style="color:#6cc17e;">Timeless</span> Crab King Sail''' skin was originally awarded for playing ''Don't Starve Together'' between April 23, 2020, the release day of the ''She Sells Sea Shells'' update, and May 28, 2020. As of March 24, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+* The '''<span style="color:#92B45F;">Loyal</span> Rockjaw Sail''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from June 24, 2021 to July 8, 2021. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Crab King Sail Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Crab King Sail'''<br>''Let your boat boast your victory over a colossal crustacean.''<br>See ingame
+Rockjaw Sail Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Rockjaw Sail'''<br>''Brave the open sea with the stone-faced resilience of a fearsome Rockjaw.''<br>See ingame
+Roseate Sail Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Roseate Sail'''<br>''This striking sail comes adorned with a rose crest.''<br>See ingame
+</gallery>
+|-|
+Winged Sail=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Scrap Metal Mast Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Scrap Metal Mast'''<br>''An impressive feat of engineering, cobbled together by an industrious mind.''<br>See ingame
+</gallery>
+|-|
+Anchor Kit=
+* The '''<span style="color:#92B45F;">Loyal</span> Rusty Anchor''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from June 2, 2022 to June 16, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Rusty Anchor Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Rusty Anchor'''<br>''After many long years adrift, this anchor has been slowly reclaimed by the sea.''<br>See ingame
+</gallery>
+|-|
+Steering Wheel=
+* The '''<span style="color:#92B45F;">Loyal</span> Skittersquid Helm''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from September 9, 2021 to September 23, 2021.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Hydraulic Steering System Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Hydraulic Steering System'''<br>''One must stay the course, in the name of progress.''<br>See ingame
+Skittersquid Helm Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Skittersquid Helm'''<br>''It never hurts to keep an extra eye out on the ocean.''<br>See ingame
+</gallery>
+</tabber>
+
+ Gardening and Food Skins 
+<tabber>
+Bee Box=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Home Sweet Home''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Bee Basket''' skin was introduced during the official Year of the Beefalo event in 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Crystalline Honeydome''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from April 23, 2020 to May 28, 2020, and from February 11, 2021 to February 18, 2021. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Bee Basket Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Bee Basket'''<br>''The bees are all abuzz over this antique hive.''<br>See ingame
+Home Sweet Home Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Home Sweet Home'''<br>''This charming little abode is sure to put your bees at ease.''<br>See ingame
+Crystalline Honeydome Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Crystalline Honeydome'''<br>''A dazzling amber dome where bees make liquid gold.''<br>See ingame
+</gallery>
+|-|
+Birdcage=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Baroque Birdcage''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#EE5D40;">Heirloom Distinguished</span> Macabre Birdcage''' skin was only obtainable during official Hallowed Nights events until 2020.
+* The '''<span style="color:#BA74A5;">Distinguished</span> Ornamental Birdcage''' skin is only obtainable during the official Winter's Feast event.
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Romantic Birdcage''' skin was introduced during the official Year of the Varg event in 2018.
+* The '''<span style="color:#92B45F;">Loyal</span> Pirate Birdcage''' skin is awarded for playing the ''Don't Starve: Shipwrecked'' DLC.
+* The '''<span style="color:#92B45F;">Loyal</span> The Amazing Sideshow''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from September 27, 2018 to October 11, 2018 and from January 17, 2019 to January 24, 2019. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Baroque Birdcage Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Baroque Birdcage'''<br>''Maybe a pretty cage will help the bird come to terms with its imprisonment. Probably not though.''<br>See ingame
+Romantic Birdcage Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Romantic Birdcage'''<br>''Perhaps the bird will enjoy its stay.''<br>See ingame
+
+Macabre Birdcage Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Macabre Birdcage'''<br>''Trap birds in a prison of their own making.''<br>See ingame
+
+Ornamental Birdcage Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Ornamental Birdcage'''<br>''Imprison a bird in a wreath of seasonal cheer.''<br>See ingame
+
+Pirate Birdcage Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Pirate Birdcage'''<br>''The birds' swashbuckling days are over, thanks to this pirate-themed birdcage.''<br>See ingame
+The Amazing Sideshow Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>The Amazing Sideshow'''<br>''Circus freak not included.''<br>See ingame
+</gallery>
+|-|
+Crock Pot=
+* The '''<span style="color:#EE5D40;">Heirloom Elegant</span> Creepy Cauldron''' skin was only obtainable during official Hallowed Nights events until 2020.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Terracotta Cooking Pot''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Tureen''' skin was introduced during the official The Gorge event in 2018.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Creepy Cauldron Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Creepy Cauldron'''<br>''Double, double, broil and gobble, campfire burns and crockpot bubbles!''<br>See ingame
+Terracotta Cooking Pot Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Terracotta Cooking Pot'''<br>''The earthy colors add warmth to your decor, as the fire adds warmth to your food.''<br>See ingame
+Tureen Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Tureen'''<br>''This crockpot is shaped like an elegant Victorian tureen.''<br>See ingame
+
+Camping Crock Pot Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Camping Crock Pot'''<br>''This cooking pot looks kind of beaten up, but the food it cooks still tastes delicious.''<br>See ingame
+</gallery>
+|-|
+Drying Rack=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Butcher's Rack''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Victorian Meat Rack''' skin was introduced during the official Year of the Beefalo event in 2021.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Butcher's Rack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Butcher's Rack'''<br>''A very normal piece of food prep equipment that isn't disconcerting at all.''<br>See ingame
+Hanging Bar Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Hanging Bar'''<br>''An exercise bar is the perfect thing for toughening up your food.''<br>See ingame
+Victorian Meat Rack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Victorian Meat Rack'''<br>''A distinguished display for fine dried meats.''<br>See ingame
+</gallery>
+|-|
+Mushroom Planter=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cozy Mushroom Farm Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cozy Mushroom Farm'''<br>''Create a cozy homestead for your Fungal friends.''<br>
+</gallery>
+</tabber>
+
+ Fire Pit Skins 
+<tabber>
+Campfire=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Survivalist Campfire''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Survivalist Campfire Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Survivalist Campfire'''<br>''Wilderness survival starts with a well-built fire.''<br>See ingame
+</gallery>
+|-|
+Endothermic Fire Pit=
+* The '''<span style="color:#92B45F;">Loyal</span> Bone-Chilling Firepit''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from October 24, 2019 to December 12, 2019.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Frostflower Firepit Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Frostflower Firepit'''<br>''A frigid floral firepit.''<br>See ingame
+Gothic Firepit Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gothic Firepit'''<br>''It evokes the feeling of a cold, gothic cathedral.''<br>See ingame
+Bone-Chilling Firepit Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Bone-Chilling Firepit'''<br>''If you're looking for a respite from the biting cold... you should probably keep looking.''<br>See ingame
+</gallery>
+|-|
+Fire Pit=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Victorian Hearth''' skin was introduced during the offical The Gorge event in 2018.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Winged Brazier''' skin was introduced during the offical Year of the Varg event in 2018.
+* The '''<span style="color:#6cc17e;">Timeless</span> Bottomless Pit''' skin was awarded for participating in ''Don't Starve Together's'' Early Access phase, and the '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#92B45F;">Loyal</span> Lava Firepit''' skin is awarded for buying the ''[http://playhotlava.com/ Hot Lava]'' game by Klei Entertainment on Steam.
+* The '''<span style="color:#92B45F;">Loyal</span> Mini Monument''' skin is awarded for playing the ''Don't Starve: Reign of Giants'' DLC.
+* The '''<span style="color:#6cc17e;">Timeless</span> Stone Kiln''' skin was awarded for pre-ordering ''Don't Starve Together'' on Wegame, and the '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fanged Firepit Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Fanged Firepit'''<br>''Thish firepit ish made of rocksh that reshemble fangsh. What would it shay if it could shpeak?''<br>See ingame
+Victorian Hearth Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Victorian Hearth'''<br>''The heart of every household.''<br>See ingame
+Winged Brazier Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Winged Brazier'''<br>''This fire pit is adorned by several lovely stone wings.''<br>See ingame
+Bottomless Pit Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Bottomless Pit'''<br>''Bottomless pits are the best. But bottomless pits filled with fire are even better.''<br>See ingame
+Lava Firepit Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Lava Firepit'''<br>''Some like it hot, some like it even hotter.''<br>See ingame
+Mini Monument Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Mini Monument'''<br>''A firepit modeled after an ancient, giant monument. Luckily, this version is sized more appropriately for humans (and human-sized entities).''<br>See ingame
+Stone Kiln Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Stone Kiln'''<br>''A lovely stone kiln to house your coziest fires.''<br>See ingame
+</gallery>
+|-|
+Scaled Furnace=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Clawfoot Furnace''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Crystalline Furnace''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from May 28, 2020 to June 15, 2020. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Clawfoot Furnace Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Clawfoot Furnace'''<br>''A gilded antique furnace that evokes the image of a fallen foe.''<br>See ingame
+Crystalline Furnace Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Crystalline Furnace'''<br>''Fine jewels won't keep you warm, but this fine jeweled furnace will!''<br>See ingame
+</gallery>
+</tabber>
+ Storage Solutions Skins 
+<tabber>
+Chest=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Brute Case''' skin was introduced during the official Hallowed Nights event in 2018.
+* The '''<span style="color:#6cc17e;">Timeless</span> Lovely Chest''' skin was originally awarded for playing ''Don't Starve Together'' during the official Year of the Beefalo event in 2021. As of January 27, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+* The '''<span style="color:#6cc17e;">Timeless</span> Ancient King's Chest''' skin is awarded for solving the Metheus Puzzles, along with the Ancient Cane.
+* The '''<span style="color:#007A4D">Proof of Purchase</span> Calico Chester Chest''' skin is obtained by purchasing the Calico Chester from the [https://shop.klei.com/ Klei Store].
+* The '''<span style="color:#B49400;">Event</span> Gingerbread Chest''' skin does not drop normally. Instead, it is usable by everyone during the official Winter's Feast event.
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Corrupted Chest''' and '''Crimson Chest''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BA74A5;">Inspired - Distinguished</span>''' initially, but received change in August 19, 2022.
+* The '''<span style="color:#92B45F;">Loyal</span> Celebratory Cake Chest''' was given out to everyone in honor of the decade of ''Don't Starve'' from April 27, 2023.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> The Lamb's Reward''' and '''<span style="color:#BA74A5;">Woven - Distinguished</span> Flock's Chest''' skin was introduced in the ''Cult of the Lamb Crossover'' update in 2023, as a crossover collaboration with Cult of the Lamb. Collection: Flock's Collection
+
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Corrupted Chest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Corrupted Chest'''<br>''Once lost within a corrupted land, it has now found purpose safekeeping your stuff.''<br>See ingame
+Crimson Chest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Crimson Chest'''<br>''For storing spoils from your bloody rampages.''<br>See ingame
+
+Carpet Bag Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Carpet Bag'''<br>''This bag made from luxurious carpet is the height of modern fashion!''<br>See ingame
+Steamer Trunk Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Steamer Trunk'''<br>''NOTE: Doesn't steam.''<br>See ingame
+Train Case Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Train Case'''<br>''Organize your foraged scraps in class and style.''<br>See ingame
+Traveller's Trunk Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Traveller's Trunk'''<br>''Its travelling days may be over, but it'll always have the memories.''<br>See ingame
+Treasured Chest Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Treasured Chest'''<br>''A chest worthy of storing your finest gems and treasures. Or, y'know, twigs and manure.''<br>See ingame
+
+Brute Case Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Brute Case'''<br>''An evil place to put your goods.''<br>See ingame
+Pastoral Chest Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Pastoral Chest'''<br>''Adds a nice, homey touch to any camp.''<br>See ingame
+
+Lovely Chest Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Lovely Chest'''<br>''Alas, no heart beats within this hollow chest.''<br>See ingame
+
+Ancient King's Chest Icon.png|'''<span style="color:#6cc17e;">Timeless</span><br>Ancient King's Chest'''<br>''The history of an ancient people is locked away inside.''<br>See ingame
+
+Gingerbread Chest Icon.png|'''<span style="color:#B49400;">Event</span><br>Gingerbread Chest'''<br>''Don't be fooled... it's completely inedible.''<br>See ingame
+
+Calico Chester Chest Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Calico Chester Chest'''<br>''No Chesters were harmed in the making of this chest... I think.''<br>See ingame
+Celebratory Cake Chest Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Celebratory Cake Chest'''<br>''This 10th anniversary chest makes for a decade-ent treat.''<br>
+The Lamb's Reward Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Lamb's Reward'''<br>''A chest made to withstand the heat of battle, and reward the victor.''
+Flock's_Chest_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Flock's Chest'''<br>''To store and share your worldly possessions.''
+</gallery>
+|-|
+Ice Box=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Icy Grave''' skin was introduced during the official Hallowed Nights event in 2018.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Victorian Ice Box''' skin was introduced during the offical The Gorge event in 2018.
+* The '''<span style="color:#92B45F;">Loyal</span> Crystalline Ice Box''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from July 25, 2019 to September 12, 2019, and from January 14, 2021 to January 21, 2021. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Icy Grave Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Icy Grave'''<br>''Send your food to an icy grave.''<br>See ingame
+Porcelain Ice Box Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Porcelain Ice Box'''<br>''Cold and pristine, like new-fallen snow.''<br>See ingame
+Victorian Ice Box Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Victorian Ice Box'''<br>''A sophisticated ice box, for the sophisticated wilderness dweller.''<br>See ingame
+Crystalline Ice Box Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Crystalline Ice Box'''<br>''As icy inside as it is outside.''<br>See ingame
+</gallery>
+|-|
+Salt Box=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Victorian Salt Box''' skin was introduced during the official Year of the Beefalo event in 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Salt Box Shaker''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from April 1, 2020 to April 9, 2020. As of April 1, 2021, it is also available in the Klei Rewards shop for 1,200 Klei points.
+* The '''<span style="color:#92B45F;">Loyal</span> Briny Salt Box''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from May 5, 2021 to May 19, 2021. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Victorian Salt Box Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Victorian Salt Box'''<br>''Stylish and practical food storage.''<br>See ingame
+Briny Salt Box Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Briny Salt Box'''<br>''This shell encrusted container utilizes sea salt as a natural preservative.''<br>See ingame
+Salt Box Shaker Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Salt Box Shaker'''<br>''Why not shake things up a bit?''<br>See ingame
+</gallery>
+|-|
+Scaled Chest=
+* The '''<span style="color:#92B45F;">Loyal</span> Leviathan Chest''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from June 3, 2021 to June 17, 2021.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Beastly Chest Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Beastly Chest'''<br>''The only thing that will placate this fearsome chest is a belly full of treasure.''<br>See ingame
+Leviathan Chest Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Leviathan Chest'''<br>''This chest is guarded by the visage of a terrifying sea creature.''<br>See ingame
+</gallery>
+|-|
+Tin Fishin' Bin=
+* The '''<span style="color:#92B45F;">Loyal</span> Silver Tuna Tin''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch starting from April 28, 2022 to May 12, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Silver Tuna Tin Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Silver Tuna Tin'''<br>''Fit for only the finest fish.''<br>See ingame
+</gallery>
+</tabber>
+
+ House Skins 
+<tabber>
+Craftsmerm House=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fantasmical Mermhouse Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fantasmical Mermhouse'''<br>''This charming home doesn't leave mushroom for improvement.''<br>See ingame
+</gallery>
+|-|
+Pig House=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Thatched Cottage''' skin was introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Derelict Manor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Derelict Manor'''<br>''Despite years of neglect, this manor still maintains its imposing atmosphere.''<br>See ingame
+Rustic Cabin Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Rustic Cabin'''<br>''Perfect for weathering those cold winters up North.''<br>See ingame
+Thatched Cottage Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Thatched Cottage'''<br>''That pig will be snug as a bug in a rug.''<br>See ingame
+</gallery>
+|-|
+Rabbit Hutch=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Carrat Cottage''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Topsy-Turvy Treehouse''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from December 16, 2021 to December 30, 2021. As of August 5, 2022, it is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Carrat Cottage Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Carrat Cottage'''<br>''A cozy abode fashioned after the adorable carrat.''<br>See ingame
+Topsy-Turvy Treehouse Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Topsy-Turvy Treehouse'''<br>''This house turns a classic Winter's Feast tradition on its head!''<br>See ingame
+</gallery>
+</tabber>
+ Decoration Skins 
+<tabber>
+Wooden Chair=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Battered Wooden Chair''' Issued for free on the eve of Halloween in 2023
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cozy Wooden Chair Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cozy Wooden Chair'''<br>''This very chair was handcrafted for your derrière.''<br>
+Four-Leg Clover Chair Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Four-Leg Clover Chair'''<br>''Plant your lucky rear right here.''<br>
+Battered Wooden Chair Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Battered Wooden Chair'''<br>''This chair's constant squeaks and creaks will drive you batty.''<br>
+</gallery></center>
+|-|
+Wooden Stool=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Cobwebby Stool''' Issued for free on the eve of Halloween in 2023
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cozy Wooden Stool Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cozy Wooden Stool'''<br>''A comfy seat to rest your feet.''<br>
+Toadstool Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Toadstool'''<br>''A toadstool you can sit on.''<br>
+Cobwebby Stool Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cobwebby Stool'''<br>''Why not lay your tired bones to rest on this spooky seat?''<br>
+</gallery></center>
+|-|
+Square Wooden Table=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Battered Wooden Table''' Issued for free on the eve of Halloween in 2023
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cozy Square Table Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cozy Square Table'''<br>''This table's wooden and a good'un.''<br>
+
+Four-Leg Clover Table Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Four-Leg Clover Table'''<br>''Good luck at the table!''<br>
+
+Battered Wooden Table Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Battered Wooden Table'''<br>''Something about this old table makes your heart flutter with fear.''<br>
+</gallery></center>
+|-|
+Round Wooden Table=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Cobwebby Wooden Table''' Issued for free on the eve of Halloween in 2023
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cozy Round Table Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cozy Round Table'''<br>''Gather 'round to share some hearty food and laughs.''<br>
+
+Enchanting Woodland Table Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Enchanting Woodland Table'''<br>''A table straight from a fairy tale.''<br>
+
+Cobwebby Wooden Table Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cobwebby Wooden Table'''<br>''Draped in a tablecloth of the finest spider silk.''<br>
+</gallery></center>
+|-|
+Art?=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Rest in Centerpiece''' Issued for free on the eve of Halloween in 2023
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Tree's Company Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Tree's Company'''<br>''One look at this handcrafted trio and you'll know every little thing is gonna be alright.''<br>
+
+Horn of Lushness Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Horn of Lushness'''<br>''For when it's time to vine and dine your friends.''<br>
+
+Rest in Centerpiece Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Rest in Centerpiece'''<br>''This piece is best placed at the headstone of the table.''<br>
+</gallery></center>
+|-|
+Table Lamp=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Hairrowing Lamp''' Issued for free on the eve of Halloween in 2023
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Warm and Fuzzy Lamp Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Warm and Fuzzy Lamp'''<br>''Brush up on your reading next to this cozy lamp.''<br>
+
+Pixie Cut Lamp Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Pixie Cut Lamp'''<br>''Cast an enchanting glow.''<br>
+
+Hairrowing Lamp Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hairrowing Lamp'''<br>''Be a-fur-aid, be very a-fur-raid.''<br>
+</gallery></center>
+|-|
+Table Vase=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Spooky Stump Vase''' Issued for free on the eve of Halloween in 2023
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Artisanal Vase Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Artisanal Vase'''<br>''Handcrafted to hold your favorite flowers.''<br>
+
+Blooming Vase Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Blooming Vase'''<br>''An enchanting way to display your bouquet.''<br>
+
+Spooky Stump Vase Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Spooky Stump Vase'''<br>''Add a spooky touch to your floral arrangement.''<br>
+</gallery></center>
+|-|
+Empty Frame=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Bewitched Border''' Issued for free on the eve of Halloween in 2023
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cozy Frame Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cozy Frame'''<br>''Keep your fondest memories front and center.''<br>
+
+Blooming Border Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Blooming Border'''<br>''Capture your magical moments.''<br>
+
+Bewitched Border Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Bewitched Border'''<br>''Dare to display your dark side.''<br>
+</gallery></center>
+|-|
+Pleasant Portrait=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> The Squeal''' Issued for free on the eve of Halloween in 2023
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Merm with a Pearl Earring Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Merm with a Pearl Earring'''<br>''Mermeer's masterpiece.''<br>
+
+The Birth of Mermus Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>The Birth of Mermus'''<br>''The Beauty born of the swamp.''<br>
+
+The Squeal Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>The Squeal'''<br>''Is he squealing with delight... or de-fright?''<br>
+</gallery></center>
+|-|
+Gramaphone=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Ghoulish Groove Generator''' Issued for free on the eve of Halloween in 2023
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Rustic Record Spinner Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Rustic Record Spinner'''<br>''Play all your folksy favorites.''<br>
+Flora Melodica Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Flora Melodica'''<br>''Get swept away by enchanting melodies.''<br>
+Ghoulish Groove Generator Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ghoulish Groove Generator'''<br>''Set a morbid mood with this spooky soundbox.''<br>
+</gallery></center>
+|-|
+Potted Fern=
+* The '''<span style="color:#92B45F;">Loyal</span> Camellia Flowerbed''' skin was awarded for watching 3 hours of ''Don't Starve Together'' on Twitch from August 21, 2023 to September 2, 2023. Was introduced in the Cult of the Lamb Crossover update, as a crossover collaboration with Cult of the Lamb.
+<center><gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Camellia Flowerbed Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Camellia Flowerbed'''<br>''Add a pop of color with this blood-red flowerbed.''<br>
+</gallery></center>
+|-|
+Directional Sign=
+* The '''<span style="color:#92B45F;">Loyal</span> Spectacular Stationary Wayfinder''' skin was awarded for watching 6 hours of ''Don't Starve Together'' on Twitch from December 20, 2018 to January 3, 2019, and from February 28, 2019 to March 7, 2019. It is also available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Factory Signpost Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Factory Signpost'''<br>''When it comes to factory safety, proper signage is key.''<br>See ingame
+Fantasmical Path Marker Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fantasmical Path Marker'''<br>''Let fluttering butterflies guide you on your path.''<br>See ingame
+Spectacular Stationary Wayfinder Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Spectacular Stationary Wayfinder'''<br>''Restrooms over here.''<br>See ingame
+</gallery>
+|-|
+End Table=
+* The <span style="color:#6cc17e;">Timeless</span> '''Cawnival Endtable''' skin was originally awarded for playing ''Don't Starve Together'' during the official Midsummer Cawnival event in 2021. As of March 24, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Antique Endtable Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Antique Endtable'''<br>''A quaint decorative table that would make your grandmother proud.''<br>See ingame
+Austere Endtable Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Austere Endtable'''<br>''A table that would be a truly elegant addition to any unkempt wilderness base.''<br>See ingame
+Dragonfly Endtable Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Dragonfly Endtable'''<br>''An endtable inspired by the most opulent of bloodthirsty monsters.''<br>See ingame
+Cawnival Endtable Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Cawnival Endtable'''<br>''A small, festive table that reminds you of feathered friends.''<br>See ingame
+</gallery>
+|-|
+Glowcap=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Lilycap Light''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Mushlamp Post''' skin was introduced during the official Year of the Beefalo event in 2021.
+* The '''<span style="color:#92B45F;">Loyal</span> Eclectic Glowcap''' skin was awarded for watching 3 hours of ''Don't Starve Together'' on Twitch from November 23, 2022 to December 8, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cawnival Lamp Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cawnival Lamp'''<br>''These mushrooms have a warm glow that reminds you of summer.''<br>See ingame
+Lilycap Light Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Lilycap Light'''<br>''If a suaver lamp was ever made out of a mushroom, the world has yet to see it.''<br>See ingame
+Mushlamp Post Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Mushlamp Post'''<br>''"Nothing creates an ambiance quite like a glowing fungus."''<br>See ingame
+Eclectic Glowcap Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Eclectic Glowcap'''<br>''Put this living work of art someplace where it will really shine!''<br>See ingame
+</gallery>
+|-|
+Mini Sign=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Ash Address Plaque''', '''Walnut Address Plaque''', and '''White Address Plaque''' skins were introduced during the official Year of the Carrat event in 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Ash Address Plaque Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ash Address Plaque'''<br>''Add that personalized touch.''<br>See ingame
+Walnut Address Plaque Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Walnut Address Plaque'''<br>''Add that personalized touch.''<br>See ingame
+White Address Plaque Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>White Address Plaque'''<br>''Add that personalized touch.''<br>See ingame
+Fantasmical Plaque Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fantasmical Plaque'''<br>''Display your flowery prose for all to see.''<br>See ingame
+Library Placard Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Library Placard'''<br>''Keep your library orderly and properly labeled.''<br>See ingame
+</gallery>
+|-|
+Mushlight=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Festive Fungal Lamp''' skin was introduced during the official Winter's Feast event in 2019.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Nouveau Mushlamp''' skin was introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#92B45F;">Loyal</span> Mosaic Mushlamp''' skin was awarded for watching 3 hours of ''Don't Starve Together'' on Twitch from January 19, 2023 to February 6, 2023.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Festive Fungal Lamp Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Festive Fungal Lamp'''<br>''Merry and bright.''<br>See ingame
+Nouveau Mushlamp Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nouveau Mushlamp'''<br>''This mushlamp isn't any brighter a regular lamp [sic], but it'll make guests think you're extremely cultured.''<br>See ingame
+Mosaic Mushlamp Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Mosaic Mushlamp'''<br>''This mushlamp was made to dazzle.''<br>See ingame
+</gallery>
+|-|
+Dock Piling=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Red-Capped Post Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Red-Capped Post'''<br>''Comes complete with a cute little cap.''<br>
+Bundled Post Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Bundled Post'''<br>''All wrapped up and finished off with a delightful bow!''<br>
+Tasselled Post Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Tasselled Post'''<br>''Nothing says fun like a fringe.''<br>
+
+Monkey Paw Post Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Monkey Paw Post'''<br>''This carved dock piling is a fine piece of handiwork.''<br>
+Monkey Post Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Monkey Post'''<br>''Your dock will be open for monkey business in no time.''<br>
+Regal Post Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Regal Post'''<br>''Make your dock fit for a monkey Queen.''<br>
+</gallery>
+</tabber>
+
+ Wall Skins 
+<tabber>
+Moon Rock Wall=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Moonlit Victorian Wall''' skin was introduced during the official Year of the Beefalo event in 2021.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Moonlit Victorian Wall Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Moonlit Victorian Wall'''<br>''Stately and resplendent, like the moon itself.''<br>See ingame
+</gallery>
+|-|
+Stone Wall=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Elegant Stone Wall''' skin was introduced during the official Year of the Beefalo event in 2021.
+* The '''<span style="color:#6cc17e;">Timeless</span> Ancient Stone Wall''' skin was originally introduced between October 22, 2020, the release day of the ''Forgotten Knowledge'' update, and November 26, 2020. As of March 24, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Gothic Pillar Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gothic Pillar'''<br>''An imposing column of intricately carved stone.''<br>See ingame
+Victorian Stone Wall Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Victorian Stone Wall'''<br>''Once an elegant pillar, now neglected and overgrown.''<br>See ingame
+Ancient Stone Wall Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Ancient Stone Wall'''<br>''Crumbling stonework from a time long past.''<br>See ingame
+</gallery>
+|-|
+Thulecite Wall=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Victorian Thulecite Wall''' skin was introduced during the official Year of the Beefalo event in 2021.
+* The '''<span style="color:#6cc17e;">Timeless</span> Ancient Ornamental Wall''' skin was originally introduced between October 22, 2020, the release day of the ''Forgotten Knowledge'' update, and November 26, 2020. As of March 24, 2022, the  '''<span style="color:#92B45F;">Loyal</span>''' version of this skin was available in the Klei Rewards shop for 1,200 Klei Points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Victorian Thulecite Wall Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Victorian Thulecite Wall'''<br>''Antique meets archaeological.''<br>See ingame
+Ancient Ornamental Wall Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Ancient Ornamental Wall'''<br>''Remnants of an Ancient civilization, before it fell to ruin.''<br>See ingame
+</gallery>
+|-|
+Wood Fence=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Ash Garden Fence''', '''Walnut Garden Fence''', and '''White Picket Fence''' skins were introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Wrought Iron Fence''', '''Antique Brass Fence''', and '''Antique Bronze Fence''' skins were introduced during the official Year of the Beefalo event in 2021.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Gingerbread Fence''' skin was introduced during the official Winter's Feast event in 2019.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Antique Brass Fence Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Antique Brass Fence'''<br>''"Just the thing to bar pesky urchins from your manor."''<br>See ingame
+Antique Bronze Fence Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Antique Bronze Fence'''<br>''"Just the thing to bar pesky urchins from your manor."''<br>See ingame
+Ash Garden Fence Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ash Garden Fence'''<br>''Why not put down stakes and settle down here?''<br>See ingame
+Walnut Garden Fence Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Walnut Garden Fence'''<br>''Why not put down stakes and settle down here?''<br>See ingame
+White Picket Fence Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>White Picket Fence'''<br>''Why not put down stakes and settle down here?''<br>See ingame
+Wrought Iron Fence Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Wrought Iron Fence'''<br>''"Just the thing to bar pesky urchins from your manor."''<br>See ingame
+Fantasmical Fence Posts Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fantasmical Fence Posts'''<br>''A whimsical fence dotted with flowers.''<br>See ingame
+Gingerbread Fence Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gingerbread Fence'''<br>''Looks good enough to eat!''<br>See ingame
+Gothic Fence Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gothic Fence'''<br>''A decorative way to say "keep out".''<br>See ingame
+Pipe Fencing Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Pipe Fencing'''<br>''This fence is made of metal piping for that chic "industrial" look.''<br>See ingame
+</gallery>
+|-|
+Wood Gate=
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Ash Picket Gate''', '''Walnut Picket Gate''', and '''White Garden Gate''' skins were introduced during the official Year of the Carrat event in 2020.
+* The '''<span style="color:#BA74A5;">Woven - Distinguished</span> Wrought Iron Gate''', '''Antique Brass Gate''', and '''Antique Bronze Gate''' skins were introduced during the official Year of the Beefalo event in 2021.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Gingerbread Gate''' skin was introduced during the official Winter's Feast event in 2019.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Antique Brass Gate Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Antique Brass Gate'''<br>''For those who prefer security over a warm welcome.''<br>See ingame
+Antique Bronze Gate Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Antique Bronze Gate'''<br>''For those who prefer security over a warm welcome.''<br>See ingame
+Ash Picket Gate Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ash Picket Gate'''<br>''The natural wood finish adds a warm, countrified touch.''<br>See ingame
+Walnut Picket Gate Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Walnut Picket Gate'''<br>''The natural wood finish adds a warm, countrified touch.''<br>See ingame
+White Garden Gate Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>White Garden Gate'''<br>''It's as close to the pearly gates as you're going to get.''<br>See ingame
+Wrought Iron Gate Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Wrought Iron Gate'''<br>''For those who prefer security over a warm welcome.''<br>See ingame
+Gingerbread Gate Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gingerbread Gate'''<br>''Gingerbread is a surprisingly reliable building material.''<br>See ingame
+Stained Glass Gate Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Stained Glass Gate'''<br>''Letting people in is overrated.''<br>See ingame
+</gallery>
+|-|
+Wood Wall=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Walnut Bookstack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Walnut Bookstack'''<br>''The best authors can breathe life into their subjects with but a few well-chosen words.''<br>See ingame
+</gallery>
+</tabber>
+
+ Natural Object Skins 
+<tabber>
+Boulder=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Boulder Bell Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Boulder Bell'''<br>''Achieve rock-hard muscles in no time flat!''<br>See ingame
+</gallery>
+|-|
+Headstone=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Gothic Gravestone Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Gothic Gravestone'''<br>''Add these stones to create a grave atmosphere."''<br>See ingame
+Gothic Gravestone Icon 2.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Gothic Gravestone'''<br>''Add these stones to create a grave atmosphere."''<br>See ingame
+Gothic Gravestone Icon 3.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Gothic Gravestone'''<br>''Add these stones to create a grave atmosphere."''<br>See ingame
+Gothic Gravestone Icon 4.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Gothic Gravestone'''<br>''Add these stones to create a grave atmosphere."''<br>See ingame
+Sleepy Headstone Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sleepy Headstone'''<br>''The stone reads: "RIP V. Winkle."''<br>See ingame
+Sleepy Headstone Icon 2.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sleepy Headstone'''<br>''The stone reads: "RIP V. Winkle."''<br>See ingame
+Sleepy Headstone Icon 3.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sleepy Headstone'''<br>''The stone reads: "RIP V. Winkle."''<br>See ingame
+Sleepy Headstone Icon 4.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sleepy Headstone'''<br>''The stone reads: "RIP V. Winkle."''<br>See ingame
+</gallery>
+|-|
+Lureplant and Fleshy Bulb=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Plantera''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''. Its rarity was '''<span style="color:#BD4646;">Inspired - Elegant</span>''' initially, but received change in August 19, 2022.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Plantera Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Plantera'''<br>''This otherworldly predator is an equally enticing and menacing shade of pink.''<br>See ingame
+</gallery>
+|-|
+Obelisk=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Dark Pillar Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Dark Pillar'''<br>''Was that pillar there before? Have you finally gone mad?''<br>See ingame
+Enchanted Pillar Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Enchanted Pillar'''<br>''This mysterious pillar seems to grow and shrink, as if by magic.''<br>See ingame
+</gallery>
+|-|
+Rock Den=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Brooding Den Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Brooding Den'''<br>''What could reside in a place so dark and dour?''<br>See ingame
+Mystical Cavern Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Mystical Cavern'''<br>''What charming little friends might reside inside?''<br>See ingame
+</gallery>
+|-|
+Sinkhole=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fairy Ring Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fairy Ring'''<br>''What an inviting passageway, I'll bet it isn't even cursed!''<br>See ingame
+Imposing Corridor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Imposing Corridor'''<br>''This grand passageway would be equally suited to a cave or a stately old manor.''<br>See ingame
+</gallery>
+|-|
+Touch Stone=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Philosopher's Stone Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Philosopher's Stone'''<br>''They say this crystal has restorative properties... it may even bring back the dead!''<br>See ingame
+Reanimation Stone Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Reanimation Stone'''<br>''All this fuss, just to return to your gloomy little life.''<br>See ingame
+</gallery>
+|-|
+Worm Hole=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Arachnoid Wormhole Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Arachnoid Wormhole'''<br>''Experience the excitement of being eaten by a spider without the lasting consequences!''<br>See ingame
+Glow Berry Bush Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Glow Berry Bush'''<br>''I'm fairly certain that's just what Glow Berry bushes look like.''<br>See ingame
+Lureplant Wormhole Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Lureplant Wormhole'''<br>''Don't worry, it's probably not carnivorous. Probably.''<br>See ingame
+Snaggletooth Wormhole Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Snaggletooth Wormhole'''<br>''It's inviting you in with a big toothy grin!''<br>See ingame
+Nightshade Wormhole Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Nightshade Wormhole'''<br>''You hunger for darkness, and it hungers for you.''<br>See ingame
+Slimy Wormhole Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Slimy Wormhole'''<br>''There's a surprising amount of fungal slime involved in most magical adventures.''<br>See ingame
+
+</gallery>
+</tabber>
+
+ Follower Skins 
+<tabber>
+Abigail=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Ghost of Honor Abigail Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ghost of Honor'''<br>''This flower has a strong aura of fanciness.''<br>See ingame
+The Moonbound Abigail Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>The Moonbound'''<br>''This eerie flower is not of this world.''<br>See ingame
+The Nostalgic Abigail Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>The Nostalgic'''<br>''Memories are not the only things that linger.''<br>See ingame
+The Persister Abigail Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>The Persister'''<br>''Death is just a setback.''<br>See ingame
+The Triumphant Abigail Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>The Triumphant'''<br>''Something dark has taken hold...''<br>See ingame
+The Roseate Abigail Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>The Roseate'''<br>''Poor flower, plucked in its prime.''<br>See ingame
+The Verdant Abigail Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>The Verdant'''<br>''Life is so fragile, like a butterfly's wings.''<br>See ingame
+</gallery>
+Compatible skins for Abigail's Flower:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Ghost of Honor - Abigail's Flower Icon.png|'''Ghost of Honor'''<br>Abigail's Flower bound with Ghost of Honor Abigail<br>See ingame
+The Moonbound - Abigail's Flower Icon.png|'''The Moonbound'''<br>Abigail's Flower bound with The Moonbound Abigail<br>See ingame
+The Nostalgic - Abigail's Flower Icon.png|'''The Nostalgic'''<br>Abigail's Flower bound with The Nostalgic Abigail<br>See ingame
+The Persister - Abigail's Flower Icon.png|'''The Persister'''<br>Abigail's Flower bound with The Persister Abigail<br>See ingame
+The Triumphant - Abigail's Flower Icon.png|'''The Triumphant'''<br>Abigail's Flower bound with The Triumphant Abigail<br>See ingame
+The Roseate - Abigail's Flower Icon.png|'''The Roseate'''<br>Abigail's Flower bound with The Roseate Abigail<br>See ingame
+The Verdant - Abigail's Flower Icon.png|'''The Verdant'''<br>Abigail's Flower bound with The Verdant Abigail<br>See ingame
+</gallery>
+|-|
+Bernie=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Ashley Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ashley'''<br>''Willow will be so happy to see Ashley again!''<br>See ingame
+</gallery>
+|-|
+Broodling=
+* The '''<span style="color:#BD4646;">Elegant</span> Polar Broodling''' skin is only obtainable during the offical Winter's Feast event.
+* The '''<span style="color:#EE5D40;">Heirloom Elegant</span> Vampire Batling''' skin was only obtainable during offical Hallowed Nights events until 2020.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Vampire Batling Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Vampire Batling'''<br>''You'd have to be blind not to appreciate this bat's horrifying adorableness.''<br>See ingame
+Polar Broodling Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Polar Broodling'''<br>''This Broodling renounced its fiery ways... Now it's a lovely shade of blue!''<br>See ingame
+Wyvernling Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Wyvernling'''<br>''This pet's doofy lil dragon face inspires both fear and wuv.''<br>See ingame
+</gallery>
+|-|
+Chester=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Narwalrus Chester Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Narwalrus Chester'''<br>''Waddle along with your blubbery little buddy.''<br>See ingame
+Woolly Chester Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Woolly Chester'''<br>''Everywhere the Survivors trek, this lamb is sure to go.''<br>See ingame
+</gallery>
+Compatible skins for Eye Bone:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Narwalrus Chester - Eye Bone Icon.png|'''Narwalrus Eye Bone'''<br>Eye Bone bound with Narwalrus Chester<br>See ingame
+Woolly Chester - Eye Bone Icon.png|'''Woolly Eye Bone'''<br>Eye Bone bound with Woolly Chester<br>See ingame
+</gallery>
+|-|
+Ewelet=
+* The '''<span style="color:#BD4646;">Elegant</span> Snowflake Ewelet''' skin is only obtainable during the offical Winter's Feast event.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> The Lamb''' skin was introduced in the ''Cult of the Lamb Crossover'' update in 2023, as a crossover collaboration with Cult of the Lamb.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Snowflake Ewelet Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Snowflake Ewelet'''<br>''Winter doesn't seem quite as cold when you have a fleecy Ewelet by your side.''<br>See ingame
+The Lamb Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>The Lamb'''<br>''This adorable little lamb is sure to attract a following.''
+</gallery>
+|-|
+Giblet=
+* The '''<span style="color:#BD4646;">Elegant</span> Penglet''' skin is only obtainable during the offical Winter's Feast event.
+* The '''<span style="color:#BD4646;">Elegant</span> Rooslet''' skin is only obtainable during the offical Year of the Gobbler event.
+* The '''<span style="color:#92B45F;">Loyal</span> Parrotlet''' skin is available in the Klei Rewards shop for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Peliclet Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Peliclet'''<br>''Have you always wanted to have a seabird companion? Well now you peli-can!''<br>See ingame
+Pufflet Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Pufflet'''<br>''Travel the seas with your own puffin pal.''<br>See ingame
+Penglet Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Penglet'''<br>''This plump little fellow is sure to brighten even the bitterest of winter nights!''<br>See ingame
+Rooslet Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Rooslet'''<br>''If you wanted a bouncy rooster companion by your side, then you're in cluck!''<br>See ingame
+Parrotlet Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Parrotlet'''<br>''This parrot pirate is prepared for plenty of pilfering!''<br>See ingame
+</gallery>
+|-|
+Glomglom=
+* The '''<span style="color:#BD4646;">Elegant</span> Snowy Glomglom''' skin is only obtainable during the offical Winter's Feast event.
+* The '''<span style="color:#92B45F;">Loyal</span> Puft''' skin is awarded for buying the [https://store.steampowered.com/app/457140/Oxygen_Not_Included/ Oxygen Not Included] game by Klei Entertainment on Steam. Its design is taken from a [https://oxygennotincluded.gamepedia.com/Puft creature] of the same name featured in the game.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Bearded Dragon Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Bearded Dragon'''<br>''A pet as noble as he is huggable.''<br>See ingame
+Snowy Glomglom Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Snowy Glomglom'''<br>''What a precious little snowball you are, Glomglom!''<br>See ingame
+Puft Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Puft'''<br>''Seems familiar, and yet... otherworldly.''<br>See ingame
+</gallery>
+|-|
+Glommer=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fairy Glom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fairy Glom'''<br>''A fanciful look for an old friend.''<br>See ingame
+</gallery>
+Compatible skins for Glommer's Flower:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fairy Glom - Glommer's Flower Icon.png|'''Fairy Glomflower'''<br>Glommer's Flower bound with Fairy Glom<br>See ingame
+</gallery>
+|-|
+Hutch=
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Frog Prince Hutch Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Frog Prince Hutch'''<br>''The most charming amphibian you'll ever meet.''<br>See ingame
+</gallery>
+Compatible skins for Star-Sky:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Frog Prince Hutch - Star-Sky Icon.png|'''Tadpole Prince Star-Sky'''<br>Star-Sky bound with Frog Prince Hutch<br>See ingame
+</gallery>
+|-|
+Kittykit=
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Black Kittykit''' skin was introduced during the official Hallowed Nights event in 2018.
+* The '''<span style="color:#BD4646;">Elegant</span> Snowkit''' skin is only obtainable during the offical Winter's Feast event.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Black Kittykit Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Black Kittykit'''<br>''Bad luck. Good luck. Either way it's still adorable.''<br>See ingame
+Snowkit Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Snowkit'''<br>''Did this Kittykit just get cuter? (How's that even possible?!)''<br>See ingame
+</gallery>
+|-|
+Vargling=
+* The '''<span style="color:#BD4646;">Elegant</span> Arctic Vargling''' skin is only obtainable during the offical Winter's Feast event.
+* The '''<span style="color:#BD4646;">Woven - Elegant</span> Pedigree Vargling''' and '''Purebred Vargling''' skins were introduced during the official Year of the Varg event in 2018.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pedigree Vargling Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Pedigree Vargling'''<br>''This lil puppy can't see where it's going without its hair tied up. Adorable!''<br>See ingame
+Purebred Vargling Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Purebred Vargling'''<br>''This puppy has a chubby face you can't help but smush. So cute!''<br>See ingame
+Arctic Vargling Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Arctic Vargling'''<br>''Looks like this adorable little lump grew his winter coat in. Good boy, Vargling!''<br>See ingame
+</gallery>
+</tabber>
+
+ Cup 
+* The '''<span style="color:#6cc17e;">Timeless</span> Potato Cup.''' The Potato Cup was added as an exclusive item in the [https://steamcommunity.com/id/nomeconsulting/inventory/#322330 Steam inventory of the Klei developer Nome]. No other player is able to acquire the Potato Cup item. It is not known what item this skin is for and whether it can be used at all. In the incentive, he has a separate filter "Cup".  Here is what Nom himself says about the Potato Cup: "Seth, the initial designer on DST, was once at a survival camp and failed at making a fire so he had nothing to cook his raw potato with. Raw potato is not something you want to eat. So instead he carved it into a cup and used it to drink water. He told that story on stream and everyone liked it, so when the time came to start making the skin system for DST I decided I wanted to be able to put a potato cup into Seth's steam inventory. So I dug a potato out of my garden, carved it into a cup, took a photo, and made it into a steam item which was the very first DST skin (it doesn't actually do anything in the game though because  @PeterA is a big meanie)"<ref>Rhymes with Play - Klei Weekly Devcast: Ep 04 - https://youtu.be/iFzarBSGFDw?t=2979</ref><ref>https://web.archive.org/web/20211019223503/https://n4g.com/user/blogpost/indiemonth/528283</ref><ref>https://web.archive.org/web/20211019224234/https://forums.kleientertainment.com/forums/topic/109119-the-potato-cup/</ref><ref>[https://forums.kleientertainment.com/forums/topic/148296-a-host-of-really-freaking-dumb-questions/?do=findComment&comment=16430389 Nome on the forums] 22 June 2023</ref>
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Nomespotatocup.png|'''<span style="color:#6cc17e;">Timeless</span><br>Potato Cup'''<br>''Something to do with all those useless potatoes you have lying around. Stop looking like a chump drinking your water out of glasses or beefalo horns.''<br>
+</gallery>
+
+
+ Trivia
+* The Scorching Satchel's description (''Dragon flier burning bright, in the desert quite a sight. What equipment is required to quench thy fearsome scorching fires?'') is a reference to William Blake's poem ''The Tyger''.
+* The Floppy Straw Hat's description (''Be like a little British lady in your garden!'') may be a reference to the Bob's Burger's song ''[https://genius.com/Bobs-burgers-happy-crappy-place-lyrics Happy Crappy Place].''
+*The Bumble Spear used to be called the Beeyonet.
+*According to ''Rhymes with Play'' #181, the Poop Pouch backpack skin was designed by Toni.
+*In one of the default loading screens, Wendy is pictured wearing a Bigfoot-themed backpack with an Old Bell keychain. No such skin like this exists, and it is unknown if it ever will.
+* All Backpack skins used to have a unique feature where if left on the ground for too long, they would start rotting and eventually turn into Moldy Backpacks. They could still be worn and used as a normal Backpack with no extra effects.
+*The description for the Webrolly used to be "You'll never know when you arach-need one!".
+* There is an unused description for the Woolly Eye Bone, as part of the Woolly Chester skin: "It's looking a bit sheepish."
+*Banandana was originally meant to be a full item, not a skin. This was said on the ''Rhymes With Play'' stream dedicated to the update ''The Curse of the Moon Quay''.
+*Originally, there was an Emergency Exit skin for the bar, but later in [https://forums.kleientertainment.com/forums/topic/141503-game-update-513864/?tab=comments#comment-1582281 update 513864], it was merged with the Scrap Metal Boat skin for the boat. Everyone who bought this skin had it removed and, instead of the skin, they received 1,350 spools.
+*"Mind's Eye Amulet" was formerly called "Mind's Eye Life Amulet". This was done in [https://forums.kleientertainment.com/forums/topic/142959-game-update-521260/ update 521260]
+*The previous description of Mind's Eye Amulet was: "Tha best authors can breathe life into their subjects with but a  few well-chosen words."
+*Moggles 2.0 skin references the original design of Moggles
+*Initially, Moonlight Diaden skin featured a star instead of Alter's symbol. It was changed presumably due to associations with the Star of David. <ref>[https://forums.kleientertainment.com/forums/topic/148464-wigfrids-new-helm-skin-looks-a-bit-too-close-to-the-star-of-david/#comment-1641617 Tin Can on forums]: A friend of mine [who is Jewish] pointed out that the star in Wigfrid's new helm skin [which is visible in her portrait] looks a bit too close to the Star of David and it made them uncomfortable. I suggest changing the shape of the star to be something more like these. both the portrait and skin for reference. note that the resemblance is more apparent in her portrait. </ref>
+<references />
+
+ Gallery
+
+
+
+vi:Đồ Dùng
+<references />

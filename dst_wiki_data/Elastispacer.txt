@@ -1,0 +1,25 @@
+# Elastispacer
+
+|tier_text =  ()
+|stack = Does not stack
+|perk = Upgrades a Chest or Scaled Chest for infinite stacksize
+|dst = 1
+|spawnCode = "chestupgrade_stacksize"
+}}
+
+The '''Elastispacer''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It requires 4 Scrap, 2 Pure Brilliance, and 1 Enlightened Shard to craft after learning the rare Blueprint that has a chance to drop from hammering Abandoned Junk. 
+
+The Elastispacer can be used to upgrade a Chest or Scaled Chest to make a tall version of it, giving the slots infinite space without a stacksize limit.
+
+  Usage 
+
+
+
+
+
+  Trivia 
+
+*The Elastispacer was introduced in the ''Scrappy Scavengers'' update.
+
+
+Category:From Beyond

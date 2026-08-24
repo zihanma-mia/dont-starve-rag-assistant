@@ -1,0 +1,38 @@
+# Garlic Powder
+
+}}
+
+'''Garlic Powder''' is an Item exclusive to ''Don't Starve Together''. It can only be crafted by Warly in the Seasonings Tab using three Garlics at the Portable Grinding Mill.
+
+Garlic Powder can be added to Crock Pot dishes in a Portable Seasoning Station. Seasoned dishes gain the adjective ''Garlic'' before their names. After eating a seasoned dish, the player takes 33% less incoming damage. However, worn armor takes full damage. The effect lasts 4 minutes.
+
+Eating multiple dishes seasoned with Garlic Powder does not stack the effect, but resets the cooldown period.
+
+ Example 
+
+
+  Tips 
+* The damage reduction makes Garlic Powder a useful seasoning for tanking Boss Monsters.
+* This seasoning can be applied to health-restoring foods to make them doubly useful for combat situations. 
+** However, Seasoning Salt will be more effective if a player wishes to maximize health restoration.
+
+ Trivia 
+
+* Characters have quotes when the buff starts.
+
+
+* Characters have quotes for when the buff ends.
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Garlic Powder (Overlay).png|Overlay for dishes seasoned with Garlic Powder.
+Garlic Meatballs Ground.png|Dishes seasoned with Garlic Powder appear with a plate on the ground.
+</gallery>
+
+
+__NOTOC__
+pt:Pó de Alho (Garlic Powder)
+Category:Seasonings Tab
+Category:Character-Specific
+vi:Garlic Powder

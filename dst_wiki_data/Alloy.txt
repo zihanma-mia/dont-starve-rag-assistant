@@ -1,0 +1,22 @@
+# Alloy
+
+(16.67%)
+|spawnCode="alloy"}}
+
+'''Alloy''' is a resource exclusive to the ''Hamlet'' DLC. It is obtained by refining Iron Ore in a Smelter and is required for several Crafting recipes. There is a 16.67% chance to spawn a single Alloy in the Secret Bandit Camp.
+
+  Recipe 
+
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+vi:Alloy

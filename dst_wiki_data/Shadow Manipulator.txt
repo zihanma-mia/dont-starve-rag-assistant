@@ -1,0 +1,96 @@
+# Shadow Manipulator
+
+|tier        = 4
+|perk        = Unlock additional crafting recipes.
+|spawnCode   = "researchlab3"
+}}
+
+The '''Shadow Manipulator''' is the tier 2 Magic station which unlocks all of the Magic Tab recipes. It requires a Prestihatitator to prototype and costs 3 Living Logs, 1 Purple Gem, and 7 Nightmare Fuel to craft. Prototyping an Item using the Shadow Manipulator will increase Sanity by 15, like any other station.
+
+ Craftable Items and Structures 
+
+Shadow Manipulator allows the prototyping of any following items and Structures. Once prototyped, the craftables become unlocked on the Magic Tab, Refine Tab in ''Don't Starve'' or in the crafting filters in ''Don't Starve Together'' and will no longer require the player to be next to the Shadow Manipulator to craft. As the second tier magic structure, all craftables offered by Prestihatitator can also be accessed and prototyped from a Shadow Manipulator. Some character exclusive items also need to be prototyped using a Prestihatitator or a Shadow Manipulator.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Downloadable Content 
+
+In the ''Shipwrecked'' DLC, the Shadow Manipulator can be flooded.
+
+  Tips 
+
+* Chopping down a Totally Normal Tree and digging up its stump yields enough Living Logs to craft a Shadow Manipulator without the need to kill a Treeguard. However, making other items such as Dark Swords would require Living Logs.
+
+  Bugs 
+
+* In Winter, snow on top of the device disappears with the rising and falling animations (when the player is near).
+
+  Trivia 
+
+* The Shadow Manipulator was added in ''A Little Rain Must Fall'' update.
+* A Shadow Manipulator can be found in the Miner's Camp set piece.
+* The Shadow Manipulator was the tier 3 Science research lab before Science and Magic research were separated into different categories.
+* In ''Don't Starve Together'', the Clean Sweeper also used to require a Shadow Manipulator to be prototyped until March 2022 Quality of Life update where it was moved to Science Tier 2 and its recipe was changed from 6 Dark Petals and 3 Living Logs to 4 Petals and 1 Twig.
+
+  Skins
+
+
+Shadow Manipulator comes with multiple different skins it can be crafted with or later changed using a Clean Sweeper in Don't Starve Together. Ancient Sigil belongs in the Builder's Belongings Chest within the Year of the Carrat collection while Reclaimed Relic was released in the Adventurer's Belongings Chest, included with the Spring Cleaning Bundle. Both skins are of '''<span style="color:#BD4646;">Woven - Elegant</span>''' rarity and can be woven with 1350 spools, unraveled into 450 spools or obtained from Weekly Drops. Enchanted Crystal was a part of the crystalline collection wave of Twitch Stream drops and can be obtained from [https://accounts.klei.com/login?goto=https://accounts.klei.com/account/rewards Klei Rewards]. Monstrous Horror was a part of the Hollowed Nights Collection as the Twitch Stream drop of Holloween 2021.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Ancient Sigil Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Ancient Sigil'''<br>''You have the most unnerving feeling that you're being watched.''<br>See ingame
+Reclaimed Relic Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Reclaimed Relic'''<br>''Something dark seems to have taken root...''<br>See ingame
+Enchanted Crystal Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Enchanted Crystal'''<br>''Specially designed to conduct magical energy... and look very fancy.''<br>See ingame
+Monstrous Horror Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Monstrous Horror'''<br>''This evil monstrosity will aid you in bringing horror to the world.''<br>See ingame
+</gallery>
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Researchlab_4.gif|The Shadow Manipulator's animation when the player is nearby.
+bandicam 2015-06-16 14-52-19-148.jpg|A Shadow Manipulator when not close to a player.
+Burnt Shadow Manipulator.png|A burnt Shadow Manipulator from the ''Reign of Giants'' DLC.
+A Little Rain Must Fall.jpg|Shadow Manipulator as seen in the poster for ''A Little Rain Must Fall'' update.
+Dont Starve research machines gif by Kelly.gif|Dont Starve research machines gif by Kelly <ref>[https://web.archive.org/web/20150423101038/http://kellygraham.ca:80/ Web archive of Kelly Graham's blog].</ref>
+</gallery>
+
+
+
+es:Manipulador de Sombras
+ru:Теневой манипулятор
+vi:Shadow Manipulator
+Category:Prototypers
+Category:Magic Tab
+Category:Prototypers & Stations Filter
+Category:Shadow Magic Filter
+Category:Structures
+Category:Craftable Structures

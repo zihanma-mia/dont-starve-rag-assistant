@@ -1,0 +1,33 @@
+# Hot Spring
+
+(normal)<br>
+ (glassed)
+|renew = Cannot be destroyed
+|resources = &times;5,  or (20%)
+|biome = Lunar Baths
+|perk = Emit Heat (normal, bombed, glassed)<br>
+Emit light when bombed.
+|spawnCode = "hotspring"}}
+<tabber>
+|-|Normal=
+
+|-|Bombed=
+
+|-|Glassed=
+
+|-|Empty=
+
+</tabber>
+A '''Hot Spring''' is a naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''Return of Them'' and found exclusively on the Lunar Island.
+
+Bath Bombs can be thrown into a Hot Spring, which will cause the Hot Spring to emit light, heat, and steam more rapidly. During a Full Moon, all Hot Springs that have had a Bath Bomb tossed in them will change to have a Moon Glass rock in the center. Mining the Moon Glass rock will drop 5 Moon Shards and rarely a Red Gem (10%) or Blue Gem (10%). After being mined, the Hot Spring is empty and no longer emits light or heat. Empty Hot Springs refill when the moon phase changes.
+
+Hot springs will emit more Heat in Bath Bombed and Glassed Form, it will attract Saladmanders, which will turn ripe after being near the Hot Spring for enough time.
+
+  Trivia 
+
+* Hot Springs were introduced in the ''Turn of Tides'' update.
+
+
+vi:Hot Spring
+Category:Return of Them

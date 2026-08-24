@@ -1,0 +1,97 @@
+# Rugs Tab
+
+thumb|104x104px|Tab Icon.
+The '''Rugs Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab. Rugs can be rotated in multiple directions.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Rugs Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Eye Rug || 32px|link=Oinc×2 || ''"Stylish paranoia."'' || rug_round
+|-
+|colspan="4"| 
+|-
+| 32px<br>Square Throw Rug || 32px|link=Oinc×2 || ''"Compact and fringed."'' || rug_square
+|-
+|colspan="4"| 
+|-
+| 32px<br>Oval Rug || 32px|link=Oinc×2 || ''"Rose patterned."'' || rug_oval
+|-
+|colspan="4"| 
+|-
+| 32px<br>Large Rug || 32px|link=Oinc×3 || ''"Large rug, rectangular."'' || rug_rectangle
+|-
+|colspan="4"| 
+|-
+| 32px<br>Fur Throw Rug || 32px|link=Oinc×5 || ''"100% Beefalo hide."'' || rug_fur
+|-
+|colspan="4"| 
+|-
+| 32px<br>Hedgehog Rug || 32px|link=Oinc×5 || ''"A trendy floor covering."'' || rug_hedgehog
+|-
+|colspan="4"| 
+|-
+| 32px<br>Porcupus Rug || 32px|link=Oinc×10 || ''"A great status piece."'' || rug_porcupuss
+|-
+|colspan="4"| 
+|-
+| 32px<br>Hoofprint Rug || 32px|link=Oinc×5 || ''"Elegance with a dash of cute."'' || rug_hoofprint
+|-
+|colspan="4"| 
+|-
+| 32px<br>Octagon Rug || 32px|link=Oinc×5 || ''"Eight sides of comfort."'' || rug_octagon
+|-
+|colspan="4"| 
+|-
+| 32px<br>Swirl Rug || 32px|link=Oinc×5 || ''"Hypnotic."'' || rug_swirl
+|-
+|colspan="4"| 
+|-
+| 32px<br>Catcoon Rug || 32px|link=Oinc×5 || ''"Rustic."'' || rug_catcoon
+|-
+|colspan="4"| 
+|-
+| 32px<br>Rubbermat Rug || 32px|link=Oinc×5 || ''"Industrial."'' || rug_rubbermat
+|-
+|colspan="4"| 
+|-
+| 32px<br>Web Rug || 32px|link=Oinc×5 || ''"Sticky."'' || rug_web
+|-
+|colspan="4"| 
+|-
+| 32px<br>Metal Rug || 32px|link=Oinc×5 || ''"Metallurgic sophistication."'' || rug_metal
+|-
+|colspan="4"| 
+|-
+| 32px<br>Wormhole Rug || 32px|link=Oinc×5 || ''"Non-active."'' || rug_wormhole
+|-
+|colspan="4"| 
+|-
+| 32px<br>Braid Rug || 32px|link=Oinc×5 || ''"Homemade."'' || rug_braid
+|-
+|colspan="4"| 
+|-
+| 32px<br>Beard Rug || 32px|link=Oinc×5 || ''"Recycled from chin shavings."'' || rug_beard
+|-
+|colspan="4"| 
+|-
+| 32px<br>Nailbed Rug || 32px|link=Oinc×5 || ''"Prove your will power."'' || rug_nailbed
+|-
+|colspan="4"| 
+|-
+| 32px<br>Crime Rug || 32px|link=Oinc×5 || ''"Don't ask."'' || rug_crime
+|-
+|colspan="4"| 
+|-
+| 32px<br>Soccer Rug || 32px|link=Oinc×5 || ''"Geometric luxury."'' || rug_tiles
+|-
+|colspan="4"| 
+|}
+
+Category:Crafting Tabs

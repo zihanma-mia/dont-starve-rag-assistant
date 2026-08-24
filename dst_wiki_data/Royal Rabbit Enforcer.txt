@@ -1,0 +1,20 @@
+# Royal Rabbit Enforcer
+
+|drops =  (19%)<br> (19%)<br> (19%)<br> (19%)<br> (25%)
+|spawnCode = "rabbitkingminion_bunnyman"
+|scrapbook = The Rabbit King commands with a Royal decree, your presence be removed no matter your plea.
+}}
+
+The '''Royal Rabbit Enforcers''' are hostile mobs exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. They are a variant of Bunnymen summoned by the Wrathful Rabbit King. If there are less than 3 Royal Rabbit Enforcers within a time period of 60 seconds, the King will summons more Enforcers. When the Wrathful Rabbit King is put to sleep, the Royal Rabbit Enforcers will lose aggro. After the King dies, they leave.
+
+During Acid Rain, the attack damage and movement speed of the Royal Rabbit Enforcers is reduced by 15%, while the damage taken is increased by 25%. 
+
+
+  Trivia 
+
+* The Royal Rabbit Enforcers were introduced in the ''Depths of Duplicity'' update.
+
+
+Category:From Beyond
+Category:Hostile Creatures
+Category:Sanity Loss

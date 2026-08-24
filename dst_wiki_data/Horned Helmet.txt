@@ -1,0 +1,41 @@
+# Horned Helmet
+
+The '''Horned Helmet''' is a wearable Armor Item exclusive to the ''Shipwrecked'' DLC, crafted in the Fight Tab. It requires 1 Horn, 4 Seashells and 1 Rope to craft and an Alchemy Engine to prototype. It has 600 durability, absorbs 85% of physical damage, and protects against Poison from physical contact, for example by being hit by a Poison Snake, a Poison Mosquito, a Spider Warrior or a Yellow Crocodog. It also grants 35% Wetness resistance.
+
+  Trivia
+* Horned Helmets were introduced in the ''Release the Quacken'' update.
+
+  Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Horned Helmet Wilson.png|Wilson wearing a Horned Helmet.
+Horned Helmet Willow.png|Willow wearing a Horned Helmet.
+Horned Helmet Wolfgang.png|Wolfgang wearing a Horned Helmet.
+Horned Helmet Wendy.png|Wendy wearing a Horned Helmet.
+Horned Helmet WX-78.png|WX-78 wearing a Horned Helmet.
+Horned Helmet Wickerbottom.png|Wickerbottom wearing a Horned Helmet.
+Horned Helmet Woodie.png|Woodie wearing a Horned Helmet.
+Horned Helmet Wes.png|Wes wearing a Horned Helmet.
+Horned Helmet Maxwell.png|Maxwell wearing a Horned Helmet.
+Horned Helmet Wagstaff.png|Wagstaff wearing a Horned Helmet.
+Horned Helmet Wigfrid.png|Wigfrid wearing a Horned Helmet.
+Horned Helmet Webber.png|Webber wearing a Horned Helmet.
+Horned Helmet Walani.png|Walani wearing a Horned Helmet.
+Horned Helmet Warly.png|Warly wearing a Horned Helmet.
+Horned Helmet Wilbur.png|Wilbur wearing a Horned Helmet.
+Horned Helmet Woodlegs.png|Woodlegs wearing a Horned Helmet.
+Horned Helmet Wilba.png|Wilba wearing a Horned Helmet.
+Horned Helmet Wormwood.png|Wormwood wearing a Horned Helmet.
+Horned Helmet Wheeler.png|Wheeler wearing a Horned Helmet.
+</gallery>
+
+
+__NOTOC__
+Category:Armor
+Category:Hats
+Category:Water Resistant
+Category:Fight Tab
+Category:Limited use
+Category:Non-Flammable
+Category:Science
+Category:Craftable Items
+Category:Equipable Items

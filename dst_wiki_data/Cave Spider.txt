@@ -1,0 +1,97 @@
+# Cave Spider
+
+|damage = 20
+|sanitydrain = |Webber = 0}}
+|walkSpeed = 3
+|runSpeed = 5
+|attackPeriod = 3
+|spawnCode = "spider_hider"
+|specialAbility = Can hide in their shell which absorbs 75% damage
+|spawnFrom = 42px|link=Spilagmite 32px|link=Relic 28px|link=Ancient Pseudoscience Station(30px|link=Hammer)
+|drops = '''24px|link=Monster Meat50% or 24px|link=Silk25% or 24px|link=Spider Gland25%'''
+|sanityauraAsWebber = 0
+}}
+
+'''Cave Spiders '''are a Cave-dwelling type of Spider which have a shell-like carapace which they can close to hide and protect themselves from damage. They spawn from Spilagmites along with Spitters. They have one large red eye and a gaping maw with the shell making up their 'head'. Like the Spitter, Cave Spiders will emit low pitched roars, as opposed to the other spiders' high pitched gurgling growls.
+__NOTOC__
+  Hunting 
+Cave Spiders differ from other Spiders because of their shell-armor. After two hits, they will close up the shell which absorbs 75% of damage. After a few seconds, they will open their shell and begin to attack again, at which point they are vulnerable. These Spiders can be stunlocked while they are out of the shell and will stay inside as long as they are being attacked, which means they are relatively easy to kill with patience.
+
+Cave Spiders will follow the character when wearing the Spiderhat. However, caution must be taken as the combination of the Spiderhat and multiple spider followers can drastically decrease Sanity, which can be difficult to manage since it is always considered Night underground. Also, it is important to watch the Spiderhat's durability level as the Cave Spiders and Spitters will become hostile when it runs out.
+
+Below is the number of hits it takes with each weapon to kill Cave Spiders when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+
+ 
+! sab="480" |
+! sab="483" |
+! sab="483" |
+! sab="481" | 
+
+ 
+
+ 
+! sab="482" |
+! sab="483" |
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''36'''
+| sab="506" |'''12'''
+| sab="509" |'''9'''
+| sab="512" |'''6'''
+| sab="515" |'''5'''
+| sab="518" |'''4'''
+| sab="524" |'''3-6'''
+| sab="524" |'''3 or 4'''
+| sab="521" |'''3'''
+| sab="521" |'''2'''
+| sab="521" |'''1'''
+|}
+
+  Tips 
+*Be aware that Spilagmites will also spawn Spitters. Spilagmites can be mined to keep the spiders from respawning.
+*Wolfgang can easily kill Cave Spiders with 3 hits from a Spear or 2 hits from a Tentacle Spike or Dark Sword. Dealing with Cave Spiders (as well as many other enemies) as a Werebeaver means one bite does the same damage as a hit from a Tentacle Spike.
+*It is recommended that players equip a Miner Hat while fighting these creatures. It allows the player to see other mobs that might be attacking. Alternatively dropping one or more Lanterns in the area you're fighting is also effective, or better still aim to fight in an area that's already lit up naturally (e.g. by Light Flowers).
+*Bunnymen are hostile to Cave Spiders and other underground monsters. It is therefore useful to lure Cave Spiders into Bunnyman villages.
+*Cave Spiders will attack Rock Lobsters on sight, which will almost always end with a Cave Spider loss because an average Rock Lobster can easily kill a Cave Spider in few hits without much damage to itself.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+spidershell.png|Cave Spider in its shell.
+shelspidereye.png|The spider's eye will glow a bit when in the dark.
+Poor Wilson.png|Wilson about to be attacked by a Cave Spider.
+Frozen Cave Spider.png|A frozen Cave Spider.
+Eat.png|Cave Spider eating.
+Scared.png|A scared Cave Spider.
+Sleeping.png|A Cave Spider sleeping.
+Dead Cave Spider.png|A dead Cave Spider.
+RWP 281 Happy Spiders concept art.png|Happy Cave Spider concept art from ''Rhymes With Play'' #281.
+</gallery>
+
+
+es:Araña de Cueva
+fr:araignée des caves
+Category:Spiders
+Category:Hostile Creatures
+Category:Followers
+Category:Monsters
+Category:Sanity Loss
+Category:Nocturnals
+Category:Cave Creatures
+Category:Hiders

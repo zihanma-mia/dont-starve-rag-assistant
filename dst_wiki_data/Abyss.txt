@@ -1,0 +1,53 @@
+# Abyss
+
+thumb
+
+The '''Abyss''' acts as a barrier, as opposed to biomes, much like the Ocean. No living thing can cross the abyss, even flying mobs like Batilisks. (Only in )
+
+It is only present in Caves and Ruins in Sandbox Mode, and in Chapter 6 of Adventure Mode.
+
+Objects that are situated very close to the abyss may drop their items in this endless pit, and aside from glitched objects, they will fall into the depths and be irretrievable.
+
+Unlike its surface counterpart, the Ocean, which can spawn Pengulls, the Abyss currently doesn't spawn any mobs.
+
+  Don’t Starve Together 
+In ''Don't Starve Together'', walking on top of the abyss (with the use of exploits or console commands) will result in falling down and return back to the nearest land, much like drowning when a boat breaks. This mechanic has been introduced some time ago, to stop players reaching to the Atrium, Labyrinth or Ancient Archive using a Wood Gate, as this allowed for an safe and time-efficient method of travel, avoiding most dangers of the ruins. In compensation, the Spelunker's Bridge Kit has been added to allow similar results, but not specifically for those 3 biomes.
+
+Mobs that can fly or hover over the ocean, will not fall down when standing over the abyss.
+
+Mobs that can fly over the abyss:
+
+* Batilisk
+* Shriek
+* Gestalt and Greater Gestalt
+* Crawling Horror, Terrorbeak (will turn to Terrorclaw)
+
+Mobs that do not appear in the cave but can also fly over the abyss:
+
+* Bee queen, Grumble Bee, Bee
+* Eye of Terror, Twins of Terror
+* Malbatross
+* Mosquito
+* Glommer
+* Cookie Cutter (does not fall down)
+* Flying Critters (land based critters will fall down and respawn at land)
+* Shadow Rook/Bishop (cannot cross but are able to teleport, if the player is on the abyss)
+
+  Trivia 
+* In the early versions of the Caves, terrain was limited by walls instead of the abyss.
+* If a boat is spawned on the abyss using console command, it will function and behave, as if it were on the ocean. Dropping items on a boat or if the boat breaks, will be lost to the abyss.
+** This basically means that the abyss shares similar mechanics of the ocean.
+
+  Bugs 
+* Items that drop in the Abyss will make a splash animation as if it were made of water.
+* Naturally spawning entities such as mushrooms can sometimes spawn in the abyss.
+* There have been instances of Flotsam spawning in the abyss of the caves.
+* It is possible to hover over the Abyss by approaching the edge at high speeds (40+). However, the speed required to achieve this cannot be legitimately obtained.
+
+  Gallery 
+<gallery>
+File:Boat abyss.jpg|A boat floating on the abyss. it functions just like being on an ocean
+</gallery>
+vi:Abyss
+es:Abismo
+Category:Gameplay

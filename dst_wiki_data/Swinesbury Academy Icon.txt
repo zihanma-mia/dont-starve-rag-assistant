@@ -1,0 +1,4 @@
+# Swinesbury Academy Icon
+
+#redirect Pig_Shops#Swinesbury_Academy
+__STATICREDIRECT__

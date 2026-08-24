@@ -1,0 +1,721 @@
+# Head Skins
+
+*The '''<span style="color:#EE5D40;">Heirloom Elegant</span> Halloween Costumes''' skins were only obtainable during official Hallowed Nights events until 2020.
+*The '''<span style="color:#B49400;">Event</span> Halloween Costumes''' skins correspond to the complete Halloween Costumes Sets consisting of the Head and Outfit skins. They do not drop normally. Instead, they are usable by everyone during the official Hallowed Nights event. The Pig King will give out more Halloween Candy per trade if the player is wearing a costume skin during the event.
+*The '''<span style="color:#BD4646;">Woven - Elegant</span> The Gladiator''' and '''The Magmatic''' skins were introduced during the official The Forge event in 2017 and 2018, respectively.
+*The '''<span style="color:#B49400;">Event</span> The Challenger''' skins do not drop normally. Instead, they are usable by everyone during the official The Forge event.
+*The '''<span style="color:#BD4646;">Woven - Elegant</span> The Snowfallen''' skins were introduced during the official Winter's Feast event in 2017.
+*The '''<span style="color:#BD4646;">Woven - Elegant</span> The Verdant''' skins were introduced during the official Year of the Varg event in 2018.
+*The '''<span style="color:#BD4646;">Woven - Elegant</span> The Victorian''' skins were introduced during the official The Gorge event in 2018.
+*The '''<span style="color:#B49400;">Event</span> The Culinarian''' skins do not drop normally. Instead, they are usable by everyone during the official The Gorge event.
+**'''<span style="color:#BA74A5;">Distinguished</span>''' Body skin versions of the Culinarian skins were introduced in the ''Troubled Waters'' update. They can be obtained in the weekly drops, daily drops, or purchased/sold through the Steam Marketplace.
+*The '''<span style="color:#BD4646;">Woven - Elegant</span> Hallowed Nights''' skins were introduced during the official Hallowed Nights event in 2018 and 2019.
+*The '''<span style="color:#BD4646;">Woven - Elegant</span> The Contender''' skins were introduced during the official Year of the Pig King event in 2019.
+*The '''<span style="color:#BD4646;">Woven - Elegant</span> The Merrymaker''' skins were introduced during the official Winter's Feast event in 2019.
+
+Wilson
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Wilson'''<br>''Formal Wilson is unhappy Wilson.''<br>See ingame
+The Survivor Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wilson'''<br>''As a scientist, Wilson is well equipped to investigate the natural world.''<br>See ingame
+The Triumphant Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wilson'''<br>''Wilson has learned the science of shadows.''<br>See ingame
+Piggsbury Mask Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Piggsbury Mask'''<br>''Wilson usually forgets to put a costume together until the last moment. He's always busy experimenting.''<br>See ingame
+Wilson_pigguard_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Guardian Pig Costume'''<br>''Piggsbury Costume''<br>See ingame
+The Gladiator Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wilson'''<br>''Wilson is willing to take on any challenger.''<br>See ingame
+The Challenger Wilson Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wilson'''<br>''This wouldn't be the first time Wilson's had to fight off a goon or two.''<br>See ingame
+The Roseate Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wilson'''<br>''Who knew rose dye was so permanent?''<br>See ingame
+The Snowfallen Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wilson'''<br>''The chill of the first frost of winter has beset poor Wilson.''<br>See ingame
+The Verdant Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wilson'''<br>''A scientist must be prepared to get their hands dirty from time to time.''<br>See ingame
+The Victorian Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wilson'''<br>''Wilson is a major advocate of the health benefits of leeches.''<br>See ingame
+The Culinarian Wilson Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wilson'''<br>''Wilson's had a lot of experience cooking with found ingredients.''<br>See ingame
+The Mad Scientist Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Mad Scientist<br>Wilson'''<br>''Watch out! He knows SCIENCE and he's not afraid to use it.''<br>See ingame
+The Magmatic Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wilson'''<br>''Ready for the b-assault.''<br>See ingame
+The Merrymaker Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wilson'''<br>''Wilson is all dressed up for the holly days.''<br>See ingame
+The Moonbound Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wilson'''<br>''Wilson doesn't just moonlight as a scientist, he's determined to be a star in his field.''<br>See ingame
+The Masquerader Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Wilson'''<br>''This gentleman has carefully chosen each element of his outfit to get a strong reaction.''<br>
+The Barber Wilson Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Barber'''<br>''Some might find this barber's methods a bit too experimental for their taste.''<br>See ingame
+</gallery>
+
+Willow
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Willow'''<br>''Willow prefers events that include bonfires or fireworks.''<br>See ingame
+The Survivor Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Willow'''<br>''Willow is taming the wilderness with fire.''<br>See ingame
+The Triumphant Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Willow'''<br>''Willow enjoys flickering flames of inky blackness.''<br>See ingame
+Willowfly Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Willowfly Head'''<br>''Willow would dress like this every day if she could.''<br>See ingame
+Willow_dragonfly_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Dragonfly Costume'''<br>''Willowfly Costume''<br>See ingame
+The Gladiator Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Willow'''<br>''Willow will reduce this ring to cinders.''<br>See ingame
+The Challenger Willow Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Willow'''<br>''Willow was never one to be pushed around.''<br>See ingame
+The Roseate Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Willow'''<br>''Willow was always a bit prickly. Now she's just moreso.''<br>See ingame
+The Snowfallen Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Willow'''<br>''Coldfire is Willow's favorite type of fire... After hot fire, warm fire, tepid fire, and vaguely lukewarm fire.''<br>See ingame
+The Verdant Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Willow'''<br>''Willow's idea of a harvest mostly revolves around gathering kindling.''<br>
+The Victorian Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Willow'''<br>''Willow doesn't just play with matches... she also peddles them.''<br>See ingame
+The Culinarian Willow Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Willow'''<br>''Chef Willow is a grease fire waiting to happen.''<br>See ingame
+The Woeful Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Woeful<br>Willow'''<br>''Willow can't be bothered to try to look nice.''<br>See ingame
+The Magmatic Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Willow'''<br>''Willow has never been so at home.''<br>See ingame
+The Merrymaker Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Willow'''<br>''Willow is ready to roast some chestnuts... and anything else she can get her hands on, really.''<br>See ingame
+The Swashbuckler Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Willow'''<br>''It would be wise to keep Willow far away from the ship's gunpowder stores.''<br>See ingame
+The Masquerader Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Willow'''<br>''This masked party-goer has a dangerous spark in her eyes...''<br>See ingame
+The Moonbound Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Willow'''<br>''Flames burn brightest on the darkest of nights.''
+The Forlorn Doll Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Forlorn Doll<br>Willow'''<br>''This once-sweet doll was abandoned by her child and has since become a vessel of bitterness and resentment.''<br>See ingame
+</gallery>
+</center>
+
+Wolfgang
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Wolfgang'''<br>''Wolfgang enjoys formal dinners: the food is usually excellent.''<br>See ingame
+The Survivor Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wolfgang'''<br>''In the wilderness, only the mighty survive.''<br>See ingame
+The Triumphant Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wolfgang'''<br>''Wolfgang is even mightier than usual.''<br>See ingame
+MacWolf Bald Cap Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>MacWolf Bald Cap'''<br>''It seems a shame to hide such luxurious hair.''<br>See ingame
+Wolfgang_walrus_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>MacTusk Costume'''<br>''MacWolf Costume''<br>See ingame
+The Gladiator Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wolfgang'''<br>''This look suits Wolfgang, and he knows it.''<br>See ingame
+The Challenger Wolfgang Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wolfgang'''<br>''Wolfgang's no stranger to the art of pugilism.''<br>See ingame
+The Roseate Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wolfgang'''<br>''This moustache doesn't tickle, it prickles.''<br>See ingame
+The Snowfallen Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wolfgang'''<br>''Wolfgang enjoys passing cold winter nights around a fire with loved ones.''<br>See ingame
+The Verdant Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wolfgang'''<br>''Wolfgang thinks he looks rather nice in green.''<br>See ingame
+The Victorian Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wolfgang'''<br>''Pugilism is a gentleman's sport.''<br>See ingame
+The Culinarian Wolfgang Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wolfgang'''<br>''Wolfgang can't relax unless all of his friends are well fed.''<br>See ingame
+The Magmatic Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wolfgang'''<br>''Wolfgang is magnanimous and magmatic.''<br>See ingame
+The Wolfman Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Wolfman<br>Wolfgang'''<br>''Wolfgang is ready for a howling good Hallowed Nights.''<br>See ingame
+The Giant Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Giant<br>Wolfgang'''<br>''Wolfgang's stepping into the ring!''<br>See ingame
+The Swashbuckler Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Wolfgang'''<br>''Wolfgang knows how to pull his own weight on a pirate ship.''<br>See ingame
+The Moonbound Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wolfgang'''<br>''Wolfgang is fully prepared to carry the weight of lunar leadership on his shoulders.''<br>
+
+The Archaic Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Archaic<br>Wolfgang'''<br>''Wolfgang's physique might have inspired a statue or two in Ancient times.''<br>
+
+The Incredible Strongman Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Incredible Strongman<br>Wolfgang'''<br>''Come one, come all, to witness the might of the incredible Strongman!''<br>See ingame
+</gallery>
+
+Wendy
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant /<br><span style="color:#EE5D40;">Heirloom Elegant</span></span><br>Guest of Honor<br>Wendy'''<br>''Wendy is not cheered by party games.''<br>See ingame
+The Survivor Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wendy'''<br>''Wendy is actually pretty good at surviving.''<br>See ingame
+The Triumphant Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wendy'''<br>''Wendy has always been comfortable with darkness.''<br>See ingame
+Wendyflower Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Wendyflower Head'''<br>''Wendy quite fancies this hair color.''<br>See ingame
+Lureplant Costume Icon.png|'''<span style="color:#B49400;">Event</span><br>Lureplant Costume'''<br>''Wendyflower Costume''<br>See ingame
+The Gladiator Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wendy'''<br>''Wendy's hidden ruthlessness needed only slight provocation to show itself.''<br>See ingame
+The Challenger Wendy Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wendy'''<br>''If Wendy is to succumb to death, she'll do so on her own terms.''<br>See ingame
+The Roseate Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wendy'''<br>''A dark crimson rose represents mourning.''<br>See ingame
+The Snowfallen Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wendy'''<br>''Wendy feels cold and ephemeral as season's first fallen snowflake.''<br>See ingame
+The Verdant Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wendy'''<br>''Wendy used to love reading fairy tales with her sister.''<br>See ingame
+The Victorian Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wendy'''<br>''Wendy is the queen of strict, socially mandated mourning practices.''<br>See ingame
+The Culinarian Wendy Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wendy'''<br>''Wendy's not had much kitchen experience, but she’s willing to learn.''<br>See ingame
+The Supernatural Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Supernatural<br>Wendy'''<br>''Wendy's supernatural powers makes her a supernatural hero. Or villain.''<br>See ingame
+The Magmatic Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wendy'''<br>''Wendy, like Abigail, will rise from the ashes.''<br>See ingame
+The Moonbound Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wendy'''<br>''The cold, dark void of space seems to suit Wendy alarmingly well.''<br>See ingame
+The Nostalgic Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Nostalgic<br>Wendy'''<br>''These clothes were left behind, like Wendy herself.''<br>See ingame
+The_Merrymaker_Wendy_Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wendy'''<br>''Despite her dour demeanor, Wendy has a soft spot for the holidays.''<br>
+</gallery>
+WX-78
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>WX-78'''<br>''ERROR: DO NOT RECOGNIZE COMMAND "MOUSTACHE.TWIRL"''<br>See ingame
+The Survivor WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>WX-78'''<br>''Exposure to the elements causes corrosion.''<br>See ingame
+The Triumphant WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>WX-78'''<br>''This robot was evil before. Now they're double evil.''<br>See ingame
+Rookiebot Headplate Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Rookiebot Headplate'''<br>''The welding on this costume took AGES.''<br>See ingame
+Wx78_rhinorook_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Rook Costume'''<br>''Rookiebot Costume''<br>See ingame
+The Gladiator WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>WX-78'''<br>''WX-78's transformation into an organic killing machine proves all dreams are possible, if you only believe.''<br>See ingame
+The Challenger WX-78 Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>WX-78'''<br>''Few things get them more excited than the prospect of destroying fleshlings.''<br>See ingame
+The Roseate WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>WX-78'''<br>''The organics have inextricably grown on WX-78... Regrettable.''<br>See ingame
+The Snowfallen WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>WX-78'''<br>''This frozen automaton cares for nothing but cold hard logic.''<br>See ingame
+The Verdant WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>WX-78'''<br>''WX-78 has become a solar powered robot.''<br>See ingame
+The Victorian WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>WX-78'''<br>''These are their diving gears.''<br>See ingame
+The Culinarian WX-78 Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>WX-78'''<br>''WX-78 must have some utensil addons somewhere around here.''<br>See ingame
+The Unfinished WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Unfinished<br>WX-78'''<br>''A partially constructed automaton.''<br>See ingame
+The Magmatic WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>WX-78'''<br>''WX-78 is big on incineration.''<br>See ingame
+The Midori Roboto WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Midori Roboto<br>WX-78'''<br>''You don't want to meet these cold mechanical eyes in the ring.''<br>See ingame
+The Merrymaker WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>WX-78'''<br>''WX-78 has oft been accused of acting wooden during the holidays.''<br>See ingame
+The Moonbound WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>WX-78'''<br>''Cold. Lifeless. Perfect.''<br>See ingame
+The Experiment WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Experiment<br>WX-78'''<br>''A bolt of lightning has brought this mechanical menace... to life!''<br>See ingame
+</gallery>
+
+Wickerbottom
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Wickerbottom'''<br>''Since Wickerbottom doesn't sleep, she can dance all night.''<br>See ingame
+The Survivor Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wickerbottom'''<br>''Those with knowledge are good at making do in difficult circumstances.''<br>See ingame
+The Triumphant Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wickerbottom'''<br>''A librarian knows how to watch from the shadows.''<br>See ingame
+Ms. Voltbottom Antlers Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Ms. Voltbottom Antlers'''<br>''An elegant costume for an elegant woman.''<br>See ingame
+Wickerbottom_lightninggoat_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Volt Goat Costume'''<br>''Ms. Voltbottom Costume''<br>See ingame
+The Gladiator Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wickerbottom'''<br>''Wickerbottom adapted to life in the arena with grace and ease.''<br>See ingame
+The Challenger Wickerbottom Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wickerbottom'''<br>''Wickerbottom is not opposed to self defense, should the occasion call for it.''<br>See ingame
+The Roseate Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wickerbottom'''<br>''Now duel for the rose queen's amusement.''<br>See ingame
+The Snowfallen Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wickerbottom'''<br>''It would be wise not to get on the queen of winter's bad side.''<br>See ingame
+The Verdant Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wickerbottom'''<br>''If knowledge of medicinal herbs and natural remedies makes one a witch, Wickerbottom fits the bill.''<br>
+The Victorian Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wickerbottom'''<br>''How did Ms. Wickerbottom accrue her fortune? Perhaps you should mind your own business.''<br>See ingame
+The Culinarian Wickerbottom Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wickerbottom'''<br>''Wickerbottom has several cookbooks for just such an occasion.''<br>See ingame
+The Bewitched Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Bewitched<br>Wickerbottom'''<br>''Wickerbottom the Spider Witch is here to spin you a yarn... or maybe a web.''<br>See ingame
+The Magmatic Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wickerbottom'''<br>''Wickerbottom saves her wrath for those who ignore the Dewey Decimal System.''<br>See ingame
+The Merrymaker Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wickerbottom'''<br>''You think organizing a Winter's Feast party is hard? Try working in a public library.''<br>See ingame
+The Moonbound Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wickerbottom'''<br>''The moon has allowed Wickerbottom to see things from a new perspective.''<br>See ingame
+The Nom de Plume Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Nom de Plume<br>Wickerbottom'''<br>''Wickerbottom might have penned a novella or two, back in her wilder days.''<br>See ingame
+</gallery>
+Woodie
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Woodie'''<br>''Woodie puts bear fat in his hair when he goes out.''<br>See ingame
+The Survivor Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Woodie'''<br>''Woodie looks like he's turning into a tree.''<br>See ingame
+The Triumphant Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Woodie'''<br>''The shadow realm is pretty much the same as here, just darker.''<br>See ingame
+Woodguard Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Woodguard Head'''<br>''Woodie will have twigs stuck in his beard for weeks. Not that that's unusual.''<br>See ingame
+Woodie_treeguard_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Treeguard Costume'''<br>''Woodguard Costume''<br>See ingame
+The Gladiator Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Woodie'''<br>''Woodie is a wild man in the arena.''<br>See ingame
+The Challenger Woodie Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Woodie'''<br>''It's best not to mess with a man and his axe.''<br>See ingame
+The Roseate Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Woodie'''<br>''Woodie tends his own garden more often than he tends his own hair.''<br>See ingame
+The Snowfallen Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Woodie'''<br>''Woodie feels quite at home surrounded by snow-capped mountains.''<br>See ingame
+The Verdant Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Woodie'''<br>''All Woodie needs is the sun, the rain, and his favourite tree seeds.''<br>See ingame
+The Victorian Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Woodie'''<br>''Woodie's wilderness survival comes in handy in the great North.''<br>See ingame
+The Culinarian Woodie Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Woodie'''<br>''Woodie's not beyond using an axe in the kitchen.''<br>See ingame
+The Tree Hugger Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Tree Hugger<br>Woodie'''<br>''Woodie's Hallowed Nights costume is tie die for.''<br>See ingame
+The Magmatic Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Woodie'''<br>''Nothing but wood under Woodie's hood.''<br>See ingame
+The Merrymaker Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Woodie'''<br>''And lo he passes, the icy warden of the winter woods.''<br>See ingame
+The Swashbuckler Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Woodie'''<br>''It'll be smooth sailing, as long as he doesn't sail under a full moon.''<br>See ingame
+The Masquerader Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Woodie'''<br>''A refined gentleman, or a wolf in sheep's clothing?''<br>See ingame
+
+The Archaic Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Archaic<br>Woodie'''<br>''Some might say that Woodie's fashion sense is stuck in the Stone Age.''<br>
+
+The Team Player Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Team Player<br>Woodie'''<br>''Woodie will never pass up an opportunity to hit the ice.''<br>See ingame
+</gallery>
+
+Wes
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Wes'''<br>''Formal Wes requires extra pomade.''<br>See ingame
+The Survivor Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wes'''<br>''Even mimes can fight if confronted with a monster.''<br>See ingame
+The Triumphant Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wes'''<br>''The sun is too bright. It blots out the darkness.''<br>See ingame
+Wesdrake Makeup Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Wesdrake Makeup'''<br>''What's the sound of one mandrake meeping?''<br>See ingame
+Wes_mandrake_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Mandrake Costume'''<br>''Wesdrake Costume''<br>See ingame
+The Gladiator Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wes'''<br>''Beware the battle mime.''<br>See ingame
+The Challenger Wes Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wes'''<br>''Wes is quiet, but not meek.''<br>See ingame
+The Roseate Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wes'''<br>''Wes always felt his rosy cheeks were his best feature.''<br>See ingame
+The Snowfallen Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wes'''<br>''This spritely fellow is ready to get up to some chilly hijinks.''<br>See ingame
+The Verdant Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wes'''<br>''Wes is an avid landscape painter in his downtime.''<br>See ingame
+The Victorian Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wes'''<br>''The sweep's work is quite grueling. He'd prefer not to talk about it.''<br>See ingame
+The Culinarian Wes Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wes'''<br>''Wes knows a meal is good when the whole table eats in silence.''<br>See ingame
+The Pierrot Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Pierrot<br>Wes'''<br>''A hopelessly romantic clown.''<br>See ingame
+The Magmatic Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wes'''<br>''By day, a French mime dandy. By night, a formidable swordsmime.''<br>See ingame
+The Lover Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Lover<br>Wes'''<br>''Wes is the ultimate babyface.''<br>See ingame
+The Merrymaker Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wes'''<br>''Wes is looking his best elf self.''<br>See ingame
+The Swashbuckler Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Wes'''<br>''Wes is a natural at finding treasure chests... unfortunately, they all seem to be invisible.''<br>See ingame
+The Masquerader Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Wes'''<br>''This poor party guest seems too shy to join in any conversation.''<br>See ingame
+The Moonbound Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wes'''<br>''Wes has been elevated from common fool to lunar liege.''
+The Fool Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Fool<br>Wes'''<br>''Keeping the Survivors' spirits up is a fool's errand... so naturally, the job falls to Wes.''<br>See ingame
+</gallery>
+</center>
+
+Maxwell
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Maxwell'''<br>''Against all possible odds Maxwell has become even more dapper.''<br>See ingame
+The Survivor Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Maxwell'''<br>''This is Maxwell, the intrepid explorer.''<br>See ingame
+The Untriumphant Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Untriumphant<br>Maxwell'''<br>''Before it all went so wrong...''<br>See ingame
+Krampwell Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Krampwell Head'''<br>''Wortox is less than impressed with Maxwell's choice of costume.''<br>See ingame
+Waxwell_krampus_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Krampus Costume'''<br>''Krampwell Costume''<br>See ingame
+The Gladiator Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Maxwell'''<br>''Maxwell is both dark AND brooding.''<br>See ingame
+The Challenger Maxwell Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Maxwell'''<br>''Maxwell believes this look to be quite intimidating.''<br>See ingame
+The Roseate Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Maxwell'''<br>''Ladies and gentlemen, a round of applause for our lovely assistant.''<br>See ingame
+The Snowfallen Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Maxwell'''<br>''This venture capitalist's assets are completely frozen.''<br>See ingame
+The Verdant Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Maxwell'''<br>''Maxwell is capable of tapping into many magical energies, including those of the natural world.''<br>See ingame
+The Victorian Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Maxwell'''<br>''Money and affluence have gone straight to this gentleman's head.''<br>See ingame
+The Culinarian Maxwell Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Maxwell'''<br>''Maxwell is ready to roll up his sleeves and get cooking.''<br>See ingame
+The Vampiric Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Vampiric<br>Maxwell'''<br>''The garb of a blood-sucking monster seems to suit him quite well.''<br>See ingame
+The Magmatic Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Maxwell'''<br>''Maxwell's rage has split him in two.''<br>See ingame
+The Merrymaker Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Maxwell'''<br>''Some hearts never thaw.''<br>See ingame
+The Moonbound Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Maxwell'''<br>''Power really changes some people.''<br>See ingame
+The Masquerader Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Maxwell'''<br>''This melancholic mystery man keeps slinking off to find dark corners to brood in.''<br>
+The Dark Wizard Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Dark Wizard<br>Maxwell'''<br>''Years spent steeped in dark magic have left Maxwell looking rather... wizened.''<br>See ingame
+</gallery>
+
+Wigfrid
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Wigfrid'''<br>''She resembles a Visigothic princess.''<br>See ingame
+The Survivor Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wigfrid'''<br>''A warrior cannot eat until she defeats some meat.''<br>See ingame
+The Triumphant Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wigfrid'''<br>''Go to the dark side and be on top of the world.''<br>See ingame
+Deerfrid Mask Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Deerfrid Mask'''<br>''Wigfrid chose to be one of her favorite foes to battle for Hallowed Nights.''<br>See ingame
+Wathgrithr_deerclops_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Deerclops Costume'''<br>''Deerfrid Costume''<br>See ingame
+The Gladiator Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wigfrid'''<br>''The question was never IF Wigfrid would master the ring, but when.''<br>See ingame
+The Challenger Wigfrid Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wigfrid'''<br>''Wigfrid was born for the arena.''<br>See ingame
+The Roseate Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wigfrid'''<br>''Wigfrid was born for the part of Red Queen.''<br>See ingame
+The Snowfallen Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wigfrid'''<br>''This warrior is prepared to battle even the most brutal winters.''<br>See ingame
+The Verdant Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wigfrid'''<br>''Wigfrid would fight to her last breath to protect the spirit of the forest.''<br>See ingame
+The Victorian Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wigfrid'''<br>''It seems Ms. Wigfrid can connect to the poetry of any tragedy.''<br>See ingame
+The Culinarian Wigfrid Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wigfrid'''<br>''Wigfrid has many pot roasts in her future.''<br>See ingame
+The Straw-Stuffed Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Straw-Stuffed<br>Wigfrid'''<br>''Wigfrid fears nothing with a head full of stuffing.''<br>See ingame
+The Magmatic Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wigfrid'''<br>''Wigfrid is ready for Ragnarok.''<br>See ingame
+The Ultimate Performer Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Ultimate Performer<br>Wigfrid'''<br>''Wigfrid's mic skills can't be beat!''<br>See ingame
+The Merrymaker Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wigfrid'''<br>''A true warrior adapts to the elements.''<br>See ingame
+The Swashbuckler Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Wigfrid'''<br>''Wigfrid can command a ship almost as well as she commands the stage.''<br>See ingame
+The Moonbound Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wigfrid'''<br>''Wigfrid is accustomed to the limelight - moonlight was the logical next step.''<br>
+The Masquerader Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Wigfrid'''<br>''This roisterer is ready to ring in Ragnarok.''<br>
+Winged Victory Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Winged Victory<br>Wigfrid'''<br>''Nothing will stop Wigfrid from rising all the way to the top.''<br>See ingame
+</gallery>
+
+Webber
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Webber'''<br>''Webber takes parties seriously.''<br>See ingame
+The Survivor Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Webber'''<br>''Webber looks a little worse for the wear.''<br>See ingame
+The Triumphant Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Webber'''<br>''Dark spiders have poisonous fangs.''<br>See ingame
+Webilisk Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Webilisk Head'''<br>''Gosh, those wings look very... real.''<br>See ingame
+Webber_bat_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Batilisk Costume'''<br>''Webilisk Costume''<br>See ingame
+The Gladiator Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Webber'''<br>''It's not wise to corner venomous spiders.''<br>See ingame
+The Challenger Webber Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Webber'''<br>''Webber's used to fending for himself.''<br>See ingame
+The Roseate Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Webber'''<br>''The rosebuds are tangled in there real good.''<br>See ingame
+The Snowfallen Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Webber'''<br>''Webber never needs to buy a winter coat. He makes his own.''<br>See ingame
+The Verdant Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Webber'''<br>''Webber has learned to embrace the natural instincts of his spider side.''<br>See ingame
+The Victorian Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Webber'''<br>''This lively young lad has a most healthy pallor.''<br>See ingame
+The Culinarian Webber Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Webber'''<br>''Webber loves helping out in the kitchen.''<br>See ingame
+The Rebel Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Rebel<br>Webber'''<br>''Don't let the man get you down, man.''<br>See ingame
+The Magmatic Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Webber'''<br>''Add some much needed fire to your fur.''<br>See ingame
+El Tigre Cub Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>El Tigre Cub<br>Webber'''<br>''Watch out for those luchadorable tiger claws.''<br>See ingame
+The Moonbound Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Webber'''<br>''The moon is getting better at mutating spiders. Well, a bit better.''<br>See ingame
+The Farmspider Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Farmspider<br>Webber'''<br>''Webber's memories of his old appearance have gotten a little fuzzy over time.''<br>See ingame
+The_Merrymaker_Webber_Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Webber'''<br>''Webber is the sweetest little spider you've ever seen!''<br>
+</gallery>
+
+Winona
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Winona'''<br>''This isn't what Winona expected when she read "Formal Assembly" on the invitation.''<br>See ingame
+The Survivor Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Winona'''<br>''Winona's always been made of rough stuff.''<br>See ingame
+The Triumphant Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Winona'''<br>''No one knows the depths of Winona's dark machinations.''<br>See ingame
+Nona Gekko Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Nona Gekko Head'''<br>''It wasn't easy for Winona to get her hair like that.''<br>See ingame
+Winona Grass Gekko Icon.png|'''<span style="color:#B49400;">Event</span><br>Grass Gekko Costume'''<br>''Nona Gekko Costume''<br>See ingame
+The Gladiator Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Winona'''<br>''Winona's tough as nails and ready to throw down.''<br>See ingame
+The Challenger Winona Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Winona'''<br>''Winona came ready for a fight!''<br>See ingame
+The Roseate Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Winona'''<br>''By any other name, she'd smell of engine grease.''<br>See ingame
+The Snowfallen Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Snowfallen<br>Winona'''<br>''A good boss keeps her cool under pressure.''<br>See ingame
+The Verdant Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Winona'''<br>''Winona's fingers are so callused, she barely even feels rose thorns.''<br>See ingame
+The Victorian Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Winona'''<br>''Winona dreams up all sorts of fantastic mechanical inventions in her private workshop.''<br>See ingame
+The Culinarian Winona Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Winona'''<br>''Cooking is basically just food assembly, right?''<br>See ingame
+The Creature Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Creature<br>Winona'''<br>''Winona likes to stick to the classics.''<br>See ingame
+The Magmatic Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Winona'''<br>''Winona the Welder can do it!''<br>See ingame
+The Fixer Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Fixer<br>Winona'''<br>''Winona's ready for her grudge match.''<br>See ingame
+The Merrymaker Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Winona'''<br>''Winona always liked the sense of camaraderie that emerges between people in the bleak of winter.''<br>See ingame
+The Swashbuckler Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Winona'''<br>''Winona's been known to run a tight ship.''<br>See ingame
+The Moonbound Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Winona'''<br>''Winona gets her work orders directly from the big cheese.''<br>
+The Industrious Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Industrious<br>Winona'''<br>''When all signs pointed towards the Voxola Radio Company, Winona knew what she had to do.''<br>See ingame
+</gallery>
+
+Warly
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Warrat Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Warrat Head'''<br>''This vegetable costume is a bold choice for a candy holiday.''<br>See ingame
+Warly Carrat Icon.png|'''<span style="color:#B49400;">Event</span><br>Carrat Costume'''<br>''Warrat Costume''<br>See ingame
+The Roseate Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Roseate<br>Warly'''<br>''A high court dinner demands guests look as rich as the meal in which they partake.''<br>See ingame
+The Snowfallen Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Warly'''<br>''Warly has put together his finest outfit to attend the Snow Ball.''<br>See ingame
+The Verdant Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Warly'''<br>''Warly has found a deep appreciation for the natural world and all it provides.''<br>See ingame
+The Victorian Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Warly'''<br>''Warly's developed a taste for adventure and is heading out to sea.''<br>See ingame
+The Candy Man Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Candy Man<br>Warly'''<br>''The sweetest confectioner around!''<br>See ingame
+The Swashbuckler Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Warly'''<br>''Warly felt that his usual ship's steward duties were getting a little bland.''<br>See ingame
+The Masquerader Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Warly'''<br>''This mysterious gentleman has whipped up a cracking ensemble.''<br>See ingame
+The Trawler Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Trawler<br>Warly'''<br>''Sometimes Warly wants to feel like the catch of the day.''<br>See ingame
+The Head Chef Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Head Chef<br>Warly'''<br>''Being trapped in the Constant has given Warly plenty of time to perfect his signature recipes.''<br>See ingame
+Guest of Honor Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Guest of Honor<br>Warly'''<br>''Feast your eyes on this fine diner.''<br>
+The Moonbound Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Warly'''<br>''Warly brings a golden touch to cuisine and couture.''
+</gallery>
+</center>
+
+Wortox
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+The Survivor Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Survivor<br>Wortox'''<br>''Wortox is playing the part of the grizzled goblin.''<br>See ingame
+No-Eyed Deertox Antlers Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>No-Eyed Deertox Antlers'''<br>''Wortox was once a simple creature, too.''<br>See ingame
+Wortox No-Eyed Deertox Icon.png|'''<span style="color:#B49400;">Event</span><br>No-Eyed Deer Costume'''<br>''No-Eyed Deertox Costume''<br>See ingame
+The Snowfallen Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wortox'''<br>''Deer Wortox could try to rein in his prankster tendencies, but what fun would that be?''<br>See ingame
+The Verdant Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wortox'''<br>''Wortox often considers himself a force of nature.''<br>See ingame
+The Victorian Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wortox'''<br>''Traditionally, grotesques were made to ward off mischievous spirits... Wortox never got the memo.''<br>See ingame
+The Draconic Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Draconic<br>Wortox'''<br>''Not all dragons covet gold, Wortox guards a hoard of souls!''<br>See ingame
+The Swashbuckler Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Wortox'''<br>''One can get into a lot of mischief at sea.''<br>See ingame
+The Masquerader Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Wortox'''<br>''This guest's angelic appearance might be masking a devilish trickster within.''<br>See ingame
+File:The Triumphant Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Triumphant<br>Wortox'''<br>''This impish creature has given in to his more devilish tendencies.''<br>See ingame
+The Uncorrupted Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Uncorrupted<br>Wortox'''<br>''Now this is a Wortox worth fawning over.''<br>See ingame
+The Minotaur Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Minotaur<br>Wortox'''<br>''Wortox's mind is, admittedly, much like a labyrinth itself.''<br>See ingame
+Guest of Honor Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Guest of Honor<br>Wortox'''<br>''This handsome devil is on another level... of reality.''<br>
+</gallery>
+</center>
+
+Wormwood
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+The Triumphant Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Triumphant<br>Wormwood'''<br>''Wormwood has taken his cues from the deadly nightshade.''<br>See ingame
+Wormander Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Wormander Head'''<br>''Wormwood's saladmander costume is ripe for the picking.''<br>See ingame
+Wormwood Saladmander Icon.png|'''<span style="color:#B49400;">Event</span><br>Saladmander Costume'''<br>''Wormander Costume''<br>See ingame
+The Roseate Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Roseate<br>Wormwood'''<br>''Sometimes the last to bloom is the most beautiful flower.''<br>See ingame
+The Snowfallen Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wormwood'''<br>''This sweet little snowdrop braved the cold just to see you!''<br>See ingame
+The Verdant Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wormwood'''<br>''Wormwood has decided to turn a new leaf with this fresh spring look.''<br>
+The Victorian Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wormwood'''<br>''One of Wormwood's more polished looks.''<br>See ingame
+The Wormwood O' Lantern Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Wormwood O' Lantern<br>Wormwood'''<br>''Wormwood's festive smile just lights up the room!''<br>See ingame
+The Merrymaker Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wormwood'''<br>''Wormwood has done himself up in a festive floral arrangement.''<br>See ingame
+The Moonbound Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wormwood'''<br>''For Wormwood, embracing the moon seemed only natural.''<br>See ingame
+
+The Archaic Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Archaic<br>Wormwood'''<br>''Nature has seen many a civilization rise and fall.''<br>
+
+The Hollow Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Hollow<br>Wormwood'''<br>''Wormwood's head is completely hollow, unlike his heart.''<br>See ingame
+
+The Oasis Bound Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Oasis Bound<br>Wormwood'''<br>''The closer you get to someone, the more you hurt them. At least when you're covered in spines.''<br>See ingame
+
+
+Guest of Honor Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Guest of Honor<br>Wormwood'''<br>''When only nature's finest will do.''<br>
+</gallery>
+</center>
+
+Wurt
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Guest of Honor<br>Wurt'''<br>''No need to fish for compliments in this elegant attire.''<br>See ingame
+The Triumphant Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Triumphant<br>Wurt'''<br>''Care to take a swim with the sharks?''<br>See ingame
+Wurtstool Cap Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Wurtstool Cap'''<br>''Wurt feels one with the swamp.''<br>See ingame
+Wurt Toadstool Icon.png|'''<span style="color:#B49400;">Event</span><br>Toadstool Costume'''<br>''Wurtstool Costume''<br>See ingame
+The Roseate Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Roseate<br>Wurt'''<br>''This little merm really rose to the occasion.''<br>See ingame
+The Snowfallen Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wurt'''<br>''Wurt is starting to warm up to the idea of having fur.''<br>See ingame
+The Verdant Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wurt'''<br>''Wurt tends to relate to the scalier creatures in fairytales.''<br>
+The Victorian Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wurt'''<br>''Wurt can't imagine a fate more terrible than having to trade her sensible scales for unruly fur.''<br>See ingame
+The Little Sinker Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Little Sinker<br>Wurt'''<br>''If you want to escape a watery end, you'd better get Kraken!''<br>See ingame
+The Merrymaker Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wurt'''<br>''The scale-less' festivities are a bit saccharine for Wurt's taste, but she's not one to turn down sweets.''<br>See ingame
+The Swashbuckler Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Wurt'''<br>''When you're a thieving shrimp, the world's your oyster.''<br>See ingame
+The Masquerader Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Wurt'''<br>''This carouser is the swamplife of any party.''<br>
+The Abyssal Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Abyssal<br>Wurt'''<br>''Wurt has nothing to fear in the dark ocean depths.''<br>See ingame
+</gallery>
+
+Walter
+<center><gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Guest of Honor<br>Walter'''<br>''Walter wears his badges proudly. A filled sash is no small feat.''<br>See ingame
+The Survivor Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Survivor<br>Walter'''<br>''Walter's time in the Pinetree Pioneers prepared him for the Constant better than most.''<br>See ingame
+Buzzy Boy Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Buzzy Boy Head'''<br>''Walter's trying immersion therapy... for his allergies.''<br>See ingame
+Walter Bee Icon.png|'''<span style="color:#B49400;">Event</span><br>Bee Costume'''<br>''Walter's trying immersion therapy... for his allergies.''<br>See ingame
+The Snowfallen Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Walter'''<br>''Walter is always sure to put on the proper winter wear before venturing out into the snow.''<br>See ingame
+The Verdant Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Walter'''<br>''The natural world is full of dangers, and this stout-hearted adventurer is ready to face them all!''<br>See ingame
+The Victorian Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Walter'''<br>''Walter is often so eager to talk about the news that people don't need to buy the papers.''<br>See ingame
+The Chatterbox Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Chatterbox<br>Walter'''<br>''He may love to talk, but Walter's no dummy.''<br>See ingame
+The Moonbound Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Walter'''<br>''Walter was thrilled to discover that the moon has its own Scouts program.''<br>See ingame
+The Boy Detective Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Boy Detective<br>Walter'''<br>''Walter is ready to crack the case, no matter how chilling the crime.''<br>See ingame
+The_Merrymaker_Walter_Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Walter'''<br>''Walter considers himself a bit of an expert on picking the perfect pine tree.''<br>
+</gallery></center>
+
+Wanda
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Guest of Honor<br>Wanda'''<br>''Wanda can always be counted on to arrive right on time.''<br>See ingame
+The Triumphant Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Triumphant<br>Wanda'''<br>''Why fight an inevitable future?''<br>See ingame
+Wandashop Bulb Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Wandashop Bulb'''<br>''Wanda is a fan of all clockwork, even if it's hostile.''<br>See ingame
+Wanda Clockwork Bishop Icon.png|'''<span style="color:#B49400;">Event</span><br>Clockwork Bishop Costume'''<br>''Wandashop Costume''<br>See ingame
+The Snowfallen Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wanda'''<br>''Venturing into the unknown can be a very chilling experience if one's not prepared.''<br>See ingame
+The Verdant Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wanda'''<br>''Wanda can track the passage of time in the rings of fallen trees.''<br>
+The Merrymaker Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wanda'''<br>''Wanda is working around the clock trying to build enough toys in time for the holidays!''<br>See ingame
+The Moonbound Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wanda'''<br>''Wanda sees a bright future for herself under the watchful eye of the moon.''<br>See ingame
+The Masquerader Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Wanda'''<br>''This guest is here to have the time of her life.''<br>
+The Tinkersmith Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Tinkersmith<br>Wanda'''<br>''Surely a little fiddling with the timeline here and there won't do any harm.''<br>See ingame
+</gallery>
+</center>
+
+Willow
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Willow'''<br>''Willow prefers events that include bonfires or fireworks.''<br>See ingame
+The Survivor Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Willow'''<br>''Willow is taming the wilderness with fire.''<br>See ingame
+The Triumphant Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Willow'''<br>''Willow enjoys flickering flames of inky blackness.''<br>See ingame
+Willowfly Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Willowfly Head'''<br>''Willow would dress like this every day if she could.''<br>See ingame
+Willow_dragonfly_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Dragonfly Costume'''<br>''Willowfly Costume''<br>See ingame
+The Gladiator Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Willow'''<br>''Willow will reduce this ring to cinders.''<br>See ingame
+The Challenger Willow Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Willow'''<br>''Willow was never one to be pushed around.''<br>See ingame
+The Roseate Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Willow'''<br>''Willow was always a bit prickly. Now she's just moreso.''<br>See ingame
+The Snowfallen Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Willow'''<br>''Coldfire is Willow's favorite type of fire... After hot fire, warm fire, tepid fire, and vaguely lukewarm fire.''<br>See ingame
+The Verdant Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Willow'''<br>''Willow's idea of a harvest mostly revolves around gathering kindling.''<br>
+The Victorian Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Willow'''<br>''Willow doesn't just play with matches... she also peddles them.''<br>See ingame
+The Culinarian Willow Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Willow'''<br>''Chef Willow is a grease fire waiting to happen.''<br>See ingame
+The Woeful Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Woeful<br>Willow'''<br>''Willow can't be bothered to try to look nice.''<br>See ingame
+The Magmatic Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Willow'''<br>''Willow has never been so at home.''<br>See ingame
+The Merrymaker Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Willow'''<br>''Willow is ready to roast some chestnuts... and anything else she can get her hands on, really.''<br>See ingame
+The Swashbuckler Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Willow'''<br>''It would be wise to keep Willow far away from the ship's gunpowder stores.''<br>See ingame
+The Masquerader Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Willow'''<br>''This masked party-goer has a dangerous spark in her eyes...''<br>See ingame
+The Forlorn Doll Willow Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Forlorn Doll<br>Willow'''<br>''This once-sweet doll was abandoned by her child and has since become a vessel of bitterness and resentment.''<br>See ingame
+</gallery>
+Wolfgang
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Wolfgang'''<br>''Wolfgang enjoys formal dinners: the food is usually excellent.''<br>See ingame
+The Survivor Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wolfgang'''<br>''In the wilderness, only the mighty survive.''<br>See ingame
+The Triumphant Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wolfgang'''<br>''Wolfgang is even mightier than usual.''<br>See ingame
+MacWolf Bald Cap Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>MacWolf Bald Cap'''<br>''It seems a shame to hide such luxurious hair.''<br>See ingame
+Wolfgang_walrus_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>MacTusk Costume'''<br>''MacWolf Costume''<br>See ingame
+The Gladiator Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wolfgang'''<br>''This look suits Wolfgang, and he knows it.''<br>See ingame
+The Challenger Wolfgang Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wolfgang'''<br>''Wolfgang's no stranger to the art of pugilism.''<br>See ingame
+The Roseate Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wolfgang'''<br>''This moustache doesn't tickle, it prickles.''<br>See ingame
+The Snowfallen Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wolfgang'''<br>''Wolfgang enjoys passing cold winter nights around a fire with loved ones.''<br>See ingame
+The Verdant Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wolfgang'''<br>''Wolfgang thinks he looks rather nice in green.''<br>See ingame
+The Victorian Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wolfgang'''<br>''Pugilism is a gentleman's sport.''<br>See ingame
+The Culinarian Wolfgang Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wolfgang'''<br>''Wolfgang can't relax unless all of his friends are well fed.''<br>See ingame
+The Magmatic Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wolfgang'''<br>''Wolfgang is magnanimous and magmatic.''<br>See ingame
+The Wolfman Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Wolfman<br>Wolfgang'''<br>''Wolfgang is ready for a howling good Hallowed Nights.''<br>See ingame
+The Giant Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Giant<br>Wolfgang'''<br>''Wolfgang's stepping into the ring!''<br>See ingame
+The Swashbuckler Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Wolfgang'''<br>''Wolfgang knows how to pull his own weight on a pirate ship.''<br>See ingame
+The Incredible Strongman Wolfgang Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Incredible Strongman<br>Wolfgang'''<br>''Come one, come all, to witness the might of the incredible Strongman!''<br>See ingame
+</gallery>
+Wendy
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant /<br><span style="color:#EE5D40;">Heirloom Elegant</span></span><br>Guest of Honor<br>Wendy'''<br>''Wendy is not cheered by party games.''<br>See ingame
+The Survivor Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wendy'''<br>''Wendy is actually pretty good at surviving.''<br>See ingame
+The Triumphant Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wendy'''<br>''Wendy has always been comfortable with darkness.''<br>See ingame
+Wendyflower Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Wendyflower Head'''<br>''Wendy quite fancies this hair color.''<br>See ingame
+Lureplant Costume Icon.png|'''<span style="color:#B49400;">Event</span><br>Lureplant Costume'''<br>''Wendyflower Costume''<br>See ingame
+The Gladiator Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wendy'''<br>''Wendy's hidden ruthlessness needed only slight provocation to show itself.''<br>See ingame
+The Challenger Wendy Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wendy'''<br>''If Wendy is to succumb to death, she'll do so on her own terms.''<br>See ingame
+The Roseate Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wendy'''<br>''A dark crimson rose represents mourning.''<br>See ingame
+The Snowfallen Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wendy'''<br>''Wendy feels cold and ephemeral as season's first fallen snowflake.''<br>See ingame
+The Verdant Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wendy'''<br>''Wendy used to love reading fairy tales with her sister.''<br>See ingame
+The Victorian Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wendy'''<br>''Wendy is the queen of strict, socially mandated mourning practices.''<br>See ingame
+The Culinarian Wendy Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wendy'''<br>''Wendy's not had much kitchen experience, but she’s willing to learn.''<br>See ingame
+The Supernatural Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Supernatural<br>Wendy'''<br>''Wendy's supernatural powers makes her a supernatural hero. Or villain.''<br>See ingame
+The Magmatic Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wendy'''<br>''Wendy, like Abigail, will rise from the ashes.''<br>See ingame
+The Moonbound Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wendy'''<br>''The cold, dark void of space seems to suit Wendy alarmingly well.''<br>See ingame
+The Nostalgic Wendy Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Nostalgic<br>Wendy'''<br>''These clothes were left behind, like Wendy herself.''<br>See ingame
+</gallery>
+WX-78
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>WX-78'''<br>''ERROR: DO NOT RECOGNIZE COMMAND "MOUSTACHE.TWIRL"''<br>See ingame
+The Survivor WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>WX-78'''<br>''Exposure to the elements causes corrosion.''<br>See ingame
+The Triumphant WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>WX-78'''<br>''This robot was evil before. Now they're double evil.''<br>See ingame
+Rookiebot Headplate Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Rookiebot Headplate'''<br>''The welding on this costume took AGES.''<br>See ingame
+Wx78_rhinorook_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Rook Costume'''<br>''Rookiebot Costume''<br>See ingame
+The Gladiator WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>WX-78'''<br>''WX-78's transformation into an organic killing machine proves all dreams are possible, if you only believe.''<br>See ingame
+The Challenger WX-78 Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>WX-78'''<br>''Few things get them more excited than the prospect of destroying fleshlings.''<br>See ingame
+The Roseate WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>WX-78'''<br>''The organics have inextricably grown on WX-78... Regrettable.''<br>See ingame
+The Snowfallen WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>WX-78'''<br>''This frozen automaton cares for nothing but cold hard logic.''<br>See ingame
+The Verdant WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>WX-78'''<br>''WX-78 has become a solar powered robot.''<br>See ingame
+The Victorian WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>WX-78'''<br>''These are their diving gears.''<br>See ingame
+The Culinarian WX-78 Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>WX-78'''<br>''WX-78 must have some utensil addons somewhere around here.''<br>See ingame
+The Unfinished WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Unfinished<br>WX-78'''<br>''A partially constructed automaton.''<br>See ingame
+The Magmatic WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>WX-78'''<br>''WX-78 is big on incineration.''<br>See ingame
+The Midori Roboto WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Midori Roboto<br>WX-78'''<br>''You don't want to meet these cold mechanical eyes in the ring.''<br>See ingame
+The Merrymaker WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>WX-78'''<br>''WX-78 has oft been accused of acting wooden during the holidays.''<br>See ingame
+The Moonbound WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>WX-78'''<br>''Cold. Lifeless. Perfect.''<br>See ingame
+The Experiment WX-78 Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Experiment<br>WX-78'''<br>''A bolt of lightning has brought this mechanical menace... to life!''<br>See ingame
+</gallery>
+
+Wickerbottom
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Wickerbottom'''<br>''Since Wickerbottom doesn't sleep, she can dance all night.''<br>See ingame
+The Survivor Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wickerbottom'''<br>''Those with knowledge are good at making do in difficult circumstances.''<br>See ingame
+The Triumphant Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wickerbottom'''<br>''A librarian knows how to watch from the shadows.''<br>See ingame
+Ms. Voltbottom Antlers Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Ms. Voltbottom Antlers'''<br>''An elegant costume for an elegant woman.''<br>See ingame
+Wickerbottom_lightninggoat_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Volt Goat Costume'''<br>''Ms. Voltbottom Costume''<br>See ingame
+The Gladiator Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wickerbottom'''<br>''Wickerbottom adapted to life in the arena with grace and ease.''<br>See ingame
+The Challenger Wickerbottom Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wickerbottom'''<br>''Wickerbottom is not opposed to self defense, should the occasion call for it.''<br>See ingame
+The Roseate Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wickerbottom'''<br>''Now duel for the rose queen's amusement.''<br>See ingame
+The Snowfallen Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wickerbottom'''<br>''It would be wise not to get on the queen of winter's bad side.''<br>See ingame
+The Verdant Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wickerbottom'''<br>''If knowledge of medicinal herbs and natural remedies makes one a witch, Wickerbottom fits the bill.''<br>
+The Victorian Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wickerbottom'''<br>''How did Ms. Wickerbottom accrue her fortune? Perhaps you should mind your own business.''<br>See ingame
+The Culinarian Wickerbottom Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wickerbottom'''<br>''Wickerbottom has several cookbooks for just such an occasion.''<br>See ingame
+The Bewitched Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Bewitched<br>Wickerbottom'''<br>''Wickerbottom the Spider Witch is here to spin you a yarn... or maybe a web.''<br>See ingame
+The Magmatic Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wickerbottom'''<br>''Wickerbottom saves her wrath for those who ignore the Dewey Decimal System.''<br>See ingame
+The Merrymaker Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wickerbottom'''<br>''You think organizing a Winter's Feast party is hard? Try working in a public library.''<br>See ingame
+The Moonbound Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wickerbottom'''<br>''The moon has allowed Wickerbottom to see things from a new perspective.''<br>See ingame
+The Nom de Plume Wickerbottom Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Nom de Plume<br>Wickerbottom'''<br>''Wickerbottom might have penned a novella or two, back in her wilder days.''<br>See ingame
+</gallery>
+Woodie
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Woodie'''<br>''Woodie puts bear fat in his hair when he goes out.''<br>See ingame
+The Survivor Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Woodie'''<br>''Woodie looks like he's turning into a tree.''<br>See ingame
+The Triumphant Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Woodie'''<br>''The shadow realm is pretty much the same as here, just darker.''<br>See ingame
+Woodguard Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Woodguard Head'''<br>''Woodie will have twigs stuck in his beard for weeks. Not that that's unusual.''<br>See ingame
+Woodie_treeguard_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Treeguard Costume'''<br>''Woodguard Costume''<br>See ingame
+The Gladiator Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Woodie'''<br>''Woodie is a wild man in the arena.''<br>See ingame
+The Challenger Woodie Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Woodie'''<br>''It's best not to mess with a man and his axe.''<br>See ingame
+The Roseate Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Woodie'''<br>''Woodie tends his own garden more often than he tends his own hair.''<br>See ingame
+The Snowfallen Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Woodie'''<br>''Woodie feels quite at home surrounded by snow-capped mountains.''<br>See ingame
+The Verdant Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Woodie'''<br>''All Woodie needs is the sun, the rain, and his favourite tree seeds.''<br>See ingame
+The Victorian Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Woodie'''<br>''Woodie's wilderness survival comes in handy in the great North.''<br>See ingame
+The Culinarian Woodie Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Woodie'''<br>''Woodie's not beyond using an axe in the kitchen.''<br>See ingame
+The Tree Hugger Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Tree Hugger<br>Woodie'''<br>''Woodie's Hallowed Nights costume is tie die for.''<br>See ingame
+The Magmatic Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Woodie'''<br>''Nothing but wood under Woodie's hood.''<br>See ingame
+The Merrymaker Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Woodie'''<br>''And lo he passes, the icy warden of the winter woods.''<br>See ingame
+The Swashbuckler Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Woodie'''<br>''It'll be smooth sailing, as long as he doesn't sail under a full moon.''<br>See ingame
+The Masquerader Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Woodie'''<br>''A refined gentleman, or a wolf in sheep's clothing?''<br>See ingame
+The Team Player Woodie Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Team Player<br>Woodie'''<br>''Woodie will never pass up an opportunity to hit the ice.''<br>See ingame
+</gallery>
+Wes
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Wes'''<br>''Formal Wes requires extra pomade.''<br>See ingame
+The Survivor Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wes'''<br>''Even mimes can fight if confronted with a monster.''<br>See ingame
+The Triumphant Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wes'''<br>''The sun is too bright. It blots out the darkness.''<br>See ingame
+Wesdrake Makeup Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Wesdrake Makeup'''<br>''What's the sound of one mandrake meeping?''<br>See ingame
+Wes_mandrake_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Mandrake Costume'''<br>''Wesdrake Costume''<br>See ingame
+The Gladiator Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wes'''<br>''Beware the battle mime.''<br>See ingame
+The Challenger Wes Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wes'''<br>''Wes is quiet, but not meek.''<br>See ingame
+The Roseate Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wes'''<br>''Wes always felt his rosy cheeks were his best feature.''<br>See ingame
+The Snowfallen Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wes'''<br>''This spritely fellow is ready to get up to some chilly hijinks.''<br>See ingame
+The Verdant Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wes'''<br>''Wes is an avid landscape painter in his downtime.''<br>See ingame
+The Victorian Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wes'''<br>''The sweep's work is quite grueling. He'd prefer not to talk about it.''<br>See ingame
+The Culinarian Wes Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wes'''<br>''Wes knows a meal is good when the whole table eats in silence.''<br>See ingame
+The Pierrot Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Pierrot<br>Wes'''<br>''A hopelessly romantic clown.''<br>See ingame
+The Magmatic Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wes'''<br>''By day, a French mime dandy. By night, a formidable swordsmime.''<br>See ingame
+The Lover Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Lover<br>Wes'''<br>''Wes is the ultimate babyface.''<br>See ingame
+The Merrymaker Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wes'''<br>''Wes is looking his best elf self.''<br>See ingame
+The Swashbuckler Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Wes'''<br>''Wes is a natural at finding treasure chests... unfortunately, they all seem to be invisible.''<br>See ingame
+The Masquerader Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Wes'''<br>''This poor party guest seems too shy to join in any conversation.''<br>See ingame
+The Fool Wes Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Fool<br>Wes'''<br>''Keeping the Survivors' spirits up is a fool's errand... so naturally, the job falls to Wes.''<br>See ingame
+</gallery>
+Maxwell
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Maxwell'''<br>''Against all possible odds Maxwell has become even more dapper.''<br>See ingame
+The Survivor Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Maxwell'''<br>''This is Maxwell, the intrepid explorer.''<br>See ingame
+The Untriumphant Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Untriumphant<br>Maxwell'''<br>''Before it all went so wrong...''<br>See ingame
+Krampwell Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Krampwell Head'''<br>''Wortox is less than impressed with Maxwell's choice of costume.''<br>See ingame
+Waxwell_krampus_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Krampus Costume'''<br>''Krampwell Costume''<br>See ingame
+The Gladiator Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Maxwell'''<br>''Maxwell is both dark AND brooding.''<br>See ingame
+The Challenger Maxwell Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Maxwell'''<br>''Maxwell believes this look to be quite intimidating.''<br>See ingame
+The Roseate Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Maxwell'''<br>''Ladies and gentlemen, a round of applause for our lovely assistant.''<br>See ingame
+The Snowfallen Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Maxwell'''<br>''This venture capitalist's assets are completely frozen.''<br>See ingame
+The Verdant Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Maxwell'''<br>''Maxwell is capable of tapping into many magical energies, including those of the natural world.''<br>See ingame
+The Victorian Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Maxwell'''<br>''Money and affluence have gone straight to this gentleman's head.''<br>See ingame
+The Culinarian Maxwell Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Maxwell'''<br>''Maxwell is ready to roll up his sleeves and get cooking.''<br>See ingame
+The Vampiric Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Vampiric<br>Maxwell'''<br>''The garb of a blood-sucking monster seems to suit him quite well.''<br>See ingame
+The Magmatic Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Maxwell'''<br>''Maxwell's rage has split him in two.''<br>See ingame
+The Merrymaker Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Maxwell'''<br>''Some hearts never thaw.''<br>See ingame
+The Moonbound Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Maxwell'''<br>''Power really changes some people.''<br>See ingame
+The Dark Wizard Maxwell Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Dark Wizard<br>Maxwell'''<br>''Years spent steeped in dark magic have left Maxwell looking rather... wizened.''<br>See ingame
+</gallery>
+Wigfrid
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Wigfrid'''<br>''She resembles a Visigothic princess.''<br>See ingame
+The Survivor Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Wigfrid'''<br>''A warrior cannot eat until she defeats some meat.''<br>See ingame
+The Triumphant Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Wigfrid'''<br>''Go to the dark side and be on top of the world.''<br>See ingame
+Deerfrid Mask Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Deerfrid Mask'''<br>''Wigfrid chose to be one of her favorite foes to battle for Hallowed Nights.''<br>See ingame
+Wathgrithr_deerclops_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Deerclops Costume'''<br>''Deerfrid Costume''<br>See ingame
+The Gladiator Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Wigfrid'''<br>''The question was never IF Wigfrid would master the ring, but when.''<br>See ingame
+The Challenger Wigfrid Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Wigfrid'''<br>''Wigfrid was born for the arena.''<br>See ingame
+The Roseate Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Wigfrid'''<br>''Wigfrid was born for the part of Red Queen.''<br>See ingame
+The Snowfallen Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wigfrid'''<br>''This warrior is prepared to battle even the most brutal winters.''<br>See ingame
+The Verdant Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wigfrid'''<br>''Wigfrid would fight to her last breath to protect the spirit of the forest.''<br>See ingame
+The Victorian Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wigfrid'''<br>''It seems Ms. Wigfrid can connect to the poetry of any tragedy.''<br>See ingame
+The Culinarian Wigfrid Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Wigfrid'''<br>''Wigfrid has many pot roasts in her future.''<br>See ingame
+The Straw-Stuffed Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Straw-Stuffed<br>Wigfrid'''<br>''Wigfrid fears nothing with a head full of stuffing.''<br>See ingame
+The Magmatic Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Wigfrid'''<br>''Wigfrid is ready for Ragnarok.''<br>See ingame
+The Ultimate Performer Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Ultimate Performer<br>Wigfrid'''<br>''Wigfrid's mic skills can't be beat!''<br>See ingame
+The Merrymaker Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wigfrid'''<br>''A true warrior adapts to the elements.''<br>See ingame
+The Swashbuckler Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Wigfrid'''<br>''Wigfrid can command a ship almost as well as she commands the stage.''<br>See ingame
+Winged Victory Wigfrid Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Winged Victory<br>Wigfrid'''<br>''Nothing will stop Wigfrid from rising all the way to the top.''<br>See ingame
+</gallery>
+Webber
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Webber'''<br>''Webber takes parties seriously.''<br>See ingame
+The Survivor Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Webber'''<br>''Webber looks a little worse for the wear.''<br>See ingame
+The Triumphant Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Webber'''<br>''Dark spiders have poisonous fangs.''<br>See ingame
+Webilisk Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Webilisk Head'''<br>''Gosh, those wings look very... real.''<br>See ingame
+Webber_bat_collection_icon.png|'''<span style="color:#B49400;">Event</span><br>Batilisk Costume'''<br>''Webilisk Costume''<br>See ingame
+The Gladiator Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Webber'''<br>''It's not wise to corner venomous spiders.''<br>See ingame
+The Challenger Webber Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Webber'''<br>''Webber's used to fending for himself.''<br>See ingame
+The Roseate Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Webber'''<br>''The rosebuds are tangled in there real good.''<br>See ingame
+The Snowfallen Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Webber'''<br>''Webber never needs to buy a winter coat. He makes his own.''<br>See ingame
+The Verdant Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Webber'''<br>''Webber has learned to embrace the natural instincts of his spider side.''<br>See ingame
+The Victorian Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Webber'''<br>''This lively young lad has a most healthy pallor.''<br>See ingame
+The Culinarian Webber Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Webber'''<br>''Webber loves helping out in the kitchen.''<br>See ingame
+The Rebel Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Rebel<br>Webber'''<br>''Don't let the man get you down, man.''<br>See ingame
+The Magmatic Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Webber'''<br>''The flaming skull is just for show.''<br>See ingame
+El Tigre Cub Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>El Tigre Cub<br>Webber'''<br>''Watch out for those luchadorable tiger claws.''<br>See ingame
+The Moonbound Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Webber'''<br>''The moon is getting better at mutating spiders. Well, a bit better.''<br>See ingame
+The Farmspider Webber Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Farmspider<br>Webber'''<br>''Webber's memories of his old appearance have gotten a little fuzzy over time.''<br>See ingame
+</gallery>
+Winona
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Guest of Honor<br>Winona'''<br>''This isn't what Winona expected when she read "Formal Assembly" on the invitation.''<br>See ingame
+The Survivor Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Survivor<br>Winona'''<br>''Winona's always been made of rough stuff.''<br>See ingame
+The Triumphant Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Triumphant<br>Winona'''<br>''No one knows the depths of Winona's dark machinations.''<br>See ingame
+Nona Gekko Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Nona Gekko Head'''<br>''It wasn't easy for Winona to get her hair like that.''<br>See ingame
+Winona Grass Gekko Icon.png|'''<span style="color:#B49400;">Event</span><br>Grass Gekko Costume'''<br>''Nona Gekko Costume''<br>See ingame
+The Gladiator Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Gladiator<br>Winona'''<br>''Winona's tough as nails and ready to throw down.''<br>See ingame
+The Challenger Winona Icon.png|'''<span style="color:#B49400;">Event</span><br>The Challenger<br>Winona'''<br>''Winona came ready for a fight!''<br>See ingame
+The Roseate Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>The Roseate<br>Winona'''<br>''By any other name, she'd smell of engine grease.''<br>See ingame
+The Snowfallen Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Snowfallen<br>Winona'''<br>''A good boss keeps her cool under pressure.''<br>See ingame
+The Verdant Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Winona'''<br>''Winona's fingers are so callused, she barely even feels rose thorns.''<br>See ingame
+The Victorian Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Winona'''<br>''Winona dreams up all sorts of fantastic mechanical inventions in her private workshop.''<br>See ingame
+The Culinarian Winona Icon.png|'''<span style="color:#B49400;">Event</span><br>The Culinarian<br>Winona'''<br>''Cooking is basically just food assembly, right?''<br>See ingame
+The Creature Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Creature<br>Winona'''<br>''Winona likes to stick to the classics.''<br>See ingame
+The Magmatic Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Magmatic<br>Winona'''<br>''Winona the Welder can do it!''<br>See ingame
+The Fixer Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Fixer<br>Winona'''<br>''Winona's ready for her grudge match.''<br>See ingame
+The Merrymaker Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Winona'''<br>''Winona always liked the sense of camaraderie that emerges between people in the bleak of winter.''<br>See ingame
+The Swashbuckler Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Winona'''<br>''Winona's been known to run a tight ship.''<br>See ingame
+The Industrious Winona Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Industrious<br>Winona'''<br>''When all signs pointed towards the Voxola Radio Company, Winona knew what she had to do.''<br>See ingame
+</gallery>
+Warly
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Warrat Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Warrat Head'''<br>''This vegetable costume is a bold choice for a candy holiday.''<br>See ingame
+Warly Carrat Icon.png|'''<span style="color:#B49400;">Event</span><br>Carrat Costume'''<br>''Warrat Costume''<br>See ingame
+The Roseate Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Roseate<br>Warly'''<br>''A high court dinner demands guests look as rich as the meal in which they partake.''<br>See ingame
+The Snowfallen Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Warly'''<br>''Warly has put together his finest outfit to attend the Snow Ball.''<br>See ingame
+The Verdant Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Warly'''<br>''Warly has found a deep appreciation for the natural world and all it provides.''<br>See ingame
+The Victorian Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Warly'''<br>''Warly's developed a taste for adventure and is heading out to sea.''<br>See ingame
+The Candy Man Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Candy Man<br>Warly'''<br>''The sweetest confectioner around!''<br>See ingame
+The Swashbuckler Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Warly'''<br>''Warly felt that his usual ship's steward duties were getting a little bland.''<br>See ingame
+The Masquerader Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Warly'''<br>''This mysterious gentleman has whipped up a cracking ensemble.''<br>See ingame
+The Trawler Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Trawler<br>Warly'''<br>''Sometimes Warly wants to feel like the catch of the day.''<br>See ingame
+The Head Chef Warly Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Head Chef<br>Warly'''<br>''Being trapped in the Constant has given Warly plenty of time to perfect his signature recipes.''<br>See ingame
+</gallery>
+Wortox
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+The Survivor Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Survivor<br>Wortox'''<br>''Wortox is playing the part of the grizzled goblin.''<br>See ingame
+No-Eyed Deertox Antlers Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>No-Eyed Deertox Antlers'''<br>''Wortox was once a simple creature, too.''<br>See ingame
+Wortox No-Eyed Deertox Icon.png|'''<span style="color:#B49400;">Event</span><br>No-Eyed Deer Costume'''<br>''No-Eyed Deertox Costume''<br>See ingame
+The Snowfallen Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wortox'''<br>''Deer Wortox could try to rein in his prankster tendencies, but what fun would that be?''<br>See ingame
+The Verdant Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wortox'''<br>''Wortox often considers himself a force of nature.''<br>See ingame
+The Victorian Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wortox'''<br>''Traditionally, grotesques were made to ward off mischievous spirits... Wortox never got the memo.''<br>See ingame
+The Draconic Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Draconic<br>Wortox'''<br>''Not all dragons covet gold, Wortox guards a hoard of souls!''<br>See ingame
+The Swashbuckler Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Wortox'''<br>''One can get into a lot of mischief at sea.''<br>See ingame
+The Masquerader Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Masquerader<br>Wortox'''<br>''This guest's angelic appearance might be masking a devilish trickster within.''<br>See ingame
+File:The Triumphant Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Triumphant<br>Wortox'''<br>''This impish creature has given in to his more devilish tendencies.''<br>See ingame
+The Uncorrupted Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Uncorrupted<br>Wortox'''<br>''Now this is a Wortox worth fawning over.''<br>See ingame
+The Minotaur Wortox Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Minotaur<br>Wortox'''<br>''Wortox's mind is, admittedly, much like a labyrinth itself.''<br>See ingame
+</gallery>
+Wormwood
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+The Triumphant Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Triumphant<br>Wormwood'''<br>''Wormwood has taken his cues from the deadly nightshade.''<br>See ingame
+Wormander Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Wormander Head'''<br>''Wormwood's saladmander costume is ripe for the picking.''<br>See ingame
+Wormwood Saladmander Icon.png|'''<span style="color:#B49400;">Event</span><br>Saladmander Costume'''<br>''Wormander Costume''<br>See ingame
+The Roseate Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Roseate<br>Wormwood'''<br>''Sometimes the last to bloom is the most beautiful flower.''<br>See ingame
+The Snowfallen Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wormwood'''<br>''This sweet little snowdrop braved the cold just to see you!''<br>See ingame
+The Verdant Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wormwood'''<br>''Wormwood has decided to turn a new leaf with this fresh spring look.''<br>
+The Victorian Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wormwood'''<br>''One of Wormwood's more polished looks.''<br>See ingame
+The Wormwood O' Lantern Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Wormwood O' Lantern<br>Wormwood'''<br>''Wormwood's festive smile just lights up the room!''<br>See ingame
+The Merrymaker Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wormwood'''<br>''Wormwood has done himself up in a festive floral arrangement.''<br>See ingame
+The Moonbound Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wormwood'''<br>''For Wormwood, embracing the moon seemed only natural.''<br>See ingame
+The Hollow Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Hollow<br>Wormwood'''<br>''Wormwood's head is completely hollow, unlike his heart.''<br>See ingame
+The Oasis Bound Wormwood Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Oasis Bound<br>Wormwood'''<br>''The closer you get to someone, the more you hurt them. At least when you're covered in spines.''<br>See ingame
+</gallery>
+
+Wurt
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Guest of Honor<br>Wurt'''<br>''No need to fish for compliments in this elegant attire.''<br>See ingame
+The Triumphant Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Triumphant<br>Wurt'''<br>''Care to take a swim with the sharks?''<br>See ingame
+Wurtstool Cap Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Wurtstool Cap'''<br>''Wurt feels one with the swamp.''<br>See ingame
+Wurt Toadstool Icon.png|'''<span style="color:#B49400;">Event</span><br>Toadstool Costume'''<br>''Wurtstool Costume''<br>See ingame
+The Roseate Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Roseate<br>Wurt'''<br>''This little merm really rose to the occasion.''<br>See ingame
+The Snowfallen Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wurt'''<br>''Wurt is starting to warm up to the idea of having fur.''<br>See ingame
+The Verdant Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wurt'''<br>''Wurt tends to relate to the scalier creatures in fairytales.''<br>
+The Victorian Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Wurt'''<br>''Wurt can't imagine a fate more terrible than having to trade her sensible scales for unruly fur.''<br>See ingame
+The Little Sinker Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Little Sinker<br>Wurt'''<br>''If you want to escape a watery end, you'd better get Kraken!''<br>See ingame
+The Merrymaker Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wurt'''<br>''The scale-less' festivities are a bit saccharine for Wurt's taste, but she's not one to turn down sweets.''<br>See ingame
+The Swashbuckler Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Swashbuckler<br>Wurt'''<br>''When you're a thieving shrimp, the world's your oyster.''<br>See ingame
+The Abyssal Wurt Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Abyssal<br>Wurt'''<br>''Wurt has nothing to fear in the dark ocean depths.''<br>See ingame
+</gallery>
+Walter
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Guest of Honor<br>Walter'''<br>''Walter wears his badges proudly. A filled sash is no small feat.''<br>See ingame
+The Survivor Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Survivor<br>Walter'''<br>''Walter's time in the Pinetree Pioneers prepared him for the Constant better than most.''<br>See ingame
+Buzzy Boy Head Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Buzzy Boy Head'''<br>''Walter's trying immersion therapy... for his allergies.''<br>See ingame
+Walter Bee Icon.png|'''<span style="color:#B49400;">Event</span><br>Bee Costume'''<br>''Walter's trying immersion therapy... for his allergies.''<br>See ingame
+The Snowfallen Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Walter'''<br>''Walter is always sure to put on the proper winter wear before venturing out into the snow.''<br>See ingame
+The Verdant Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Walter'''<br>''The natural world is full of dangers, and this stout-hearted adventurer is ready to face them all!''<br>See ingame
+The Victorian Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Victorian<br>Walter'''<br>''Walter is often so eager to talk about the news that people don't need to buy the papers.''<br>See ingame
+The Chatterbox Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Chatterbox<br>Walter'''<br>''He may love to talk, but Walter's no dummy.''<br>See ingame
+The Moonbound Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Walter'''<br>''Walter was thrilled to discover that the moon has its own Scouts program.''<br>See ingame
+The Boy Detective Walter Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Boy Detective<br>Walter'''<br>''Walter is ready to crack the case, no matter how chilling the crime.''<br>See ingame
+</gallery>
+Wanda
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Guest of Honor Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Guest of Honor<br>Wanda'''<br>''Wanda can always be counted on to arrive right on time.''<br>See ingame
+The Triumphant Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Triumphant<br>Wanda'''<br>''Why fight an inevitable future?''<br>See ingame
+Wandashop Bulb Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span> /<br><span style="color:#EE5D40;">Heirloom Elegant</span><br>Wandashop Bulb'''<br>''Wanda is a fan of all clockwork, even if it's hostile.''<br>See ingame
+Wanda Clockwork Bishop Icon.png|'''<span style="color:#B49400;">Event</span><br>Clockwork Bishop Costume'''<br>''Wandashop Costume''<br>See ingame
+The Snowfallen Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Snowfallen<br>Wanda'''<br>''Venturing into the unknown can be a very chilling experience if one's not prepared.''<br>See ingame
+The Verdant Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Verdant<br>Wanda'''<br>''Wanda can track the passage of time in the rings of fallen trees.''<br>
+The Merrymaker Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Merrymaker<br>Wanda'''<br>''Wanda is working around the clock trying to build enough toys in time for the holidays!''<br>See ingame
+The Moonbound Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Moonbound<br>Wanda'''<br>''Wanda sees a bright future for herself under the watchful eye of the moon.''<br>See ingame
+The Tinkersmith Wanda Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Tinkersmith<br>Wanda'''<br>''Surely a little fiddling with the timeline here and there won't do any harm.''<br>See ingame
+</gallery>
+
+  Trivia 
+
+In-Game
+*The original description for Wolfgang's Contender skin was "Wolfgang says his prayers and eats his vitamins." This was also his quote for the skin. It seems to be referencing retired wrestler Hulk Hogan's "demandments" which included saying prayers and eating vitamins.
+*The original description for Wes' Contender skin was "He's a lover and a fighter."
+*The description for the Krampwell Head Skin used to be "Maxwell deeply regrets asking the others to choose his costume for him."

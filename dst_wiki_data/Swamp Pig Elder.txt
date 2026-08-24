@@ -1,0 +1,76 @@
+# Swamp Pig Elder
+
+The '''Swamp Pig Elder''' is a Mob exclusive to The Gorge event in ''Don't Starve Together''. He can be found in the swamp pig village area and appears to be the leader of the Swamp Pigs.
+
+  Trading 
+Sells:
+
+
+
+
+
+
+
+  Quotes 
+
+
+'''Idle, sleeping'''
+* "...g-GNAW..."
+* "...p...plague..."
+* "...HRUMPF..."
+* "...s-sky..."
+* "(SNORT) ...s...scales..."
+* "...zzzZZzzz..."
+
+'''Idle, player nearby'''
+* "HRF! OUR HOMES DESTROYED"
+* "HRF! WE NEED FIX HOUSES"
+* "HRF! GNAW MAD AT PIGS"
+* "HRF! MOST GOATS NO HELP TO PIGS"
+* "HRF? SLEEP... GIVE ELDER NIGHTMARES"
+* "HRF? YOU TRADE? SUPPLIES?"
+* "HRF? ...WHAT LITTLE PIGS DO IF ELDER GONE?"
+
+'''Successful trade'''
+* "THANK-YOU"
+* "MAYBE NOW WE FIX HOUSES"
+* "ELDER'S EYE FEEL HEAVY"
+* "YES. YOU GOOD GOAT."
+* "THANK-YOU. NOW LET ELDER REST."
+* "GOOD LUCK. WITH GNAW."
+* "THANK-YOU, LITTLE GOAT."
+
+
+ Trivia 
+* The swamp pig seems partially mermified himself, as seen as his hands are covered in scales.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+The Gorge Swamp Pig Elder Asleep.png|The Swamp Pig Elder sleeping.
+Art Stream 25 Swamp Pig Elder.png|The Swamp Pig Elder as seen in a drawing from Art Stream # 25.
+Gorge Concept Art 7.png|Concept art of the Swamp Pig Elder from ''Rhymes With Play'' # 201.
+</gallery>
+
+ Animations
+<gallery>
+Swamp Pig Elder idle loop.gif|idle loop
+Swamp Pig Elder sleep.gif|sleep
+Swamp Pig Elder fall asleep.gif|fall asleep
+Swamp Pig Elder wake up.gif|wake up
+</gallery><br />
+
+ Sounds
+{| class="wikitable"
+|The Swamp Pig Elder's voice.
+|File:Gorge Swamp Pig Elder Voice.ogg
+|-
+|The Swamp Pig Elder snoring.
+|File:Gorge Swamp Pig Elder Sleep Voice.ogg
+|}
+
+
+vi:Swamp Pig Elder
+Category:Events
+Category:Talkers
+Category:Mobs
+Category:Lore

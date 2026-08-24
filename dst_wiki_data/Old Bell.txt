@@ -1,0 +1,75 @@
+# Old Bell
+
+The '''Old Bell''' is a craftable Item from the ''Reign of Giants'' DLC. The two ways to gain access to the crafting recipe is to locate and mine a Glommer's Statue - which will drop the Old Bell's Blueprint as loot - or to find the blueprint from a Tumbleweed. The player must then combine Glommer's Wings and Glommer's Flower together. The Old Bell is renewable as the materials to craft it are available during each Full Moon (mining Glommer's Statue does not destroy it).
+__TOC__
+
+ Biiigfoot 
+
+|spawnCode="bigfoot"
+}}
+
+
+When used, the Bell summons '''Biiigfoot''' to stomp anything in its path.
+
+The creature's enormous foot takes a few seconds to reach the player. The screen will shake and a shadow will appear where the foot is about to touchdown. Biiigfoot destroys anything it steps on, dealing 1000 damage. Keep in mind that the shockwave caused by it does not deal any damage. It will aim for where the player was standing when the bell was rung, and can easily kill an insufficiently-armored player who doesn't move out of the way in time. When Biiigfoot stomps, the impact causes sleeping mobs to awaken.
+
+Biiigfoot doesn't deal damage to Shadow Creatures, the Pig King, Fireflies, or Worm Holes.
+
+
+  Don't Starve Together 
+
+Unlike most ''Reign of Giants'' items, the Old Bell cannot be crafted in ''Don't Starve Together'' as its Blueprint does not drop from Glommer's Statue, despite all of its ingredients being available.
+
+  Usage 
+
+frame|Biiigfoot being used for mass production of logs. Although the Old Bell has a considerably large delay, with good timing or a fixation of the target(s) the Old Bell can deal a significant amount of damage to high health mobs, making it the perfect item to deal with the likes of the Deerclops, Moose/Goose, Dragonfly, and Bearger, among others.
+
+In addition to being used as a weapon, the Old Bell can be an effective alternate to chopping Trees with an Axe or using allied Pigs as it doesn't require Gold or Flint and takes less time. Planting Pine Cones in an area as close as possible to each other should enable Biiigfoot to chop over 80 trees at once with a single step.
+
+The Old Bell can be used to kill a herd of Beefalo at night. They will wake up as soon as they hear Biiigfoot approaching, but will not have enough time to move away.
+
+Old Bells will cause Earthquakes when used in caves instead of summoning Biiigfoot.
+
+A great combination to kill bosses is to first freeze them with an Ice Staff, then use the Old Bell next to them. This deals 1000 damage while the victim is immobilized.
+
+Note that the shaking ground causes sleeping monsters to wake up and often move out of the way of Biiigfoot, thus avoiding the damage entirely.
+
+  Tips 
+
+* When a Moleworm or Krampus steals an Old Bell, the bell will activate, consuming one of its uses and summoning Biiigfoot.
+* Due to his curse, Woodie can only receive the Old Bell through inconvenient means. The only renewable method is planting a Fleshy Bulb near Glommer's Statue, letting the Eyeplants take Glommer's Flower off the statue, and quickly killing the Lureplant before it digests the flower. Players can also switch characters to Woodie after using the Teleportato with the Old Bell in their inventory, however this method is more time-consuming and does not provide a renewable way of obtaining the item, without multiple additional Teleportato uses.
+* Since the Old Bell has limited uses, make sure to only use it against swarms of strong enemies or when fighting powerful bosses.
+
+  Trivia 
+
+* A splash sound is audible at the beginning and end of each attack, indicating Biiigfoot might live in the sea. This also explains why Biiigfoot isn't encountered often despite its size.
+* The Old Bell is one of the few items that looks nothing like the items used to craft it.
+* The design of Biiigfoot's leg used to end abruptly without the brain on top of the leg. Originally, the leg sprite simply cut off above the top of the screen.
+* Biiigfoot's name is taken from an ape-like creature in American folklore in a humorous reference to the fact that it's literally a big foot.
+* It is possible to survive a stomp attack from Biiigfoot using a Football Helmet and a Marble Suit or Night Armor. This will break the helmet, no matter its durability.
+* The Old Bell's original color was teal.
+* The Old Bell used to be learned at a Shadow Manipulator.
+* Wigfrid's quote "That's something completely different!" is a reference to the British comedy group Monty Python and their movie ''And Now for Something Completely Different''. Commonly, at the end of skits and during the movie, the Monty Python logo would be seen being crushed by a giant foot, after the words "And now, for something completely different!".
+*Despite the Old Bell and Biiigfoot not being present in ''Don't Starve Together'', most of the DST Exclusive characters all have examination quotes for both.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Giant's Foot.jpg|The foot called by the Old Bell.
+Bigfootprint.png|The giant's footprint.
+Unphased..PNG|The Pig King unfazed by getting stomped.
+Reign of Giants promo.jpg|The giant's footprint in the ''Reign of Giants'' promo.
+Don't Starve Reign of Giants - New Giant
+Original Old Bell.png|Original color of the Old Bell.
+Bigfoot+Tallfort=Destruction.png|Biiigfoot crushing a Tallfort.
+Bigfoot_Trailer.jpg|Biiigfoot, as seen in the ''Reign of Giants'' trailer.
+</gallery>
+
+
+es:Campana antigua
+pl:Stary dzwonek (DLC)
+Category:Mob Spawning Entities
+Category:Non-Flammable
+Category:Earthshakers
+Category:Magic Tab
+Category:Limited use
+Category:Mobs

@@ -1,0 +1,43 @@
+# Ocean Debris
+
+|resources = See table below
+|renew = Yes
+|biome = Ocean
+|spawnCode = "oceanfishableflotsam"<br>"oceanfishableflotsam_water"
+}}
+
+'''Ocean Debris''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+Ocean Debris appear in the Ocean and they can be retrieved with a Sea Fishing Rod or a Pinchin' Winch. The player can examine an Ocean Debris to drop two random items. The table below lists the possible items.
+
+Every 30 to 180 sec a Flotsam can appear close to player in Ocean. Flotsam can either be a Driftwood Piece, a Boat Fragment, a Cut Grass, a Twigs, or an Ocean Debris (almost 20% each). They drown after 3 to 4 days if not picked.
+
+{| class="article-table" cellspacing="1" cellpadding="1" border="0"
+|+Ocean Debris Loots
+|-
+! scope="col" |Item(s)
+! scope="col" |Chance
+|-
+|  || 38.5%
+|-
+|  || 20.9%
+|-
+|  || 16.5%
+|-
+|    || 5.5%
+|-
+|           || 1.1%
+|-
+|     () || 0.22%
+|-
+|       || 0.36%
+|}
+
+  Trivia 
+
+* Ocean Debris was introduced in the ''Hook, Line, and Inker'' update.
+
+
+vi:Ocean Debris
+Category:Return of Them
+Category:Ocean

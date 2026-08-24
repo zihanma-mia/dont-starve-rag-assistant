@@ -1,0 +1,34 @@
+# Butter
+
+&times; 1
+|droppedBy =  (2%)
+|spawnCode = "butter"
+}}
+
+'''Butter''' is a rare Dairy Food item that has a 2% chance of being dropped by a Butterfly. 
+
+__NOTOC__
+
+ Usage
+Butter can be used in Crock Pot recipes that require any Dairy, such as Ice Cream. In addition, the following recipes specifically require Butter.
+
+
+
+<br />
+
+ Trivia 
+*The fact that it comes from Butterflies, as stated by Maxwell, is a pun on the word "Butterfly".
+**Butter's striped appearance, and the fact that it comes from butterflies may also be a reference to the browser-based MMO ''Glitch'', that ran from 2009 to 2012.
+*Butter gave 80 research points when used on a Science Machine in the early beta of ''Don't Starve''.
+*Wilson's quote "I can't believe it's butter!" is a reference to the margarine brand "I Can't Believe It's Not Butter!"
+
+
+
+
+
+
+vi:Butter
+ru:Масло
+Category:Dairy
+Category:Perishables
+Category:Healing

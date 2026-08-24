@@ -1,0 +1,24 @@
+# Obsidian Fire Pit
+
+The '''Obsidian Fire Pit''' is exclusive to the ''Shipwrecked'' DLC and the Obsidian version of the normal Fire Pit. It requires 3 Logs and 8 Obsidian to craft, and an Alchemy Engine to prototype. It allows Fuel to last 3 times as long as a Campfire and 1.5 times as long as a Fire Pit, while also emitting a massive light radius, making this the most effective and resource-friendly fire. Obsidian Fire Pit doesn't set surrounding objects on Fire (unlike the Campfire)
+
+The Obsidian Fire Pit is immune to being extinguished by Strong Winds, but can be flooded (at a rate of 10 compared to Fire Pit's 500). In rain, a Obsidian Fire Pit may burn its fuel up to 200% faster (depending on precipitation rate), like a Fire Pit. The Ice Flingomatic can still extinguish the Obsidian Fire Pit if within range.
+
+Two Charcoal will be dropped by a Obsidian Fire Pit that has reached at least 3/4 of the way to maximum fuel (or 3 logs) when it goes out.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+firepit obsidian.png|Woodlegs standing next to an Obsidian Fire Pit.
+</gallery>
+
+
+pl:Obsydianowe ognisko (DSS)
+vi:Obsidian Fire Pit
+Category:Shipwrecked
+Category:Structures
+Category:Craftable Structures
+Category:Light Sources
+Category:Warmth
+Category:Non-Flammable
+Category:Light Tab
+Category:Science

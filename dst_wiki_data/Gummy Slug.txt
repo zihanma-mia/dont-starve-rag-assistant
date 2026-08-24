@@ -1,0 +1,38 @@
+# Gummy Slug
+
+&times; 1
+|spawnCode1 = "slugbug"
+|spawnCode2 = "slugbug_cooked"
+|spoil1 = 40 days
+|spoil2 = 10 days
+|stacklimit1 = 40
+|stacklimit2 = 40}}
+
+The '''Gummy Slug''' is a Food Item exclusive to the ''Hamlet'' DLC, which can be found exclusively under Stone Slabs. Eating one, raw or cooked, will restore Hunger, but at the cost of Sanity.
+
+A Gummy Slug can be combined with a sweetener to cook a Gummy Cake in the Crock Pot. The Gummy Cake will also reduce the Sanity of the player but will restore much more Hunger (the same amount as a Meaty Stew).
+
+Webber and Wilba can eat Gummy Slugs without the Sanity Penalty. Wilba will turn into a Werepig after eating two gummy slugs.
+
+ Cooked Gummy Slug 
+The '''Cooked Gummy Slug''' is a Food item made by cooking a Gummy Slug on a Campfire, Fire Pit, or other viable source of fire. They restore 1 health, 12.5 hunger but drain -5 sanity and spoil faster.
+<references />
+
+  Usage 
+
+
+
+  Trivia 
+*The name of the Gummy Slug may be a tribute to the [https://harrypotter.fandom.com/wiki/Jelly_Slug Jelly Slug] from ''Harry Potter'' series. 
+
+* In reality, eating [https://en.wikipedia.org/wiki/slug slugs] is extremely dangerous because they contain a large number of parasites and harmful germs, which can cause acute encephalitis in those who consume them.
+**Correspondingly, eating the Gummy Slugs in the game also reduces the player's sanity.
+
+
+
+vi:Sên Dẻo
+Category:Items
+Category:Healing
+Category:Sanity Loss
+Category:Non-Renewable
+Category:Perishables

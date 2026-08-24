@@ -1,0 +1,117 @@
+# Ewecus
+
+<br>5 (mucus spit)
+|specialAbility = Shoots immobilizing projectiles.
+|drops =''' &times;4<br/> &times;2-3<br/> &times;1-2<br/> (periodic)'''
+|spawnFrom = 
+|spawnCode = "spat"
+}}
+
+
+'''Ewecus''' is an aggressive Mob that may spawn at the end of a series of Suspicious Dirt Piles. Upon death, it drops 4 Meat, 2-3 Steel Wool, & 1-2 Phlegm. If left alive, it drops Manure periodically, similar to Beefalo and Koalefants.
+
+It utilizes the same increased spawning chance as a Varg, starting at 5% on Day 1 and gradually increasing to 33% by Day 100 (these values will be halved for finding Ewecus specifically). This makes hunting for Koalefants increasingly risky.
+
+__NOTOC__
+ Combat 
+Ewecus has a short-ranged melee attack, when it will attempt to kite the player, and a long-ranged projectile attack, during which it spits mucus at the player; it will halt the player's movement on impact, similar to being frozen in the ''Reign of Giants ''DLC. The effect will fade over time; but befriended Bunnymen , Mants , Pigs, Royal Guards , or other players  can free the stuck player immediately. Ewecus won't use ranged mucus attack if player is sitting on Beefalo or Woby.
+
+Ewecus will typically only use their melee attack on a player who is stuck from its mucus attack.
+
+  Hunting 
+It is possible to dodge the projectile attack by running into the Ewecus when it is about to spit. When the spit animation starts stop your attack and run into the Ewecus thereby pushing it. This will dodge the attack and avoids getting immobilized.<ref>[https://www.youtube.com/watch?v=0m9nYuzIXpo <nowiki>[DST] How to kill a Ewecus with spear</nowiki>]</ref><ref>[https://www.youtube.com/watch?v=zQgoL4lGJL0 <nowiki>How to kill a Ewecus with an axe (better method) [DST]</nowiki>]</ref>
+
+Another strategy is to either use darts or a group of allies; it cannot be effectively kited solo without using a mount. Alternatively, it can be kited while sitting on beefalo; however, precise timing might be necessary since attack window is very small (smaller than for Pig).
+
+Below is the number of hits it takes with each weapon to kill Ewecus for characters with no damage modifiers. The Weather Pain is not included due to the random nature of its projectile.
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" |  
+! sab="478" |    
+! sab="479" |
+! sab="480" |
+! sab="481" | 
+! sab="483" |
+! sab="483" |
+! sab="482" |
+! sab="483" |
+! sab="484" |
+! sab="485" |
+! sab="487" |
+! sab="488" |
+|- sab="499"
+! sab="500" |No. of hits
+| sab="503" |'''118'''
+| sab="506" |'''37'''
+| sab="509" |'''30'''
+| sab="512" |'''19'''
+| sab="515" |'''17'''
+| sab="518" |'''15'''
+| sab="521" |'''12'''
+| sab="524" |'''9 - 17'''
+| sab="524" |'''7 or 12'''
+| sab="524" |'''10'''
+| sab="530" |'''9'''
+| sab="533" |'''8'''
+| sab="539" |'''5'''
+| sab="542" |'''3'''
+| sab="545" |'''1'''
+|- sab="499"
+! sab="500" |No. of hits 32px|link=Don't_Starve_Together
+| sab="503" |'''188'''
+| sab="506" |'''59'''
+| sab="509" |'''47'''
+| sab="512" |'''29'''
+| sab="515" |'''26'''
+| sab="518" |'''24'''
+| sab="521" |'''19'''
+| sab="524" |'''13 - 27'''
+| sab="524" |'''11 or 18'''
+| sab="524" |'''16'''
+| sab="530" |'''13'''
+| sab="533" |'''12'''
+| sab="539" |'''8'''
+| sab="542" |'''4'''
+| sab="545" |'''N/A'''
+|}
+It takes 3 blasts from the Ice Staff to be frozen and 3 Sleep Darts to be put to sleep.
+
+  Trivia 
+* Ewecus was introduced to ''Don't Starve Together'' in the ''Stuck in the Middle with Ewe'' update, and to ''Don't Starve (DS)'' in the ''Quality of Life'' update.
+* Ewecus is considered part of ''A New Reign'', even though it was introduced before the official start of the beta branch.
+* The name "Ewecus" is a portmanteau of the words "Ewe" (a female sheep) and "Mucus".
+* If one manages to herd a Ewecus in a pen with second tier Walls, they can keep it as a pet without danger, since the Walls intercept its projectile attacks.
+* Wickerbottom's description of the Ewecus (''Ovis chalybs'') is Latin for "steel sheep".
+* In the game's files, there are a few unused files of Ewecus' body with most of its wool shaved off, originally meant for shaving it with a Razor for Steel Wool.
+
+  Bugs 
+* In ''DS'', befriended Bunnymen cannot help a stuck player.
+* In DST, occasionally Ewecus will randomly become neutral and run from the player, similar to a Koalefant, though they will revert to normal upon being attacked
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Ewecus Frozen.png|A frozen Ewecus.
+Ewecus Attack.png|The Ewecus' melee attack.
+Ewecus Mucus.png|Wilson trapped by the projectile attack.
+spit.png|The projectile attack on the ground.
+Yawn-0.png|An idle Ewecus yawning.
+Sleep-0.png|A sleeping Ewecus.
+Dead Ewecus.png|A dead Ewecus.
+Ewecus.gif|An Ewecus on the ''Stuck in the Middle with Ewe'' update poster.
+Art Stream 16 Ewecus.png|An Ewecus as seen in a drawing from Art Stream # 16.
+</gallery>
+
+References
+
+
+
+es:Mocoveja
+fr:Brebicus
+pl:Śluzowca (DST)
+Category:Mobs
+Category:Hostile Creatures
+Category:Animals
+Category:Ranged Creatures

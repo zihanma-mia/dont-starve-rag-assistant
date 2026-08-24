@@ -1,0 +1,29 @@
+# Lawn Decoration
+
+/ 
+|biome = Pig City
+|spawnCode = "lawnornament_1" to 7}}
+
+'''Lawn Decorations''' are structures exclusive to the ''Hamlet'' DLC, spawning naturally in the Pig City Biome. They come in seven different variations, some more abundant than others.
+
+The Lawn Decorations can be destroyed with a Hammer, however they do not get fully removed. They can be repaired again by the player using a Hammer, or by a nearby Worker Pig. To fully remove a Lawn Decoration, one must obtain the Executive Hammer from the Palace.
+
+If the player obtains the Key to the City, all seven variations become craftable in the City Planning Tab requiring 10 Oincs each.
+
+  Trivia 
+
+* The Lawn Decorations can also be crafted using 1 Tenpiece Oincs or 1 Centapiece Oinc. If using Centapiece Oinc, one will be returned 9 Tenpiece Oincs.
+*The crafting description is a reference to a famous Bob Ross quote "Happy Little Trees".
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+LawnDecoration.jpg|Wilson standing near Lawn Decorations in the Pig City. Hedges and Intricate Topiary can also be seen in the image.
+Metal Potato's Setpiece.jpg|Lawn Decorations are included in the Relic Thing's Set Piece.
+</gallery>
+
+
+
+vi:Lawn Decoration
+Category:City Planning Tab
+Category:Craftable Structures
+Category:Flammable Objects

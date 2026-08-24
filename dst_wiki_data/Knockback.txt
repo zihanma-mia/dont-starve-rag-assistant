@@ -1,0 +1,33 @@
+# Knockback
+
+'''Knockback''' is a unique stats exclusive to Don't Starve Together.
+
+This is an attribute that an attack can have and is currently only available to the player character.
+
+*Large Knockback: back for 4 distance and Players need to spend extra time standing up.
+*Small Knockback: back for 1 distance
+
+Wearing a Marble Suit can turn a Large Knock Back into a Small Knock Back, which doesn't lose extra durability. Woodies wereform are immune to Small knockbacks and cannot be knocked down by Large knockbacks.
+
+Mobs with Small Knockback
+<gallery columns="8" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Navbox_Grazer.png|Grazer
+</gallery>
+
+Mobs with Large Knockback
+<gallery columns="8" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Navbox_Nightmare_Werepig.png|Nightmare Werepig
+Navbox_Deadly_Brightshade.png|Deadly Brightshade
+Navbox Rasp.png|Rasp
+</gallery>
+<gallery columns="8" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Navbox Boarilla.png|Boarilla
+Navbox Grand Forge Boarrior.png|Grand Forge Boarrior
+Navbox Snapback.png|Rhinocebro
+File:Navbox Flatbrim.png|Rhinocebro
+File:Navbox Infernal Swineclops.png|Infernal Swineclops
+</gallery>
+
+
+  Trivia
+*The Knockback mechanic was first introduced in The Forge, and was introduced in several events such as Year Of The Pig King, Year of the Bunnyman, and eventually the base game in the Wilson Character Refresh Update.

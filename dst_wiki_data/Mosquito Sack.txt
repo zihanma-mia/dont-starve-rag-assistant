@@ -1,0 +1,49 @@
+# Mosquito Sack
+
+The '''Mosquito Sack''' is the blood-storing sac of Mosquitoes, with a 50% chance to drop upon its death.
+
+Mosquito Sacks can be used to transfuse blood, restoring 8  to the player or other mobs, like Spider Gland. Also like Spider Gland, Mosquito Sacks are flammable and can be set alight.
+__TOC__
+
+  Shipwrecked
+
+'''Yellow Mosquito Sacks''' were introduced in the ''Shipwrecked'' DLC. They are dropped by Poison Mosquitoes and restore 20  upon use.
+
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', two Mosquito Sacks and an Ice can be used to craft four Water Balloons. Alternatively, Mosquito Sacks can be filled at Ponds, giving the player a single Water Balloon.
+
+  Usage 
+
+
+
+
+
+  Crafting Recipes 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+
+*Mosquito Sacks were added in the ''All's Well That Maxwell'' update.
+*Real-life insects' "sacks" are actually spelled as "sac" without the "K".
+
+
+Category:Items
+Category:Mob Dropped Items
+Category:Healing
+Category:Summer
+Category:Flammable Objects

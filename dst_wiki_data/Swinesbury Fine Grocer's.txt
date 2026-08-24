@@ -1,0 +1,98 @@
+# Swinesbury Fine Grocer's
+
+'''Swinesbury Fine Grocer's''' is a naturally spawning Pig Shop Structure exclusive to the ''Hamlet'' DLC. It is found in Swinesbury Pig City and sells a variety of Food items to the player.
+
+If the player obtains the Key to the City, Swinesbury Fine Grocer's also becomes craftable in the City Planning Tab using four Boards, three Eggplants and four Pig Skins.
+
+32px Interior
+Upon entering Swinesbury Fine Grocer's, the player will find a variety of Items that are sold in exchange for Oincs. A Storeowner Pig shopkeeper works at the desk.
+
+There is a total of eleven display stands in the shop. Ten of them will sell the items below except ice, and the last will sell exclusively ice.
+
+The following items can be found on displays in the center of the shop which will be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width="45%;"
+! width="25%" | Item
+! width="50%" | Name
+! width="25%" | 
+|-
+|
+|Meat
+|'''5'''
+|-
+|
+|Coconut
+|'''3'''
+|-
+|
+|Pumpkin
+|'''3'''
+|-
+|
+|Frog Legs
+|'''2'''
+|-
+|
+|Drumstick
+|'''2'''
+|-
+|
+|Eggplant
+|'''2'''
+|-
+|
+|Corn
+|'''2'''
+|-
+|
+|Berries
+|'''1'''
+|-
+|
+|Ice
+|'''1'''
+|-
+|
+|Watermelon
+|'''1'''
+|-
+|
+|Sweet Potato
+|'''1'''
+|-
+|
+|Carrot
+|'''1'''
+|-
+|
+|Pomegranate
+|'''1'''
+|-
+|
+|Banana
+|'''1'''
+|}
+
+  Tips 
+
+* Powerful recipes that would otherwise be expensive can be made cheap via the grocer, as multiple of their ingredients may be cheaply bought and used in the crock pot. Here are some:
+** Banana Pop - By buying a piece of ice, a banana, and finding two twigs, you now have a strong but quick spoiling health and sanity dish.
+** Turkey Dinner - Buy a berry, a drumstick, and two vegetable or fruit fillers, and you now can make a good hunger and health dish.
+** Melonsicle - With a bought watermelon, piece of ice, and two twigs, you have a quick (but not very powerful...) cooling and sanity dish.
+** Pierogi - With the abundance of eggs in Hamlet and the ease of obtaining meat and vegetables here, you can easily make a good health dish.
+** Bacon and Eggs - With the abundance of eggs and monster meat in Hamlet, combined with a single 0.5 meat, you have a great hunger dish.
+** Pomegranate/Eggplant - While they are not really a dish, their cooked forms both restore 20 health for only 1 and 2 oincs respectively.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Swinesbury Fine Grocer's interior.png|The interior of Swinesbury Fine Grocer's.
+</gallery>
+
+
+vi:Tiệm Tạp Hóa
+Category:City Planning Tab
+Category:Interiors
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Naturally Spawning Objects
+Category:Flammable Objects

@@ -1,0 +1,36 @@
+# Spider Care Tab
+
+thumb|Tab Icon.
+
+
+The '''Spider Care Tab''' was a ''Don't Starve Together'' exclusive tab that was only available to Webber.
+
+As of the March 2022 QoL update, the Spider Care Tab has been removed from ''Don't Starve Together''. The items are now found under the Survivor Items Filter as well as under item-specific filters.
+
+ Craftable Items 
+The following items could be crafted in the Spider Care Tab:
+
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Spider Eggs.png|Spider Eggs|link=Spider Eggs
+Den Decorating Set.png|Den Decorating Set|link=Den Decorating Set
+Webby Whistle.png|Webby Whistle|link=Webby Whistle
+Shoo Box.png|Shoo Box|link=Shoo Box
+Healing Glop.png|Healing Glop|link=Healing Glop
+Warrior Switcherdoodle.png|Warrior Switcherdoodle|link=Switcherdoodle#Warrior Switcherdoodle
+Dangler Switcherdoodle.png|Dangler Switcherdoodle|link=Switcherdoodle#Dangler Switcherdoodle
+Cave Switcherdoodle.png|Cave Switcherdoodle|link=Switcherdoodle#Cave Switcherdoodle
+Spitter Switcherdoodle.png|Spitter Switcherdoodle|link=Switcherdoodle#Spitter Switcherdoodle
+Shatter Switcherdoodle.png|Shatter Switcherdoodle|link=Switcherdoodle#Shatter Switcherdoodle
+Nurse Switcherdoodle.png|Nurse Switcherdoodle|link=Switcherdoodle#Nurse Switcherdoodle
+Strider Switcherdoodle.png|Strider Switcherdoodle|link=Switcherdoodle#Strider Switcherdoodle
+</gallery></div>
+
+ Gallery
+<gallery>
+RWP 281 Spider Care Tab concept art.png|Spider Care Tab concept art from ''Rhymes With Play'' #281
+</gallery>
+
+ Trivia
+* The Spider Eggs craft was moved to this crafting tab instead of the Structures Tab.
+
+Category:Character-Specific

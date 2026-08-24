@@ -1,0 +1,52 @@
+# Powdercake
+
+'''Powdercake''' is a Food item cooked in a Crock Pot by combining 1 Corn, 1 Honey, and 1 Twig. It takes 10 seconds to cook and 18750 Days to Spoil.
+
+When consumed, the Character loses 3 .
+
+Adding any Fishes may result in Fishsticks or Fish Tacos, while adding a Mandrake may result in Mandrake Soup.
+
+  Prerequisites 
+
+* Requires: link=Corn
+* Requires: link=Honey
+* Requires: link=Twig
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+  Usage 
+
+
+
+  Tips 
+
+* It serves well as an everlasting bait for the Incredible Inedible Farm, where mobs such as Pigs, Gobblers or Merms can be lured into Tooth Traps or a walled off area.
+* In ''Don't Starve Together'', Powdercakes are ideal for conserving seasoning effects, thanks to their extremely long conservation time. The player can season them, choose a different character as Warly, and still be able to benefit from the effects of seasoned food.
+**This method can be an alternative way to conserve seasoned food with Bundling Wraps.
+
+  Trivia 
+
+* Powdercakes were added to the game as a prank, since the developers used it as an inside joke around their office.
+* The Powdercake is very similar to the Twinkie, which went out of production shortly before the update that included Powdercakes. There is an urban legend that claims Twinkies will never spoil. Though they are stated to have a shelf life of 25 days, they will stay intact without rotting or losing too much flavor for over 30 years. They do grow more stale and less firm over time, however, due to oxidation and water vapor diffusion through the plastic wrapper.
+* Before the full Caves release, Powdercakes were originally called Powcakes. This was a reference to [http://www.twitch.tv/riptidepow Riptidepow], a popular Twitch user who sometimes played ''Don't Starve'' and was mentioned by a developer in an interview during an exclusive first look at Caves.
+* It takes at least 2,500 hours (just over 104 real life days) of gameplay to rot a Powdercake (not counting Winter and Summer rot multipliers, or time spent with map open). It is thus unrealistic that anyone would see a Powdercake rot without commands or access to tools that allow them to pass time at an unnatural rate. Even then it would not be worth it, due to the result only being one piece of rot.
+
+
+
+fr:Cake de poudre
+vi:Powdercake
+zh:粉末蛋糕
+Category:Crock Pot Recipes
+Category:Vegetables
+Category:Flammable Objects
+Category:Perishables
+Category:Health Loss
+__NOTOC__

@@ -1,0 +1,19 @@
+# Lost Scrapbook Page
+
+'''&times;1 or 3''' (50%)<br> (10%, only non-player)<br> (0.25% &times;3)<br> (0.1%)
+|spawnCode = "scrapbook_page"
+}}
+
+The '''Lost Scrapbook Page''' is an Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' update. It has a chance to be dropped from a Sunken Chest or non-player Skeleton, harvesting a Tumbleweed or digging a Grave. Using a Lost Scrapbook Page will add 3-4 new random Creatures, Giants, Items, Food, Things, or Point of Interest to the player's Scrapbook. The added objects will not have any information besides the name, the image and connections with some other objects, so further investigation is needed.
+
+Lost Scrapbook Page can't grant knowledge of Research Notes. 
+
+  Trivia 
+
+* The Lost Scrapbook Page was added in the ''Terrors Below'' update.
+
+
+Category:Ressources
+Category:Fuel
+Category:Flammable Objects
+Category:From Beyond

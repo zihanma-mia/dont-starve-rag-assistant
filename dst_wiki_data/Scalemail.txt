@@ -1,0 +1,77 @@
+# Scalemail
+
+|perk = Grants immunity to fire damage.<br>Ignites attackers.<br>Restores sanity over time.
+|sanityRestored = +3.3/min
+|stack = Does not stack
+|spawnCode = "armordragonfly"
+|ingredient1 = Scales
+|multiplier1 = 1
+|ingredient2 = Log Suit
+|multiplier2 = 1
+|ingredient3 = Pig Skin
+|multiplier3 = 3
+|tab = Fight
+|filter = 
+|tier = 2
+|description = Armor with a fiery temper.|protection=70%}}
+
+'''Scalemail''' is an Armor Item from the ''Reign of Giants'' DLC, crafted in the Fight Tab. It requires 1 Scales, 1 Log Suit, and 3 Pig Skin to craft, and an Alchemy Engine to prototype.
+
+It has 1350 durability and absorbs 70% of physical damage. When worn, the player is immune to fire damage, and enemies attacking the player will catch on fire. It also restores Sanity by 3.3/min.
+
+  Downloadable Content 
+In the ''Hamlet'' DLC, the Scalemail crafting recipe is unavailable, however, a Blueprint for it can be bought with 200 Oincs from The Tinkerer's Tower. The Scales are available at 'The Sty' Oddities Emporium.
+
+  Tips 
+* Wearing the Scalemail to regain Sanity will not decrease its durability unlike Dress items, allowing infinite Sanity regeneration as long as the wearer stays out of a combat-heavy situation.
+* Its fire immunity makes it ideal for fighting the Dragonfly, making the second encounter with the giant much easier than the first.
+* Care should be taken when fighting regular Mobs. When they are set on fire by the armor, they can spread fire to nearby Structures and plants, possibly harming the player's resources.
+* As this is difficult to obtain and cannot be repaired, one should always wear a Football Helmet or better head armor with it in combat, so as to avoid it losing too much durability. In , the head armor should be equipped ''last. '' to make it lose more durability from damage than the armor.
+* Using the Deconstruction Staff on a damaged Scalemail will return 1 Scale, 1 Log Suit with 100% durability and a number of Pig Skin relative to the damage on the Scalemail (armor at: 100% ~ 68% = 3 pig skins; 67% ~ 35% = 2 pig skins; 34% ~ 1% = 1 pig skin). In conclusion, it's possible to renew the Scalemail at the cost of 20% of the Deconstruction Staff and some Pig Skins.
+
+  Trivia 
+*With the introduction of the Scalemail, Willow is no longer the only character that can be immune to fire damage. She is the only one naturally immune to fire damage without special effects in place. 
+*The Scalemail used to have the same stats as the Thulecite Suit and wasn't able to set Mobs on fire.
+* Like the Log Suit, this armor also makes a slight noise while the player is moving.
+
+  Gallery 
+<gallery widths="350px" type="slideshow" position="left" hideaddbutton="true">
+Scalemail Wilson.png|Wilson wearing Scalemail.
+Scalemail Willow.png|Willow wearing Scalemail.
+Scalemail Wolfgang.png|Wolfgang wearing Scalemail.
+Scalemail Wendy.png|Wendy wearing Scalemail.
+Scalemail WX-78.png|WX-78 wearing Scalemail.
+Scalemail Wickerbottom.png|Wickerbottom wearing Scalemail.
+Scalemail Woodie.png|Woodie wearing Scalemail.
+Scalemail Wes.png|Wes wearing Scalemail.
+Scalemail Maxwell.png|Maxwell wearing Scalemail.
+Scalemail Wagstaff.png|Wagstaff wearing Scalemail.
+Scalemail Wigfrid.png|Wigfrid wearing Scalemail.
+Scalemail Webber.png|Webber wearing Scalemail.
+Scalemail Walani.png|Walani wearing Scalemail.
+Scalemail Warly.png|Warly wearing Scalemail.
+Scalemail Wilbur.png|Wilbur wearing Scalemail.
+Scalemail Woodlegs.png|Woodlegs wearing Scalemail.
+Scalemail Wilba.png|Wilba wearing Scalemail.
+Scalemail Wormwood.png|Wormwood wearing Scalemail.
+Scalemail Wheeler.png|Wheeler wearing Scalemail.
+Scalemail Winona.png|Winona wearing Scalemail.
+Scalemail Wortox.png|Wortox wearing Scalemail.
+Scalemail Wurt.png|Wurt wearing Scalemail.
+</gallery>
+
+
+pl:Zbroja z łusek (DLC)
+Category:Items
+Category:Craftable Items
+Category:Fight Tab
+Category:Armour Filter
+Category:Science
+Category:Equipable Items
+Category:Armor
+Category:Reign of Giants
+Category:Non-Flammable
+Category:Fire Starter
+Category:Sanity Boost
+Category:Limited use
+Category:Don't Starve Together

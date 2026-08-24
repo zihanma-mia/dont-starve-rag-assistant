@@ -1,0 +1,37 @@
+# Scaled Flooring
+
+|perk = Slows the spreading of fire.
+|stack = 20
+|burnTime = 15/7.5 sec
+|dst = 1
+|scrapbook = Can be placed on dirt ground to change the type of ground.
+|spawnCode = "turf_dragonfly"
+}}
+
+'''Scaled Flooring''' is a type of craftable Turf in ''Don't Starve Together.'' It is crafted with Scales and a Cut Stone, which makes four items. Like all other turfs, and in spite of its fireproof qualities, Scaled Flooring can be used as fuel and can be lit on fire if left on the ground as an item.
+
+Scaled Flooring helps decrease the amount of heat an object or structure absorbs from open fire sources, therefore slowing the spread of fire. However, this effect does not stop things from being ignited in the heat or manually lit on fire (such as with a torch). The effect is also only extended to objects and structures which are placed fully on top of them. It does not block heat; thermal stones and players will still heat up at normal distances from heat sources.
+
+  Tips 
+
+* Scaled Flooring can be used to duplicate Scales by using a Deconstruction Staff, since four Scaled Flooring are made each batch. This can be used to mass-produce Scales from at least one Scales.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Dragonfly Turf Texture.png|Scaled Flooring texture.
+WigfridScaledTiles.png|Wigfrid standing on Scaled Flooring.
+</gallery>
+
+Scaled Flooring stops the spread of smoldering
+
+
+vi:Scaled Flooring
+es:Suelo escamado
+Category:Items
+Category:Craftable Items
+Category:Turf Items
+Category:Fuel
+Category:Structures Tab
+Category:Decorations Filter
+Category:Flammable Objects

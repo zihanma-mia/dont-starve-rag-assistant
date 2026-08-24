@@ -1,0 +1,68 @@
+# Curly Tails Mud Spa
+
+The '''Curly Tails Mud Spa''' is a naturally spawning Pig Shop Structure exclusive to the ''Hamlet'' DLC. It is found in Swinesbury Pig City and sells a variety of Healing items to the player.
+
+If the player obtains the Key to the City, the Curly Tails Mud Spa also becomes craftable in the City Planning Tab using four Boards, three Honey Poultices and four Pig Skins.
+
+32px Interior
+Upon entering the Curly Tails Mud Spa, the player will find a variety of Items that are sold in exchange for Oincs. A Beautician Pig shopkeeper works at the desk.
+
+The following items can be found on displays in the center of the shop which will be restocked by the shopkeeper.
+
+{| class="wikitable sortable" style="text-align:center;" width="45%;"
+! width="25%" | Item
+! width="50%" | Name
+! width="25%" | 
+|-
+|
+|Anti Venom
+|'''5'''
+|-
+|
+|Honey Poultice
+|'''5'''
+|-
+|
+|Healing Salve
+|'''4'''
+|-
+|
+|Blue Cap
+|'''3'''
+|-
+|
+|Green Cap
+|'''2'''
+|-
+|
+|Coffee Beans
+|'''2'''
+|}
+
+Additionally, the following items can be bought from shelves which will not be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width="45%;"
+! width="25%" | Item
+! width="30%" | Name
+! width="20%" | 
+! width="25%" | Amount
+|-
+|
+|Petals
+|'''1'''
+|'''4'''
+|}
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Curly Tails Mud Spa interior.png|The interior of the Curly Tails Mud Spa.
+</gallery>
+
+
+vi:Curly Tails Mud Spa
+Category:City Planning Tab
+Category:Interiors
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Naturally Spawning Objects
+Category:Flammable Objects

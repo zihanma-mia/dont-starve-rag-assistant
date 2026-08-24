@@ -1,0 +1,44 @@
+# Pith Hat
+
+( &times;10)
+|spawnCode = "pithhat"
+|waterResistance = 50% resistance}}
+
+The '''Pith Hat''' is a craftable Hat Item exclusive to the ''Hamlet'' DLC. It is found in the Dress Tab, requires Cloth, three Vines and six Cork to craft, and an Alchemy Engine to prototype. Its primary usage is preventing the fatiguing effects of the fog during Humid Season when the player has items such as a Backpack or Log Suit equipped to the body slot. The Sewing Kit repairs 62.5% of its Durability.
+
+Pith Hats can also be bought for 10 Oincs at The Sow's Ear Hat Shop in the Pig City.
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+
+Pith Hat Wilson.png|Wilson wearing a Pith Hat.
+Pith Hat Wilba.png|Wilba wearing a Pith Hat.
+Pith Hat Willow.png|Willow wearing a Pith Hat.
+Pith Hat Wolfgang.png|Wolfgang wearing a Pith Hat.
+Pith Hat Wendy.png|Wendy wearing a Pith Hat.
+Pith Hat Wheeler.png|Wheeler wearing a Pith Hat.
+Pith Hat WX-78.png|WX-78 wearing a Pith Hat.
+Pith Hat Wickerbottom.png|Wickerbottom wearing a Pith Hat.
+Pith Hat Woodie.png|Woodie wearing a Pith Hat.
+Pith Hat Wes.png|Wes wearing a Pith Hat.
+Pith Hat Maxwell.png|Maxwell wearing a Pith Hat.
+Pith Hat Wagstaff.png|Wagstaff wearing a Pith Hat.
+Pith Hat Wigfrid.png|Wigfrid wearing a Pith Hat.
+Pith Hat Webber.png|Webber wearing a Pith Hat.
+Pith Hat Walani.png|Walani wearing a Pith Hat.
+Pith Hat Warly.png|Warly wearing a Pith Hat.
+Pith Hat Wilbur.png|Wilbur wearing a Pith Hat.
+Pith Hat Woodlegs.png|Woodlegs wearing a Pith Hat.
+Pith Hat Wormwood.png|Wormwood wearing a Pith Hat.
+
+</gallery>
+
+
+vi:Pith Hat
+Category:Hats
+Category:Dress Tab
+Category:Items
+Category:Water Resistant
+Category:Sanity Boost
+Category:Equipable Items
+Category:Science Tier 2

@@ -1,0 +1,40 @@
+# Sharkitten
+
+&times;2,  &times;1,  &times;0-2'''
+|spawnFrom = 32px|link=Sharkitten Den
+|spawnCode = "sharkitten"
+}}
+
+The '''Sharkitten''' is a passive Mob found in the ''Shipwrecked'' DLC. It spawns from the Sharkitten Den during Monsoon Season. If the Sharkitten Den is approached by the player, the Tiger Shark will return to its location to defend its Sharkittens. A Sharkitten drops 2-3 Raw Fish, one Shark Fin and 0-2 Shark Gills when killed. Killing one will increase the player's naughtiness by 4%.
+__NOTOC__
+ Fighting Strategy 
+
+
+ Trivia 
+* Sharkittens share the same base model as Hounds.
+* Sharkittens use higher pitch versions of the Tiger Shark's sounds.
+* While it's implied, in-game Sharkittens do not actually grow into adult Tiger Sharks.
+* Since the ''Home Sea Home'' update, Sharkittens now drop Shark Fins upon death. This was implemented to compensate for Sea Hounds becoming rarer.
+* Sharkittens despawn when entering the Sharkitten Den. If Walls are placed around the Den, Sharkittens cannot return to it and therefore will not despawn. They can also be seperated from their Den using the Telelocator Staff. If unable to reach their Den, they will remain year-round.
+* The Sharkitten's name is a portmanteau of the words "shark" and "kitten".
+
+ Bugs
+* Abigail will target and attack the Sharkittens on her own, without Wendy attacking them first.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+FinnallySharkittens.png|A group of Sharkittens near the Sharkitten Den.
+SharKittens GatheringDM.png|A group of Sharkittens near the Sharkitten Den.
+Walanisharkitten.png|Walani next to a Sharkitten.
+Sharkitten Eat Loop.gif|Sharkitten eating animation.
+Sharkitten Sleeping.png|A Sharkitten sleeping.
+</gallery>
+
+
+fr:Requin chat
+ja:Sharkitten
+pl:Mały rekin tygrysi (DSS)
+ru:Котокулёнок
+vi:Cá Mập Con
+zh:虎鯊寶寶
+Category:Passive Creatures

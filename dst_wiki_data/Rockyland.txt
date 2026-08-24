@@ -1,0 +1,30 @@
+# Rockyland
+
+|occasional=<br/>
+(28px|link=Boulder)
+|rare=32px|link=Walrus Camp<br/>
+(28px|link=Boulder)
+}}
+
+'''Rockyland''' is one of the Biomes in the game.
+
+Rockylands tend to have few things growing on them, although the occasional Evergreen Tree, Sapling, or Grass Tuft may sneak in on the edge. Redbirds and Snowbirds do not spawn here, only Crows.
+
+This is one of the native habitats of Tallbirds and their Nests. In addition, Boulders and Mini Glaciers are plentiful and the ground is covered with a combination of Rocky Turf and barren turf.
+
+Rarely, there is a branch of this biome which is infested with Spider Dens packed together, making travel quite dangerous. Gold Nuggets may also be found on the ground in this biome branch.
+
+Berry Bushes, Saplings, Grass Tufts, Spiky Bushes and Evergreens cannot be planted on Rocky Turf. It must first be removed with a Pitchfork in order to plant. This turf can be combined with 1 Boards to produce Cobblestones, which are placeable Roads.
+
+  Don't Starve Together
+In ''Don't Starve Together'', Grass Gekkos may spawn in groups in the Rockyland.
+
+ Gallery
+<gallery captionalign="center">
+Rockyland terrain.png|Rockyland terrain.
+Rockyland Tree.png|A Tree that spawned in Rockyland.
+Rocky Map.png|A Rockyland, as seen on the Map.
+</gallery>
+
+
+Category:Biomes

@@ -1,0 +1,58 @@
+# Reeds
+
+|renew = Yes:<br>Cave Regeneration<br>World Regrowth
+|biome = Marsh<br>
+Tidal Marsh <br>Lily Pond <br>
+Lunar Island 
+|spawnCode = "reeds"<br>"reeds_water" 
+}}
+
+<tabber>
+On land=
+
+|-|In Water (Hamlet)=
+
+</tabber>
+'''Reeds''' are harvestable Plants typically found in Marsh Biomes. They can be harvested to receive 1 Cut Reeds. Once cut, they will need 3 days to regrow, but will not regrow during Winter, even if Applied Silviculture is read over them.
+
+Reeds cannot be dug up and relocated like Grass Tufts or Saplings. They are flammable and will leave behind 1 Ashes when burned. They also cannot be uprooted by bosses, such as the Bearger.
+
+Being found in one of the most hostile biomes in the game, harvesting Reeds is much more dangerous than most other materials, due to the Tentacles, Mosquitoes, Spiders and Merms that dwell there.
+
+There is a Set Piece known as ''Reed Trap'', which is a thick patch of Reeds where a dense presence of Tentacles can also be found.
+
+
+  Shipwrecked 
+
+In the ''Shipwrecked'' DLC, Reeds can also be found on the islands.
+
+  Hamlet 
+
+In the ''Hamlet'' DLC, Reeds can be found growing in the water of Lily Ponds. They can only be harvested by using a Boat.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Monkeytails are a transplantable version of Reeds.
+
+  Trivia
+
+* According to Wickerbottom, the reeds belong to the rush family Juncaceae, even though species in the family are not used to produce paper. The family Juncaceae is often confused with the sedge family Cyperaceae, which contains ''Cyperus papyrus'' (also known as Paper Reed), a plant the Ancient Egyptians used to create paper.
+** The appearance of the Reed in-game, due to its telltale flower, suggests that the plant belongs to the cattail/reedmace family Typhaceae. This family includes the genus ''Typha'', which is also used to produce paper.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Reeds Harvested.png|Unharvested and harvested Reeds.
+Set Piece Reed Trap.png|A Reed Trap with many Reeds and even more Tentacles.
+Reeds icons.png|Reeds in a small Marsh on a Map.
+Hamlet Waterfall.png|Reeds growing in a Lily Pond in ''Hamlet''.
+</gallery>
+
+
+fr:Roseaux
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Resources
+Category:Summer
+Category:Flammable Objects
+__NOTOC__

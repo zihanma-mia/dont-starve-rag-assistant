@@ -1,0 +1,141 @@
+# Eye of Terror
+
+Eye of Terror
+125 to mobs
+|attackPeriod = 
+|attackRange = 
+|walkSpeed = 4.5
+|runSpeed = 15 (phase 1)<br>18.75 (phase 2)
+|sanityaura = -100
+|specialAbility = Spawns 
+|drops = &times;2-4, &times;3-5, ,  for 
+|spawnCode = "eyeofterror"
+}}
+
+__TOC__
+The Eye of Terror is a boss exclusive to ''Don't Starve Together'', introduced in the ''An Eye for An Eye'' update.
+
+It is spawned at the beginning of the night while an active Terrarium exists in the world, targeting a player and spawning near them regardless of the location of the Terrarium. If a player fails to kill the Eye of Terror during the night that it is spawned, it can be summoned again the next night with the same amount of HP remaining if the Terrarium is activated again. For each full night spent without reactivating the Terrarium, the Eye of Terror heals itself for 250 HP.
+
+Upon death, the Eye of Terror drops 2-4 Monster Meat, 3-5 Milky Whites, an Eye Mask, and a Sketch for the Eye of Terror Chess Piece.
+
+ Behavior
+Upon spawning, the Eye of Terror charges towards the player, dealing area of effect damage, then spawns one Egg of Terror which will hatch into a Suspicious Peeper. The Eye of Terror will repeat this pattern of attack until its HP drops below 3250, at which point it reveals its mouth and enters its second phase. 
+
+During its second phase, the Eye of Terror attacks in a pattern of charging 3-5 times consecutively, then spawning two Eggs of Terror at once instead of the previous one. The Eye of Terror also gains a slam attack that triggers when the player comes too close, creating a small sinkhole in the ground that lasts for 20 seconds, slowing down players who walk on it.
+
+ Strategy 
+The Suspicious Peepers spawned by the Eye of Terror take some time before they hatch, but killing them should always be a priority before they hatch, as they can quickly overwhelm the player.Winona's spotlight can be extremely usefull since its light tracks the player.
+
+
+ Twins of Terror
+The '''Twins of Terror''', or '''The Twins''', are two entities, '''Retinazor''' and '''Spazmatism''', who spawn instead of the Eye of Terror if the Terrarium is fueled with one Nightmare Fuel before activating it. They have nearly identical attacks to the Eye of Terror but have 10,000 HP each, and both entities enter their second phase when they lose 7000 HP in total.
+
+Unlike the Eye of Terror, the Twins do not regenerate HP if a night is skipped without spawning them. Once they have been summoned at least once, if a single night is spent without summoning them again, the Terrarium immediately enters its dormant state, and cannot be activated for another 15 days.
+
+Retinazor
+250 to mobs
+|attackPeriod = 
+|attackRange = 
+|walkSpeed = 4.5
+|runSpeed = 20 (phase 1)<br>22 (phase 2)
+|sanityaura = -100
+|specialAbility = Spawns 
+|drops = , &times;3-5, &times;1-2, &times;2-3,<br>when both defeated: ,  for 
+|spawnCode ="twinofterror1"
+}}
+
+'''Retinazor''' retains the same attack patterns as the Eye of Terror, but prioritizes spawning Suspicious Peepers over charging. Its charges are slower than that of Spazmatism but its charging distance is longer. It starts with 10,000 health and it will enter its second phase when The Twins' combined health drops below 7,000 or immediately when Spazmatism is killed. In its second phase, Retinazor moves faster, gains the same sinkhole attack as the Eye of Terror, charges more often, and spawns even more Suspicious Peepers.
+
+Upon death, Retinazor drops one Yellow Gem, 3-5 Gears, 1-2 Frazzled Wires, and 2-3 Electrical Doodads. If Spazmatism has already been defeated first, Retinazor will also drop a Shield of Terror and a Sketch for the Twins of Terror Chess Piece.
+
+
+Spazmatism
+250 to mobs
+|attackPeriod = 
+|attackRange = 
+|walkSpeed = 4.5
+|runSpeed = 23 (phase 1)<br>25 (phase 2)
+|sanityaura = -100
+|specialAbility = Spawns 
+|drops = , &times;3-5, &times;1-2, &times;2-3,<br>when both defeated: ,  for 
+|spawnCode = "twinofterror2"
+}}
+
+
+
+'''Spazmatism''' retains the same attack patterns as the Eye of Terror, but prioritizes charging over spawning Suspicious Peepers. Its charges are faster than that of Retinazor but its charging distance is shorter. It starts with 10,000 health and it will enter its second phase when The Twins' combined health drops below 7,000 or immediately when Retinazor is killed. In its second phase, Spazmatism moves faster, gains the same sinkhole attack as the Eye of Terror, charges more often, and spawns even more Suspicious Peepers. In its second phase, Spazmatism also will charge many more times consecutively before resting.
+
+Upon death, Spazmatism drops one Green Gem, 3-5 Gears, 1-2 Frazzled Wires, and 2-3 Electrical Doodads. If Retinazor has already been defeated first, Spazmatism will also drop a Shield of Terror and a Sketch for the Twins of Terror Chess Piece.
+
+
+
+ Quotes
+
+
+ Eye of Terror 
+'''About to spawn'''
+* You feel an evil presence watching you...
+'''At spawn'''
+* The Eye of Terror turns its gaze toward {player's name}
+
+ Twins of Terror 
+'''About to spawn'''
+* This is going to be a terrible night...
+'''At spawn'''
+* The Twins turn their gaze toward {player's name}
+
+
+ Tips
+*Lead the Eye of Terror away from the Suspicious Peepers when it charges at you to avoid the Suspicious Peepers targeting you.
+
+ Trivia  
+
+*The Eye of Terror and Twins of Terror were added as a crossover event with [https://terraria.wiki.gg/wiki/Re-Logic Re-Logic]'s ''[https://terraria.wiki.gg/wiki/Terraria Terraria]'' in the ''An Eye for An Eye'' update.
+*The Eye of Terror is referred to as the [https://terraria.wiki.gg/wiki/Eye_of_Cthulhu Eye of Cthulhu] in ''Terraria'', while the Twins of Terror in ''Terraria'' are just referred to as [https://terraria.wiki.gg/wiki/The_Twins The Twins]. In ''Terraria'', Retinazor is spelled "Retinazer", and Suspicious Peepers are referred to as [https://terraria.wiki.gg/wiki/Servant_of_Cthulhu Servants of Cthulhu]. The Twins are based off of the Eye of Cthulhu, with the aforementioned bosses being a mechanical and more difficult version of the Eye of Cthulhu.
+* The Twins of Terror have different attacks and appearances in ''Terraria''. 
+**Retinazor fires lasers whilst retaining distance from the player, while Spazmatism prioritizes on charging towards the player, occasionally spewing green, cursed flames. In ''Terraria'', they never summon Suspicious Peepers (Servants of Cthulhu).
+**The Twins in ''Terraria'' appear differently, however. Both Retinazor and Spazmatism appear similarly to the Eye of Cthulhu, with the only difference being the color of their pupils. Retinazor's pupil is red, while Spazmatism's pupil is green.
+*** On their second phase, Retinazor reveals a laser on its pupil, while Spazmatism reveals its fangs, similar to Don't Starve Together's Spazmatism.
+***The Twins in ''Terraria'' are always connected by a long tendril, unless separated from each other far enough. This is, however, absent in ''Don't Starve Together''.
+***In ''Terraria'', Servants of Cthulhu (Suspicious Peepers) are only spawned by the Eye of Cthulhu (Eye of Terror) but not by the Twins (Twins of Terror).
+*In ''DST'', both the Eye of Terror and the Twins of Terror share the same soundtrack, which is an orchestral version of the ''Terraria'' soundtrack, "''Boss 1''".
+**The Twins in ''Terraria'', however, has a different soundtrack ("''Boss 2''").
+*The Eye of Terror and Twins of Terror's summoning quote is from ''Terraria'', which is the exact message when they are about to spawn naturally.
+*Wigfrid´s quote for the Eye of Terror may be a reference to an ancient Norse myth, referencing the fact that the Eye of Terror itself might be one of Odin´s very eyes.
+*The Eye of Terror could also reference a [https://warhammer40k.fandom.com/wiki/Eye_of_Terror Warp Storm] in the Warhammer 40K Franchise.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+DST Terraria Date.jpg|Eye of Terror form DST × Terraria crossover poster.
+The Eye of Horror and Wilson, a spoiler from the developers of Tararia.gif|The Eye of Terror and Wilson revealed by the Terraria devs as a spoiler for the upcoming "An Eye for An Eye" update
+DST An Eye for An Eye Release Poster.png|In An Eye for An Eye Release Poster
+DST An Eye for An Eye Release Poster2.jpg|In An Eye for An Eye Release Poster
+DST An Eye for An Eye Merch Poster.jpg|In An Eye for An Eye Merch Poster
+DST An Eye for An Eye Merch Poster2.png|In An Eye for An Eye Merch Poster
+DST An Eye for An RWP.jpg|In An Eye for An Eye RWP Poster
+An Eye for An Eye Ubdate promo.gif|in a promotional animation for the ''An Eye for An Eye'' update.
+RWP aEFaE Eye of Terror concept art.png|Eye of Terror concept art from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror concept art2.png|Eye of Terror concept art from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror animation concept.png|Eye of Terror concept animation from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror concept art3.png|Eye of Terror concept art from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror attack concept4.png|Eye of Terror attack concept from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror concept art4.png|Eye of Terror and Twins of Terror concept art from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Twins of Terror concept art.png|Twins of Terror concept art from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE An Eye for An Eye menu concept art.png|Eye of Terror in menu concept art from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Arr of Terror art.png|Arr of Terror art from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror appear concept.gif|Eye of Terror appear concept from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror menu animation.gif|Eye of Terror menu animation from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror menu animation2.gif|Eye of Terror menu animation from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror taunt animation.gif|Eye of Terror taunt animation from ''Rhymes With Play'' #An Eye for An Eye
+RWP aEFaE Eye of Terror cute animation.gif|Eye of Terror cute animation from ''Rhymes With Play'' #An Eye for An Eye
+Terraria Eye of Terror avatar1.gif|Terraria Eye of Terror avatar
+Terraria Eye of Terror avatar2.gif|Terraria Eye of Terror avatar
+Terraria Eye of Terror frame.gif|Terraria Eye of Terror frame
+Eye of Terror emoji from official Klei Discord server.png|Eye of Terror emoji from official Klei Discord server
+Engry Eye of Terror emoji from official Klei Discord server.png|Engry Eye of Terror emoji from official Klei Discord server
+Leira DST art.jpg|Rhinocebro as seen in a drawing by Don't Starve Together artist Leira from Twitter<ref>[https://twitter.com/leirazamzam/status/1537994174191919104?t=o2RH4RBmqoR2SlNbHbZJjQ&s=19 Leira on Titter]:"I haven’t been on social media much lately, life has been a lot! But I just finished my final day working on DST before taking a year long sabbatical. I’m so touched by how special my coworkers made me feel on my last day!!!"</ref>
+</gallery>
+
+Category:Boss Monsters
+vi:Eye of Terror

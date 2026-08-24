@@ -1,0 +1,65 @@
+# Razor
+
+|ingredient1 = Twigs
+|multiplier1 = 2
+|ingredient2 = Flint
+|multiplier2 = 2
+|ingredient3 = 
+|multiplier3 = 
+|droppedBy = Ocean () 
+|soldBy =  ( &times;3) 
+|stack = Does not stack
+|perk = Shave your beard and beefalos
+|spawnCode = "razor"
+|durability = Infinite
+|description = Shave off your dirty beatnik beard.}}
+
+The '''Razor''' is a craftable Tool Item found in the Tools Tab. It requires 2 Twigs and 2 Flints to craft, and a Science Machine to prototype. Unlike other Tools, on pc it cannot be equipped, and to be used it has to be lifted and used on a target instead. Players using a Controller have to simply be near an entity that can be shaved for the "Shave" prompt to appear. Since it has no durability, the Razor has infinite uses.
+
+The Razor can be used to shave Wilson's Beard, which provides leftover Beard Hair. To shave the Beard, simply right-click the Razor while it's in the inventory, or hover over the target. The amount of Beard Hair received depends on the beard's length. The Razor can also be used to shave Beefalos while they are sleeping (whether at night or when put to sleep using Sleep Darts, a Life Giving Amulet, or a Pan Flute), resulting in 3 Beefalo Wool. This requires taking it out of the inventory and hovering over the beefalo. The Beefalo will not wake up after being shaved, but Beefalo in heat will sometimes wake up and attack. In Dont starve together, you can use a razor to shave sea weeds for up to 3 barnacles. This depends on how many barnacles the sea weed has, and will aggravate any nearby sea weeds.
+
+  Downloadable Content 
+In the ''Reign of Giants'' DLC (and by extension, ''Don't Starve Together''), Webber can also use the Razor to shave his Beard. The amount of Silk received depends on the Beard's length.
+
+At this point, in the ''Shipwrecked'' DLC, the Razor cannot be used to shave Water Beefalo.
+
+In the ''Hamlet'' DLC, Razors can be used to shave Hedges for 1 Clippings each.
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Scissors Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Scissors'''<br>''They're a shear delight.''<br>See ingame
+Straight Razor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Straight Razor'''<br>''Get ready for another close shave.''<br>See ingame
+</gallery>
+
+  Tips 
+* Using the Razor to acquire Beefalo Wool is more efficient than killing Beefalo outright since the Wool will eventually regrow allowing players to shave the same Beefalo again for more Wool.
+** If players need to kill a Beefalo anyway, it is advised to shave them first for some Wool, since even when shaved, Beefalo will still drop Beefalo Wool on death.
+* Wearing a Beefalo Hat prevents Beefalo in heat from attacking the Character when they're shaving them.
+* A good tip is to not shave a Beard until the first Winter is over, as the Beard (unlike Clothes) will not wear out, providing insulation as long as the player doesn't shave.
+** In DLCs, it is advised to shave at the beginning of Summer/Dry Season due to the Beard accelerating the rate at which Wilson and Webber overheat and providing no benefits when fully grown during those Seasons.
+
+
+ Trivia
+* Even though other Characters have facial hair, they are unable to shave. When examining the Razor, they will bring up an excuse for not doing it. For instance, Woodie says that "A true lumberjack never shaves."
+
+ Gallery
+<gallery captionalign="center">
+
+Shave1.png|"Shave" prompt.
+Wilson Razor2.png|Wilson shaving a Beefalo put to sleep using the Pan Flute.
+Shave Beefalo.png|Beefalo after being shaved.
+Shave2.png|Wilson surrounded by Beard Hair after getting a shave.
+File:Shaved-beefalo.jpg|shaved beefalo
+File:Dead Shaved Beefalo.png|dead shaved beefalo
+
+</gallery>
+
+
+vi:Dao Cạo
+ru:Бритва
+ko:면도날
+Category:Science
+Category:Tools Tab
+Category:Tools Filter
+Category:Non-Flammable

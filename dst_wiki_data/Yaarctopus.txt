@@ -1,0 +1,111 @@
+# Yaarctopus
+
+The '''Yaarctopus''' resides in one of the Coral Reefs that generally spawn in the Shallow Ocean Biome. He is found lying on a Coral Rock wearing an eyepatch, a small pirate hat, an earring on the side of his head, and a wooden pegleg on one of his tentacles. He is immune to any damage and cannot be attacked. He is the ''Shipwrecked'' equivalent to the Pig King. 
+
+The player may trade any Fishes, Trinkets, and certain Fish Crock Pot recipes with the Yaarctopus in exchange for an Octopus Chest anytime except when he sleeps (which happens in night or after giving an item). Attempting to give any other item than the aforementioned ones, to a woken up Yaarctopus will result in them shaking its head. After handing in one viable Item, the Yaarctopus will fall asleep for the rest of the remaining day and cannot again be traded with until he wakes up.
+
+ Exchange Rates
+For each Fish given the chest will always contain one Dubloon in addition to one of Seaweed ''(33.33%)'', Seashell ''(20%)'', Coral ''(20%)'', Blubber (''6.67%),'' Shark Fin ''(6.67%)'' or Bioluminescence ''(13.33%)''. If it has not already been obtained and Woodlegs is not unlocked, there is also a chance that the chest will contain the Golden Key ''(10.00%).''
+{| class="wikitable" style="text-align:center"
+!
+Trade Item
+! colspan="3" |
+Prizes
+!Chance
+|-
+| rowspan="7" |
+| rowspan="7" | '''&times;1'''
+|
+| rowspan="7" |'''&times;1'''
+|''33.33%''
+|-
+|
+|''20%''
+|-
+|
+|''20%''
+|-
+|
+|''6.67%''
+|-
+|
+|''6.67%''
+|-
+|
+|''13.33%''
+|-
+|
+|''10.00%''<br>( not unlocked)
+|-
+|}
+
+For each Trinket, the chest will only contain a certain number of Dubloons. Trinket values are as follows:
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Item
+! sab="475" |Dubloon Value
+|-
+| <div class="center" style="width: auto; margin-left: auto; margin-right: auto;"></div>
+| sab="503" |'''&times;5'''
+|-
+| <div class="center" style="width: auto; margin-left: auto; margin-right: auto;"></div>
+| sab="503" |'''&times;7'''
+|-
+| <div class="center" style="width: auto; margin-left: auto; margin-right: auto;"></div>
+| sab="503" |'''&times;8'''
+|-
+| <div class="center" style="width: auto; margin-left: auto; margin-right: auto;"></div>
+| sab="503" |'''&times;9'''
+|-
+| <div class="center" style="width: auto; margin-left: auto; margin-right: auto;"></div>
+| sab="503" |'''&times;10'''
+|-
+| <div class="center" style="width: auto; margin-left: auto; margin-right: auto;"></div>
+| sab="503" |'''&times;11'''
+|-
+| <div class="center" style="width: auto; margin-left: auto; margin-right: auto;"></div>
+| sab="503" |'''&times;12'''
+|}
+In addition to one Dubloon, he will also give Boat related items when certain Crock Pot food is given:
+
+
+
+
+
+
+ 
+
+
+
+
+
+ Tips 
+It is often useful to set up an easy supply of fish near the Yaarctopus, to allow for easy supplies of gold to make tools. Several Fish Farms, or a number of planted Mussel Beds with Mussel Sticks can supply a decent amount of fish. (Note: It would take 3 days of continuously trading single fish to earn enough Doubloons to convert into a single gold nugget so this tip is only for those who have nothing better to do.)
+ Trivia
+
+*His name is a portmanteau of "yaar" (a pirate's phrase) and "octopus".
+
+ Bugs
+
+*A Coral may spawn right on top of the Yaarctopus; this does not hinder the player to turn in fish but can affect the spawning of the Octopus Chest.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Yaarctopus In-Game.png|Wolfgang with the Yaarctopus.
+Screenshot_23.png|Warly with the Yaarctopus.
+Yaarctopus_Trailer.jpg|The Yaarctopus, as seen in the ''Shipwrecked'' trailer.
+</gallery>
+
+
+
+__NOTOC__
+Vi:Yaarctopus
+zh:海盗章鱼
+Category:Naturally Spawning Objects
+Category:Mobs
+Category:Surface Creatures
+Category:Diurnals
+Category:Indestructible Object
+Category:Non-Flammable
+Category:DLC

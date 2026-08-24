@@ -1,0 +1,5 @@
+# Flower Headband
+
+The Flower Headband is an item added to The Forge in Don't Starve Together.
+
+It is put on the cell of the head. Increases health gain from lifebloom by 25%.

@@ -1,0 +1,84 @@
+# The Boar's Tusk Weapon Shop
+
+'''The Boar's Tusk Weapon Shop''' is a naturally spawning Pig Shop Structure exclusive to the ''Hamlet'' DLC. It is found in the Palace Pig City and sells a variety of Weapons and Traps to the player.
+
+If the player obtains the Key to the City, The Boar's Tusk Weapon Shop also becomes craftable in the City Planning Tab using four Boards, three Spears and four Pig Skins.
+
+32px Interior
+Upon entering The Boar's Tusk Weapon Shop, the player will find a variety of Items that are sold in exchange for Oincs. A Hunter Pig shopkeeper works at the desk.
+
+The following items can be found on displays in the center of the shop which will be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="50%" | Name
+! width="25%" | 
+|-
+|
+|Cutlass Supreme
+|'''50'''
+|-
+|
+|Bird Trap
+|'''20'''
+|-
+|
+|Coconade
+|'''20'''
+|-
+|
+|Blow Dart
+|'''10'''
+|-
+|
+|Boomerang
+|'''10'''
+|-
+|
+|Sleep Dart
+|'''10'''
+|-
+|
+|Tooth Trap
+|'''10'''
+|-
+|
+|Halberd
+|'''10'''
+|-
+|
+|Spear
+|'''3'''
+|-
+|
+|Trap
+|'''2'''
+|}
+
+Additionally, the following items can be bought from shelves which will not be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="30%" | Name
+! width="20%" | 
+! width="25%" | Amount
+|-
+|
+|Twigs
+|'''1'''
+|'''4'''
+|}
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+The Boar's Tusk Weapon Shop interior.png|The interior of a The Boar's Tusk Weapon Shop.
+</gallery>
+
+
+vi:Tiệm Vũ Khí
+Category:City Planning Tab
+Category:Interiors
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Naturally Spawning Objects
+Category:Flammable Objects

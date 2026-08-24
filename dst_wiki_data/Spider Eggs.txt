@@ -1,0 +1,55 @@
+# Spider Eggs
+
+|droppedBy = , (tier 3)
+|perk = Can grow into a Spider Den.
+|spawnCode = "spidereggsack"
+|description = Get a little help from your friends.}}
+
+'''Spider Eggs''' are acquired by destroying a Tier 3 Spider Den or killing a Spider Queen. They can be planted on the ground by picking them up from the inventory and clicking the ground with the right mouse button. This will create a tier 1 Spider Den, which then grows normally.
+
+Spider Eggs can be used to create Spider Dens at any specific place, often an area where one can safely contain the Spiders for Silk farming. Spider Eggs are also a great fuel for Campfires, adding a lot of burn time.
+
+ Reign of Giants
+In the ''Reign of Giants'' DLC, Webber begins the game with Spider Eggs, and he can craft more with 12 Silk, 6 Spider Glands, and 6 Papyrus.
+
+ Don't Starve Together
+ 
+|ingredient1 = Silk
+|multiplier1 = 12
+|ingredient2 = Spider Gland
+|multiplier2 = 4
+|ingredient3 = Papyrus 
+|multiplier3 = 3 (28px|link=Webber only)
+|stack = 10
+|burnTime = 360/180 sec
+|droppedBy = , (tier 3)
+|perk = Can grow into a Spider Den.<br>Can be Decorated.<br>A place to sleep (Webber only).
+|spawnCode = "spidereggsack"
+|description = Get a little help from your friends.}}
+
+In ''Don't Starve Together'', Spider Eggs were moved to Webber's exclusive Survivor Items Filter. Also, the Papyrus costs were cut in half and the Spider Gland were lowered by 2.
+
+
+ Trivia
+* When removing/inserting Spider Eggs from/into one's inventory, the item makes a squelching noise. In addition, when selected from the inventory, the eggs will make a "Babum" sound.
+* Despite what Wilson says after inspecting Spider Eggs, they will never hatch unless the player manually plants them.
+* The description for this recipe may be a reference to the Beatles' song "With a Little Help from My Friends".
+* Wx-78's quote "SPIDER POTENTIAL = 6" is the number of spiders that can live in a tier 2 den and the number of legs all spiders have in-game.
+*If paired with a few Rabbit Hutches, Spider Eggs can be turned into a reliable spider farm.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Spider Eggs on ground.png|Spider Eggs dropped on the ground.
+Spider Eggs prompt.png|The prompt that appears when holding Spider Eggs over the field.
+</gallery>
+
+
+
+Category:Boss Dropped Items
+Category:Mob Dropped Items
+Category:Eggs
+Category:Flammable Objects
+Category:Fuel
+Category:Craftable Items
+Category:Structures Tab
+Category:Reign of Giants

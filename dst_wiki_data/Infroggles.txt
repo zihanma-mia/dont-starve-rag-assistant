@@ -1,0 +1,15 @@
+# Infroggles
+
+<br>
+Prevents slowdown from Heavy Fog when body slot items equipped. 
+|spawnCode = "gogglesheathat"
+|stack = Does not stack
+|tier = 0}}
+
+
+The '''Infroggles''' are a Character-specific Hat Item craftable only by Wagstaff. They are found in the Tinkering Tab, and require Spectoggles, an Electrical Doodad and two Torches to craft. While equipped as Wagstaff, the blurriness will be removed and everything on the screen will be infrared, causing all living things to glow bright pink (except for Clockworks and Shadow Creatures). For all other characters besides Wagstaff, the infrared effect will not work and their vision will become blurry.
+
+
+vi:Infroggles
+Category:Tinkering Tab
+Category:Character-Specific

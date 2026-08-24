@@ -1,0 +1,64 @@
+# Moon Rock
+
+24px|link=Suspicious Moonrock 24px|link=Suspicious Moonrock  ()</br>  () </br> 24px|link=Celestial Champion&times;5-7 24px|link=Celestial Champion&times;8-14
+|stack = 40
+|spawnCode = "moonrocknugget"
+|filter = 
+|ingredient1 = Marble
+|multiplier1 = 2 ( only)
+|skill=}}
+
+'''Moon Rocks''' are Items exclusive to ''Don't Starve Together''. They are obtained by mining crash-landed Meteors, which have the appearance of sharp rocks striped with jagged blue cracks, or Suspicious Moonrock sculptures. Mining a Meteor Boulder will yield a Rock, a Flint, and 2 Moon Rocks. There is a 60% chance for a third, and a 30% chance for a fourth Moon Rock.
+
+Moon Rocks can be crafted into Moonrock Walls, Cratered Moonrocks, Moon Dials, Moon Rock Idols and Moon Crater Turf. They are also required to repair the Moon Stone, and to complete construction on upgrading the Florid Postern to the Celestial Portal.
+
+Also, Moon Rocks can be crafted by Wilson if he has the Insight Skill "Transmute Ore Ⅲ"
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ on 
+}}
+
+
+
+
+
+
+
+
+
+ Trivia
+thumb|Old Moon Rock icon.
+* Moon Rocks are considered to be part of ''A New Reign'', even though they were introduced before the official start of the beta branch in the ''...In with the New'' update.
+* In the ''A Little Fixer Upper'' update, the textures for Moon Rocks and all related items were updated.
+* Even though Moon Rocks are not available in the singleplayer game, Characters introduced with the ''Hamlet'' DLC have unused examination quotes for them.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+
+Mining Moon Rocks.png|Several Moon Rocks next to a Meteor Boulder.
+Moon Rock Walls.png|Old Moon Rock texture items beside some Moon Rock Walls.
+File:Early Moon Rock.jpg|An early texture for the Moon Rock as shown in the "...In With The New" update trailer.
+
+</gallery>
+
+
+
+fr:Roche lunaire
+pt:Moon_Rock
+Category:Resources
+Category:Minerals
+Category:Items
+Category:A New Reign
+Category:Boss Dropped Items

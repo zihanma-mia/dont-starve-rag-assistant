@@ -1,0 +1,27 @@
+# Map Scroll
+
+|tier = 10
+|spawnCode = "mapscroll"
+|durability = 1 use}}
+
+The '''Map Scroll''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It requires 1 Feather Pencil and 1 Papyrus to craft and is found in the Cartography Filter. This filter can only be accessed while standing next to a Cartographer's Desk, therefore the Map Scroll can not be prototyped.
+
+Upon examination, the character will say who drew the Map Scroll and on which day. The Map Scroll contains the data of the preparing player's Map at the time of the scroll's creation. When used by another player, the knowledge in the scroll will be added to the user's Map. Therefore, players can organize map exploration and gain quicker access to full map knowledge.
+
+If the Map Scroll is created on the surface, it will not transfer any Caves map data and vice versa. Map Scrolls must be in the Caves to transfer cave map data and on the surface to transfer surface map data.
+
+  Trivia 
+
+* Map Scrolls were added in the ''A Little Fixer Upper'' update.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Dropped Map Scroll.jpg|A Map Scroll dropped on the ground.
+Dropped Cave Map Scroll.jpg|A Caves Map Scroll.
+</gallery>
+
+
+Category:A New Reign
+Category:Cartography Filter
+Category:Flammable Objects

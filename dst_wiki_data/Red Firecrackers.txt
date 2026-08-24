@@ -1,0 +1,21 @@
+# Red Firecrackers
+
+|tier = 14
+|stack= 40
+|soldBy=  (&times;1) 
+|spawnCode="firecrackers"}}
+
+'''Firecrackers''' are items exclusive to New Year events in ''Don't Starve Together''.
+Three Firecrackers can be acquired in exchange for 1 Lucky Gold Nugget at a Shrine. 
+
+They can be set on fire with a Torch or Lighter to produce sparkles, and will be destroyed in the process. When set off, nearby Mobs such as Hounds will be startled and cower in fear, giving the Firecrackers a use apart from the festivities.
+
+ Hamlet
+Red Firecrackers were also introduced and renamed to '''Firecrackers''' in the ''Hamlet'' DLC. During the Pig Fiesta, Pigg and Pigglet's General Store will sell Firecrackers during the event for 1 Oinc each and Pigs will occasionally dance and throw Red Firecrackers on the ground. Firecrackers appear 4 times as often in the shop. Unlike in ''Don't Starve Together'', Firecrackers can be lighted in the inventory in a similar way to Coconade and will drop itself to the ground after 2 seconds.
+
+ Bugs
+* In the ''Hamlet'' DLC, the game will freeze when a Firecracker exploded inside a container.
+
+ Trivia
+* The Red Firecracker was introduced during the Year of the Gobbler event.
+vi:Red Firecrackers

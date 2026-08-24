@@ -1,0 +1,70 @@
+# Krampus Sack
+
+(1%), (10%)
+|perk        = +14 inventory slots
+|spawnCode = "krampus_sack"
+}}
+
+The '''Krampus Sack''' is a Backpack item. It is an extremely rare drop from Krampus, with only a 1% chance to drop from their small loot table. In ''Don't Starve Together'', it has a 10% chance to drop from bundled supplies received from Klaus's Loot Stash. 
+
+A Krampus Sack has 14 inventory slots, 6 more than a Backpack and 2 more than a Piggyback. It cannot be placed in the player's inventory or in Chests, it doesn't sink in water, and it can't be lit on fire.
+
+Even though the importance of only two extra slots may be minimal, the Krampus Sack doesn't slow the player down like the Piggyback does, making it a much better alternative. However, with a lowly 1% drop rate and a significant time investment to spawn a Krampus, it should be said that during any given game it's possible that the player might spend more time trying to get the item than would be saved by walking slower with the Piggyback. It may be better to ultimately treat the Krampus Sack as an unexpected bonus and/or something to only strive for in one's spare time. I<u>n some versions of the game, there are strategies to acquire a Krampus Sack quickly by using rollback/save features.</u> 
+
+  Tips 
+* A quick way to spawn and farm Krampus is by killing a Glommer, so players should take advantage of every full moon cycle to retrieve the Glommer's Flower and kill the Glommer in an area where any spawned Krampus will quickly die. Neutral mobs will be aggressive towards Krampus, so a Pig or Bunnyman village would be an ideal location to kill a Glommer. Do take note if using this strategy that any Pigs or Bunnymen approached during a full moon will be aggressive towards the player. Tooth Traps work as well, but because Krampus might steal the traps instead of setting them off, it is a good  idea to build traps around a chest, then put something common into that chest and spawn Krampus.
+** This process can be sped up significantly in ''Don't Starve Together'' and ''Don't Starve: Pocket Edition'' by saving right before killing the Glommer and rollbacking/forcefully closing the server or app if none of the Krampii drop a sack. For the former, it must be noted that the player should load a rollback from the server menu rather than the in-game options, or else repeatedly loading a rollback can cause the game to always load the previous one.
+* When Moonstorm is active, every day will be full moon, this means players can kill Glommer every day to farm Krampus.  
+**If done consistently for an entire year (base settings at 70 days total) you approximately have a 50.516% chance of getting at least 1 Krampus Sack in said year.
+* In the ''Hamlet'' DLC, spawning Krampii can be easily achieved by building and robbing banks (Town House). One might want to use a Pan Flute to put the banker to sleep, and grab his items. The player should build a new bank, and repeat the process. Two bank heists will result in a Krampus spawn.
+*In Don't Starve Together, with the combination of spawning two Krampii and the 10% chance from the Loot Stash,  fighting Klaus every year has about an 11.791% chance of getting at least one Krampus sack, being one of the better methods of getting one without rollbacks.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Hampered Basket Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Hampered Basket'''<br>''Its heavy load pales in comparison to the weight on your conscience.''<br>See ingame
+Voidbag Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>Voidbag'''<br>''Shimmering stardust sparkles vividly inside this unnaturally vast sack.''<br>See ingame
+</gallery>
+
+  Trivia 
+* The Krampus Sack was added in the ''Naughty and Nice'' update. Before the ''Underground'' update, the Krampus Sack didn't appear as an icon on the map.
+* When Krampus wears the Krampus Sack, there are no chains surrounding the Sack, while the item obtained from killing Krampus has two chains draped across it. When worn, a faint jingling sound from the chains can be heard while the player is moving.
+
+  Gallery 
+<gallery type="slideshow" widths="320" position="left" hideaddbutton="true">
+Krampus Sack Wilson.png|Wilson wearing a Krampus Sack.
+Krampus Sack Willow.png|Willow wearing a Krampus Sack.
+Krampus Sack Wolfgang.png|Wolfgang wearing a Krampus Sack.
+Krampus Sack Wendy.png|Wendy wearing a Krampus Sack.
+Krampus Sack WX-78.png|WX-78 wearing a Krampus Sack.
+Krampus Sack Wickerbottom.png|Wickerbottom wearing a Krampus Sack.
+Krampus Sack Woodie.png|Woodie wearing a Krampus Sack.
+Krampus Sack Wes.png|Wes wearing a Krampus Sack.
+Krampus Sack Maxwell.png|Maxwell wearing a Krampus Sack.
+Krampus Sack Wagstaff.png|Wagstaff wearing a Krampus Sack.
+Krampus Sack Wigfrid.png|Wigfrid wearing a Krampus Sack.
+Krampus Sack Webber.png|Webber wearing a Krampus Sack.
+Krampus Sack Walani.png|Walani wearing a Krampus Sack.
+Krampus Sack Warly.png|Warly wearing a Krampus Sack.
+Krampus Sack Wilbur.png|Wilbur wearing a Krampus Sack.
+Krampus Sack Woodlegs.png|Woodlegs wearing a Krampus Sack.
+Krampus Sack Wilba.png|Wilba wearing a Krampus Sack.
+Krampus Sack Wormwood.png|Wormwood wearing a Krampus Sack.
+Krampus Sack Wheeler.png|Wheeler wearing a Krampus Sack.
+Krampus Sack Winona.png|Winona wearing a Krampus Sack.
+Krampus Sack Wortox.png|Wortox wearing a Krampus Sack.
+Krampus Sack Wurt.png|Wurt wearing a Krampus Sack.
+File:Hampered Basket Icon.png|Reskined Krampus Sack
+</gallery>
+
+
+Category:Mob Dropped Items
+Category:Non-Flammable
+Category:Backpacks
+Category:Containers
+Category:Boss Dropped Items
+
+zh:坎普斯的袋子
+es:Saco de Krampus
+ru:Мешок Крампуса

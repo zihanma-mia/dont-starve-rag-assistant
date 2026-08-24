@@ -1,0 +1,45 @@
+# Glommer's Flower
+
+into a follower.
+|burnTime = 90 sec (only when spoiling)
+|droppedBy = 
+|spoil = 6 days (after death of Glommer)
+}}
+
+'''Glommer's Flower''' is an Item found in the ''Reign of Giants'' DLC and in ''Don't Starve Together''. It is obtained on the night of a Full Moon at Glommer's Statue where it will bloom, emitting light. Picking the flower will make the Glommer that spawned nearby follow the player as long as it is in the inventory, much like Chester. It can be used to craft the Old Bell and it is renewable, even if the statue is destroyed. The flower is viewed as edible by mobs and at danger of being eaten by Werepigs.
+
+Dropping the Flower on the ground or leaving it in a stationary container will cause any following Glommer to stand by that location. If the Flower is put inside Chester, Glommer will start following Chester instead.
+thumb|right|A flower of a dead Glommer.
+When a Glommer connected to a flower dies, the flower converts into a perishable item which spoils after 6 days. In this state, it can be used as fuel for fires or the Ice Flingomatic. A perishable flower can still be used to craft an Old Bell.
+
+Travelling to a new world via the Wooden Thing will turn Glommer's Flower into Ashes of Glommer's Flower.
+__NOTOC__
+  Usage 
+
+
+  Tips 
+* One way to get an Old Bell with Woodie without using the Console is to travel to a new world via the Wooden Thing with an Old Bell in the player's inventory, and pick Woodie in the new world character selection. Another way consists of planting a Lureplant close to the statue. This can also be effective, as long as the player kills it before the plant digests the flower. The Lureplant should spit the flower out.
+** In ''Don't Starve Together'', it is possible to get the flower as Woodie by standing still as Weregoose, not fighting as Weremoose and not gnawing on things as Werebeaver, as all those factors make the Log Meter deplete faster.
+
+  Trivia 
+* The appearance of Glommer's Flower is based on the Rafflesia.
+* It cannot be destroyed by setting it or nearby objects on fire.
+
+  Bugs 
+* The Flower sometimes lasts forever after Glommer dies, instead of spoiling in 6 days.
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Glommer's Flower in Terrarie.png|Glommer's Flower in Terraria
+</gallery>
+
+vi:Glommer's Flower
+es:Flor de glommer
+pl:Kwiat Glommera (DLC)
+fr:Fleur de glommer
+Category:Items
+Category:Plants
+Category:Reign of Giants
+Category:Perishables
+Category:Light Sources
+Category:Fuel
+Category:Naturally Spawning Objects

@@ -1,0 +1,47 @@
+# W.A.R.B.O.T.
+
+|spawnCode="wagboss_robot"|dlc=}}
+
+
+W.A.R.B.O.T. is a boss monster in Don't Starve Together which is exclusive to the Hostile Takeover Update.   
+
+ Undisclosed Construct 
+
+
+
+ Enlightened W.A.R.B.O.T. 
+
+ 
+|spawnCode="wagboss_robot"|name=Enlightened W.A.R.B.O.T.|lunarAligned=1|planarEntityProtection = Yes
+|attackPeriod=See the main text
+|iceStaff = Immune
+|sleepDart = Immune
+|drops = &times;0-1, &times;0-1, &times;1-2,  for  |scrapbook=These heat-seeking missiles lock onto the warmest thing they can find... So make sure that isn't you!}}
+
+
+{| class="fandom-table"
+!DPS
+|≤ 225|| 225 ≤ DPS < 300 || 300 ≤ DPS < 375 || ≥ 375
+|-
+!Attack Period
+||3.5||3||2.5||2
+|}
+
+  Behavior 
+
+  Fight 
+
+* '''Slam:'''
+* '''Jump:'''
+* '''Heat-Seeking Missiles:'''
+* '''Beam:'''
+
+ Tips 
+
+  Bugs 
+* Note that sometimes the server crashes and disconnects right as '''W.A.R.B.O.T.''' sheds its armor to become the Celestial Scion. This has been reported to '''Klei'''  on '''Klei Forums'''.
+  Gallery 
+
+Category:Boss Monsters
+Category:Don't Starve Together
+Category:Monsters

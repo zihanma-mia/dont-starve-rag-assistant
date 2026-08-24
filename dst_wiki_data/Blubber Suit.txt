@@ -1,0 +1,47 @@
+# Blubber Suit
+
+|stack = Does not stack
+|perk = Provides 100% protection against Wetness.<br/>Delays freezing during Winter.
+|spawnCode = "blubbersuit"
+|waterResistance = 100% resistance
+|freezingResistance = 240
+|description = A disgusting way to stay dry.}}
+
+
+The '''Blubber Suit''' is a Dress Item introduced in the ''Shipwrecked'' DLC. It requires 4 Blubber, 2 Cloth and 2 Palm Leaf to craft, and an Alchemy Engine or a Sea Lab to prototype. The Sewing Kit repairs 62.5% of its durability. It also has a chance to be found in X Marks the Spot treasure chests.
+
+It provides 100% insulation to Wetness and Rain. It is a ''tier 3'' warm clothing, increasing the time a character can be without a heat source during the Winter before Freezing. It has an insulation factor of 240.
+
+Unlike the Snakeskin Jacket, the Blubber Suit offers no protection against Lightning strikes or electric shocks caused by Jellyfish.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Blubber Suit Wilson.png|Wilson wearing a Blubber Suit.
+Blubber Suit Willow.png|Willow wearing a Blubber Suit.
+Blubber Suit Wolfgang.png|Wolfgang wearing a Blubber Suit.
+Blubber Suit Wendy.png|Wendy wearing a Blubber Suit.
+Blubber Suit WX-78.png|WX-78 wearing a Blubber Suit.
+Blubber Suit Wickerbottom.png|Wickerbottom wearing a Blubber Suit.
+Blubber Suit Woodie.png|Woodie wearing a Blubber Suit.
+Blubber Suit Wes.png|Wes wearing a Blubber Suit.
+Blubber Suit Maxwell.png|Maxwell wearing a Blubber Suit.
+Blubber Suit Wagstaff.png|Wagstaff wearing a Blubber Suit.
+Blubber Suit Wigfrid.png|Wigfrid wearing a Blubber Suit.
+Blubber Suit Webber.png|Webber wearing a Blubber Suit.
+Blubber Suit Walani.png|Walani wearing a Blubber Suit.
+Blubber Suit Warly.png|Warly wearing a Blubber Suit.
+Blubber Suit Wilbur.png|Wilbur wearing a Blubber Suit.
+Blubber Suit Woodlegs.png|Woodlegs wearing a Blubber Suit.
+Blubber Suit Wilba.png|Wilba wearing a Blubber Suit.
+Blubber Suit Wormwood.png|Wormwood wearing a Blubber Suit.
+Blubber Suit Wheeler.png|Wheeler wearing a Blubber Suit.
+</gallery>
+
+
+Category:Shipwrecked
+Category:Craftable Items
+Category:Limited use
+Category:Equipable Items
+Category:Non-Flammable
+Category:Water Resistant
+Category:Dress Tab

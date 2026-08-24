@@ -1,0 +1,58 @@
+# Leafy Meat
+
+&times;1 )
+|stacklimit1 = 20
+|stacklimit2 = 20
+|droppedBy = <br>
+
+ ()<br>
+       ()
+|spawnCode1 = "plantmeat"
+|spawnCode2 = "plantmeat_cooked"}}
+
+'''Leafy Meat''' is a Meat Food Item obtained by harvesting a Lureplant. When a Lureplant has not devoured anything else, it will dangle this item to lure prey into its field of Eyeplants. If another Meat is eaten by the Eyeplants, then the Lureplant will dangle that instead.
+
+Since it is considered meat, Leafy Meat can be given to a Caged Bird for an Egg, used to befriend (or bait) a Pig, and traded with the Pig King for Gold. Carrying or picking up a Leafy Meat will anger a Bunnyman. As a meat item, Wigfrid can eat Leafy Meat, while Wurt cannot. It can be added to the Crock Pot with an ingredient value of 1 Meats.
+__NOTOC__
+Cooked Leafy Meat
+'''Cooked Leafy Meat''' is the product of cooking a piece of Leafy Meat over a Campfire, Fire Pit or star. Compared to the raw version, it fills hunger a little more, fills 1 additional point of health, and removes the sanity penalty.
+
+  Downloadable Content 
+
+In ''Hamlet'' DLC, Leafy Meat can also be obtained by killing any levels of Snaptooth Seedlings, Snaptooth Flytraps and mob Hanging Vines.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Leafy Meat can also be obtained by killing Grass Gators, Grass Gekkos, unripe Saladmanders, Carrats, Fallounder, Bloomfin Tuna and Deadly Brightshades.
+
+Leafy Meat can make a variety of unique recipes in the Crock Pot.
+
+  Usage 
+
+
+
+
+
+  Recipes 
+
+
+
+
+
+
+  Tips 
+
+*In ''Hamlet'' DLC, the Leafy Meat can can be used as a cheaper meat to put in the Crock Pot. 
+*In ''Don't Starve Together'', a good way of gaining Leafy Meats is killing Carrats spawned from the Year of the Carrat event.
+
+  Trivia 
+
+* Leafy Meat (along with the Lureplant) was added in the ''It's Not a Rock!'' update.
+
+
+vi:Thịt Lá
+Category:Mob Dropped Items
+Category:Sanity Loss
+Category:Meats
+Category:Healing
+Category:Perishables

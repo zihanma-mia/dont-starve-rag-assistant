@@ -1,0 +1,69 @@
+# Dreadstone Helm
+
+|tier_text = ()
+|durability = 840 hp<br> 933.3 true hp
+|protection = 90%
+|planar protection = 5
+|sanityRestored = -20/min (while repairing)<br>-6.6/min (middle-aged)<br>0/min (elderly)
+|waterResistance = 20% resistance
+|stack = Does not stack
+|dst = 1
+|spawnCode = "dreadstonehat"
+}}
+
+The '''Dreadstone Helm''' is a wearable Armor, crafted in either the Armour or Shadow Magic Filter. It requires 4 Dreadstone and 4 Pure Horror to craft. The Rare Blueprint for the Dreadstone Helm is dropped after defeating the Nightmare Werepig.
+
+It has a Durability of 840 (over twice that of a Football Helmet) and absorbs 90% of all physical damage. It also grants 20% resistance to Wetness.
+
+The Dreadstone Helmet drains Sanity by 20/min while damaged in order to repair itself. This drain does not stack with the Sanity drain of the Dreadstone Armor, so the player will only lose Sanity by 20/min while wearing both. The helmet no longer drains any Sanity while at full durability.
+
+Even though the helmet can repair itself, it wil still break if the durability reaches 0, so care should be taken.
+
+  Durability 
+
+The helmet restores durability every second by a certain amount, which depends on the amount of sanity of the character and is calculated by the formula: <math>P = \dfrac{1}{1000 + (428.57*\text{t})} * b</math>
+
+P - is the percentage of recovery as a decimal;
+
+t - is the percentage of the character's sanity as a decimal fraction;
+
+b - bonus from having dreadstone armor also equipped, which is equal to 1.5 if equipped, and 1 if not.
+
+The following are examples of restoring durability to full sanity and lack thereof.
+
+{| class="article-table" style="text-align: center;"
+!Sanity
+!Recovery rate
+!With a bonus
+|-
+|100%
+|0.0007/s
+1% per 14s
+|0.001/s
+1% per 10s
+|-
+|0%
+|0,001/s
+1% per 10s
+|0,0015/s
+1% per 6,7s 
+|}
+
+Dreadstone Helms and Dreadstone Armor does not regenerate durability while Enlightenment is active. This makes the helm less preferable for the Celestial Champion fight or any other lunar related combat, though their incredible durability and sanity drain make them useful so long as the player is mindful of the helm's durability.
+
+  Trivia 
+
+* Maxwell and Old Wanda do not lose their sanity from wearing Dreadstone armor.
+
+  Gallery 
+
+<gallery>
+Dreadstone Helm Old.png|Beta Dreadstone Helm Texture.
+</gallery>
+
+
+
+vi:Dreadstone Helm
+Category:Armor
+Category:Planar Protection
+Category:Rare Blueprint Exclusive

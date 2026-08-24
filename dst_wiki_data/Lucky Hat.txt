@@ -1,0 +1,20 @@
+# Lucky Hat
+
+The '''Lucky Hat''' is a craftable item in the ''Shipwrecked DLC'', exclusive to Woodlegs. It can be found in the Nautical Tab and requires 4 Bone Shards, 3 Cloth and 10 Dubloons to be crafted. While equipped, it will reveal a new X Marks the Spot treasure every 800 seconds (slightly more than 1 Day and a half).
+
+This is based on the changes to the durability, so removing and re-equipping the hat will not reduce or increase this time. If worn by a non player character, such as a Wildbore or a Prime Ape, it only has a 66% chance to spawn a treasure. Sewing Kits repair its durability by 50%.
+ Bugs
+* Since the spawning of X Marks the Spot treasure depends on the hat's durability, this mechanic doesn't mix well with the Sewing Kit's durability restoration: the hat may create a treasure instantly upon being repaired by it, even after just having created another treasure.
+  Gallery 
+<gallery>
+Lucky Hat Woodlegs.png|Woodlegs wearing the Lucky Hat.
+</gallery>
+
+
+Category:Shipwrecked
+Category:Nautical Tab
+Category:Equipable Items
+Category:Limited use
+Category:Flammable Objects
+Category:Character-Specific
+Category:Hats

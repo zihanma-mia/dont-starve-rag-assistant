@@ -1,0 +1,43 @@
+# Coffee
+
+'''Coffee''' is a Food Item exclusive to the ''Shipwrecked'' DLC. It can be cooked in the Crock Pot by combining 3 Roasted Coffee Beans and 1 Dairy, Sweetener, or a fourth Roasted Coffee Bean. It takes 10 seconds to cook and 10 Days to spoil.
+
+When consumed, it restores 3 a and 9.375  at a cost of -5 .
+
+Coffee provides a movement speed increase of 5 for half a Day (4 real minutes). For characters with no other speed buffs the base speed is 6, therefore this increment translates to the character moving about 83% faster. The speed buff also applies while on a Boat or while using a Walking Cane or a Sleek Hat, stacking their effects while equipped.
+
+  Prerequisites 
+
+* Requires: link=Roasted Coffee Beans
+* Optional: link=Dairy or link=Sweetener
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+  Trivia 
+
+* Coffee was introduced in the ''Wilbur Vs. the Volcano'' update.
+* Mobs that consume Coffee (or Roasted Coffee Beans) will also gain the extra movement speed.
+*The loss of Sanity when drinking Coffee may be a reference to the collateral effect of tachycardia and general sense of anxiety when people get addicted to it.
+
+
+pl:Kawa (DSS)
+fr:Café
+ru:Кофе
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Loss
+Category:Perishables
+Category:Speed Boost
+Category:Flammable Objects
+__NOTOC__

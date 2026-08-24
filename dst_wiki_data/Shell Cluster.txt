@@ -1,0 +1,25 @@
+# Shell Cluster
+
+|resources= ×1.5 ×1.5 ×1.5
+|renew = No
+}}
+
+The '''Shell Cluster'''s are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are present around the Hermit Island in the form of an Underwater Salvageable.
+
+Shell Clusters are heavy objects that cannot be put in the inventory and go directly into the chest slot if picked up. They can be mined to obtain 1 Shell Bell of each size of plus a 50% chance to get one extra of each type.
+
+ Trivia
+
+* The Shell Cluster was introduced in the ''She Sells Sea Shells'' update.
+
+ Animations
+
+<gallery>
+Shell Cluster Animation.gif|Unused animation for a Shell Cluster playing music.
+</gallery>
+
+
+
+vi:Shell Cluster
+Category:Return of Them
+Category:Ocean

@@ -1,0 +1,482 @@
+# Farm Plant
+
+thumb|300px|Wolfgang in a thriving Potato farm in ''Don't Starve: Together''
+
+Gardening '''Farm Plants''' is exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. Gardening turns Seeds into Vegetables, Fruits, and Crop Seeds.
+__TOC__
+
+ Farm Plants 
+
+Farm Plants are obtained by planting Seeds into Farm Soil. The seeds have a chance to produce different plants based on the Season.
+
+Plants have 5 growth stages: Seed, Sprout, Small, Medium and Grown. At each new stage, the plant may gain Stress points depending on its condition. The total accumulated stress changes the output of a grown plant:
+* 0 to 1 stress point: becomes a Giant Crop
+* 2 to 6 stress points: 1 fruit/vegetable and 2 crop seeds
+* 7 to 11 stress points: 1 fruit/vegetable and 1 crop seed
+* 12 or more: 1 fruit/vegetable (no seeds)
+
+Only the stress gained at the beginning of each growth stage counts.
+
+Plants also grow faster with less stress. Growth is twice as fast if the season is one of the plant's favorite seasons. Unlike Trees, Saplings and other world-spawned plants, farm plants only grow in the presence of daylight, i.e. during day and dusk on the surface, under Cave Lights, Lux Aeterna, or near a Dwarf Star.
+{| class="article-table" style="text-align:center"
+|-
+|+Growth time in daylight (full day of 480 seconds)
+! rowspan = 2 | Stage
+! colspan = 2 style="text-align:center" | In Season
+! colspan = 2 style="text-align:center" | Off Season
+|-
+! Low stress
+! High stress
+! Low stress
+! High stress
+|-
+| Seeds
+| colspan = 2 | 0.375 - 0.5
+| colspan = 2 | 0.75 - 1
+|-
+| Sprout
+| 1
+| 1.75
+| 2
+| 3.5
+|-
+| Small
+| 0.6
+| 1.05
+| 1.2
+| 2.1
+|-
+| Medium
+| 0.4
+| 0.7
+| 0.8
+| 1.4
+|-
+| <b>Total</b>
+| <b>~2.5</b>
+| <b>~4</b>
+| <b>~5</b>
+| <b>~8</b>
+|}
+All seeds have a random germination time from 0.75 to 1 day off-season and twice as fast in-season. Random seeds only determine what they grow after germination, with a 20% chance of being a Weed. 
+
+After reaching the grown stage, a normal crop will rot in 4 days and a giant crop in 6 days. If they have been planted by Wormwood, they last 50% longer before spoiling. After 4 to 5 days of rotting, a non-giant plant grows back and the new plant cannot become giant.
+
+If there are 15 or more fully grown or rotten plants within a 4 meter radius, the Lord of the Fruit Flies may appear. A Fruit Fly has a 5% chance to spawn when a player picks a non-giant rotten farm plant. 
+
+Farm plants are immune to Smoldering as long as they are on wet ground.
+
+Stress
+There are 7 sources of stress for farm plants. The condition of the plant is checked at the beginning of each new stage (sprout, small, medium and growth), and it can accumulate up to 28 stress points.
+
+Nutrients
+
+There are 3 types of Nutrients and each farm soil tile contains some amount of each nutrient. At the end of each growth stage, farm plants consume and produce nutrients. If the farm soil tile contains fewer nutrients than the plant requires, the plant accumulates 1 stress point and produces fewer nutrients itself.
+Weeds only consume nutrient and produce none. Fertilizer can be used to increase nutrients in the ground. Because only farm soil tiles can contain nutrients, seeds planted by Wormwood on other tiles will always accumulate 4 nutrient stress points.  Nutrient levels can be made easier to see by wearing the Premier Gardeneer Hat.  Wormwood can naturally see nutrient levels without the aid of the hat.
+
+Moisture
+At each stage, if the plant was on wet ground for less than 10% of the time since the previous stage, it accumulates 1 stress point.
+* Each tile has its own moisture, from 0 to 100 points; a non-zero moisture value makes it "wet ground".
+* Each use of a Watering Can, a Waterfowl Can or a Water Balloon will add 25 points of moisture. Ice melting will add 20 points of moisture. Rain increases moisture at up to 1.5 points per second depending on the rain rate.
+* Moisture naturally decreases, depending on the world temperature, with no drying below 0° to 0.05 points per seconds above 70°, regardless of the time of day.
+* Additional plants will drain more moisture per second, regardless of there being any daylight.
+
+* The moisture will never become less than the world wetness, no matter how many plants are on the farm soil tile.
+
+It suffices to water a tile once per stage. Because only farm soil tiles can be watered, seeds planted by Wormwood on other tiles will accumulate 4 moisture stress points if there is no rain.
+
+Growing under a Dwarf Star reduces water consumption by up to 33% due to earlier maturity.
+
+
+Killjoys
+At the end of each growth stage, the plant accumulates 1 stress point if there are Weeds, Garden Detritus, or rotten crops within 1.5 Tiles.
+
+Season
+At the end of each growth stage, if the current season is not one of the plant's favorites, the plant accumulates 1 stress point. Additionally, crops will grow twice as quickly when grown during their preferred seasons (highlighted in green in the Summary table).
+
+Family
+At the end of each growth stage, the plant accumulates 1 stress point if there are less than 4, including the one checking, of the same type within a 1 Tile radius (4 wall units).
+
+Overcrowding
+At the end of each growth stage, the plant accumulates 1 stress point if there are more than 10 farm plants or weeds on the same tile.
+
+Happiness
+At each growth stage, if the plant was not attended to since the last stage, the plant accumulates 1 stress point.
+Plants can be attended to manually by the player (unless playing as Wes as he is unable to talk) or by using items that attend to all plants within their range (see table).
+
+Plants can be attended to by a Friendly Fruit Fly. Wormwood tends all plants within 4m when he has bloomed (6m after learning the Farmhand Skill). WX-78 can tend all plants within a range of 12m if they have the Chorusbox Circuit plugged in. Catching Fire or being attacked by enemy Fruit Flies will undo tending on plants, and the plant will need to be attended to again to avoid stress. 
+{| class="article-table"
+|-
+! Item
+! Range (metres)
+|-
+| 
+| 25
+|-
+| <sup>1</sup> <sup>1</sup>
+| 20
+|-
+| 
+| 15
+|-
+| 
+| 12
+|-
+| 
+| 8
+|-
+| 
+| 2
+|}
+<sup>1</sup> ''Only usable on water, so plants have to be near a shore.''
+
+ Research 
+Gardeneer Hat enables research on crops and weeds, which identifies crops, weeds, and seeds in current and future games. Each stage of the crop and seed, is researchable. Plant registry is accessible by right-clicking on the hat. Thus, Weeds can be easily identified and then killed to avoid stressing other plants.
+
+Summary
+Below is a table of all farm plants, their favorite seasons (highlighted in green), their nutrient effect (negative is consumption; positive is production), and their drink rate.
+<div style="overflow-x: auto">
+{| class="wikitable" style="text-align:center"
+! rowspan="2" class="unsortable" |<small>Seed</small>
+! rowspan="2" class="unsortable" |<small>Grown</small>
+! rowspan="2" class="unsortable" |<small>Harvest</small>
+! rowspan="2" class="sortable" style="text-align:left" |<small>Crop</small>
+! colspan="4" style="text-align:center" |<small>Season and chance from random seed (the right seasons are green)</small>
+! colspan="3" style="text-align:center" |<small>Nutrient per stage</small>
+! rowspan="2" style="text-align:center" |<small>20x20px|link= '''Drink Rate per second</small>'''
+|-
+! rowspan="1" |<span class="invert-image"></span>
+! rowspan="1" |<span class="invert-image"></span>
+! rowspan="1" |<span class="invert-image"></span>
+! rowspan="1" |<span class="invert-image"></span>
+! rowspan="1" |
+! rowspan="1" |
+! rowspan="1" |
+|-
+|
+|Random
+|Random
+|Random
+| style="background: var(--bg-green)" |NA
+|NA
+| style="background: var(--bg-green)" |NA
+|NA
+|0
+|0
+|0
+|0.02
+|-
+|
+|
+|
+| style="text-align:left" |Toma Root
+| style="background: var(--bg-green)" |13.2%
+|8.2%
+| style="background: var(--bg-green)" |12.4%
+| style="background: var(--bg-green)" |15.7%
+|
+|
+|
+|0.035
+|-
+|
+|
+|
+| style="text-align:left" |Eggplant
+| style="background: var(--bg-green)" |2.7%
+|6.6%
+| style="background: var(--bg-green)" |5%
+|3.2%
+|
+|
+|
+|0.02
+|-
+|
+|
+|
+| style="text-align:left" |Potato
+| style="background: var(--bg-green)" |13.2%
+| style="background: var(--bg-green)" |16.4% 
+| style="background: var(--bg-green)" |12.4%
+|7.9%
+| 
+| 
+|
+|0.0075
+|-
+|
+|
+|
+| style="text-align:left" |Dragon fruit
+| 1.4%
+|1.7%
+| style="background: var(--bg-green)" |2.5%
+| style="background: var(--bg-green)" |3.2%
+|
+|
+|
+|0.02
+|-
+|
+|
+|
+| style="text-align:left" |Pepper
+| style="background: var(--bg-green)" | 2.7%
+|1.7%
+|1.3%
+| style="background: var(--bg-green)" |3.2%
+|
+|
+|
+|0.0075
+|-
+|
+|
+|
+| style="text-align:left" |Carrot
+| style="background: var(--bg-green)" |13.2%
+| style="background: var(--bg-green)" | 16.4%
+| style="background: var(--bg-green)" |12.4%
+|7.9%
+|
+|
+|
+|0.0075
+|-
+|
+|
+|
+| style="text-align:left" |Pumpkin
+| style="background: var(--bg-green)" |5.3%
+| style="background: var(--bg-green)" |6.6%
+|2.5%
+|3.2%
+|
+|
+|
+|0.02
+|-
+|
+|
+|
+| style="text-align:left" |Onion
+| style="background: var(--bg-green)" |2.7%
+|1.7%
+| style="background: var(--bg-green)" |2.5%
+| style="background: var(--bg-green)" |3.2%
+|
+|
+|
+|0.02
+|-
+|
+|
+|
+| style="text-align:left" |Pomegranate
+|1.4%
+|1.7%
+| style="background: var(--bg-green)" |2.5%
+| style="background: var(--bg-green)" |3.2%
+|
+|
+|
+|0.02
+|-
+|
+|
+|
+| style="text-align:left" |Asparagus
+|2.7%
+| style="background: var(--bg-green)" |6.6%
+| style="background: var(--bg-green)" | 5% 
+|3.2%
+|
+|
+|
+|0.0075
+|-
+|
+|
+|
+| style="text-align:left" |Corn
+| style="background: var(--bg-green)" |13.2%
+|8.2%
+| style="background: var(--bg-green)" | 12.4%
+| style="background: var(--bg-green)" |15.7%
+|
+|
+|
+|0.0075 
+|-
+|
+|
+|
+| style="text-align:left" |Durian
+|1.4%
+|1.7%
+| style="background: var(--bg-green)" |2.5%
+|1.6%
+|
+|
+|
+|0.0075
+|-
+|
+|
+|
+| style="text-align:left" |Garlic
+| style="background: var(--bg-green)" |2.7% 
+| style="background: var(--bg-green)" |3.3%
+| style="background: var(--bg-green)" |2.5% 
+| style="background: var(--bg-green)" |3.2%
+|
+|
+|
+|0.0075
+|-
+|
+|
+|
+| style="text-align:left" |Watermelon
+|2.7%
+|3.3%
+| style="background: var(--bg-green)" | 5%
+| style="background: var(--bg-green)" |6.3%
+|
+|
+|
+|0.035
+|-
+|None
+|
+|
+| style="text-align:left" |Forget-me-Lots
+| style="background: var(--bg-green)" |15.4%
+| style="background: var(--bg-green)" |15.4%
+| style="background: var(--bg-green)" |15.4%
+| style="background: var(--bg-green)" |15.4%
+|
+|
+|
+|0.02
+|-
+|None
+|
+|
+| style="text-align:left" |Fire Nettles
+| style="background: var(--bg-green)" |1.54%
+| style="background: var(--bg-green)" |1.54%
+| style="background: var(--bg-green)" |1.54%
+| style="background: var(--bg-green)" |1.54%
+|
+|
+|
+|0.02
+|-
+|None
+|
+|
+| style="text-align:left" |Tillweed
+| style="background: var(--bg-green)" |1.54%
+| style="background: var(--bg-green)" |1.54%
+| style="background: var(--bg-green)" |1.54%
+| style="background: var(--bg-green)" |1.54%
+|
+|
+|
+|0.02
+|-
+|None
+|
+|None
+|Spiny Bindweed
+| style="background: var(--bg-green)" |1.54%
+| style="background: var(--bg-green)" |1.54%
+| style="background: var(--bg-green)" |1.54%
+| style="background: var(--bg-green)" |1.54%
+|
+|
+|
+|0.02
+|}</div>
+
+Farming Strategy
+
+Wormwood can plant seeds anywhere on the ground, but all other characters must craft and deploy a Garden Digamajig to make Farm Soil and craft a Garden Hoe to till mounds in the Farm Soil to plant in.
+
+At first, generic seeds are planted to see what they produce.  If the goal is to produce random vegetables for crock pot filler, a single tomato for a Rude Interlude, or a single potato for Astroggles, it's probably fine to just come back in a few days and hope for your tomato/potato/filler.  If the goal is to produce quantities of specific foods, like garlic, peppers, and onions for Warly's spices, you'll want to maximize yield (of both crops and seeds) which means minimizing plant stress.  If stress is low enough, crops can even become Giant Crops!
+
+To Minimize stress:
+* Plant an even tiling of 9 plants/tile (10 is allowed, but complicated)
+* Remove Garden Detritus and rotted plants within 1.5 tiles.
+* Dig up Weed with a shovel as soon as they can be identified.
+* Water must be provided by Rain or Watering Can to keep soil moisture above 0 at each growth stage.  In Spring, the natural rainfall may be sufficient.
+* Nutrients must be available (above zero at each growth stage).  These can be provided by Companion Planting (detailed below) or by manually adding fertilizer.
+* Happiness should be maintained at each growth stage, typically by equipping a One-man Band for an instant.
+* Once at least 4 seeds of the desired crop are obtained, they can be grown together as a "family" for lower stress which will yield more seeds and possibly giant crops.
+
+Once mature, plants must be harvested within a few days or they will rot. Rotted plants will eventually regrow (as the same kind of plant) but cannot grow giant after rotting.  Wormwood's plantings take 50% longer to rot.
+
+Wearing a Seed Pack-It while harvesting is a great help in managing inventory and keeps the seeds fresh twice as long, just like an Ice Box (but not eternally like Bundling Wrap).
+
+A grown crop can be fed to a bird in return for a single seed of that crop type.
+
+ Speed-ups 
+* If enough generic seeds are available, Wickerbottom can read Horticulture, Expanded (or Abridged) to churn through generations of plants quickly, then the good fruits/vegetables fed to a bird to produce crop-specific seeds.  The light from Books#Lux_Aeterna_Redux allows plants to grow through the night. 
+* A nearby Dwarf Star or Moon_Caller%27s_Staff#Polar_Light will also cause plants to grow through the night, but the Dwarf Star can light things (including any crop but Dragon Fruit) on fire.
+* Wormwood can plant without tilling, even without garden soil.  When Wormwood is blooming, just his presence makes the seeds happy.
+* WX-78's Chorusbox Circuit also makes nearby plants happy while it increases sanity.
+
+ Companion Planting 
+
+thumb|Autumn Giant Crop Combinations<ref>https://forums.kleientertainment.com/forums/topic/126274-giant-crop-cheat-sheet/</ref> (self-fertilizing)
+Companion Planting is the technique of planting different crops in the same tiles, usually to meet each other's Nutrient needs so that little or no fertilization is required, but possibly to require just a single nutrient. The Summary Table is critical for finding the best crops to balance each other. For best results, plots should have some of each nutrient to begin with.
+
+thumb|Winter Giant Crop Combinations <ref>https://forums.kleientertainment.com/forums/topic/126274-giant-crop-cheat-sheet/</ref> (self-fertilizing) Note: Garlic can substitute Asparagus. 
+
+Different crop combinations are ideal for each Season to avoid Stress and slowed growth. Combinations work even if some plants grow slower, while their neighbors are harvested and replanted. The off-season "nurse" crops won't grow giant.  For example, planting Corn + Carrot + Potato in Winter, the Corn will grow at half-speed, but still meet the nutrient needs of the other plants.
+
+The best combinations are the ones that meet the player's needs. Here are some typical crop combinations. Plant at least 4 of each plant. All ratios are 1:1 (or 1:1:1) unless specified.
+
+thumb|Spring Giant Crop Combinations<ref>https://forums.kleientertainment.com/forums/topic/126274-giant-crop-cheat-sheet/</ref> (self-fertilizing)
+
+* Autumn:
+** Toma + Eggplant/Potato
+** Onion + Garlic + Pepper
+** Corn + Carrot/Pumpkin + Eggplant/Potato;
+* Winter
+** Asparagus + Carrot/Pumpkin + Potato;
+* Spring
+** Carrot + Watermelon
+** Toma + Eggplant/Potato
+** Dragonfruit + Garlic/Durian + Onion/Pomegranate;
+* Summer:
+** Garlic + Onion/Pomegranate + Dragonfruit/Pepper
+** Dragonfruit + 2 Toma
+thumb|Summer Giant Crop Combinations<ref>https://forums.kleientertainment.com/forums/topic/126274-giant-crop-cheat-sheet/</ref> (self-fertilizing)
+
+Nutrients are calculated per-tile, not in a radius around each plant, so be mindful to have the right proportion of plants in each tile, while also connecting the plants to their families in other tiles. This is most easily accomplished by tilling 3 mounds/tile and planting rows. If tilling becomes difficult, or you wish to achieve certain combinations (10 mounds per tile), then the snapping tills mod can be helpful.
+
+Weed farming
+
+Forget-Me-Lots can be farmed for Soothing Tea. A separate garden may be left for Forget-Me-Lots, away from the main farms. They have to be harvested every 2 days, or some of them dug up to renew the yield.
+
+Trivia
+*The Farm Plants were introduced in the ''Reap What You Sow'' update.
+
+External Link 
+*[https://docs.google.com/document/d/17dGgL6JHzdWjkY-kzqBEkIUJ0IUrTs7l4yLiy22kfTI/edit# The List of All Giant Crop, Auto Nutrient Pairings & Fertilizer Pairings] by Lakhnish Monster, showing all possible giant crop pairings, both self-fertilizing and with unbalanced nutrients.
+*[https://forums.kleientertainment.com/forums/topic/126274-giant-crop-cheat-sheet/ The Giant Crop Cheat Sheet] by KeshS, to be used as an easy reference guide.
+*[https://erocrizs.github.io/dst-farm-planner/ The Don't Starve Together Farm Planner], a great tool to help you visualize your farm.
+*More [https://www.reddit.com/r/dontstarve/comments/ny9eec/dstvisualized_selffeeding_farms_guide_easy_way_to/ Giant Crop Combinations examples] for each season, using the Farm Planner, on the DST subreddit.
+*[https://forums.kleientertainment.com/forums/topic/123986-the-starvers-guide-to-self-feeding-farms/ The Starver's Guide to Self-Feeding Farms] by QuartzBeam, showing crop combinations and layouts that go with them.
+
+Category:Food
+Category:Flammable Objects
+Category:Gameplay
+vi:Farm Plant
+ru:Садовые растения
+zh:农场植物
+
+<references />

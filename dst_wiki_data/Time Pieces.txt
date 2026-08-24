@@ -1,0 +1,31 @@
+# Time Pieces
+
+|ingredient1 = Clockmaker's Tools
+|multiplier1 = 1
+|ingredient2 = Thulecite Fragments
+|multiplier2 = 8
+|ingredient3 = Nightmare Fuel
+|multiplier3 = 2
+|stack = 20
+|spawnCode = "pocketwatch_parts"
+|description = It's what's inside, that counts.}}
+
+'''Time Pieces''' is the crafting material required for all pocket watches.
+
+It is a Character-specific Item for Wanda. It requires 8 Thulecite Fragments, 2 Nightmare Fuel and a Clockmaker's Tools to craft, the latter not being consumed in the process.
+
+  Tips 
+* By repeatedly changing characters to Wanda at the Celestial Portal, dozens of Time Pieces and Ageless Watches can be farmed from just a few Purple Gems and Moon Rocks
+
+
+ Usage
+
+
+
+
+
+
+
+Category:Refined Materials Filter
+vi:Time Pieces
+zh:时间碎片

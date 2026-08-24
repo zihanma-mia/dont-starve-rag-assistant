@@ -1,0 +1,45 @@
+# Fancy Spiralled Tubers
+
+'''Fancy Spiralled Tubers''' are a Vegetable Food Item exclusive to ''Don't Starve Together''. They are cooked in the Crock Pot by combining 1 Potato, Twigs and two fillers. They take 15 seconds to cook and 10 Days to Spoil.
+
+When consumed, they restore 3 , 37.5  and 15 .
+
+Adding Meats will result in Kabobs. Adding more than 1 Durian will result in Monster Lasagna. Adding more than 2 twigs will result in Wet Goop.
+
+  Prerequisites 
+
+* Requires: link=Potato
+* Requires: link=Twigs
+* Excludes: link=Meats
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+  Tips 
+
+* If made with two twigs and a food item that has 12.5 hunger value or less, this dish will provide a small gain in hunger, sanity and perish time over its components. Keep in mind that it lacks the healing of a cooked potato, however.
+
+  Trivia 
+
+* Fancy Spiralled Tubers were added to ''Don't Starve Together'' in Warly's Character Update.
+
+
+vi:Khoai Tây Xiên
+Category:Food
+Category:Crock Pot Recipes
+Category:Perishables
+Category:Healing
+Category:Sanity Boost
+Category:Vegetables
+Category:Flammable Objects
+__NOTOC__

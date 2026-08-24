@@ -1,0 +1,661 @@
+# Trinkets
+
+'''Trinkets''' are a group of Items that can be found around the Constant through various means such as digging up Graves using a Shovel, picking Tumbleweeds, befriending Catcoons, trading fish with the King of the Merms, fishing in the Oasis, smashing Ancient Pseudoscience Stations with a hammer or salvaging Ocean Debris. 
+
+Generally, the only use for Trinkets in ''Don't Starve'' is to be traded to the Pig King or Yaarctopus in exchange for Gold Nuggets, and for decoration. In ''Don't Starve Together'', trinkets can also be traded with the Antlion in the Summer to obtain Desert Stones.
+
+Some trinkets have special uses in DLCs:
+* (DST) Knight, Rook, and Bishop trinkets can be traded to the Pig King in exchange for their respective figure sketches.
+* (DST) Beach Toy can be traded to the Antlion in exchange for a Blueprint for The Lazy Deserter.
+* (DST) Hardened Rubber Bung and Bent Spork can be used in Sea Fishing Rods as floats or lures respectively.
+* (DST) Frazzled Wires are used to craft the Nautopilot Kit and Nautopilot Beacon.
+* (DST) Red Crown can be traded to the Antlion in exchange for following Blueprints: Brick Flooring, the Gold Flooring and the Humble Lamb Idol.
+* (Ham) The Can of Silly String is used to craft the Skyworthy.
+
+Trinkets are not to be confused with the similar-looking Lost Toys.
+
+
+__TOC__
+
+
+  Base Game 
+ 48px  
+
+
+The Ball and Cup has a 4.17% chance of being found when digging up a grave. A Cup-and-ball refers to a traditional children's toy where the player tried to catch the ball, which has a small cup, or hole, via the toy's handle. It can be traded to the Pig King for 4 Gold Nuggets.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Ball and Cup can be spawned into the game with the code <code>"trinket_7"</code>.
+
+
+
+
+
+
+ 48px  
+
+The Desiccated Tentacle has a 4.17% chance of being found when digging up a grave. It can be traded to the Pig King for 8 Gold Nuggets. Only the Hardened Rubber Bung can equal the amount of Nuggets given by the Pig King.
+
+In ''Don't Starve Together'', the Desiccated Tentacle can be obtained by trading with the King of the Merms in exchange for Fishes.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.99 days.
+
+The Dessicated Tentacle can be spawned into the game with the code <code>"trinket_12"</code>.
+
+
+
+
+
+
+ 48px  
+
+The Fake Kazoo has a 4.17% chance of being found when digging up a grave. Unlike the Pan Flute, the Fake Kazoo cannot be played. It can be traded to the Pig King for 6 Gold Nuggets.
+
+In the ''Hamlet'' DLC,  the Fake Kazoo can be bought for 1 Oinc at The Flying Pig Arcane Shop in the Pig City.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Fake Kazoo can be spawned into the game with the code <code>"trinket_2"</code>.
+
+
+
+
+
+
+ 48px  
+
+Frazzled Wire have a 4.17% chance of being found when digging up a grave. They can also result from hammering Broken Clockworks. They can be traded to the Pig King for 5 Gold Nuggets.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Frazzled Wire can be spawned into the game with the code <code>"trinket_6"</code>.
+
+
+
+
+
+
+
+
+ 48px48px  
+
+The Gnome has a 4.17% chance of being found when digging up a grave. It can be found outside of Graves in the Box Thing set piece. It has a 1% chance to drop from Splumonkey Pods or Prime Ape Huts in the ''Shipwrecked'' DLC.
+
+It can be traded to the Pig King for 5 Gold Nuggets.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Gnome can be spawned into the game with the code <code>"trinket_4"</code>.
+
+In ''Don't Starve Together'', there is a female variant of the gnome. It has a different appearance and the Prefab Code <code>"trinket_13"</code>, but is otherwise entirely identical to the regular gnome. The Gnome can be obtained by trading with the King of the Merms in exchange for Fishes.
+
+
+
+
+
+
+ 48px  
+
+Gord's Knot has a 4.17% chance of being found when digging up a grave. Gord's Knot is a reference to the story in which Alexander the Great was told that whoever could complete the impossible challenge of disentangling Gordian's Knot and release the tethered cart would rule all of Asia. He released the cart by cutting the Knot with a knife, and went on to conquer much of Asia Minor, before his army rebelled. It has since become a metaphor for solving a complex problem with a simple solution, by thinking outside of the box. 
+
+It can be traded to the Pig King for 4 Gold Nuggets.
+
+In the ''Hamlet'' DLC,  the Gord's Knot can be bought for 1 Oinc at The Flying Pig Arcane Shop in the Pig City.
+
+In ''Don't Starve Together'', the Gord's Knot can be obtained by trading with the King of the Merms in exchange for Fishes.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Gord's Knot can be spawned into the game with the code <code>"trinket_3"</code>.
+
+
+
+
+
+
+ 48px  
+
+The Hardened Rubber Bung (AKA "drain plug") has a 4.17% chance of being found when digging up a grave.
+
+It has 3 uses and is good or excellent in each:
+* Yields 8 Gold Nuggets when offered to the Pig King
+* Delays Antlion's rage by 0.99 days when given in tribute
+* Equals the range of the Malbatross or Down Quil floats (13) when used as a float for the Sea Fishing Rod, but has the same accuracy as using a stick.
+
+The Hardened Rubber Bung can be spawned into the game with the code <code>"trinket_8"</code>.
+
+
+
+
+
+
+ 48px  
+
+The Lying Robot has a 4.17% chance of being found when digging up a grave. The "Lying" part of its name may refer to the short story "Liar!" by Isaac Asimov. WX-78's inspection dialouge may be a refrence to HAL-9000, the main antagonist in the ''Space Odyssey'' series.
+
+It can be traded to the Pig King for 5 Gold Nuggets.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Lying Robot can be spawned into the game with the code <code>"trinket_11"</code>.
+
+
+
+
+
+
+ 48px  
+
+Melty Marbles have a 4.17% chance of being found when digging up a grave. It can also be obtained by hammering Broken Clockworks. It can be traded to the Pig King for 4 Gold Nuggets.
+
+In the ''Hamlet'' DLC,  the Melty Marble can be bought for 1 Oinc at The Flying Pig Arcane Shop in the Pig City.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+Walter can use Melty Marbles as Slingshot Ammo for his Trusty Slingshot, doing 59.5 damage.
+
+The Melty Marbles can be spawned into the game with the code <code>"trinket_1"</code>.
+
+
+
+
+
+
+ 48px  
+
+Mismatched Buttons have a 4.17% chance of being found when digging up a grave. They can be traded to the Pig King for 7 Gold Nuggets.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.99 days.
+
+The Mismatched Buttons can be spawned into the game with the code <code>"trinket_9"</code>.
+
+
+
+
+
+
+ 48px  
+
+The Old Boot can be snagged from Flotsam by using a Fishing Rod. It can be given to the Pig King for four Gold Nuggets. When given an Old Boot, Wolly will drop five Crimson Feathers, tell a part of Wolly's Riddle, then fly away. 
+
+The Old Boot can be spawned into the game with the code <code>"sunken_boat_trinket_5"</code>.
+
+In the ''Shipwrecked'' DLC, it can be captured in a Trawl Net, it is also called <code>"trinket_17"</code> in game files.
+
+This Trinket is not available in ''Don't Starve Together''.
+
+In the ''Hamlet'' DLC,  the Old Boot can spawn in a Bandit Stash. 
+
+
+
+
+
+ 48px  
+
+The Sea Worther can be snagged from Flotsam by using a Fishing Rod or gotten from hammering the Sunken Boat. It can be given to the Pig King for one Gold Nugget. When given a Sea Worther, Wolly will drop a Purple Gem and a Crimson Feather, tell a part of Wolly's Riddle, then fly away.
+
+The Sea Worther can be spawned into the game with the code <code>"sunken_boat_trinket_4"</code>.
+
+This Trinket is not available in ''Don't Starve Together''.
+
+
+
+
+
+ 48px  
+
+Second-Hand Dentures has a 4.17% chance of being found when digging up a grave and can be traded to the Pig King for 2 Gold Nuggets.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.33 days.
+
+The Second-Hand Dentures can be spawned into the game with the code <code>"trinket_10"</code>.
+
+
+
+
+
+
+ 48px  
+
+The Sextant can be snagged from Flotsam by using a Fishing Rod. It can be given to the Pig King for two Gold Nuggets. When given a Sextant, Wolly will drop two Red Gems and a Crimson Feather, tell a part of Wolly's Riddle, then fly away. 
+
+The Sextant can be spawned into the game with the code <code>"sunken_boat_trinket_1"</code>.
+
+In the ''Shipwrecked'' DLC, there is a separate, but identical version of this trinket, with the code <code>"trinket_20"</code> in game files. This version does not stack with the base game version.
+
+This Trinket is not available in ''Don't Starve Together''.
+
+
+
+
+
+ 48px  
+
+The Soaked Candle can be snagged from Flotsam by using a Fishing Rod. It can be given to the Pig King for seven Gold Nuggets. When given a Soaked Candle, Wolly will drop seven Gold Nuggets and a Crimson Feather, tell a part of Wolly's Riddle, then fly away.
+
+The Soaked Candle can be spawned into the game with the code <code>"sunken_boat_trinket_3"</code>.
+
+The ''Shipwrecked'' DLC adds the Wine Bottle Candle trinket (see below), that looks completely identical to the Soaked Candle. 
+
+This Trinket is not available in ''Don't Starve Together''.
+
+
+
+
+ 48px  
+
+The Tiny Rocketship has a 4.17% chance of being found when digging up a grave. It appears to be a reference to the comic book ''Destination Moon'', as it looks exactly like the rocket in the comic, only smaller. It can be traded to the Pig King for 4 Gold Nuggets.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Tiny Rocketship can be spawned into the game with the code <code>"trinket_5"</code>.
+
+
+
+
+
+
+ 48px 
+
+The Toy Boat can be snagged from Flotsam by using a Fishing Rod. It can be given to the Pig King for two Gold Nuggets. When given a Toy Boat, Wolly will drop two Blue Gems and a Crimson Feather, tell a part of Wolly's Riddle, then fly away. The Toy Boat can be spawned into the game with the code <code>"sunken_boat_trinket_2"</code>.
+
+In the ''Shipwrecked'' DLC, it is also called <code>"trinket_21"</code> in game files.
+
+This Trinket is not available in ''Don't Starve Together''.
+
+
+
+
+
+ 32px  
+In the ''Reign of Giants'' DLC, certain trinkets can be found in Tumbleweeds or vomited from a Catcoon. They can also be given to a Catcoon to befriend it.
+
+Moleworms will pick up Trinkets if laying on the ground, however they will drop the items when killed.
+
+ 32px  
+In the ''Shipwrecked'' DLC, some Trinkets have been replaced by different Trinkets.
+
+ 48px  
+
+
+The Ancient Vase can be captured in a Trawl Net.
+
+It can be spawned into the game with the code <code>"trinket_18"</code>.
+
+
+
+
+
+ 48px  
+
+The Brain Cloud Pill spawns in the Steamer Trunk.
+
+Maxwell's description of "Neither red nor blue" could be a reference to ''The Matrix'' movie. 
+
+It can be spawned into the game with the code <code>"trinket_19"</code>.
+
+
+
+
+
+ 48px  
+
+In ''Shipwrecked'' compatible worlds, the Broken AAC Device has a rare chance of being found when digging up a grave. AAC stands for "Augmentative and Alternative Communication".
+
+The Broken AAC Device can be spawned into the game with the code <code>"trinket_23"</code>.
+
+
+
+
+
+ 48px  
+
+The License Plate can be captured in a Trawl Net.
+
+It can be spawned into the game with the code <code>"trinket_16"</code>.
+
+
+
+
+
+ 48px  
+
+The One True Earring Can be found in X Marks the Spot treasure chests.
+
+It can be spawned into the game with the code <code>"earring"</code>.
+
+
+
+
+ 48px  
+
+The Orange Soda can spawn in the Steamer Trunk.
+
+It can be spawned into the game with the code <code>"trinket_13"</code>.
+
+
+
+
+
+ 48px  
+
+The Ukulele can spawn in the Steamer Trunk.
+
+It can be spawned into the game with the code <code>"trinket_15"</code>.
+
+
+
+
+
+ 48px  
+
+The Voodoo Doll can spawn in the Steamer Trunk.
+
+It can be spawned into the game with the code <code>"trinket_14"</code>.
+
+
+
+
+
+ 48px  
+
+The Wine Bottle Candle can be obtained by fishing from Watery Graves. It looks completely identical to the Soaked Candle trinket.
+
+The Wine Bottle Candle can be spawned into the game with the code <code>"trinket_22"</code>.
+
+
+
+
+
+ 32px  
+
+The ''Hamlet'' DLC adds three more Trinkets.
+
+ 48px  
+The Can of Silly String can be acquired by using a Royal Gallery Key on its display case in the Royal Gallery Exhibit in the Palace or by hammering a Wicker Basket in a Hamlet-compatible world.
+
+It is used to craft the Skyworthy, which lets the player travel from the ''Hamlet'' world to either the Constant's mainland or the ''Shipwrecked'' world.
+
+The Can of Silly String can be spawned into the game with the code <code>"trinket_giftshop_4"</code>.
+
+
+
+
+ 48px  
+
+The Post Card of the Royal Palace can be acquired in the Souvenir Shop shelves in the Palace. Despite acquisition of this item is written as "steal", it does not increase Naughtiness.
+
+It can be spawned into the game with the code <code>"trinket_giftshop_3"</code>.
+
+
+
+
+ 48px  
+The Queen Malfalfa Trinket can be found in the Souvenir Shop glass display cases in the Palace. Despite acquisition of this item is written as "steal", it does not increase Naughtiness.
+
+It can be spawned into the game with the code <code>"trinket_giftshop_1"</code>.
+
+
+
+ 32px Don't Starve Together 
+''Don't Starve Together'' adds 20 more Trinkets, including the female version of the Gnome. There are also 15 Halloween Trinkets that appear in the Hallowed Nights event.
+
+ 48px  
+
+In ''Don't Starve Together'', the Air Unfreshener can be obtained by trading with the King of the Merms in exchange for Fishes.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.33 days.
+
+The Air Unfreshener can be spawned into the game with the code <code>"trinket_25"</code>.
+
+
+
+
+ 48px  
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.99 days.
+
+The Back Scratcher can be spawned into the game with the code <code>"trinket_20"</code>.
+
+
+
+
+ 48px  
+
+The Beach Toy can be obtained from a Crumpled Package which is found by fishing in the Lake at the Oasis, or by killing the Antlion. Giving a Beach Toy to the Antlion will make it drop the rare Blueprint for The Lazy Deserter, and the Turf-Raiser Helm. It also delays its rage by 1.32 days, making it the trinket that delays its rage for the longest duration.
+
+The Beach Toy can be spawned into the game with the code <code>"antliontrinket"</code>.
+
+
+
+
+ 48px  
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Beaten Beater can be spawned into the game with the code <code>"trinket_21"</code>.
+
+
+
+
+ 48px  
+
+In ''Don't Starve Together'', the Bent Spork can be obtained by trading Fishes with the King of the Merms.
+
+It can be used as a reusable Lure for the Sea Fishing Rod.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.33 days.
+
+The Bent Spork can be spawned into the game with the code <code>"trinket_17"</code>.
+
+
+
+
+ 48px  
+
+
+It can be obtained from digging up Graves, picking Tumbleweeds and hammering Ancient Pseudoscience Station after the Sketch of Bishop Figure is unlocked in the world.
+
+Giving a Black Bishop to the Pig King will yield four Gold Nuggets and a Sketch for the Bishop Figure.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Black Bishop can be spawned into the game with the code <code>"trinket_16"</code>.
+
+
+
+
+ 48px  
+
+
+It can be obtained from digging up Graves, picking Tumbleweeds and hammering Ancient Pseudoscience Station after the Sketch of Knight Figure is unlocked in the world.
+
+Giving a Black Knight to the Pig King will yield four Gold Nuggets and a Sketch for the Knight Figure.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Black Knight can be spawned into the game with the code <code>"trinket_31"</code>.
+
+
+
+
+ 48px  
+
+
+It can be obtained from digging up Graves, picking Tumbleweeds and hammering Ancient Pseudoscience Station after the Sketch of Rook Figure is unlocked in the world.
+
+Giving a Black Rook to the Pig King will yield four Gold Nuggets and a Sketch for the Rook Figure.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Black Rook can be spawned into the game with the code <code>"trinket_29"</code>.
+
+
+
+
+ 48px  
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Frayed Yarn can be spawned into the game with the code <code>"trinket_22"</code>.
+
+
+
+
+ 48px  
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.33 days.
+
+The Leaky Teacup can be spawned into the game with the code <code>"trinket_14"</code>.
+
+
+
+
+ 48px  
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.99 days.
+
+The Lucky Cat Jar can be spawned into the game with the code <code>"trinket_24"</code>.
+
+
+
+
+ 48px  
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.99 days.
+
+The Potato Cup can be spawned into the game with the code <code>"trinket_26"</code>.
+
+
+
+
+ 48px  
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.33 days.
+
+The Shoe Horn can be spawned into the game with the code <code>"trinket_23"</code>.
+
+
+
+
+ 48px  
+
+It references the Trojan horse that was used in the Trojan War as a sneaky way to pass the walls of Troy and end the war.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Toy Trojan Horse can be spawned into the game with the code <code>"trinket_18"</code>.
+
+
+
+
+ 48px  
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Unbalanced Top can be spawned into the game with the code <code>"trinket_19"</code>.
+
+
+
+
+ 48px  
+
+
+It can be obtained from digging up Graves, picking Tumbleweeds and hammering Ancient Pseudoscience Station after the Sketch of Bishop Figure is unlocked in the world.
+
+Giving a White Bishop to the Pig King will yield four Gold Nuggets and a Sketch for the Bishop Figure.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The White Bishop can be spawned into the game with the code <code>"trinket_15"</code>.
+
+
+
+
+ 48px  
+
+
+It can be obtained from digging up Graves, picking Tumbleweeds and hammering Ancient Pseudoscience Station after the Sketch of Knight Figure is unlocked in the world.
+
+Giving a White Knight to the Pig King will yield four Gold Nuggets and a Sketch for the Knight Figure.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The White Knight can be spawned into the game with the code <code>"trinket_30"</code>.
+
+
+
+
+ 48px  
+
+
+It can be obtained from digging up Graves, picking Tumbleweeds and hammering Ancient Pseudoscience Station after the Sketch of Rook Figure is unlocked in the world.
+
+Giving a White Rook to the Pig King will yield four Gold Nuggets and a Sketch for the Rook Figure.
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The White Rook can be spawned into the game with the code <code>"trinket_28"</code>.
+
+
+
+
+ 48px  
+
+When given to the Antlion as tribute, this trinket delays its rage by 0.66 days.
+
+The Wire Hanger can be spawned into the game with the code <code>"trinket_27"</code>.
+
+
+
+
+ 48px  
+
+The '''Red Crown''' is a trinket exclusive to ''Don't Starve Together'', introduced in the Cult of the Lamb Crossover update. It has a chance to drop from a Crumpled Package, which is found by fishing in the Lake at the Oasis during summer.
+
+When contributing a Red Crown to the Antlion, it will drop the rare Blueprints for the Brick Flooring, the Gold Flooring and the Humble Lamb Idol.
+
+The Red Crown can be spawned into the game with the code <code>"cotl_trinket"</code>.
+
+
+
+
+   
+<gallery type="slideshow" widths="200" position="right" hideaddbutton="true">
+Klei Discord Kleibot.png|The Lying Robot avatar used by the Klei Discord's bot.
+Klei Discord Kleibot Halloween.png|The Lying Robot Halloween avatar used by the Klei Discord's bot.
+Klei Discord Kleibot Pixel.png|The Pixel Lying Robot avatar used by the Klei Discord's bot.
+Klei Discord Kleibot Year of The Rabbit.png|The Year of The Rabbit Robot avatar used by the Klei Discord's bot.
+</gallery>
+<gallery type="slideshow" widths="100" position="right" hideaddbutton="true">
+Kleibot emoji from official Klei Discord server.png|Kleibot emoji from official Klei Discord server.
+Kleibot Halloween emoji from official Klei Discord server.png|Kleibot Halloween emoji from official Klei Discord server.
+Lable Klei Discord Kleibot Pixel emoji from official Klei Discord server.png|Klei Discord Kleibot Pixel emoji from official Klei Discord server
+Kleibot New Year emoji from official Klei Discord server.png|Klei Discord Kleibot New Year emoji from official Klei Discord server
+Kleibot Year of the catcoon emoji from official Klei Discord server.png|Klei Discord Kleibot Year of the Tiger emoji from official Klei Discord server
+Kleibot Year of the bunnyman emoji from official Klei Discord server.png|Klei Discord Kleibot Year of the rabbit emoji from official Klei Discord server
+Kleibot Year of the bunnyman emoji from official Klei Discord server2.png|Klei Discord Kleibot Year of the rabbit emoji from official Klei Discord server
+</gallery>
+* Under the old research method, Trinkets were one of the best ways of gaining research points (80 points).
+* The reason these items are known as "trinkets" is due to their spawn code names (<code>"trinket_1"</code>, <code>trinket_2</code> etc.).
+* One True Earring, based on the name and offering the highest appeasement to the Volcano Altar of Snackrifice, may be a reference to ''The Lord of the Rings'', where the evil could only be vanquished by casting the One Ring into Mount Doom.
+* Appeasing the Volcano with the Orange Soda may be a reference to the movie ''Joe Versus the Volcano'', where the natives of a tropical island drink large amounts of orange soda while asking Tom Hanks' character to voluntarily jump into an active volcano.
+** The Brain Cloud Pill is also most likely a reference to the film, as Tom Hanks' character is claimed to have a fictitious terminal illness called a brain cloud by a corrupt doctor.
+* Only Wilson, Wendy, WX-78, Webber, and potentially Willow or Wagstaff seem to know what a license plate is.
+* WX-78's examination quote of the White/Black Knight may be a reference to [https://en.wikipedia.org/wiki/WarGames WarGames].
+* In Klei's official Discord server, their bot, named Kleibot, is represented by an avatar featuring the Lying Robot. On halloween, his avatar changed.
+*Lying Robot has its own emoji and Halloween emoji on Klei's official Discord
+* The Potato Cup is a reference to a story from an ex-developer named Seth. During a Rhymes With Play stream, Seth told the story of how he carved out a potato to drink water from while he was at an overnight camp as a child. Since telling the story, the Potato Cup grew into an inside joke among players and eventually was implemented a trinket.<ref>Rhymes with Play - Klei Weekly Devcast: Ep 04 - https://youtu.be/iFzarBSGFDw?t=2979</ref><ref>https://web.archive.org/web/20211019223503/https://n4g.com/user/blogpost/indiemonth/528283</ref><ref>https://web.archive.org/web/20211019224234/https://forums.kleientertainment.com/forums/topic/109119-the-potato-cup/</ref>
+** The Potato Cup shows up as a reaction emoji on the Klei forums.<ref>https://web.archive.org/web/20211019224141/https://forums.kleientertainment.com/forums/</ref>
+** The Potato Cup was added as an exclusive item in the Steam inventory of the Klei developer Nome. No other player is able to acquire the Potato Cup item.<ref>Nome's inventory - https://web.archive.org/web/20211019225001/http://web.archive.org/screenshot/https://steamcommunity.com/id/nomeconsulting/inventory/</ref> thumb|The Potato Cup found in Nome's inventory.
+
+fr:Objets de fossoyeur
+ru:Безделушки
+vi:Phục Sức
+Category:Items
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:A New Reign
+Category:Shipwrecked
+Category:Don't Starve Together

@@ -1,0 +1,28 @@
+# Malbatross Bill
+
+|perk = Moves a Boat.<br>Faster than a normal Oar or Driftwood Oar.
+|stack = Does not stack
+|durability = 1500 uses
+|damage = 
+|spawnCode = "malbatross_beak"}}
+
+The '''Malbatross Bill''' is an Item exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates. It is dropped by the Malbatross upon death.
+
+The Malbatross Bill can be used as an Oar to row a Boat. It lasts for 1,500 uses and applies 2.66 times the force of a regular Oar to the Boat. If used inconsistently, it may also increase the player's Wetness by 9 20px|text-bottom|link=Wetness while losing an amount of durability equivalent to 6 uses. The Malbatross Bill can also be used as a Weapon.
+
+It can also be found in a Loot Stash.
+
+  Usage
+
+
+
+ Trivia
+
+* The Malbatross Bill was introduced in the ''Salty Dog'' update.
+* In the March 2022 QoL update, the usage was increased from 600 uses and the blueprint requirement for the Waterfowl Can was removed.
+
+
+vi:Malbatross Bill
+Category:Return of Them
+Category:Boss Dropped Items
+Category:Equipable Items

@@ -1,0 +1,46 @@
+# Road
+
+thumb|300px
+
+
+__NOTOC__
+'''Roads''' are uncommon natural "structures" that can be found throughout the world. Walking on Roads allows the player to move 30% faster. Roads often connect the Pig Village to the Pig King, though this is not guaranteed. It is not uncommon to find the Eye Bone located near a road.
+
+Roads are different from Cobblestones and cannot be dug up. Cobblestones are Turf items, craftable by the player, that act like Roads when placed on barren land. These can be dug up and replaced using the Pitchfork. A road's speed boost can be stacked with the Walking Cane and Magiluminescence.
+
+Trail
+'''Trails''' (commonly referred to as '''Path''') is a re-textured, transparent version of the Road. Likewise, it gives the same speed boost to players that are moving on it.
+
+They are much more common than Roads, and usually don't lead anywhere in particular.
+
+Trails are displayed differently than Roads on the map. Identical to Roads, they cannot be dug up as Turfs, though the ground directly beneath can still be dug up. They appear more frequently than Roads and may also lead the players to Things, Pig Villages or Ponds. 
+
+Roads appear dark-gray on the map, while Trails appear light-brown.
+
+ Trivia
+*As of the ''Insanity!'' update, Roads look more natural and are a lot more curvy.
+* During the Winter, Roads and Trails are often covered by snow and can be very hard to see. The player can easily find where the road is by throwing items on it during the summer. Nearly-broken tools, weapons, and armor, Wall pieces, and Signs can be decent choices for marking Roads.
+* The fact that there are natural paths in The Constant suggests that there were once many more survivors present.
+
+ Bugs
+* Occasionally, Roads will go over patches of water, but they cannot be crossed.
+* Sometimes, the middle of the road (but not the sides) may disappear, leaving whatever turf the road is on visible underneath.
+*On the map, sometimes a road appears to have RGB spots along the edge.
+
+ Gallery
+<gallery captionalign="center" widths="248" hideaddbutton="true">
+Roads and Trails.png|A Road and Trail overlapping each other.
+Roads on map.png|On the map, Roads appear dark-gray, while Trails appear light-brown.
+Map_Trail.png|Roads and Trails on the map in older versions of Don't Starve.
+Trail.png|An old version of the trail.
+Offroad.PNG|A Road that goes over the ocean.
+C1FA87E9-DD0B-4BAA-AAF8-E4036BEFAD34.png|A road twisting around.
+</gallery>
+
+
+pl:Droga
+fr:Route
+vi:Đường
+Category:Naturally Spawning Objects
+Category:World
+Category:Speed Boost

@@ -1,0 +1,77 @@
+# Sawhorse
+
+|tier = 6
+|perk = Unlocks Crafting recipes for furniture and table decorations.<br>Refines 20 Logs into 5 Boards.<br>Refines 15 Rocks into 5 Cut Stone.
+|dst = 1
+|spawnCode = "carpentry_station"
+|scrapbook = Standing near this device will provide the survivor with new Furniture they can craft.
+}}
+<tabber>
+|-|Normal=
+
+|-|Burnt=
+
+</tabber>
+The '''Sawhorse''' is a craftable Structure exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be crafted in the Prototypers & Stations Filter with 4 Boards and 4 Flint.
+
+The recipe requires learning a rare Blueprint, which can be obtained from Pearl after placing a Replica Relic Chair on the Hermit Island.
+
+__TOC__
+
+ Usage
+
+|filter = 
+|tier_text = 
+|stack = N/A
+|dst = 1
+}}
+The Sawhorse is a Prototyper. When standing close to it, the players are able to prototype more Structures and Items like the Wooden Table, Wooden Chair and some other decorative items. It can also be used to refine 20 Logs into 5 Boards at once.
+
+
+
+
+
+
+
+
+
+
+
+
+ Upgraded Sawhorse
+
+|filter = 
+|tier_text = 
+|stack = N/A
+|dst = 1
+}}
+The Sawhorse can be upgraded with a Moon Glass Saw Blade to craft stone furniture like the Stone Chair and Stone Table. It can also be used to refine 15 Rocks into 5 Cut Stone at once.
+
+
+
+
+
+
+
+ Tips
+
+*The Sawhorse makes a loud noise when a player is nearby, and as such it is advised to not have it in the main area of your base.
+
+ Trivia
+
+*The Sawhorse was introduced in the ''Host of Horrors'' update.
+*With the ''Scrappy Scavengers'' update, the Sawhorse received the ability to turn Logs into Boards.
+*In the ''Depths of Duplicity'' update, the Sawhorse received the ability to turn Rocks into Cut Stone and to craft stone furniture.
+
+ Gallery
+
+<gallery>
+Burnt Sawhorse.png|Burnt Sawhorse.
+</gallery>
+
+
+Category:Don't Starve Together
+Category:Structures
+Category:Prototypers
+Category:From Beyond
+Category:Flammable Objects

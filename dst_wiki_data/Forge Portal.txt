@@ -1,0 +1,19 @@
+# Forge Portal
+
+, , , , , , , '''
+|biome = The Forge arena
+|perk = Spawns enemy mobs.
+|spawnCode = "lavaarena_spawner", but is not possible to spawn}}
+
+The '''Forge Portal''' is a Structure exclusive to The Forge event. It serves as an enemy spawner that generates the rounds in the challenge. Forge Portals cannot be blocked or destroyed by the players.
+
+
+  Trivia 
+* The Forge Portal's spawn code is <code>"lavaarena_spawner"</code>. However, it's not possible to spawn it in the regular game, while the Console is not available at all on The Forge servers.
+
+
+vi:Forge Portal
+Category:Mob Spawning Entities
+Category:Indestructible Object
+Category:Naturally Spawning Objects
+Category:Events

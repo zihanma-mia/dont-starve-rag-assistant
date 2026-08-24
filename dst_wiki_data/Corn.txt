@@ -1,0 +1,45 @@
+# Corn
+
+&times; 1
+|droppedBy =   
+|soldBy =  ( &times;2) 
+|grownfrom = File:Clustered Seeds.png 
+|spawnCode1 = "corn"
+|spawnCode2 = "corn_cooked"
+}}
+
+&times;1 &times;0-2<hr>
+'''Giant:''' &times;2.75 &times;2.25 ()<hr>
+'''Rotten:''' &times;1 (5%)<hr>
+'''Rotten giant:''' &times;3 &times;1 &times;2 ()
+|code = "farm_plant_corn"
+}}
+'''Corn''' is a common Vegetable Food item that can be grown on a Farm Plot by planting Seeds or Corn Seeds (Clustered Seeds).
+
+Corn is the main ingredient in the Crock Pot recipes for Fish Tacos and Powdercake and has a vegetable value of 1 in crock pot recipes. Feeding Corn to a bird in a Birdcage will produce 1–2 Corn Seeds, as well as a 50% chance to get Seeds. In Don't Starve Together, you will always get 1 Corn Seed.
+
+Popcorn
+
+'''Popcorn''' is a Vegetable Food item made by cooking Corn or by murdering the Popperfish. It restores the same  but half as much  compared to its raw counterpart. It can be used as an ingredient in several Crock Pot recipes.
+
+While Popcorn is less valuable than Corn as a food, it will last longer. Since it can still be used as Corn in recipes, Popcorn is a good way to preserve Corn.
+
+  Usage 
+
+
+
+
+
+
+  Recipes 
+
+
+
+
+
+
+vi:Bắp
+Category:Healing
+Category:Summer
+Category:Flammable Objects
+Category:Perishables

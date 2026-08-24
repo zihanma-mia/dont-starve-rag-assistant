@@ -1,0 +1,53 @@
+# Lune Tree
+
+|resources = &times;4 &times;2 (tall)<br>
+&times;3 &times;1.25 (medium)<br>
+&times;2 &times;0.5 (short)
+|spawns = &times;1.5 (tall chopped)<br>
+ (medium chopped)
+|renew = Yes
+|biome = Lunar Forest
+|spawnCode = "moon_tree_tall"
+}}
+
+|resources = ×2 (tall, medium)<br>
+×1 (small)
+|renew = Yes
+}}
+
+'''Lune Trees''' are Trees exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are found exclusively in the Lunar Forest and Lunar Baths Biome on the Lunar Island.
+
+Chopping a small Lune Tree gives 2 Logs and a 50% chance to get a Lune Tree Blossom; the resulting stumps can be dug for one Log.
+
+Chopping a normal Lune Tree gives 3 Logs, 1 Lune Tree Blossom plus a 25% chance to get an extra one, and spawn one Moon Moth. The resulting stumps can be dug for 2 Logs.
+
+Chopping a tall Lune Tree gives 4 Logs, 2 Lune Tree Blossom and spawn one Moon Moth plus a 50% chance to spawn another. The resulting stumps can be dug for 2 Logs.
+
+Moon Moths can be caught with a Bug Net and planted to make a Lune Tree Sapling.
+
+  Tips 
+
+* These can be a slightly better source for wood than Evergreens or Birchnut Trees as they give up to 6 Logs instead of 4.
+
+  Trivia 
+
+* Lune Trees were introduced in the ''Turn of Tides'' update.
+* Lune Trees are probably modeled after Adansonia Baobab or desert rose trees.
+* The fact that, similar to Butterflies, Moon Moths are used to plant Lune Tree implies that they're oversized Flowers, rather than actual trees.
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Lune Tree stages.png|All growth stages of the Lune Tree.
+Lune Tree Sapling.png|A Lune Tree Sapling.
+Lune Tree burnt.png|Burnt Lune Trees.
+Lune Tree Stumps Burnt.png|Unused burnt Lune Tree stumps.
+Lune Tree Forest.png|Lune Trees as found in the Lunar Forest.
+</gallery>
+
+
+vi:Tree/Lune
+ru:Лунное дерево
+Category:Return of Them
+Category:Trees

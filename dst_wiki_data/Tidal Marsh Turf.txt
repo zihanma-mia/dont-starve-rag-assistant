@@ -1,0 +1,27 @@
+# Tidal Marsh Turf
+
+)
+|stack = 20
+|burnTime = 90/45 sec
+|spawnCode = "turf_tidalmarsh"}}
+
+'''Tidal Marsh Turf''' is one of the Turfs exclusive to the ''Shipwrecked'' DLC, acquired by digging Tidal Marsh tiles with a Pitchfork. Like other Turfs, it can be placed on bare ground or used as fuel.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Bamboo Roots, Viney Bush Roots, Coconuts, and Jungle Tree Seeds can be planted on these Turfs. It will not stop a Lureplants' Eyeplants or Floods from spawning.
+
+When a large enough region of the Surface World is covered with this Turf, Toucans are the only Birds that will spawn and land in the area. During Hurricane Season, no birds will spawn or land on the area.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Tidal Marsh Turf Texture.png|Tidal Marsh Turf texture.
+Tidal Marsh.png|Wilson standing on Tidal Marsh Turf.
+Tidal Marsh map.png|Tidal Marsh Turf as seen on the Map.
+</gallery>
+
+
+
+es:Suelo de Marisma
+Category:Fuel
+Category:Flammable Objects
+Category:Naturally Spawning Objects
+Category:Non-Renewable

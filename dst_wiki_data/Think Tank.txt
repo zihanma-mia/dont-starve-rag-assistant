@@ -1,0 +1,36 @@
+# Think Tank
+
+|tier = 1
+|perk = Grants access to the Seafaring Filter.
+|spawnCode = "seafaring_prototyper"
+}}
+
+The '''Think Tank''' is a craftable Structure exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is found in the Prototypers & Stations Filter and Structures Filter, requires four Boards to craft, and a Science Machine to prototype.
+
+Think Tank is a Prototyper, When standing close to a Think Tank, the players are able to access the Seafaring Filter and prototype its recipes.
+
+  Tips 
+
+* The Think Tank makes a loud noise when a player is nearby, and as such it is advised to not have it in the main area of your base.
+
+  Trivia 
+
+* The Think Tank was introduced in the ''Turn of Tides'' update.
+* Maxwell's quote seems to suggest that Wilson is the one who invented the Think Tank.
+*WX-78's quote is a pun based on the [https://en.wikipedia.org/wiki/C_Sharp_(programming_language) C#] programing language.
+* Initially, think tank could open gifts.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Think Tank Burnt.png|A burnt Think Tank.
+Dst think tank in game.PNG|A Think Tank in-game with the Alchemy Engine and Shadow Manipulator for scale
+Think Tank Unused animaton.gif|Unused gift opening animation
+</gallery>
+
+
+Category:Return of Them
+Category:Science Tab
+Category:Prototypers & Stations Filter
+Category:Prototypers
+Category:Flammable Objects

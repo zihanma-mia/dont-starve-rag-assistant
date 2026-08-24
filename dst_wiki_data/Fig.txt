@@ -1,0 +1,60 @@
+# Fig
+
+× 0.5 
+|droppedBy = 
+}}
+
+The '''Fig''' is a Food Item exclusive to ''Don't Starve Together'', introduced in the ''Waterlogged'' update. They can be obtained by picking them off Mossy Vines. 
+
+Figs restore 12.5  and Spoil after 6 Days. Figs can also be cooked in a Crock Pot, being worth 0.5 Fruit and are able to make several unique crock pot dishes, including Fig-Stuffed Trunk, Figgy Frogwich, Figatoni and Figkabab.
+
+Figs can be used as Lures for the Sea Fishing Rod to help catch certain Ocean Fishes, attracting the same fish as Berries but with higher attractiveness.
+
+ Cooked Fig 
+
+'''Cooked Figs''' are made by cooking a fig over a Campfire, Fire Pit, Dwarf Star or other fire source. They restore 1  and 18.75 , but Spoil in 3 Days.
+
+  Usage 
+
+
+
+
+
+
+  Crock Pot Recipes 
+
+
+
+
+
+
+  Tips 
+
+* In order to obtain Figs more easily, Figs initially harvested from the Great Tree Trunk should be used to make Tree Jam, which in turn can be used to grow one or more Above-Average Tree Trunks closer to base. This will provide a steady source of Figs year-round without requiring much travel.
+
+  Trivia 
+
+* Despite their appearance and difficulty to obtain, Figs only have a Fruit Value of 0.5. 
+* The Sweetish Fish (found only in the Waterlogged biome) lives off a Fig-based diet and as such has a Fig-like appearance.
+
+  Gallery 
+
+<gallery>
+RWP 282 Waterlogged concept art4.png|Fig concept art from ''Rhymes With Play'' #282.<ref>[https://www.youtube.com/watch?v=x999t_areJ4 ''Rhymes With Play'' #282]</ref>
+RWP 282 Sweetish Fish concept art.png|Fig concept art from ''Rhymes With Play'' #282.
+RWP 282 Sweetish Fig concept art.png|Fig concept art from ''Rhymes With Play'' #282.
+</gallery>
+
+ References 
+
+
+
+
+vi:Fig
+zh:fig
+Category:Food
+Category:Fruits
+Category:Healing
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

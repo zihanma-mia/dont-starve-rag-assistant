@@ -1,0 +1,35 @@
+# Merm Flort-ifications
+
+)
+|filter =  
+|tier = 2
+|description = True warriors live within.
+|spawns = 
+|spawnCode = "mermwatchtower"}}
+<tabber>
+|-|King of Merms alive=
+
+|-|King of Merms dead=
+
+</tabber>
+'''Merm Flort-ifications''' are a craftable Structure exclusive to Wurt in ''Don't Starve Together''. They are found in the Structures Filter and Survivor Items Filter, require 5 Boards, 1 Tentacle Spots, and 2 Spears to craft, and an Alchemy Engine to prototype. They can also only be placed on Marsh Turf. 
+
+Merm Flort-ifications spawn a single Loyal Merm Guard if a King of the Merms is present in the world. When killed, Loyal Merm Guards respawn in 4 minutes, or 6 days if the Loyal Merm Guard spawned in Winter. However, if the Merm Flort-ifications was built during Winter, Loyal Merm Guards will respawn in 4 minutes until the ''next'' Winter.
+
+  Trivia 
+
+* Merm Flort-ifications were introduced to ''Don't Starve Together'' in the Wurt Character Update.
+* "Flort-ifications" appears to be a portmanteau of "Flort" and "Fortifications", 'Flort' evidently being related to Merms.
+* The amount of time it takes for a Loyal Merm Guard to respawn depends on what season was when the Loyal Merm Guard spawned, not the season it died. If a Loyal Merm Guard spawns during Autumn, it will take 4 minutes to respawn, even if it died in Winter. Likewise, a Loyal Merm Guard that spawns during Winter will take 6 days to respawn, even if it died in Spring.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Merm Flort-ifications Burnt.png|Burnt Merm Flort-ifications.
+</gallery>
+
+
+Category:Structures Tab
+Category:Character-Specific
+Category:Mob Housing
+Category:Survivor Items Filter

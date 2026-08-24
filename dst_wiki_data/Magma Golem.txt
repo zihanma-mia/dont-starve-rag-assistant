@@ -1,0 +1,25 @@
+# Magma Golem
+
+|walkSpeed = Immobile
+|spawnCode = "lavaarena_elemental"
+|spawnFrom = 
+}}|spawnCode="lavaarena_elemental"}}
+The '''Magma Golem''' is an allied mob that assists players in ''The Forge'' event. It can be spawned using the Tome of Beckoning and does 25 damage. It will stay for a period of time, then despawn.
+The Magma Golem will also despawn immediately after taking any damage. The Magma Golem will auto attack any enemy within its range. If no enemy is within range, it will await for its summoner to attack something and proceed to attack, even if it's out of  range a Magma Golem will attempt to attack that target. They won't switch targets until its current one dies or goes too far.
+
+Wickerbottom's empowered spell makes the golem more powerful: the elemental deals 38 damage per shot.
+
+ Trivia 
+*The Magma Golem's spawn code is <code>"lavaarena_elemental"</code>. However, it's impossible to spawn a Magma Golem in the regular game, while the Console is not available at all on ''The Forge'' servers.
+
+ Gallery
+<gallery>
+Basic Magma Golem Idle.gif|The idle animation of a normal Magma Golem
+Amplified Magma Golem Idle.gif|The idle animation of a Wickerbottom-amplified Magma Golem
+</gallery>
+
+
+fr:Golem de magma
+vi:Magma Golem
+Category:Events
+Category:Followers

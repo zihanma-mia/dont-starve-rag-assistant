@@ -1,0 +1,44 @@
+# Thulecite Fragments
+
+|droppedBy =    (50%)<br>
+()<br>
+ ()<br>
+<br>
+  
+|stack = 40
+|spawnCode = "thulecite_pieces"
+}}
+
+'''Thulecite Fragments''' are broken pieces of Thulecite which can be used to craft Thulecite, repair a broken Ancient Pseudoscience Station, or repair damaged Thulecite Walls. Six fragments are needed to craft one chunk of Thulecite, and the player must be near an Ancient Pseudoscience Station.
+
+Slurtles and Snurtles will attempt to eat dropped Thulecite Fragments, and Slurtles will attack a player holding Thulecite Fragments if there isn't any other mineral around for them to eat.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Thulecite Fragments can also be gathered in the Caves from Cave Holes using The Lazy Forager or by feeding a Dust Moth an Amberosia, making the moth slowly ornament their Tidy Hidey-Hole, creating Thulecite and Thulecite Fragments.
+
+  Usage 
+
+
+
+
+
+
+  Tips 
+
+* If you need to turn Thulecite into fragments, craft walls and hammer them.  1 Thulecite becomes 6 walls which yield 1 fragment each, making this process completely reversible at the minor cost of hammer durability.
+
+  Trivia 
+
+* Thulecite Fragments were added in ''A Moderately Friendly Update''.
+
+
+vi:Thulecite Fragments
+Category:Mob Dropped Items
+Category:Resources
+Category:Non-Renewable
+Category:Minerals
+Category:Non-Flammable
+Category:Naturally Spawning Objects
+Category:Non-Survivor Foods
+__NOTOC__

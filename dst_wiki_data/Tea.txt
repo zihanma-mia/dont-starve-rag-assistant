@@ -1,0 +1,42 @@
+# Tea
+
+)
+|stack = 40
+|spawnCode = "tea"
+|perk = Boosts temperature and speed.
+}}
+
+'''Tea''' is a Crock Pot dish introduced in the ''Hamlet'' DLC. It requires at least two Orange Pikos and 1 Sweetener, and excluding Meats, Vegetables, Twigs, and Ice. Adding ice will instead result in Iced Tea.
+
+Tea restores 3 Health, 12.5 Hunger and 33 Sanity when consumed. It also increases the player's temperature by 15 and their walking speed by 2.5 (half as much as Coffee) for 2 minutes.
+
+Tea spoils into Iced Tea instead of Rot after one day.
+__NOTOC__
+ Prerequisites 
+* Requires: link=Orange Piko
+* Requires: link=Sweetener
+* Excludes: link=Meats
+* Excludes: link=Vegetables
+* Excludes: link=Twigslink=Icelink=Weevole Carapace
+
+  Recipe 
+
+
+ Examples 
+
+
+  Trivia 
+right
+* During the Pig Fiesta event, Tea takes on a more festive appearance.
+* Ironically, putting Tea in an Ice Box will slow down its "spoilage", making it take twice as long to turn into Iced Tea.
+* The recipe for Tea includes Orange Pikos as a play on words for orange pekoe, a specific grade of black tea.
+* Tea and Iced tea overrides the effect of coffee and each other respectively.
+* In reality, black tea can be preserved longer than green tea because the former undergoes more processing.
+
+vi:Trà
+ru:Чай
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Speed Boost

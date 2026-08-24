@@ -1,0 +1,154 @@
+# Crocodog
+
+&times;1,<br> &times;2 (12.5%)''' 
+|spawnCode = "crocodog"}}
+
+'''Crocodogs''' are Monsters exclusive to the ''Shipwrecked'' DLC. They replace Hounds in ''Shipwrecked'' worlds, and attack periodically the same way Hounds do. Crocodogs are not restricted to land or water and can traverse freely between them.
+
+Crocodogs have the same stats as regular Hounds. However, unlike Hounds, Crocodogs can actually be stun-locked; both on land and in the water.
+
+Meats dropped into any part of the Ocean have a chance to spawn either one Crocodog or 2-4 Sea Hounds (60% chance of a Crocodog and 40% chance of Sea Hounds). The meat does not have to be dropped by the player themselves. The probability of an attack is based on the hunger value of the item dropped into the sea, and can be calculated by dividing the hunger value of a single item in the stack by 200. This means that the size of the stack does not increase the odds of an attack, but a large number of separate stacks of meat (such as those dropped by puncturing a bloated Whale carcass) can trigger a massive feeding frenzy. Monster Food, Roe and Shark Fins will not trigger an attack.
+
+Regular Crocodogs may spawn during all Seasons and drop 1 Monster Meat when killed, with a 1 in 8 chance to drop up to 2 Hound's Teeth.
+
+
+ Yellow Crocodog 
+ &times;1,  &times;1,<br> 20%'''
+|spawnCode = "poisoncrocodog"}}
+
+'''Yellow Crocodogs''' poison the player and other creatures when attacking them. They are immune to poison themselves. When killed, they will always drop 1 Monster Meat and 1 Hound's Tooth, with an additional chance for a Venom Gland.
+
+Yellow Crocodogs spawn during Dry Season. Although they share the same stats with Red Hounds, they will not burst into flames or drop Red Gems when killed.
+
+
+ Blue Crocodog 
+ &times;1,  &times;2,<br> 20%'''
+|spawnCode = "watercrocodog"}}
+
+'''Blue Crocodogs''' can spawn Puddles on land by shaking the water off themselves. When killed, they always drop 1 Monster Meat and 2 Hound's Teeth, with an additional chance to drop 1 Seaweed, and will rapidly produce puddles with each hit within an area.
+
+Blue Crocodogs spawn during Monsoon Season and Hurricane Season. Although they share the same stats with Blue Hounds, they will not freeze the player and nearby creatures or drop Blue Gems upon death.
+
+ Periodic Attacks 
+
+
+{| class="article-table"
+!Day
+!Time between Crocodogs spawns (seconds)
+|-
+|Day 1 to 20
+|3 to 8
+|-
+|Day 21 to 60
+|2 to 5
+|-
+|Day 61 to 100
+|0.5 to 3.5
+|-
+|Day 101 or more
+|0.5 to 1.5
+|}
+{| class="article-table"
+!Day
+!Special Chance
+|-
+|Day 1 to 16
+|0%
+|-
+|Day 17 to 31
+|10%
+|-
+|Day 32 to 51
+|20%
+|-
+|Day 52 to 76
+|33.3%
+|-
+|Day 77 or more
+|50%
+|}
+
+{| class="article-table"
+|-
+! style="text-align: center;" scope="col" |Default setting
+! style="text-align: center;" scope="col" |Next attack
+! style="text-align: center;" scope="col" |Crocodogs
+! style="text-align: center;" scope="col" |Advance warning (seconds)
+|-
+|Day 1 to 10
+| style="text-align: center;" |6 to 13 days
+| style="text-align: center;" |2
+| style="text-align: center;" |120
+|-
+|Day 11 to 25
+| style="text-align: center;" |6 to 13 days
+| style="text-align: center;" |3 to 4
+| style="text-align: center;" |60
+|-
+|Day 26 to 50
+| style="text-align: center;" |4 to 11 days
+| style="text-align: center;" |4 to 6
+| style="text-align: center;" |45
+|-
+|Day 51 to 100
+| style="text-align: center;" |4 to 11 days
+| style="text-align: center;" |5 to 7
+| style="text-align: center;" |30
+|-
+|Day 101 or more
+| style="text-align: center;" |3 to 8 days
+| style="text-align: center;" |7 to 10
+| style="text-align: center;" |30
+|}
+
+{| class="article-table"
+|-
+! style="text-align: center;" scope="col" |Custom setting
+! style="text-align: center;" scope="col" |Next attack
+! style="text-align: center;" scope="col" |Crocodogs
+! style="text-align: center;" scope="col" |
+
+Advance warning (seconds)
+|-
+| style="text-align: center;" |Never
+| style="text-align: center;" | --
+| style="text-align: center;" | --
+| style="text-align: center;" | --
+|-
+| style="text-align: center;" |Less
+| style="text-align: center;" |6 to 13 days
+| style="text-align: center;" |3 to 4
+| style="text-align: center;" |60
+|-
+| style="text-align: center;" |More
+| style="text-align: center;" |4 to 11 days
+| style="text-align: center;" |4 to 6
+| style="text-align: center;" |45
+|-
+| style="text-align: center;" |Lots
+| style="text-align: center;" |3 to 8 days
+| style="text-align: center;" |5 to 7
+| style="text-align: center;" |30
+|}
+
+
+
+ Trivia
+* Crocodogs were added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+* Crocodogs have replaced both Sea Hounds and Hounds in the periodic attacks in ''Shipwrecked'' DLC in the ''Home Sea Home'' update. However, both can still be encountered.
+* The Crocodog's name is a portmanteau of the words "crocodile" and "dog".
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Dead Blue Crocodog.png|A dead Blue Crocodog.
+Shipwrecked Concept Art 4.jpg|Crocodog concept art.
+DS Shipwrecked Home Sea Home Update.png|Crocodog as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+
+vi:Crocodog
+Category:Ocean
+Category:Periodic Threat
+Category:Sanity Loss
+Category:Aquatic Mobs
+Category:Hostile Creatures

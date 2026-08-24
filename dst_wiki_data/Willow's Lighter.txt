@@ -1,0 +1,93 @@
+# Willow's Lighter
+
+in )
+|damage         = 17
+|filter         =   
+|tier           = 0
+|durability     = 100 uses (cooking food) 
+|dischargeRate  = Infinite <br>1.25 days 
+|perk           = 
+* Provides light
+* Can set objects on fire
+* Can cook food in inventory ()
+|stack          = Does not stack
+|spawnCode      = "lighter"
+}}
+
+'''Willow's Lighter''' is a portable light source exclusive to Willow. It can be equipped in the 'Hand' slot and is able to set flammable objects on Fire. Used as a weapon, Willow's Lighter deals 17 damage per hit and has infinite uses. 
+
+Willow's Lighter has a very small radius of light (less than a Torch), though it can still prevent attacks from Charlie. Willow receives a small Sanity boost from the fire, specifically (+0.6/min). It also provides a small amount of Warmth (to slow Freezing).
+
+  Reign of Giants 
+
+In the ''Reign of Giants'' DLC, Willow's Lighter no longer provides warmth.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', the Lighter loses durability while equipped and lasts a total of 600 seconds (10 minutes). It can be crafted only by Willow. It requires 1 Rope, 1 Gold Nugget and 3 Petals to craft, and is available from the start. Willow can cook Food with the Lighter by selecting a Food Item and right clicking above the lighter in the inventory, which costs 1% of its durability per use. In Rain, the Lighter may burn up to 100% faster (depending on ''precipitation rate''), unless the player is sheltered. 
+
+Lighters can be used by other non-Willow players, but only Walter and Warly can cook food with them. No other character receives the sanity gain from it, either.
+
+  Skill Upgrades 
+
+In ''DST'', Willow has a Skill Tree where following upgrades can be unlocked for the Lighter:
+
+When Brighter Lighter I or Brighter Lighter II is unlocked, the light radius of Willow's Lighter is increased.
+
+When Hungry Lighter is unlocked, Willow can stop fires with her Lighter by absorbing the flame (even when they are only smoldering).
+
+When Ember Tender skill is unlocked, Willow can collect Ethereal Embers with her Lighter and use them to refill it by 45%.
+
+  Trivia 
+
+* Willow's Lighter was added in the ''Strange New Powers'' update. It was introduced in the June 25, 2013 preview.
+** Before the update, Willow would light small fires at her feet when in complete darkness, making her essentially invulnerable to attacks from Charlie.
+* Willow's Lighter is one of the first character-specific items implemented in the game's history.
+** It is also the first 'Hand' slot item able to raise Sanity.
+* Willow's Lighter is a [https://www.google.com/search?hl=en&site=imghp&tbm=isch&source=hp&biw=1517&bih=714&q=lift+arm+lighter&oq=lift+arm&gs_l=img.1.1.0l4j0i5l6.1682.7348.0.9276.8.8.0.0.0.0.895.2322.0j5j2j6-1.8.0.msedr...0...1ac.1.62.img..0.8.2317.Cj5pMaq2krE lift arm lighter].
+** Coincidentally, there was a manufacturer of these automatic lighters named Willow. <ref>http://www.toledo-bend.us/VCL/lighters/index.asp?request=lighters211</ref>
+
+  Bugs 
+
+* In the ''Shipwrecked'' DLC, equipping Willow's Lighter while rowing on a Boat may cause the lighter to still give off light without actually having the lighter equipped. This is fixed by restarting the game or dying.
+*In the ''Shipwrecked'' DLC, if the player has the lighter equipped while rowing a boat, and then leaves the boat, the lighter will not appear equipped and will not give off light. This can be fixed by unequipping and re-equipping the lighter.
+*Due to a code error, striking a Mob with the Willow's Lighter won't set it on fire. If Shipwrecked or Hamlet DLC is enabled, this problem can be fixed. In Don't Starve Together this has already been fixed.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Willow holding.png|Willow holding her lighter.
+Lighter on ground.png|Willow's lighter on the ground.
+Wolfgang lighter.png|If any character but Willow is given her lighter via Console.
+2015-11-27 00006.jpg|Willow's lighter has a very small light radius, barely keeping Chester inside it even though he's right next to her.
+From the Ashes 6.png|Cameo of Willow's Lighter in ''From the Ashes'' (on the second shelf from the top).
+Art Stream 43 Funko Pop! Willow.jpg|Willow's Lighter as seen in a drawing from Art Stream # 43.
+YotGpromo.png|Willow's Lighter as seen in the ''Year of the Gobbler'' update poster.
+YotG Lucky Beast Drawing.png|Willow's Lighter from ''Rhymes with Play''.
+Strange New Powers.jpg|Willow's Lighter as seen in the poster for the ''Strange New Powers'' update.
+Page bg english.jpg|Willow's Lighter in a promotional poster for the release of ''Don't Starve Together''.
+Willow's Lighter in Klei Office.png|Willow's Lighter in Klei Office
+</gallery>
+
+References
+<references />
+
+
+
+__NOTOC__
+fr:Briquet de Willow
+Category:Light Sources
+Category:Light Tab
+Category:Light Sources Filter
+Category:Survivor Items Filter
+Category:Cooking Filter
+Category:Items
+Category:Character-Specific
+Category:Sanity Boost
+Category:Unstealable Object
+Category:Warmth
+Category:Fire Starter
+Category:Non-Flammable
+Category:Limited use
+Category:Equipable Items
+Category:Willow

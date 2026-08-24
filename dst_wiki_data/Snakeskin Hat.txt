@@ -1,0 +1,78 @@
+# Snakeskin Hat
+
+<br>×1 ×1 ×1 
+|tab = Dress
+|tier = 2
+|perk=Protects from Rain and Lightning.<br>
+Protects from Jellyfish electrocution.
+|droppedBy =   
+|stack = Does not stack
+|durability = 8 Days
+|waterResistance = 70% resistance
+|spawnCode="snakeskinhat"
+|description = Keep the rain out, and look cool doing it.
+}}
+
+A '''Snakeskin Hat''' is a craftable Dress Item introduced in the ''Shipwrecked'' DLC. It is the DLC's version of the Rain Hat. It requires 1 Snakeskin, 1 Straw Hat, and 1 Bone Shard to craft and an Alchemy Engine or Sea Lab to prototype. The Sewing Kit repairs 62.5% of its durability.
+
+When worn during Rain, it protects against Wetness gain by 70%. Additionally, it insulates the player against Lightning strikes and the electric shocks of Jellyfish.
+
+ Hamlet
+The Snakeskin Hat is also included in the ''Hamlet'' DLC, however, it has a very different appearance as Snakeskin is obtained from Vipers. It is especially useful by offering protection against Lightning strikes produced by Thunderbirds.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Snakeskin Hat Wilson.png|Wilson wearing a Snakeskin Hat.
+Snakeskin Hat Willow.png|Willow wearing a Snakeskin Hat.
+Snakeskin Hat Wolfgang.png|Wolfgang wearing a Snakeskin Hat.
+Snakeskin Hat Wendy.png|Wendy wearing a Snakeskin Hat.
+Snakeskin Hat WX-78.png|WX-78 wearing a Snakeskin Hat.
+Snakeskin Hat Wickerbottom.png|Wickerbottom wearing a Snakeskin Hat.
+Snakeskin Hat Woodie.png|Woodie wearing a Snakeskin Hat.
+Snakeskin Hat Wes.png|Wes wearing a Snakeskin Hat.
+Snakeskin Hat Maxwell.png|Maxwell wearing a Snakeskin Hat.
+Snakeskin Hat Wagstaff.png|Wagstaff wearing a Snakeskin Hat.
+Snakeskin Hat Wigfrid.png|Wigfrid wearing a Snakeskin Hat.
+Snakeskin Hat Webber.png|Webber wearing a Snakeskin Hat.
+Snakeskin Hat Walani.png|Walani wearing a Snakeskin Hat.
+Snakeskin Hat Warly.png|Warly wearing a Snakeskin Hat.
+Snakeskin Hat Wilbur.png|Wilbur wearing a Snakeskin Hat.
+Snakeskin Hat Woodlegs.png|Woodlegs wearing a Snakeskin Hat.
+Snakeskin Hat Wilba.png|Wilba wearing a Snakeskin Hat.
+Snakeskin Hat Wormwood.png|Wormwood wearing a Snakeskin Hat.
+Snakeskin Hat Wheeler.png|Wheeler wearing a Snakeskin Hat.
+</gallery>
+
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Snakeskin Hat Hamlet Wilson.png|Wilson wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Willow.png|Willow wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Wolfgang.png|Wolfgang wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Wendy.png|Wendy wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet WX-78.png|WX-78 wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Wickerbottom.png|Wickerbottom wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Woodie.png|Woodie wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Wes.png|Wes wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Maxwell.png|Maxwell wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Wagstaff.png|Wagstaff wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Wigfrid.png|Wigfrid wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Webber.png|Webber wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Walani.png|Walani wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Warly.png|Warly wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Wilbur.png|Wilbur wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Woodlegs.png|Woodlegs wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Wilba.png|Wilba wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Wormwood.png|Wormwood wearing the Hamlet version of the Snakeskin Hat.
+Snakeskin Hat Hamlet Wheeler.png|Wheeler wearing the Hamlet version of the Snakeskin Hat.
+</gallery>
+
+
+es:Sombrero de piel de serpiente
+vi:Snakeskin Hat
+Category:Equipable Items
+Category:Limited use
+Category:Dress Tab
+Category:Water Resistant
+Category:Non-Flammable
+Category:Hats
+Category:Hamlet
+Category:Shock Resistant

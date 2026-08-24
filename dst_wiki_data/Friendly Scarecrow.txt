@@ -1,0 +1,38 @@
+# Friendly Scarecrow
+
+|spawnCode = "scarecrow"
+|ingredient1 = Pumpkin
+|multiplier1 = 1
+|ingredient2 = Cut Grass
+|multiplier2 = 3
+|ingredient3 = Boards
+|multiplier3 = 3
+|description = Models all the latest fall fashions.
+|perk = Turns Crows into Canaries.}}
+
+The '''Friendly Scarecrow''' is an exclusive Structure in ''Don't Starve Together'', introduced in ''A New Reign''. It requires a Pumpkin, three Cut Grass, and three Boards to craft and a Science Machine to prototype. Its only function is to replace Crows within 12 wall units with Canaries. If burned down and Hammered, it will drop a Hot Pumpkin, instead of a raw one.
+
+The Friendly Scarecrow has 13 different possible face expressions on the pumpkin. The face on the Friendly Scarecrow's pumpkin will change at the dawn of a new day, struck with a hammer, or when being set on fire. Friendly Scarecrows can be dressed with all types of Skins, including shirts, gloves, pants and shoes.
+
+ Trivia
+* The Friendly Scarecrow was added in the ''Warts and All'' update. The ability to dress it with Skins was added later in the ''Cute Fuzzy Animals'' update.
+* There are face variants that resemble Webber, Deerclops, and Charlie in her monstrous form.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+DSTupdate wartsandall sm.png|Friendly Scarecrow as seen in the poster for the ''Warts and All'' update.
+20160923173616 1.jpg|Willow next to a Friendly Scarecrow.
+SCface.png|The 13 faces of the Friendly Scarecrow.
+WX and Scarecrow.jpg|WX-78 dancing next to a Friendly Scarecrow.
+Friendly Scarecrow Burnt.png|A burnt Friendly Scarecrow.
+File:Friendly Scarecrow face variant.png|A facial variant for the Friendly Scarecrow
+</gallery>
+
+
+de:Freundliche Vogelscheuche
+fr:Épouvantail amical
+vi:Bù Nhìn Thân Thiện
+Category:A New Reign
+Category:Flammable Objects
+Category:Mob Spawning Entities
+Category:Structures Tab

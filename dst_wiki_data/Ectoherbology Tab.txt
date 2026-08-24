@@ -1,0 +1,23 @@
+# Ectoherbology Tab
+
+thumb|Tab Icon.
+
+
+The '''Ectoherbology Tab''' was a ''Don't Starve Together'' exclusive tab that was only available to Wendy.
+
+As of the March 2022 QoL update, the Ectoherbology Tab has been removed from ''Don't Starve Together''.
+
+ Craftable Items 
+The following items could be crafted in the Ectoherbology Tab:
+
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Revenant Restorative.png|Revenant Restorative|link=Ghostly Elixir#Revenant Restorative
+Spectral Cure-All.png|Spectral Cure-All|link=Ghostly Elixir#Spectral Cure-All
+Unyielding Draught.png|Unyielding Draught|link=Ghostly Elixir#Unyielding Draught
+Distilled Vengeance.png|Distilled Vengeance|link=Ghostly Elixir#Distilled Vengeance
+Nightshade Nostrum.png|Nightshade Nostrum|link=Ghostly Elixir#Nightshade Nostrum
+Vigor Mortis.png|Vigor Mortis|link=Ghostly Elixir#Vigor Mortis
+</gallery></div>
+
+Category:Character-Specific
+Category:Don't Starve Together

@@ -1,0 +1,93 @@
+# Touch Stone
+
+)
+|renew = No
+|spawnCode = "resurrectionstone"
+}}
+
+A '''Touch Stone''' is a structure found randomly on the surface world. Activating it will allow the player to be resurrected upon death.
+
+A Touch Stone is always surrounded by 4 Pig Heads. The Pig Heads are not needed for the Touch Stone to function and can safely be deconstructed using a Hammer. The Wooden Flooring can also be taken without affecting the Touch Stone's usability.
+
+When a Touch Stone is activated (by clicking on it), a small platform will rise out of the ground. After being revived on the platform, the Touch Stone will be destroyed by a lightning strike, dropping 2 Rocks, 2 Marble, and 1 Nightmare Fuel. WX-78 will become overcharged by the lightning during the resurrection.
+
+Unless another Touch Stone or revival item is found, the next death will cause Game Over, which will require the player to restart from scratch.
+
+By default, there are two Touch Stones per world. Touch Stones can spawn in Caves but not Ruins. Both Touch Stones can be activated at the same time. The player will always respawn at the closest resurrection device.
+__NOTOC__
+ Downloadable Content 
+In the ''Shipwrecked'' DLC, Touch Stones have the same function, and differences are due to item replacements in the DLC. Instead of Pig Heads, a Touch Stone is surrounded by Wildbore Heads. Using the stone to resurrect will yield Limestone instead of Marble.
+
+In the ''Hamlet'' DLC, Touch Stones are not present in the world.
+
+32px|link=Don't Starve Together Don't Starve Together
+In Don't Starve Together, Touch Stones work differently. They spawn in their activated state, meaning they cannot be activated by a living player. They are only usable by Ghost Characters as a means of resurrection via haunting. A single Touch Stone can be used more than once by different players, regenerating quickly after use. Every resurrection produces Marble and Nightmare Fuel. However, each player can only use any single Touch Stone once; haunting it again will not revive the player again.
+
+but, After the credential update, every time you change the character in the Celestial Portal, Touch Stones has been made available again.
+
+Players can tell which Touch Stones they have and haven't used by the runes present on the Stone's surface; if the runes are glowing in white, the Touch Stone can be used, while if the runes aren't glowing, the Touch Stone has already been used and needs to regenerate.
+
+It is advisable for other players to remain off-screen during a resurrection as the Lightning produced may strike them instead of the Touch Stone.
+
+Touch Stones can also be found in the Caves, unlike in the single player version of the game.
+
+32x32px|link=Nightmare Fuel Resurrection
+Below are listed player's stats upon revival.
+
+*24px|link=Health is set to 50
+*24px|link=Hunger is set to 2/3 of maximum
+*24px|link=Sanity is set to 1/2 of maximum
+*Penalties that normally afflict the player upon death and in other revival circumstances, such as empty inventory (items can be recovered at the place of death, as long as they haven't been destroyed by any means) and reset of most character abilities (Wilson and Webber will be beardless; WX-78 loses all Circuits [DST] and gears progress; Abigail's power resets to zero ; etc.).
+
+ Tips
+*Being revived by the Touch Stone does not put any nearby Mobs to sleep.
+*Placing a Fire Pit and a chest (or two) near the Touch Stone can increase chances of survival after being resurrected. Because of the resurrection penalties, this is especially useful in Winter or Summer in RoG.
+**Useful items to stock the chest(s) or nearby include:
+*** A Thermal Stone (the player should be mindful of Moleworms which could steal it if they are nearby, this is only applicable if the thermal stone was left on the ground),
+*** A weapon and some pieces of armor,
+*** Any food source that doesn't spoil such as a Tallbird Egg, Bundled Supplies or nearby Berry Bushes,
+***Healing Salves,
+*** Portable light such as a Miner Hat or extra resources/tools to create enough light to make it back to a base/camp. For example, a spare Axe.
+***Wetness resisting items, hence a Straw Hat or Umbrella for Spring.
+*** Cooling Items such as a Chilled Amulet and resources for an Endothermic Fire for Summer.
+***Overheating protection items for Summer, insulating items for Winter.
+***In ''Don't Starve Together'', it's also recommended that a booster is placed in the chests to regain the lost max health.
+*The player is advised not to leave flammable items in the wooden square around the Touch Stone. The Lightning that strikes can ignite nearby items.
+*Breaking down the Pig Heads near a Touch Stone is an easy way to get Pig Skin.
+**In the ''Reign of Giants'' DLC, Pig Heads also drop Nightmare Fuel if deconstructed during a Full Moon.
+*Placing a Meat Effigy next to a Touch Stone might save the Touch Stone to be used at a later time.
+
+ Trivia
+*Touch Stones are one of three methods of resurrection; the others being the Meat Effigy and the Life Giving Amulet.
+**The ''Shipwrecked'' DLC adds the Life Jacket which works similar to resurrection items, but only protects against drowning. The ''Hamlet'' DLC adds Magic Flower which works similar to Meat Effigy.
+**''Don't Starve Together'' introduces 6 new methods: the Telltale Heart, Florid Postern, Wanda's Second Chance Watch, Wendy's Perennial Altar, Winona's Fragile Rose, and Wortox's Twintailed Heart
+*A Touch Stone cannot be Hammered or destroyed by mobs (e.g. Clockwork Rooks or Deerclops).
+*The amount of Touch Stones per world can be modified in the world generation settings.
+*Touch Stones are a possible reference to a similar stone table with mystical properties in the ''Narnia'' series, specifically ''The Lion, the Witch, and the Wardrobe'', where Aslan is killed upon one and was revived by the stone's magic.
+*The name "Touch Stone" seems to be a (direct) reference to the historical touchstones used as a tool for testing the purity of soft metals, or to its metaphorical counterpart.
+**The name might be a pun on the football term "Touchdown", possibly referencing the necessitated haste to reach a certain point (e.g. the end zone of the football field or the '''Touch Stone''' for a resurrection in DST, respectively).
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Touch Stone In-Game.png|An unactivated Touch Stone in Don't Starve.
+New touchstone art.jpg|An activated Touch Stone.
+Touch Stone Map.png|The Touch Stone's Map icon.
+Screen Shot 2015-12-17 at 2.51.33 PM.png|An unactivated Touch Stone as found in the ''Shipwrecked'' DLC.
+Gloweyes.png|The eyes of Wildbores glowing during a full moon.
+WXFM.png|WX-78 standing next to a Touch Stone during a full moon in ''Shipwrecked''.
+Interesting.png|A used Touch Stone in ''Don't Starve Together'' next to an unused Touch Stone. Notice the glowing runes.
+File:Touch Stone in the Caves.jpg|A Touch Stone in the Caves.
+</gallery>
+
+
+pl:Kamień próby
+fr:Pierre de contact
+vi:Đá Xúc Giác
+Category:Naturally Spawning Objects
+Category:Structures
+Category:Non-Renewable
+Category:Resurrection
+Category:Fire Starter
+Category:Non-Flammable
+Category:Shipwrecked
+Category:Don't Starve Together

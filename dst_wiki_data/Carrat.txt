@@ -1,0 +1,44 @@
+# Carrat
+
+only)
+|filter = 
+|skill = 
+|health = 25
+|walkSpeed = 7
+|lunarAligned = 1
+|specialAbility = Disguises itself as a planted Carrot. 
+|drops =  +  (33%)
+|perk = Can be "murdered" in inventory.
+|spoil = 5 days (in inventory)
+|tool =  
+|spawnCode = "carrat"
+}}
+
+The '''Carrat''' is a Mob exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is found in the Lunar Forest Biome on the Lunar Island, can fall from Earthquake in the Lunar Grotto, or can be found on random Beefalo with the Year of the Carrat event enabled.
+
+It first takes on the appearance of an unpicked Carrot and reveals itself upon being picked. A Carrat can be obtained in the Inventory either by catching it with a Trap or by using a Shovel on the planted form, which will stun it for a short while and allow it to be picked up.
+
+Carrats are very gluttonous and will rapidly eat meat and seeds left on the ground. Care should be taken with the Year of the Carrat enabled, as they may go after meat dropped from beefalo or frog rains.
+
+ Trivia 
+* Carrats were introduced in the ''Turn of Tides'' update.
+* In the ''Turn of Tides'' beta, Carrats used the same sound files as Rabbits.
+* Carrats were featured in the ''Year of the Carrat'' event.
+* Charlie seems to be fond of Carrats, as she has 3 Shadow Carrats as pets featured in the ''Year of the Carrat'' event.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Carrat Idle.gif|The Carrat's idle animation.
+Carrat Run.gif|The Carrat's running animation.
+Carrat Pick.gif|The Carrat's uprooting animation.
+Carrat Dead.png|A dead Carrat.
+Carrat Sleeping.png|A sleeping Carrat.
+RWP 244 Carrat Concept Art.png|Concept art for the Carrat from ''Rhymes With Play'' #244.
+Art Stream 101 Carrat-Carrat Race.png|A Carrat in a Carrat Race being chased by a Bunnyman as seen in a drawing from Art Stream # 101.
+</gallery>
+
+
+
+vi:Carrat
+Category:Return of Them
+Category:Passive Creatures

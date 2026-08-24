@@ -1,0 +1,126 @@
+# Egg
+
+&times;1
+|droppedBy = <br>( when given )<br> (If one was hidden)<br>(<br>( when given )<br> ( 25% or 50%) )<br>(<br>( when given ) )
+|soldBy = ( ( &times;1) )
+|stacklimit1 = 40
+|stacklimit2 = 40
+|spawnCode1 = "bird_egg"
+|spawnCode2 = "bird_egg_cooked"
+}}
+<tabber>
+Egg=
+
+|-|Cooked Egg=
+
+</tabber>
+An '''Egg''' is a food item. They can be used in Crock Pot recipes such as Bacon and Eggs, Pierogi, and Waffles. 
+
+Like Meats, Eggs can be "given" to the Pig King in exchange for 1 Gold Nugget each. They can also be given to Pigs in order to befriend them as allies (or followers). 
+
+Two Eggs are required to craft ''Birds of the World'', one of Wickerbottom's Books. 
+
+Players carrying or picking up Eggs will anger nearby Bunnymen, as they count as a meat.
+
+Unlike Tallbird Eggs, Eggs cannot be hatched. When spoiled, an Egg will turn into a Rotten Egg, rather than Rot.
+
+ Cooked Egg 
+
+A '''Cooked Egg''' is the result of cooking an egg over Fire. In most cases, this will take place at a Campfire or Fire Pit as a result of the player "Cooking" the Egg (a Star Caller's Staff can also be used). In some cases, an Egg may be cooked due to a Mob being set on fire.
+
+Cooked Eggs can also be used in Crock Pot recipes, or given to Pigs or the Pig King. When a Cooked Egg spoils it turns into rot instead into a Rotten Egg as its raw counterpart do.
+
+  Gathering 
+
+Eggs can be obtained by feeding an "Imprisoned" Bird any type of Meat, Fish or meat food item (including Monster Meat). Eggs can also be found at Pengull nesting areas. 
+
+In the ''Shipwrecked'' DLC, Eggs can also be occasionally found when chopping down Jungle Trees. 
+
+In the ''Hamlet'' DLC, Eggs can also be occasionally found when chopping down Rainforest Trees.
+
+  Usage 
+
+
+
+
+
+  Crafting Recipes 
+
+
+
+  Crock Pot Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Birdcage Harvesting 
+
+Any raw Food items below are also allowed when cooked, but raw versions of cooked items below are not allowed.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Tips 
+
+* Meats that are not accepted by the Pig King can be converted into Eggs by the bird in a Birdcage, which are accepted in exchange for Gold Nuggets.
+* Spoiling Meats can be saved from turning into Rot by converting them into fresh Eggs.
+* Crock Pot recipes using Eggs can replace many recipes that use meats if the player has a Birdcage.
+* Giving two cooked Monster Meat to a Caged Bird will give two Eggs. These Eggs, along with one Morsel and one more Monster Meat will result in Bacon and Eggs. (75 Hunger and 20 Health from 3 Monster Meat and 1 Morsel).
+* Unlike other meats, raw eggs will not lower sanity when eaten.
+
+  Trivia 
+
+* When Eggs/Cooked Eggs started to spoil, players used to be able to give them to a Birdcage to make them fresh again. However, one could only give the bird cooked eggs in order to recieve another egg. This can no longer be done in ''Don't Starve Together'' after the ''Reap What You Sow'' Update, and cannot be done in the base game without switching to the <u>pre2023update</u> branch. 
+* Wanda's examination quote for the raw egg is a reference to William Shakespeare's Tragedy Play "Macbeth". The quote is taken directly from the Play's script.
+
+
+
+
+es:Huevo
+fr:Oeuf
+pl:Jajko
+ru:Яйцо
+Category:Eggs
+Category:Food
+Category:Mob Dropped Items
+Category:Perishables
+Category:Non-Flammable

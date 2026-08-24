@@ -1,0 +1,26 @@
+# Dragoon Egg
+
+|tool =   
+|resources = ''' x1-2 </br> x1-2</br> x1-2
+|renew = Yes
+|spawnCode="dragoonegg"
+}}
+
+'''Dragoon Eggs''' are the meteors that fall from the sky when Volcanic Eruption occurs during the Dry Season, if the Volcano Staff is used in the ''Shipwrecked'' DLC, if Wickerbottom uses Joy of Volcanology, or if the Ancient Herald spawns them in the ''Hamlet'' DLC.
+
+A direct hit from a Dragoon Egg will deal 300 damage. When they fall into the Ocean, they will sink and create big Waves. If they make impact on the land, they will destroy items and structures they hit, and ignite items around the impact point. When hitting the land, they have a 50% chance to create a Lava Pool, and 25% chance to stay intact, otherwise they are destroyed.
+
+Intact Dragoon Eggs will hatch into Dragoons after 120 seconds, if they are left alone. They can also be mined to obtain 1-2 Flint, 1-2 Rocks and 1-2 Obsidian which will prevent the egg from hatching.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Schermafbeelding 2016-02-05 om 19.50.12.png|Wickerbottom next to a Dragoon Egg which fell from the sky atop the volcano.
+Schermafbeelding 2016-02-05 om 19.54.16.png|Wickerbottom next to a Dragoon Egg that's getting ready to hatch.
+</gallery>
+
+
+Category:Periodic Threat
+Category:Fire Starter
+Category:Non-Flammable
+Category:Mineable Objects
+Category:Mob Spawning Entities

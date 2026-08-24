@@ -1,0 +1,62 @@
+# Sammy
+
+'''Sammy, the Lucid Bog Merm''' is a Mob exclusive to the The Gorge event in ''Don't Starve Together''. He can be found near the starting area, selling various seeds.
+__NOTOC__
+  Trading 
+Sammy sells the following items:
+
+
+
+
+
+
+
+
+
+  Quotes 
+
+
+'''Start, before first trade with Mumsy'''
+* "Ya talk to ol'Mumsy yet?"
+* "I ain't taking business right now."
+* "Don't keep the lady waiting."
+* "Speak with Mumsy. Hurry on, then."
+
+'''Idle, player nearby'''
+* "Pip's too uptight. Always worryin' about me."
+* "What was I doing? ...Oh, SEEDS HERE!"
+* "Thoughts don't come to me like they used to."
+* "Who's Mumsy again? Ah, right. Nice lady."
+* "SEEDS! SEEDS HERE!"
+* "Been havin' odd cravings for fish lately. Hmf."
+* "Hey, trade with ol'Sammy!"
+
+'''Successful trade'''
+* "Come back now, y'hear?"
+* "Thanks, stranger."
+* "'Pleasure."
+* "Who're you again?"
+* "Always in a rush, you lot."
+* "The plague ain't so bad, y'know."
+* "Alright, alright, get a move on."
+
+
+  Trivia 
+* According to Billy, Sammy used to be a goat too before he was affected by the plague. The effects of the plague can also be seen by the scales on the Swamp Pig Elder's hand and Mumsy's bottom half.
+* Sammy states he's been craving fish, but when Wurt was introduced into the game merms were established to be herbivores that keep fish as pets
+
+  Gallery 
+<gallery captionalign="center">
+Sammy Trading.png|Sammy found at his usual spot trading with the player.
+Sammy Wagon.png|Sammy's Wagon.
+Sammy and Pipton 1 Gorge Cinematic.jpg|Sammy as seen in the Gorge cinematic.
+Sammy and Pipton 2 Gorge Cinematic.jpg|Sammy as seen in the Gorge cinematic.
+Art Stream 26 Sammy and Pipton.png|Sammy as seen in a drawing from Art Stream # 26.
+</gallery>
+
+
+vi:Sammy
+Category:Mobs
+Category:Lore
+Category:Talkers
+Category:Events

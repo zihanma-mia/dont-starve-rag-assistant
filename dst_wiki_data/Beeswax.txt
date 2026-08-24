@@ -1,0 +1,55 @@
+# Beeswax
+
+|tier_text =  <br>
+ 
+|spawnCode = "beeswax"
+|stack = 40
+}}
+
+'''Beeswax''' is a Refined item. It requires 1 Honeycomb to craft, and a Science Machine to prototype (an Alchemy Engine in ''Don't Starve Together'').
+
+If left on the ground near fire or a fire-spreading heat source like a Camp Fire or a Dwarf Star, instead of smoldering the Beeswax will melt and vanish, and cannot be retrieved.
+
+  Usage 
+
+Beeswax can be used to craft Wax Paper, which can then be used in other recipes. 
+
+  Don't Starve 
+
+In ''Don't Starve'', only a limited number of Beeswax can be crafted as Honeycomb is not renewable.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Beeswax is a renewable item as Honeycombs are renewable from the Gigantic Beehive. It can be used to preserve Giant Vegetables as decorative items or to craft the Embalming Spritz and Battle Call Canister.
+
+  Crafting Recipes 
+
+
+
+
+
+ 
+
+
+
+  Trivia 
+
+* Beeswax was first introduced to ''Don't Starve Together'' in the ''Herd Mentality'' update during ''A New Reign''. It was later added to ''Don't Starve'' in the ''Quality of Life'' update.
+** The prototyping was moved to the Alchemy Engine in the March 2022 QoL update.
+
+  Bugs 
+
+* Beeswax does not melt in solo ''Don't Starve''.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Beeswax Melting.gif|The melting animation for Beeswax.
+</gallery>
+
+
+pl:Wosk (DST)
+Category:Refine Tab
+Category:Refined Materials Filter
+Category:Craftable Items
+Category:Non-Renewable

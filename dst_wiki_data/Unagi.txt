@@ -1,0 +1,66 @@
+# Unagi
+
+<br>37.5 
+|sanityRestored = 5
+|cooktime = 10 sec
+|spoil = 10 days
+|stack = 40
+|spawnCode = "unagi"
+|priority = 20
+|crafting = Cooked in a Crock Pot}}
+
+'''Unagi''' is a Meat Food Item cooked in the Crock Pot by adding 1 Eel and 1 Lichen. It takes 10 seconds to cook and 10 Days to Spoil.
+
+When consumed, it restores 20 , 18.75  and 5 .
+
+Unagi has the highest Crock Pot Priority (20) in the ''Don't Starve'' base game. This means that placing an Eel and Lichen into any recipe will always result in Unagi.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Unagi restores 37.5 . Lichen can be replaced by raw, cooked or dried Kelp Fronds.
+
+  Prerequisites 
+
+* Requires: link=Eel
+* Require link=Lichen (or link=Kelp Frond )
+
+  Recipe 
+
+
+
+
+ Examples 
+
+ A recipe for Unagi that provides as much hunger value as possible.
+}}
+
+
+
+
+)
+}}
+ A ''Don't Starve Together'' recipe for as much hunger value as possible.
+}}
+
+
+  Tips 
+
+* If the player has easy access to Monster Meat, making a Surf 'n' Turf can be a better alternative than the Unagi.
+*Since Unagi has no filler restrictions, it can be used to regain Health and Sanity quickly in the Ruins by using either the naturally spawning Blue Caps or dropped Monster Meat as filler.
+
+  Trivia 
+
+*Unagi in Japanese means ''eel''.
+**The Unagi as shown in the game depicts an ''Unakyu'', which is eel used to prepare sushi.
+
+
+
+__NOTOC__
+vi:Unagi
+fr:Unagis
+Category:Crock Pot Recipes
+Category:Food
+Category:Flammable Objects
+Category:Healing
+Category:Perishables
+Category:Sanity Boost

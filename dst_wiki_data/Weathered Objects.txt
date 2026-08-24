@@ -1,0 +1,67 @@
+# Weathered Objects
+
+'''Weathered Objects''' are objects introduced in the ''Hamlet'' DLC. They can exclusively be found in the BFB's Nest Biome, either in the heart of the nest itself, or scattered around the island.
+
+These objects are made of basic materials, so they are likely here to allow the player to build tools (especially a Pickaxe) to escape the BFB's island if they haven't got one. However, all of these objects are non-renewable: when they are destroyed, it will be permanent.
+
+ Weathered House 
+
+|resources = &times;2
+|renew = no
+|spawnCode = "roc_nest_house"
+}}
+
+
+
+ Rusty Lamp 
+
+|resources = &times;2
+|renew = no
+|spawnCode = "roc_nest_rusty_lamp"
+}}
+
+
+ Weathered Tree 
+
+|resources = &times;1
+|renew = no
+|spawnCode = "roc_nest_tree1"<br>"roc_nest_tree2"
+}}
+
+
+ Weathered Trunk 
+
+|resources = &times;1
+|renew = no
+|spawnCode = "roc_nest_trunk"
+}}
+
+
+ Weathered Branch 
+
+|resources = &times;1
+|renew = no
+|spawnCode = "roc_nest_branch1"<br>"roc_nest_branch2"
+}}
+
+
+ Weathered Stick 
+&times;1
+|renew = no
+|spawnCode = "roc_nest_debris1"<br>"roc_nest_debris2"<br>"roc_nest_debris3"<br>"roc_nest_debris4"
+}}
+
+
+ Weathered Shrub 
+&times;1
+|renew = no
+|spawnCode = "roc_nest_bush"
+}}
+
+
+
+
+vi:Đối Tượng Phong Hóa
+Category:Hamlet
+Category:Structures
+Category:Naturally Spawning Objects

@@ -1,0 +1,30 @@
+# Star-Sky
+
+)}}
+
+
+'''Star-Sky''' is an Item found exclusively in the Caves of ''Don't Starve Together'' once per world. Most commonly found in the Wilds on Mud Turf next to Rocky Turf. Its spawn is commonly associated with the Blue Ponds of Toadstool, slurtles, and light flowers. Upon picking it up, Hutch will spawn and follow this Item, similar to how Chester and Packim Baggims follow the Eye Bone and Fishbone, respectively.
+
+As long as Webber is the one carrying Star-Sky, spiders will not attack Hutch. This does not apply to the Spider Queen, or the spiders spawned by her.
+
+If Wurt holds Star-Sky, she will receive a small sanity boost similar to holding a Freshwater Fish.
+
+ Trivia
+*Hutch and Star-Sky's names are references to the TV series ''Starsky and Hutch''.
+*Wickerbottom's quote, "Pygocentrus nattereri", is the scientific name for a Red-Bellied Piranha.
+*WX-78's quote for star-sky when hutch is dead (ONE FISH, TWO FISH, RED FISH, DEAD FISH) is a reference to the Dr. Seuss book: ''One fish, Two fish, Red fish, Blue fish''.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Dead Star-Sky.png|Star-Sky when Hutch is dead.
+20160322155704 1.jpg|Glowing Hutch next to the Star-Sky.
+File:Starspawn.png|Most Common Spawn for Star-Sky.
+</gallery>
+
+
+Category:Non-Flammable
+Category:Mob Spawning Entities
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Unstealable Object
+Category:Indestructible Object

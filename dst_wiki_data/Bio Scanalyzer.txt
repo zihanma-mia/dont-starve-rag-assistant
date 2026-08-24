@@ -1,0 +1,46 @@
+# Bio Scanalyzer
+
+__NOTOC__
+ 
+|ingredient1 = Electrical Doodad
+|multiplier1 = 1
+|ingredient2 = Silk
+|multiplier2 = 1
+|durabillity = Infinite
+|stack = Does not stack
+|perk = Allows WX-78 to scan organism to unlock circuit blueprints.
+|spawnCode = "wx78_scanner_item"
+|description = It never hurts to have a backup scan.}}
+
+The '''Bio Scanalyzer''' is an item that can only be crafted and used by WX-78, exclusive to ''Don't Starve Together''. The Bio Scanalyzer can be used to scan various organisms for various blueprints on circuits.
+
+When deployed and near a scannable creature, the Bio Scanalyzer will seek and scan the creature, with a green circle highlighted near it. WX-78 must stay within the circle, 7m of the Bio Scanalyzer, for the scanning to complete. The scanning will take 10 seconds for most mobs, 20 seconds for epic mobs. Once the scanning is completed, the Bio Scanalyzer will go to WX's last location from when it finished scanning and deposit 1-10 Bio Data, depending on the mob scanned, before going inactive to be retrieved. Scanning a creature multiple times within 480 seconds results in less Bio Data. If it scans a creature that teaches a new circuit, the circuit will be learned upon retrieval. 
+
+The Scan is interrupted when Moleworms are underground. 
+
+ Trivia
+* The Bio Scanalyzer was added as part of WX-78's Character Refresh Update.
+* The Bio Scanalyzer's designation is "J1-M1", and his name is Jimmy.<ref>[https://www.youtube.com/watch?v=VU8-zoWwyKw&t=780 Rhymes With Play (April 28th, 2022)]</ref>
+*The Bio Scanalyzer’s design resembles the PotatOS from ''Portal 2'' and might be a reference to it.
+
+ Bugs 
+* If Multiple Bio Scanalyzers are deployed at the same time, all of them can scan the same mob at the same time, resulting in more Bio Data.
+
+ Gallery
+<gallery captionalign="center" spacing="small" hideaddbutton="true">
+Bio Scanalyzer Mob.png|Mob
+RWP WX-78 Bio Scanalyzer concept arts1.png|Bio Scanalyzer concept arts from ''Rhymes With Play WX-78's Refresh''
+RWP WX-78 Bio Scanalyzer concept arts2.png|Bio Scanalyzer concept arts from ''Rhymes With Play WX-78's Refresh''
+RWP WX-78 Bio Scanalyzer concept arts3.png|Bio Scanalyzer concept arts from ''Rhymes With Play WX-78's Refresh''
+RWP WX-78 Bio Scanalyzer concept arts4.png|Bio Scanalyzer concept arts from ''Rhymes With Play WX-78's Refresh''
+</gallery>
+
+References
+<references />
+
+
+Category:Character-Specific
+Category:Don't Starve Together
+Category:Tools Filter
+vi:Bio Scanalyzer
+ru:Биосканализатор

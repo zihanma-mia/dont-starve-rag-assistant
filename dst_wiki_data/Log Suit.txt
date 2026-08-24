@@ -1,0 +1,95 @@
+# Log Suit
+
+|ingredient1 = Log
+|multiplier1 = 8
+|ingredient2 = Rope
+|multiplier2 = 2
+|perk = 
+|durability = 450 hp<br>315 hp <br>393true hp
+|stack = Does not stack
+|burnTime = 
+|droppedBy =  (  )
+|description = Protects you from some damage.
+|protection = 80%
+|spawnCode = "armorwood"
+}}
+
+The '''Log Suit''' is a wearable Armor, crafted in the Fight Tab. It requires 8 Logs and 2 Ropes to craft and a Science Machine to prototype.
+
+It has 450 durability and absorbs 80% of physical damage. It can also be added to a Campfire or Fire Pit for fuel, even when its durability is nearly gone. Not considering its durability, the log suit effectively adds 600  to a survivor with 150 .
+__NOTOC__
+  Downloadable Content 
+In the ''Reign of Giants'' (RoG), ''Shipwrecked'' (SW) and ''Hamlet'' DLCs, the Log Suit can be used as a crafting ingredient to obtain better armor. It is an ingredient for Scalemail (RoG) and Obsidian Armor (SW), both of which provide protection against fire, as well as Cactus Armor (SW) which damages attackers, in Hamlet it is an ingredient for Mant Suit, which when used together with Mant Mask functions as disguise towards Mants.
+
+<br />
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Jagged Wood Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Jagged Wood Armor'''<br>''The fangs are purely decorative. They're not even real!''<br>See ingame
+Roman Wood Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Roman Wood Armor'''<br>''Battle-ready wooden armor, inspired by warriors of old.''<br>See ingame
+Silken Wood Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Silken Wood Armor'''<br>''This silken wood armor provides no additional protection, but at least it stops the splinters.''<br>See ingame
+Wood Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Wood Armor'''<br>''This wood armor is a fresh decorative take on a timeless functional design.''<br>See ingame
+</gallery>
+Compatible Skins:
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Jagged Wood Armor - Scalemail Icon.png|'''Jagged Dragonfly Armor''' - Scalemail made from Jagged Wood Armor.<br>''This look is inspired by the visage of the mighty beast from which it's made.''<br>See ingame
+Roman Dragonfly Armor - Scalemail Icon.png|'''Roman Dragonfly Armor''' - Scalemail made from Roman Dragonfly Armor.<br>See ingame
+Silken Wood Armor - Scalemail Icon.png|'''Dragonfly Haramaki''' - Scalemail made from Silken Wood Armor.<br>''Flawlessly polished Dragonfly scales compose this Haramaki, accented with a yellow silken sash.''<br>See ingame
+Wood Armor - Scalemail Icon.png|'''Dragonfly Body Armor''' - Scalemail made from Wood Armor.<br>''Running your hand down this armor is smooth one way and sharp the other.''<br>See ingame
+</gallery>
+
+  Tips 
+* If the player is in a place with infinite darkness such as the Caves, the player can equip a Log Suit for damage reduction and a Miner Hat or Moggles to safely fight enemies.
+* When the Log Suit is low on durability, such as between 10 and 1% durability, it may be worth burning the Log Suit as fuel; its low durability will not effect its fuel value.
+
+  Usage 
+
+
+
+
+
+  Trivia 
+* When paired with the Football Helmet, it will absorb 96% of incoming damage. It is best to put it on last because of the damage calculation of armor and since it is easily renewable. This does not work in ''Don't Starve Together'' due to the damage calculation of armor being changed.
+*
+* The Log Suit was originally prototyped with the Alchemy Engine.
+* A Character wearing the Log Suit makes slight clicking noises while running.
+
+  Gallery 
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Log Suit Wilson.png|Wilson wearing a Log Suit.
+Log Suit Willow.png|Willow wearing a Log Suit.
+Log Suit Wolfgang.png|Wolfgang wearing a Log Suit.
+Log Suit Wendy.png|Wendy wearing a Log Suit.
+Log Suit WX-78.png|WX-78 wearing a Log Suit.
+Log Suit Wickerbottom.png|Wickerbottom wearing a Log Suit.
+Log Suit Woodie.png|Woodie wearing a Log Suit.
+Log Suit Wes.png|Wes wearing a Log Suit.
+Log Suit Maxwell.png|Maxwell wearing a Log Suit.
+Log_Suit_Wagstaff.png|Wagstaff wearing a Log Suit.
+Log Suit Wigfrid.png|Wigfrid wearing a Log Suit.
+Log Suit Webber.png|Webber wearing a Log Suit.
+Log Suit Walani.png|Walani wearing a Log Suit.
+Log Suit Warly.png|Warly wearing a Log Suit.
+Log Suit Wilbur.png|Wilbur wearing a Log Suit.
+Log Suit Woodlegs.png|Woodlegs wearing a Log Suit.
+Log Suit Wilba.png|Wilba wearing a Log Suit.
+Log Suit Wormwood.png|Wormwood wearing a Log Suit.
+Log Suit Wheeler.png|Wheeler wearing a Log Suit.
+Log Suit Winona.png|Winona wearing a Log Suit.
+Log Suit Wortox.png|Wortox wearing a Log Suit.
+Log Suit Wurt.png|Wurt wearing a Log Suit.
+</gallery>
+
+
+es:Armadura de madera
+ru:Деревянная броня
+Category:Science
+Category:Equipable Items
+Category:Armor
+Category:Fight Tab
+Category:Armour Filter
+Category:Fuel
+Category:Flammable Objects
+Category:Limited use

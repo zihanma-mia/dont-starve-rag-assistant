@@ -1,0 +1,65 @@
+# Woby
+
+<tabber>
+Small Woby=
+
+|-|Big Woby=
+
+</tabber>
+'''Woby''' (pronounced WOH-bee)<ref>[https://www.youtube.com/post/UgzEeIAZS3pg9JsVS194AaABCQ Klei YouTube post comments]: Bob Bobbyson - "Is woby pronounced like moby" Klei Entertainment - "Yes!" Posted on June 12, 2020.</ref> is a Mob in ''Don't Starve Together'', exclusive to the character Walter. She appears with Walter and follows him everywhere. She has no health hence cannot be killed.
+
+Woby has a small and a big form. Both forms have 9 inventory slots just like Chester. Both forms have a maximum of 50 . The hunger is lost at a rate of 20  per day (full belly lasts for 2.5 days). Her diet consists of any Monster Food.
+Small Woby spawns with 0 . Upon feeding her to at least 95% max hunger (which is 47.5) she will turn into big form. 
+She will turn back to small form upon reaching 0 hunger.
+
+Walter is able to ride Big Woby (just like domesticated Beefalo). She cannot be saddled. Her run speed is affected by the level of hunger as per the table below.
+{| class="article-table"
+!Hunger
+!Speed
+|-
+|35 - 50
+|10
+|-
+|16.5 - 34
+|9
+|-
+|1 - 33
+|8
+|}
+
+She will buck a player off if she receives damage, an animation that will leave the player vulnerable while they are getting up off the ground. When Walter is in combat, she will run a distance and cower when not being ridden. Just like Beefalo, Woby's speed is not affected by trails or when rider is carrying heavy objects (like statues or Suspicious Marble).
+
+  Gallery 
+<gallery captionalign="center" spacing="small" hideaddbutton="true">
+Walter Announcement.png|The announcement image for Walter's arrival, also featuring Woby.
+DST Walter update thumbnail.png|Thumbnail for Walter's update news post on Steam, featuring both Walter and Woby.
+Constant Companion 7.png|Walter approached by big Woby in ''Constant Companion''.
+Constant Companion 8.png|Walter offering big Woby jerky in ''Constant Companion''.
+Constant Companion 10.png|Woby carrying Walter away from Deerclops in ''Constant Companion''.
+Constant Companion 11.png|Walter seeing Woby's small form for the first time in ''Constant Companion''.
+Constant Companion 12.png|Walter soothing a scared Woby in ''Constant Companion''.
+Constant Companion 13.png|Woby's collar as seen in ''Constant Companion''.
+Constant Companion 15.png|Walter saluting in ''Constant Companion''.
+Constant Companion 16.png|Walter and Woby shaking hand/paws in ''Constant Companion''.
+Constant Companion 17.png|Determined Walter and happy Woby in ''Constant Companion''.
+Constant Companion 18.png|Walter and Woby heading off into the forest in ''Constant Companion''.
+RWP 278 Woby Concept Art.png|Woby concept art from ''Rhymes With Play'' #278.
+</gallery>
+
+  Trivia 
+
+* Woby was added along with Walter on June 15, 2020.<ref>[https://forums.kleientertainment.com/forums/topic/118932-walter-woby-arrive-june-15th/ Walter & Woby Arrive June 15th!] Posted on June 10, 2020.</ref>
+* Woby's basic form resembles a Polish Lowland Sheepdog.
+* The collar and "W" name suggest she is from the real world. If this is the case, Woby is the third non-human entity pulled into the Constant; the first one being WX-78, and the second one being Wortox.
+*Walter's Examination quote for Woby is a reference to Lassie, a television dog who characters in the show famously mistook as alerting of a boy in the well when she barked at them.
+* From ''Rhymes With Play'' # 278, it was mentioned that Woby was named after Toby, an office dog at Klei.
+
+References
+
+
+
+vi:Woby
+__NOTOC__
+Category:Mobs
+Category:Don't Starve Together
+Category:Character-Specific

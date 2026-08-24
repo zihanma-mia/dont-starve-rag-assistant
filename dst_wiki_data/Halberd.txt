@@ -1,0 +1,23 @@
+# Halberd
+
+|droppedBy =  '''(100%)''',  ()
+|soldBy =  ( &times;10)
+|spawnIn =  (16.67% &times;1)
+|ds = 1
+|spawnCode = "halberd"
+}}
+
+The '''Halberd '''is a Melee Weapon exclusive to the ''Hamlet '' DLC. It can be crafted in the Fight Tab using 1 Alloy and 2 Twigs. The Halberd can also be used as an Axe to chop Trees.
+
+Halberds have a 100% chance to drop from Royal Guards, found in Pig Cities. They can also be bought from The Boar's Tusk Weapon Shop for 10 Oincs. There is a 16.67% chance to spawn a single Halberd in the Secret Bandit Camp.
+
+
+  Usage 
+
+
+
+vi:Kích
+Category:Fight Tab
+Category:Weapons
+Category:Melee Weapons
+Category:Equipable Items

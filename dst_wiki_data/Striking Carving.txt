@@ -1,0 +1,22 @@
+# Striking Carving
+
+|resources = ''' ()'''
+|renew = Cannot be destroyed
+|biome = Ancient Pig Ruins
+|perk = Shoots a Blow Dart when triggered.
+|spawnCode = "pig_ruins_pigman_relief_dart1...4"}}
+
+'''Striking Carvings''' are Traps found only within the Ancient Pig Ruins introduced in the ''Hamlet'' DLC. Each one in a room will shoot a Blow Dart which has 34 damage when Lost Relics in the room are chiseled or mined, or when the player steps on a Pressure Plate. Striking Carvings eventually regenerate their Blow Darts. They can be disarmed with Disarming Tools, dropping a Blow Dart, ceasing to function and changing the appearance to look broken.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Striking Carvings everywhere.png|WX-78 in a room full of Striking Carvings. One of them has already been disarmed.
+</gallery>
+
+
+Category:Structures
+Category:Indestructible Object
+Category:Non-Flammable
+Category:Traps
+Category:Health Loss
+Category:Naturally Spawning Objects

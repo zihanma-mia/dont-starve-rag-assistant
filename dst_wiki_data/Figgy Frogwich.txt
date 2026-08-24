@@ -1,0 +1,34 @@
+# Figgy Frogwich
+
+'''Figgy Frogwich''' is a Meat Food Item exclusive to ''Don't Starve Together'' and introduced in the ''Waterlogged'' update. It is cooked in the Crock Pot by combining 1 Fig and 1 Frog Leg. It takes 20 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 20 , 25  and 5 , and increases the player's perceived temperature by 1 degree per second for 15 seconds.
+
+Adding a Vegetable has a 50% chance to result in a Froggle Bunwich. Adding Honey results in Honey Nuggets. Using only one Twig will result in Kabobs. Adding one Twig and any piece of Meat (besides a Barnacle) will result in Figkabab. Using any Egg and a vegetable will result in Pierogi. Using a Barnacle and a vegetable will result in Barnacle Pita.
+
+  Prerequisites 
+
+* Requires: link=Figs
+* Requires: link=Frog Leg
+
+  Recipe 
+
+
+
+ Examples 
+
+ The most economical recipe
+}}
+
+
+
+
+vi: Figgy Frogwich
+Category:Food
+Category:Crock Pot Recipes
+Category:Don't Starve Together
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+Category:Warmth

@@ -1,0 +1,68 @@
+# Cat Cap
+
+|perk = Restores sanity over time.<br>Delays Freezing.
+|freezingResistance = 60
+|tier = 2
+|sanityRestored = +3.3/min
+|soldBy =  ( &times;10) 
+|description = For those who value warmth over friends.}}
+
+The '''Cat Cap''' is a Hat Item in the ''Reign of Giants'' DLC. It is found in the Dress Tab, requires 1 Cat Tails and 4 Silk to craft and an Alchemy Engine to prototype. The Sewing Kit repairs 50% of its durability.
+
+Cat Caps restore 3.3 Sanity/min while worn and are ''tier 1'' warm clothing items, increasing the time a character can be without a fire during the Winter before Freezing. They have an insulation factor of 60.
+
+Since Catcoons can easily go extinct on a map, and only drop their Cat Tails by chance, it is best to keep this Hat maintained with a Sewing Kit.
+
+  Hamlet 
+Cat Caps are also included in the ''Hamlet'' DLC, however, they cannot be crafted. Instead, they can be bought for 10 Oincs at The Sow's Ear Hat Shop in the Pig City.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Puppy Cap Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Puppy Cap'''<br>''Not made of real puppies.''<br>See ingame
+Tied Trapper Hat Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Tied Trapper Hat'''<br>''This trapper hat appears to have been permanently tied up. Luckily it looks stylish that way.''<br>See ingame
+Trapper Hat Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Trapper Hat'''<br>''This trapper hat is soft and cozy, but the ends don't seem to tie up anymore.''<br>See ingame
+</gallery>
+
+  Trivia 
+* Since Catcoon is a portmanteau of "cat " and "raccoon", this item is most likely based on the real life Coonskin Cap, made most famous by the frontiersman Davy Crockett. Wickerbottom's quote references this by saying "Not quite like Crockett's, but it'll do."
+* Visually, the Cat Cap also resembles an Ushanka Cap.
+* In older versions of ''Reign of Giants'', the Cat Cap had resistance to wetness and was dropped outright by killing Catcoons.
+
+  Gallery 
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Cat Cap Wilson.png|Wilson wearing a Cat Cap.
+Cat Cap Willow.png|Willow wearing a Cat Cap.
+Cat Cap Wolfgang.png|Wolfgang wearing a Cat Cap.
+Cat Cap Wendy.png|Wendy wearing a Cat Cap.
+Cat Cap WX-78.png|WX-78 wearing a Cat Cap.
+Cat Cap Wickerbottom.png|Wickerbottom wearing a Cat Cap.
+Cat Cap Woodie.png|Woodie wearing a Cat Cap.
+Cat Cap Wes.png|Wes wearing a Cat Cap.
+Cat Cap Maxwell.png|Maxwell wearing a Cat Cap.
+Cat Cap Wagstaff.png|Wagstaff wearing a Cat Cap.
+Cat Cap Wigfrid.png|Wigfrid wearing a Cat Cap.
+Cat Cap Webber.png|Webber wearing a Cat Cap.
+Cat Cap Walani.png|Walani wearing a Cat Cap.
+Cat Cap Warly.png|Warly wearing a Cat Cap.
+Cat Cap Wilbur.png|Wilbur wearing a Cat Cap.
+Cat Cap Woodlegs.png|Woodlegs wearing a Cat Cap.
+Cat Cap Wilba.png|Wilba wearing a Cat Cap.
+Cat Cap Wormwood.png|Wormwood wearing a Cat Cap.
+Cat Cap Wheeler.png|Wheeler wearing a Cat Cap.
+Cat Cap Winona.png|Winona wearing a Cat Cap.
+Cat Cap Wortox.png|Wortox wearing a Cat Cap.
+Cat Cap Wurt.png|Wurt wearing a Cat Cap.
+</gallery>
+
+
+vi:Mũ Da Mèo
+Category:Dress Tab
+Category:Warmth
+Category:Hats
+Category:Equipable Items
+Category:Sanity Boost
+Category:Limited use
+Category:Science
+Category:Non-Flammable

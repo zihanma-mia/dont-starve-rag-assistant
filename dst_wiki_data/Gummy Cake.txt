@@ -1,0 +1,53 @@
+# Gummy Cake
+
+)
+|hpRestored = -3
+|hungerRestored = 150
+|sanityRestored = -5
+|stack = 40
+|cooktime = 40 sec
+|priority = 1
+|spoil = 20 days
+|spawnCode = "gummy_cake"
+}}
+
+The '''Gummy Cake''' is a Meat Food Item exclusive to the ''Hamlet'' DLC. It can be cooked in a Crock Pot by combining at least 1 raw or cooked Gummy Slug and at least 1 Sweetener. The Sweetener value cannot exceed 2.0, and with the exception of another Slug, fillers cannot be Meats. It takes 40 seconds to cook and 20 Days to Spoil.
+
+It restores 150  when eaten (which corresponds to the whole Hunger bar of the most Characters, except Wolfgang, Webber, Wilba, Wagstaff, upgraded WX-78, Wilbur, or Warly), but at the cost of 3  and 5 . 
+
+  Prerequisites 
+
+* Requires: link=Gummy Slug link=Gummy Slug
+* Requires: link=Sweetener
+* Excludes: link=Meats
+* Excludes: link=Mandrake
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+  Tips 
+
+* The Gummy Cake lasts for 20 days, which can be beneficial as an emergency food for long journeys or when the player is approaching starvation.
+* Its easy-to-acquire ingredients make it a great food item for characters who could find it harder to keep well fed, such as Wolfgang and Warly.
+
+  Trivia 
+
+* During the Pig Fiesta event, Gummy Cake takes on a more festive appearance.
+* Despite not requiring a Meat ingredient, Wigfrid can still eat a Gummy Cake.
+**It must be noted that even though in the game it is not meat, it technically is in real life, as escargots contain a decent amount of proteins.
+
+
+__NOTOC__
+vi:Bánh Dẻo
+Category:Perishables
+Category:Health Loss
+Category:Sanity Loss
+Category:Crock Pot Recipes

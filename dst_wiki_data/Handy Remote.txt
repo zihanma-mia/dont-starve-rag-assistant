@@ -1,0 +1,72 @@
+# Handy Remote
+
+)
+|skill = 
+|filter = 
+|sanity = +1.33/min
+|durability = 100 uses (rechargeable)
+|stack = Does not stack
+|dst = 1
+|spawnCode = "winona_remote"
+}}
+<tabber>
+Generic=
+
+|-|
+Uncharged=
+
+|-|
+Charging=
+
+|-|
+Charged=
+
+</tabber>
+The '''Handy Remote''' is an item exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Winona with 1 Electrical Doodad after learning the Portability skill.
+
+  Usage 
+
+Only Winona can use the Handy Remote. It can have up to 4 functions for controlling Winona's Catapults.
+
+A fully charged Handy Remote has 100 uses (or 100% energy). The energy of the remote can be recharged by dropping it in the range of Winona's Generator or Winona's G.E.M.erator. When dropped in range, the bulbs of the remote will light up and a cable becomes visible on the side of the remote leading into the ground. A full recharge takes 2 minutes (or 1 minute after learning the Quick Charge skill). When fully charged, the lights of the remote will turn off.
+
+ Remote functions 
+
+Depending on the skills learned, the player can use up to 4 functions by right-clicking the Handy Remote and choosing a function. Enlightened Strike, Shadow Strike and Planar Strike share the same spot. Which one of them is available depends on the learned skills.
+
+{| class="article-table align1center align3center"
+! class="aligncenter" |Remote function
+! class="aligncenter" |Effect
+! class="aligncenter" |Skill<br>required
+|-
+|64px<br>'''Arm Catapult'''
+|Activating and deactivating the catapults.
+|Portability
+|-
+|64px<br>'''Target'''
+|Selecting a target for the catapults to shoot at.
+|Precise Targeting
+|-
+|64px<br>'''Barrage'''
+|Increasing fire rate of the catapults by 50% for 20 seconds.
+|Barrage
+|-
+|64px<br>'''Enlightened Strike'''
+|Executing an Enlightened Strike, dealing 120 planar damage and also destroying objects such as Boulders or Trees. Enlightened Strike will work only on catapults charged by Pure Brilliance (using the Brilliance G.E.M.erator skill).
+|Enlightened Strike
+|-
+|64px<br>'''Shadow Strike'''
+|Executing a Shadow Strike, dealing 120 planar damage and spawning a temporary patch of thorny vines that slows and deals damage to any mob moving on it. Vines do not deal damage to friendly followers. Shadow Strike will work only on catapults charged by Pure Horror (using the Pure Horror Generator skill).
+|Shadow Strike
+|-
+|64px<br>'''Planar Strike'''
+|Executing Enlightened Strike and Shadow Strike at the same time, dealing 120 planar damage and executing both effects.
+|Enlightened Strike<br>+ Shadow Strike
+|}
+
+  Trivia 
+
+* The Handy Remote was added in the ''Skill Spotlight: Wurt & Winona'' update.
+
+
+Category:Character-Specific

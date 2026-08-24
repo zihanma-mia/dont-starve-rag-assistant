@@ -1,0 +1,70 @@
+# Hibearnation Vest
+
+|tier = 2
+|sanityRestored = +4.4/min
+|freezingResistance = 240
+|durability = 7 days
+|perk = Restores Sanity over time.<br>Delays Freezing during Winter.<br>Slows Hunger loss (&times;0.75).
+|stack = Does not stack
+|spawnCode = "beargervest"
+|description = A bear of a vest.
+|soldBy =  ( &times;50 (blueprint only)) }}
+
+The '''Hibearnation Vest''' is a Dress Item in the ''Reign of Giants'' DLC. It costs 1 Thick Fur, 1 Dapper Vest, and 2 Ropes to craft, and requires an Alchemy Engine to prototype.
+
+The Hibearnation Vest is ''tier 3'' warm clothing, with an insulation factor of 240. It restores 4.4 Sanity/min and reduces the rate Hunger is lost by 25% when equipped. Characters that lose Hunger at a normal rate of 75/day will, instead, lose Hunger at a rate of 56.3/day. Wolfgang's normal form will lose 84.4/day while his mighty form will lose 168.8/day, and Wes will lose 70.3/day (only in DS). 
+
+A Hibearnation Vest lasts for 7 days when worn, and a Sewing Kit can be used to repair 71% of its Durability each use.
+__NOTOC__
+  Downloadable Content 
+In the ''Hamlet'' DLC, the Hibearnation Vest crafting recipe is unavailable, however, a Blueprint for it can be bought with 50 Oincs from The Tinkerer's Tower. The Thick Fur is available at 'The Sty' Oddities Emporium.
+
+ Tips 
+* The Hibearnation Vest is the second best Sanity restoring item in the game, the best one being the Tam o' Shanter and, in the ''Shipwrecked'' DLC, the Shark Tooth Crown. It's also the best sanity restoring item for the chest slot.
+* Wearing the Hibearnation Vest will mostly negate the Sanity loss during Dusk or Night, and while in the Caves or Ruins. While equipped the sanity loss from darkness is -0.6/min, a value the game considers too small to show a sanity loss indicator. This, combined with the delay of hunger loss and insulation factor, makes the vest highly useful when exploring the Caves and Ruins in Autumn or Winter.
+* It is not advisable to spend one`s Oincs on the blueprint of the Hibearnation Vest though since the recipe for the Dapper Vest which is needed for crafting is also not available in Hamlet, nor can its blueprint be acquired at The Sty.
+* The vest is used at it's best during winter because of the protection from freezing and the decreased hunger loss.
+* Despite having a durability of only 7 days compared to the the Puffy Vest's 15, a sewing kit will restore almost the same amount of durability to both items (4.97 and 4.95 days respectively). Provided access to a sewing kit every few days, this makes the Hibearnation Vest the superior choice thanks to its hunger drain reduction and sanity gain.
+
+  Trivia 
+* "Hibearnation" is a play on the words "Hibernation" and "Bear".
+* Maxwell's and Walani's examination quote references a ''Simpsons'' episode where Mr. Burns shows off his collection of clothes made from rare animals.
+*The Hibearnation Vest used to be dropped by Bearger directly, without needing to be crafted.
+
+  Gallery 
+<gallery type="slideshow" position="left" widths="350" hideaddbutton="true">
+Hibearnation Vest Wilson.png|Wilson wearing a Hibearnation Vest.
+Hibearnation Vest Willow.png|Willow wearing a Hibearnation Vest.
+Hibearnation Vest Wolfgang.png|Wolfgang wearing a Hibearnation Vest.
+Hibearnation Vest Wendy.png|Wendy wearing a Hibearnation Vest.
+Hibearnation Vest WX-78.png|WX-78 wearing a Hibearnation Vest.
+Hibearnation Vest Wickerbottom.png|Wickerbottom wearing a Hibearnation Vest.
+Hibearnation Vest Woodie.png|Woodie wearing a Hibearnation Vest.
+Hibearnation Vest Wes.png|Wes wearing a Hibearnation Vest.
+Hibearnation Vest Maxwell.png|Maxwell wearing a Hibearnation Vest.
+Hibearnation Vest Wagstaff.png|Wagstaff wearing a Hibearnation Vest.
+Hibearnation Vest Wigfrid.png|Wigfrid wearing a Hibearnation Vest.
+Hibearnation Vest Webber.png|Webber wearing a Hibearnation Vest.
+Hibearnation Vest Walani.png|Walani wearing a Hibearnation Vest.
+Hibearnation Vest Warly.png|Warly wearing a Hibearnation Vest.
+Hibearnation Vest Wilbur.png|Wilbur wearing a Hibearnation Vest.
+Hibearnation Vest Woodlegs.png|Woodlegs wearing a Hibearnation Vest.
+Hibearnation Vest Wilba.png|Wilba wearing a Hibearnation Vest.
+Hibearnation Vest Wormwood.png|Wormwood wearing a Hibearnation Vest.
+Hibearnation Vest Wheeler.png|Wheeler wearing a Hibearnation Vest.
+Hibearnation Vest Winona.png|Winona wearing a Hibearnation Vest.
+Hibearnation Vest Wortox.png|Wortox wearing a Hibearnation Vest.
+Hibearnation Vest Wurt.png|Wurt wearing a Hibearnation Vest.
+</gallery>
+
+
+pl:Kurtka hibernująca (DLC)
+vi:Hibearnation Vest
+Category:Reign of Giants
+Category:Equipable Items
+Category:Items
+Category:Warmth
+Category:Sanity Boost
+Category:Dress Tab
+Category:Limited use
+Category:Non-Flammable

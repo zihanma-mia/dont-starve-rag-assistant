@@ -1,0 +1,23 @@
+# Old Beefalo
+
+&times;2''' (),  (periodic) 
+|spawnCode = "quagmire_beefalo"}}
+
+The '''Old Beefalo''' is a mob exclusive to the ''The Gorge'' event in ''Don't Starve Together''. It is an old, hairless, domesticated variant of the Beefalo. They can be found wandering around the starting area near the Altar of Gnaw. They occasionally drop Manure.
+
+They can be killed using Slaughter Tools and they drop two Meat, or three Meat if they are killed by Wigfrid. After the player kills one, the rest will start running away, making a subsequent kill difficult. After some time, they will calm down, and can be killed without too much struggle.
+
+  Trivia 
+
+* When the Slaughter Tools are hovered over an Old Beefalo, the prompts of "Gently Disembowel", "Tastefully Murder", "Politely Butcher", "Delicately Kill", "Softly Eviscerate", or "Gingerly Slaughter" will show instead of the normal "Kill Beefalo" prompt.
+
+  Gallery 
+
+<gallery captionalign="center">
+Beefaolds_Game.png|Old Beefalos in game
+</gallery>
+
+
+vi:Old Beefalo
+Category:Events
+Category:Passive Creatures

@@ -1,0 +1,12 @@
+# Hearthsfire Crystals
+
+'''Hearthsfire Crystals'' are an item added to ''The Forge'' in ''Don't Starve Together''.
+
+Appears after killing Crocommanders. It is classified as a throwing weapon and therefore can be used by characters who use darts.
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+
+
+RWP 214 Hearthfire Crystals Concept Art.jpg|Concept art for the Hearthfire Crystals from ''Rhymes with Play'' #214.
+
+</gallery>

@@ -1,0 +1,22 @@
+# Bath Bomb
+
+|tier = 19
+|stack = 20
+|spoil = 6 days
+|dst = 1
+|spawnCode = "bathbomb"
+}}
+
+The '''Bath Bomb''' is a perishable, craftable item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is crafted with 6 Lune Tree Blossoms and 1 Nitre while standing near the Celestial Altar. Bath Bombs spawn naturally near Hot Springs. Bath Bombs spoil in 6 days.
+
+Bath Bombs can be thrown into Hot Springs, which will cause the Hot Spring to emit steam more rapidly. After a Bath Bomb has been tossed into a Hot Spring, Saladmanders will be attracted to it and will turn ripe after being near it for enough time. During a Full Moon, all Hot Springs that have had a Bath Bomb tossed in them will change to have a Moon Glass rock in the center. Mining the Moon Glass rock will drop 5 Moon Shards and rarely a Red Gem or Blue Gem. After being mined, the Hot Spring will return to normal.
+
+  Trivia 
+
+* Bath Bombs were introduced in the ''Turn of Tides'' update.
+* The description of the item is a reference to the movie ‘The Devil wears Prada’
+
+
+vi:Bath Bomb
+Category:Return of Them
+Category:Celestial Tier 2

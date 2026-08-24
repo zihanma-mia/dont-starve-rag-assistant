@@ -1,0 +1,54 @@
+# Bee Mine
+
+|ingredient1 = Boards
+|multiplier1 = 1
+|ingredient2 = Bee
+|multiplier2 = 4
+|ingredient3 = Flint
+|multiplier3 = 1
+|stack = Does not stack
+|spawnCode = "beemine"
+|description = Weaponized bees. What could go wrong?}}
+
+thumb|right|Dropped Bee Mine and armed Bee Mine.
+A '''Bee Mine''' is a Fight Tab Item that releases Bees on a mob that steps on it. It requires 1 Board, 4 Bees, and 1 Flint to craft and a Science Machine to prototype.
+
+To lay a Bee Mine, it must be placed on the ground with the right mouse button (the left mouse button will simply drop the mine). Placed mines will become armed a second after being placed. If a player has mines in the Caves and dies, the mines will disarm themselves and must be set again.
+
+When a creature comes near enough to the Bee Mine, it explodes, spawning four regular Bees who are aggressive to whatever triggered the mine. Afterwards, the Bees behave identically to other Homeless Bees. If the Bees from the Mine are attacked by their target, other Bees from either Bee Boxes or Bee Hives will come to help. Surviving Bees will remain and can be caught with a Bug Net to make another mine. Catching them counts as aggression, and if there were others nearby assisting against the bomb target, those will attack the player, too. 
+
+Bees, Killer Bees, Butterflies, Batilisks, Mosquitoes, and Shadow Creatures cannot activate Bee Mines.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Exploding Jar of Bees Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Exploding Jar of Bees'''<br>''Disguise your beemine as a jar of preserves.''<br>See ingame
+Will You Bee Mine Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Will You Bee Mine?'''<br>''It's full of warm, fuzzy, stinging, and angry feelings.''<br>See ingame
+</gallery>
+
+  Trivia 
+* The Bee Mine was added in the ''The Birds and the Bees &amp; Dogs That Want to Kill You'' update.
+* In the old research system, its research cost was 100.
+* Sometimes two Bee Mines will spawn next to a Skeleton as a Set Piece. These can be safely picked up.
+* Placed Bee Mines have the option to be smashed with Hammer, with predictable results.
+
+  Bugs 
+* Multiple Bee Mines can cause render lag as they are constantly pulsating.
+* Sometimes, the mine can trigger while in a Chest, a Backpack, or even the inventory without being placed.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+The Birds and the Bees & Dogs That Want to Kill You.jpg|Bee Mine as seen in the poster for the ''The Birds and the Bees & Dogs That Want to Kill You'' update.
+</gallery>
+
+
+es:Mina de abejas
+Category:Fight Tab
+Category:Weapons Filter
+Category:Mob Spawning Entities
+Category:Science
+Category:Traps
+Category:Weapons
+Category:Limited use
+Category:Non-Flammable

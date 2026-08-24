@@ -1,0 +1,18 @@
+# Chitin
+
+20% ( 60%),  25%,  30%,  50% 
+|spawnCode = "chitin"}}
+
+'''Chitin''' is an Item exclusive to the ''Hamlet'' DLC. It is dropped by Mants, Rabid Beetles, Scorpions, Dung Beetles and Queen Womant upon death. Chitin can be used to craft Weevole Mantles, Mant Suits, and Mant Masks.
+
+ Usage
+
+
+
+
+
+ Tips
+* Since The Collector has no limit to the number of trades done in a day, exchanging Chitin for large amounts of Oinc is very efficient.
+
+
+vi:Chitin

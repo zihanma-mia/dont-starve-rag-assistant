@@ -1,0 +1,99 @@
+# Ornaments Tab
+
+thumb|104x104px|Tab Icon.
+The '''Ornaments Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Ornaments Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Photo || 32px|link=Oinc×2 || ''"Did this picture come with the frame?"'' || deco_wallornament_photo
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Full Length Mirror || 32px|link=Oinc×10 || ''"Get the full picture."'' || deco_wallornament_fulllength_mirror
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Embroidery Hoop || 32px|link=Oinc×3 || ''"Hand-stitched by a Great Aunt."'' || deco_wallornament_embroidery_hoop
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Mosaic || 32px|link=Oinc×4 || ''"A motley of stones."'' || deco_wallornament_mosaic
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Wreath || 32px|link=Oinc×4 || ''"Not just for Christmas anymore."'' || deco_wallornament_wreath
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Axe || 32px|link=Oinc×5<br>32px|link=Axe×1 || ''"Always handy."'' || deco_wallornament_axe
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Hunt || 32px|link=Oinc×5<br>32px|link=Spear×1 || ''"Hunter chic."'' || deco_wallornament_hunt
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Periodic Table || 32px|link=Oinc×5 || ''"Senti-elemental."'' || deco_wallornament_periodic_table
+|-
+|colspan="4"| 
+|-
+| 32px<br>Gears Art || 32px|link=Oinc×8 || ''"Not cog-nizant of its aesthetic effect."'' || deco_wallornament_gears_art
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Cape || 32px|link=Oinc×5 || ''"You can never have too many capes."'' || deco_wallornament_cape
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>No Smoking || 32px|link=Oinc×3 || ''"For health and safety."'' || deco_wallornament_no_smoking
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Black Cat || 32px|link=Oinc×5 || ''"Often seen in the Bohemian district."'' || deco_wallornament_black_cat
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Tasteful Fish Mounting || 32px|link=Oinc×2<br>32px|link=Fish×1 || ''"Show your piscatorial pride."'' || deco_antiquities_wallfish
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Beefalo Mounting || 32px|link=Oinc×10<br>32px|link=Beefalo Horn×1 || ''"The eyes are glass."'' || deco_antiquities_beefalo
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|}
+
+Category:Crafting Tabs

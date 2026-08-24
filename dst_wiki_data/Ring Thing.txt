@@ -1,0 +1,30 @@
+# Ring Thing
+
+<br>
+
+
+The '''Ring Thing''' is an item and one of four Things used on the Wooden Thing to travel to the next world. It spawns naturally in every world in its own Set Piece. It is encircled by Evil Flowers.
+
+There are two versions of it; one that spawns in Survival Mode, and one that spawns in Adventure Mode. The player can craft a Divining Rod to help them track the Ring Thing.
+
+The only purpose of the Ring Thing is to be used on the Wooden Thing. It is an important gameplay Item and as such it cannot be destroyed or stolen by Mobs, e.g. Krampus or Splumonkeys.
+
+  Shipwrecked 
+
+
+
+The Ring Thing also exists in the ''Shipwrecked'' DLC, and performs the same function. Its appearance is different, as it is made of wood, which matches the more natural look of the other ''Shipwrecked'' Things. As with all things, it spawns with its own Set Piece - A few grass tufts, a palm tree and a bottle on some beach turf. 
+
+ Trivia
+*Although exclusive to the original ''Don't Starve'', some of the files in ''Don't Starve Together'' contain quotes from exclusive characters
+
+ Gallery
+<gallery captionalign="center">
+Ring Thing Spawn.png|The Ring Thing Set Piece.
+Ring Thing Placed.png|Ring Thing added to the Wooden Thing.
+Ring Thing_SW_ingame.png|The Ring Thing Set Piece in ''Shipwrecked''.
+</gallery>
+
+
+
+Category:Naturally Spawning Objects

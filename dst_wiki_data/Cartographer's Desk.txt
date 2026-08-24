@@ -1,0 +1,36 @@
+# Cartographer's Desk
+
+|tier = 1
+|perk = Grants access to the Cartography Filter.
+|spawnCode = "cartographydesk"
+}}
+
+The '''Cartographer's Desk''' is a ''Don't Starve Together'' exclusive Structure, introduced in ''A New Reign''. It can be found in the Prototypers & Stations Filter and Structures Filter, requires a Compass, and four Boards to craft, and a Science Machine to prototype. The Cartographer's Desk can be used to access the Cartography Filter and craft Map Scrolls. The Cartographer's Desk grants the ability to add what others have already discovered on the Map.
+
+The Cartographer's Desk also has the ability to erase Blueprints, Tackle Adverts, Sketches, Costume Patterns, and Recipe Cards, turning them into one Papyrus, each.
+
+  Tips 
+
+* If the Map Scroll is created on the surface, it will not transfer any Caves map data and vice versa.
+* The Cartographer's Desk tends to be more useful on servers with larger maps.
+* There are Mods that make the Cartographer's Desk and Map Scrolls redundant. Therefore, players should be cautious on modded servers to avoid building redundant structures.
+
+  Trivia 
+
+* The Cartographer's Desk was added in the ''A Little Fixer Upper'' update.
+* Cartography is the science and practice of making maps. A person who makes maps is called a cartographer.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Cartographer's Desk Burnt.png|A burnt Cartographer's Desk.
+Cartographer's Desk and Feather Pencil.PNG|A Cartographer's Desk and a Feather Pencil.
+</gallery>
+
+
+vi:Bàn Vẽ Bản Đồ
+Category:Flammable Objects
+Category:Science Tab
+Category:Prototypers & Stations Filter
+Category:A New Reign
+Category:Crafting Stations

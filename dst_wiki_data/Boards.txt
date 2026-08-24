@@ -1,0 +1,219 @@
+# Boards
+
+|inventoryImage = Boards.png
+|tier = 1
+|tab = Refine
+|filter = 
+|ingredient1 = Log
+|multiplier1 = 4<br>&times;1 &times;3 ( only in )
+|perk = Used to make the majority of structures.
+|burnTime = 
+|stack = 10
+|spawnCode = "boards"
+|droppedBy = ,  ()
+}}
+
+'''Boards''' are Refined Items crafted with 4 Logs used in the construction of various items and structures. A Science Machine is required to prototype them. Boards are also highly flammable and can be used as Fuel. Boards can be directly used to repair Boats.
+
+Due to the fact that 4 Logs refine into 1 Board, and Boards stack up to 10 (40 logs), it is more efficient to carry a single stack of Boards than two stacks of 20 Logs. One can also store more wood in a container if they convert them to Boards. It must be noted, however, that Boards cannot be used in recipes that require logs, such as Campfires.
+
+  Crafting Recipes 
+'''Tools:'''
+
+
+
+
+
+
+
+
+'''Light:'''
+
+
+
+
+'''Survival:'''
+
+
+
+
+
+'''Food:'''
+
+
+
+
+
+
+
+'''Science:'''
+
+
+
+
+
+
+
+
+
+
+
+'''Fight:'''
+
+
+
+
+
+
+
+'''Structures:'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''Magic:'''
+
+
+
+
+
+
+
+
+
+
+
+'''Nautical:'''
+
+
+
+
+
+
+
+
+
+
+'''City Planning:'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''Seafaring:'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''Engineering:'''
+
+
+
+
+'''Celestial:'''
+
+
+
+
+
+'''Spider Care:'''
+
+
+
+
+
+'''Other:'''
+
+
+
+
+
+
+
+
+  Trivia 
+* In the old research system, a Board's research cost was 30.
+
+
+vi:Ván Ép
+Category:Science
+Category:Refine Tab
+Category:Refined Materials Filter
+Category:Fuel
+Category:Flammable Objects

@@ -1,0 +1,32 @@
+# Shoo Box
+
+|ingredient1 = Boards
+|multiplier1 = 2
+|ingredient2 = Gold Nugget
+|multiplier2 = 2
+|ingredient3 = Rope
+|multiplier3 = 1
+|stack = Does not stack
+|durability = 10 uses
+|perk = Repel spiders.
+|spawnCode = "spider_repellent"
+|description = Let your friends know you need some space.}}
+
+The '''Shoo Box''' is an item which can only be crafted and used by Webber, and exclusive to ''Don't Starve Together''. It pacifies attacking spiders and dismisses any following spiders.
+
+  Trivia 
+* The Shoo Box was added as part of Webber's Character Refresh Update.
+* Shoo Box is a homophone of shoebox, and shooing.
+** However, the Shoo Box itself is fashioned after a Noisemaker.
+
+  Gallery 
+<gallery>
+RWP 281 Shoo Box concept art.png|Shoo Box concept art from ''Rhymes With Play'' #281.
+RWP 281 Shoo Box animation concept art.gif|Shoo Box animation concept art from ''Rhymes With Play'' #281.
+</gallery>
+
+
+Category:Character-Specific
+Category:Don't Starve Together
+Category:Tools Filter
+vi:Shoo Box

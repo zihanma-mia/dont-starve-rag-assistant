@@ -1,0 +1,21 @@
+# Quackering Ram
+
+The '''Quackering Ram''' is a craftable Item introduced in the ''Shipwrecked'' DLC. It is found in the Nautical Tab, requires a Quacken Beak, 4 Bamboo and 4 Ropes to craft, and an Alchemy Engine to prototype. The Quackering Ram can be attached to Boats, allowing the player to ram Mobs and Structures, dealing damage. When the player is on the way towards a Structure or Mob, they will 'charge' when close to it and deal 150 damage.
+
+ Trivia
+* The Quackering Ram was added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+
+ Bugs
+*Equipping the Quackering Ram on a boat will temporarily give it the charge boost. A large free speed boost can be obtained by continuously equipping and unequipping.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+DS Shipwrecked Home Sea Home Update.png|Quackering Ram as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+
+vi:Quackering Ram
+Category:Limited use
+Category:Nautical Tab
+Category:Weapons
+Category:Object Destroyers

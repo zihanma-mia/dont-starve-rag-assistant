@@ -1,0 +1,34 @@
+# Spectoggles
+
+<br>
+Investigates Peculiar Objects. <br>
+Prevents slowdown from Heavy Fog when body slot items are equipped. 
+|stack = Does not stack
+|spawnCode = "gogglesnormalhat"
+|description = Basic super goggles. Reveal hidden danger.
+|durability = 10 days}}
+
+The '''Spectoggles''' are a Character-specific Hat Item craftable only by Wagstaff. They are found in the Tinkering Tab and require a Gold Nugget and a Pig Skin to craft. They allow a Wagstaff player to remove the blurriness effect due to Wagstaff's nearsightedness. However, when characters other than Wagstaff wear the Spectoggles, the world will appear blurry. They also reveal hidden dangers such as Tentacles.
+
+Much like other clothing items, the Spectoggles will only lose durability when worn, therefore, if Wagstaff is, spending the night next to the fire, it is best he takes them off until morning to avoid wasting durability.
+
+32px Downloadable Content
+In the ''Shipwrecked'' DLC, the Spectoggles reveal Flups and Poisonous Holes.
+
+In the ''Hamlet'' DLC, the Spectoggles reveal Nasty Spear Traps, Striking Carvings, and Pressure Plates. In addition, Peculiar Objects can be revealed, allowing Wagstaff to investigate Peculiar Objects. This can be done at no cost to item durability. The goggles also provide immunity to Fog.
+
+  Usage 
+
+
+
+
+
+
+
+vi:Spectoggles
+Category:Tinkering Tab
+Category:Equipable Items
+Category:Hats
+Category:Limited use
+Category:Non-Flammable
+Category:Character-Specific

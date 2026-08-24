@@ -1,0 +1,308 @@
+# Unimplemented Plants
+
+Tree Clump
+
+The '''Tree Clump''' is an object that can be spawned via console and has artwork in the files. It cannot be moved or destroyed and blocks any character from moving past it. Its spawn code is <code>"treeclump"</code>.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Treeclump.png
+Treeclump Textures.png 
+</gallery>
+
+ Wheat 
+'''Wheat''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+ 32px Grotto Parsnip and Giant Parsnip 
+The '''Parsnip''' and '''Giant Parsnip''' were found in the ''Don't Starve: Newhome'' beta files. From them you can get Grotto Parsnip.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Parnsip planted.png|planted
+Parnsip planted rustle.gif|planted (rustle)
+Gaint Parnsip.png|giant parsnip
+Gaint Parnsip idle.gif|giant parsnip idle
+</gallery>
+
+
+Jungle Bush
+The '''Jungle Bush''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Jungle Bush.png
+Jungle Bush Picked.png|picked
+Jungle Bush Picked Dead.png|picked dead
+Jungle Bush Burnt.png|burnt
+Jungle Bush picked anim.gif|picked
+Jungle Bush idle.gif|idle
+Jungle Bush hit.gif|hit
+Jungle Bush death.gif|death
+Jungle Bush grow.gif|grow
+Jungle Bush atk up.gif|atk up
+Jungle Bush atk side.gif|atk side
+Jungle Bush atk down.gif|atk down
+</gallery><br />
+
+Jungle Vines
+The '''Jungle Vines''' were found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Jungle Vines.png
+Jungle Vines Burnt.png|burnt
+Jungle Vines Dropped.png|dropped
+Jungle Vines Dead.png|dead
+Jungle Vines Picked.png|picked
+Jungle Vines dug.gif|dug
+Jungle Vines grow.gif|grow
+Jungle Vines idle.gif|grow
+Jungle Vines picking.gif|picking
+</gallery><br />
+
+Jungle Tree
+The '''Jungle Trees''' Normal, Short and Old were found in the ''Don't Starve: Newhome'' beta files. Apparently an analogue of a Palm Tree for DST or ''Hamlet''.
+
+Jungle Bud
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Jungle Bud.png
+Jungle Tree Short stump.png
+Jungle Bud chop.gif|chop
+Jungle Bud fall left.gif|fall left
+Jungle Bud fall right.gif|fall right
+Jungle Bud idle loop1.gif|idle loop
+Jungle Bud idle loop2.gif|idle loop
+Jungle Tree Short Burnt.png|burnt
+Jungle Tree Short Burnt stump.png|burnt stump
+Jungle Tree Short Burnt chop.gif|burnt chop
+Jungle Bud Seed to Short.gif|seed to bud
+Jungle Bud Bloom.gif|bloom
+</gallery>
+
+Short Jungle Tree
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Jungle Tree Short.png
+Jungle Tree Short stump.png
+Jungle Tree Short chop.gif|chop
+Jungle Tree Short fall left.gif|fall left
+Jungle Tree Short fall right.gif|fall right
+Jungle Tree Short idle loop1.gif|idle loop
+Jungle Tree Short idle loop2.gif|idle loop
+Jungle Tree Short Burnt.png|burnt
+Jungle Tree Short Burnt stump.png|burnt stump
+Jungle Tree Short Burnt chop.gif|burnt chop
+Jungle Tree grow Short to Normal.gif|grow short to normal
+</gallery>
+Normal Jungle Tree
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Jungle Tree Normal.png
+Jungle Tree Normal stump.png
+Jungle Tree Normal chop.gif|chop
+Jungle Tree Normal fell left.gif|fall left
+Jungle Tree Normal fell right.gif|fall right
+Jungle Tree Normal idle loop1.gif|idle loop
+Jungle Tree Normal idle loop2.gif|idle loop
+Jungle Tree Normal Burnt.png|burnt
+Jungle Tree Normal Burnt stump.png|burnt stump
+Jungle Tree Normal Burnt chop.gif|burnt chop
+Jungle Tree grow Normal to Tall.gif|grow normal to tall
+</gallery><br />
+Tall Jungle Tree
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Jungle Tree Tall.png
+Jungle Tree Tall stump.png
+Jungle Tree Tall chop.gif|chop
+Jungle Tree Tall fell left.gif|fall left
+Jungle Tree Tall fell right.gif|fall right
+Jungle Tree Tall idle loop1.gif|idle loop
+Jungle Tree Tall idle loop2.gif|idle loop
+Jungle Tree Tall Burnt.png|burnt
+Jungle Tree Tall Burnt stump.png|burnt stump
+Jungle Tree Tall Burnt chop.gif|burnt chop
+Jungle Tree grow Seed to Tall.gif|grow seed to tall
+Jungle Tree grow Tall to Old.gif|grow tall to old
+</gallery><br />
+Old Jungle Tree
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Jungle Tree Old.png
+Jungle Tree Old stump.png
+Jungle Tree Old chop.gif|chop
+Jungle Tree Tall Burnt.png|burnt
+Jungle Tree Tall Burnt stump.png|burnt stump
+Jungle Tree Tall Burnt chop.gif|burnt chop
+Jungle Tree grow Old to Bud.gif|grow old to bud
+</gallery><br />
+Briar Bush
+The '''Briar Bush''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Briair Bush.png
+Briair Bush burnt.png|burnt
+Briair Bush dead.png|dead
+Briair Bush picked.png|picked
+Briair Bush dropped.png|dropped
+Briair Bush dug.gif|dug
+Briair Bush grow.gif|grow
+Briair Bush idle.gif|idle
+Briair Bush picking.gif|picking
+</gallery><br />
+
+Curly Bush
+The '''Curly Bush''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Curly Bush.png
+Curly Bush burnt.png|burnt
+Curly Bush dead.png|dead
+Curly Bush picked.png|picked
+Curly Bush dropped.png|dropped
+Curly Bush dug.gif|dug
+Curly Bush grow.gif|grow
+Curly Bush idle.gif|idle
+Curly Bush picking.gif|picking
+</gallery><br />
+
+Thorn Bush
+The Thorn Bush was found in the ''Don't Starve: Newhome'' beta files.
+
+
+Thorn Bush Guard
+The '''Thorn Bush Guard''' was found in the ''Don't Starve: Newhome'' beta files.
+
+Thorn Bush Mighty
+The '''Thorn Bush Mighty''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+Thorn Bush Mother
+The '''Thorn Bush Mother''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+Thorn Bush Mother Mighty
+The '''Thorn Bush Mother Mighty''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+32px Crab Apple Tree
+The '''Crab Apple Tree''' is a tree type that was cut from the ''Hamlet'' DLC. <ref>[https://forums.kleientertainment.com/forums/topic/101785-game-update-303256/?tab=comments#comment-1143085 Jason on the Forums]: "The crab-apple tree was an experiment that was cut." Posted on January 14, 2019.</ref> Its art assets can be found in the files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="175" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Crab Apple Tree.png
+Crab Apple Tree textures.png|textures
+</gallery><br />
+
+Christmas Tree
+Was found in the beta files of ''Don't Starve''.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Christmas tree idle.gif|idle
+Christmas tree stump short.png|stump short
+Christmas tree stump tall.png|stump tall
+Christmas tree stump normal.png|stump normal
+</gallery>
+
+32px Hydroponic Fast Farmplot
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Meat Farm.gif|concept animation
+Shipwrect food concept art.jpg|concept art
+Hydroponic fast farmplot.png.990df291294e486f414f74bcd765cc87.png|textures
+Hydroponic fast farmplot grow.gif|grow
+Hydroponic fast farmplot grow pst.gif|grow pst
+Hydroponic fast farmplot idle.gif|idle
+Hydroponic fast farmplot idle2.gif|idle
+Hydroponic fast farmplot picked.gif|picked
+Hydroponic fast farmplot rustle.gif|rustle
+
+</gallery>
+
+32px Fennel
+Fennel can be obtained from it.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Fennel.png
+</gallery>
+
+
+32px Onion Planted
+The ''Hamlet'' DLC's version of Onion. Onion can be obtained from it.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Onion planted Hamlet.png
+</gallery>
+
+32px Planted Seacucumber
+Seacucumber can be obtained from it.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Seacucumber Planted.png
+Seacucumber Planted grow.gif|grow
+Seacucumber Planted picking.gif|picking
+Seacucumber Planted idle.gif|idle
+</gallery>
+
+32px Planted Seataro
+Seataro can be obtained from it.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Seataro Planted.png
+Seataro Planted grow.gif|grow
+Seataro Planted picking.gif|picking
+Seataro Planted idle.gif|idle
+</gallery>
+
+32px Planted Watercress
+Watercress can be obtained from it.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Watercress Planted.png|planted
+Watercress Picked.png|picked
+Watercress Idle Planted.gif|idle planted
+Watercress Idle Picked.gif|idle picked
+Watercress picking.gif|picking
+Watercress grow.gif|grow
+</gallery>
+
+32px Green Fern
+Green version of the Fern.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Fern green.png
+Fern green2.png
+</gallery>
+
+Bush marsh
+Bush marsh - unrealized plant. Also found on old Marsh screenshots. <gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Bush marsh.png
+Ezgif-3-9312f8b1c8.gif|idle
+Bush marsh burnt.png|burnt
+File:Old Marsh.jpg|Bush march in world
+File:Old Marsh2.png|Bush marsh in world
+</gallery>
+
+Tree marsh
+Tree marsh - unrealized plant. Also found on old Marsh screenshots.<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Old Marsh.jpg|Bush march in world
+File:Old Marsh2.png|Bush marsh in world
+</gallery>
+32px Driftwood Normal
+The '''Driftwood Normal''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Driftwood Normal.png
+Driftwood Normal chop.gif|chop
+Driftwood Normal chop burnt.gif|chop burnt
+Driftwood Normal burnt.png|burnt
+Driftwood Normal fall left.gif|fall left
+Driftwood Normal fall right.gif|fall right
+Driftwood Normal burnt stump.png|burnt stump
+Driftwood Normal stump.png|stump
+</gallery>
+Forest Mushroom Trees
+The '''Tall''' and '''Small''' '''Forest Mushroom Trees''' was found in the ''Don't Starve: Newhome'' beta files. Apparently they were able to spawn mushroom spores.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Forest Mushroom Trees Tall cough.gif|tall cough
+Forest Mushroom Trees Tall grow.gif|tall grow
+Forest Mushroom Trees Tall idle.gif|tall idle
+Forest Mushroom Trees Tall pick.gif|tall pick wilt
+Forest Mushroom Trees Tall wilt.gif|tall cwilt
+Forest Mushroom Trees Small cough.gif|small cough
+Forest Mushroom Trees Small grow.gif|small grow
+Forest Mushroom Trees Small idle.gif|small idle
+Forest Mushroom Trees Small pick.gif|small pick wilt
+Forest Mushroom Trees Small wilt.gif|small cwilt
+</gallery>
+
+Mudclod
+The '''Mudclod''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Unused Mudclod.png
+Unused Mudclod idle.gif|idle
+Unused Mudclod break.gif|break
+</gallery>
+
+32pxSea Weed Monster's vines
+Sea Weed Monster's vines was found in the ''Don't Starve: Newhome'' beta files.<gallery>
+File:Sea Weed Monster's vines.png
+</gallery>
+<references />

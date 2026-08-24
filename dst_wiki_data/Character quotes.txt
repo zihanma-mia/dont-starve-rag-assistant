@@ -1,0 +1,132 @@
+# Character quotes
+
+'''Character quotes''' are what different Characters say about in-game items or objects, or during certain gameplay events.
+The player can alt-click items and objects to examine them.
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| 90px|link=Wilson quotes
+| 90px|link=Willow quotes
+| 90px|link=Wolfgang quotes
+| 90px|link=Wendy quotes
+| 90px|link=WX-78 quotes
+|- style="text-align:center"
+| '''Wilson'''
+| '''Willow'''
+| '''Wolfgang'''
+| '''Wendy'''
+| '''WX-78'''
+|}
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| 90px|link=Wickerbottom quotes
+| 90px|link=Woodie quotes
+| 90px|link=Wes quotes
+| 90px|link=Maxwell quotes
+| 90px|link=Wagstaff quotes
+|- style="text-align:center"
+| '''Wickerbottom'''
+| '''Woodie'''
+| '''Wes'''
+| '''Maxwell '''
+| '''Wagstaff'''
+|}
+
+----
+
+<center>
+
+32px '''''Reign of Giants'''''
+</center>
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| 90px|link=Wigfrid quotes
+| 90px|link=Webber quotes
+|- style="text-align:center"
+| '''Wigfrid'''
+| '''Webber'''
+|}
+
+----
+
+<center>
+
+32px '''''Shipwrecked'''''
+</center>
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| 90px|link=Walani quotes
+| 90px|link=Warly quotes
+| 90px|link=Wilbur quotes
+| 90px|link=Woodlegs quotes
+|- style="text-align:center"
+| '''Walani'''
+| '''Warly'''
+| '''Wilbur'''
+| '''Woodlegs'''
+|}
+
+----
+
+<center>
+
+32px '''''Hamlet'''''
+</center>
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| 90px|link=Wilba quotes
+| 90px|link=Wormwood quotes
+| 90px|link=Wheeler quotes
+|- style="text-align:center"
+| '''Wilba'''
+| '''Wormwood'''
+| '''Wheeler'''
+|}
+
+----
+
+<center>
+
+32px '''''Don't Starve Together'''''
+</center>
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| 90px|link=Winona quotes
+| 90px|link=Wortox quotes
+| 90px|link=Wurt
+| 90px|link=Walter
+| 90px|link=Wanda
+|- style="text-align:center"
+| '''Winona'''
+| '''Wortox'''
+| '''Wurt'''
+| '''Walter'''
+| '''Wanda'''
+|}
+
+----
+
+<center>
+
+'''''Removed Characters'''''
+</center>
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+|
+|- style="text-align:center"
+|
+|}
+
+  Trivia
+
+* When announcing or examining something (or chatting in ''Don't Starve Together''), a character will always have that piece of text above their head for 2.5 seconds , unless interrupted by another thing to say.
+
+vi:Lời thoại Nhân Vật
+Category:Gameplay
+Category:Characters
+Category:Character Quotes

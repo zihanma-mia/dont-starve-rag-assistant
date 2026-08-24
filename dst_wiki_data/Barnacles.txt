@@ -1,0 +1,53 @@
+# Barnacles
+
+&times;0-3 &times;3-7 &times;1-3
+|soldBy = 
+|health1 = 0
+|health2 = 1
+|hunger1 = 12.5
+|hunger2 = 12.5
+|sanity1 = -5
+|sanity2 = 0
+|spoil1 = 6 Days
+|spoil2 = 15 Days
+|stacklimit1 = 20
+|stacklimit2 = 20
+|foodValue = &times;0.25 &times;0.25
+|spawnCode1 = "barnacle"
+|spawnCode2 = "barnacle_cooked"}}
+<tabber>
+Raw=
+
+|-|Cooked=
+
+</tabber>
+'''Barnacles''' are a Food Item exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates. When cooked, it produces '''Cooked Barnacles'''. Barnacles have a 0.25 value of meat and fish.
+
+They can be harvested from Sea Weed directly or with a Razor. They also drop from Crab King and Rockjaws.
+
+ Usage
+
+
+
+
+ Recipes 
+
+
+
+
+
+
+  Tips 
+
+* Easiest way to farm Barancles is to use a Sea Sprout Starter on a Sea Stack.
+
+  Trivia 
+
+* Barnacles were introduced in the ''Troubled Waters'' update.
+* Although they are meats, Pig King does not accept Barnacles or Cooked Barnacles.
+
+
+
+vi:Hà Biển
+Category:Return of Them
+__NOTOC__

@@ -1,0 +1,41 @@
+# Slimy Turf
+
+|numtogive = 4
+|filter = 
+|tier = 26
+|droppedBy = Slimy Turf tiles ()
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_sinkhole"}}
+
+'''Slimy Turf''' is one of the Turf items, acquired by digging Slimy tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile, or it can be used as fuel.
+
+Slimy Turf is only found in Caves. It is one of the two Turfs that connect or surround a Sunken Forest. Sometimes, a player may find Saplings in an area covered with Slimy Turf.
+
+Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Pine Cones, Birchnuts, and Lureplants can be placed normally on Slimy Turf, and Eyeplants will spawn normally. Crows are the only Birds that will land on Slimy Turf.
+
+Slimy Turf has the third highest overlap priority of any turf in the game, meaning it will almost always appear "on top" when overlapping adjacent turfs. The only turfs with a higher overlap priority is Cave Rock Turf and Mud Turf.
+
+If brought to SW, Floods can spawn on this turf.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Slimy Turf can be crafted and prototyped with 1 Cut Grass and 1 Foliage at Terra Firma Tamper in the Decorations Filter.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Slimy Turf Texture.png|Slimy Turf texture.
+Slimy Stand.jpg|Wolfgang standing on some placed Slimy Turf.
+Slimy Map.jpg|Slimy Turf is shown in a shade of green in the Map.
+</gallery>
+
+
+es:Suelo de baba
+Category:Items
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects
+vi:Slimy Turf

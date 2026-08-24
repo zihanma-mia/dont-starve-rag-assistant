@@ -1,0 +1,53 @@
+# Walter
+
+|survivability = Slim
+|start item dst =   &times;10
+|spawnCode dst = "walter"
+|sanity mult dst = 0 in darkness, when being near monster, structures and/or wearing clothes, 1 when being affected by magic, +6/min when being near Trees, up to -12/min when health is not full
+|item dst =           
+|damage dst = +10 when attacked by Bee Mob
+|hunger mult dst = -0.5× when Sleeping
+}}
+
+'''Walter''' is a Character exclusive to ''Don't Starve Together'' who was released on June 15, 2020 for free.<ref>[https://forums.kleientertainment.com/forums/topic/118568-dont-starve-together-may-qol-update/ Don't Starve Together - May QOL Update] Posted on May 28, 2020.</ref><ref>[https://forums.kleientertainment.com/forums/topic/118932-walter-woby-arrive-june-15th/ Walter & Woby Arrive June 15th!] Posted on June 10, 2020.</ref>
+
+  Origin 
+thumb|left|300px
+
+Walter's origin is shown in the animated short ''Constant Companion''. The Compendium summarizes the short:
+
+''The only thing that could ever rival Walter's love for the great outdoors was his fascination with monsters and mystery. Nothing captured his interest more than a spooky story heard over the radio or a local legend about an elusive cryptid.''
+
+''It was that pursuit of the unknown that eventually led him to the Constant. While searching for a man who Walter believed would have answers to his questions about a mysterious creature rumored to live in the woods, he instead came upon an abandoned cabin. The owner seemed to have left hastily, leaving all their belongings behind... including an odd radio that miraculously still seemed to be working. With curiosity getting the better of him he investigated the radio further, springing a trap that had lain dormant for years...''
+
+''Now finding himself trapped in the Constant, Walter has befriended another lost soul - a scruffy dog named Woby. Though much about her remains a mystery, Walter has vowed to one day return her to her rightful home (after all, returning lost dogs is the Pinetree Pioneer thing to do).''
+
+  Trivia
+In-Game 
+*Walter's voice sounds similar to an out of tune Bugle or a Blade of Grass whistle.
+*Upon eating Glommer's Goop or Tallbird Egg, Walter will sing a song. The melody comes from "Great Green Gobs of Greasy, Grimy Gopher Guts" with the lyrics fit to the ''Don't Starve'' universe.
+*Walter used to be immune to the insanity of the Dark Sword and the Night Armor. However, this was removed, as it wasn't intended for him to be immune to the effects of shadow magic.
+*In ''Rhymes With Play'' # 278, it was mentioned that Walter was originally designed with a gap tooth, but it was omitted due to being difficult to implement.
+* Walter's skull was found in the DST files as of May 6, 2021.
+
+Lore  
+*Walter's quotes for the Farm Plots and Mothling show that he has a mother who disliked his love of bugs and collected porcelain (Leaky teacup: "My mom would kill me if I cracked her fine china").
+*Some of Walter and Woodie's quotes for one another suggest that Walter is Canadian.
+*Many of Walter's quotes for a Wes player suggest that he has Coulrophobia.
+*Walter hates asparagus and figs, according to his quotes for them and their dishes.
+*In DST, Willow's quote for Watermelon used to be "I once knew a melon named Walter. He was a jerk." and it was changed to "But where's the firemelon?" as of the ''She Sells Sea Shells'' update. The same was done for her Grilled Watermelon quote which was changed from "Warm, sweet, juicy Walter." to "I made my own firemelon." These quotes were changed to avoid confusion over the new character.<ref name="2ndJoe">[https://forums.kleientertainment.com/forums/topic/66717-maxwell-memes-the-sequel/?do=findComment&comment=1337306 JoeW on the Forums]: "Yeah - it's a thing where they thought of the new name, then went back and looked to clear out anything that would coincide with the name... 
+Anyway. They don't know each other." Posted on May 28, 2020.</ref>
+**Willow's original Watermelon and Grilled Watermelon quotes mentioning Walter are still intact in Singleplayer.
+**Joe W further confirmed that Willow did not know Walter on the Klei forums.<ref>[https://forums.kleientertainment.com/forums/topic/118568-dont-starve-together-may-qol-update/page/4/?tab=comments#comment-1337185 JoeW on the Forums]: "That string is outdated on the Wiki, we changed it a while back. Willow did not know Walter". Posted on May 28, 2020.</ref><ref name="2ndJoe" />
+*Sometimes a message like this may appear during the loading screen in DST: "Walter's time in the Pinetree Pioneers has made him more prepared than most for surviving in the wilderness. Unfortunately, this is undermined somewhat by his blind fascination with monsters."
+Cultural References
+*His "Boy Detective" skin is possibly a reference to the character Angus McDonald from the podcast ''The Adventure Zone''. Angus is also known as a "boy detective" and wears a similar outfit. This was later confirmed by Klei artist Leira on a charity stream guest appearance.<ref>[https://www.youtube.com/watch?v=CbQCpQHiHj8&t=11495s Drawing Together ft. Leira at Klei | Robot Pizza Progress for TLC | STREAM VOD]</ref>
+*His "The Moonbound" skin and quote for it are reminiscent of ''Sailor Moon''.
+*His "Chatterbox" skin is reminiscent of Slappy from the book ''Night of the Living Dummy''.
+References
+
+
+vi:Walter
+ru:Уолтер
+ko:월터
+Category:Characters

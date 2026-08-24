@@ -1,0 +1,68 @@
+# Empty Bottle
+
+__TOC__
+  Shipwrecked 
+ (50%)   <br> ()<br>Ocean ()
+|spawnCode = "messagebottleempty"
+}}
+
+The '''Empty Bottle''' is an Item found in the ''Shipwrecked'' DLC. It is crafted from 3 Sand and requires an Alchemy Engine to be prototyped.
+
+  Usage 
+
+An Empty Bottle can be obtained randomly by using a Trawl Net in the Ocean, by reading a Message in a Bottle, or being dropped by Bottlenose Ballphins. It can also be found on Beaches and floating in the Ocean. It is used in a variety of crafting recipes.
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Don't Starve Together
+ 
+}}
+
+'''Empty Bottles''' are present in ''Don't Starve Together'', introduced in ''Return of Them''. One Empty Bottle is obtained after reading a Message in a Bottle.
+
+  Usage 
+
+Empty Bottles are used to trade with the Crabby Hermit. They can also be used to craft Growth Formula, which returns one empty bottle when used.
+
+Empty Bottles can be used on a blob from an Icker to obtain an Icker Jar. When using the Icker Jar to craft an Icker Preserve Kit, the Empty Bottle will be returned.
+
+
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+  Trivia 
+
+*Empty Bottles were introduced to ''Don't Starve Together'' in the ''She Sells Sea Shells'' update.
+
+
+
+es:Botella vacía
+pl:Pustka Butelka (DSS)
+Category:Non-Flammable
+Category:Ocean
+Category:Items
+Category:Naturally Spawning Objects
+Category:Resources
+Category:Refine Tab
+Category:Return of Them

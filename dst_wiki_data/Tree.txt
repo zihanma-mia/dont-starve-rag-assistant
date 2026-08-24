@@ -1,0 +1,31 @@
+# Tree
+
+'''Trees''' are common naturally spawning objects found in almost all biomes. They can be taken down with an Axe and they are primarily used as a source of Logs. The different types of trees are:
+
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="x128" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Evergreen.png|link=Evergreen|Evergreen
+Lumpy Evergreen.png|link=Lumpy Evergreen|Lumpy Evergreen
+Spiky Tree.png|link=Spiky Tree|Spiky Tree
+Mushtree.png|link=Mushtree|Mushtree
+Totally Normal Tree.png|link=Totally Normal Tree|Totally Normal Tree
+Birchnut Tree.png|link=Birchnut Tree|Birchnut Tree<br>
+Palm Tree.png|link=Palm Tree|Palm Tree<br> 
+Jungle Tree.png|link=Jungle Tree|Jungle Tree <br>
+Mangrove Tree.png|link=Mangrove Tree|Mangrove Tree<br> 
+Regular Jungle Tree.png|link=Regular Jungle Tree|Regular Jungle Tree <br>
+Ash Tree.png|link=Ash Tree|Ash Tree <br>
+Rainforest Tree.png|link=Rainforest Tree|Rainforest Tree <br>
+Claw Palm Tree.png|link=Claw Palm Tree|Claw Palm Tree<br> 
+Tea Tree.png|link=Tea Tree|Tea Tree<br> 
+Tuber Tree.png|link=Tuber Tree|Tuber Tree <br>
+Twiggy Tree.png|link=Twiggy Tree|Twiggy Tree <br>
+Sugarwood Tree Build.png|link=Sugarwood Tree|Sugarwood Tree <br>
+Lune Tree.png|link=Lune Tree|Lune Tree<br> 
+Lunar Mushtree.png|link=Lunar Mushtree|Lunar Mushtree<br> 
+File:Knobbly Trees short.png|Knobbly Tree<br> 
+File:Driftwood 3.png|Driftwood<br> 
+</gallery></div>
+
+
+fr:Arbre
+Category:Naturally Spawning Objects

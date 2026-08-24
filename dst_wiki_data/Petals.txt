@@ -1,0 +1,147 @@
+# Petals
+
+<br>(1%&times;3) <br>,  
+|soldBy = ( ( &times;1)<br> ( &times;1) )
+}}
+
+'''Petals''' are a Vegetable Food Item obtained by picking Flowers, which are commonly found in Grassland Biomes. They restore 5 Sanity when picked and 1 Health point when eaten. Like other vegetables, they can be fed to Pigs to produce Manure. No variant of petals may be used in a Crock Pot.
+
+Petals can be used to craft the Garland, a Headwear item which restores Sanity over time, the Whirly Fan which slows overheating when walking, and the Pretty Parasol which offers a little bit of rain protection. Petals are also used to decorate Wendy's Sisturn to activate its +25 Sanity / min aura, and increase the regeneration rate of Abigail's health pool. 
+
+ Dark Petals 
+<br>(1%&times;3) 
+}}
+
+Evil Flowers yield '''Dark Petals''' when picked, for a cost of 5 sanity.  A Tumbleweed has a 0.2% chance to have Dark Petals as any one of it's 3 items.  In  and , Dark Petals can be obtained by trading trinkets and meats at the Sunken Boat.  A Deconstruction Staff can be used on Nightmare Fuel (presumably dropped by a shadow creature and not constructed from Dark Petals) to yield Dark Petals, but this costs 1/4 Green Gem, 1/2 a Nightmare Fuel, and 20 sanity.
+
+Dark Petals drain 5 Sanity points when eaten (not affected by freshness).  4 can be used to craft one Nightmare Fuel at a Prestihatitator.  During the Hallowed Nights event in , one is required to craft the Psychosis Experiment.
+
+
+
+ Foliage 
+ × 1 24px|link=Hamlet)
+|spoil = 6 days
+|burnTime = 15/7.5 sec
+|droppedBy = <br>(1%&times;3) 
+|stack = 40
+|spawnCode = "foliage"
+}}
+
+'''Foliage''' is a Vegetable Food Item obtained by picking a Fern. Similar to Petals, Foliage can be eaten to restore 1 Health or used as fuel in a Campfire or Fire Pit. They can also be crafted into a Potted Fern.
+
+
+
+ Succulent 
+
+
+|stack = 40
+|spawnCode = "succulent_picked"
+}}
+
+'''Succulent''' is a Vegetable Food Item exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. They are obtained by picking a Succulent at the Oasis in the Desert Biome and can be used to craft Potted Succulents.
+
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' DLC, Tumbleweeds may drop Petals, Dark Petals, or Foliage when harvested.
+
+In the ''Shipwrecked'' DLC, Petals are used to craft Tropical Parasols and Floral Shirts. There also is a small chance to obtain them while spending Dubloons at the Slot Machine.
+
+In the ''Hamlet'' DLC, Petals can be bought for 1 Oinc at the Curly Tails Mud Spa in the Pig City. Foliage can be used as a crock pot ingredient, and counts as a Vegetable.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Petals can also be acquired by picking Roses. They are required to craft the Whirly Fan and Willow's Lighter. Gift Wraps are available to craft during the time of the Winter's Feast event.
+
+Succulents can be used to craft a Potted Succulent.
+
+Ghost Players have 50% of turning Petals into Evil Petals from haunting them.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Recipe 
+
+
+
+  Trivia 
+
+thumb|Old Foliage icon.
+*Dark Petals were added in ''A Little Rain Must Fall'' update.
+*Foliage used to be green when it was implemented in the ''It's not a Rock!'' update. 
+**Wilson's quote for Foliage was not changed in the update and still refers them as "Some leafy greens".
+***Wendy remarks this in DST with her quote for Ferns: "Wilson calls them 'greens'... but they're purple...".
+*Petals used to be required to craft a Floral Shirt in the ''Reign of Giants'' DLC. It was later changed to require Cactus Flowers instead.
+**However, in ''Shipwrecked'' worlds, Petals are used once again to replace Cactus Flowers, as they cannot be easily obtained.
+*Succulents were added in the ''Against the Grain'' update.
+
+  Gallery 
+
+<gallery>
+Foliage_Dried_Build.png|Unused dried Foliage texture.
+</gallery>
+
+
+__NOTOC__
+zh:Petals
+fr:Pétales
+vi:Cánh Hoa
+Category:Healing
+Category:Resources
+Category:Sanity Boost
+Category:Vegetables
+Category:Fuel
+Category:Sanity Loss
+Category:Flammable Objects
+Category:Perishables
+Category:Don't Starve Together
+Category:A New Reign

@@ -1,0 +1,44 @@
+# Pumpkin Lantern
+
+|ingredient1 = Pumpkin
+|multiplier1 = 1
+|ingredient2 = Fireflies
+|multiplier2 = 1
+|stack = Does not stack
+|durability = 10 (8) min  in Summer<br>(10 min in Spring and Autumn )<br>13 min 20 sec in Winter 
+|perk = Provides small amounts of light
+|spawnCode = "pumpkin_lantern"
+|description= Spooky illumination}}
+thumb|250px|Pumpkin Lantern glowing at night
+
+A '''Pumpkin Lantern''' or '''Jack o' Lantern''' is a stationary light source, though it can be carried in the inventory and (re)placed any time. It requires 1 Pumpkin and 1 Fireflies to craft and an Alchemy Engine to prototype. It only illuminates during dusk and night.
+
+The Pumpkin Lantern perishes (leaving nothing) after being on the ground for 10 minutes (1 ¼ game days) in Summer and after 13 minutes 20 seconds (about 1 ¾ game days) in Winter. Once on the ground, it can be picked up by pressing the Space Key at any time or by Left Mouse Button (LMB) while not having any tools or weapons equipped; otherwise, it will be attacked and smashed, leaving the Fireflies behind (which can be seen at night).
+
+ Reign of Giants
+In the ''Reign of Giants'' DLC, the Pumpkin Lantern lasts for 8 minutes in Summer, 10 minutes in Spring and Autumn, and 13 minutes 20 seconds in Winter.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', the Pumpkin Lantern lasts significantly longer, taking 42 minutes 40 seconds to perish in Summer, 53 minutes 20 seconds in Spring and Autumn, and 71 minutes 6 ⅔ seconds in Winter.
+
+During the Hallowed Nights, Pumpkin Lanterns will spawn around the Florid Postern and in Pig Villages. They can be picked up and moved as normal, and are only there for decoration. Additionally, Pumpkin Lanterns will last four times as long, taking 170 minutes 40 seconds to perish in Summer, 213 minutes 20 seconds to perish in Spring and Autumn, and 284 minutes 26 ⅔ seconds in Winter.
+
+ Trivia
+*Upon examining the Pumpkin Lantern, Maxwell says, "Why hello, Mr. Crane." This is a reference to Ichabod Crane from Washington Irving's ''The Legend of Sleepy Hollow''.
+* Before the ''Hungry for Your Hunger'' update, players were able to "murder" Pumpkin Lanterns in the inventory to retrieve its ingredients.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+
+Halloween 2020 Event Composite Pumpkin Lantern.jpg|A composite image of a Pumpkin Lantern made from submissions to the Klei Halloween 2020 event.
+
+</gallery>
+
+
+fr:lanterne citrouille
+zh:南瓜灯笼
+Category:Science
+Category:Light Sources
+Category:Light Tab
+Category:Light Sources Filter
+Category:Limited use

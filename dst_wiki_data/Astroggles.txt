@@ -1,0 +1,33 @@
+# Astroggles
+
+|perk = Lets players see through Moonstorms and Sandstorms.<br/>Shows the location of Wagstaff in the Moonstorm.
+|durability = 1 day
+|stack = Does not stack
+|spawnCode = "moonstorm_goggleshat"
+|description = Utilize potato eyes to see through storms.}}
+
+The '''Astroggles''' is a craftable item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It requires 2 Moon Shards and 1 Potato to craft. A Sewing Kit repairs 100% of its durability. The Rare Blueprint required to craft the Astroggles will be given to players by Wagstaff the first time they enter a Moonstorm. The durability of Astroggles is restored by 10% each time a Moongleam crackles with electricity near one, whether it is on the floor, or on a player carrying or wearing one.
+
+When walking in a Sandstorm or Moonstorm while wearing Astroggles, the character will not be slowed down and the visual effects that are limiting the player's field of view will be largely reduced.
+
+While wearing Astroggles in a Moonstorm, a directional indicator will be visible that points to Wagstaff's current location if he is nearby, similar to those shown for other players.
+
+  Tips 
+
+* It may be desirable for a player to bring two Astroggles and switch them out periodically, as being shocked by a Moongleam restores the durability of ''all'' Astroggles in a player's inventory.
+** Alternatively, bring Desert Goggles along because of its 10x longer durability (using Astroggles to find Wagstaff, and switching to Desert Goggles otherwise).
+
+  Trivia 
+* The Astroggles was introduced in the ''Eye of the Storm'' update.
+
+  Gallery 
+<gallery>
+RWP280 Astroggles Concept Art1.png|Astroggles Concept Art from ''Rhymes With Play'' #280.
+RWP280 Astroggles Concept Art2.png|Astroggles Concept Art from ''Rhymes With Play'' #280.
+</gallery>
+
+
+Category:Return of Them
+vi:Astroggles
+Category:Hats
+Category:Equipable Items

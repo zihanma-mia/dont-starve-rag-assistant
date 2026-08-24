@@ -1,0 +1,20 @@
+# Fur Tuft
+
+(periodically)
+|stack = 40
+|spawnCode = "furtuft"
+|burnTime = 90/45 sec}}
+
+'''Fur Tuft''' is an Item dropped periodically by the Bearger in ''Don't Starve Together''. Additionally, the Bearger has a 20% chance to drop three Fur Tufts each time it uses its Ground Pound attack. It is used to craft Thick Fur, or as Campfire fuel. Fur Tufts left on the ground will eventually blow away similar to Ashes.
+
+ Usage
+
+
+
+
+
+es:Mechón peludo
+Category:Fuel
+Category:Flammable Objects
+Category:Boss Dropped Items
+Category:Mob Dropped Items

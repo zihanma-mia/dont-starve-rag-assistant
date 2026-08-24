@@ -1,0 +1,46 @@
+# Humble Lamb Idol
+
+()
+|filter=
+|dst = 1
+|spawnCode = "cotl_tabernacle_level1"<br>"cotl_tabernacle_level2"<br>"cotl_tabernacle_level3"
+}}
+<tabber>
+|-|Humble (Lit)=
+
+|-|Improved (Lit)=
+
+|-|Immaculate (Lit)=
+
+</tabber>
+The '''Humble Lamb Idol''' is a craftable Structure exclusive to ''Don't Starve Together'', introduced in the Cult of the Lamb Crossover update. It requires 10 Rocks and 2 Logs to be crafted, requiring the rare Blueprint obtained by Antlion when contributing a Red Crown, that have chance to be dropped from a Crumpled Package fished from the Lake in Oasis during summer. When placed, it can be upgraded with more materials. It requires 5 Cut Stone and 1 Log to be upgraded to an '''Improved Lamb Idol''' and 10 Gold Nuggets, 10 Cut Stone and 1 Log to be upgraded to an '''Immaculate Lamb Idol'''.
+
+The Lamb Idols are working like a Fire Pit, but also provide sanity over time when standing close to it. With every upgrade the maximum fuel capacity and sanity aura is improved:
+
+{| class="article-table"
+|-
+! Level !! Fuel Capacity !! Sanity Aura
+|-
+| Humble || 120 seconds || +3/min
+|-
+| Improved || 240 seconds || +4.6/min
+|-
+| Immaculate || 480 seconds || +12/min
+|}
+
+  Trivia 
+
+*In fact, the values for the sanity aura of the Lamb Idols are higher (6.25, 10 and 25), but as the Lamb Idols have a big hitbox, the players can't get close enough to the center of these structures to reach the maximum sanity aura.
+
+
+Category:Don't Starve Together
+Category:Warmth
+Category:Light Sources
+Category:Light Sources Filter
+Category:Cooking Filter
+Category:Winter Items Filter
+Category:Structures
+Category:Non-Flammable
+Category:Sanity Boost
+Category:Rare Blueprint Exclusive
+Category:Cult of the Lamb Crossover

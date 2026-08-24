@@ -1,0 +1,30 @@
+# Safe
+
+The '''Safe''' is a structure added in The Gorge event. Almost identical to the chest: it has 9 slots for items, characters can transfer things from the safe to the inventory only next to it, etc. The main difference is that there are locked safes (and most of them), which must first be opened with a Key.
+
+Initially, there are four safes on the map, 1 unlocked and 3 locked. The unlocked one is located near the starting area, for more convenient storage of ingredients and livestock. Locked safes are located in the area of ​​the destroyed city, near the salt ponds. Such safes contain silver dishes (which is characteristically indicated by a plate with a Sapphire Medallion) and roomy kitchen utensils, which prompts the opening of the safes. Initially it may appear that there are only two locked safes marked with a sign, but players may notice another one behind a broken van on the way to the Mealing Stone.
+
+The contents of locked safes change every match, but there is always one of three sets in the safe (they are not repeated per match).
+
+Safes are one of the key points of the game, with their help you can get a lot of useful things.
+
+Item sets in safes
+'''First safe:'''
+link=Servingx3 link=Large Casserole Dish link=Serving
+
+'''Second safe:'''
+link=Serving link=Large Cookpot link=Servingx2
+
+'''Third safe:'''
+link=Serving link=Serving link=Syrup Pot link=Tree Tapping Kitx3
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+File:Safe Unlocked.png|Unlocked safe
+File:Safe unlocking animation.gif|Safe unlocking animation
+File:Safes images.png|Safes in the game
+File:Safe Profile Icon.png|Safe profilicon
+File:Safe Icon.png|Unused map icon
+</gallery>
+
+Category:Events

@@ -1,0 +1,18 @@
+# Antcomb Home
+
+|sanitydrain =
+|sanitybonus =
+|perk =
+|resources =  x3, 
+|spawns = 
+|durability =
+|renew =
+|biomes = Mant Hill
+|spawnCode = "antcombhome"
+}}
+
+
+'''Antcomb Homes''' are structures exclusive to the ''Hamlet'' DLC. They are found in some passageways of Mant Hills. They spawn Mant larvae which develop quickly into adult Mants. They can be hammered for Honey and a Honeycomb.
+
+
+vi:Antcomb Home

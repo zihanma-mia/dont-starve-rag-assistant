@@ -1,0 +1,32 @@
+# Shattered Spider Hole
+
+|resources =   '''&times;1-2''' '''&times;1-2''' '''25%''' 
+|renew = yes
+|biome = Lunar Forest<br>Rocky Beach
+|spawnCode = "moonspiderden"
+|spawns = 
+}}
+
+A '''Shattered Spider Hole''' is a naturally occurring Structure, exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''. It spawns Shattered Spiders. As opposed to a regular Spider Den, a Pickaxe is used to break it down, and it provides Rocks, Silk, Moon Shards, and Moon Rocks.
+
+Shattered Spider Holes go through three growth stages, containing 2, 3 and 4 Shattered Spiders, respectively. They are found exclusively in the Lunar Forest and Rocky Beach Biomes on the Lunar Island.
+
+If a '''Spider Queen''' is killed during a '''Full Moon''', her corpse will transform into a '''Shattered Spider Hole''' instead of disappearing. This provides an alternative method of obtaining Shattered Spider Holes outside of their natural generation on Lunar Island.
+
+  Trivia 
+* The Shattered Spider Hole was introduced in the ''Turn of Tides'' update.
+* The Shattered Spider hole appears to be a Spider Queen that has been encased in Moon Rock. Additionally, it appears that the Queen is still alive, as the legs can be occasionally seen to twitch.
+ Gallery
+<gallery>
+Spidytwitch.gif|Shattered Spider Hole's Animation
+</gallery>
+
+
+vi:Shattered Spider Hole
+Category:Return of Them
+Category:Naturally Spawning Objects
+Category:Mob Spawning Entities
+Category:Mineable Objects
+Category:Mob Housing
+Category:Spiders
+Category:Non-Renewable

@@ -1,0 +1,70 @@
+# Tables
+
+__TOC__
+
+ Round Wooden Table / Square Wooden Table
+
+|tier = 10
+|perk = Decoration Items can be placed on the table.
+|dst = 1
+|spawnCode = "wood_table_round"<br>
+"wood_table_square"
+}}
+<tabber>
+|-|Empty=
+
+|-|Decorated=
+
+|-|Burnt=
+
+</tabber>
+The '''Round Wooden Table''' and '''Square Wooden Table''' are craftable Structures exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. They can be crafted in the Decorations Filter or Carpentry Filter with 2 Boards and 1 Rope when standing close to a Sawhorse.
+
+ Stone Round Table / Stone Square Table 
+
+|tier = 10
+|perk = Decoration Items can be placed on the table.
+|dst = 1
+|spawnCode = "stone_table_round"<br>
+"stone_table_square"
+}}
+<tabber>
+Empty=
+
+|-|Decorated=
+
+</tabber>
+The '''Stone Round Table''' and ''' Stone Square Table''' are craftable Structures exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. They can be crafted in the Decorations Filter with 3 Cut Stone and 2 Ropes when standing close to an upgraded Sawhorse.
+
+Unlike the wooden tables, stone tables cannot burn.
+
+
+  Usage 
+
+The following Items from the Decorations Filter can be placed on tables:
+
+
+
+
+
+
+
+
+  Trivia 
+
+* The Wooden Tables were introduced in the ''Host of Horrors'' update.
+* The Stone Round Table and Stone Square Table were added in the ''Depths of Duplicity'' update.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Burnt Round Wooden Table.png|Burnt Round Wooden Table
+Burnt Square Wooden Table.png|Burnt Square Wooden Table
+</gallery>
+
+
+Category:Don't Starve Together
+Category:Structures
+Category:Flammable Objects
+Category:Non-Flammable
+Category:From Beyond

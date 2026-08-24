@@ -1,0 +1,45 @@
+# Caviar
+
+'''Caviar''' is a Food Item exclusive to the ''Shipwrecked'' DLC. It is cooked in the Crock Pot by adding 1 Vegetable and 1 Roe. Alternatively, 3 Cooked Roe can be used. It takes 40 seconds to cook and 10 Days to spoil.
+
+When consumed, it restores 3 , 12.5 , and 33 . 
+
+Caviar cannot be used to trade with the Yaarctopus.
+
+  Prerequisites 
+
+* Requires: link=Roe <big>or</big> link=Roe
+* Requires: link=Vegetable
+
+  Recipe 
+
+
+
+
+ Examples 
+
+
+
+
+
+  Trivia 
+
+* Caviar was added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+DS Shipwrecked Home Sea Home Update.png|Caviar as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+
+
+fr:Caviar
+ru:Засоленная икра
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

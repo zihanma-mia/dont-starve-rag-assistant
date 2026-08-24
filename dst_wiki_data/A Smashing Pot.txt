@@ -1,0 +1,44 @@
+# A Smashing Pot
+
+|resources = ''See Below''
+|renew = No
+|biome = Rainforest, Ancient Pig Ruins
+|image = <gallery>
+A Smashing Pot.png|Normal
+Destroyed A Smashing Pot.png|Destroyed
+</gallery>
+|spawnCode = "smashingpot"}}
+
+'''A Smashing Pot''' is a naturally spawning decoration exclusive to the ''Hamlet'' DLC. They are found both in the Rainforest Biome and in the Pig Ruins, usually in groups. They take two hits with a Hammer to be destroyed, and drop 0-2 Items on destruction.
+
+Smashed pots will leave debris in their place that can't be removed.
+
+The following table lists the items that A Smashing Pot can drop, as well as the chances of doing so:
+{| class="article-table"
+!Drop Chance
+!Items
+|-
+|15%
+|
+|-
+|7%
+| 
+|-
+|4%
+|
+|-
+|2%
+|
+|-
+|0.9%
+|
+|-
+|0.2%
+|
+|}
+
+
+vi:A Smashing Pot
+Category:Non-Renewable
+Category:Resources
+Category:Naturally Spawning Objects

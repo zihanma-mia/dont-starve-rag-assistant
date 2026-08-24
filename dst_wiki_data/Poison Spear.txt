@@ -1,0 +1,43 @@
+# Poison Spear
+
++12 poison damage over 2 minutes (1 damage every 10 seconds).
+|durability = 150 Uses
+|ingredient1 = Spear
+|multiplier1 = 1
+|ingredient2 = Venom Gland
+|multiplier2 = 1
+|tab = Fight
+|tier = 1
+|droppedBy =  
+|perk = Poisons target.
+|stack = Does not stack
+|ds = 1
+|spawnCode = "spear_poison"
+}}
+
+The '''Poison Spear''' is a craftable Weapon exclusive to the ''Shipwrecked'' DLC. Like the Spear, it deals 34 damage, but also poisons the target on hit. The poisoned target will receive 1 damage every 10 seconds for 2 minutes, so 12 total poison damage are added. When a target is poisened, it cannot be poisoned again, so the poison damage cannot be accumulated or extended.
+
+Poisoned enemies move slower, attack less often, and deal less damage. However, the Food Items that drop from poisoned enemies will have their freshness reduced to 50%.
+
+  Tips 
+
+* The Poison Spear is a useful melee weapon in killing Prime Apes as it slows their movement speed on each hit.
+* Because of its ability to slow down and weaken enemies, this weapon is excellent against Bosses like the Tiger Shark; or in ''Reign of Giants'' linked worlds, against the Dragonfly due to her fast attack period, making it safer to land a hit and kite while she's poisoned.
+*Loaded into a Spear Gun, the Poison Spear makes a great first strike against a Blue Whale/White Whale. The spoilage penalty on loot will not apply and the whale will move and attack much slower.
+* The Sealnado is not affected by Poison.
+
+  Trivia 
+
+thumb|right|Old icon.
+* Prior to the ''Hang Ten'' update, the Poison Spear's icon looked just like a regular Spear with its tip being green.
+* Like in every other case, crafting does not consider durability of an item, making a 1% Spear just as good as a 100% one, effectively letting the player use a spear almost twice as long.
+
+
+Category:Fight Tab
+Category:Weapons
+Category:Melee Weapons
+Category:Venomous
+Category:Limited use
+Category:Non-Flammable
+Category:Science
+Category:Equipable Items

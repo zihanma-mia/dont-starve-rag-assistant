@@ -1,0 +1,34 @@
+# JIMBO
+
+JIMBO is a set piece in Don't Starve Together that allows players to start a game similar to poker. It emits light, enough to keep Charlie away. The player can score points and if the player scores too little points or leaves the game while playing, they will receive a penalty. If they finish a game with enough points, they will receive a reward instead. 
+
+ How to play 
+To play the game:
+
+# Pick a Joker: Players have to choose one Joker from the 3 options. They can exit and reopen the game menu to reroll the Jokers. Exiting the game after it has started will spawn hostile Monsters.
+# Discard: Player can choose which cards to discard and draw new cards. This can be done twice.
+# Evaluate and Reward: JIMBO calculates the number of Chips and gives something based on the score.
+
+<120 points rewards hostile mobs. 4 Killer Bees, 2 Hounds, or 3 Spiders. 
+
+Between 120 and 149 gives minor supplies, one Twig and one Cut Grass.
+
+Between 150 and 199 gives refined supplies, one Cut Stone and one Rope.
+
+Between 200 and 399 gives 2 Bananas
+
+Between 400 and 599 gives 2 Banana Pops.
+
+Between 600 and 999 gives 2 Gold Nuggets.
+
+Between 1000 and 1399 gives 8 Gold Nuggets.
+
+1400 or higher gives 12 Gold Nuggets, 1 Red Gem, 1 Blue Gem and 1 Purple Gem
+
+It spawns with Cards that can be collected and put into a deck of cards.
+
+  Gallery 
+<gallery>
+File:Jimbo setpiece.jpg|JIMBO setpiece with berry bushes and 3 cards
+File:Jimbo screen.jpg|UI screen when interacting with JIMBO
+</gallery>It is a collab with the game, Balatro, who has done the same thing, adding a Don't Starve skin simply called "Don't Starve" in the Friends of Jimbo 3 update.

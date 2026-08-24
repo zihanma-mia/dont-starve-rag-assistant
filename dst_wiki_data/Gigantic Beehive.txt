@@ -1,0 +1,37 @@
+# Gigantic Beehive
+
+49% 1% ()
+|spawns = 
+|biome = Grasslands
+|spawnCode = "beequeenhivegrown"}}
+
+The '''Gigantic Beehive''' is a naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It can be found in the Grasslands along with other Beehives. It looks similar to a normal beehive, but much larger in size. The Bee Queen resides within, and Hammering it repeatedly will spawn her.
+
+A stream of Honey flows out of the hole near the top, and hammering the Gigantic Beehive will reduce the size of the stream. Each hammering has a 49% chance of dropping 1 Honey and a 1% chance of dropping 1 Honeycomb onto the ground, which can be picked up. Honey can be repeatedly harvested until the stream is gone, without spawning the Bee Queen. Every 120 seconds, the honey stream will grow, and can be hammered again to receive more Honey. Care is to be taken, as hammering too much will spawn the Bee Queen, even when the player has no intention of summoning it.
+
+When destroyed, the Gigantic Beehive will become a Honey Patch, which cannot be walked on. It will regenerate in 20 days, which also makes Honeycomb renewable. As it is growing, the Gigantic Beehive will have two extra growth stages, each called the Somewhat Gigantic Beehive. Each character has a different quote for a Somewhat Gigantic Beehive.
+
+  Trivia 
+* The Gigantic Beehive was added in the ''Cute Fuzzy Animals'' update.
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Wigfrid and Gigantic Beehive.png|Wigfrid standing next to a Gigantic Beehive.
+Stage 1 Gigantic Beehive.PNG|Gigantic Beehive stage 1.
+Stage 2 Gigantic Beehive.PNG|Gigantic Beehive stage 2. Notice the honey starts to drip out.
+Stage 3 Gigantic Beehive.PNG|Gigantic Beehive stage 3.
+Stage 4 Gigantic Beehive.PNG|Gigantic Beehive stage 4. The maximum amount of honey that can drip out.
+Gigantic_Beehive_Hole.png|The honeycomb-shaped hole, or Honey Patch, left behind by the destroyed Gigantic Beehive.
+Gigantic_Beehive_Growing_1.png|A Somewhat Gigantic Beehive (stage 1).
+Gigantic_Beehive_Growing_2.png|A Somewhat Gigantic Beehive (stage 2).
+Gigantic_Beehive_Full.png|A Gigantic Beehive with maximum honey.
+Sticky Honeycomb.png|The old version of the Honey Patch.
+Gigantic_Beehive_Trailer.jpg|The Gigantic Beehive, as seen in the ''A New Reign: Part 2'' trailer.
+</gallery>
+
+
+vi:Gigantic Beehive
+Category:Mob Housing
+Category:Mob Spawning Entities
+Category:A New Reign
+Category:Naturally Spawning Objects

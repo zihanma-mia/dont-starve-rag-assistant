@@ -1,0 +1,287 @@
+# Character-Specific Items
+
+Character-Specific Items are items that can only be acquired by playing as a specific character. In the single-player game, some of these items will despawn if the player switches to a different character. This does not happen in Don't Starve Together. The tables below list these items, whether they can be crafted, whether they are renewable without switching back to the character, whether they despawn while playing as a different character, and which character and DLC they are from.
+
+ Don't Starve With DLC's 
+{| class="sortable fandom-table"
+!Item
+!Name
+!Craftable?
+!Renewable?
+!Despawns
+!Character
+!DLC
+|-
+|File:Willow's Lighter.png
+|Willow's Lighter
+|No
+|No
+|Yes
+|
+|
+|-
+|File:Abigail's Flower.png
+|Abigail's Flower
+|No
+|No
+|Yes
+|
+|
+|-
+|File:Birds of the World.png
+|Birds of the World
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Applied Horticulture.png
+|Applied Horticulture
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Sleepytime Stories.png
+|Sleepytime Stories
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:On Tentacles.png
+|On Tentacles
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:The End is Nigh.png
+|The End is Nigh
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Joy of Volcanology.png
+|Joy of Volcanology
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Lucy the Axe.png
+|Lucy the Axe
+|No
+|No
+|Yes
+|
+|
+|-
+|File:Pile o' Balloons.png
+|Pile o' Balloons
+|No
+|No
+|Yes
+|
+|
+|-
+|File:Codex Umbra.png
+|Codex Umbra
+|No
+|No
+|Yes
+|
+|
+|-
+|File:Spectoggles.png
+|Spectoggles
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Infroggles.png
+|Infroggles
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Visor.png
+|Visor
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Fryfocals.png
+|Fryfocals
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Telebrella.png
+|Telebrella
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Battle Helm.png
+|Battle Helm
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Battle Spear.png
+|Battle Spear
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Shamlet Mask.png
+|Shamlet Mask
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Surfboard.png
+|Surfboard
+|Yes
+|Yes
+|Yes
+|
+|
+|-
+|File:Portable Crock Pot.png
+|Portable Crock Pot
+|No
+|No
+|Yes
+|
+|
+|-
+|File:Chef Pouch.png
+|Chef Pouch
+|Yes
+|Yes
+|Yes
+|
+|
+|-
+|File:Monster Tartare.png
+|Monster Tartare
+|No
+|Yes
+|No
+|
+|
+|-
+|File:Mussel Bouillabaise.png
+|Mussel Bouillabaise
+|No
+|Yes
+|No
+|
+|
+|-
+|File:Sweet Potato Souffle.png
+|Sweet Potato Souffle
+|No
+|Yes
+|No
+|
+|
+|-
+|File:Fresh Fruit Crepes.png
+|Fresh Fruit Crepes
+|No
+|Yes
+|No
+|
+|
+|-
+|File:Lucky Hat.png
+|Lucky Hat
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Poison Balm.png
+|Poison Balm
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Bramble Husk.png
+|Bramble Husk
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Bramble Trap.png
+|Bramble Trap
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Compost Wrap.png
+|Compost Wrap
+|Yes
+|Yes
+|No
+|
+|
+|-
+|File:Pew-matic Horn.png
+|Pew-matic Horn
+|No
+|No
+|Yes
+|
+|
+|-
+|File:Navigadget.png
+|Navigadget
+|No
+|No
+|Yes
+|
+|
+|-
+|File:Silver Necklace.png
+|Silver Necklace
+|No
+|No
+|Yes
+|
+|
+|}
+Some items have a notable utility when used by other characters. Maxwell can read books that were crafted by Wickerbottom. All of Wagstaff's items and structures can be used by any character, though any of the headwear will cause any other character to be nearsighted as Wagstaff is without such items equipped. Stockpiling Battle Helms and Battle Spears as Wigfrid may be helpful for other characters. This also applies to Wormwood for all of his items except for the Compost Wrap. Crock Pot recipes that can only be made with Warly can be saved for consumption on other characters. Woodlegs' special items are particularly notable because both the Lucky Hat and The "Sea Legs" can be used to their full utility on any character as well as both being able to be repaired (Sewing Kit for the hat and Boat Repair Kit/Sea Yard for the boat).

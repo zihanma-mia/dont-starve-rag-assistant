@@ -1,0 +1,124 @@
+# Frog
+
+'''Frogs''' are hostile animals that spawn from green Ponds during the day and occasionally from Tumbleweeds when picked.
+
+Frogs are normally slow-moving, but if the player (or any other mob) gets too close, they will become aggressive and begin to chase at a considerable speed. When a Frog is attacked while there are other Frogs in the vicinity (a radius that extends beyond the player's screen), they will all turn hostile and attack, much like Beefalo will. Frogs attack with their long tongues, dealing 10 damage. A successful hit by their tongue will knock off the player's  out of the inventory and onto the ground. If there is a stack of the affected items, only one will be knocked out.
+
+At dusk, Frogs will return to their pond, making this an ideal time to fish. They take one blast from the Ice Staff to be frozen and cannot be set on fire but are not immune to fire damage. They drop Frog Legs when killed. Frogs do not spawn in Winter because their ponds are frozen, and they are rarely found in Marshes due to Mosquitoes having their own type of Ponds there.
+
+In the Hamlet-compatible worlds, Frogs can be set on fire. In DST, Frogs are neutral with Wurt as well as other Merms.
+
+ Hunting 
+Unlike many other small animals, Frogs cannot be stunlocked and will continue attacking their enemy. This means that to kill a Frog without taking damage, the player must run in, attack, and run out again quickly while the Frog attacks, known as kiting. It is best to attack a Frog while it is still recovering in its tongue lashing animation (attack), and run back. However, be aware that when multiple Frog Ponds are present an often overwhelming number of Frogs will give chase after attacking one of them. Frogs can see when their brethren are being attacked from more than half a screen away (so they can chase the player from off screen). After fleeing from the Frogs for a large enough distance, the Frogs will lose interest and hop back to their pond(s).
+
+The safest method is to build a wall enclosing at least a single pond. The size of the area would be at least four by four berry bushes. Then a player can trap a Rock Lobster inside a wall (preferably stone) and close the entrance so that it cannot walk away. Frogs will attack the Rock Lobster during the daytime, which will defend itself, killing the Frogs. The player can loot the Frog legs afterward.
+
+An alternative - and far safer - hunting method involves using a Trap; placing the trap on the ground between the Frog and the character will cause the animal to hop into it when trying to attack, killing it and producing Frog Legs when the trap is picked up. A quick and aggressive trick with a trap can be done by dropping it right beside a Frog landing from a hop, then walking back, which will immediately catch it without any retaliation. Frogs will occasionally leap over placed traps.
+
+Another way to hunt Frogs is placing some Pig Houses near the pond and collect loot. This method tends to yield fewer Frog legs because the Pigs will eat them, but it will yield extra Pig Skins and Meats if the number of Frogs is high enough.
+
+Frogs will only take a single item from the character's first slot, so a good strategy is to put a stack of something that isn't too useful (e.g. rot) in the first inventory slot. The player won't have to worry about losing valuable items when hit by a Frog
+
+Below is the number of hits it takes with each weapon to kill Frogs when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" |
+! sab="478" | 
+
+  
+
+ 
+! sab="479" | 
+
+ 
+
+ 
+! sab="480" |
+! sab="477" |
+! sab="477" |
+! sab="481" | 
+
+ 
+
+ 
+! sab="482" |
+
+
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''Immune'''
+| sab="506" |'''24'''
+| sab="509" |'''8'''
+| sab="512" |'''6'''
+| sab="515" |'''4'''
+| sab="518" |'''3'''
+| sab="518" |'''2-4'''
+| sab="518" |'''2 or 3'''
+| sab="521" |'''2'''
+| sab="524" |'''1'''
+|}
+
+Frog Rain
+In any Adventure Mode world with Rain, heavy rainfall can rain Frogs. "A Cold Reception" has the most frequent rain and therefore the highest chances of Frog Rain. This can be dangerous, since there is very little area to run once Frogs begin raining. It is easy to be killed by getting close to any of them and having them all become aggressive at once. A Miner Hat is recommended for Night travel as it gives a bigger radius of Light than a Torch, to see Frogs in the area, and it's recommended to be wary of areas with a lot of objects, since there may be Frogs behind them.
+
+Staying near campfires during night is not recommended because the player will not have a large area to flee from the frogs. Try to have one torch for emergency.
+
+Frogs from rain do not despawn, so they must be killed to make them go away. At night, rained Frogs do not go to sleep, but they become idle, standing in place until morning comes.
+
+It is advisable to lead these Frogs to nearby mobs such as Beefalo in heat, Guardian Pigs or Killer Bee Hives (if there are any nearby) to eliminate them for the purpose of looting Frog Legs. However, it is also advisable to take extreme caution since these mobs are also hostile to the player.
+thumb|218x218px
+In the event that these mobs at a disposable surrounding area is far too hostile to remain productive, an effective strategy is to place regular Traps throughout the base and surrounding area. The Frogs are immediately killed once they get near enough to the Traps.
+
+ Reign of Giants
+In the ''Reign of Giants'' DLC, Frog Rain can occur in Sandbox Mode as well as Adventure Mode, often accompanying the heavy rain of Spring. The number of Frogs spawned during Frog Rain also increases over time, with a smaller number towards the beginning.
+
+ Don't Starve Together
+In ''Don't Starve Together'' Frogs spawned by Frog Rain will sleep during the night. When attacked, the Frog will wake up, causing the other Frogs in range to wake up a few seconds later and hunt the character. But they will lose aggro fast and fall asleep again.
+
+ Tips 
+
+* Frogs from a frog rain can easily kill a Moose/Goose without intervention from the player, although many frogs will die in the process.
+
+ Trivia
+*Frogs will Sleep forever if a Pan Flute is used on them.
+*Frogs can hit Krampus or other item-holding mobs and knock items out of their inventory.
+*Frog Rain might be a reference to the biblical story of Moses, in which Egypt was plagued by millions of frogs. There have also been many real-life reports of Frog Rains, likely due to them being sucked into the sky by waterspouts and deposited inland.
+*''Don't Starve'' Frogs resemble real-life South American Horned Frogs in both appearance and aggression. South American Horned Frogs are capable of lifting items greater than their own body weight with their tongues; they also have teeth-like bony protrusions for biting large animals such as humans.
+*Frogs can get stuck on a pond's edge during winter. They will keep trying to jump towards their pond, unless they're disturbed by another creature.
+*There are unimplemented, yet fully functioning Poison Frogs in the game files of the ''Shipwrecked'' DLC.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Frozen Frog.PNG|A frozen Frog.
+Raining-frogs.png|Frog rain in Adventure Mode. The camp and surroundings are inundated with Frogs.
+Frogponds small.jpg|Area with Frog Ponds on the map.
+Mosquito Pond and Frog Pond.png|Frog Pond (right) and Mosquito Pond (left).
+Dead Frog.png|A dead Frog.
+Sleeping Frog.png|Sleeping Frog.
+Frog Attack.png|Frog attacking with its tongue.
+Frog Farming.png|An example of Frog farming.
+Gfrog.png|A glitched Frog.
+Art Stream 92 Wurt.png|Frogs surrounding Wurt as seen in a drawing from Art Stream # 92.
+Art Stream 100 Frogs-Frog Rain.png|A Frog Rain pouring over Wes as seen in a drawing from Art Stream # 100.
+moose goose fight.png|Frogs from a frog rain fighting against a Moose/Goose.
+</gallery>
+
+
+
+__NOTOC__
+Category:Mobs
+Category:Animals
+Category:Hostile Creatures
+Category:Surface Creatures
+Category:Summer
+Category:Diurnals
+Category:Non-Flammable
+
+pl:Żaba
+fr:Grenouille
+ru:Лягушка
+zh:青蛙

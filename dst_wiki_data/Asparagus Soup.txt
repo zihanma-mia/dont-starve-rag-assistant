@@ -1,0 +1,39 @@
+# Asparagus Soup
+
+'''Asparagus Soup''' is a Crock Pot dish introduced in the ''Hamlet'' DLC. It requires at least one raw or cooked Asparagus, and at least another 0.5 Vegetables. Asparagus Soup takes 10 seconds to cook and restores 20 Health, 18.75 Hunger and 5 Sanity when eaten.
+
+  Don't Starve Together 
+
+Asparagus Soup is also included in ''Don't Starve Together''. However, it requires more Vegetables (1.5). Filler cannot be Meats or Inedible. Using Ice will result in Vegetable Stinger.
+
+  Prerequisites 
+
+* Requires: link=Asparagus
+* Requires: link=Vegetables
+* Excludes: link=Meats ( only)
+* Excludes: link=Inedibles ( only)
+
+  Recipe 
+
+
+
+
+ Examples 
+
+
+
+
+
+  Trivia 
+
+right
+* Asparagus Soup was introduced to ''Don't Starve Together'' in the Warly Character Update.
+* During the Pig Fiesta event in ''Hamlet'', Asparagus Soup takes on a more festive appearance.
+
+
+__NOTOC__
+vi:Súp Măng Tây
+Category:Crock Pot Recipes
+Category:Perishables
+Category:Healing
+Category:Sanity Boost

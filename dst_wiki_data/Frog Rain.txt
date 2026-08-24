@@ -1,0 +1,36 @@
+# Frog Rain
+
+alt=World settings icon.|thumbFrog Rain may happen during the Rain, spawning 1 Frog every 0.1-2 seconds, within 60m of the player. This is an opportunity to obtain 40-100 Frogs Legs.
+
+ Occurrence 
+They may happen In the "A Cold Reception" and "The Game Is Afoot" chapters in Adventure Mode. 
+
+This also has 16% chance to happen during Spring rain. The occurrence is decided at the start of the rain. The Frogs only start raining when the rain is heavier. The Frogs rain while the precipitation is above 5.5 and the Moisture Ceiling is above 2500.
+
+ Strategy 
+Attacking the frogs individually is generally not advisable as the Frogs spawn too fast to be killed, resulting in them stacking up, stunlocking and looting the player. 
+
+ Luring to other mobs 
+The Frogs can be lured to various mobs, among which are Beefalo and Moose. There are also options like Pig, Bunnyman, The luring strategy is especially good in that it also generate loot from the other mobs the Frogs may kill.
+
+The Frogs can be lured to a Beefalo herd. Move to a Beefalo herd as soon as a frog rain starts. Beefalos are in heat during Spring and will attack the Frogs. If the Beefalo herd is small, a large number of Frogs may end up winning the fight. While the Beefalos are in heat, a Beefalo Hat should be worn when picking up the Frog Legs to prevent Beefalos from attacking. Be careful about having tamed Beefalo or Beefalo being tamed, especially if they are alone, as they can be killed by Frogs.
+
+The Frogs can be lured to a Moose. Run to a Moose or Mosling as soon as a frog rain starts. Frogs are hostile to Moose and Mosling and hence frogs themselves can start the fight. Frogs from a single player have a good chance of killing the Moose and Moslings. Moslings may be restarting rain when they attack, and if the Frog rain did not end when the rain is restarted, Frog rain will reoccur when the rain is heavy, when the precipitation is more rate 5.5.
+
+ Using area damage or effect 
+Characters such as Wendy and Woodie have frequent area damage to kill mass Frogs.
+
+Abigail can also deal with a large number of Frogs, but it doesn't take long until she's overwhelmed. However, in ''Don't Starve Together'', she is much more durable, and can be given a Spectral Cure-All to heal at a much faster rate than the Frogs can damage her. Wendy can also use other Ghostly Elixir such as Unyielding Draught or Revenant Restorative.
+
+Woodie's Weremoose can be charged repeatedly to avoid being hit by the frogs while damaging them.
+
+The player can use Ice Flingomatic to freeze the Frogs, and then kill the Frogs individually. Ice Flingomatic can be triggered to fire on an area by placing burnables, like Twigs under a Dwarf Star within Ice Flingomatic range.
+
+ Using castle 
+Traps can be used to deal with the Frogs and to obtain Frog Legs. At least 10 Traps would be needed.
+
+ Running away 
+Hide in the caves or be constantly on the move. Frogs from Frog Rain will despawn once unloaded.
+
+ Don't Starve Together
+Frogs from Frog Rain will despawn once unloaded. If Lunar Rifts have been activated, Bright-Eyed Frogs. replace 60% of the Frogs

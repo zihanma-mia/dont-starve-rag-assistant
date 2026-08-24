@@ -1,0 +1,28 @@
+# Archaic Boat
+
+|perk = Has a built-in 16 slots container.<br>Can hold multiple players.<br>Can hold structures.
+|droppedBy = &times;1
+|burnTime = 
+|stack = Does not stack
+|spawnCode = "boat_ancient_item"<br>"boat_ancient"
+|scrapbook = A reinforced boat with a built-in 16 slots container. They don't build them like they used to.
+}}
+<tabber>
+Kit=
+
+|-|Container=
+
+</tabber>
+The '''Archaic Boat Kit''' is an Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It cannot be crafted, but has a 15% chance to drop from a Sunken Chest. It can be placed on the Ocean to create an Archaic Boat.
+
+The '''Archaic Boat''' can be used like a normal Boat, but has more health (400 instead of 200), receives less damage (40 maximum damage instead of 70) and less fire damage (60% compared to a normal Boat). As a special feature it has a built-in container with 16 slots, which Powder Monkeys cannot steal from.
+
+
+
+  Trivia 
+
+* The Archaic Boat Kit was added in the ''Staying Afloat'' update.
+
+
+
+Category:From Beyond

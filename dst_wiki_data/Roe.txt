@@ -1,0 +1,59 @@
+# Roe
+
+<br>Ocean ()
+}}
+
+
+'''Roe''' are a Meat Food Item introduced in the ''Shipwrecked'' DLC. They are left on the Ocean by Cormorants and can also be obtained by using a Trawl Net. Roe restore 1  and 4.6875  when eaten and take 3 Days to Spoil.
+
+Roe can be Cooked in the Crock Pot, and counts as 0.5 units of Meat and 1 unit of Fish. Cooking Roe on a Fire will yield Cooked Roe. It can also be used to stock a Fish Farm.
+
+ Fish Chance
+When used to stock Fish Farms, Roe has the following chances of growing into these fish types:
+{| style="text-align:center" class="wikitable" align="center"
+|-
+! width="80" | Item
+! width="130" | Name
+! width="80" | Chance<br />from Roe
+|-
+|32px|link=Tropical Fish
+| align="left" |'''Tropical Fish'''
+|'''50.0%'''
+|-
+|32px|link=Purple Grouper
+| align="left" |'''Purple Grouper'''
+|'''16.6%'''
+|-
+|32px|link=Pierrot Fish
+| align="left" |'''Pierrot Fish'''
+|'''16.6%'''
+|-
+|32px|link=Neon Quattro
+| align="left" |'''Neon Quattro'''
+|'''16.6%'''
+|}
+
+  Usage 
+
+
+
+ Tips
+
+*Using a Trawl Net in shallow water during Mild or Monsoon Season has a good chance of yielding Roe.
+*Wearing a Feather Hat while sailing in shallow waters or near bird spawns (marked by a Seagull icon on the map) will increase the chance of Cormorants landing and dropping Roe. Feather hats can be won from the Slot Machine or crafted using Tentacle Spots dropped from the Quacken’s tentacles.
+
+ Trivia
+
+* Roe was added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+DS Shipwrecked Home Sea Home Update.png|Roe as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+
+
+Category:Healing
+Category:Perishables
+Category:Meats
+Category:Fishes

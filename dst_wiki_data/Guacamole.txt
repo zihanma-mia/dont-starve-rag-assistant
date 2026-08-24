@@ -1,0 +1,62 @@
+# Guacamole
+
+'''Guacamole''' is a Meat Food Item introduced in the ''Reign of Giants'' DLC. It is cooked in the Crock Pot by combining 1 Moleworm and 1 Raw Cactus Flesh. It takes 10 seconds to cook and 10 Days to Spoil.
+
+When consumed, it restores 20  and 37.5 .
+
+Adding Corn and Fish may yield Fish Tacos instead. Adding 2 Raw Drumsticks may result in Turkey Dinner. Adding 1.0 unit of Meats and 1 Vegetables may result in Spicy Chili. Adding Mandrake may produce Mandrake Soup.
+
+Many combinations to make this recipe would result in a net loss to hunger compared to eating the individual components. It is suggested to use a filler such as Twigs to improve its Hunger restoration.
+
+Wurt cannot eat this, despite calling it yummy in her inspection quote.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', the Cactus Flesh can be replaced with a raw Ripe Stone Fruit. Guacamole is also required to adopt an Ewelet at the Rock Den.
+
+  Prerequisites 
+
+* Requires: link=Molewormlink=Cactus Flesh / link=Stone Fruit 
+* Excludes: link=Fruits
+
+  Recipe 
+
+
+
+
+ Examples 
+
+ A recipe for Guacamole that extenuates hunger value
+}}
+
+
+
+
+  Usage 
+
+
+
+  Tips 
+
+* Placing Moleworms close to Cactus will allow for easy mass production of Guacamole.
+
+  Trivia 
+
+* Requiring an actual Moleworm as an ingredient for this recipe is a pun on the words "Mole" and "Guacamole".
+* Cactus Flesh is a popular food item in the same region that Guacamole comes from, though it is not traditionally a part of guacamole.
+** Guacamole originates from Mexico.
+* The literal translation of the word "Guacamole" into English is "Avocado Sauce". Guaca = Avocado, Mole = Sauce.
+* Wilson's quote is a possible pun with Amedeo Avogadro (An Italian physicist known for his contribution for molecular physics) with the word "avocado" and the fact of "mole" being a scientific measuring unit.
+* Wanda's quote is a possible reference to "The Guacamole Song" by Dr. Jean.
+
+
+
+__NOTOC__
+vi:Guacamole
+pl:Guacamole (DLC)
+fr:Guacamole
+Category:Food
+Category:Perishables
+Category:Healing
+Category:Meats
+Category:Crock Pot Recipes

@@ -1,0 +1,102 @@
+# Goggles
+
+<br />
+'''Goggles''' are craftable Items exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. There are two different kinds, both of them can be found in the Clothing Filter. While Fashion Goggles can only be used to restore Sanity, the main purpose of Desert Goggles is to help players protect themselves against Sandstorms, and despite their name, they can also protect against Moonstorms. 
+__NOTOC__
+Fashion Goggles
+
+|ingredient1 = Gold Nugget
+|multiplier1 = 1
+|ingredient2 = Pig Skin
+|multiplier2 = 1
+|sanityRestored = +3.3/min
+|stack       = Does not stack.
+|durability = 10 days
+|spawnCode   = "goggleshat"
+|dst = 1
+|description = Decorative goggles you can oggle.}}
+
+'''Fashion Goggles''' require a Gold Nugget and a Pig Skin to craft, and a Science Machine to prototype. They restore 3.3 Sanity per minute while worn, but do not offer protection from Rain or Sandstorms. Fashion Goggles last 10 Days and can be repaired using a Sewing Kit to restore up to 50% of their durability.
+
+  Crafting Recipes 
+
+
+
+
+
+
+Desert Goggles
+ 
+|ingredient1 = Fashion Goggles
+|multiplier1 = 1
+|ingredient2 = Pig Skin
+|multiplier2 = 1
+|sanityRestored = +3.3/min
+|overheatingResistance = 120
+|waterResistance = 20% resistance
+|perk        = Protects the players from Sandstorms and Moonstorms
+|stack       = Does not stack.
+|durability = 10 days
+|spawnCode   = "deserthat"
+|description = Keeps the sand out of your eyes.
+|water resistence = 20%}}
+
+'''Desert Goggles''' can be made from Fashion Goggles, together with an additional Pig Skin. Its rare Blueprints can be obtained from Crumpled Packages found while Fishing in the Lake at the Oasis. While worn, they restore 3.3 Sanity per minute and provide 20% Wetness resistance. A vignette overlay is added to the player's screen. Desert Goggles last 10 Days and can be repaired with a Sewing Kit to restore up to 50% of their durability.
+
+When walking in a Sandstorm or Moonstorm while wearing Desert Goggles, the character will not be slowed down and the visual effects that are limiting the player's field of view will be largely reduced.
+
+
+ Trivia
+* Fashion Goggles used to require a blueprint to craft, making Desert Goggles the first item that required players to obtain two different Blueprints in order to craft them, though they are now also learnable at the Science Machine.
+* Fashion Goggles and Desert Goggles were added in the ''Against the Grain'' update.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Fashion Goggles Wilson.png|Wilson wearing Fashion Goggles.
+Fashion Goggles Willow.png|Willow wearing  Fashion Goggles.
+Fashion Goggles Wolfgang.png|Wolfgang wearing Fashion Goggles.
+Fashion Goggles Wendy.png|Wendy wearing Fashion Goggles.
+Fashion Goggles WX-78.png|WX-78 wearing Fashion Goggles.
+Fashion Goggles Wickerbottom.png|Wickerbottom wearing Fashion Goggles.
+Fashion Goggles Woodie.png|Woodie wearing Fashion Goggles.
+Fashion Goggles Wes.png|Wes wearing Fashion Goggles.
+Fashion Goggles Maxwell.png|Maxwell wearing Fashion Goggles.
+Fashion Goggles Wigfrid.png|Wigfrid wearing Fashion Goggles.
+Fashion Goggles Webber.png|Webber wearing Fashion Goggles.
+Fashion Goggles Winona.png|Winona wearing Fashion Goggles.
+Fashion Goggles Warly.png|Warly wearing Fashion Goggles.
+Fashion Goggles Wortox.png|Wortox wearing Fashion Goggles.
+Fashion Goggles Wormwood.png|Wormwood wearing Fashion Goggles.
+Fashion Goggles Wurt.png|Wurt wearing Fashion Goggles.
+</gallery>
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Desert Goggles Wilson.png|Wilson wearing Desert Goggles.
+Desert Goggles Willow.png|Willow wearing  Desert Goggles.
+Desert Goggles Wolfgang.png|Wolfgang wearing Desert Goggles.
+Desert Goggles Wendy.png|Wendy wearing Desert Goggles.
+Desert Goggles WX-78.png|WX-78 wearing Desert Goggles.
+Desert Goggles Wickerbottom.png|Wickerbottom wearing Desert Goggles.
+Desert Goggles Woodie.png|Woodie wearing Desert Goggles.
+Desert Goggles Wes.png|Wes wearing Desert Goggles.
+Desert Goggles Maxwell.png|Maxwell wearing Desert Goggles.
+Desert Goggles Wigfrid.png|Wigfrid wearing Desert Goggles.
+Desert Goggles Webber.png|Webber wearing Desert Goggles.
+Desert Goggles Winona.png|Winona wearing Desert Goggles.
+Desert Goggles Warly.png|Warly wearing Desert Goggles.
+Desert Goggles Wortox.png|Wortox wearing Desert Goggles.
+Desert Goggles Wormwood.png|Wormwood wearing Desert Goggles.
+Desert Goggles Wurt.png|Wurt wearing Desert Goggles.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+Goggles on ground.png|Both types of Goggles dropped on the ground.
+DST Update Against the Grain.png|Fashion Goggles and Desert Goggles featured in the ''Against the Grain'' update poster.
+</gallery>
+
+
+vi:Kính Bảo Hộ
+Category:A New Reign
+Category:Hats
+Category:Dress Tab
+Category:Water Resistant
+Category:Equipable Items
+Category:Limited use

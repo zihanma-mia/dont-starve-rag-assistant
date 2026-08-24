@@ -1,0 +1,54 @@
+# Thulecite Medallion
+
+|droppedBy =  () 
+|stack = Does not stack
+|imagewidth = 
+|spawnCode = "nightmare_timepiece"
+|tab = Ancient
+|filter = 
+|tier = 5
+|description = Track the flow of ambient magic levels.}}
+
+The '''Thulecite Medallion''' is an Ancient item. It requires 2 Nightmare Fuel, 2 Thulecite, and a Broken Ancient Pseudoscience Station to craft. Like all items from the Ancient Tab, the Thulecite Medallion cannot be prototyped and Characters need to be near a Broken Ancient Pseudoscience Station to craft it again.
+
+The medallion changes colors to gauge the state of the Nightmare Cycle in the Ruins.
+
+* '''Calm Phase''' - The medallion will be tan.
+* '''Warning Phase''' - The medallion will be tan with red accents.
+* '''Nightmare Phase''' - The medallion will glow red. Nightmare Lights will spawn Shadow Creatures in this phase.
+
+Examining the item at this time will provide further details regarding the current state of magical flux: ''becoming more magical'', ''staying steady'', or ''becoming less magical'', referring to the start, middle, and end of the Nightmare Phase, respectively.
+
+When outside the Ruins (including in the Caves), it will remain a constant red, with the character noting it's not working when it's examined.
+
+frame|center|All stages of a Thulecite Medallion.
+
+  Downloadable Content 
+In the ''Shipwrecked'' DLC, the Thulecite Medallion can be crafted while wearing a Brain of Thought, even when the player is not near an Ancient Pseudoscience Station.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', Thulecite Medallions can spawn at Cave Holes which can be gathered using The Lazy Forager.
+
+When a Thulecite Medallion is in the inventory of a player, the Ancient Key will appear on their map, even if it is carried by another Mob or player, in a container or on the ground and in an unexplored area.
+
+  Usage 
+
+
+  Tips 
+* Using a Thulecite Medallion in ''Don’t Starve Together'' is an excellent way to find the Ancient Guardian (if it has not been found/killed yet), as it holds the Ancient Key. It is also a good way to locate the key when the player carrying it has travelled off somewhere too far and can't be found.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Watch01-0.png|A dropped Thulecite Medallion during the Calm Phase.
+Watch01-1.png|A dropped Thulecite Medallion during the Warning Phase.
+Watch01-2.png|A dropped Thulecite Medallion during the Nightmare Phase.
+</gallery>
+__NOTOC__
+
+Category:Craftable Items
+Category:Ancient Tab
+Category:Items
+Category:Non-Renewable
+Category:Nightmare State Indicator
+Category:Non-Flammable
+Category:Naturally Spawning Objects

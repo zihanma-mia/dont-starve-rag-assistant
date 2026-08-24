@@ -1,0 +1,54 @@
+# Dragon Fruit
+
+|health1 = 3
+|health2 = 20
+|hunger1 = 9.375
+|hunger2 = 12.5
+|sanity1 = 0
+|sanity2 = 0
+|spoil1 = 6 Days
+|spoil2 = 3 Days
+|stacklimit1 = 40
+|stacklimit2 = 40
+|foodValue = 32px|link=Fruit &times; 1
+|droppedBy =  ()<br> ()
+|spawnCode1 = "dragonfruit"
+|spawnCode2 = "dragonfruit_cooked"}}
+&times;1 &times;0-2<hr>
+'''Giant:''' &times;2.75 &times;2.25 ()<hr>
+'''Rotten:''' &times;1 (5%)<hr>
+'''Rotten giant:''' &times;3 &times;1 &times;2 ()}}
+
+A '''Dragon Fruit''' is a rare Fruit that has a 5% chance to be grown from Farm plots by planting Seeds (or 4.75% ''Reign of Giants'' or 3.7% ''Shipwrecked''). Dragon Fruits can also be produced by feeding a caged Bird a Dragon Fruit to receive 1-2 Dragon Fruit Seeds and a 50% chance to get a generic seed.
+
+Dragon Fruit, along with 3 twigs, is recommended to be cooked into Dragonpie because Dragonpie restores a lot more hunger and health. Furthermore, Dragonpie is fresh longer than the time it takes Dragon Fruit to rot; Dragon Fruit should be cooked into Dragonpie the earliest possible.
+
+Dragon Fruit is among the better crops for farming due to Dragonpie.
+
+Prepared Dragon Fruit
+
+'''Prepared Dragon Fruit''' is made by Cooking Dragon Fruit on a Campfire, Fire Pit or Star. It restores significantly more Health and slightly more Hunger than its raw counterpart. It can also be used as an ingredient in several Crock Pot recipes. Roasting the rotting Dragon Fruit is a good way to prepare fresher Dragonpie.
+
+ Downloadable Content
+In the ''Shipwrecked'' DLC, Dragon Fruits can be obtained by spending Dubloons at the Slot Machine and rolling three carrots.
+
+In the ''Hamlet'' DLC, Dragon Fruits are easier to obtain, since their seeds can be bought for 10 Oincs at Miss Sow's Floral Arrangements.
+
+ Don't Starve Together
+In ''Don't Starve Together'', feeding a caged bird a Dragon Fruit will yield one Bulbous Seed.
+
+ Usage
+
+
+
+
+
+
+
+vi:Thanh Long
+__NOTOC__
+Category:Items
+Category:Food
+Category:Healing
+Category:Flammable Objects
+Category:Perishables

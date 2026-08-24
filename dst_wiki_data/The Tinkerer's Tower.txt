@@ -1,0 +1,97 @@
+# The Tinkerer's Tower
+
+'''The Tinkerer's Tower''' is a naturally spawning Pig Shop Structure exclusive to the ''Hamlet'' DLC. It is found in the Palace Pig City and sells a variety of Blueprints to the player, as well as various Crafting materials. Blueprints sold in this building are only way to unlock crafting the specific items as they are not available via Alchemy Engine.
+
+If the player obtains the Key to the City, The Tinkerer's Tower also becomes craftable in the City Planning Tab using two Magnifying Glasses and four Pig Skins.
+
+32px Interior
+Upon entering The Tinkerer's Tower, the player will find a variety of Items that are sold in exchange for Oincs. A Worker Pig shopkeeper works at the desk.
+
+The following items can be found on displays in the center of the shop which will be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="50%" | Name
+! width="25%" | 
+|-
+| ()
+|Walking Cane Blueprint
+|'''500'''
+|-
+| ()
+|Eyebrella Blueprint
+|'''300'''
+|-
+| ()
+|Scaled Chest Blueprint
+|'''200'''
+|-
+| ()
+|Scalemail Blueprint
+|'''200'''
+|-
+| ()
+|Weather Pain Blueprint
+|'''100'''
+|-
+| ()
+|Dripple Pipes Blueprint
+|'''100'''
+|-
+| ()
+|Insulated Pack Blueprint
+|'''100'''
+|-
+| ()
+|Moggles Blueprint
+|'''30'''
+|-
+| ()
+|Hibearnation Vest Blueprint
+|'''50'''
+|-
+| ()
+|Trawl Net Blueprint
+|'''30'''
+|}
+
+Additionally, the following items can be bought from shelves which will not be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="30%" | Name
+! width="20%" | 
+! width="25%" | Amount
+|-
+|
+|Papyrus
+|'''1'''
+|'''1'''
+|-
+|
+|Charcoal
+|'''1'''
+|'''2'''
+|-
+|
+|Nitre
+|'''1'''
+|'''1'''
+|}
+
+  Trivia
+* The Tinkerer's Tower was added in the March 18, 2019 update.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+The Tinkerer's Tower interior.png|The interior of a The Tinkerer's Tower.
+</gallery>
+
+
+vi:The Tinkerer's Tower
+Category:City Planning Tab
+Category:Interiors
+Category:Mob Spawning Entities
+Category:Naturally Spawning Objects
+Category:Mob Housing
+Category:Flammable Objects

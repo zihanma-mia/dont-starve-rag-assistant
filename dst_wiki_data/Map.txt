@@ -1,0 +1,717 @@
+# Map
+
+thumb|300px|The World Map.
+
+The '''Map''' is used to help navigate the islands of the The Constant. Nearly all resources such as Plants, Boulders, and Beehives show up as icons on the Map. Different terrain types (often called Biomes) are clearly outlined, along with water. The Map shows Roads and Trails, as well as world objects such as the Wooden Thing or Maxwell's Door and built/crafted objects such as Backpacks and Farms. The map can be zoomed in for better detail, or out to see the entire world. The map is brought to view by pressing TAB. Pressing TAB again closes the map. On the PS4, the map can be opened by clicking the touch pad. On the Wii U, the map can be dragged onto the gamepad. On the Switch, the map can be opened with '''-''', and closed again by pressing B.
+__TOC__
+Exploration
+When a world is first generated, the Map will be black except for the area immediately surrounding the character. As the world is explored, the map will be filled in. Generally, everything that can be seen on the screen will be added to the map as it comes into view, except for the corners which are slightly out of range. To be sure something is added, try to get at least half a screen away from it.
+
+ Don't Starve Together
+thumb|A Map Scroll.
+In ''Don't Starve Together'', there are several objects that feature a global Map icon that can always be seen all players, even in areas that have not been explored yet. These include Moonlenses and all Structures crafted with them, Moon Dial, Ocuvigil and The Lazy Deserter. In case of the Celestial Orb, the icon is even visible on the Map while the item is in a player's Inventory or in a container. Any player equipping a Compass in the hand slot will also be globally visible on the Map. The Ocuvigil serves an additional function by revealing the Fog of War in the area around it for all players. 
+
+Using the Cartographer's Desk, players can craft a Map Scroll which stores their Map exploration progress on the time of the Scroll's creation. It can then be read be other players to add the knowledge to their exploration progress.
+
+ Map Legend
+
+Characters
+<gallery captionalign="center" hideaddbutton="true" widths="64" position="center">
+Wilson Map Icon.png|link=Wilson|Wilson
+Willow Map Icon.png|link=Willow|Willow
+Wolfgang Map Icon.png|link=Wolfgang|Wolfgang
+Wendy Map Icon.png|link=Wendy|Wendy
+WX-78 Map Icon.png|link=WX-78|WX-78
+Wickerbottom Map Icon.png|link=Wickerbottom|Wickerbottom
+Woodie Map Icon.png|link=Woodie|Woodie
+Wes Map Icon.png|link=Wes|Wes
+Maxwell Map Icon.png|link=Maxwell/Character|Maxwell
+Wagstaff Map Icon.png|link=Wagstaff|Wagstaff
+Minimap Wigfrid.png|link=Wigfrid|Wigfrid<br>
+Webber Map Icon.png|link=Webber|Webber<br>
+Walani Map Icon.png|link=Walani|Walani<br>
+Warly Map Icon.png|link=Warly|Warly<br>
+Wilbur Map Icon.png|link=Wilbur|Wilbur<br>
+Woodlegs Map Icon.png|link=Woodlegs|Woodlegs<br>
+Wilba Map Icon.png|link=Wilba|Wilba<br>
+Wormwood Map Icon.png|link=Wormwood|Wormwood<br>
+Wheeler Map Icon.png|link=Wheeler|Wheeler<br>
+Werebeaver Map Icon.png|link=Woodie/Cursed|Werebeaver<br>
+Weregoose Map Icon.png|link=Woodie/Cursed|Weregoose<br>
+Weremoose Map Icon.png|link=Woodie/Cursed|Weremoose<br>
+Winona Map Icon.png|link=Winona|Winona<br>
+Wortox Map Icon.png|link=Wortox|Wortox<br>
+Wurt Map Icon.png|link=Wurt|Wurt<br>
+Walter Map Icon.png|link=Walter|Walter<br>
+File:Wanda Map Icon.png|link=Wanda|Wanda<br>
+File:Map Icon Wonkey.png|link=Wonkey|Wonkey<br>
+</gallery>
+
+Craftable Structures
+<gallery captionalign="center" hideaddbutton="true" widths="64" position="center">
+Map Icon Alchemy Engine.png|link=Alchemy Engine|Alchemy Engine
+Minimap Basic Farm.png|link=Farm|Basic Farm
+Minimap Bee Box.png|link=Bee Box|Bee Box
+Minimap Bird Cage.png|link=Birdcage|Birdcage
+Minimap Chest.png|link=Chest|Chest
+Minimap Crock Pot.png|link=Crock Pot|Crock Pot
+Minimap Drying Rack.png|link=Drying Rack|Drying Rack
+Minimap Fire Pit.png|link=Campfire|Fire Pit
+Minimap Houndius Shootius.png|link=Houndius Shootius|Houndius Shootius
+Minimap Ice Box.png|link=Ice Box|Ice Box
+Minimap Improve Farm.png|link=Farm|Improved Farm
+Minimap Lightning Rod.png|link=Lightning Rod|Lightning Rod
+Minimap Meat Effigy.png|link=Meat Effigy|Meat Effigy
+Minimap Night Light.png|link=Night Light|Night Light
+Minimap Pig House.png|link=Pig House|Pig House
+Minimap Prestihatitator.png|link=Prestihatitator|Prestihatitator
+Minimap Rabbit Hutch.png|link=Rabbit Hutch|Rabbit Hutch
+Minimap Rainometer.png|link=Rainometer|Rainometer
+Map Icon Salt Lick.png|link=Salt Lick|Salt Lick
+Minimap Science Machine.png|link=Science Machine|Science Machine
+Minimap Shadow Manipulator.png|link=Shadow Manipulator|Shadow Manipulator
+Minimap Sign.png|link=Sign|Sign
+Minimap Telelocator Focus.png|link=Telelocator Focus|Telelocator Focus
+Telipad Map Icon.png|link=Telipad|Telipad
+Minimap Tent.png|link=Tent|Tent
+Minimap Thermal Measurer.png|link=Thermal Measurer|Thermal Measurer
+Thumper Map Icon.png|link=Thumper|Thumper
+Minimap Endothermic Firepit.png|link=Endothermic Fire|Endothermic Fire Pit<br>
+Minimap Ice Flingomatic.png|link=Ice Flingomatic|Ice Flingomatic<br>
+Minimap Scaled Chest.png|link=Scaled Chest|Scaled Chest<br>
+Minimap Siesta Lean To.png|link=Siesta Lean-to|Siesta Lean-to<br>
+Minimap Armoured Boat.png|link=Armored Boat|Armored Boat<br>
+Map Icon Ballphin Palace.png|link=Ballphin Palace|Ballphin Palace<br>
+Minimap Buoy.png|link=Buoy|Buoy<br>
+Map Icon Buoyant Chiminea.png|link=Buoyant Chiminea|Buoyant Chiminea<br>
+Minimap Cargo Boat.png|link=Cargo Boat|Cargo Boat<br>
+Minimap Chiminea.png|link=Chiminea|Chiminea<br>
+Minimap Doydoy Nest.png|link=Doydoy Nest|Doydoy Nest<br>
+Minimap Dragoon Den.png|link=Dragoon Den|Dragoon Den<br>
+Map Icon Encrusted Boat.png|link=Encrusted Boat|Encrusted Boat<br>
+Map Icon Fish Farm.png|link=Fish Farm|Fish Farm<br>
+Minimap Ice Maker 3000.png|link=Ice Maker 3000|Ice Maker 3000<br>
+Minimap Log Raft.png|link=Log Raft|Log Raft<br>
+Minimap Palm Leaf Hut.png|link=Palm Leaf Hut|Palm Leaf Hut<br>
+Minimap Piratihatitator.png|link=Piratihatitator|Piratihatitator<br>
+Prime Ape Hut Map Icon.png|link=Prime Ape Hut|Prime Ape Hut<br>
+Minimap Raft.png|link=Raft|Raft<br>
+Minimap Row Boat.png|link=Row Boat|Row Boat<br>
+Map Icon Sea Chest.png|link=Sea Chest|Sea Chest<br>
+Map Icon Sea Lab.png|link=Sea Lab|Sea Lab<br>
+Map Icon Sea Yard.png|link=Sea Yard|Sea Yard<br>
+Minimap Seaworthy.png|link=Seaworthy|Seaworthy<br>
+Map Icon Tar Extractor.png|link=Tar Extractor|Tar Extractor<br>
+Map Icon Sea Legs.png|link=The 'Sea Legs'|The 'Sea Legs'<br>
+Minimap Wildbore House.png|link=Wildbore House|Wildbore House<br>
+City Hall Map Icon.png|link=Swinesbury City Hall|City Hall<br>
+Cork Barrel Map Icon.png|link=Cork Barrel|Cork Barrel<br>
+Curly Tails Mud Spa Map Icon.png|link=Curly Tails Mud Spa|Curly Tails Mud Spa<br>
+Hogus Porkusator Map Icon.png|link=Hogus Porkusator|Hogus Porkusator<br>
+Miss Sow's Floral Arrangements Map Icon.png|link=Miss Sow's Floral Arrangements|Miss Sow's Floral Arrangements<br>
+Oscillating Fan Map Icon.png|link=Oscillating Fan|Oscillating Fan<br>
+Pigg and Pigglet's General Store Map Icon.png|link=Pigg and Pigglet's General Store|Pigg and Pigglet's General Store<br>
+Root Trunk Map Icon.png|link=Root Trunk|Root Trunk<br>
+Skyworthy Map Icon.png|link=Skyworthy|Skyworthy<br>
+Slanty Shanty Map Icon.png|link=Slanty Shanty|Slanty Shanty<br>
+Brick Home Map Icon.png|link=Slanty Shanty|Brick Home<br>
+Cozy Cottage Map Icon.png|link=Slanty Shanty|Cozy Cottage<br>
+Glorious Villa Map Icon.png|link=Slanty Shanty|Glorious Villa<br>
+Gothic Home Map Icon.png|link=Slanty Shanty|Gothic Home<br>
+Impressive Manor Map Icon.png|link=Slanty Shanty|Impressive Manor<br>
+Tudor Home Map Icon.png|link=Slanty Shanty|Tudor Home<br>
+Turreted Home Map Icon.png|link=Slanty Shanty|Turreted Home<br>
+Smelter Map Icon.png|link=Smelter|Smelter<br>
+Sprinkler Map Icon.png|link=Sprinkler|Sprinkler<br>
+Swinesbury Fine Grocer's Map Icon.png|link=Swinesbury Fine Grocer's|Swinesbury Fine Grocer's<br>
+Swinesbury Mineral Exchange Map Icon.png|link=Swinesbury Mineral Exchange|Swinesbury Mineral Exchange<br>
+The Boar's Tusk Weapon Shop Map Icon.png|link=The Boar's Tusk Weapon Shop|The Boar's Tusk Weapon Shop<br>
+The Flying Pig Arcane Shop Map Icon.png|link=The Flying Pig Arcane Shop|The Flying Pig Arcane Shop<br>
+The Sow's Ear Hat Shop Map Icon.png|link=The Sow's Ear Hat Shop|The Sow's Ear Hat Shop<br>
+The Sterling Trough Deli Map Icon.png|link=The Sterling Trough Deli|The Sterling Trough Deli<br>
+'The Sty' Oddities Emporium Map Icon.png|link='The Sty' Oddities Emporium|'The Sty' Oddities Emporium<br>
+The Tinkerer's Tower Map Icon.png|link=The Tinkerer's Tower|The Tinkerer's Tower<br>
+Watch Tower Map Icon.png|link=Watch Tower|Watch Tower<br>
+Astral Detector Map Icon.png|link=Astral Detector|Astral Detector<br>
+Carrat Scale Map Icon.png|link=Year of the Carrat#Carrat Scale|Carrat Scale<br>
+Carrat Shrine Map Icon.png|link=Year of the Carrat#Carrat Shrine|Carrat Shrine<br>
+Cartographer's Desk Icon.png|link=Cartographer's Desk|Cartographer's Desk<br>
+Checkpoint Map Icon.png|link=Year of the Carrat#Checkpoint|Checkpoint<br>
+Craftsmerm House Map Icon.png|link=Craftsmerm House|Craftsmerm House<br>
+Celestial Altar Map Icon.png|link=Celestial Altar|Celestial Altar<br>
+Celestial Tribute Map Icon.png|link=Celestial Tribute|Celestial Tribute<br>
+Celestial Sanctum Map Icon.png|link=Celestial Sanctum|Celestial Sanctum<br>
+Composting Bin Map Icon.png|link=Composting Bin|Composting Bin<br>
+DIY Royalty Kit Map Icon.png|link=Royal Tapestry|DIY Royalty Kit<br>
+Royal Tapestry Map Icon.png|link=Royal Tapestry|Royal Tapestry<br>
+Endurance Gym Map Icon.png|link=Year of the Carrat#Endurance Gym|Endurance Gym<br>
+Festive Tree Icon.png|link=Winter's Feast|Festive Tree Planter<br>
+Finish Line Map Icon.png|link=Year of the Carrat#Finish Line|Finish Line<br>
+Fish Scale-O-Matic Map Icon.png|link=Fish Scale-O-Matic|Fish Scale-O-Matic<br>
+Friendly Scarecrow Icon.png|link=Friendly Scarecrow|Friendly Scarecrow<br>
+Map Icon Gobbler Shrine.png|link=Year of the Gobbler|Gobbler Shrine<br>
+Mad Scientist Lab Map Icon.png|link=Hallowed Nights#Mad Scientist Lab|Mad Scientist Lab<br>
+Masonry Oven Map Icon.png|link=Winter's Feast#Masonry Oven|Masonry Oven<br>
+Merm Flort-ifications Map Icon.png|link=Merm Flort-ifications|Merm Flort-ifications<br>
+Moondial Icon.png|link=Moon Dial|Moon Dial<br>
+Mushroom Planter Icon.png|link=Mushroom Planter|Mushroom Planter<br>
+Navigation Gym Map Icon.png|link=Year of the Carrat#Navigation Gym|Navigation Gym<br>
+Ocuvigil Icon.png|link=Ocuvigil|Ocuvigil<br>
+Pig Shrine Map Icon.png|link=Pig Shrine|Pig Shrine<br>
+Potter's Wheel Icon.png|link=Potter's Wheel|Potter's Wheel<br>
+Produce Scale Map Icon.png|link=Produce Scale|Produce Scale<br>
+Reflex Gym Map Icon.png|link=Year of the Carrat#Reflex Gym|Reflex Gym<br>
+Salt Box Map Icon.png|link=Salt Box|Salt Box<br>
+Scaled Furnace Icon.png|link=Scaled Furnace|Scaled Furnace<br>
+Sisturn Map Icon.png|link=Sisturn|Sisturn<br>
+Speed Gym Map Icon.png|link=Year of the Carrat#Speed Gym|Speed Gym<br>
+Starting Point Map Icon.png|link=Year of the Carrat#Starting Point|Starting Point<br>
+Tackle Receptacle Map Icon.png|link=Tackle Receptacle|Tackle Receptacle<br>
+Map Icon The Lazy Deserter.png|link=The Lazy Deserter|The Lazy Deserter<br>
+Map Icon The Lazy Deserter Activated.png|link=The Lazy Deserter|Activated Lazy Deserter<br>
+Terra Firma Tamper Map Icon.png|link=Terra Firma Tamper |Terra Firma Tamper <br>
+Think Tank Map Icon.png|link=Think Tank|Think Tank<br>
+Tin Fishin' Bin Map Icon.png|link=Tin Fishin' Bin|Tin Fishin' Bin<br>
+Map Icon Varg Shrine.png|link=Year of the Varg|Varg Shrine<br>
+Map Icon Wardrobe.png|link=Wardrobe|Wardrobe<br>
+Winona's Catapult Map Icon.png|link=Winona's Catapult|Winona's Catapult<br>
+Winona's Generator Map Icon.png|link=Winona's Generator|Winona's Generator<br>
+Winona's G.E.M.erator Map Icon.png|link=Winona's G.E.M.erator|Winona's G.E.M.erator<br>
+Winona's Spotlight Map Icon.png|link=Winona's Spotlight|Winona's Spotlight<br>
+Winter's Feast Table Map Icon.png|link=Winter's Feast#Winter's Feast Table|Winter's Feast Table<br>
+Map Icon Accomploshrine.png|link=Accomploshrine|Accomploshrine<br>Console only
+File:Map Icon Boat.png|Boat<br>
+File:Map Icon Grass Raft.png|Grass Raft<br>
+File:Map Icon Mast.png|Mast<br>
+File:Map Icon Winged Sail.png|Winged Sail<br>
+File:Map Icon Bookcase.png|Bookcase<br>
+File:Judge's Booth Map Icon.png|Judge's Booth<br>
+File:Mannequin Map Icon.png|Mannequin<br>
+File:Moon Quay Pirate Banner Map Icon.png|Moon Quay Pirate Banner<br>
+File:Sewing Machine Map Icon.png|Sewing Machine<br>
+File:Spider Den4 Map Icon.png|Decorated Spider Den<br>
+File:Beefalo Grooming Station Map Icon.png|Beefalo Grooming Station<br>
+File:Beefalo Shrine Map Icon.png|Beefalo Shrine<br>
+File:Beefalo Stage Map Icon.png|Beefalo Stage<br>
+File:Catcoon Shrine Map Icon.png|Catcoon Shrine<br>
+File:Cawnival Tree Map Icon.png|Cawnival Tree<br>
+File:Ocean Trawler Map Icon.png|Ocean Trawler<br>
+File:Ocean Trawler2 Map Icon.png|Ocean Trawler<br>
+Bunnyman Shrine Map Icon.png|Bunnyman Shrine<br>
+Pillow Fight Pit Map Icon.png|Pillow Fight Pit<br>
+Tall Rabbit Lamp Map Icon.png|Tall Rabbit Lamp<br>
+Short Rabbit Lamp Map Icon.png|Short Rabbit Lamp<br>
+Birchnut Festive Tree Map Icon.png|link=Winter's Feast|Festive Tree Planter<br>
+Twiggy Festive Tree Map Icon.png|link=Winter's Feast|Festive Tree Planter<br>
+Palmcone Festive Tree Map Icon.png|link=Winter's Feast|Festive Tree Planter<br>
+Map Icon Brightsmithy.png|Brightsmithy<br>
+Map Icon Shadow Boxer.png|Shadow Boxer<br>
+Map Icon Bright Boxer.png|Bright Boxer<br>
+Map Icon Shadowcraft Plinth.png|Shadowcraft Plinth<br>
+</gallery>
+
+Items
+<gallery captionalign="center" hideaddbutton="true" widths="64" position="center">
+Minimap Abi's Flower.png|link=Abigail's Flower|Abigail's Flower
+Minimap Backpack.png|link=Backpack|Backpack
+Minimap Bee Mine.png|link=Bee Mine|Bee Mine
+Minimap Bird Trap.png|link=Bird Trap|Bird Trap
+Minimap Divining Rod.png|link=Divining Rod|Divining Rod
+Minimap Krampus Sack.png|link=Krampus Sack|Krampus Sack
+Minimap Lucy.png|link=Lucy the Axe|Lucy the Axe
+Minimap Piggyback.png|link=Piggyback|Piggyback
+Minimap Pile o' Ballons.png|link=Pile o' Balloons|Pile o' Balloons
+Minimap Tooth Trap.png|link=Tooth Trap|Tooth Trap
+Minimap Trap.png|link=Trap|Trap and Sea Trap
+Minimap Willow's Lighter.png|link=Willow's Lighter|Willow's Lighter
+Map Icon Insulated Pack.png|link=Insulated Pack|Insulated Pack<br>
+Minimap Booty Bag.png|link=Booty Bag|Booty Bag<br>
+Minimap Chef Pouch.png|link=Chef Pouch|Chef Pouch<br>
+Minimap Message in a Bottle.png|link=Message in a Bottle|Message in a Bottle<br>
+Minimap Mussel Stick.png|link=Mussel Stick|Mussel Stick<br>
+Minimap Portable Crock Pot.png|link=Portable Crock Pot|Portable Crock Pot<br>
+Map Icon Rawling.png|link=Rawling|Rawling<br>
+Sea Sack Map Icon.png|link=Sea Sack|Sea Sack<br>
+Minimap Surfboard.png|link=Surfboard|Surfboard<br>
+Minimap Thatch Pack.png|link=Thatch Pack|Thatch Pack<br>
+Bramble Trap Map Icon.png|link=Bramble Trap|Bramble Trap<br>
+Cork Bowl Canoe Map Icon.png|link=Cork Bowl Canoe|Cork Bowl Canoe<br>
+Navigadget Map Icon.png|link=Navigadget|Navigadget<br>
+Pew-matic Horn Map Icon.png|link=Pew-matic Horn|Pew-matic Horn<br>
+Silver Necklace Map Icon.png|link=Silver Necklace|Silver Necklace<br>
+Vortex Cloak Map Icon.png|link=Vortex Cloak|Vortex Cloak<br>
+Map Icon Ancient Key.png|link=Ancient Key|Ancient Key<br>
+Camper's Tent Map Icon.png|link=Camper's Tent|Camper's Tent<br>
+Celestial Altar Base Map Icon.png|link=Celestial Altar|Celestial Altar Base<br>
+Celestial Altar Idol Map Icon.png|link=Celestial Altar|Celestial Altar Idol<br>
+Celestial Altar Orb Map Icon.png|link=Celestial Altar|Celestial Altar Orb<br>
+Celestial Orb Map Icon.png|link=Celestial Orb|Celestial Orb<br>
+Inactive Celestial Tribute Map Icon.png|link=Inactive Celestial Tribute|Inactive Celestial Tribute<br>
+Celestial Sanctum Ward Map Icon.png|link=Celestial Sanctum Ward|Celestial Sanctum Ward<br>
+Celestial Sanctum Icon Map Icon.png|link=Celestial Sanctum Icon|Celestial Sanctum Icon<br>
+Flare Map Icon.png|link=Flare|Lit Flare<br>
+Blue Moonlens Icon.png|link=Moonlens|Blue Moonlens<br>
+Green Moonlens Icon.png|link=Moonlens|Green Moonlens<br>
+Orange Moonlens Icon.png|link=Moonlens|Orange Moonlens<br>
+Purple Moonlens Icon.png|link=Moonlens|Purple Moonlens<br>
+Red Moonlens Icon.png|link=Moonlens|Red Moonlens<br>
+Yellow Moonlens Icon.png|link=Moonlens|Yellow Moonlens<br>
+Portable Crock Pot (DST) Map Icon.png|link=Portable Crock Pot|Portable Crock Pot<br>
+Portable Grinding Mill Map Icon.png|link=Portable Grinding Mill|Portable Grinding Mill<br>
+Portable Seasoning Station Map Icon.png|link=Portable Seasoning Station|Portable Seasoning Station<br>
+File:Bio Scanalyzer Map Icon.png|Bio Scanalyzer
+File:Terrarium Map Icon.png|Terrarium
+</gallery>
+
+Mobs and Mob Housing
+<gallery captionalign="center" hideaddbutton="true" widths="64" position="center">
+Minimap Bee Hive.png|link=Bee Hive|Bee Hive
+Minimap Chester.png|link=Chester|Chester
+Minimap Snow Chester.png|link=Chester|Snow Chester
+Minimap Shadow Chester.png|link=Chester|Shadow Chester
+Minimap Dangling Deep Dweller's Sticky Webbing.png|link=Dangling Depth Dweller|Dangling Depth Dwellers' Sticky Webbing
+Minimap Hound Mound.png|link=Hound Mound|Hound Mound
+Minimap Killer Bee Hive.png|link=Killer Bee Hive|Killer Bee Hive
+Minimap Pengull Nesting Ground.png|link=Pengull|Pengull Nesting Ground
+Map Icon Pig King.png|link=Pig King|Pig King
+Minimap Rundown House.png|link=Rundown House|Rundown House
+Minimap Slurtle Mound.png|link=Slurtle Mound|Slurtle Mound
+Spider Den Map Icon.png|link=Spider Den|Spider Den<br>
+Minimap Spilagmite.png|link=Spilagmite|Spilagmite
+Minimap Spulomonkey Pod.png|link=Splumonkey Pod|Splumonkey Pod
+Minimap Tall Bird Nest.png|link=Tallbird Nest|Tallbird Nest
+Minimap Walrus Camp.png|link=Walrus Camp|Walrus Camp
+Minimap Buzzard Landing Ground.png|link=Buzzard|Buzzard Landing Ground<br>
+Map Icon Glommer.png|link=Glommer|Glommer<br>
+Minimap Hollow Stomp.png|link=Hollow Stump|Hollow Stump<br>
+Minimap Merm Hut.png|link=Merm Hut|Merm Hut and Fishermerm's Hut<br>
+Minimap Packim Baggims.png|link=Packim Baggins|Packim Baggims<br>
+Minimap Fat Packim Baggims.png|link=Packim Baggins|Fat Packim Baggims<br>
+Minimap Fire Packim Baggims.png|link=Packim Baggins|Fire Packim Baggims<br>
+Map Icon Quacken.png|link=Quacken|Quacken<br>
+Map Icon Quacken Tentacle.png|link=Quacken|Quacken Tentacle<br>
+Minimap Seagull.png|link=Seagull|Seagulls<br>
+Minimap Sharkitten Den.png|link=Sharkitten Den|Sharkitten Den<br>
+Minimap Stinkray.png|link=Stink Ray|Stink Rays<br>
+Map Icon Water Beefalo.png|link=Water Beefalo|Water Beefalo<br>
+Minimap Whale Carcass.png|link=Whale|Whale Carcass<br>
+Minimap Wobster Den.png|link=Wobster Den|Wobster Den<br>
+Minimap Yaarctopus.png|link=Yaarctopus|Yaarctopus<br>
+Antcomb Home Map Icon.png|link=Antcomb Home|Antcomb Home<br>
+Dung Pile Map Icon.png|link=Dung Pile|Dung Pile<br>
+Gnat Mound Map Icon.png|link=Gnat Mound|Gnat Mound<br>
+Iron Hulk Body Map Icon.png|link=Iron Hulk|Iron Hulk Body<br>
+Iron Hulk Arm Map Icon.png|link=Iron Hulk|Iron Hulk Claw<br>
+Iron Hulk Head Map Icon.png|link=Iron Hulk|Iron Hulk Head<br>
+Iron Hulk Leg Map Icon.png|link=Iron Hulk|Iron Hulk Leg<br>
+Mandrake Hill Map Icon.png|link=Mandrake Hill|Mandrake Hill<br>
+Mant Hill Map Icon.png|link=Mant Hill|Mant Hill<br>
+Ro Bin Map Icon.png|link=Ro Bin|Ro Bin<br>
+Snaptooth Flytrap Map Icon.png|link=Snaptooth|Snaptooth Flytrap<br>
+Thundernest Map Icon.png|link=Thundernest|Thundernest<br>
+Map Icon Antlion.png|link=Antlion|Antlion<br>
+Map Icon Bat Cave.png|link=Bat Cave|Bat Cave<br>
+Bernie Map Icon.png|link=Bernie|Bernie<br>
+Crab King Map Icon.png|link=Crab King|Crab King<br>
+Deep Bass Shoal Map Icon.png|link=Ocean Fishes#Deep Bass|Deep Bass Shoal<br>
+Friendly Fruit Fly Map Icon.png|link=Friendly Fruit Fly Fruit|Friendly Fruit Fly Fruit<br>
+Gigantic Beehive Icon.png|link=Gigantic Beehive|Gigantic Beehive<br>
+Gigantic Beehive(Harvested) Icon.png|link=Gigantic Beehive|Harvested Gigantic Beehive<br>
+Map Icon Hutch.png|link=Hutch|Hutch<br>
+Map Icon Fugu Hutch.png|link=Hutch|Fugu Hutch<br>
+Map Icon Music Hutch.png|link=Hutch|Music Hutch<br>
+King of the Merms Map Icon.png|link=King of the Merms|King of the Merms<br>
+Map Icon Magma.png|link=Magma|Magma<br>
+Moonrock Pengull Nesting Ground Map Icon.png|link=Moonrock Pengull|Moonrock Pengull Nesting Ground<br>
+Sea Weed Map Icon.png|link=Sea Weed|Sea Weed<br>
+Shattered Spider Hole Map Icon.png|link=Shattered Spider Hole|Shattered Spider Hole<br>
+Toadstool Cap Icon.png|link=Toadstool|Toadstool Cap<br>
+Map Icon Misery Toadstool Cap.png|link=Toadstool|Misery Toadstool Cap<br>
+Toadstool Cap Stump Icon.png|link=Toadstool|Toadstool Cap Hole<br>
+File:Corvus Goodfeather Map Icon.png|Corvus Goodfeather
+File:Spider Den1 Map Icon.png|Spider Den
+File:Spider Den2 Map Icon.png|Spider Den level 2
+File:Spider Den3 Map Icon.png|Spider Den level 3
+File:Monkey Hut Map Icon.png|Monkey Hut
+File:Queen of Moon Quay Map Icon.png|Queen of Moon Quay
+File:Sea Strider Nest Map Icon.png|Sea Strider Nest
+File:Map_Icon_Deadly_Brightshade.png|Icon Deadly Brightshade
+</gallery>
+
+Plants
+<gallery captionalign="center" hideaddbutton="true" widths="64" position="center">
+Minimap Berry Bush.png|link=Berry Bush|Berry Bush
+Minimap Berry Bush 2.png|link=Berry Bush|Berry Bush
+Minimap Cave Banana.png|link=Cave Banana Tree|Cave Banana Tree
+Minimap Lichen.png|link=Cave Lichen|Cave Lichen
+Minimap Evergreen.png|link=Tree/Evergreen|Evergreen
+Minimap Grass Tuft.png|link=Grass Tuft|Grass Tuft
+Minimap Light Flower.png|link=Light Flower|Light Flower
+Minimap Lumpy Evergreen.png|link=Tree/Lumpy|Lumpy Evergreen
+Minimap Lureplant.png|link=Meat Bulb (Lureplant)|Lureplant
+Minimap Blue Mushtree.png|link=Mushtree|Blue Mushtree
+Minimap Green Mushtree.png|link=Mushtree|Green Mushtree
+Minimap Red Mushtree.png|link=Mushtree|Red Mushtree
+Minimap Reeds.png|link=Reeds|Reeds
+Minimap Sapling.png|link=Sapling|Sapling
+Map Icon Spiky Bush.png|link=Spiky Bush|Spiky Bush
+Minimap Spiky Tree.png|link=Spiky Tree|Spiky Tree
+Minimap Totally Normal Tree.png|link=Totally Normal Tree|Totally Normal Tree
+Minimap Birchnut Tree.png|link=Tree/Birchnut|Birchnut Tree<br>
+Minimap Cactus.png|link=Cactus|Cactus<br>
+Minimap Burnt Ash Tree.png|link=Tree/Ash Tree|Ash Tree<br>
+Minimap Bamboo Patch.png|link=Bamboo Patch|Bamboo Patch<br>
+Minimap Coffee Plant.png|link=Coffee Plant|Coffee Plant<br>
+Minimap Elephant Cactus.png|link=Elephant Cactus|Elephant Cactus<br>
+Minimap Grass Tuft green.png|link=Grass Tuft|Grass Tuft<br>
+Minimap Jungle Tree.png|link=Tree/Jungle|Jungle Tree<br>
+Minimap Mangrove Tree.png|link=Tree/Mangrove Tree|Mangrove Tree<br>
+Minimap Palm Tree.png|link=Tree/Palm Tree|Palm Tree<br>
+Minimap Regular Jungle Tree.png|link=Tree/Regular Jungle Tree|Regular Jungle Tree<br>
+Minimap Seaweed.png|link=Seaweed Plant|Seaweed Plant<br>
+Minimap Viney Bush.png|link=Viney Bush|Viney Bush<br>
+Bramble Bloom Map Icon.png|link=Bramble Bloom|Bramble Bloom<br>
+Claw Palm Tree Map Icon.png|link=Tree/Claw Palm|Claw Palm Tree<br>
+Cocooned Tree Map Icon.png|link=Tree/Rainforest#Cocooned Tree|Cocooned Tree<br>
+Great Leafy Stalk Map Icon.png|link=Great Leafy Stalk|Great Leafy Stalk<br>
+Intricate Topiary (Guardian Pig) Map Icon.png|link=Intricate Topiary|Intricate Topiary<br>
+Intricate Topiary (Werepig) Map Icon.png|link=Intricate Topiary|Intricate Topiary<br>
+Intricate Topiary (Beefalo) Map Icon.png|link=Intricate Topiary|Intricate Topiary<br>
+Intricate Topiary (Pig King) Map Icon.png|link=Intricate Topiary|Intricate Topiary<br>
+Lawn Decoration 1 Map Icon.png|link=Lawn Decoration|Lawn Decoration<br>
+Lawn Decoration 2 Map Icon.png|link=Lawn Decoration|Lawn Decoration<br>
+Lawn Decoration 3 Map Icon.png|link=Lawn Decoration|Lawn Decoration<br>
+Lawn Decoration 4 Map Icon.png|link=Lawn Decoration|Lawn Decoration<br>
+Lawn Decoration 5 Map Icon.png|link=Lawn Decoration|Lawn Decoration<br>
+Lawn Decoration 6 Map Icon.png|link=Lawn Decoration|Lawn Decoration<br>
+Lawn Decoration 7 Map Icon.png|link=Lawn Decoration|Lawn Decoration<br>
+Lily Pad Map Icon.png|link=Lily Pad|Lily Pad<br>
+Lotus Plant Map Icon.png|link=Lotus Plant|Lotus Plant<br>
+Magic Flower Map Icon.png|link=Magic Flower|Magic Flower<br>
+Nettle Vine Map Icon.png|link=Nettle Vine|Nettle Vine<br>
+Rainforest Tree Map Icon.png|link=Tree/Rainforest|Rainforest Tree<br>
+Tea Tree Map Icon.png|link=Tree/Tea|Tea Tree<br>
+Tuber Tree Map Icon.png|link=Tree/Tuber|Tuber Tree<br>
+Weathered Branch 1 Map Icon.png|link=Weathered Objects|Weathered Branch<br>
+Weathered Branch 2 Map Icon.png|link=Weathered Objects|Weathered Branch<br>
+Weathered Shrub Map Icon.png|link=Weathered Objects|Weathered Shrub<br>
+Weathered Tree 1 Map Icon.png|link=Weathered Objects|Weathered Tree<br>
+Weathered Tree 2 Map Icon.png|link=Weathered Objects|Weathered Tree<br>
+Weathered Trunk Map Icon.png|link=Weathered Objects|Weathered Trunk<br>
+Birchnut Tree Burnt Icon.png|link=Tree/Birchnut|Burnt Birchnut Tree<br>
+Birchnut Tree Stump Icon.png|link=Tree/Birchnut|Birchnut Tree Stump<br>
+Bull Kelp Map Icon.png|link=Bull Kelp|Bull Kelp<br>
+Map Icon Oasis Cactus.png|link=Cactus|Cactus<br>
+Banana Tree Burnt Icon.png|link=Cave Banana Tree|Burnt Cave Banana Tree<br>
+Banana Tree Stump Icon.png|link=Cave Banana Tree|Cave Banana Tree Stump<br>
+Evergreen Burnt Icon.png|link=Tree/Evergreen|Burnt Evergreen<br>and Lumpy Evergreen<br>
+Evergreen Stump Icon.png|link=Tree/Evergreen|Evergreen and Lumpy Evergreen Stump<br>
+Juicy Berry Bush Icon.png|link=Juicy Berry Bush|Juicy Berry Bush<br>
+Lune Tree Map Icon.png|link=Tree/Lune|Lune Tree<br>
+Burnt Lune Tree Map Icon.png|link=Tree/Lune|Burnt Lune Tree<br>
+Lune Tree Stump Map Icon.png|link=Tree/Lune|Lune Tree Stump<br>
+Marble Shrub (Pyramid) Icon.png|link=Marble Shrub|Pyramid Marble Shrub<br>
+Marble Shrub (Cubic) Icon.png|link=Marble Shrub|Cubic Marble Shrub<br>
+Marble Shrub (Round) Icon.png|link=Marble Shrub|Round Marble Shrub<br>
+Map Icon Webbed Blue Mushtree.png|link=Mushtree|Webbed Blue Mushtree<br>
+Lunar Mushtree Map Icon.png|link=Lunar Mushtree|Lunar Mushtree<br>
+Mushroom Tree Stump Icon.png|link=Mushtree|Mushtree Stump<br>
+Spiky Tree Burnt Icon.png|link=Spiky Tree|Burnt Spiky Tree<br>
+Spiky Tree Stump Icon.png|link=Spiky Tree|Spiky Tree Stump<br>
+Stone Fruit Bush Map Icon.png|link=Stone Fruit Bush|Stone Fruit Bush<br>
+Twiggy Tree Icon.png|link=Twiggy Tree|Twiggy Tree<br>
+Twiggy Tree Burnt Icon.png|link=Twiggy Tree|Burnt Twiggy Tree<br>
+Twiggy Tree Stump Icon.png|link=Twiggy Tree|Twiggy Tree Stump<br>
+Normal Tree Burnt Icon.png|link=Totally Normal Tree|Burnt Totally Normal Tree<br>
+Normal Tree Stump Icon.png|link=Totally Normal Tree|Totally Normal Tree Stump<br>
+File:Above-Average Tree Trunk Map Icon.png|Above-Average Tree Trunk
+File:Great Tree Trunk Map Icon.png|Great Tree Trunk
+File:Knobbly Tree Map Icon.png|Knobbly Tree
+File:Burnt Knobbly Tree Map Icon.png|Burnt Knobbly Tree
+File:Choped Knobbly Tree Map Icon.png|Choped Knobbly Tree
+File:Palmcone Tree Map Icon.png|Palmcone Tree
+File:Burnt Palmcone Tree Map Icon.png|Burnt Palmcone Tree
+File:Choped Palmcone Tree Map Icon.png|Choped Palmcone Tree
+File:Monkeytails Map Icon.png|Monkeytails
+File:Mossy Vine Map Icon.png|Mossy Vine
+File:Banana Bush Map Icon.png|Banana Bush
+</gallery>
+
+Naturally Spawning Objects
+<gallery captionalign="center" hideaddbutton="true" widths="64" position="center">
+Minimap Ancient Pseudoscience Station.png|link=Ancient Pseudoscience Station|Ancient Pseudoscience Station
+Minimap Ancient Statue.png|link=Ancient Statue|Ancient Statue
+Minimap Basalt.png|link=Basalt|Basalt
+Minimap Big Tentacle.png|link=Tentacle|Big Tentacle
+Minimap Boulder.png|link=Boulder|Boulder
+Minimap Flintless Boulder.png|link=Boulder|Flintless Boulder
+Gold Vein Boulder Icon.png|link=Boulder|Gold Vein Boulder
+Minimap Broken Clockwork.png|link=Broken Clockworks|Broken Clockwork
+Minimap Sinkhole Entrance.png|link=Cave|Cave Entrance
+Minimap Sinkhole Exit.png|link=Cave|Cave Exit
+Minimap Grave.png|link=Grave|Grave
+Minimap Harp Statue.png|link=Harp Statue|Harp Statue
+Minimap Marble Pillar.png|link=Marble Pillar|Marble Pillar
+Minimap Marble Tree.png|link=Marble Tree|Marble Tree
+Minimap Maxwell Statue.png|link=Maxwell Statue|Maxwell Statue
+Minimap Maxwell's Door.png|link=Maxwell's Door|Maxwell's Door
+Minimap Maxwell's Light.png|link=Maxwell's Light|Maxwell's Light
+Minimap Nightmare Light.png|link=Nightmare Light|Nightmare Light
+Minimap Obelisk.png|link=Obelisk|Obelisk
+Minimap Nightmare Lock.png|link=Ornate Chest|Ornate Chest
+Minimap Plugged Sinkhole.png|link=Sinkhole|Plugged Sinkhole
+Minimap Thulicite Plugged Sinkhole.png|link=Sinkhole|Thulecite Plugged Sinkhole
+Minimap Surface Pond.png|link=Pond|Pond
+Minimap Swamp Pond.png|link=Pond|Marsh Pond
+Minimap Ruins Pond.png|link=Pond|Ruins Pond
+Minimap Relic.png|link=Relic|Relic
+Minimap Stalagmite.png|link=Stalagmite|Stalagmite
+Minimap Tall Stalagmite.png|link=Stalagmite|Tall Stalagmite
+Map Icon Sunken Boat.png|link=Sunken Boat|Sunken Boat
+Minimap Touch Stone.png|link=Touch Stone|Touch Stone
+Minimap Wooden Thing.png|link=Wooden Thing|Wooden Thing
+Minimap Wormhole.png|link=Worm Hole|Worm Hole
+Minimap Wormhole Sick.png|link=Worm Hole|Sick Worm Hole
+Wormhole Reskin 1.png|link=Worm Hole|Worm Hole<br>
+Wormhole Reskin 2.png|link=Worm Hole|Worm Hole<br>
+Wormhole Reskin 3.png|link=Worm Hole|Worm Hole<br>
+Wormhole Reskin 4.png|link=Worm Hole|Worm Hole<br>
+File:Map Icon Slimy Wormhole.png|link=Worm Hole|Worm Hole<br>
+File:Map Icon Nightshade Wormhole.png|link=Worm Hole|Worm Hole<br>
+Minimap Gloomer's Statue.png|link=Glommer's Statue|Glommer's Statue<br>
+Minimap Mini Glacier.png|link=Mini Glacier|Mini Glacier<br>
+Minimap Brainy Sprout.png|link=Brainy Sprout|Brainy Sprout<br>
+Minimap Charcoal Boulder.png|link=Boulder|Charcoal Boulder<br>
+Map Icon Chest of the Depths.png|link=Chest of the Depths|Chest of the Depths<br>
+Minimap Coral Reef.png|link=Coral Reef|Coral Reef<br>
+Minimap Crate.png|link=Crate|Crate<br>
+Minimap Electric Isosceles.png|link=Electric Isosceles|Electric Isosceles<br>
+Minimap Gunpowder Barrel.png|link=Gunpowder Barrel|Gunpowder Barrel<br>
+Minimap Krissure.png|link=Krissure|Krissure<br>
+Minimap Limpet Rock.png|link=Limpet Rock|Limpet Rock<br>
+Minimap Magma Pile.png|link=Magma Pile|Magma Pile<br>
+Minimap Obsidian Boulder.png|link=Boulder|Obsidian Boulder<br>
+Minimap Obsidian Workbench.png|link=Obsidian Workbench|Obsidian Workbench<br>
+Minimap Shoal.png|link=Shoal|Shoal<br>
+Minimap Slot Machine.png|link=Slot Machine|Slot Machine<br>
+Minimap Steamer Trunk.png|link=Steamer Trunk|Steamer Trunk<br>
+Map Icon Tar Slick.png|link=Tar Slick|Tar Slick<br>
+Minimap Volcano Altar of Snackrifice.png|link=Volcano Altar of Snackrifice|Volcano Altar of Snackrifice<br>
+Minimap Volcano.png|link=Volcano/Object|Volcano<br>
+Minimap Volcano Active.png|link=Volcano/Object|Active Volcano<br>
+Minimap Volcano Entrance.png|link=Volcano/Biome|Volcano Exit<br>
+Minimap Wooden Thing SW.png|link=Wooden Thing|Wooden Platform Thing<br>
+Map Icon Woodlegs Cage.png|link=Woodlegs|Woodlegs' Cage<br>
+Map Icon Wreck.png|link=Wreck|Wreck<br>
+Minimap X Marks the Spot.png|link=X Marks the Spot|X Marks the Spot and Secret Bandit Camp<br>
+A Smashing Pot Map Icon.png|link=A Smashing Pot|A Smashing Pot<br>
+Ancient Pig Ruins Pedestal Map Icon.png|link=Ancient Pig Ruins|Ancient Pig Ruins Pedestal<br>
+Aporkalypse Calendar Map Icon.png|link=Aporkalypse Calendar|Aporkalypse Calendar<br>
+Boulder (Hamlet) Map Icon.png|link=Boulder|Boulder<br>
+Cave Cleft Map Icon.png|link=Cave Cleft|Cave Cleft<br>
+Crumbling Brazier Map Icon.png|link=Crumbling Brazier|Crumbling Brazier<br>
+Crumbling Visage 1 Map Icon.png|link=Crumbling Visage|Crumbling Visage<br>
+Crumbling Visage 2 Map Icon.png|link=Crumbling Visage|Crumbling Visage<br>
+Crumbling Visage 3 Map Icon.png|link=Crumbling Visage|Crumbling Visage<br>
+Door (Ancient Pig Ruins Exit) Map Icon.png|link=Ancient Pig Ruins|Ancient Pig Ruins Exit<br>
+Door (Cave Cleft Exit) Map Icon.png|link=Cave Cleft|Cave Cleft Exit<br>
+Door (Mant Hill Exit) Map Icon.png|link=Mant Hill|Mant Hill Exit<br>
+Door (Slanty Shanty Exit) Map Icon.png|link=Slanty Shanty|Slanty Shanty Exit<br>
+Door (Queen Womant Palace) Map Icon.png|link=Queen Womant|Door to the Queen Womant's Palace<br>
+End's Well Map Icon.png|link=Wishing Well|End's Well<br>
+Eroding Totem Map Icon.png|link=Eroding Totem|Eroding Totem<br>
+Honey Chest (Empty) Map Icon.png|link=Honey Chest|Empty Honey Chest<br>
+Honey Chest (Honey) Map Icon.png|link=Honey Chest|Honey Chest filled with Honey<br>
+Honey Chest (Nectar) Map Icon.png|link=Honey Chest|Honey Chest filled with Nectar<br>
+Hot Air Balloon Map Icon.png|link=Hot Air Balloon|Hot Air Balloon<br>
+Lamp Map Icon.png|link=Lamp|Lamp<br>
+Nasty Spear Trap Map Icon.png|link=Nasty Spear Trap|Nasty Spear Trap<br>
+Palace Map Icon.png|link=Palace|Palace<br>
+Ruinous Entrance Map Icon.png|link=Ancient Pig Ruins|Ruinous Entrance<br>
+Rusty Lamp Map Icon.png|link=Weathered Objects|Rusty Lamp<br>
+Sparkling Pool Map Icon.png|link=Sparkling Pool|Sparkling Pool<br>
+Spooky Hole Map Icon.png|link=Spooky Hole|Spooky Hole<br>
+Stalagmite (Hamlet) Map Icon.png|link=Stalagmite|Stalagmite<br>
+Stone Plug Map Icon.png|link=Stone Plug|Stone Plug<br>
+Stone Slab Map Icon.png|link=Stone Slab|Stone Slab<br>
+Stone Thing Map Icon.png|link=Stone Thing|Stone Thing<br>
+Swinesbury Academy Map Icon.png|link=Swinesbury Academy|Swinesbury Academy<br>
+Tempting Idol Map Icon.png|link=Tempting Idol|Tempting Idol<br>
+The Blue Sow Map Icon.png|link=The Blue Sow|The Blue Sow<br>
+The Jeweled Truffle Map Icon.png|link=The Jeweled Truffle|The Jeweled Truffle<br>
+Unimportant Pillar Map Icon.png|link=Unimportant Pillar|Unimportant Pillar<br>
+Unimportant Stone Pillar Map Icon.png|link=Unimportant Stone Pillar|Unimportant Stone Pillar<br>
+Weathered House Map Icon.png|link=Weathered Objects|Weathered House<br>
+Wishing Well Map Icon.png|link=Wishing Well|Wishing Well and Fountain of Youth<br>
+Ancient Guard Post Map Icon.png|link=Ancient Guard Post|Ancient Guard Post<br>
+Ancient Kiln Map Icon.png|link=Ancient Kiln|Ancient Kiln<br>
+Ancient Moon Statue Map Icon.png|link=Ancient Moon Statue|Ancient Moon Statue<br>
+Ancient Moon Statue 2 Map Icon.png|link=Ancient Moon Statue|Ancient Moon Statue<br>
+Ancient Moon Statue 3 Map Icon.png|link=Ancient Moon Statue|Ancient Moon Statue<br>
+Ancient Moon Statue 4 Map Icon.png|link=Ancient Moon Statue|Ancient Moon Statue<br>
+Ancient Lunarune Stone Map Icon.png|link=Ancient Lunarune Stone|Ancient Lunarune Stone<br>
+Archive Orchestrina Map Icon.png|link=Archive Orchestrina|Archive Orchestrina<br>
+Archive Pillar Map Icon.png|link=Archive Pillar|Archive Pillar<br>
+Bee Box (Hermit) Map Icon.png|link=Bee Box#Hermit Bee Box|Bee Box (Hermit)<br>
+Map Icon Ancient Beacon.png|link=Ancient Beacon|Ancient Beacon<br>
+Map Icon Ancient Chest.png|link=Ancient Chest|Ancient Chest<br>
+Map Icon Ancient Gateway.png|link=Ancient Gateway|Ancient Gateway<br>
+Map Icon Ancient Gateway Activated.png|link=Ancient Gateway|Activated Ancient Gateway<br>
+Map Icon Ancient Mural.png|link=Ancient Mural|Ancient Mural<br>
+Map Icon Ancient Obelisk.png|link=Nightmare Light|Ancient Obelisk<br>
+Anenemy Map Icon.png|link=Anenemy|Anenemy<br>
+Map Icon Atrium Statue.png|link=Ancient Statue|Atrium Statue<br>
+Map Icon Cave Hole.png|link=Cave Hole|Cave Hole<br>
+Map Icon Cave-in Boulder.png|link=Antlion|Cave-in Boulder<br>
+Drying Rack (Hermit) Map Icon.png|link=Drying Rack#Hermit Drying Rack|Drying Rack (Hermit)<br>
+Driftwood Map Icon.png|link=Driftwood|Driftwood<br>
+Fountain of Knowledge Map Icon.png|link=Fountain of Knowledge|Fountain of Knowledge
+Fountain of Knowledge B Map Icon.png|link=Fountain of Knowledge|Fountain of Knowledge
+Fountain of Knowledge C Map Icon.png|link=Fountain of Knowledge|Fountain of Knowledge
+Hermit Home 1 Map Icon.png|link=Hermit Home|Hermit Home<br>
+Hermit Home 2 Map Icon.png|link=Hermit Home|Hermit Home (Upgraded)<br>
+Map Icon Florid Postern.png|link=Florid Postern|Florid Postern<br>
+Hot Spring Map Icon.png|link=Hot Spring|Hot Spring<br>
+Inviting Formation (Base) Map Icon.png|link=Inviting Formation|Inviting Formation<br>
+Inviting Formation (Idol) Map Icon.png|link=Inviting Formation|Inviting Formation<br>
+Inviting Formation (Orb) Map Icon.png|link=Inviting Formation|Inviting Formation<br>
+Loot Stash Icon.png|link=Loot Stash|Loot Stash<br>
+Bishop Icon.png|link=Marble Sculptures|Incomplete Bishop Marble Sculpture<br>
+Full Bishop Icon.png|link=Marble Sculptures|Repaired Bishop Marble Sculpture<br>
+Knight Icon.png|link=Marble Sculptures|Incomplete Knight Marble Sculpture<br>
+Full Knight Icon.png|link=Marble Sculptures|Repaired Knight Marble Sculpture<br>
+Rook Icon.png|link=Marble Sculptures|Incomplete Rook Marble Sculpture<br>
+Full Rook Icon.png|link=Marble Sculptures|Repaired Rook Marble Sculpture<br>
+Moon Glass Map Icon.png|link=Moon Glass|Moon Glass<br>
+Moon Stone Icon.png|link=Moon Stone|Moon Stone<br>
+Moonrock Boulder Icon.png|link=Boulder|Moonrock Boulder<br>
+Map Icon Oasis Lake.png|link=Lake|Oasis Lake<br>
+Nightmare Rampart Map Icon.png|link=Nightmare Rampart|Nightmare Rampart<br>
+Ornate Pedestal Map Icon.png|link=Ornate Pedestal|Ornate Pedestal<br>
+Petrified Tree Icon.png|link=Petrified Tree|Petrified Tree<br>
+Rock Den Icon.png|link=Rock Den|Rock Den<br>
+Salt Formation Map Icon.png|link=Salt Formation|Salt Formation<br>
+Sea Stack Map Icon.png|link=Sea Stack|Sea Stack<br>
+Map Icon Antlion Sinkhole.png|link=Antlion|Sinkhole caused by Antlion<br>
+Sealed Portal Map Icon.png|link=Sealed Portal|Sealed Portal<br>
+Shell Cluster Map Icon.png|link=Shell Cluster|Shell Cluster<br>
+Sunken Chest Map Icon.png|link=Sunken Chest|Sunken Chest<br>
+Sunken Chest Marker.png|link=Message in a Bottle#Don't Starve Together|Sunken Chest Marker<br>
+Suspicious Marble Bishophead Map Icon.png|link=Suspicious Marble|Suspicious Marble<br>
+Suspicious Marble Knighthead Map Icon.png|link=Suspicious Marble|Suspicious Marble<br>
+Suspicious Marble Rooknose Map Icon.png|link=Suspicious Marble|Suspicious Marble<br>
+Tidy Hidey-Hole Map Icon.png|link=Tidy Hidey-Hole|Tidy Hidey-Hole<br>
+Underwater Salvageable Map Icon.png|link=Underwater Salvageable|Underwater Salvageable<br>
+Vitreoasis Map Icon.png|link=Vitreoasis|Vitreoasis<br>
+Small Vitreoasis Map Icon.png|link=Small Vitreoasis|Small Vitreoasis<br>
+Wobster Mound Map Icon.png|link=Wobster Den|Wobster Mound, Moon Glass Mound<br>
+File:Map Icon Pirate Sloop.png|Pirate Sloop
+File:Map Icon Stage.png|Stage
+File:Map Icon Playbill.png|Playbill
+File:Conspicuous Map Icon.png|Conspicuous
+File:Moon Quay Pirate Banner Map Icon.png|Moon Quay Pirate Banner
+File:Unnatural Portal Map Icon.png|Unnatural Portal
+File:Canon Map Icon.png|Cannon
+File:Marker Map Icon.png|Pirate Stash
+File:Map_Icon_Ryftstal.png|Ryftstal
+File:Map Icon Rift.png|Rift
+File:Map Icon Rift Max.png|Rift
+File:Map Icon Shadow Rift.png|Rift
+File:Map Icon Shadow Rift Max.png|Rift
+</gallery>
+
+Turfs
+<gallery captionalign="center" hideaddbutton="true" widths="64" position="center">
+Carpeted Flooring Icon.png|Carpeted Flooring|link=Carpeted Flooring
+Cave Rock Turf Icon.png|Cave Rock Turf|link=Cave Rock Turf
+Checkered Flooring Icon.png|Checkerboard Flooring|link=Checkerboard Flooring
+Cobblestones Icon.png|Cobblestones|link=Cobblestones
+Forest Turf Icon.png|Forest Turf|link=Forest Turf
+Blue Fungal Turf Icon.png|Blue Fungal Turf|link=Fungal Turf
+Green Fungal Turf Icon.png|Green Fungal Turf|link=Fungal Turf
+Red Fungal Turf Icon.png|Red Fungal Turf|link=Fungal Turf
+Grass Turf Icon.png|Grass Turf|link=Grass Turf
+Guano Turf Icon.png|Guano Turf|link=Guano Turf
+Marsh Turf Icon.png|Marsh Turf|link=Marsh Turf
+Mud Turf Icon.png|Mud Turf|link=Mud Turf
+Abbys-Ocean Icon.png|Abyss or Ocean|link=Ocean
+Road Icon.png|Road|link=Road
+Rocky Turf Icon.png|Rocky Turf|link=Rocky Turf
+Dark Runic Turf Icon.png|Dark Runic Turf|link=Runic Turf
+Purple Runic Turf Icon.png|Purple Runic Turf|link=Runic Turf
+White Runic Turf Icon.png|White Runic Turf|link=Runic Turf
+Savanna Turf Icon.png|Savanna Turf|link=Savanna Turf
+Slimy Turf Icon.png|Slimy Turf|link=Slimy Turf
+Trail Icon.png|Trail|link=Trail
+Turfless Ground Icon.png|Turfless Ground|link=Turfs
+Wooden Flooring Icon.png|Wooden Flooring|link=Wooden Flooring
+Deciduous Turf Icon.png|Deciduous Turf<br>|link=Deciduous Turf
+Sandy Turf Icon.png|Sandy Turf<br>|link=Sandy Turf
+</gallery>
+
+Unused
+
+<gallery captionalign="center" hideaddbutton="true" widths="64" position="center">
+Axtinguisher Map Icon.png|Axtinguisher|link=Unimplemented Characters#Pyro
+Balloonicorn Chester Map Icon.png|Balloonicorn Chester|link=Unimplemented Characters#Pyro
+Map Icon Unimplemented Farm.png|Unused Farm icon|link=Farm
+Map Icon Fish.png|Fish|link=Fish
+Map Icon Gramaphone.png|Gramaphone|link=Gramaphone
+Pyro Map Icon.png|Pyro|link=Unimplemented Characters#Pyro
+Map Icon Wheat.png|Wheat
+Wilton Map Icon.png|Wilton|link=Unimplemented Characters#Wilton
+Winnie Map Icon.png|Winnie|link=Unimplemented Characters#Winnie
+Minimap Mussel.png|Mussel Bed<br>|link=Mussel Bed
+Minimap Sea Trap.png|Sea Trap<br>|link=Sea Trap
+Minimap Silly Monkey Ball.png|Silly Monkey Ball<br>|link=Silly Monkey Ball
+Map Icon Unimplemented Mine.png|Unknown Limestone Mine<br>
+Frontal Ruins Door Map Icon.png|Frontal Ancient Pig Ruins Door<br>
+Left Ruins Door Map Icon.png|Left Ancient Pig Ruins Door<br>
+Right Ruins Door Map Icon.png|Right Ancient Pig Ruins Door<br>
+Vines (Ruins) Map Icon.png|Ancient Pig Ruins Vines<br>
+Ruins Turret Map Icon.png|Striking Statue<br>
+Bramble Map Icon.png|Bramble<br>|link=Bramble
+Thunderbird Map Icon.png|Thunderbird<br>|link=Thunderbird
+Unknown Hamlet Mob Map Icon.png|Peep Hen<br>
+Map Icon Cave-in Boulders.png|Several Cave-in Boulders<br>|link=Antlion
+Smooth Meteor Boulder Map Icon.png|Smooth Meteor Boulder<br>|link=Boulder
+Map Icon Mushroom Light.png|Mushroom Lights<br>|link=Mushroom Lights
+Map Icon Sinkhole Blocked.png|Blocked Sinkhole<br>|link=Sinkhole
+Map Icon Sinkhole Blocked 2.png|Blocked Sinkhole<br>|link=Sinkhole
+Frog Webber Map Icon.png|Frog Webber|link=Unimplemented Characters#Frog_Webber
+Mealing Stone Icon.png|Mealing Stone from Event The Gorge
+Sugarwood Tree Icon1.png|Sugarwood Tree from Event The Gorge
+Sugarwood Tree Icon2.png|Sugarwood Tree from Event The Gorge
+Sugarwood Tree Icon3.png|Sugarwood Tree from Event The Gorge
+Spotty Shrub Icon.png|Spotty Shrub from Event The Gorge
+Salt Pond Icon.png|Salt Pond from Event The Gorge
+Safe Icon.png|Safe from Event The Gorge
+Mushrooms Icon.png|Mushrooms from Event The Gorge
+</gallery>
+
+ Trivia
+
+* The current map generation method (with rough landmasses rather than circles) was introduced in the ''Long Live the Queen'' update, and the old map generation algorithm was deprecated in the ''Progress!'' update.
+* Opening the map pauses the game in ''Don't Starve''.
+* There are several unimplemented Map Icons found in the game files.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+An example of explored overworld map.jpg|The old style map generation from the early beta of ''Don't Starve''.
+Map Nov.png|A more recent map.
+Map 'huge'.jpg|"Huge" map generation.
+Weird Generation in Archipelago.PNG|Weird map generation in "Chapter": Archipelago".
+Cavemap.png|A Caves map.
+Ruinsmap.png|A Ruins map.
+Not-crazy.png|Wilson's ''Reign of Giants'' map from Klei's April 2014 ARG.
+Shipwreckedmap.png|A default ''Shipwrecked'' world map.
+Ham map.jpg|A default ''Hamlet'' world map.
+DS and RoG.jpg|Don't Starve and Reign of Giant's map border.
+SW map border.jpg|Shipwrecked's map border.
+HAM map border.jpg|Hamlet's map border.
+</gallery>
+
+
+pl:Mapa
+fr:Carte
+Category:Interface

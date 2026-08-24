@@ -1,0 +1,67 @@
+# Bone Helm
+
+|sanityRestored = -20/min
+|perk = Induces insanity effects.<br>Prevents Shadow Creatures and Nightmare Creatures from attacking.
+|protection=70%}}
+
+The '''Bone Helm''' is an Armor Item exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It is dropped by the Ancient Fuelweaver along with the Bone Armor and Shadow Thurible. It absorbs 70% of damage done by physical attacks and provides 20% Wetness resistance.
+
+Upon wearing the helmet the player will experience the effects of 0 Sanity, similar to the Nightmare Amulet. However, upon wearing the Helm, all Shadow Creatures will become neutral. They will not attack unless provoked or the Helm is taken off. The aggressive creatures that spawned before the Helm was worn will remain aggressive towards the player. 
+
+It can be deconstructed using a Deconstruction Staff for 10 Bone Shards and 4 Nightmare Fuel.
+
+  Behavior
+When in groups, attacking one will cause the other Shadow Creatures to become aggressive towards the player. They remain aggressive for about 2 minutes, and then they will become neutral again. If one player is wearing the helm and another is insane, the creatures will spawn to hunt the insane player while keeping the other one completely unharmed.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Shadow Helmet Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>Shadow Helmet'''<br>''Thick shadows for thick skulls.''<br>See ingame
+</gallery>
+
+ Trivia
+* The Bone Helm was added in a Bonus Update after the completion of ''A New Reign''.
+* While wearing a Bone Helm, neutral Shadow Creatures (and Nightmare Creatures) will often perform their attack animation when near the player, then back away.
+* The deconstruction effect suggests the Helm is constructed of bone fragments bound by Nightmare Fuel, which means that the Ancient Fuelweaver is not destroyed when he is killed, but is rather bound back to the shadow dimension while some parts of him that were bound by the nightmare residue remain intact and bound by the "flesh" of the Fuelweaver long after he is obliterated. This in turn may mean that all shadow creatures are never killed, but just transport back to the shadow dimension, leaving behind the residue - Nightmare Fuel.
+
+  Tips 
+
+* The Bone Helm can be used to farm Nightmare Fuel from Shadow Creatures or Beardlings as the Shadow Creatures will remain passive and will not hurt the player. 
+* Alternatively, if the player approaches low Sanity in Caves or elsewhere one can not gain Sanity easily, Bone Helm can be worn to immediately lower the Sanity to 0 with no negative side effects 
+
+ Gallery
+<gallery widths="350" hideaddbutton="true" type="slideshow" position="left">
+Bone Helm Wilson.png|Wilson wearing a Bone Helm.
+Bone Helm Willow.png|Willow wearing a Bone Helm.
+Bone Helm Wolfgang.png|Wolfgang wearing a Bone Helm.
+Bone Helm Wendy.png|Wendy wearing a Bone Helm.
+Bone Helm WX-78.png|WX-78 wearing a Bone Helm.
+Bone Helm Wickerbottom.png|Wickerbottom wearing a Bone Helm.
+Bone Helm Woodie.png|Woodie wearing a Bone Helm.
+Bone Helm Wes.png|Wes wearing a Bone Helm.
+Bone Helm Maxwell.png|Maxwell wearing a Bone Helm.
+Bone Helm Wigfrid.png|Wigfrid wearing a Bone Helm.
+Bone Helm Webber.png|Webber wearing a Bone Helm.
+Bone Helm Winona.png|Winona wearing a Bone Helm.
+Bone Helm Warly.png|Warly wearing a Bone Helm.
+Bone Helm Wortox.png|Wortox wearing a Bone Helm.
+Bone Helm Wormwood.png|Wormwood wearing a Bone Helm.
+Bone Helm Wurt.png|Wurt wearing a Bone Helm.
+</gallery>
+<gallery>
+Bone Helm in Terraria.png|Bone Helm in Terraria
+</gallery>
+
+vi:Bone Helm
+Category:A New Reign
+Category:Armor
+Category:Boss Dropped Items
+Category:Don't Starve Together
+Category:Mob Dropped Items
+Category:Equipable Items
+Category:Sanity Loss
+Category:Limited use
+Category:Water Resistant
+Category:Hats
+zh:骨头头盔

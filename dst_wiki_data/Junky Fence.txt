@@ -1,0 +1,29 @@
+# Junky Fence
+
+|health = 1
+|resources = %25<br>&times;1
+|spawnCode="fence_junk"
+}}
+
+'''Junky Fences''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. They can be found in the Junk Yard Set Piece and can be destroyed, dropping Twigs and Scrap (with a 25% chance).
+
+
+
+  Trivia 
+
+*The Junky Fence was introduced in the ''Scrappy Scavengers'' update.
+*In the early beta Junky Fences couldn't be destroyed by the attacks of the Scrappy Werepig.
+
+  Gallery 
+
+<gallery>
+Junky Fence All Sides.png|Junky Fence 1 from all sides.
+Junky Fence 2 All Sides.png|Junky Fence 2 from all sides.
+Junky Fence 3 All Sides.png|Junky Fence 3 from all sides.
+Junky Fence Items.png|Unused Junky Fence item sprites.
+</gallery>
+
+
+
+Category:From Beyond
+Category:Naturally Spawning Objects

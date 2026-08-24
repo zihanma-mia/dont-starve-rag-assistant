@@ -1,0 +1,80 @@
+# Thulecite Crown
+
+|durability = 1200 hp<br>840 hp 24px|link=Don't Starve Together <br>933.3 true hp
+|perk = Absorbs 90% of physical damage<br>Triggers protective force field
+|stack = Does not stack
+|spawnCode = "ruinshat"
+|tier = 6
+|sanityRestored = -5% of damage absorbed by force field
+|droppedBy = 32px|link=Large Ornate Chest '''(17% chance)'''<br>(   )}} 
+
+The '''Thulecite Crown''' is a craftable Item found in the Ancient Tab. It requires 4 Nightmare Fuel, 4 Thulecite and an Ancient Pseudoscience Station to craft. It also has a 33% chance to be found inside a Large Ornate Chest. Like all items from the Ancient Tab, Thulecite Crowns cannot be prototyped and can only be crafted when near an Ancient Pseudoscience Station.
+
+The Thulecite Crown is head Armor that will absorb 90% of physical damage and has 1200 durability. When the wearer takes damage from an attack, it has a 33% chance to create a force field. The force field lasts for 4 seconds, preventing all damage from attacks (except for Fire) and granting stun immunity. While the force field is active, 5% of incoming damage is reduced from Sanity. The force field cannot occur more than once every 9 seconds. Unequipping the Crown will disable an active force field, even though the animation remains. The Crown's force field emits enough light to protect the player from Charlie.
+
+__NOTOC__
+  Downloadable Content 
+In the ''Reign of Giants'' DLC, players have a small chance of finding Green Gems inside Tumbleweeds, thus making Thulecite Crown renewable, since more Thulecite can be gained with the use of Construction Amulets and Deconstruction Staffs.
+
+In the ''Shipwrecked'' DLC, Thulecite Crowns can be obtained as a possible reward from the Slot Machine and X Marks the Spot treasure Chests. It also can always be found in a Chest of the Depths left behind by the Quacken after its death, making Thulecite Crowns renewable also in ''Shipwrecked''.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', Thulecite is renewable by killing the Ancient Fuelweaver to reset the Ruins and by feeding Amberosia to Dust Moths. Therefore, an unlimited amount of Thulecite Crowns can be crafted.
+
+  Tips 
+* As it is clear from its perk, the Thulecite Crown is more suited for tanking enemies instead of kiting them.
+* The Crown is really useful when facing big groups of Mobs like Spiders,  Hounds, and Birchnutters, as the force field will protect the players from being stunlocked.
+* The force field will protect from the special effects of enemy attacks, such as those of Frogs.
+* The Crown is a great armor for Willow, Maxwell, and Wigfrid ( only) since these characters can regain their sanity easily.
+** On the other hand, the Crown is not efficient when used on Woodlegs , since his maximum sanity value is lower than other characters and drops constantly when on land.
+* It is generally advised to also wear disposable body armor to increase the life of the Thulecite Crown. In ''Don't Starve Together'', the Log Suit can absorb roughly 47% of already absorbed damage, effectively increasing the life of the Thulecite Crown from 840 to 1585.
+* In the ''Hamlet'' DLC, since the Thulecite Crown only triggers its force field when the wearer takes damage, the Vortex Cloak will prevent it from activating when both are worn simultaneously and the Thulecite Crown is the primary armor. If the Vortex Cloak is the primary armor, the Thulecite Crown will not lose durability but also will not trigger the force field. If the Vortex Cloak is at 0% durability, the Thulecite Crown will activate its force field. As such, using both pieces of equipment in combat at the same time is ill-advised in favor of something more disposable such as a Football Helmet.
+
+  Trivia 
+* The Thulecite Crown was added in ''A Moderately Friendly Update''.
+* Although the crown showcases a Red Gem, one does not need it to craft the crown.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Thulecite Crown force field.jpg|The Thulecite Crown's force field.
+Shipwrecked Thulecite Set.png|Wilson wearing a Thulecite Crown and a Thulecite Suit, while holding a Thulecite Club.
+</gallery>
+
+<gallery type="slideshow" position="left" widths="350" hideaddbutton="true">
+Thulecite Crown Wilson.png|Wilson wearing a Thulecite Crown.
+Thulecite Crown Willow.png|Willow wearing a Thulecite Crown.
+Thulecite Crown Wolfgang.png|Wolfgang wearing a Thulecite Crown.
+Thulecite Crown Wendy.png|Wendy wearing a Thulecite Crown.
+Thulecite Crown WX-78.png|WX-78 wearing a Thulecite Crown.
+Thulecite Crown Wickerbottom.png|Wickerbottom wearing a Thulecite Crown.
+Thulecite Crown Woodie.png|Woodie wearing a Thulecite Crown.
+Thulecite Crown Wes.png|Wes wearing a Thulecite Crown.
+Thulecite Crown Maxwell.png|Maxwell wearing a Thulecite Crown.
+Thulecite Crown Wagstaff.png|Wagstaff wearing a Thulecite Crown.
+Thulecite Crown Wigfrid.png|Wigfrid wearing a Thulecite Crown.
+Thulecite Crown Webber.png|Webber wearing a Thulecite Crown.
+Thulecite Crown Walani.png|Walani wearing a Thulecite Crown.
+Thulecite Crown Warly.png|Warly wearing a Thulecite Crown.
+Thulecite Crown Wilbur.png|Wilbur wearing a Thulecite Crown.
+Thulecite Crown Woodlegs.png|Woodlegs wearing a Thulecite Crown.
+Thulecite Crown Wilba.png|Wilba wearing a Thulecite Crown.
+Thulecite Crown Wormwood.png|Wormwood wearing a Thulecite Crown.
+Thulecite Crown Wheeler.png|Wheeler wearing a Thulecite Crown.
+Thulecite Crown Winona.png|Winona wearing a Thulecite Crown.
+Thulecite Crown Wortox.png|Wortox wearing a Thulecite Crown.
+Thulecite Crown Wurt.png|Wurt wearing a Thulecite Crown.
+</gallery>
+
+
+Category:Equipable Items
+Category:Ancient Tab
+Category:Craftable Items
+Category:Armor
+Category:Items
+Category:Non-Renewable
+Category:Sanity Loss
+Category:Light Sources
+Category:Hats
+Category:Limited use
+Category:Non-Flammable
+Category:Ancient Tier 2

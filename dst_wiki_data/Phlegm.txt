@@ -1,0 +1,22 @@
+# Phlegm
+
+'''&times;1-2'''}}	
+
+'''Phlegm''' is an edible Item obtained by killing a Ewecus. When eaten, it will restore Hunger and reduce Sanity. Phlegm cannot be used as Fuel or Fertilizer, added to the Crock Pot, fed to Pigs, Birds, animals in the inventory, or used as bait in Traps or Bird Traps. However, Pigs will still eat Phlegm left on the floor, so it could be used in a Pig farm as a substitute for Powdercake since it does not spoil.
+
+  Usage 
+
+
+ Trivia
+
+* Phlegm was introduced to ''Don't Starve Together'' in the ''Stuck in the Middle with Ewe'' update. It was later added to ''Don't Starve'' in the ''Quality of Life'' update.
+* Phlegm is considered to be part of ''A New Reign'', even though it was introduced before the official start of the beta branch.
+
+
+
+pl:Flegma (DST)
+Category:Mob Dropped Items
+Category:Food
+Category:Sanity Loss
+Category:Don't Starve Together
+Category:A New Reign

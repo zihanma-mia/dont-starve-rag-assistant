@@ -1,0 +1,27 @@
+# Lil' Itchy
+
+)
+|filter = 
+|skill = 
+|spoil = 8 days
+|dst = 1
+|spawnCode = "mosquitomusk"
+|scrapbook = Containing "essence de moustique" making any holder seem friendly to wild mosquitos.
+}}
+
+'''Lil' Itchy''' is a character-specific item exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Wurt with 1 Mosquito Sack and 1 Beefalo Wool after mastering the Mosquito Incognito skill.
+
+  Usage 
+
+When held in the inventory, Lil' Itchy makes all Mosquitos passive to the player. It takes 8 days to spoil, but its freshness can be restored with Mosquito Sacks.
+
+After mastering the Itchcraft II skill, a Wurt with a Lil' Itchy in her inventory can pick up Mosquitos in her inventory without using a Bug Net.
+
+  Trivia 
+
+* Lil' Itchy was added in the ''Skill Spotlight: Wurt & Winona'' update.
+
+
+
+Category:Character-Specific
+Category:Limited use

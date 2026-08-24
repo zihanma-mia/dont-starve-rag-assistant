@@ -1,0 +1,93 @@
+# Queen of Moon Quay
+
+(     ) and removes  in exchange for  and 
+|spawnCode = "monkeyqueen"
+}}
+
+The '''Queen of Moon Quay''' is an NPC exclusive to ''Don't Starve Together'' introduced in the ''The Curse of Moon Quay'' update. She lives on the Moon Quay along with Powder Monkeys, who reside in Monkey Huts.  She is a source of shade and 20% rain protection (like a tree).  The Monkey Bars surrounding her provide constant light.
+
+Unlike the Pig King, who is only asleep during the Night and won't wake up until Daytime, the Queen of Moon Quay is constantly asleep until approached by a survivor or a Powder Monkey with a Banana, causing her to wake up. If all survivors are gone she will go back to sleep.
+
+Banana Exchange 
+The Queen's primary purpose is to rid the player of Accursed Trinkets in exchange for Bananas and Cooked Bananas. If the player has any Accursed Trinkets in their inventory and a Banana is given to the Queen, she will remove 4 Trinkets from that player's inventory. This is the only way to get rid of Accursed Trinkets, besides dying. 
+
+If the player does not have any Accursed Trinkets on them and gives a Banana to the Queen, she will instead drop a random Rare Blueprint from a small selection consisting of the Cannon Kit, Cannonball, Dock Kit, Dock Piling Kit and Moon Quay Beach Turf. She will give one of each for the first five Bananas and a random Blueprint for every Banana afterwards.
+
+She can also be presented with other non-Banana Food Items and Trinkets, which she promptly rejects.
+
+ Right of Passage 
+Every time an exchange is made with the Queen she will activate the Right of Passage for 4 minutes. While the Right of Passage is active, Powder Monkeys on the Moon Quay become neutral to all players and will not attack players unless provoked. 
+
+The Right of Passage cannot be stacked and will always be reset to 4 minutes.
+
+ Quotes
+
+
+'''Receiving a Banana'''
+* OOH, BENT GOLD.
+* FABULOUS QUALITY.
+* YOU'VE DONE WELL.
+
+'''Receiving a Banana from a Powder Monkey'''
+* YOUR OFFERING PLEASES ME.
+* THE GREAT SKY BANANA SMILES THIS DAY.
+
+'''Removing Accursed Trinkets'''
+* YOU WOULD RETURN SUCH A GIFT? SUIT YOURSELF.
+* YOU WISH TO RETURN TO THAT HIDEOUS FORM? VERY WELL.
+* I CAN'T FATHOM WHY YOU'D GIVE IT UP, BUT I'LL HONOR OUR ACCORD.
+
+'''When waking'''
+* WHAT'S ALL THE FUSS NOW?
+* SPEAK. BUT MAKE IT QUICK.
+
+'''When the player is not Wonkey (Prefix)'''
+* Ooo
+* Eee
+* Oee
+
+'''When the player is not Wonkey (Suffix)'''
+* ki
+* k
+
+
+Monkey Bar
+
+
+The '''Monkey Bar''' is the structure that supports the Queen of Moon Quay's hammock. They perform a decorative role and cannot be interacted with. Crustashine will crawl up the bar.
+
+
+ Tips
+
+*The origin of Bananas used for trade is irrelevant; Bananas can be picked from the Banana Bushes around the Moon Quay, looted from Powder Monkeys or plundered from the Ruins and the Queen will accept them regardless.
+*While the player must receive 10 Accursed Trinkets to transform into Wonkey, they will not turn back to normal until all Accursed Trinkets are removed from their inventory.
+
+ Trivia
+
+* Due to fact that the Queen of Moon Quay is an orangutan, and is the queen and leader of the monkeys on the island, she appears to be based on the Disney Jungle Book character [https://en.wikipedia.org/wiki/King_Louie King Louie], who is portrayed as an orangutan.
+
+ Gallery 
+<gallery>
+RWP Monkey Queen Concept Art.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 2.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 3.png|Concept art of Monkey bar shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 4.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 5.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 6.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 7.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 8.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 9.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 10.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 11.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 12.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 13.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkeys Concept Art.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkeys Concept Art 2.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkeys Concept Art 3.png|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+RWP Monkey Queen Concept Art 14.gif|Concept art of Queen of Moon Quay shown in Rhymes With Play stream.
+</gallery>
+
+
+
+vi:Queen of Moon Quay
+Category:Talkers

@@ -1,0 +1,132 @@
+# Papyrus
+
+|ingredient1 = Cut Reeds
+|multiplier1 = 4
+|burnTime =  15 sec <br> 30 sec 
+|stack = 40
+|description = For writing things
+|droppedBy =  
+|soldBy =  ( &times;1) 
+|spawnCode = "papyrus"
+|perk = Used to make Books among other things}}
+
+'''Papyrus''', also known as '''Paper''', is a Refined Item crafted with 4 Cut Reeds. A Science Machine is required to unlock the recipe. Papyrus can be used to make Honey Poultice for healing as well as a Birdcage, Night Armor, and Compass. Wickerbottom can use it to craft Books and starts out with two Papyrus. Papyrus can be used to fuel Campfires, though it has a low burn time.
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' and ''Shipwrecked'' DLCs, Papyrus is one of the ingredients to craft a Floral Shirt. Webber can use Papyrus to craft Spider Eggs.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Papyrus can be obtained by erasing Blueprints, Tackle Adverts, Sketches, Costume Patterns, and Recipe Cards using Cartographer's Desk.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+
+* In the old research system, the research cost of Papyrus was 30.
+* Despite being made out of four Cut Reeds, Papyrus has the same burn time as one.
+* Papyrus is a thin paper-like material made from the pith of Cyperus Papyrus, a species of reed native to Africa, also called the paper reed.
+
+
+Category:Science
+Category:Refine Tab
+Category:Refined Materials Filter
+Category:Fuel
+Category:Flammable Objects

@@ -1,0 +1,34 @@
+# Wardrobe
+
+|ingredient1 = Boards
+|multiplier1 = 4
+|ingredient2 = Cut Grass
+|multiplier2 = 3
+|perk = Allows players to equip Skins.
+|spawnCode = "wardrobe"}}
+
+The '''Wardrobe''' is a craftable Structure exclusive to ''Don't Starve Together''. It is found in the Decorations Filter and Structures Filter, requires an Alchemy Engine to prototype, and costs 4 Boards and 3 Cut Grass to craft.
+
+Opening the Wardrobe will grant players access to an options menu, allowing them to equip and unequip any Skins players have acquired. If players get in danger, for example by getting into Darkness or being attacked, the Wardrobe and the menu will close automatically.
+
+  Trivia 
+
+* Both Wendy and Wickerbottom mention reading a book about a wardrobe, possibly referencing ''The Lion, the Witch, and the Wardrobe'', the first published book in ''The Chronicles of Narnia'' book series.
+*Wagstaff, Wheeler, and the retired Warbucks has quotes for it despite not being playable in ''Don't Starve Together'' without mods.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Wardrobe_Active_Animation.gif|Animation of the Wardrobe, when a player is changing a skin.
+Wardrobe Burnt.png|A burnt Wardrobe.
+Wx-78 using wardrobe.PNG|WX-78 using the Wardrobe.
+</gallery>
+
+
+es:Guardarropas
+fr:Garde-robe
+Category:Structures
+Category:Structures Tab
+Category:Decorations Filter
+Category:Flammable Objects
+Category:Craftable Structures

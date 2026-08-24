@@ -1,0 +1,60 @@
+# Lantern
+
+|perk = Provides light when carried or placed
+|tier = 2
+|stack = Does not stack
+|spawnCode = "lantern"
+|durability =
+|description = Refuelable, bright, portable.|dischargeRate= 0.97 days}}
+
+The '''Lantern''' is a portable, refuellable light source that can be either equipped or placed on the ground to provide light. It requires 2 Light Bulbs, 3 Twigs, and 2 Ropes to craft and an Alchemy Engine to prototype. The Lantern at full durability has the same light radius as a miner hat, therefore it is ideal for spelunking.
+
+Once crafted, the Lantern lasts 8 minutes before it must be refueled with either Light Bulbs, Fireflies, or Slurtle Slime. Fireflies will refuel it for 39%, which will last for 180 seconds, a Light Bulb refuels for 19%, which will last for 90 seconds, and Slurtle Slime fuels for 9.5%, which will last for 45 Seconds. Like a Fire Pit, as fuel is depleted, the light radius gradually becomes smaller. Lantern does not disappear when its durability reaches 0%, however it needs to be refueled before it can be used as a source of light again. 
+
+The Lantern can be used as a weapon, but it will only deal as much damage as the character's fist (10 damage for normal damage multiplier characters).
+__NOTOC__
+  Usage 
+
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Gothic Lantern Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Gothic Lantern'''<br>''Somehow, even the light feels gloomy.''<br>See ingame
+Tesla Coil Lantern Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Tesla Coil Lantern'''<br>''An electrical resonant transformer circuit that provides light.''<br>See ingame
+Monstrous Lantern Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Monstrous Lantern'''<br>''It's certainly eye-catching!''<br>See ingame
+Paper Lantern Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Paper Lantern'''<br>''A lightweight lantern to brighten your disposition.''<br>See ingame
+Salt Lamp Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Salt Lamp'''<br>''It radiates a warm, soothing glow.''<br>See ingame
+Winter's Feast Lantern Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Winter's Feast Lantern'''<br>''A lovely stained glass lantern to illuminate your winter nights.''<br>See ingame
+</gallery>
+
+  Tips 
+* When the player is in the caves, the player can visit the Muddy biome from time to time to collect stocks of Lightbulbs to refuel the Lantern. Excess Lightbulbs can be used to craft more Lanterns if need be or be used as Rot when it expires.
+* In combat when there is complete darkness such as the Caves, the player can drop the Lantern down and free themselves of the Hand slot and use weapons in order to defeat any mob ambushes such as a single Depths Worm.
+* Leaving the Lantern down around Splumonkeys could be a fatal mistake as they will steal your source of light leaving you vulnerable to complete darkness as it is always dark in the Caves. Having enough resources to craft a second Lantern or having a second Lantern ready is always a safe option.
+
+ Trivia
+* The Lantern was added in the ''Caves'' update.
+* This is the only light source that generates light both when dropped on the ground (like a Pumpkin Lantern) and held (like a torch), making it useful as both a static and mobile light source. If the player needs to free their hands (e.g. to hold a weapon), they can drop the lantern and the light won't go out, which is especially handy in the caves. It is also the only light source that can be manually turned off or on when placed on the ground.
+* Unlike Torches, rapidly clicking an equipped Lantern does not lower its durability.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Lantern on clean.png|A Lantern turned on.
+Lantern off clean.png|A Lantern turned off.
+Lanternonandoff.png|Lanterns with ground tone for light comparison during the day.
+lanternholding.png|Wilson holding the Lantern.
+Lantern Radius.jpg|Lantern light radius.
+wendyfigure.jpg|A Wendy figure next to a toy Lantern.
+Underground.jpg|Lantern as seen in the poster for the ''Underground'' update.
+Old lantern.png|Old version of lantern
+</gallery>
+
+
+es:Linterna
+Category:Equipable Items
+Category:Light Sources
+Category:Light Tab
+Category:Light Sources Filter
+Category:Science
+Category:Non-Flammable

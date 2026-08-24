@@ -1,0 +1,24 @@
+# Malbatross Feather
+
+|spawnCode = "malbatross_feather"}}
+
+The '''Malbatross Feather''' is an Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is dropped by the Malbatross and is required to craft the Feathery Canvas.
+
+  Usage 
+
+
+
+
+
+  Trivia 
+
+* The Malbatross Feather was introduced in the ''Salty Dog'' update.
+* Before the ''Scrappy Scavengers'' update, the Malbatross Feather could only be stacked up to 10.
+
+
+
+vi:Malbatross Feather
+Category:Return of Them
+Category:Resources
+Category:Fuel
+Category:Boss Dropped Items

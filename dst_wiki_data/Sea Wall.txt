@@ -1,0 +1,18 @@
+# Sea Wall
+
+|resources = 
+|renew = Yes
+|spawnCode = "wall_enforcedlimestone"
+}}
+
+The '''Sea Wall''' is a type of wall introduced in the ''Shipwrecked'' DLC. They require a Science Machine to prototype, and are crafted with two pieces of Limestone and 4 Seaweed, resulting in 6 wall segments. They can only be placed on the Ocean. When hammered, Sea Walls will drop one or two pieces of Coral depending on their health. They can not be repaired with Limestone or Coral.
+
+ Trivia
+*Sea Walls were added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+
+ Gallery
+<gallery captionalign="center">
+DS Shipwrecked Home Sea Home Update.png|Sea Wall as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+vi:Sea Wall

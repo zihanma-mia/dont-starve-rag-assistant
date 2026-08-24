@@ -1,0 +1,35 @@
+# Brainy Sprout
+
+<br>&times;2 (30px|link=Hammer)
+|renew = No
+|biome = Coral Reef
+|sanitybonus = +25/min (When glowing)
+|spawnCode = "coral_brain_rock"}}
+
+The '''Brainy Sprout''' is a Plant spawning near Coral Reefs in the ''Shipwrecked'' DLC. When picked, it will yield Brainy Matter, and will grow back 20 days after being picked.
+
+If not picked, it will glow at Dusk and Night, providing enough light to ward off Charlie. While glowing it also has a Sanity aura.
+
+The sprout can be permanently destroyed with a hammer for two Limestone and a Brainy Matter if it is not already picked.
+
+  Tips 
+* The Brainy Sprout’s sanity aura has a very short range requiring the player to sail directly adjacent to it in order to benefit from the bonus sanity. If planning to build a Sea Yard nearby, it would need to be very close to the sprout for its repair range to overlap with the sanity aura. 
+* It is useful to store Brainy Matter in a Bundling Wrap to prevent it from spoiling.
+
+ Trivia 
+* Their brain shape and the fact that they spawn in the reef biome could be a reference to brain coral (''Diploria labyrinthiformis'').
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Brainy Sprout Picked.png|A picked Brainy Sprout.
+Minimap Brainy Sprout.png|The Brainy Sprout's map icon.
+</gallery>
+
+
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Non-Flammable
+Category:Light Sources
+Category:Sanity Boost
+Category:Non-Renewable
+Category:Ocean

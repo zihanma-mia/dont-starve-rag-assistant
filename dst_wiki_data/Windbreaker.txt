@@ -1,0 +1,48 @@
+# Windbreaker
+
+|spawnCode="armor_windbreaker"
+|tab = Dress
+|description=Break some wind!}}
+
+The '''Windbreaker''' is a craftable Dress Item exclusive to the ''Shipwrecked'' DLC. It requires 2 Blubber, 1 Rope, and 1 Cloth to craft and an Alchemy Engine to prototype. The Sewing Kit repairs 33.3% of its durability.
+
+When worn during Rain, it protects against Wetness gain by 50%, and prevents the player from being slowed by Strong Winds if they go against the wind.
+
+It also reduces the Sealnado’s vacuum radius while equipped.
+
+ Trivia
+* The Windbreaker's design used to be almost identical to that of the Puffy Vest or Breezy Vest, only white.
+* "To break wind" is a euphemism for flatulence, something remarked upon by some of the examination quotes.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Windbreaker Wilson.png|Wilson wearing a Windbreaker.
+Windbreaker Willow.png|Willow wearing a Windbreaker.
+Windbreaker Wolfgang.png|Wolfgang wearing a Windbreaker.
+Windbreaker Wendy.png|Wendy wearing a Windbreaker.
+Windbreaker WX-78.png|WX-78 wearing a Windbreaker.
+Windbreaker Wickerbottom.png|Wickerbottom wearing a Windbreaker.
+Windbreaker Woodie.png|Woodie wearing a Windbreaker.
+Windbreaker Wes.png|Wes wearing a Windbreaker.
+Windbreaker Maxwell.png|Maxwell wearing a Windbreaker.
+Windbreaker Wagstaff.png|Wagstaff wearing a Windbreaker.
+Windbreaker Wigfrid.png|Wigfrid wearing a Windbreaker.
+Windbreaker Webber.png|Webber wearing a Windbreaker.
+Windbreaker Walani.png|Walani wearing a Windbreaker.
+Windbreaker Warly.png|Warly wearing a Windbreaker.
+Windbreaker Wilbur.png|Wilbur wearing a Windbreaker.
+Windbreaker Woodlegs.png|Woodlegs wearing a Windbreaker.
+Windbreaker Wilba.png|Wilba wearing a Windbreaker.
+Windbreaker Wormwood.png|Wormwood wearing a Windbreaker.
+Windbreaker Wheeler.png|Wheeler wearing a Windbreaker.
+</gallery>
+
+
+Category:Equipable Items
+Category:Sanity Boost
+Category:Water Resistant
+Category:Non-Flammable
+Category:Limited use
+Category:Dress Tab
+
+zh:风衣

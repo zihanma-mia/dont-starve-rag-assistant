@@ -1,0 +1,74 @@
+# Ice Cream
+
+)
+|sanityRestored = 50
+|crafting = Cooked in a Crock Pot
+|cooktime = 10 sec
+|priority = 10
+|spoil = 3 Days
+|stack = 40
+|spawnCode = "icecream"
+|perk = Lowers temperature by 15 degrees over 15 seconds.
+}}
+
+'''Ice Cream''' is a Food Item in the ''Reign of Giants'' DLC. It is cooked in a Crock Pot by combining 1 Ice, 1 Dairy product, and 1 Sweetener. It takes 10 seconds to cook and 3 Days to Spoil.
+
+When consumed, it restores 25  and 50 . In addition, it decreases the player's temperature by 1 degree per second for 15 seconds when consumed, this can make it useful for the Summer, when Overheating is a constant threat.
+
+No Meats, Vegetables, Eggs, or Twigs can be added. Fruits are an acceptable filler.
+
+  Shipwrecked 
+
+Ice Cream is also included in the ''Shipwrecked'' DLC, as Ice can be obtained by using an Ice Maker 3000, or by Refining Hail. It can be used to deal with Overheating during the Dry Season or Sanity loss caused by Wetness.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together,'' after the A Little Drama and QOL update, Ice Cream got classified as "Goodies", thus Wigfrid can eat it.
+
+Ice Cream is Webber's Favorite Food and consuming it as him will restore an extra 15 .
+
+  Prerequisites 
+
+* Requires: link=Ice
+* Requires: link=Dairy product
+* Requires: link=Sweetener
+* Excludes: link=Meats
+* Excludes: link=Eggs
+* Excludes: link=Vegetables
+* Excludes: link=Twigs
+
+  Recipe 
+
+
+
+ Examples 
+
+ A recipe for Ice Cream that extenuates hunger value
+}}
+
+
+
+
+
+
+  Usage 
+
+
+
+
+  Tips 
+
+* The player can eat an Ice Cream during Summer to lower its temperature. It can be an alternative to Luxury Fan when the player needs Hunger and Sanity.
+
+
+
+__NOTOC__
+Category:Sanity Boost
+Category:Perishables
+Category:Crock Pot Recipes
+Category:Cooling
+Category:Shipwrecked
+fr: crème glacée
+pl:Lody (RoG)
+ru:Мороженое
+zh:冰淇淋

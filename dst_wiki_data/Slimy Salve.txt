@@ -1,0 +1,30 @@
+# Slimy Salve
+
+|tier = 2
+|hpRestored = 20
+|stack = 40
+|perk = 
+*Heals and makes survivor immune to Acid Rain for half of a day.
+*Pacifies Snurtles and Slurtles for the duration.
+|scrapbook = Heals 20 Health and makes the survivor immune to Acid Rain for half of a day. Pacifies Snurtles and Slurtles for the duration.
+|dst = 1
+|spawnCode = "healingsalve_acid"
+}}
+<tabber>
+Item=
+
+|-|Effect ending=
+
+</tabber>
+The '''Slimy Salve''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It requires 1 Healing Salve, 1 Nitre, 1 Marble, and 1 Slurtle Slime to craft, and a Alchemy Engine to prototype.
+
+When used, it heals 20  and makes the Character immune to Acid Rain for half of a day. It also pacifies Snurtles and Slurtles for the duration.
+
+
+  Trivia 
+
+*The Slimy Salve was introduced in the ''Scrappy Scavengers'' update.
+*The Notes in the files say: "The healingsalve_acid recipe must keep slurtleslime as an ingredient for side effect of passifying Snurtle and Slurtle. Marble is used for the mortar and pestle. Nitre for the resistance.
+
+
+Category:From Beyond

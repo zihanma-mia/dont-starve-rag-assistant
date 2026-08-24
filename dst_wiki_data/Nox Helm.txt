@@ -1,0 +1,11 @@
+# Nox Helm
+
+The Nox Helm is an item added to The Forge in Don't Starve Together.
+
+It is put on the cell of the head. Increases the character's physical damage dealt by 15%.
+
+  Trivia 
+
+* Curio Collector may occasionally mention Nox.
+** "My wagon's pulled by a nox. 'Es a good 'un, but 'e can't hold a candle to my old mule, Shadow."
+** "What's a nox? Well, I don't know as I can rightly describe it. It's kinda like an ox, but not."

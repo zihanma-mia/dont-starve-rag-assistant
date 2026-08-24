@@ -1,0 +1,78 @@
+# Stone Slab
+
+|renew = No
+|spawns = 
+|spawnCode = "rock_flippable"}}
+
+
+'''Stone Slabs''' are objects exclusive to the ''Hamlet'' DLC. The slab can be flipped for a chance to find various resources. One item or mob can be found underneath each Stone Slab that is flipped.
+
+If the Stone Slab is mined, it will drop 1-2 Rocks. If the Stone Slab was not flipped, it will also drop an item or mob as if it was flipped.
+
+Stone Slabs have different possible drops depending on what Biome they are in.
+
+Stone Slabs replenish after 8 days when flipped over. 
+{| class="wikitable sortable" border="1" width="75%"
+|-
+! Items
+!Drop Chance Plains
+!
+Drop Chance Rainforest
+!
+Drop Chance Deep Rainforest
+!Drop Chance other
+|-
+|
+|29.6%
+|24.5%
+|7%
+|32%
+|-
+|
+|29.6%
+|16.4%
+|7%
+|32%
+|-
+|
+|7.4%
+|16.4%
+|21.1%
+|0%
+|-
+|
+|0%
+|16.4%
+|21.1%
+|0%
+|-
+|
+|3.7%
+|1.6%
+|4.2%
+|4%
+|-
+|
+|0%
+|0.16%
+|14%
+|0%
+|-
+|
+|0%
+|0%
+|14%
+|0%
+|-
+|
+|0%
+|0%
+|1.4%
+|0%
+|}
+  Tips 
+* If the player has a Pickaxe or Opulent Pickaxe equipped, the action key will mine the Stone Slab instead of flipping it.
+
+vi:Đá Phiến
+Category:Mineable Objects
+Category:Non-Renewable

@@ -1,0 +1,25 @@
+# Steering Wheel
+
+|perk = Can be placed as a Structure.
+|tier = 20
+|stack = Does not stack
+|spawnCode = "steeringwheel_item"}}
+
+
+
+The '''Steering Wheel Kit''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is found in the Seafaring Filter, requires two Boards and a Rope to craft, and a Think Tank to prototype.
+
+The Steering Wheel Kit can be deployed on a Boat. The Steering Wheel then allows players to steer the Boat if one or several Masts have been placed on it.
+
+  Trivia 
+* The Steering Wheel Kit was introduced in the ''Turn of Tides'' update.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Steering Wheel Burnt.png|A burnt Steering Wheel.
+</gallery>
+
+
+Category:Seafaring Tab
+Category:Return of Them
+vi:Steering Wheel Kit

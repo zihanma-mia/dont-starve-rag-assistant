@@ -1,0 +1,51 @@
+# Watering Can
+
+|tier = 1
+|perk = Water farm
+|durability = 40 uses (refillable)
+|damage = 10
+|stack = Does not stack
+|spawnCode = wateringcan
+|burnTime= 15}}
+
+The '''Watering Can''' is an Item exclusive to ''Don't Starve Together'' and introduced in ''Return of Them'' update. It is prototyped at the Science Machine with two Boards and one Rope.
+
+The Watering can is used to add 25 points of moisture to a Farm Soil Tile in order to improve Farm Plant growth and reduce Plant Stress. It can also extinguish Fires and Smoldering.
+
+The Watering can has 40 uses, and can be refilled fully at Ponds, Hot Springs, the Oasis Lake, and Vitreoases, or refilled by one use with Ice or Water Balloons.
+
+
+Waterfowl Can
+  
+|tier = 2
+|perk = Water farm
+|durability = 160 uses (refillable)
+|damage = 10
+|stack = Does not stack
+|spawnCode = premiumwateringcan
+}}
+
+The '''Waterfowl Can''' is an Item exclusive to ''Don't Starve Together'' and introduced in ''Return of Them'' update. It is prototyped at the Alchemy Engine with two Driftwood Pieces, one Rope, and one Malbatross Bill.
+
+The Waterfowl Can has the same functionality as a Watering Can but has 4 times the uses before needing to be refilled. Ice and Water Balloons still only refill by one use.
+
+
+
+ Tips
+* The player can use the Malbatross Bill for rowing until it's close to breaking. Then it can be crafted into the Waterfowl Can and deconstructed with a Deconstruction Staff to retrieve the Malbatross Bill at 100% durability.
+
+ Trivia
+* The Watering Can and the Waterfowl Can were introduced in the ''Reap What You Sow'' update.
+* The blueprint requirement was replaced with prototyping in the March 2022 QoL update.
+
+  Models in the game 
+<gallery columns="6" position="center" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Watering Can Dropped.png|Watering Can Dropped
+Waterfowl Can Dropped.png|Waterfowl Can Dropped
+Homespun Watering Can Dropped.png|Homespun Watering Can Dropped
+</gallery>
+
+vi:Watering Can
+Category:Equipable Items
+Category:Tools Filter
+Category:Food & Gardening Filter

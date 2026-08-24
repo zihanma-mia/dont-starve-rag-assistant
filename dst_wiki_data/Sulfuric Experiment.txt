@@ -1,0 +1,26 @@
+# Sulfuric Experiment
+
+|tier = 17
+|perk = Adds sparkling effects to a Fire.
+|burnTime = 90/45 sec
+|stack = 20
+|dst = 1
+|spawnCode = "halloweenpotion_embers"
+"halloweenpotion_sparks"}}
+
+The '''Sulfuric Experiment''' is a feature exclusive to the Hallowed Nights event in ''Don't Starve Together''. It can be conducted at the Mad Scientist Lab, using Charcoal and a Rotten Egg, and depleting 10  for the player. The experiment has a 50% chance to result in '''Sulfuric Crystals of Lime''' and a 50% chance to result in '''Sulfuric Crystals of Saltpeter'''.
+
+Both potions can be used as Fuel for a Fire, causing different sparkling effects each.
+
+  Trivia 
+* The Mad Scientist Lab and all related craftable Items except for the Lunar Experiment were introduced to the Hallowed Nights event in 2018.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Hallowed Nights Experiments.png|All Hallowed Nights potions except for the Steeped Lunar Essence on the ground.
+</gallery>
+
+
+vi:Sulfuric Experiment
+Category:Events
+Category:Fuel

@@ -1,0 +1,59 @@
+# Flower Salad
+
+The '''Flower Salad''' is a Vegetable Food item introduced in the ''Reign of Giants'' DLC. It is cooked in the Crock Pot by combining 1 Cactus Flower and 1.5 units of Vegetables. It takes 10 seconds to cook and 6 Days to Spoil.
+
+When consumed, it restores 40 , 12.5  and 5 .
+
+Adding 1 Mandrake may result in Mandrake Soup.
+
+Flower Salad excludes any Fruits, Meats, Eggs, Sweeteners or Twigs, leaving only more Vegetables, Ice, Butterfly Wings or Birchnuts as filler.
+
+
+  Prerequisites 
+
+* Requires: link=Cactus Flower
+* Requires: link=Vegetables
+* Excludes: link=Fruit
+* Excludes: link=Meats
+* Excludes: link=Eggs
+* Excludes: link= Twigslink=Sweetener
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+  Usage 
+
+
+
+  Tips 
+
+* Flower Salad can be made from Cactus Flowers, Cactus Flesh, and Ice. All three ingredients are renewable in Desert biomes.
+* In ''Don't Starve Together'' Flower Salad makes for an effective healing item rather than filling hunger or sanity, and is beneficial for those who need it when fighting the Antlion boss, as the Antlion spawns only during Summer, which is also the season in which Cactus Flowers grow.
+* Flower salad can be given to the Crabby Hermit for 1 additional friendship point
+
+  Trivia 
+
+* Wolfgang's examination quote for Flower Salad ("Is not spinach, but maybe still work!") may be a reference to [https://en.wikipedia.org/wiki/Popeye Popeye the Sailor Man], who is known for his consumption of spinach that gives him great strength.
+
+
+
+vi:Flower Salad
+es:Ensalada de Flor
+fr:Salade florale
+Category:Items
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Crock Pot Recipes
+Category:Perishables
+__NOTOC__

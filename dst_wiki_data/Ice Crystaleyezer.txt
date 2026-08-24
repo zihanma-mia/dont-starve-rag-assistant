@@ -1,0 +1,37 @@
+# Ice Crystaleyezer
+
+|filter = 
+|perk = Can be placed as a Structure.<br>Cools the area around it when Deerclops Eyeball is placed in it.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "deerclopseyeball_sentryward_kit"<br>
+"deerclopseyeball_sentryward"
+}}
+<tabber>
+|-|With Eyeball=
+
+|-|Empty=
+
+|-|Kit=
+
+</tabber>
+The '''Ice Crystaleyezer Kit''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It requires 1 full Spark Ark, 8 Moon Shards, 5 Pure Brilliance and 3 Moon Rock to craft at the Brightsmithy. The kit can be deployed on the ground to create the Crystaleyezer itself.
+
+When placing a Deerclops Eyeball into the empty Ice Crystaleyezer, said Ice Crystaleyezer will become active and create a small area of ice around it similar to the ice attack of Klaus' blue Gem Deer. This will cause players standing within the area to freeze immediately and to walk slowly when stepping on it. Mobs stepping on the ice area will get cold too, making freezing them via an Ice Staff or Freeze Rounds easier. 
+
+An active Ice Crystaleyezer will also cool the area around it in a radius of 35m (8.75 Pitchfork tiles), having the same effect on players as Winter's low temperature and decreased spoilage rate. It will also prevent Wildfires and plants from withering and will create up to 6 Mini Glaciers. Thermal Stones will be cooled by it, but at a very slow rate unless placed right next to the Crystaleyezer itself. Its icon is displayed on the map and has the same effects as an Ocuvigil.
+
+The Ice Crystaleyezer can be deactivated by taking the Eyeball out of it. When hammered, it will drop an empty Spark Ark. Using a Deconstruction Staff on it will drop the full Spark Ark that was used for crafting.
+
+  Trivia 
+
+*The Ice Crystaleyezer was introduced in the ''Host of Horrors'' update.
+*In an early Beta version the Ice Crystaleyezer did not drop a Spark Ark on destruction.
+*Its name is a portmanteau of the words 'Crystalliser' and 'Eye'.
+
+
+Category:Don't Starve Together
+Category:Structures
+Category:Brightsmithy Filter
+Category:Cooling
+Category:From Beyond

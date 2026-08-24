@@ -1,0 +1,24 @@
+# Ryftstal
+
+'''Ryftstals''' are objects exclusive to ''Don't Starve Together'', introduced in ''From Beyond''. They are crystal rocks that periodically spawn near Rifts, which can appear anywhere in the world after killing the Celestial Champion or, optionally, turning them on in the world settings.
+
+ Ryftstal (Big) 
+     |resources=&times;2|spawnFrom=  |renew=Yes|spawnCode="lunarrift_crystal_big"}}Ryftstals can be mined with the Pickaxe, Opulent Pickaxe, Pick/Axe, Weather Pain, and Brightshade Smasher.
+
+It takes 29 strikes to mine a Ryftstal with an Opulent or normal Pickaxe and 16 strikes with the Pick/Axe and Brightshade Hammer, however when using the normal or Opulent Pickaxe a certain effect will occur every 2-5 strikes causing the character to be pushed back.
+
+It is possible to explode the crystal with either 2 Gunpowder, 2 Brightshade Bombs or 20 Slurtle Slime.
+
+
+
+
+
+
+Ryftstal (Small)
+&times;0-1|spawnCode="lunarrift_crystal_small"|imagetext=a smaller variant of the Ryftstal|tool=     }}Like its big variant, small Ryftstals can be mined with the Pickaxe, Opulent Pickaxe, Pick/Axe, and Brightshade Smasher.
+
+It takes 13-14 strikes to mine a small Ryftstal with an Opulent or normal Pickaxe and 8 strikes with the Pick/Axe and Brightshade Hammer. The pushback effect is still the same as its counterpart.
+
+It is possible to explode the crystal with either 1 Gunpowder, 1 Brightshade Bomb or 10 Slurtle Slime.
+vi:Ryftstal
+Category:From Beyond

@@ -1,0 +1,41 @@
+# Beefalo Horn
+
+(33%)
+|soldBy =  ( &times;5) 
+|durability = 10 uses
+|stack = Does not stack
+|spawnCode = "horn"}}
+A '''Beefalo Horn''' is an Item dropped 33% of the time after killing a Beefalo. When blown, the Beefalo Horn uses 10% of its durability and causes up to 5 grown Beefalo to follow the character for the rest of the current day or until they meet up with the player, as at night Beefalo will stop following and go to sleep. They will move at their walking speed and will not fight hostile creatures the way that following Pigs do. Baby Beefalo still follow their parents, which means that they will also move; however, the Horn will not cause them to leave their parents.
+
+The Beefalo will stay in the general area they last slept. This way, it is possible to lead them into a walled "pen" (so they won't wander off) close to a camp for a steady supply of Manure, Beefalo Wool, and/or Meat. Be careful, though - when mating season comes, having them too close to camp can be a nightmare, as they will smash walls and cause a lot of damage before the player has much time to react.
+
+Beefalo Horns can also be used to calm Beefalo who have been angered. However, a Beefalo in heat will continue to attack if too close.
+
+ Usage
+
+
+ Tips
+* Use the Beefalo Horn during mating season to make killing Treeguards, the Deerclops, Spider Queens, and other Monsters easier.
+* Beefalo will follow the player through Worm Holes when the horn is used, making it handy to move herds to new locations where they may be sparse.
+* When herding Beefalo into a pen, it is helpful to have them follow at dusk. Even though only 5 of them will follow the player at once, the remaining herd will follow suit as they attempt to keep the group together. As an additional benefit, the entire herd will stay wherever they were put when they go to sleep.
+* One can lead beefalo near home then move them farther away.
+* If penning Beefalo in a walled area, it is best to keep the pen several screen lengths away from a base camp. During mating season, the herd will break down walls to get to any mob that wanders too close. By keeping them a few screens away, they are sort of in a "stasis", and placed walls will not be destroyed as often.
+* In single-player Don't Starve, with the absence of the Beefalo Bell, a Beefalo Horn can be used to lead a domesticated Beefalo into the Caves. This can be very useful if the player wishes to use a Beefalo's increased speed or its tanking capabilities in order to explore the Caves or Ruins. Just make sure that the Beefalo Horn has enough durability to make the return trip as well, as it will most likely need to be used before each ascension from the Ruins or Caves.
+
+ Trivia
+* The Beefalo Horn was added in the ''Spoiled Rotten'' update.
+* If the Beefalo Horn is used when there is 10% left, it will play the sound after it is broken in the animation.
+*The implication that characters can "hear beefalo inside" the horn is a reference to a myth regarding conch shells in real life, saying you can hear the ocean when putting one to your ear.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Spoiled Rotten.jpg|Beefalo Horn as seen in the poster for the ''Spoiled Rotten'' update.
+File:Wilson blowing Beefalo Horn.jpg|Wilson blowing in a Beefalo Horn.
+File:Beefalo Hold.png|Using a Beefalo Horn to lead Beefalos into a pen.
+</gallery>
+
+
+fr:Corne de boeufalo
+vi:Sừng Bò Lai
+Category:Limited use
+Category:Non-Flammable

@@ -1,0 +1,36 @@
+# Meated Nettles
+
+The '''Meated Nettles''' are a Food Item exclusive to ''Hamlet''. They can be cooked in a Crock Pot with at least two Nettles and a Meat value of at least one. Filler cannot be Inedibles. Adding Honey will result in Honey Nuggets. Adding more than one Monster Food will result in Monster Lasagna.
+
+Meated Nettles can be eaten by the player to stave off Hay Fever for 600 seconds (1.25 Days).
+
+As it is considered a Meat dish, Wigfrid can consume Meated Nettles, unlike raw Nettles or Nettle Rolls.
+
+ Prerequisites 
+* Requires : 
+* Requires: link=Meats
+* Excludes: link=Inedibles
+
+  Recipe 
+<br />
+
+ Example 
+
+
+
+ Trivia 
+right
+* The Meated Nettles were added in the March 2023 Quality of Life Beta update.
+* Meated nettles allow Wigfrid to avoid hayfever without having to wear a gas mask.
+* During the Pig Fiesta event in the ''Hamlet'' DLC, Meated Nettles take on a more festive appearance.
+
+
+Category:Items
+Category:Crock Pot Recipes
+Category:Hamlet
+vi:Thịt Cuộn Tầm Ma
+ru:Рулет из крапивы с мясом
+Category:Healing
+Category:Sanity Boost
+Category:Meats
+__NOTOC__

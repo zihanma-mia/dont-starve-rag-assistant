@@ -1,0 +1,21 @@
+# Mandrake Hill
+
+|biome = Deep Rainforest
+|renew = No.
+|spawnCode = "mandrakehouse"}}
+
+
+'''Mandrake Hills''' are Structures exclusive to the ''Hamlet'' DLC that spawn Elder Mandrakes. They can be found in the Deep Rainforest biome on the island containing the Palace.
+
+The Mandrake Hill can be deconstructed using a Deconstruction Staff for 4 Boards, 2 Mandrake and 10 Grass.
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Mandrake hill natural.png|A naturally spawning Mandrake Hill.
+Mandrake Hill Set Piece cropped.png|A Set Piece containing three Mandrakes.
+</gallery>
+
+
+vi:Nhà Nhân Sâm
+Category:Naturally Spawning Objects

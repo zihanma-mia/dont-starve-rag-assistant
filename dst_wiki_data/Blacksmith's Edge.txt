@@ -1,0 +1,12 @@
+# Blacksmith's Edge
+
+The Blacksmith's Edge is a weapon added to ''The Forge'' event in ''Don't Starve Together'' (an unlockable item in the 2018 Crucible). Dropped by the last warrior of wave 9. It is a melee weapon that deals 35 damage. While under Wigfrid's Warcry or after landing 14 hits in a row, a character will jump up and deal 138 damage.
+
+Blacksmith's Edge Special Ability - Parry: The character blocks with the sword, blocking blows in the chosen direction for 5.5 seconds. The recharge time of the ability is 12 seconds.
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+
+
+RWP 215 Blacksmith's Edge Concept Art.jpg|Concept art for the Blacksmith's Edge from ''Rhymes with Play'' #215.
+
+</gallery>

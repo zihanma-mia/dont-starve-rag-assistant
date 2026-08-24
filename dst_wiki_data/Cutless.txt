@@ -1,0 +1,31 @@
+# Cutless
+
+|durability = 150 uses
+|burnTime = 90/45 seconds
+|droppedBy = 
+|perk = Steals items
+|spawnCode = "cutless"
+|stack = Does not stack
+}}
+
+The '''Cutless''' is a Melee Weapon exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update. It is used by aggressive Powder Monkeys who will drop the item on their death. The Cutless deals a small amount of damage equal to that of an Axe. When hitting a creature that has an inventory, including another player, it will knock the leftmost item from it.
+
+The Cutless can also be used as a source of Fuel.
+
+  Trivia 
+
+* The item's name is a play on the word "cutlass" with "lass" being replaced with "less". This is likely referring to the weapon's low damage.
+
+  Gallery 
+
+<gallery>
+RWP Cutless Concept Art.png|Concept art of the Cutless shown in Rhymes With Play stream.
+</gallery>
+
+
+vi:Cutless
+Category:Equipable Items
+Category:Weapons
+Category:Melee Weapons
+Category:Fuel
+Category:Flammable Objects

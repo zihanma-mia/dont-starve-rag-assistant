@@ -1,0 +1,40 @@
+# Palm Leaf
+
+)
+|stack = 40
+|burnTime = 30/15 sec
+|spawnCode = "palmleaf"
+}}
+
+'''Palm Leaves''' are a resource in ''Shipwrecked'' DLC. They can be obtained by chopping down Palm Trees.
+
+They can be used for several crafting recipes, including Thatch Packs, Thatch Sails, Sea Traps, Tropical Parasols, Palm Leaf Huts, Wildbore Houses, Sand Castles, Blubber Suits and Tar Suits.
+
+Palm Leaves are also a rather inefficient source of Fuel.
+
+Usage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fr:Feuiller de palmier
+pl:Liść palmy (DSS)
+Category:Resources
+Category:Flammable Objects
+Category:Fuel

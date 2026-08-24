@@ -1,0 +1,36 @@
+# Deck Illuminator
+
+|perk = Can be placed on a Mast. Emits Light.
+|tier = 20
+|stack = Does not stack
+|spawnCode = "mastupgrade_lamp_item"}}
+
+The '''Deck Illuminator''' is a craftable Item exclusive to ''Don't Starve Together'' introduced in ''Return of Them''. It is found in the Seafaring Filter and requires 1 set of Boards, 2 Ropes and 4 Flint to craft, and a Think Tank to prototype.
+
+The Deck Illuminator can be deployed on a Mast or Winged Sail. It is mutually exclusive with the Lightning Conductor. It provides up to 6 minutes of light and can be fueled with the same efficiency as a Campfire. Unlike Fire Pits, Wavey Jones will extinguish it instantly no matter how much Fuel it has, rather than reducing it by one stage at a time.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Shellbound Deck Illuminator Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Shellbound Deck Illuminator'''<br>''The beauty of the sea will guide your way with this iridescent lamp.''<br>See ingame
+</gallery>
+
+  Trivia 
+* The Deck Illuminator was introduced in the ''Troubled Waters'' update.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Deck Illuminator Build.png|A Deck Illuminator when on top of a mast.
+Dst deck illuminator day lit.PNG|A Deck Illuminator on a mast on a boat in-game during day
+Dst deck illuminator night lit.PNG|A Deck Illuminator on a mast on a boat in-game during night
+</gallery>
+
+
+vi:Deck Illuminator
+Category:Items
+Category:Craftable Items
+Category:Seafaring Tab
+Category:Light Sources
+Category:Don't Starve Together
+Category:Return of Them

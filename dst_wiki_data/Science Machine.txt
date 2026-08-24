@@ -1,0 +1,53 @@
+# Science Machine
+
+|tier = 0
+|perk = Unlocks additional Crafting recipes.
+|spawnCode = "researchlab"
+}}
+
+The '''Science Machine''' is the tier 1 Science station. It costs 1 Gold Nugget, 4 Logs, and 4 Rocks to craft, and it is available from the start of the game. Like other Prototyper, standing near the Science Machine allows prototyping new recipes. Prototyping Items for the first time will grant the player 15 Sanity. Once prototyped, items can be crafted without being near a Science Machine.
+
+See also: Crafting 
+
+  Downloadable Content 
+
+In the ''Shipwrecked'' DLC, Science Machine can be flooded causing it to malfunction and become unusable.
+
+  Tips 
+
+* When Wickerbottom is near a Science Machine, it acts as an Alchemy Engine, as she is already able to craft tier 1 science items, thus making the Science Machine serve as a tier 2 Science station.
+* Science machines may be hammered after an alchemy engine has been built to save resources.
+* Wickerbottom should skip the Science machine when playing in DST to let others also use tier 2 science recipes.
+
+  Trivia 
+
+* In the early Beta version of ''Don't Starve'', the game used a "Research Points" system, instead of prototyping. When Wilson examines the Science Machine, he states that "It breaks down items into their scientific components", which is a leftover dialogue script from when the game used Research Points.
+* Its old crafting description was "''Probe the depths of the universe!''".
+* The main section of this machine bears a resemblance to the weighted storage cubes in Valve's ''Portal'' series.
+* The Science Machine appears at the top of the screen when the game "Autosaves".
+* There appears to be rope turning the wheels on the machine, while no rope is needed to build it.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Science Machine.gif|The animation played when the player is near a Science Machine.
+Burnt Science Machine.png|A burnt Science Machine from the ''Reign of Giants'' DLC.
+ScienceMachine.png|An idle Science Machine.
+Valentines 2018 1.png|Science Machine as seen on the 2018 Valentine Cards.
+Dont Starve research machines gif by Kelly.gif|Dont Starve research machines gif by Kelly <ref>[https://web.archive.org/web/20150423101038/http://kellygraham.ca:80/ Web archive of Kelly Graham's blog].</ref>
+Bachelor of Science.jpg|In "Bachelor of Science" achivment
+</gallery>
+
+ru:Научная машина
+pt:Máquina_de_Ciência_(Science_Machine)
+
+Category:Prototypers
+Category:Science
+Category:Science Tab
+Category:Prototypers & Stations Filter
+Category:Structures
+Category:Flammable Objects
+Category:Non-Flammable
+Category:Sanity Boost
+Category:Crafting Stations
+__NOTOC__

@@ -1,0 +1,75 @@
+# Campfire
+
+|tier        = 0
+|sanityRestored = up to +10/min (30px|link=Willow only)
+|spawnCode   = "campfire"
+|description = Provides light while burning.}}
+
+A '''Campfire''' is a key to basic survival in the world. It provides Light, Heat and allows Food to be cooked.
+
+It requires 3 Cut Grass and 2 Logs to create and is available from the beginning of the game. It is cheaper than a Fire Pit in terms of resources, but also less efficient, as it can not be re-lit. The fuel will burn twice as fast, it is more susceptible to Rain, and it is less safe, as it may set nearby flammable objects on fire. When burnt out, the Campfire drops 1 Ash or 1 Charcoal.
+
+One Charcoal will be dropped by a Campfire or Fire Pit that has reached at least 3/4 of the way to maximum fuel (or 3 logs) when it goes out.
+
+  Usage 
+Generally, campfires are built when lacking resources to make a Fire Pit or when camping in a location that is not meant to be permanent, e.g. wandering away from the main base once it is established.
+
+Once built, the Campfire lasts 2 minutes and 15 seconds unless more fuel is added. Additional fuel increases fire duration linearly up to a maximum of 4.5 minutes while heat and light emitted goes up in four discrete steps: 70 / 120 / 180 / 220 degrees and 2 / 3 / 4 / 5 units of distance, respectively. The different stages can be observed by the growing flames and by examining the fire.
+
+Adding too much fuel to a Campfire can cause nearby Trees, Grass, Saplings, or any other flammable objects to catch fire, which can start large forest fires in a Forest biome. This danger can be averted by building away from other flammable objects or opting for the Fire Pit. During Winter, Campfires provide enough warmth to keep a character alive without any additional clothing, provided that the character stays nearby and keeps adding fuel.
+
+It is handy to have one ready at all times just in case the player can't get to their base in time.
+
+In rain, a campfire may burn its fuel up to 250% faster depending on precipitation rate.
+__NOTOC__
+
+ Fire Pit 
+  
+|tier        = 0
+|sanityRestored = up to +10/min (30px|link=Willow only)
+|spawnCode   = "firepit"
+|description = A safer, more efficient campfire.}}
+
+A '''Fire Pit''' is the center of most base camps. It provides light and heat, allows food to be cooked, and is a contained, safer fire than a Campfire, since it will not set surrounding objects on fire.
+
+It requires 2 Logs and 12 Rocks to craft and, like the Campfire, is available from the beginning of the game. It is a persistent structure, unlike Campfires, and can be re-lit by putting fuel in it. A Fire Pit is also more efficient than a Campfire, as the fuel will last 2 times longer, and it is less susceptible to Rain. It drops no Ashes when it burns out, but destroying it will drop the materials needed to build it.
+
+  Usage 
+Fire Pits provide a great deal of light and heat to the surrounding area. Once placed, they cannot be moved unless destroyed by a Hammer or Deconstruction Staff; however, they can be re-lit with any acceptable fuel.
+
+Once built, the Fire Pit lasts 3 minutes unless more fuel is added. Additional fuel increases fire duration linearly up to a maximum of 6 minutes while heat and light emitted goes up in four discrete steps: 70 / 120 / 180 / 220 degrees and 2 / 3 / 4 / 5 units of distance, respectively. The different stages can be observed through the size of the flames and left-click feedback.
+
+Fire Pits also show up as an icon on the Map. Like the campfire, Fire Pits provide enough warmth during Winter to keep the player alive without any additional clothing, provided that they stay nearby. If the character sleeps the night, the fire will be out when they awake the next day.
+
+In rain, a Fire Pit may burn its fuel up to 200% faster (depending on precipitation rate).
+
+''For fuel values, please see Fuel Values.''
+
+  Don't Starve Together 
+In ''Don't Starve Together'', when playing as Walter, players can interact with a Campfire during night to make him tell a story, which will restore the sanity of other nearby players.
+
+  Trivia 
+*Because the fire layers over the rocks surrounding the pit, a player or any mob standing in front of or close enough to the side of the object will appear to be in front of it but behind the fire.
+* The Fire Pit resembles a fire ring rather than an actual fire pit.
+* The flame sprite is reused in ''The Screecher''.
+* Before Ash was added to the game, the fire pit was left as a pile of burnt logs before disappearing about a minute later, this can still briefly be seen after a fire pit goes out.
+
+ Gallery
+
+
+
+Category:Warmth
+Category:Light Sources
+Category:Light Tab
+Category:Light Sources Filter
+Category:Cooking Filter
+Category:Naturally Spawning Objects
+Category:Structures
+Category:Fire Starter
+Category:Non-Flammable
+Category:Limited use
+Category:Sanity Boost
+zh:营火
+de:Lagerfeuer
+ru:Костёр
+Category:Winter Items Filter

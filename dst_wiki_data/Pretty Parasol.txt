@@ -1,0 +1,65 @@
+# Pretty Parasol
+
+|tier = 0
+|burnTime = 90/45 sec
+|spawnCode = "grass_umbrella"
+|spoil = 2 days
+|perk = Protects against rain.
+|stack = Does not stack
+|description = Posh and portable protection.}}
+
+The '''Pretty Parasol''' is a Survival item. Like an Umbrella, it negates Sanity loss caused by the Rain when equipped. If playing as WX-78, the Pretty Parasol will prevent damage caused by Rain and prevent being struck by Lightning.
+
+It requires 4 Twigs, 3 Cut Grass, and 6 Petals to craft and is available from the beginning of the game. It can also be used as a Fuel, providing the same burn time as a Log.
+
+Like the Garland, the Pretty Parasol does not have durability but instead spoils over time.
+__NOTOC__
+32px Downloadable Content
+ 90/45 sec
+|spawnCode = "grass_umbrella"
+|spoil = 2 days
+|perk = Protects against wetness and overheating.
+|stack = Does not stack
+|description = Posh and portable protection.}}
+
+In DLCs as well as ''Don't Starve Together'', the Pretty Parasol slows the rate at which the player gains Wetness by 50% and provides moderate protection from Overheating. It will no longer prevent WX-78 from being struck by Lightning.
+
+In DST, with the '''Seasonal Starting Items''' default preset, the Pretty Parasol will be given to any players joining a world for the first time, during Summer.
+
+In the ''Shipwrecked'' and ''Hamlet'' DLCs, only Wagstaff can construct the Pretty Parasol.
+
+ Usage
+
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Rosy Posy Parasol Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Rosy Posy Parasol'''<br>''"April showers bring May flowers."''<br>See ingame
+</gallery>
+
+ Tips
+* One of Pearl's quests requires the player to give her a rain insulation item while it's raining. Since another one of her quests requires you to plant ten Flowers on her island, the player can then pick these Flowers to craft a Pretty Parasol as soon as it starts to rain. This way the player doesn't need to give her the more expensive Umbrella.
+*Due to its cheap cost, as a temporary measure, it can be an effective alternative to the Umbrella in Spring.
+
+ Trivia
+* The Pretty Parasol was first introduced in the ''Reign of Giants'' DLC and was also present in the ''Hamlet'' DLC. It was then added to the base game in the ''Hamlet'' Early Access beta branch on April 18, 2019.
+* The Pretty Parasol is unavailable for crafting in the ''Shipwrecked'' DLC unless playing as Wagstaff, which instead has the Tropical Parasol.
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Pretty Parasol held.jpg|A Pretty Parasol being used.
+Pretty Parasol-0.png|The "Add Fuel" option when placed over a fire.
+</gallery>
+
+
+es:Sombrilla bonita
+vi:Pretty Parasol
+Category:Equipable Items
+Category:Sanity Boost
+Category:Water Resistant
+Category:Perishables
+Category:Survival Tab
+Category:Science
+Category:Fuel
+Category:Flammable Objects

@@ -1,0 +1,33 @@
+# Moon Crater Turf
+
+)
+|ingredient1 = Moon Rock
+|multiplier1 = 1
+|ingredient2 = Moon Shard
+|multiplier2 = 2
+|numtogive = 4
+|tier = 19
+|tab = Celestial
+|stack = 20
+|burnTime = 15/7.5 sec
+|spawnCode = "turf_meteor"|filter=}}
+
+'''Moon Crater Turf''' is a craftable Turf Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is found in the Celestial Tab, requires 1 Moon Rock and 2 Moon Shards to craft, and can only be crafted when near the Celestial Altar.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Pine Cones, and Birchnuts can be planted on these Turfs.
+
+ Trivia
+* Moon Crater Turf was introduced in the ''Turn of Tides'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Moon Crater Turf Texture.png|Moon Crater Turf texture.
+</gallery>
+
+
+
+vi:Moon Crater Turf
+Category:Return of Them
+Category:Celestial Tab
+Category:Fuel
+Category:Celestial Tier 2

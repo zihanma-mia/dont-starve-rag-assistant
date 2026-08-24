@@ -1,0 +1,49 @@
+# Shattered Spider
+
+|damage = 25 Bite and 10 Spike
+|drops = '''50%''' or '''25%''' or '''25%'''
+|attackPeriod = 3
+|attackRange = 7
+|walkSpeed = 3.75
+|spawnCode = "spider_moon"
+|runSpeed = 6.25
+|sanitydrain = 
+|specialAbility = Can summon multiple spikes out  of the ground
+|sanityaura = -40
+|sanityauraAsWebber = 0
+|dlc = DST
+|lunarAligned=1}}
+
+'''Shattered Spiders''' are hostile mobs exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are found exclusively on the Lunar Island spawning from Shattered Spider Holes.
+
+Just like regular spiders, these can be caught in traps, becoming an inventory item which can be "murdered" for the normal drops.
+
+  Behavior 
+They act similarly to Spiders, but have a larger aggro range and an attack where they slam the ground, causing 3-7 spikes to rupture and damaging an area in front of them. They currently have identical drops to a normal Spider, despite their stony appearance.
+
+If their attack hits a normal Spider or Spider Warrior, they aggro to each other.
+
+Just like with other Spiders, they can be befriended by Webber for one Meat item each.
+
+  Trivia 
+* Shattered Spiders were introduced in the ''Turn of Tides'' update.
+* During the Hallowed Nights event, Shattered Spiders can be obtained by using the Lunar Experiment on other Spiders.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Shattered Spider Sleeping.png|Sleeping Shattered Spider
+Shattered Spider Dead.png|Dead Shattered Spider
+Art Stream 83 Shattered Spider.png|A Shattered Spider as seen in a drawing from Art Stream # 83.
+RWP 281 Spider eat Switcherdoodle animation.gif|Spider eat Switcherdoodle animation from ''Rhymes With Play'' #281.
+RWP 281 Happy Spiders concept art.png|Happy Shattered Spider concept art from ''Rhymes With Play'' #281.
+</gallery>
+
+
+vi:Nhện Biến Dị
+Category:Mobs
+Category:Hostile Creatures
+Category:Spiders
+Category:Monsters
+Category:Surface Creatures
+Category:Return of Them
+Category:Nocturnals

@@ -1,0 +1,37 @@
+# Mushroom Spore
+
+(Blue),<br>
+  (Red),<br>
+  (Green)
+|perk = Can be caught with 
+|stack     = 20
+|spawnCode = "spore_tall"<br>"spore_medium"<br>"spore_small"
+}}
+<tabber>
+Blue=
+
+|-|Green=
+
+|-|Red=
+
+</tabber>
+'''Mushroom Spores''' are items exclusive to ''Don't Starve Together''. Their color depends on the blooming Mushtree or Funcap they spawned from. If left alone they will float around aimlessly, emitting a small radius of light, and then disappear after a short time. They can also be caught with a Bug Net and put inside a Glowcap to make it glow in various colors. 
+
+Planting a spore in a Mushroom Planter will result in 6 mushrooms of that color intead of the usual 4.
+
+Spores begin spoiling as soon as they spawn. When floating their time to spoil is only 3 day segments (90 seconds), but when collected their total spoil time is 15 days in player inventory or chests, 20 days in a Chef Pouch, 30 days in an Insulated Pack or Snow Chester, 60 days in a Glowcap, and last indefinitely in a Enlightened Crown or Enlightened Crown Shard. Spores cannot be put in an Ice Box. When completely spoiled, spores leave nothing.
+
+  Usage 
+
+
+
+
+
+  Tips 
+
+* Because of their extremely fast spoilage rate when floating around, it is advised to only catch freshly-spawned spores to avoid decreasing the overall freshness of the stack in player's inventory.
+* Spores will catch fire and quickly turn into ash if exposed to a fire. Using this feature, players can place a campfire by a few blooming mushtrees and chase the spores into the flames to collect a steady amount of ashes every minute.
+
+Category:A New Reign
+Category:Light Sources
+Category:Perishables

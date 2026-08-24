@@ -1,0 +1,159 @@
+# Seeds Chance DST
+
+{|class="wikitable sortable" style="text-align:center;" id="Seeds Chance DST"
+! rowspan=2 class="unsortable"| Plant
+! rowspan=2| Name
+! rowspan=2 class="unsortable"| Product
+! colspan=4| Chance
+|-
+! Autumn
+! Winter
+! Spring
+! Summer
+|-
+| 
+| '''Toma Root Plant'''
+| 
+| 13.2%
+| 8.2%
+| 12.4%
+| 15.7%
+|-
+| 
+| '''Corn Stalk'''
+| 
+| 13.2%
+| 8.2%
+| 12.4%
+| 15.7%
+|-
+| 
+| '''Carrot Plant'''
+| 
+| 13.2%
+| 16.4%
+| 12.4%
+| 7.9%
+|-
+| 
+| '''Potato Plant'''
+| 
+| 13.2%
+| 16.4%
+| 12.4%
+| 7.9%
+|-
+| 
+| '''Pumpkin Plant'''
+| 
+| 5.3%
+| 6.6%
+| 2.5%
+| 3.2%
+|-
+| 
+| '''Eggplant Stalk'''
+| 
+| 5.3%
+| 3.3%
+| 5%
+| 3.2%
+|-
+| 
+| '''Asparagus Fern'''
+| 
+| 2.7%
+| 6.6%
+| 5%
+| 3.2%
+|-
+| 
+| '''Watermelon Plant'''
+| 
+| 2.7%
+| 3.3%
+| 5%
+| 6.3%
+|-
+| 
+| '''Garlic Plant'''
+| 
+| 2.7%
+| 3.3%
+| 2.5%
+| 3.2%
+|-
+| 
+| '''Dragon Fruit Vine'''
+| 
+| 1.4%
+| 1.7%
+| 2.5%
+| 3.2%
+|-
+| 
+| '''Pepper Plant'''
+| 
+| 2.7%
+| 1.7%
+| 1.3%
+| 3.2%
+|-
+| 
+| '''Durian Vine'''
+| 
+| 1.4%
+| 1.7%
+| 2.5%
+| 1.6%
+|-
+| 
+| '''Onion Plant'''
+| 
+| 2.7%
+| 1.7%
+| 2.5%
+| 3.2%
+|-
+| 
+| '''Pomegranate Branch'''
+| 
+| 1.4%
+| 1.7%
+| 2.5%
+| 3.2%
+|-
+| 
+| ''Forget-Me-Lots''
+| 
+| 15.4%
+| 15.4%
+| 15.4%
+| 15.4%
+|-
+| 
+| ''Tillweed''
+| 
+| 1.5%
+| 1.5%
+| 1.5%
+| 1.5%
+|-
+| 
+| ''Fire Nettles''
+| 
+| 1.5%
+| 1.5%
+| 1.5%
+| 1.5%
+|-
+| 
+| ''Spiny Bindweed''
+| -
+| 1.5%
+| 1.5%
+| 1.5%
+| 1.5%
+|-
+| colspan=7 style="font-size: smaller" | Plants in '''bold''' are Farm Plants. Those in ''italics'' are Weeds.
+|}

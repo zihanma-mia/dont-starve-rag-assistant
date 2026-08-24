@@ -1,0 +1,141 @@
+# Moon Cycle
+
+The '''Moon Cycle''' is a gameplay mechanic which affects the appearance of Werepigs and Woodie's transformation. Werepigs are normal Pigs who are caught outdoors during a full moon, and Woodie turns into a Werebeaver whenever there's a full moon.
+
+During a full moon, Chester will transform into either a Shadow Chester if he has at least one Nightmare Fuel in every inventory slot or a Snow Chester if he has at least one Blue Gem in every slot.
+
+The complete Moon Cycle lasts for 16 Days and then repeats (20 days in DST). Each phase of the Moon lasts for two Nights.
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 350px; height: 200px; "
+|-
+! scope="col" |Day(s)
+! scope="col" |Moon Phase
+! scope="col" |Image
+|-
+| style="text-align:left;" | 1 - 2
+| style="text-align:left;" |New Moon
+| 40px
+|-
+| style="text-align:left;" | 3 - 4
+| style="text-align:left;" |Quarter (Waxing Crescent) Moon
+| 40px
+|-
+| style="text-align:left;" | 5 - 6
+| style="text-align:left;" |Half Moon
+| 40px
+|-
+| style="text-align:left;" | 7 - 8
+| style="text-align:left;" |3/4 (Waxing Gibbous) Moon
+| 40px
+|-
+| style="text-align:left;" | 9 - 10
+| style="text-align:left;" |Full Moon
+| 40px|40px
+|-
+| style="text-align:left;" |11 - 12
+| style="text-align:left;" |3/4 (Waning Gibbous) Moon
+| 40px
+|-
+| style="text-align:left;" |13 - 14
+| style="text-align:left;" |Half Moon
+| 40px
+|-
+| style="text-align:left;" |15 - 16
+| style="text-align:left;" |Quarter (Waning Crescent) Moon
+| 40px
+|-
+| style="text-align:left;" |17 - 18
+| style="text-align:left;" |New Moon (Next cycle)
+| 40px
+|}
+The <span class="plainlinks">[http://forums.kleientertainment.com/files/file/473-dont-starve-lunar-calendar-in-javascript/ Lunar Calendar Generator]</span> can be used to see past Day 18.
+
+32px Downloadable Content
+In all DLCs, several additional changes can be observed on a full moon. The moon casts down a dim, blue-tinted light over the world, so the player can safely explore without a light source and fear of Charlie. Mushrooms will turn into Mushtrees. Flowers will turn into Evil Flowers (But will revert back from the 3/4 Gibbous days onwards). The eyes on Pig, Wildbore and Merm Heads glow white, generate an insanity aura, and drop Nightmare Fuel when hammered. Ghosts will emerge from any type of Grave, including Watery Graves.
+
+Full moons can also affect the Cave worlds. Unlike in the surface, the full moon does not provide light visibility to this world since caves are underground. Therefore, characters are required to have a sufficient light source while spelunking. Just like on the surface, the screen tone will change into a bluish color much like in Winter. Mushrooms also have a chance of turning into Mushtrees, Pigs will turn into Werepigs, and Flowers will change into Evil Flowers when in a cave.
+
+In RoG, Glommer's Statue grows Glommer's Flower, which causes a Glommer to spawn nearby.
+
+In SW, Tides in Beach biomes are much stronger during a full moon and absent during a new moon. During a full moon, Wildbores turn into Werepigs, and Big Waves become much more common.
+
+In HAM, during a full moon, Pikos and Orange Pikos will become hostile to the Player, as well as give off a small amount of light if kept in the Player's Inventory. Similar to Woodie, the full moon forces Wilba to transform into her Werepig form. During the Aporkalypse, the moon icon that shows the player the phase of the moon will be constant, showing a reddish moon, and the changes of a full moon will also be present.
+
+32px Don't Starve Together
+In ''Don't Starve Together'', a full moon only lasts one day. The first full moon occurs on day 11, and then it occurs every 20 days - on days 31, 51, 71, etc. Likewise, the first new moon occurs on day 1, and then it occurs every 20 days - on days 21, 41, 61, etc.
+
+If players assemble all three Lunar Altars and the Mysterious Energy spawned successfully, the moon phase will be set to full moon, and the current day will turn into a full moon night until next day. The moon phase will remain as full moon until the Celestial Champion is defeated. Once the Celestial Champion is dead, the moon phase will become new moon, and current day will turn into a new moon night until next day. This will reset the moon cycle, although the period still being 20 days, but new moon and full moon may occur on a different day than previous. Wickerbottom's Lunar Grimoire will also change the moon phase to full moon, altering the moon cycle.
+
+{| class="article-table"
+!Day(s)
+!Moon Phase
+! scope="col" |Image
+|-
+|1
+|New Moon
+| File:Moon New.png
+|-
+|2 - 4
+|Quarter (Waxing Crescent) Moon
+| File:Moon Quarter.pngFile:Moon Glassed_Quarter.png
+|-
+|5 - 7
+|Half Moon
+| File:Moon Half DST.pngFile:Moon Glassed Half.png
+|-
+|8 - 10
+|3/4 (Waxing Gibbous) Moon
+| File:Moon Three Quarters DST.pngFile:Moon Glassed Three Quarters.png
+|-
+|11
+|Full Moon
+| File:Moon Full DST.pngFile:Moon Glassed Full.png
+|-
+|12 - 14
+|3/4 (Waning Gibbous) Moon
+| File:Moon Three Quarters DST.pngFile:Moon Glassed Three Quarters.png
+|-
+|15 - 17
+|Half Moon
+| File:Moon Half DST.pngFile:Moon Glassed Half.png
+|-
+|18 - 20
+|Quarter (Waning Crescent) Moon
+| File:Moon Quarter.pngFile:Moon Glassed_Quarter.png
+|-
+|21
+|New Moon (Next cycle)
+| File:Moon New.png
+|}
+
+Mushrooms and flowers do not transform in the full moon.
+
+Woodie has two additional possible transformations during the full moon: Weregoose and Weremoose. Unlike the full moon of the DLCs, Mushrooms and Flowers will not change.
+
+The new moon phase has new effects. Hammering down Chess Pieces or mining repaired Marble Sculptures during new moon will summon Shadow Pieces.
+
+The moon cycle does not affect the caves and is not present in the caves in most cases, the Vitreoasis in the Lunar Grotto is one exception though, as mined Vitreoasis have chance to regrow at each full moon.
+
+ Trivia
+* By default, it takes 560 days for the beginning of the Moon Cycle to re-align with the first day of the starting season.
+* When both seasons are set to "Long", 12 complete moon cycles will occur in 4 seasons' time (similar to a standard calendar year).
+* With RoG, if a full moon occurs in the fifth Adventure Mode chapter "Darkness", everything happens as per normal (blue tint, Evil Flowers, etc.). However, it remains completely dark and a light source is still required.
+* Since the ''Return of Them'' update in ''Don't Starve Together'', the moon has a crack in it.
+*Since any light is always on the left side of the moon (instead of switching sides as it does for the actual moon), it isn't possible to tell if it's waxing or waning from the icon alone
+*The moon seems to be turning, as the crack on the moon moves every moon phase. 
+
+ Gallery
+<gallery captionalign="center">
+Moon cycle 1.png|New moon.
+1stQuarter Crescent Moon.png|Crescent moon.
+HalfMoon.jpg|Half moon.
+FullMoon.jpg|Full moon.
+Moonphase.png|All the moon phases.
+Mooncycles.png|Moon phases for the first 500 days.
+Moon Alter reveal.png|The moon after the mysterious energy appears
+</gallery>
+
+
+__NOTOC__
+Category:Cycle
+vi:Moon Cycle

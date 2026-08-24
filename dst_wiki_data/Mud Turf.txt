@@ -1,0 +1,41 @@
+# Mud Turf
+
+|numtogive = 4
+|filter = 
+|tier = 26
+|droppedBy = Mud Turf tiles ()
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_mud"}}
+
+'''Mud Turf''' is one of the Turf items, acquired by digging Mud Turf tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile, or it can be used as fuel.
+
+Mud Turf can only be found in Caves. It is one of the two Turfs that connect or surround the Sunken Forest.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Pine Cones, and Birchnuts can be planted on these Turfs, and Eyeplants will spawn normally from a Lureplant. Crows are the only Birds that will spawn and land on Mud Turf.
+
+When taken to SW, Floods can spawn on this turf.
+
+Mud Turf has the highest overlap priority of any turf in the game, meaning it will always appear "on top" when overlapping adjacent turfs.
+
+
+ Don't Starve Together
+In ''Don't Starve Together'', Mud Turf can be crafted and prototyped with 1 Sandy Turf and 1 Ice at Terra Firma Tamper in the Decorations Filter.
+
+ Gallery
+<gallery captionalign="center">
+Mud Turf Texture.png|Mud Turf Texture.
+Mud Stand.jpg|Wolfgang standing on some placed Mud Turf.
+Mud Map.jpg|Mud Turf as seen in the map.
+</gallery>
+
+
+es:Suelo de barro
+Category:Items
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects

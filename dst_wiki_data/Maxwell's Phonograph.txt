@@ -1,0 +1,34 @@
+# Maxwell's Phonograph
+
+'''Maxwell's Phonograph''' (or ''Gramaphone'') is a Structure exclusive to ''Don't Starve'' that is seen in the Epilogue of Adventure Mode, nearby Maxwell, who is in the Nightmare Throne. It cannot be destroyed in any way, and it serves no practical function within the game. When Maxwell is first reached, Maxwell's Phonograph is playing the ''Ragtime'' theme that is used in some update trailers.
+
+Maxwell's Phonograph  can be turned off and back on. Upon turning it off, Maxwell will say, "Thank you. I have been listening to that song for an eternity." When turned back on, Maxwell will say, "I guess I deserve that." Freeing Maxwell will automatically stop Maxwell's Phonograph from playing, but once the player character is in the throne, the Phonograph will play again, to taunt the player as it did to Maxwell.
+
+ Trivia
+*A bunch of pieces that appear to be components for Maxwell's Phonograph can be found in the game's files, but they cannot be acquired without cheating tools or code trickery and serve no purpose.
+*In the animated short ''Taste of Home'', Warly is shown to have owned a Phonograph very similar to the one in-game. It played an odd song before Warly disappeared from the real world.
+*Maxwell's Phonograph's music emanates from Maxwell's Door while the door is open.
+*The sound file refers to this device as ''Gram'''a'''phone'', while its real life counterpart is called ''Gram'''o'''phone''. Whether it's a mistake or purposeful is not known.
+*If the player spawns Maxwell's Phonograph using the Console and is resurrected next to it, Maxwell's Phonograph will be playing.
+*The Chorusbox Circuit plays a simpler, musicbox rendition of this song.
+*In the game files, the song that Maxwell's Phonograph plays is called "d9ney."
+*Wagstaff identifies Maxwell's  Phonograph at the end of Adventure Mode as a Gramophone ML-77 in his examination quote for it.
+*In ''Don't Starve Together'', Maxwell's Phonograph was introduced in the ''Host of Horrors'' update as the "Gramophone".
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Nightmare Throne ingame.png|Maxwell's Phonograph next to him as it appears in-game.
+A New Reign Gramphone.png|Maxwell's Phonograph as seen in the ''A New Reign'' cinematic.
+Old Website Soundtrack Gramaphone.png|A picture of Maxwell's Phonograph found on ''Don't Starve''<nowiki>'</nowiki>s old website, next to the soundtrack link.
+Wall Gramaphone.png|Maxwell's Phonograph in a background image from the ''Taste of Home'' short.
+File:Animation of gramophone .gif|Animation of Maxwell's Phonograph
+File:Map Icon Gramaphone.png|Maxwell's Phonograph icon on map
+File:Wretched Gramophone Profile Icon.png|Maxwell's Phonograph profile icon
+</gallery>
+
+
+Category:Adventure Mode
+Category:Naturally Spawning Objects
+Category:Structures
+Category:Indestructible Object
+Category:Non-Flammable

@@ -1,0 +1,27 @@
+# Pleasant Portrait
+
+|tier = 32
+|stack = Does not stack
+|perk = Can be placed on a Wooden Table.
+|dst = 1
+|spawnCode = "decor_portraitframe"
+}}
+
+The '''Pleasant Portrait''' is a craftable Item exclusive to ''Don't Starve Together'', introduced within the ''From Beyond'' updates. It can be crafted in the Decorations Filter with 2 Logs, 2 Twigs, 1 Gold Nugget and 1 Feather Pencil and requires a Sawhorse to prototype. 
+
+It can be placed on a Wooden Table.
+
+  Trivia 
+
+* The Pleasant Portrait was introduced in the ''Host of Horrors'' update.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Pleasant Portrait on Wooden Table.png|Pleasant Portrait placed on a Round Wooden Table
+</gallery>
+
+
+Category:Don't Starve Together
+Category:Decorations Filter
+Category:Flammable Objects
+Category:From Beyond

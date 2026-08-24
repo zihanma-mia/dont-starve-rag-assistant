@@ -1,0 +1,59 @@
+# Stone Fruit
+
+|spawnCode = "rock_avocado_fruit"
+|tool = 
+|drops = 
+|droppedBy =  &times;3
+|stack = 40}}
+
+The '''Stone Fruit''' is an Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. 3 Stone Fruits can be obtained by picking a Stone Fruit Bush. If left on the bush for too long, the Stone Fruits will appear cracked and picking the bush will obtain nothing. Stone Fruits can also sometimes be found around the Lunar Grotto.
+
+Stone Fruits are not edible, but can be Mined to give 65% chance of a Ripe Stone Fruit, 34% chance of a Rock, or 1% chance of a Sprouting Stone Fruit. Stone Fruit can also be worked by Weather Pain, Slurtle Slime, or Gunpowder. Both Slurtle Slime and Gunpowder can mine up to 20 full stacks of 40 Stone Fruit.
+
+Ripe Stone Fruit
+ &times; 1
+|droppedBy =  ()
+|health1 = 1
+|health2 = 3
+|hunger1 = 12.5
+|hunger2 = 12.5
+|sanity1 = 0
+|sanity2 = 0
+|spoil1 = 3 Days
+|spoil2 = 2 Days
+|stacklimit1 = 40
+|stacklimit2 = 40
+|spawnCode1 = "rock_avocado_fruit_ripe"
+|spawnCode2 = "rock_avocado_fruit_ripe_cooked"
+}}
+<tabber>
+|-|Ripe Stone Fruit=
+
+|-|Cooked Stone Fruit=
+
+</tabber>
+'''Ripe Stone Fruits''' have a chance to be obtain by mining Stone Fruits. Unlike their raw counterparts, they can be eaten, restoring 12.5 Hunger and 1 Health. They can be Cooked over Fire to obtain '''Cooked Stone Fruits''' which restore slightly more Health. Both versions of Stone Fruit can be used in the Crock Pot as a Vegetable. Ripe Stone Fruits can be used to substitute raw Cactus Flesh in the recipe for Guacamole.
+
+  Usage 
+
+
+
+
+
+
+  Trivia 
+
+* Stone Fruits were introduced in the ''Turn of Tides'' update.
+* While their appearance resembles those of a real-life avocado, their name plays off the literal meaning of the term "stone fruit", which refers to a broad category of fleshy fruits containing a single hardened pit known as a drupe. Examples include cherries, peaches, and the coconut.
+** This is misleading as avocados themselves aren't drupes, they are in fact, a single-seeded berry.
+* Webber and WX-78 mention needing to "wait for it to ripen". However, time does not affect the Stone Fruit in any way.
+
+
+Category:Items
+Category:Return of Them
+Category:Mineable Objects
+Category:Vegetables
+Category:Perishables
+Category:Healing
+Category:Non-Survivor Foods
+__NOTOC__

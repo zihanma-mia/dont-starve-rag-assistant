@@ -1,0 +1,77 @@
+# Bio Data
+
+(Completing Scans)
+|stack = 40
+|spawnCode = "scandata"}}
+
+'''Bio Data''' is an item exclusive to ''Don't Starve Together''. It can only be obtained by the Bio Scanalyzer after it scans a mob. Bio Data is used to craft Circuits exclusive to WX-78. 
+
+The table below shows how much Bio Data the Bio Scanalyzer will drop after successfully scanning a mob.
+{| class="fandom-table"
+!Mob
+! 
+|-
+| 
+|1
+|-
+|   
+|2
+|-
+|      
+|3
+|-
+|    
+|4
+|-
+|
+|5
+|-
+|    
+|6
+|-
+| 
+|8
+|-
+|  
+|10
+|}
+
+  Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+* Bio Data resembles punch cards or punch tape, which were invented in the 18th century. These were used for input, output, and the storage of data throughout a large part of the 20th century.
+** This lines up with its use as storage of usable data on the various lifeforms of the Constant, and WX-78 originating from the early 20th century.
+
+Category:Items
+Category:Character-Specific
+Category:Don't Starve Together
+Vi:Bio Data

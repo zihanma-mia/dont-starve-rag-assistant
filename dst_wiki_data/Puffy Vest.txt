@@ -1,0 +1,67 @@
+# Puffy Vest
+
+|ingredient1 = Winter Koalefant Trunk
+|multiplier1 = 1
+|ingredient2 = Silk
+|multiplier2 = 8
+|ingredient3 = Beefalo Wool
+|multiplier3 = 2
+|stack = Does not stack
+|durability = 15 days
+|perk = Restores sanity over time.<br>Delays freezing during Winter.
+|sanityRestored = +2/min
+|freezingResistance = 240
+|spawnCode = "trunkvest_winter"
+|description = Warm enough for winter storms.}}
+
+The '''Puffy Vest''' is a wearable Dress Item. It requires 1 Winter Koalefant Trunk, 8 Silk, and 2 Beefalo Wool to craft and an Alchemy Engine to prototype. A Sewing Kit repairs 33.3% of its durability.
+
+It restores 2 Sanity/min while worn.
+
+The Puffy Vest is a ''tier 3'' warm clothing, increasing the time a character can be without a fire during the Winter before Freezing. It has an insulation factor of 240. It, along with the Beefalo Hat and the Hibearnation Vest in ''Reign of Giants'', is one of the warmest Dress items in the game and perfect for Winter.
+
+  Trivia 
+* The Puffy Vest was added in ''A Winter's Tale'' update.
+* The Puffy Vest is the warmer, improved version of the Breezy Vest.
+* Unlike the Breezy Vest, the Puffy Vest provides no protection from Wetness.
+* The Puffy Vest and Breezy Vest's appearance seems to resemble the Parka: a coat designed for protection from the cold, particularly in harsh environments.
+
+  Gallery 
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Puffy Vest Wilson.png|Wilson wearing a Puffy Vest.
+Puffy Vest Willow.png|Willow wearing a Puffy Vest.
+Puffy Vest Wolfgang.png|Wolfgang wearing a Puffy Vest.
+Puffy Vest Wendy.png|Wendy wearing a Puffy Vest.
+Puffy Vest WX-78.png|WX-78 wearing a Puffy Vest.
+Puffy Vest Wickerbottom.png|Wickerbottom wearing a Puffy Vest.
+Puffy Vest Woodie.png|Woodie wearing a Puffy Vest.
+Puffy Vest Wes.png|Wes wearing a Puffy Vest.
+Puffy Vest Maxwell.png|Maxwell wearing a Puffy Vest.
+Puffy Vest Wagstaff.png|Wagstaff wearing a Puffy Vest.
+Puffy Vest Wigfrid.png|Wigfrid wearing a Puffy Vest.
+Puffy Vest Webber.png|Webber wearing a Puffy Vest.
+Puffy Vest Walani.png|Walani wearing a Puffy Vest.
+Puffy Vest Warly.png|Warly wearing a Puffy Vest.
+Puffy Vest Wilbur.png|Wilbur wearing a Puffy Vest.
+Puffy Vest Woodlegs.png|Woodlegs wearing a Puffy Vest.
+Puffy Vest Wilba.png|Wilba wearing a Puffy Vest.
+Puffy Vest Wormwood.png|Wormwood wearing a Puffy Vest.
+Puffy Vest Wheeler.png|Wheeler wearing a Puffy Vest.
+Puffy Vest Winona.png|Winona wearing a Puffy Vest.
+Puffy Vest Wortox.png|Wortox wearing a Puffy Vest.
+Puffy Vest Wurt.png|Wurt wearing a Puffy Vest.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+A Winter's Tale.jpg|''A Winter's Tale'' banner prominently featuring the Puffy Vest.
+</gallery>
+
+
+pl:Puchowa kamizelka
+de:Bauschige Weste
+Category:Science
+Category:Equipable Items
+Category:Dress Tab
+Category:Sanity Boost
+Category:Warmth
+Category:Limited use
+Category:Non-Flammable

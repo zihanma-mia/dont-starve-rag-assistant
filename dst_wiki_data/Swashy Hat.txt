@@ -1,0 +1,40 @@
+# Swashy Hat
+
+|stack = Does not stack
+|spawnCode = "bandithat"
+|sanityRestored = +2/min|durability = 1 Day}}
+
+The '''Swashy Hat''' is a loot Hat Item exclusive to the ''Hamlet'' DLC. It is acquired after killing the Masked Pig.
+
+The Swashy Hat allows the player to "sneak" around normally hostile mobs without being attacked. This only works if the player keeps a certain distance from the mob, as getting closer will instigate an attack as normal. Being close to Royal Guards will draw instant aggression, but if the player returns to the same Guards without wearing the Swashy Hat, they will not attack the player.
+
+Another benefit to the Swashy Hat is it allows the player to steal from Farmer Pigs and Miner Pigs in the Suburbs areas found on the outskirts of town without antagonizing the Royal Guards or causing panic. However, this feature only works during the Dusk and Night phase of the day. It should also be noted that during Dusk and Night the Guards will not assail the player for wearing this hat unless the player is within melee range. This is likely to prevent the player from being attacked immediately after picking it up, as it is equipped automatically unless something else is blocking the head slot already.
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Swashy Hat Wilson.png|Wilson wearing a Swashy Hat.
+Swashy Hat Willow.png|Willow wearing a Swashy Hat.
+Swashy Hat Wolfgang.png|Wolfgang wearing a Swashy Hat.
+Swashy Hat Wendy.png|Wendy wearing a Swashy Hat.
+Swashy Hat WX-78.png|WX-78 wearing a Swashy Hat.
+Swashy Hat Wickerbottom.png|Wickerbottom wearing a Swashy Hat.
+Swashy Hat Woodie.png|Woodie wearing a Swashy Hat.
+Swashy Hat Wes.png|Wes wearing a Swashy Hat.
+Swashy Hat Maxwell.png|Maxwell wearing a Swashy Hat.
+Swashy Hat Wagstaff.png|Wagstaff wearing a Swashy Hat.
+Swashy Hat Wigfrid.png|Wigfrid wearing a Swashy Hat.
+Swashy Hat Webber.png|Webber wearing a Swashy Hat.
+Swashy Hat Walani.png|Walani wearing a Swashy Hat.
+Swashy Hat Warly.png|Warly wearing a Swashy Hat.
+Swashy Hat Wilbur.png|Wilbur wearing a Swashy Hat.
+Swashy Hat Woodlegs.png|Woodlegs wearing a Swashy Hat.
+Swashy Hat Wilba.png|Wilba wearing a Swashy Hat.
+Swashy Hat Wormwood.png|Wormwood wearing a Swashy Hat.
+Swashy Hat Wheeler.png|Wheeler wearing a Swashy Hat.
+</gallery>
+
+
+vi:Swashy Hat
+Category:Flammable Objects
+Category:Hats
+Category:Equipable Items

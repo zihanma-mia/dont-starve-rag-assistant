@@ -1,0 +1,37 @@
+# Shoddy Tool
+
+__TOC__
+ Shoddy Tool 
+
+
+The '''Shoddy Tool''' is an item exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Merms at an Shoddy Tool Shed when they do not have any tools equipped. Crafting a tool will use 1 Twigs and 1 Rocks from the Shoddy Tool Shed as long as it has enough resources. Merms will equip a tool after crafting or when finding one on the ground.
+
+Merms with an equipped Shoddy Tool will help Wurt chopping trees, mining boulders, digging stumps, and tilling Farm Soil. It has a durability of 50 uses with each mining or digging taking 3 uses, while chopping and tilling only takes 1 use. 
+
+Players cannot equip the Shoddy Tool.
+
+
+ Slightly Less Shoddy Tool 
+
+
+The '''Slightly Less Shoddy Tool''' is an item exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It is a stronger version of the Shoddy Tool and can only be crafted by Mermss at a Slightly Less Shoddy Tool Shed when they do not have any tools equipped. Crafting a tool will use 1 Twigs and 1 Rocks from the Slightly Less Shoddy Tool Shed as long as it has enough resources. Merms will equip a tool after crafting or when finding one on the ground.
+
+Merms with an equipped Slightly Less Shoddy Tool will help Wurt chopping trees, mining boulders, digging stumps, and tilling Farm Soil. It has a durability of 100 uses with each mining or digging taking 3 uses, while chopping and tilling only takes 1 use. 
+
+Players cannot equip the Slightly Less Shoddy Tool.
+
+
+  Trivia 
+
+* The Shoddy Tool and Slightly Less Shoddy Tool added in the ''Skill Spotlight: Wurt & Winona'' update.
+* Although the Shoddy Tool and Slightly Less Shoddy Tool could also be used as a weapon with 17 damage, Merms will refuse to use it in combat as they deal more damage with using their hands.
+
+  Gallery 
+
+<gallery>
+Shoddy Tool Dropped.png|Shoddy Tool when dropped on the ground.
+Slightly Less Shoddy Tool Dropped.png|Slightly Less Shoddy Tool when dropped on the ground.
+</gallery>
+
+
+Category:Character-Specific

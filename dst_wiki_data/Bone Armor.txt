@@ -1,0 +1,55 @@
+# Bone Armor
+
+|stack = Does not stack
+|spawnCode = "armorskeleton"}}
+
+The '''Bone Armor '''is a wearable Armor exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It is dropped by the Ancient Fuelweaver along with the Bone Helm and Shadow Thurible.
+
+When worn, it completely blocks one instance of damage every 5 seconds. If the wearer takes damage when the shield is not active the wearer will take full damage. It has a durability of 16 uses and can be refueled with Nightmare Fuel for 4 uses each (+25% durability). It will not disappear when its durability reaches 0%. Instead, it stays in the body equipment slot but has no effect until it is refueled.
+
+It can be deconstructed using a Deconstruction Staff for 10 Bone Shards and 6 Nightmare Fuel.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Shadow Scalemail Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>Shadow Scalemail'''<br>''These shadows will hide your body from harm.''<br>See ingame
+</gallery>
+
+ Tips
+* This item is highly recommended for situations where the period between hits taken is above 5 seconds, like a kiting situation.
+* Additional head armor, e.g. a Football Helmet should be worn to provide protection while the Bone Armor is not active. Any other armor the player has equipped will not lose its durability whenever the Bone Armor absorbs the damage taken.
+* The player could also use two Bone Armors and switch between them everytime one of them is on cooldown.
+*Tanking the Shadow Rook is highly viable with bone armor.
+
+ Trivia
+* The Bone Armor was introduced in the ''Heart of the Ruins'' update.
+
+ Gallery
+<gallery widths="350" hideaddbutton="true" type="slideshow" position="left">
+Bone Armor Wilson.png|Wilson wearing Bone Armor.
+Bone Armor Willow.png|Willow wearing Bone Armor.
+Bone Armor Wolfgang.png|Wolfgang wearing Bone Armor.
+Bone Armor Wendy.png|Wendy wearing Bone Armor.
+Bone Armor WX-78.png|WX-78 wearing Bone Armor.
+Bone Armor Wickerbottom.png|Wickerbottom wearing Bone Armor.
+Bone Armor Woodie.png|Woodie wearing Bone Armor.
+Bone Armor Wes.png|Wes wearing Bone Armor.
+Bone Armor Maxwell.png|Maxwell wearing Bone Armor.
+Bone Armor Wigfrid.png|Wigfrid wearing Bone Armor.
+Bone Armor Webber.png|Webber wearing Bone Armor.
+Bone Armor Winona.png|Winona wearing Bone Armor.
+Bone Armor Warly.png|Warly wearing Bone Armor.
+Bone Armor Wortox.png|Wortox wearing Bone Armor.
+Bone Armor Wormwood.png|Wormwood wearing Bone Armor.
+Bone Armor Wurt.png|Wurt wearing Bone Armor.
+</gallery>
+
+
+vi:Bone Armor
+Category:Armor
+Category:Equipable Items
+Category:A New Reign
+Category:Mob Dropped Items
+Category:Boss Dropped Items
+Category:Limited use

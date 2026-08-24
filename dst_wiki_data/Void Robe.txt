@@ -1,0 +1,33 @@
+# Void Robe
+
+|tier = 31
+|protection = 80%
+|planar protection = +10
+|durability = 830
+|perk = Blocks any negative Sanity auras.
+|stack = Does not stack
+|spawnCode = "armor_voidcloth"
+}}
+
+The '''Void Robe''' is a wearable Armor exclusive to ''Don't Starve Together'', introduced within the ''From Beyond'' updates. It can be crafted at the Shadowcraft Plinth with 4 Pure Horror and 4 Dark Tatters.
+
+It has 830 durability and absorbs 80% of physical damage, and has an additional 10 Planar Defense.
+
+When the Void Robe is worn, the player will not suffer from any negative Sanity aura. It also can buff Maxwell's Shadow Duelists' damage output, as it is a tier 3 equipment.
+
+When the Void Robe durability is exhausted, it will not break, but instead can no longer be equipped until repaired. Using a Void Repair Kit will restore the durability to 100%.
+
+  Trivia 
+
+*The Void Robe was introduced in the ''Terrors Below'' update.
+
+  Gallery 
+
+<gallery>
+RWP Void Cowl Concept art.png|Void Robe concept art from ''Rhymes with Play''.
+Void Robe Dropped.png|Void Robe on ground.
+</gallery>
+
+
+vi:Void Robe
+Category:From Beyond

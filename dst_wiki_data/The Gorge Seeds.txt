@@ -1,0 +1,60 @@
+# The Gorge Seeds
+
+Seeds are items in The Gorge event. The seeds can be planted in the soil loosened with a hoe, and after a while a vegetable or wheat will grow from them.
+
+Seeds can be obtained from bags that can be bought from Sammy (potatoes, turnips, carrots, onions, wheat) or Pipton (garlic, tomatoes) with Old Coins.
+
+Seeds in pouches do not have their real names, but descriptive names: for example, fluffy seeds, round seeds, oblong seeds, etc. To make it easier to remember, you can find signs on the beds at the beginning of the game.
+
+Seed Types
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width:100%;"
+! style="text-align:center;" scope="col" |Image
+! style="text-align:center;" scope="col" |Name
+! style="text-align:center;" scope="col" |Dropped by
+! style="text-align:center;" scope="col" |Quote 
+! style="text-align:center;" scope="col" |Plant
+|-
+| link=The Gorge Seeds
+| Blue Seeds
+| link=Packet of Seeds
+| 
+| link=Wheat
+|-
+| link=The Gorge Seeds
+| Fluffy Seeds
+| link=Packet of Seeds
+| 
+| link=Potato
+|-
+| link=The Gorge Seeds
+| Round Seeds
+| link=Packet of Seeds
+| 
+| link=Turnip
+|-
+| link=The Gorge Seeds
+| Oblong Seeds
+| link=Packet of Seeds
+| 
+| link=Carrot
+|-
+| link=The Gorge Seeds
+| Pointy Seed
+| link=Packet of Seeds
+| 
+| link=Onion
+|-
+| link=The Gorge Seeds
+| Seed Pods
+| link=Packet of Seeds
+| 
+| link=Garlic
+|-
+| link=The Gorge Seeds
+| Spiky Seeds
+| link=Packet of Seeds
+| 
+| link=Toma Root
+|}
+
+Category:Events

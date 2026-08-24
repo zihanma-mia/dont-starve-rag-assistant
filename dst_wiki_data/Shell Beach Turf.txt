@@ -1,0 +1,23 @@
+# Shell Beach Turf
+
+|droppedBy = Hermit Island turf ()
+|spawnCode = "turf_shellbeach"}}
+
+
+'''Shell Beach Turf''' is one of the Turf items exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+It can be acquired by digging Shell Beach tiles on Hermit Island with a Pitchfork. The Shell Beach Turf Blueprint can be bought in the Bottle Exchange Filter for 3 Empty Bottles. It requires 1 Broken Shell and 1 Rocks to craft.
+
+ Trivia
+* The Shell Beach Turf was introduced in the ''She Sells Sea Shells'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+shell beach texture.png|Shell Beach Turf texture.
+</gallery>
+
+
+
+vi:Shell Beach Turf
+Category:Return of Them
+Category:Decorations Filter

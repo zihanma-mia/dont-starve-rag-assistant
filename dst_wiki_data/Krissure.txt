@@ -1,0 +1,25 @@
+# Krissure
+
+'''Krissures''' are objects found in the ''Shipwrecked '' DLC. After a player has dug up a Magma Pile, a Krissure may appear and erupt. Krissures will alternate between dormant and erupting states. It can be used as a Light source, but may burn when standing too close. Note that the initial burst of a Krissure sets things on fire, but not the lasting flame. The player can cook Food over an erupting Krissure. Flooded Krissures do not erupt. Krissures can be removed using coconades explosion .
+
+Sprinkler<nowiki/>s in the ''Hamlet'' DLC can be used to stop a Krissure from erupting, but caution should be taken when removing said sprinkler.
+
+  Bugs 
+* If the player dies near Krissures and uses a Touchstone, Life Giving Amulet, Meat Effigy, or another method of resurrection, the Krissure will sometimes get stuck in the erupting state, but no longer allow the player to cook Food. This may also occur at the end of the Werebeaver transformation while playing as Woodie.
+* While probably not meant to be in the game, Willow does not get a Sanity bonus while standing next to an erupting Krissure. She still retains fire immunity.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+KrissurePre.png|A Krissure before erupting.
+KrissureBlow.png|A Krissure erupting.
+Wilson next to krissure.PNG|Wilson next to a Krissure.
+File:Webber_Fissure.png|Webber between two Krissures. It is also obvious that they can be used as a light source in the picture.
+</gallery>
+
+
+Category:Light Sources
+Category:Warmth
+Category:Fire Starter
+Category:Indestructible Object
+Category:Non-Flammable
+Category:Health Loss

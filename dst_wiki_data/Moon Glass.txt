@@ -1,0 +1,28 @@
+# Moon Glass
+
+|resources = &times;2 (25% chance for a third) 
+|spawnCode = "moonglass_rock"
+|renew = Yes
+|biome = Lunar Mine<br>Lunar Baths<br>Lunar Grotto
+}}
+
+The '''Moon Glass''' is a naturally-spawning object exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is found on the Lunar Island mostly in the Lunar Mine, Lunar Baths and above Vitreoasis in Lunar Grotto Biomes. It can be mined for two Moon Shards and 25% to get 1 extra.
+
+Vitreoasis full moon regeneration makes this resource renewable.
+
+  Trivia 
+
+* Moon Glass was introduced in the ''Turn of Tides'' update.
+
+  Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Moon Glass Stages.png|All Moon Glass mining stages.
+</gallery>
+
+
+vi:Moon Glass
+Category:Return of Them
+Category:Mineable Objects
+Category:Non-Flammable
+Category:Resources

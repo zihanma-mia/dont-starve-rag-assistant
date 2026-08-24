@@ -1,0 +1,80 @@
+# The Lazy Forager
+
+|ingredient1 = Thulecite
+|multiplier1 = 2
+|ingredient2 = Nightmare Fuel
+|multiplier2 = 3
+|ingredient3 = Orange Gem
+|multiplier3 = 1
+|droppedBy = 24px|link=Ancient Pseudoscience Station
+|perk = Picks up items automatically.<br>Raises sanity over time.
+|sanityRestored = +2/min
+|stack = Does not stack
+|name = The Lazy Forager
+|durability = 225 uses
+|spawnCode = "orangeamulet"
+|description = For those who don't like to pick items up.}}
+
+__NOTOC__
+'''The Lazy Forager''' is a craftable item found in the Ancient Tab. It requires 1 Orange Gem, 2 Thulecite, and 3 Nightmare Fuel to craft at a repaired Ancient Pseudoscience Station to prototype. It also can randomly drop from an Ancient Pseudoscience Station when the latter is damaged with a Hammer, Gunpowder etc.
+
+While having it equipped in the chest slot, it allows the player to automatically pick up inventory items that lie on the ground, without having to interact with them. The items will disappear from the ground with a puff of smoke and then appear in the inventory. The Lazy Forager has a limited amount of uses and after it has collected 225 items it will break. It will also provide the player with a passive +2  per minute. The Lazy Forager can be refueled with Nightmare Fuel, restoring 22% Durability.
+
+  Reign of Giants 
+In the ''Reign of Giants'' DLC, players have a 0.02% chance of finding Orange Gems inside Tumbleweeds.
+
+  Don't Starve Together 
+Orange Gems regenerate via ruins regeneration and are dropped by Dragonfly. Thus, the Lazy Forager and Lazy Explorer are reliably renewable.
+
+Cave Holes can occasionally be found in the ruins of Don't Starve Together, which hold valuable items which can only be collected with Lazy Foragers.
+
+  Tips 
+*The Lazy Forager can be used to pick up the rare items from Cave Holes. New treasures spawn in the Cave Holes every time the Ruins are reset.
+* The Lazy Forager can be used to collect Salt Crystals that drop out of pickup range near mined Salt Formations. This can make it less tedious to maneuver around the mined Salt Formations each time the player wants to collect the Salt Crystals.
+**Similarly, any items floating in the ocean out of the players reach can be retrieved with The Lazy Forager.
+
+* During the Pig King Wrestling Match in DST, the Lazy Forager will automatically pick up any Gold Nuggets, whether dropped by the Pig King or by the player himself.
+* Despite being refuellable, The Lazy Forager will still break at 0%, so care must be taken.
+*The Lazy Forager will not count full stacks as one item when reducing durability - instead, it will pull one piece out of the stack at a time. It will also pick up any Traps, Tooth Traps, or Bee Mines nearby.
+* The Lazy Forager can be used to aid in clearing out landspace to expand the player's base. It will automatically pick up any Turfs, Logs, Saplings, Rocks and other resources that are dropped when clearing out various naturally spawned obstacles.
+
+  Trivia 
+*The Lazy Forager shares the same in-game model with the Chilled Amulet but its gem is orange instead of blue.
+*This item used to be a part of the Gemology Tab before the Tab was removed from the game.
+
+  Gallery 
+<gallery type="slideshow" position="left" widths="350" hideaddbutton="true">
+Lazy Forager Wilson.png|Wilson wearing The Lazy Forager.
+Lazy Forager Willow.png|Willow wearing The Lazy Forager.
+Lazy Forager Wolfgang.png|Wolfgang wearing The Lazy Forager.
+Lazy Forager Wendy.png|Wendy wearing The Lazy Forager.
+Lazy Forager WX-78.png|WX-78 wearing The Lazy Forager.
+Lazy Forager Wickerbottom.png|Wickerbottom wearing The Lazy Forager.
+Lazy Forager Woodie.png|Woodie wearing The Lazy Forager.
+Lazy Forager Wes.png|Wes wearing The Lazy Forager.
+Lazy Forager Maxwell.png|Maxwell wearing The Lazy Forager.
+Lazy Forager Wagstaff.png|Wagstaff wearing The Lazy Forager.
+Lazy Forager Wigfrid.png|Wigfrid wearing The Lazy Forager.
+Lazy Forager Webber.png|Webber wearing The Lazy Forager.
+Lazy Forager Walani.png|Walani wearing The Lazy Forager.
+Lazy Forager Warly.png|Warly wearing The Lazy Forager.
+Lazy Forager Wilbur.png|Wilbur wearing The Lazy Forager.
+Lazy Forager Woodlegs.png|Woodlegs wearing The Lazy Forager.
+Lazy Forager Wilba.png|Wilba wearing The Lazy Forager.
+Lazy Forager Wormwood.png|Wormwood wearing The Lazy Forager.
+Lazy Forager Wheeler.png|Wheeler wearing The Lazy Forager.
+Lazy Forager Winona.png|Winona wearing The Lazy Forager.
+Lazy Forager Wortox.png|Wortox wearing The Lazy Forager.
+Lazy Forager Wurt.png|Wurt wearing The Lazy Forager.
+</gallery>
+
+
+es:El recolector perezoso
+pl:Amulet leniwego zbieracza
+Category:Ancient Tab
+Category:Craftable Items
+Category:Equipable Items
+Category:Sanity Boost
+Category:Non-Renewable
+Category:Limited use
+Category:Non-Flammable

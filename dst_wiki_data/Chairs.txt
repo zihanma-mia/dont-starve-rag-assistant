@@ -1,0 +1,77 @@
+# Chairs
+
+__TOC__
+ Wooden Chair / Wooden Stool 
+
+|tier = 10
+|perk = Characters can sit on it.
+|dst = 1
+|spawnCode = "wood_chair"<br>
+"wood_stool"
+}}
+<tabber>
+|-|Empty=
+
+|-|Occupied=
+
+|-|Burnt=
+
+</tabber>
+The '''Wooden Chair''' and '''Wooden Stool''' are craftable structures exclusive to ''Don't Starve Together'', introduced within the ''From Beyond'' updates. They can be crafted in the Decorations Filter or Carpentry Filter with 1 Boards when standing next to a Sawhorse. Their orientation is depending on the camera direction when placed. Chairs can be rotated with a Fencing Sword.
+
+Characters can sit on them and also doing emotes while sitting:
+
+*/happy
+*/angry
+*/no (/annoyed)
+*/facepalm
+*/kiss
+*/rude
+*/cry (/sad)
+*/wave
+*/toast
+*/flex
+*/laugh
+*/sleepy
+*/fistshake
+
+ Stone Chair / Stone Stool 
+&times;2 &times;2'''<br>Stool: '''&times;1 &times;2'''
+|filter = 
+|tier = 11
+|perk = Characters can sit on it.
+|dst = 1
+|spawnCode = "stone_chair"<br>
+"stone_stool"
+}}
+<tabber>
+Empty=
+
+|-|Occupied=
+
+</tabber>
+The '''Stone Chair''' and '''Stone Stool''' are craftable structures exclusive to ''Don't Starve Together'', introduced within the ''From Beyond'' updates. They can be crafted in the Decorations Filter or Carpentry Filter with 2 Cut Stone (or 1 for the stool) and 2 Ropes when standing close to an upgraded Sawhorse. Their orientation is depending on the camera direction when placed. Chairs can be rotated with a Fencing Sword.
+
+As on their wooden counterparts, characters can sit on them and also doing emotes while sitting. The Stone Chair and Stool cannot burn.
+
+
+  Trivia 
+
+* The Wooden Chair and Wooden Stool were added in the ''Host of Horrors'' update.
+* The Stone Chair and Stone Stool were added in the ''Depths of Duplicity'' update.
+* When Maxwell examines it, he says "For some reason, I have an averse reaction to sitting", a reference to his time sitting on the Nightmare Throne.
+
+  Gallery 
+
+<gallery>
+Burnt Wooden Chair.png|Burnt Wooden Chair
+Burnt Wooden Stool.png|Burnt Wooden Stool
+</gallery>
+
+
+Category:Don't Starve Together
+Category:Decorations Filter
+Category:Structures
+Category:Flammable Objects
+Category:Non-Flammable
+Category:From Beyond

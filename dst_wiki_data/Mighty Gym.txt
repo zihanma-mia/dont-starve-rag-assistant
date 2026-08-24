@@ -1,0 +1,90 @@
+# Mighty Gym
+
+|perk = Increases Might Meter while succesfully playing the "minigame"
+|tier = 1
+|ingredient1 = Boards
+|multiplier1 = 4
+|ingredient2 = Cut Stone
+|multiplier2 = 2
+|ingredient3 = Rope
+|multiplier3 = 3
+|spawnCode = "mighty_gym"}}
+
+The '''Mighty Gym''' is a structure in ''Don't Starve Together'' exclusive to Wolfgang. It can be crafted from his Survivor Items tab and requires 4 Boards, 2 Cut Stone, and 3 Rope to craft, and a Science Machine to prototype. Its function is to increase Wolfgang's might. 
+
+When the player uses the structure, a minigame will start. A "bell" on the meter on the base of the structure will start moving, and the player must click in time with the bell's movements in the center of the meter to increase their might. When hitting the borders (black), the weights will fall and Wolfgang won't gain anything. The player's rate of hunger loss increases dramatically while playing, especially when using heavier weights.
+
+ Gym Weights 
+When built, the Mighty Gym's weights appear with Potato Sacks that can be unloaded and replaced for heavy items. Check the values below:
+{| class="fandom-table"
+!'''Item'''
+!'''Value'''
+|-
+|<center>50px|link=Potato Sack</center>
+|1
+|-
+|<center>50px|link=Sunken Chest50px|link=Shell Cluster50px|link=Boulder25px|link=Glass Spike25px|link=Glass Castle50px|link=Knobbly Tree Nut<br>50px|link=Lunar_Altars#Celestial_Altar50px|link=Lunar_Altars#Celestial_Altar50px|link=Lunar_Altars#Celestial_Altar50px|link=Lunar_Altars#Celestial_Sanctum50px|link=Lunar_Altars#Celestial_Sanctum50px|link=Lunar_Altars#Celestial_Tribute<br>75px|link=Suspicious Marble75px|link=Suspicious Marble75px|link=Suspicious Marble</center>
+|2
+|-
+|<center>250px|link=Giant Crops<br>75px|link=Carved Hornucopia75px|link=Bubble Pipe Carving75px|link=Anchor Figure75px|link=Pawn Figure<br>75px|link=Rook Figure75px|link=Knight Figure75px|link=Bishop Figure75px|link=Queenly Figure<br>75px|link=Kingly Figure75px|link=Varg Figure75px|link=Hound Figure75px|link=Carrat Figure<br>75px|link=Beefalo Figure75px|link=Kitcoon Figure75px|link=Catcoon Figure75px|link=Bunnyman Figure</center>
+|3
+|-
+|<center>200px|link=Giant Crops<br>75px|link=Deerclops Figure75px|link=Bearger Figure75px|link=Moose/Goose Figure75px|link=Dragonfly Figure<br>75px|link=Ancient Guardian Figure75px|link=Toadstool Figure75px|link=Bee Queen Figure75px|link=Klaus Figure<br>75px|link=Antlion Figure75px|link=Ancient Fuelweaver Figure75px|link=Malbatross Figure75px|link=Crab King Figure<br>75px|link=Moon Moth Figure Figure75px|link="Moon" Figure75px|link=Celestial Champion Figure75px|link=Eye of Terror Figure<br>75px|link=Twins of Terror Figure</center>
+|4
+|}
+<nowiki>*</nowiki>The material used to craft the Chess Pieces does not affect its weight.
+
+ Loaded Gym 
+The difficulty, hunger drain, and resulting Might gain of a successful lift scale with the total weight of the objects placed. The might increase depends on the section (color) that was hit during the lift. There are four sections: Black (nothing), Orange (4), Yellow (6.67) and White (10). 
+{| class="fandom-table"
+!'''Total Weight'''
+!'''Better Section'''
+!'''Might Gain per Lift'''
+!'''Hunger Drain'''
+!Relative Hunger Efficiency
+|-
+|2 to 3
+|Orange
+|4
+|4&times;
+|1
+|-
+|4 to 6
+|Yellow
+|6.67
+|11&times;
+|0.61
+|-
+|7 to 8
+|White
+|10
+|22&times;
+|0.45
+|}
+The hunger drain will be applied even if the player is idle.
+
+The hunger drain increases more than the might-gain-per-lift does.  As a result, the more weight is applied,
+the ''less'' might is gained per unit of hunger lost.  However, with the time saved, the player can probably
+do more useful work to offset the loss.
+
+36x36px Gallery 
+<gallery>
+File:MightyGymPlaced.png|Wolfgang standing next to a placed Mighty Gym.
+File:MightyGymInUse.png|Wolfgang using the Mighty Gym.
+File:MightyGymSuccess.png|Wolfgang performing a successful lift. Note that the biceps atop the gym flex.
+File:MightyGymFailure.png|Wolfgang failing a lift and dropping the weights.
+File:Mighty gym statues.png|A Mighty Gym loaded with statues shows the slider bar with white center, surrounded by yellow, and then black outer edges.
+</gallery>
+
+33x33pxTrivia 
+* The Mighty Gym was added as part of Wolgang's Character Refresh Update.
+* Its efficiency was improved in the March 2022 QoL update.
+
+Bugs
+* Some Chess pieces not made from Marble appear invisible when placed on the Mighty Gym.
+* When Wolfgang changes from one phase to another while using the Mighty Gym, a second bell rendering appears on the very left of the meter, which does not move, and disappears when exiting the structure. This is purely visual and does not affect lifting.
+* When placing the Mighty Gym near a body of water, dismounting will sometimes cause Wolfgang to jump in and suffer the drowning penalty of losing 25% of their max health (similar to when being ressurected by Telltale Heart), -25 Hunger, -25 Sanity, gain 100% Wetness and drop half of their inventory slots into the water.
+
+
+vi:Mighty Gym
+Category:Wolfgang

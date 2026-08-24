@@ -1,0 +1,26 @@
+# Lunar Mushtree
+
+|spawns =  ()
+|resources = &times;2 
+|renew = Yes (World Regrowth)
+|spawnCode = "mushtree_moon"
+}}
+
+'''Lunar Mushtrees''' are naturally generated objects exclusive to ''Don't Starve Together''. They act as light sources inside the Lunar Grotto. With each Axe hit, the tree spawns a Lunar Spore. They drop two Logs and one Moon Shroom, the stump can be dug for 1 Log.
+
+Lunar Mushtrees are subject to Regrowth mechanics but not desolation regrowth.
+
+  Trivia 
+* Lunar Mushtrees were introduced in the ''Forgotten Knowledge'' update.
+
+ ​​ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Dst lunar tree.PNG|The Lunar Mushtrees as seen in-game
+</gallery>
+
+
+Category:Trees
+Category:Caves
+Category:Light Sources
+Category:Plants
+Category:Return of Them

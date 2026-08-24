@@ -1,0 +1,26 @@
+# Snakeskin Rug
+
+'''Snakeskin Rug''' is a craftable Turf introduced in the ''Shipwrecked'' DLC. It requires 2 Snakeskins and 1 Cloth to craft, and an Alchemy Engine to prototype.
+
+During the Monsoon Season, this Turf will not spawn Puddles. However, expanding Puddles can still flood this Turf. Like all other crafted Turfs, Lureplants and their Eye Plants will not spawn on Snakeskin Rug. Like on Jungle Turf, Parrots can spawn on it.
+
+Unlike Wooden Flooring, plants can be planted on Snakeskin Rug.
+
+ Trivia 
+* Snakeskin Rug was introduced in the ''Wilbur Vs. the Volcano'' update.
+* The item's crafting description may be a reference to the movie ''The Big Lebowski'' where the protagonist exclaims to a bunch of thugs that one of his most prized possessions is his rug which he claims, "It really ties the room together."
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+noise_snakeskinfloor.png|Snakeskin Rug texture.
+Snakeskin Rug Example.png|A patch of Snakeskin Rug placed on a Beach.
+</gallery>
+
+
+
+__NOTOC__
+es:Alfombra de Piel de Serpiente
+Category:Turf Items
+Category:Structures Tab
+Category:Fuel
+Category:Flammable Objects

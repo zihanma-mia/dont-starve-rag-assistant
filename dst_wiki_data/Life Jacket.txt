@@ -1,0 +1,45 @@
+# Life Jacket
+
+|stack = Does not stack
+|spawnCode = "armor_lifejacket"
+|description = Safety first!
+}}
+
+The '''Life Jacket''' is a craftable item introduced in ''Shipwrecked'' DLC, found in the Nautical Tab. It requires a Science Machine to prototype, and can be crafted using 2 Cloth, 2 Vine, and 3 Empty Bottles. When worn it will save the player from Drowning in the Ocean if their Boats reach 0 durability while sailing. When the Life Jacket saves the player, the screen will fade to black, and the player Character will appear on the nearest Beach with enough Cut Grass and Logs to make a Log Raft.
+
+  Tips 
+* If the Boat that the player is using is at a low durability, or they intend to be on a long journey, a Life Jacket is a possible inventory item to stay safe. If the boat is at a critically low durability (e.g., 3%), one can quickly equip the Life Jacket.
+
+  Trivia 
+* Woodlegs used to have a perk identical to that of the Life Jacket. The perk was removed in the ''Seas the Day'' update.
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Life Jacket Wilson.png|Wilson wearing a Life Jacket.
+Life Jacket Willow.png|Willow wearing a Life Jacket.
+Life Jacket Wolfgang.png|Wolfgang wearing a Life Jacket.
+Life Jacket Wendy.png|Wendy wearing a Life Jacket.
+Life Jacket WX-78.png|WX-78 wearing a Life Jacket.
+Life Jacket Wickerbottom.png|Wickerbottom wearing a Life Jacket.
+Life Jacket Woodie.png|Woodie wearing a Life Jacket.
+Life Jacket Wes.png|Wes wearing a Life Jacket.
+Life Jacket Maxwell.png|Maxwell wearing a Life Jacket.
+Life Jacket Wagstaff.png|Wagstaff wearing a Life Jacket.
+Life Jacket Wigfrid.png|Wigfrid wearing a Life Jacket.
+Life Jacket Webber.png|Webber wearing a Life Jacket.
+Life Jacket Walani.png|Walani wearing a Life Jacket.
+Life Jacket Warly.png|Warly wearing a Life Jacket.
+Life Jacket Wilbur.png|Wilbur wearing a Life Jacket.
+Life Jacket Woodlegs.png|Woodlegs wearing a Life Jacket.
+Life Jacket Wilba.png|Wilba wearing a Life Jacket.
+Life Jacket Wormwood.png|Wormwood wearing a Life Jacket.
+Life Jacket Wheeler.png|Wheeler wearing a Life Jacket.
+</gallery>
+
+
+fr:Gilet de sauvetage
+Category:Nautical Tab
+Category:Items
+Category:Limited use
+Category:Equipable Items
+Category:Resurrection

@@ -1,0 +1,29 @@
+# Bootleg Getaway
+
+(Fishes)
+|stack = Does not stack
+|scrapbook = Bootleg Getaway
+Can be thrown into the sea to create a pair of connected Whirlportals. Boats sailing close to them will be brought to the other entrance.<hr>
+Whirlportal
+An ocean portal that allows boats to travel long distances.
+|spawnCode = "bootleg"<br>"oceanwhirlportal"
+}}
+<tabber>
+|-|Bootleg Getaway=
+
+|-|Whirlportal=
+
+</tabber>
+The '''Bootleg Getaway''' is an Item in ''Don't Starve Together''. It can be obtained by trading Fish with the Frostjaw.
+
+When thrown into the ocean, it creates a '''Whirlportal''' and the map opens to select the destination for the exit portal. The portals remain for 60 seconds. 
+
+When directing a Boat onto it, the Boat teleports to the other Whirlportal and the players on the Boat gain 20 . The portal can also be used to travel back, as long as this is done within the 60 seconds time period.
+
+  Tips 
+
+* The Whirlportal can be used to lead a Boat from other players to the current location, as long as the area of the other Boat has already been revealed on the map. For the exact position the other Boat can light a Flare or use a Moonlens.
+
+  Trivia 
+
+* The Bootleg Getaway and Whirlportal were introduced in the ''Skill Spotlight: Wigfrid & Willow'' update.

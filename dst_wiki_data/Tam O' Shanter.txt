@@ -1,0 +1,63 @@
+# Tam o' Shanter
+
+25%''' (Fully Decorated Festive Tree) '''
+|sanityRestored = +6.7/min
+|freezingResistance = 120
+|stack = Does not stack
+|soldBy =  ( &times;50) 
+|spawnCode = "walrushat"}}
+
+The '''Tam o' Shanter''' is a Hat Item that is obtained by killing MacTusk. It restores 6.7 Sanity per minute while worn. The hat alone is enough to cancel out the sanity drop of heavy Rain or Dusk/Night, even when playing as Wolfgang.
+
+It's a ''tier 2'' warm clothing (120 insulation), which allows the character to delay freezing in Winter by a rate of 1 degree every 5 seconds. The hat lasts for 25 days, and a Sewing Kit repairs 20% of its durability.
+__NOTOC__
+ Downloadable Content
+In the ''Hamlet'' DLC, the Tam o' Shanter can be bought for 50 Oincs at The Sow's Ear Hat Shop in the Pig City.
+
+ Trivia
+* The Tam o' Shanter was added in ''A Winter's Tale'' update.
+* A Tam o' Shanter, often abbreviated T.O.S. or Tam, is a nineteenth-century Scottish traditional bonnet worn by men.
+* Because of MacTusk's death animation, when the Shanter drops, the player will actually see two of them drop from the walrus. One is the item that the player can pick up, while the other is part of the animation and will disappear with MacTusk.
+* The Tam o' Shanter is the most dapper piece of clothing in ''Don't Starve''.
+* As the Tam o' Shanter isn't craftable, the only way to use an alternate skin on one is with a Clean Sweeper.
+
+ Gallery
+<gallery type="slideshow" widths="350" hideaddbutton="true" position="left">
+Tam o' Shanter Wilson.png|Wilson wearing a Tam o' Shanter.
+Tam o' Shanter Willow.png|Willow wearing a Tam o' Shanter.
+Tam o' Shanter Wolfgang.png|Wolfgang wearing a Tam o' Shanter.
+Tam o' Shanter Wendy.png|Wendy wearing a Tam o' Shanter.
+Tam o' Shanter WX-78.png|WX-78 wearing a Tam o' Shanter.
+Tam o' Shanter Wickerbottom.png|Wickerbottom wearing a Tam o' Shanter.
+Tam o' Shanter Woodie.png|Woodie wearing a Tam o' Shanter.
+Tam o' Shanter Wes.png|Wes wearing a Tam o' Shanter.
+Tam o' Shanter Maxwell.png|Maxwell wearing a Tam o' Shanter.
+Tam o' Shanter Wagstaff.png|Wagstaff wearing a Tam o' Shanter.
+Tam o' Shanter Wigfrid.png|Wigfrid wearing a Tam o' Shanter.
+Tam o' Shanter Webber.png|Webber wearing a Tam o' Shanter.
+Tam o' Shanter Walani.png|Walani wearing a Tam o' Shanter.
+Tam o' Shanter Warly.png|Warly wearing a Tam o' Shanter.
+Tam o' Shanter Wilbur.png|Wilbur wearing a Tam o' Shanter.
+Tam o' Shanter Woodlegs.png|Woodlegs wearing a Tam o' Shanter.
+Tam o' Shanter Wilba.png|Wilba wearing a Tam o' Shanter.
+Tam o' Shanter Wormwood.png|Wormwood wearing a Tam o' Shanter.
+Tam o' Shanter Wheeler.png|Wheeler wearing a Tam o' Shanter.
+Tam o' Shanter Winona.png|Winona wearing a Tam o' Shanter.
+Tam o' Shanter Wortox.png|Wortox wearing a Tam o' Shanter.
+Tam o' Shanter Wurt.png|Wurt wearing a Tam o' Shanter.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+MacTusk.png|MacTusk with the Tam o' Shanter.
+Webber.PNG|Webber with a Tam o' Shanter and Walking Cane.
+</gallery>
+
+
+
+es:Boina Escocesa
+vi:Mũ bêrê Ê-cốt
+Category:Equipable Items
+Category:Hats
+Category:Sanity Boost
+Category:Winter
+Category:Warmth
+Category:Non-Flammable

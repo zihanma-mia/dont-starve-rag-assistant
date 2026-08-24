@@ -1,0 +1,44 @@
+# Sproutrock
+
+&times;4, &times;2, &times;2, &times;1<hr>&times;3 (when harvested)
+|tool = 
+|spawnCode = "ancienttree_gem"
+}}
+
+|resources = &times;2
+|spawnCode = "ancienttree_gem_stump"
+}}
+
+|spawnCode = "ancienttree_gem_sapling"<br>"ancienttree_gem_sapling_item"
+}}
+<tabber>
+Tree=
+
+|-|Stump=
+
+|-|Sapling=
+
+|-|
+Sapling (Item)=
+
+</tabber>
+The '''Sproutrock''' is a Tree exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It is one of of two ancient trees that can grow from a Surprising Seed.
+
+If the planted seed is a Sproutrock seed, it will grow into a Sproutrock Sapling, if the current Season is Summer or the ground is Rocky Turf. The planted seed can be examined to see if the conditions are met. If not, it is a Gloomthorn seed and can be dug to replant it elsewhere or the Turf can be replaced. Otherwise it will grow into a Sproutrock Sapling after 3-7 days, if both conditions are met.
+
+The Sproutrock Sapling will continue to grow into a Sproutrock after 8-12 days, if both of the conditions are still met. The sapling can be dug to replant it elsewhere or another time.
+
+A Sproutrock will grow 3 Geode Fruits every 12-25 days, which can be picked. The fruits will also grow during the other seasons, so the Sproutrock benefits from the 25% regrow speed in Spring.
+
+The Sproutrock and its sapling are completely fireproof and cannot be ignited by any means, including wildfires. However, the Sproutrock can be mined or destroyed, dropping 4 Rocks, 2 Flint, 2 Charcoal, and a new Surprising Seed. The leftover stump can be mined for 2 Rocks.
+
+  Trivia 
+
+* The Sproutrock was added in the ''Staying Afloat'' update.
+
+
+
+Category:From Beyond
+Category:Trees
+Category:Plants
+Category:Non-Flammable

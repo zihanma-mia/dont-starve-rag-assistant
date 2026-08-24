@@ -1,0 +1,40 @@
+# Dreaded Mudslinger
+
+)
+|skill = 
+|filter = 
+|sanityRestored = -20 (per use)
+|durability = Infinite (8 min cooldown)
+|stack = Does not stack
+|dst = 1
+|perk = * Turns an area into mutated Marsh Turf.
+* Grants Wurt and Merms a 50% chance to spawn a Shadow Tentacle on hit.
+|spawnCode = "wurt_swampitem_shadow"
+}}
+
+The ''' Dreaded Mudslinger''' is an item exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Wurt with 1 Driftwood Piece, 1 Marsh Turf, and 1 Pure Horror after learning the Terra Corruption Skill.
+
+  Usage 
+
+Wurt can use the Dreaded Mudslinger to turn an area of 28x28 m (7x7 tiles) into corrupted Marsh Turf for 2 min at a cost of 20 . Wurt and all loyal Merms in this area will receive a 50% chance to spawn a Shadow Tentacle after every hit. The Shadow Tentacles will not hurt players and loyal Merms, but will still have a Sanity aura of -40 .
+
+The corrupted turf cannot be dug with a Pitchfork or Turf-Raiser Helm and nothing can be planted on the turf during the corrupted state. Wurt also cannot build her structures on this turf, even if the turf below the corrupted area is Marsh Turf.
+
+The Dreaded Mudslinger has no durability, but a cooldown of 8 min (1 ingame day). The cooldown will also apply to every other Mudslinger crafted by this Wurt player, no matter if it is in the inventory or on the ground.
+
+After learning the Slippery Hide II skill, Wurt will also gain wetness when walking on the corrupted Marsh Turf.
+
+  Trivia 
+
+* The Dreaded Mudslinger was added in the ''Skill Spotlight: Wurt & Winona'' update.
+* Skipping a day with Console Commands will not remove the cooldown. But when crafting a new Mudslinger after, it will not have a cooldown.
+
+  Gallery 
+
+<gallery>
+Dreaded Mudslinger Dropped.png|Dreaded Mudslinger dropped on the ground.
+</gallery>
+
+
+Category:Character-Specific
+Category:Sanity Loss

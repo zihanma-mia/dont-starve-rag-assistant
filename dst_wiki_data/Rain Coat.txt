@@ -1,0 +1,62 @@
+# Rain Coat
+
+|tier = 1
+|stack = Does not stack
+|spawnCode = "raincoat"
+|waterResistance = 100% resistance
+|freezingResistance = 60
+|durability = 10 days
+|perk = Protects from rain and lightning.<br>Delays freezing during Winter.
+|description = A waterproof coat to keep you dry.}}
+
+The '''Rain Coat''' is a craftable Dress Item from the ''Reign of Giants'' DLC. It requires 2 Tentacle Spots, 2 Rope, and 2 Bone Shards to craft and a Science Machine to prototype. 
+
+When worn during Rain, the player's Wetness will not increase at all. Additionally, it insulates the player against Lightning strikes and the electric shocks of a charged Volt Goat. Rain Coats are ''tier 1'' warm clothing, providing 60 insulation from Freezing. 
+
+Rain Coats last for 10 days and a Sewing Kit will repair 50% of its durability.
+
+  Tips 
+*The Rain Coat is a viable item to wear helmets such as Miner Hat while equipping tools or weapons without getting wet.
+* When fighting Moslings, the Rain Coat can be handy to protect against the frequent lightning strikes that will occur, while still allowing armor to be equipped in the head slot.
+*One might not benefit from the Rain Coat fully, as it's usually more efficient to wear other wetness-resistant equipment, such as an Eyebrella; and wear a Backpack or an Armor piece instead.
+
+  Gallery 
+<gallery type="slideshow" position="left" widths="350" hideaddbutton="true">
+Rain Coat Wilson.png|Wilson wearing a Rain Coat.
+Rain Coat Willow.png|Willow wearing a Rain Coat.
+Rain Coat Wolfgang.png|Wolfgang wearing a Rain Coat.
+Rain Coat Wendy.png|Wendy wearing a Rain Coat.
+Rain Coat WX-78.png|WX-78 wearing a Rain Coat.
+Rain Coat Wickerbottom.png|Wickerbottom wearing a Rain Coat.
+Rain Coat Woodie.png|Woodie wearing a Rain Coat.
+Rain Coat Wes.png|Wes wearing a Rain Coat.
+Rain Coat Maxwell.png|Maxwell wearing a Rain Coat.
+Rain Coat Wagstaff.png|Wagstaff wearing a Rain Coat.
+Rain Coat Wigfrid.png|Wigfrid wearing a Rain Coat.
+Rain Coat Webber.png|Webber wearing a Rain Coat.
+Rain Coat Walani.png|Walani wearing a Rain Coat.
+Rain Coat Warly.png|Warly wearing a Rain Coat.
+Rain Coat Wilbur.png|Wilbur wearing a Rain Coat.
+Rain Coat Woodlegs.png|Woodlegs wearing a Rain Coat.
+Rain Coat Wilba.png|Wilba wearing a Rain Coat.
+Rain Coat Wormwood.png|Wormwood wearing a Rain Coat.
+Rain Coat Wheeler.png|Wheeler wearing a Rain Coat.
+Rain Coat Winona.png|Winonae wearing a Rain Coat.
+Rain Coat Wortox.png|Wortox wearing a Rain Coat.
+Rain Coat Wurt.png|Wurt wearing a Rain Coat.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+Rain Coat examined.jpg|Wilson examining a Rain Coat.
+</gallery>
+
+
+fr:Imperméable
+Category:Craftable Items
+Category:Equipable Items
+Category:Dress Tab
+Category:Reign of Giants
+Category:Water Resistant
+Category:Science
+Category:Limited use
+Category:Non-Flammable
+Category:Shock Resistant

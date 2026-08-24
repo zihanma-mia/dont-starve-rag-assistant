@@ -1,0 +1,19 @@
+# Archive Chandelier
+
+'''Archive Chandeliers''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are common within the Ancient Archive biome. 
+
+Archive Chandeliers are found on the ceiling with chains supporting them. They are dull and unlit upon first entering the Ancient Archive. Once the Archive Switch is activated, the Archive Chandeliers light up the entire biome, resulting in the player not requiring a light source at all within the Ancient Archive.
+
+  Trivia 
+* Archive Chandeliers were introduced in the ''Forgotten Knowledge'' update.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Chandelier.PNG|Chandelier see ingame.
+Chandelier ingame.PNG|Chandeliers as seen above the Archive Orchestrina.
+</gallery>
+
+
+Category:Return of Them
+Category:Caves
+ru:Архивная люстра

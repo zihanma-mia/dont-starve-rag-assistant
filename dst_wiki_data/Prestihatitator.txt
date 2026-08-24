@@ -1,0 +1,101 @@
+# Prestihatitator
+
+|tier = 1
+|perk = Unlock additional crafting recipes
+|spawnCode = "researchlab4"
+}}
+
+The '''Prestihatitator''' is the tier 1 Magic station used to prototype basic Magic and Refine recipes. The Prestihatitator requires a Science Machine to prototype and costs 4 Rabbits, 4 Boards, and 1 Top Hat to craft. Prototyping an item using the Prestihatitator will increase Sanity by 15. 
+
+Presihatitator and its DLC variations can be found under the Magic Tab in Singleplayer ''Don't Starve'' and under the Prototypers & Stations filter in ''Don't Starve Together''.
+
+The Prestihatitator has a 10% chance of spawning a Rabbit when used to prototype a new recipe.
+
+ Craftable Items and Structures 
+
+Prestihatitator allows the prototyping of any following items and structures. Once prototyped, the craftables become unlocked on the Magic Tab, Refine Tab or the Crafting Menu  and will no longer require the player to stand next to the Prestihatitator to craft. All craftables offered by Prestihatitator can also be accessed and prototyped from the advanced magic station, Shadow Manipulator. Some character exclusive items also need to be prototyped using a Prestihatitator.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Downloadable Content 
+
+In ''Shipwrecked'' DLC, Prestihatitator is replaced with Piratihatitator, which is crafted with a Parrot as the live animal ingredient instead of Rabbits, which are replaced with crabbits in ''Shipwrecked'' worlds.
+
+In the ''Hamlet'' DLC, the Prestihatitator is replaced with the Hogus Porkusator due to the lack of Rabbits.
+
+  Tips 
+
+* As with any other recipe that requires limited use items, any durability Top Hat can be used when crafting a Prestihatitator and will drop a full durability Top Hat when the Prestihatitator is Hammered down.
+* Beardlings can be used instead of Rabbits to craft a Prestihatitator.
+* Rabbits produced from this machine are homeless and sleep outside at night, making them easy food.
+* After a Shadow Manipulator is built, the prestihatitator can be safely destroyed as all its crafts are also covered by the Shadow Manipulator.
+
+  Skins 
+
+
+Prestihatitator is one of the few craftables that are considered as bi-products of other craftables, in this case the Top Hat. Therefore Top Hat skins correspond to prestihatitator skins. Currently all Top Hat skins have a corresponding Prestihatitator skins and there are no exclusive Prestihatitator skins that are independent from their top hat counterpart. As the Prestihatitator has no Belongings entries, all Top Hat skins that are obtained from drops, bought from in-game shop or steam marketplace, redeemed from merchandise or woven using spools will automatically grant a Prestihatitator skin too.
+
+Jingly Prestihatator cannot be obtained but is made available to everyone when Winter's Feast is enabled. 
+
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Bowler Hat - Prestihatitator Icon.png|'''Prestibowlerhatator''' - Prestihatitator made from Bowler Hat.<br>See ingame
+Hutch Head Disguise - Prestihatitator Icon.png|'''Prestihutchatator''' - Prestihatitator made from Hutch Head Disguise.<br>See ingame
+Glommy Head Guise - Prestihatitator Icon.png|'''Prestihataglommer''' - Prestihatitator made from Glommy Head Guise.<br>See ingame
+Cheeky Chester Cap - Prestihatitator Icon.png|'''Chestihatator''' - Prestihatitator made from Cheeky Chester Cap.<br>See ingame
+Catty Costume Cap - Prestihatitator Icon.png|'''Presticatator''' - Prestihatitator made from Catty Costume Cap.<br>See ingame
+Amazing Ringmaster Hat - Prestiringmastatator Icon.png|'''Prestiringmastatator''' - Prestihatitator made from Amazing Ringmaster Hat.<br>See ingame
+Fiery Witch's Hat - Prestihatitator Icon.png|'''Prestiwitchatator''' - Prestihatitator made from Fiery Witch's Hat.<br>See ingame
+Head Chef's Hat - Prestihatitator Icon.png|'''Chefihatator''' - Prestihatitator made from Head Chef's Hat.<br>See ingame
+Fool's Hat - Prestihatitator Icon.png|'''Prestifoolinator''' - Prestihatitator made from Fool's Hat.<br>See ingame
+Merchant Hat - Prestihatitator Icon.png|'''Merchantator''' - Prestihatitator made from Merchant Hat.<br>See ingame
+Jingly Tophat - Prestihatitator Icon.png|'''Jingly Prestihatator''' - Prestihatitator made from Jingly Tophat.<br>See ingame
+</gallery>
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Researchlab_3.gif|The Prestihatitator's animation when the player is nearby.
+Burnt Prestihatitator.png|A burnt Prestihatitator from ''Reign of Giants'' DLC.
+Prestihatitator.jpg|First Five of the Prestihatitator's Skins in ''Don't Starve Together''.
+Dont Starve research machines gif by Kelly.gif|Dont Starve research machines gif by Kelly <ref>[https://web.archive.org/web/20150423101038/http://kellygraham.ca:80/ Web archive of Kelly Graham's blog].</ref>
+</gallery>
+
+  Trivia 
+
+* The name "Prestihatitator" is a portmanteau of "prestidigitator" and "hat".
+* The Prestihatitator spawning Rabbits is a reference to the magic trick of pulling a rabbit from a hat.
+* The Prestihatitator used to have a different recipe: 1 Living Log, 4 Gold Nuggets, and a Top Hat.
+*Winona's quote ("Why do we even have that lever?!") is a reference to ''The Emperor's New Groove''.
+
+
+__NOTOC__
+ru:Шляпусник
+fr:Prestihatitator
+Category:Magic Tab
+Category:Prototypers & Stations Filter
+Category:Shadow Magic Filter
+Category:Structures
+Category:Prototypers
+Category:Craftable Structures
+Category:Mob Spawning Entities
+Category:Naturally Spawning Objects
+Category:Flammable Objects
+Category:Non-Flammable

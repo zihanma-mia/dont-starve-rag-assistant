@@ -1,0 +1,18 @@
+# Disarming Tools
+
+'''Disarming Tools''' are craftable Items exclusive to the ''Hamlet'' DLC. They are found in the Treasure Hunting Tab and can be crafted with 2 Iron Ores and 2 Cut Reeds. They do not require prototyping. It is also obtainable by trawling in the Lily Ponds with a small chance(1.96%).
+
+  Usage 
+Disarming Tools can be used to deactivate traps in the Ancient Pig Ruins:
+* They can be used to disarm '''Dart Traps''', giving a Blow Dart for each trap disarmed.
+* They can also be used to disarm '''Pressure Plates''', giving nothing.
+
+  Tips  
+* The Blow Darts from Dart Traps can be used to fight Boss Monsters.
+* It is not recommended for the player to use this to disarm Pressure Plates, as Tools' durability will be wasted and Pressure Plates can be weighted by items.
+
+
+vi:Disarming Tools
+Category:Treasure Hunting Tab
+Category:Limited use
+Category:Non-Flammable

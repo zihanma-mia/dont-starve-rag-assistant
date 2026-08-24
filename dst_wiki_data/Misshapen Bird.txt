@@ -1,0 +1,32 @@
+# Misshapen Bird
+
+|droppedBy =  (, )
+|spawnCode = "bird_mutant_spitter"
+}}
+
+
+The '''Misshapen Bird''' is a hostile mob exclusive to ''Don't Starve Together'', and introduced in the ''Eye of the Storm'' beta.
+
+Misshapen Birds will attack any player that gets close by lobbing a projectile in an arc. This projectile deals damage in a small area around where it lands. This can lead to a Misshapen Bird damaging itself and dying as a result.
+
+They will land in flocks alongside Moonblind Crows inside of Moonstorms while Wagstaff is containing the storm. They will slowly move toward the Restrained Static container and attempt to attack it if within range. Regardless of if the containment succeeds or not, all Misshapen Birds that spawned will remain and wander the area until they are killed.
+
+Misshapen Birds can be caught using a Trap or Bird Trap. They can then be placed into a Birdcage or murdered for one Rot.
+
+If placed in a Birdcage, the Misshapen Bird will drop Rot instead of Crop Seeds from being fed a raw Fruit or Vegetable, and will drop a Rotten Egg instead of an Egg if fed Meats. A Misshapen Bird inside a Birdcage does not sleep at night during a Full Moon.
+
+  Gallery 
+<gallery>
+RWP280 Misshapen Bird Concept Art.png|Misshapen Bird Concept Art from ''Rhymes With Play'' #280.
+RWP280 Moon birds Concept Art.png|Moon birds Concept Art from ''Rhymes With Play'' #280.
+</gallery>
+
+
+
+Category:Return of Them
+vi:Misshapen Bird
+Category:Hostile Creatures
+Category:Surface Creatures
+Category:Monsters
+Category:Sanity Boost
+Category:Birds

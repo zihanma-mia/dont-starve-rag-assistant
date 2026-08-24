@@ -1,0 +1,51 @@
+# Siesta Lean-to
+
+)
+|hungerRestored = -25 (-0.33/second )
+|sanityRestored = 50 (+1/second )
+|tab = Survival
+|filter =   
+|tier = 2
+|durability = 10 uses
+15 uses ()
+|perk = Lowers temperature and raises Sanity and Health at the expense of Hunger
+|description = Escape the heat to restore sanity.}}
+
+
+The '''Siesta Lean-to''' is a craftable Structure from the ''Reign of Giants'' DLC. It requires 2 Silk, 4 Boards, and 3 Rope to craft and an Alchemy Engine to prototype.
+
+The player is able to sleep inside the Siesta Lean-to only during the day. Doing so will advance the time to Dusk and set the player's current temperature to 15&nbsp;°C, but only if the player's temperature is above 35&nbsp;°C. This makes it very handy for Summer, where Heat is the most prominent threat, and dusk and night are a lot shorter than the other times of the day. Functioning similarly to the Tent, sleeping in the Siesta Lean-to will restore 60 health and 50 sanity at the cost of 25 hunger and has 6 uses (15 uses in Don't Starve Together).
+
+Wickerbottom can not use the Siesta Lean-to due to her insomnia.
+__NOTOC__
+
+  Shipwrecked 
+The Siesta Lean-to is also included in the ''Shipwrecked'' DLC, where it can be used to deal with Overheating during the Dry Season. It works exactly as it does in the ''Reign of Giants'' DLC.
+
+  Don't Starve Together 
+In Don't Starve Together, the Siesta Lean-to has been altered to a similar fashion as the Tent, healing over time, instead of instantly. While sleeping in the lean-to, players regenerate 1/sec & 2/sec at the cost of a mere 0.33/sec. It also reduces Wetness by 1/second, and lowers Body Temperature by 1/second as long as the player's temperature is greater than 40. All outside temperature sources are ignored, so the player's temperature will not decrease if it is below 40. If the player has enough food, they can hibernate through tough seasons, such as winter or summer.
+
+  Tips 
+* One could have the Siesta Lean-to prebuilt in case of emergency overheating. It may then be placed to cool down, while also giving some sanity and health. This way of using the Lean-to should only be used if one does not have an Endothermic Fire Pit ready, as the structure has a limited amount of uses and costs time.
+* In singleplayer, a Siesta Lean-to combined with tents, can be used together to avoid seasonal bosses and even entire seasons if one has the materials and food available.
+
+  Trivia 
+* A siesta is a short nap taken during midday in some countries with hotter climates.
+* A Lean-to is a type of shelter that consists of rafters leaning against a wall or structure forming a roof. Lean-tos are associated with camping and wilderness survival.
+
+  Gallery 
+<gallery captionalign="center">
+Siesta no sleep.jpg|Wilson attempting to sleep during dusk.
+Burnt Siesta Lean-to.png|A burnt Siesta Lean-to.
+Schermafbeelding 2016-02-08 om 16.53.01.png|Warly standing next to a Siesta Lean-to in the ''Shipwrecked'' DLC.
+</gallery>
+
+
+Category:Survival Tab
+Category:Healing Filter
+Category:Sanity Boost
+Category:Healing
+Category:Cooling
+Category:Limited use
+Category:Flammable Objects
+Category:Shipwrecked

@@ -1,0 +1,63 @@
+# Grass Gator
+
+x7 x2 x2
+|attackPeriod = 4
+|attackRange = 
+|walkSpeed = 1.5
+|runSpeed = 6.5 (land)<br> 3.5 (ocean)
+|spawnCode = "grassgator"
+|specialAbility = Drops  periodically.
+|spawnFrom=}}
+
+
+The '''Grass Gator''' is a mob exclusive to ''Don't Starve Together'' and introduced in the ''Waterlogged'' beta. They function similarly to the Beefalo, but spawn from Great Tree Trunks. When killed, Gators drop 2 Cut Grass, 2 Twigs and 7 Leafy Meat. The Great Tree Trunk will respawn a new Grass Gator in about 2 minutes.
+
+ Behavior 
+
+Grass Gators do not live in herds, however nearby Grass Gators will also attack if one of them is harmed. They are unable to be befriended and run away from the player, similar to a Koalefant. If they enter any water deeper than shallow, they will dive under the water and emerge back in the Waterlogged biome, producing waves. 
+
+Grass Gators will drop one Twig every half a day, making them an automatic source of twigs if they are telelocated to a pen for easier gathering, similar to a Grass Gekko farm.
+
+ Trivia
+* The old, unused version of the Grass Gator was first found in the ''Don't Starve: Newhome'' beta files.
+* According to ''Rhymes With Play'' #282, the Grass Gator is related to the Grass Gekko.
+**According to the same RWP, Grass Gators live in the Great Tree's canopy but, due to their natural clumsiness, they tend to fall from it.
+
+ Gallery 
+<gallery>
+RWP 282 Grass Gator animation concept.gif|Grass Gator animation concept from ''Rhymes With Play'' #282.<ref>[https://www.youtube.com/watch?v=x999t_areJ4&t=3411s ''Rhymes With Play'' #282]</ref>
+RWP 282 Grass Gator animation concept2.gif|Grass Gator animation concept from ''Rhymes With Play'' #282.
+RWP 282 Grass Gator concept art1.png|Grass Gator concept art from ''Rhymes With Play'' #282.
+RWP 282 Grass Gator concept art2.png|Grass Gator concept art from ''Rhymes With Play'' #282.
+RWP 282 Grass Gator concept art3.png|Grass Gator concept art from ''Rhymes With Play'' #282.
+RWP 282 Grass Gator concept art4.png|Grass Gator concept art of new version from ''Rhymes With Play'' #282.
+RWP 282 Waterlogged concept art1.png|Grass Gator in Waterlogged concept art from ''Rhymes With Play'' #282.
+Old Grass Gator version.png|Original Grass Gator design.
+Old Grass Gator version2.png|Original Grass Gator design.
+Old Grass Gator Walking.gif|Original Grass Gator design.
+Old Grass Gator Jumping.gif|Original Grass Gator design.
+</gallery>
+
+  Animations 
+<gallery>
+Grass Gator alert.gif|alert
+Grass Gator attack.gif|attack
+Grass Gator bellow.gif|bellow
+Grass Gator dead.gif|dead
+Grass Gator leave.gif|leave
+Grass Gator appear.gif|appear
+Grass Gator idle in water.gif|idle in water
+Grass Gator run.gif|run
+Grass Gator shake.gif|shake
+Grass Gator jump.gif|jump
+Grass Gator walk.gif|walk
+</gallery>
+
+ References 
+
+
+
+vi:Grass Gator
+Category:Animals
+Category:Ocean
+Category:Don't Starve Together

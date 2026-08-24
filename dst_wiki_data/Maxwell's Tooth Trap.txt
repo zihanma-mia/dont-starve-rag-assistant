@@ -1,0 +1,21 @@
+# Maxwell's Tooth Trap
+
+'''Maxwell's Tooth Trap''' is a Trap found only in Adventure Mode. It is similar to a normal Tooth Trap, though it will trigger if the player and any other Mobs step on it, dealing 60 damage. It can't be picked up, and it will disappear once activated. They sit on the ground, just like a normal Tooth Trap planted by the player and are easy to see and avoid if they are watched out for.
+
+ Tips
+* It is better to lead some friendly Pigs to the Maxwell's Tooth Trap, as the player can eliminate the trap and get some loot from the Pig at the same time. Leading any aggressive mob for their loot is also an option.
+* Previously, it was difficult to lead Chester through such minefields, as they would damage him. However, the current Chester model cannot activate traps.
+
+ Trivia
+* They share the same Map icon as normal Tooth Traps.
+* Unlike the normal tooth trap's wood construction, Maxwell's Tooth Trap appears to be made of Thulecite.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Maxwell's_Tooth_Trap_Biome_in_World_5.png|Maxwell's Tooth Traps ingame with WX-78 for scale, and on the Map.
+Dont Starve Bombs.png|Maxwell's Tooth Traps.
+</gallery>
+Category:Naturally Spawning Objects
+Category:Traps
+Category:Adventure Mode
+Category:Health Loss

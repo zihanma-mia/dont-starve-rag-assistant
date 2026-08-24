@@ -1,0 +1,29 @@
+# Jungle Turf
+
+|stack = 20
+|burnTime = 90/45 sec
+|spawnCode = "turf_jungle"}}
+
+
+'''Jungle Turf''' is one of the Turf Items exclusive to the ''Shipwrecked'' DLC, acquired by digging Jungle tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Bamboo Roots, Viney Bush Roots, Coconuts, and Jungle Tree Seeds can be planted on these Turfs. It will not also stop the Lureplants' Eyeplants from spawning. Floods, however, can spawn on this turf.
+
+When placed on the Surface World covering a large enough area, Parrots and Parrot Pirates are the only Birds that will spawn and land on these turfs.  During Hurricane Season, there are no birds that spawn and land on these turfs.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Jungle Turf Texture.png|Jungle Turf texture.
+Jungle Stand.png|Wilson standing on Jungle Turf.
+Jungle Map.png|Jungle Turf as seen on the Map.
+</gallery>
+
+
+es:Suelo de Jungla
+Category:Items
+Category:Turf Items
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects
+Category:Shipwrecked

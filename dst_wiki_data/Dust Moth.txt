@@ -1,0 +1,34 @@
+# Dust Moth
+
+.
+|drops = &times;1
+|spawnFrom = .
+|spawnCode = "dustmoth"
+}}
+
+The '''Dust Moth''' is a Mob exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be found in the Ancient Archive biome. Dust Moths roam around their Tidy Hidey-Holes, cleaning up Ancient Lunarune Stones and Ancient Moon Statues by sweeping and picking up the dust with their wings. 
+
+They are completely passive mobs. They can be attacked, but will not fight back. It's worth noting that they are far more useful alive than dead, so killing them is not advised. 
+
+If they are fed one Amberosia, they will adorn their Tidy Hidey-Hole with Thulecite, which can be mined for 3 Thulecite Fragments plus a 75% chance to get one extra, plus a 50% chance to get one extra, plus two 25% chances to get one extra along with a 1% chance to drop one complete Thulecite. One harvest yields on average the equivalent of 4.81 Thulecite Fragments. It takes a Dust Moth 6 minutes to decorate their Tidy Hidey-Hole.
+
+They are considered innocent creatures and killing a Dust Moth adds 4 points to the naughtiness of the player, which can cause Krampus to appear.
+
+  Trivia 
+* The Dust Moth was introduced in the ''Forgotten Knowledge'' update.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Dust moth.PNG|A Dust Moth in-game
+</gallery>
+
+
+Category:Animals
+Category:Passive Creatures
+Category:Cave Creatures
+Category:Return of Them
+
+vi:Dust Moth
+Category:Diurnals
+zh:尘蛾
+Category:Innocents

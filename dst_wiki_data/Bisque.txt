@@ -1,0 +1,35 @@
+# Bisque
+
+'''Bisque''' is a Fish Food Item exclusive to the the ''Shipwrecked'' DLC. It can be cooked in a Crock Pot by combining 3 raw Limpets and 1 Ice. It takes 20 seconds to cook and 10 Days to spoil.
+
+When consumed, it restores 60 , 18.75  and 5 . 
+
+  Prerequisites 
+
+* Requires:link=Limpets
+* Requires:link=Ice
+
+  Recipe 
+
+
+
+  Exchange 
+
+
+
+  Trivia 
+
+*Bisque is a smooth and creamy soup that is French in origin, and is typically made from lobster, crab, shrimp, or crayfish. Bisque is also highly seasoned.
+*In single-player Don't Starve, Bisque is the only crock pot dish that requires 4 exact ingredients in its recipe (no substitution ingredients are allowed).
+
+
+
+
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Items
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

@@ -1,0 +1,47 @@
+# Crate
+
+|resources = 
+|biome = Beach
+|renew = No
+|spawnCode = "crate"}}
+
+'''Crates''' are naturally spawning structures introduced in the ''Shipwrecked'' DLC. They are occasionally found in the Beach Biome. They can be Hammered to yield one random Item in addition to one Board. Crates have their own Map icon, allowing them to be easily found later.
+
+The possible random items and their respective chances are as follows:
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 300px;"
+|-
+! scope="col" |Chance
+! scope="col" |Items
+|-
+| 21.74%
+| 
+|-
+| 21.74%
+| 
+|-
+| 21.74%
+| 
+|-
+| 21.74%
+| 
+|-
+| 10.87%
+| 32px|link="Ballphin Free" Tuna
+|-
+| 2.17%
+| 
+|}
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Walani crates.png|Walani standing in-between various beached Crates.
+crate smash.png|Walani smashing a Crate, revealing its contents.
+crate_map.png|Crates as seen on the Map.
+</gallery>
+
+
+pt:Caixote (Crate)
+Category:Naturally Spawning Objects
+Category:Structures
+Category:Non-Renewable

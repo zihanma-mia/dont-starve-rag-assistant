@@ -1,0 +1,5 @@
+# Slaughter Tools
+
+The Slaughter Tools are a tool added in the The Gorge event. Can be bought from Billy. Allows you to kill old Beefalo for meat. After the kill, 2 pieces of meat fall out from the beefalo, and if Wigfrid kills him, an additional piece of meat will fall out. If you kill the beefalo, then for some time the rest will start running away from the players.
+
+vi:Slaughter Tools

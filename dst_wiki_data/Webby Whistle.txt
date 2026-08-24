@@ -1,0 +1,31 @@
+# Webby Whistle
+
+|ingredient1 = Silk
+|multiplier1 = 3
+|ingredient2 = Twigs
+|multiplier2 = 2
+|stack = Does not stack
+|burnTime = 8.5 seconds 
+|perk = Wakes up spiders.
+|spawnCode = "spider_whistle"
+|description = Call your creepy crawly friends.
+|range = Moderate
+|durability = 50 uses}}
+
+The '''Webby Whistle''' is an item which can only be crafted by Webber, exclusive to ''Don't Starve Together''. Webber spawns into the Constant with one Webby Whistle. Webber can craft more Webby Whistles with 2 Twigs and 3 Silk. The Webby Whistle allows Webber to wake up Spiders from nearby Spider Dens in addition to any nearby wandering Spiders. It does not work on Spider Queens. Using the whistle also calls off any friendly spiders from what they're currently attacking, allowing the player to quickly withdraw their allies from a potentially dangerous or unwanted combat situation. Friendly Spiders hearing the whistle will not attempt to eat meat items temporarily, allowing the player to save some or all of the meat from bigger animals if timed well.
+
+  Trivia 
+* The Webby Whistle was added as part of Webber's Character Refresh Update.
+
+  Gallery 
+<gallery>
+RWP 281 Spider Whistle concept art.png|Spider whistle concept art from ''Rhymes With Play'' #281.
+RWP 281 Spider Whistle animation concept art.gif|Spider whistle animation concept art from ''Rhymes With Play'' #281.
+RWP 281 Spider Whistle animationt.gif|Spider whistle animation from ''Rhymes With Play'' #281.
+</gallery>
+
+
+Category:Character-Specific
+Category:Don't Starve Together
+Category:Tools Filter
+vi:Webby Whistle

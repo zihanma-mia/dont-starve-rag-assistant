@@ -1,0 +1,23 @@
+# Platapine
+
+x1
+ x2-3|spawnFrom = }}
+
+The '''Platapine''' is a neutral Mob exclusive to the ''Hamlet'' DLC which spawns in the Lily Pond Biome. Similar to how Gobblers spawn from Berry Bushes, they will spawn when a Lotus Plant is picked, and will proceed to consume the Flowers of all nearby Lotus Plants if not stopped. They defend themselves with a spinning dash that allows them to flee or inflict damage on enemies. They are stunlockable and will help each other.
+
+ Trivia
+* The name of the creature is a portmanteau of 'platypus' and 'porcupine'.
+* The fast speed and spinning attack in a blue porcupine-like creature are all likely references to ''Sonic the Hedgehog'', a popular Sega platforming game.
+* Its appearance may also have been inspired by the echidna.
+* Although it has an animation effect similar to the bramble that counterattack when players attack it, it cannot deal any damage.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Platapine Sleeping.png|A sleeping Platapine.
+Platapine Dead.png|A dead Platapine.
+</gallery>
+
+
+vi:Platapine
+Category:Neutral Creatures
+Category:Diurnals

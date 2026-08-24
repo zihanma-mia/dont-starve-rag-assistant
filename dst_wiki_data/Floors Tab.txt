@@ -1,0 +1,93 @@
+# Floors Tab
+
+thumb|104x104px|Tab Icon.
+The '''Floors Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Floors Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Marble Flooring || 32px|link=Oinc×15 || ''"Buffed to a mirror polish."'' || interior_floor_marble
+|-
+|colspan="4"| 
+|-
+| 32px<br>Checkered Flooring || 32px|link=Oinc×7 || ''"Hear the echo of quality."'' || interior_floor_check
+|-
+|colspan="4"| 
+|-
+| 32px<br>Slate Flooring || 32px|link=Oinc×10 || ''"If it's good enough for city hall..."'' || interior_floor_plaid_tile
+|-
+|colspan="4"| 
+|-
+| 32px<br>Sheet Metal Flooring || 32px|link=Oinc×6 || ''"What to do with your industrial metal."'' || interior_floor_sheet_metal
+|-
+|colspan="4"| 
+|-
+| 32px<br>Wood Flooring || 32px|link=Oinc×5 || ''"Hard wood flooring is always in style."'' || interior_floor_wood
+|-
+|colspan="4"| 
+|-
+| 32px<br>Garden Stone Flooring || 32px|link=Oinc×10 || ''"A soft mossy feel."'' || interior_floor_gardenstone
+|-
+|colspan="4"| 
+|-
+| 32px<br>Geometric Tiles Flooring || 32px|link=Oinc×12 || ''"Like a swimming pool."'' || interior_floor_geometrictiles
+|-
+|colspan="4"| 
+|-
+| 32px<br>Shag Carpet || 32px|link=Oinc×6 || ''"Fuzzy."'' || interior_floor_shag_carpet
+|-
+|colspan="4"| 
+|-
+| 32px<br>Transitional Flooring || 32px|link=Oinc×6 || ''"When you can't decide."'' || interior_floor_transitional
+|-
+|colspan="4"| 
+|-
+| 32px<br>Wood Panel Flooring || 32px|link=Oinc×10 || ''"Goes up less easy."'' || interior_floor_woodpanels
+|-
+|colspan="4"| 
+|-
+| 32px<br>Herringbone Flooring || 32px|link=Oinc×12 || ''"Stone flooring. A little fishy."'' || interior_floor_herringbone
+|-
+|colspan="4"| 
+|-
+| 32px<br>Hexagon Flooring || 32px|link=Oinc×12 || ''"Not just for bathrooms."'' || interior_floor_hexagon
+|-
+|colspan="4"| 
+|-
+| 32px<br>Curvy Hoof Flooring || 32px|link=Oinc×12 || ''"Very avant-garde, for pigs."'' || interior_floor_hoof_curvy
+|-
+|colspan="4"| 
+|-
+| 32px<br>Octagon Flooring || 32px|link=Oinc×12 || ''"Just elegance."'' || interior_floor_octagon
+|-
+|colspan="4"| 
+|}
+
+ 32px Bugs 
+* Spawning items and structures in this tab using the Console will crash the game.
+
+ 32x32px Gallery 
+<gallery>
+File:Marble Flooring Texture.png|Marble Flooring Texture
+File:Slate Flooring Texture.png|Slate Flooring Texture
+File:Sheet Metal Flooring Texture.png|Sheet Metal Flooring Texture
+File:Checkered Flooring Texture.png|Checkered Flooring Texture
+File:Wood Flooring Texture.png|Wood Flooring Texture
+File:Garden Stone Flooring Texture.png|Garden Stone Flooring Texture
+File:Geometric Tiles Flooring Texture.png|Geometric Tiles Flooring Texture
+File:Shag Carpet Texture.png|Shag Carpet Texture
+File:Transitional Flooring Texture.png|Transitional Flooring Texture
+File:Wood Panel Flooring Texture.png|Wood Panel Flooring Texture
+File:Herringbone Flooring Texture.png|Herringbone Flooring Texture
+File:Hexagon Flooring Texture.png|Hexagon Flooring Texture
+File:Curvy Hoof Flooring Texture.png|Curvy Hoof Flooring Texture
+File:Octagon Flooring Texture.png|Octagon Flooring Texture
+</gallery>
+Category:Game Tabs

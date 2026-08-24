@@ -1,0 +1,52 @@
+# Steamed Twigs
+
+)
+|hungerRestored = 100
+|affectsOnly = 
+|cooktime       = 10 sec
+|priority       = -5
+|spoil          = 10 Days
+|stack          = 40
+|spawnCode      = "beefalofeed"
+}}
+
+'''Steamed Twigs''' is a Non-Survivor Food Item exclusive to ''Don't Starve Together''. It can be cooked in a Crock Pot, and requires one Inedible ingredient, but does not accept Meats, Eggs, Fishes, Monster Food, or Dairy ingredients. The simplest recipe uses four Twigs, but Fruits, Vegetables, and Ice can also be used as filler. It takes 10 seconds to cook and 10 Days to Spoil.
+
+Steamed Twigs are classified as Roughage and can only be eaten by a Beefalo, giving it 60  and 100 .
+
+  Prerequisites 
+
+* Requires: link=Inedible
+* Excludes: link=Meats
+* Excludes: link=Fishes
+* Excludes: link=Monster Food
+* Excludes: link=Eggs
+* Excludes: link=Dairy
+* Excludes: link=Nightmare Fuel
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+  Tips 
+
+* If the player wants to cook Wet Goop instead, which is used to craft the Terra Firma Tamper, they can do this by cooking three Twigs and a Meat, an Egg, a Dairy Food or a Nightmare Fuel. This is because those ingredients are excluded from the Steamed Twigs recipe.
+* It is worth considering that beefalo get 4 times more health than what is listed. Steamed Twigs grant 2.66x the amount of Hunger that 4 twigs would give, and 7.5x the Health.
+
+
+vi:Steamed Twigs
+Category:Crock Pot Recipes
+Category:Don't Starve Together
+Category:Perishables
+Category:Flammable Objects
+Category:Beefalo Foods
+Category:Non-Survivor Foods
+__NOTOC__

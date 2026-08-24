@@ -1,0 +1,60 @@
+# Stone Fruit Bush
+
+&times;3, <br> ()<br>
+&times;2 ( barren)
+|renew = Yes
+|tool = Pick or 
+|stack = 10
+|burnTime = 360/180 sec
+|perk = Can be replanted.
+|spawnCode = "rock_avocado_bush"<br>"dug_rock_avocado_bush"
+}}
+
+'''Stone Fruit Bushes''' are Plants exclusive to ''Don't Starve Together'' that can be found on the Lunar Island. They can be harvested to obtain 3 Stone Fruit.
+
+Stone Fruit Bushes can be dug up with a Shovel and replanted in a new location, but doing so will require that the bush be Fertilized before producing more Stone Fruit. A fertilized bush will support 3 harvests. Another method of growing them is by planting a Sprouting Stone Fruit. The Stone Fruit Bushes planted this way won't need to be fertilized. Stone Fruit Bushes also grow during Winter.
+
+Stone Fruit Bush has 4 stages and it cycle around them. It can be harvested only in the Pick stage.
+{|class = "article-table"
+! colspan=2 | Stage
+! Time
+|-
+| x48px
+| Empty
+| 2 days ± 1 minute
+|-
+| x48px
+| Prepick
+| 3 minutes ± 1 minute
+|-
+| x48px
+| Pick
+| 3 days ± 1 minute
+|-
+| x48px
+| Crumble
+| 1 day ± 1 minute
+|}
+A Stone Fruit Bush in crumble stage looks similar to the Pick stage, but there are cracks on the Stone Fruits on the bush. Harvesting at this stage obtains nothing but reverts it to the empty stage.
+
+  Trivia 
+
+* Stone Fruit Bushes were introduced in the ''Turn of Tides'' update.
+
+  Gallery 
+
+<gallery captionalign="center">
+Stone Fruit Bush Empty.png|Stone Fruit Bush being harvested.
+Stone Fruit Bush Prepick.png|Stone Fruit Bush in its prepick stage.
+Stone Fruit Bush Crumble.png|Stone Fruit Bush in its crumble stage.
+Stone Fruit Bush Diseased All.png|Unused Diseased Stone Fruit Bush sprites.
+Stone Fruit Bushes Barren Stages.png|Unused Stone Fruit Bush sprites in its barren stages.
+Stone Fruit Bush Burnt.png|Unused burnt Stone Fruit Bush sprite.
+</gallery>
+
+
+Category:Don't Starve Together
+Category:Return of Them
+Category:Plants
+Category:Diggable Objects
+vi:Stone Fruit Bush

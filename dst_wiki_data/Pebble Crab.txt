@@ -1,0 +1,28 @@
+# Pebble Crab
+
+,  ()
+|attackPeriod = 
+|attackRange = 
+|walkSpeed = 
+|runSpeed = 
+|spawnFrom = 
+|spawnCode = "quagmire_pebble_crab" Cannot be spawned
+}}
+
+|stack = Does not stack
+|spoil = ??
+|droppedBy =  ()
+|spawnCode = "quagmire_pebble_crab" Cannot be spawned
+}}
+
+The '''Pebble Crab''' is a passive Mob exclusive to ''The Gorge'' event in ''Don't Starve Together''.
+
+Several Pebble Crabs can be found wandering around the town rubble area where Billy and the Mealing Stone can be found. They burrow into the ground when the players get near them, but can be caught with a Crab Trap, bought from Billy with a Red Mark. Crab Traps can be baited using Meat Scraps or Salmon to be more effective.
+
+After being caught, Pebble Crabs can be murdered for 1 Crab Meat, which can be used in a variety of crab Cooking Recipe.
+alt= Pebble Crab goes into the ground|left|thumb|Pebble Crab goes into the ground
+
+vi:Pebble Crab
+Category:Events
+Category:Passive Creatures
+Category:Mob Dropped Items

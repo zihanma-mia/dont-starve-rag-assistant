@@ -1,0 +1,45 @@
+# W.O.B.O.T.
+
+<tabber>
+Working=
+
+|-|Broken=
+
+</tabber>
+'''W.O.B.O.T.''' is an unique Item/Mob exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be found broken laying on the floor of the Junk Yard. To make it work, it has to be repaired with an Auto-Mat-O-Chanic. 
+
+W.O.B.O.T. can be carried like an item in the inventory. When placing it on the ground, W.O.B.O.T. will collect nearby items from the floor and put them in a Chest if any of these already contains one of the specific items. This also works for almost all other containers like Scaled Chests, Ice Boxes, Salt Boxes, Chester, and all kind of Backpacks. However, it cannot put items into the Magician's Chest, Shadow Chester, or any kind of portable inventory containers like the Tackle Box or Polar Bearger Bin. It can only collect one kind of item at once and only up to its stacksize limit, so reaching the limit will force it to store the stack before collecting the next stack or other items.
+
+When W.O.B.O.T. is working, its durability will decrease, indicated by two other visual states when reaching 40% and 20% durability, also lowering the walking speed. After a total of 28 minutes of work it will turn into its broken stage again and have to be repaired again. Rain decreases its durability faster. W.O.B.O.T. operates in a radius of 15m (3.75 Pitchfork tiles) from the point it was placed. Similar to the Ice Flingomatic, the radius is shown when building a Structure.
+
+W.O.B.O.T. can be equipped with any head gear item, granting the item's effects like Wetness protection, so W.O.B.O.T.'s durability loss due to Rain can be lowered or nullified. To get the head gear item back, W.O.B.O.T. just needs to be picked up.
+
+When entering the Caves or leaving the server, W.O.B.O.T. will drop from the players inventory. For the case it drops into the Ocean, it will spawn on land in its broken stage.
+
+  Trivia 
+
+* W.O.B.O.T. was introduced in the ''Scrappy Scavengers'' update.
+
+  Tips 
+
+* The Auto-Mat-O-Chanic, that is required to repair W.O.B.O.T., can only be crafted after Lunar Rifts are open and the Blueprint is dropped from an Abandoned Junk. But an Auto-Mat-O-Chanic also drops after defeating the Scrappy Werepig, so going into the Caves and fighting the Nightmare Werepig (so the Scrappy Werepig spawns 10 days later at the Junk Yard) will result into getting W.O.B.O.T. repaired earlier.
+* W.O.B.O.T. can both scare Grass Gekkos and collect their dropped grass, thus it can make an automatic grass farm.
+** It can also be used with Twiggy Trees as it will collect the dropped twigs, allowing Twiggy Trees to generate twigs indefinitely, while normally stopping after having 2 Twigs in their vicinity.
+
+  Animations 
+<div class="mw-collapsible mw-collapsed">
+<gallery>
+W.O.B.O.T._Idle_Animation.gif|W.O.B.O.T. idle animation.
+W.O.B.O.T._Walking_Animation.gif|W.O.B.O.T. walking.
+W.O.B.O.T._Pick_Up_Animation.gif|W.O.B.O.T. picking up animation.
+W.O.B.O.T._Drop_Off_Animation.gif|W.O.B.O.T. dropping off animation.
+W.O.B.O.T._Breaking_Animation.gif|W.O.B.O.T. breaking.
+W.O.B.O.T._Repair_Animation.gif||W.O.B.O.T. being repaired.
+</gallery>
+</div>
+
+
+ru:В.О.Б.О.Т.
+Category:From Beyond
+Category:Items
+Category:Non-Flammable

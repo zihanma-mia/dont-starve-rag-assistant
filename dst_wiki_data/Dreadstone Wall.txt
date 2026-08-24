@@ -1,0 +1,21 @@
+# Dreadstone Wall
+
+|tier = 
+|stack = 20
+|spawnCode = "wall_dreadstone_item"
+|description = Surround yourself in the most dreadful decor|tier_text=()}}
+<tabber>
+Dreadstone Wall=
+
+|-|
+Dreadstone Wall Item=
+
+</tabber>
+
+|resources = 
+|renew = Yes
+|spawnCode = "wall_dreadstone_item"
+|description = 
+}}The Dreadstone Wall is the strongest wall in Don't Starve Together. Its crafting recipe drops from Nightmare Werepig. Unlike other walls, 3 walls of Dreadstone are required to reach the maximum height and hit points of a wall.
+vi:Dreadstone Wall
+Category:Rare Blueprint Exclusive

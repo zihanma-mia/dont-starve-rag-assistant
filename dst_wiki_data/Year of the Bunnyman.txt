@@ -1,0 +1,275 @@
+# Year of the Bunnyman
+
+The '''Year of the Bunnyman''' is an event in ''Don't Starve Together'' that began on January 20, 2023. It is currently not known when the event will end.<ref>[https://forums.kleientertainment.com/forums/topic/145668-the-year-of-the-bunnyman-has-arrived/ The Year of the Bunnyman Has Arrived!] Posted January 20, 2023.</ref> It is inspired by the Chinese Year of the Rabbit. In the Chinese zodiac, each year is related to an animal in a 12-year cycle.
+
+It is similar to the Year of the Gobbler, Year of the Varg, Year of the Pig King, Year of the Carrat, Year of the Beefalo, and Year of the Catcoon events, which came in the years before, and shares some mechanics with them, such as the Offerings crafting tab, and most crafted items from those events. However, there are several additions and differences to be implemented into this event. Players can revisit this event by setting ''Events'' to ''Year of the Bunnyman'' in the World Customization menu.
+
+
+ Bunnyman Shrine 
+  }}
+<tabber>
+Unoffered=
+
+|-|
+Offered=
+
+|-|
+Burnt=
+
+</tabber>
+The '''Bunnyman Shrine''' is a crafted Structure and requires 4 Gold Nuggets and 2 Boards to craft. It is always available to craft and does not require prototyping.
+
+Offering a Carrot to the Bunnyman Shrine will grant players access to the Offerings Filter where they are able to acquire event-specific items using Lucky Gold Nuggets. Once a single carrot has been added, the Offerings Filter is opened until the carrot spoils or the Shrine is destroyed.
+
+  Gallery 
+<gallery>
+File:Bunnyman Shrine Burnt.png|Burnt
+</gallery>
+
+
+32px Lucky Gold Nugget
+
+|droppedBy = 
+|spawnCode="redpouch_yotr"}}Lucky Gold Nuggets are used to acquire items from the Offerings Filter and can be obtained from '''Red Pouches''' offered by a Cozy Bunnyman after game. Small red pouches contain 1 lucky gold nugget, and large red pouches can contain 3-4.
+
+  Gallery 
+<gallery>
+File:Large Red Pouch.png|Dropped Large Red Pouch
+File:Small Red Pouch.png|Droped Small Red Pouch
+File:Year of the Bunnyman Large Red Pouch (Unused texture)).png|Large Red Pouch (Unused Inventory texture)
+</gallery>
+
+
+
+Cozy Bunnyman
+
+|spawnCode = "cozy_bunnyman"
+|description = 
+|health = 200
+|damage = 40
+|attackPeriod = 2
+|attackRange = 3
+|walkSpeed = 3
+|runSpeed = 6
+|specialAbility = Takes 1% damage}}
+
+Cozy Bunnyman}}
+'''Cozy Bunnymen''' are creatures that appear from the ground as soon as carrots are placed on the Bunnyman Shrine. There are 9 of them in total and unlike regular Bunnymen they do not attack or run away from characters considered "monsters", but burrow back into the ground when any hostile creature is nearby or a player has attacked a Cozy Bunnyman. They can be asked to fight in the Pillow Fight Pit in the evening or at night with a Glove of Challenge. They also sometimes play Spin the Carrot, in which one of the rabbits spins the carrots, and the Bunnyman who was picked by the carrot will have to eat the Hare Ball, which will be spit out by the Bunnyman spinning the carrot. If a player was selected by the carrot and they picked up the Hare Ball they will be given Red Pouches. In the evening and at night they fight with pillows, and during the day they sleep. During the day, you can wake them up by hitting them with a pillow. Cozy Bunnymen also ignore 99% damage. During a Full Moon or Moon Storm the Cozy Bunnymen will glow.
+<gallery>
+File:Hare Ball droped.png
+</gallery>
+
+
+  Quotes 
+
+
+'''Panichiy'''
+* "HIDE!"
+* "FLEE!"
+* "CRIME!"
+* "SCATTER!"
+
+'''Plantpillow'''
+* "COZY"
+* "NEST"
+* "FRIENDS"
+
+'''Cheer'''
+* "MOON!"
+* "SKY!"
+* "LIGHT!"
+* "CELEBRATE!"
+* "PARTY!"
+* "SLEEPOVER!"
+
+
+'''Question danger'''
+* "SAFE?"
+* "DANGER?"
+* "GONE?"
+
+'''Greet'''
+* "PLAY?"
+* "SNACK?"
+* "HUG?"
+
+'''Spin'''
+* "SPIN!"
+
+'''Gettoken'''
+* "GAME!"
+* "SERVED!"
+* "MATCH!"
+
+'''Rejecttoken'''
+* "BOOKED"
+* "HAVE"
+* "BUSY"
+
+'''Out of arena'''
+* "ARENA?"
+
+'''Start Speen Game'''
+* "PLAY!"
+* "SPIN!"
+* "CARROT!"
+
+'''Yay'''
+* "YAY!"
+* "WOOP!"
+
+'''Spoilsport'''
+* "SPOILSPORT"
+
+'''Yum'''
+* "YUM!"
+* "YUMMY!"
+
+'''Winner'''
+* "EAT!"
+* "{winner}"
+* "{winner}"
+
+'''Moon'''
+* "MOON!"
+* "SUBLIME!"
+* "GLOW!"
+* "EYE!"
+
+'''Arenanotempty'''
+* "CRAMPED!"
+* "PACKED!"
+
+
+ Pillow Fight Pit 
+
+|spawnCode="yotr_fightring_kit"}}
+The '''Pillow Fight Pit''' is an arena where Cozy Bunnyman can be summoned to fight with pads. In order to fight in the arena, you need to approach one or more of the Cozy Bunnyman in the evening or at night and give them the Glove of Challenge. Then go to the Pillow Fight Pit and click on the bell, then the battle will begin. You only need to use Pillow Armor and Pillow in combat. Your task is to throw Cozy Bunnyman out of the arena by pushing his pillow. If you push all the Bunnymans out of the arena, then they will return to their original positions and one of them will give you a Red Pouch. If one of the rabbits pushed you out of the arena, then you will lose and get nothing, and the Bunnymans will return to their places. If you ring the bell during the day, then all Cozy Bunnymans will wake up. They can also be driven away by taking the spinning carrots. They can't be challenged to a duel if they're spinning carrots. If you fight in the arena for more than one minute, then you will be given Lucky Gold Nuggets only for those hares that you managed to defeat.
+
+
+Glove of Challenge 
+
+|spawnCode="yotr_token"}}
+'''Glove of Challenge''' is the item that must be given to Cozy Bunnies in order to challenge them to the Pillow Fight Pit.
+
+ Gallery
+<gallery>
+File:Glove of Challenge Dropped.png|Droped
+</gallery>
+
+
+Pillows
+
+|damage = 0
+|damageAsWes = 0
+|damageAsWigfrid = 0
+|damageAsWolfgang = 0
+|perk=Impact force 1<br>Prize 0.25<br>Impact delay 0.75}}
+
+|perk = Impact force 1.4<br>Prize 0.6<br>Impact delay 0.5
+|damage = 0}}
+
+|perk = Impact force 1.8<br>Prize 0.4<br>Impact delay 0.75
+|damage = 0}}
+
+|perk = Impact force 2.2<br>Prize 0.2<br>Impact delay 1
+|damage=0}}
+'''Pillows''' are weapons that don't deal damage. They're only needed to fight Cozy Bunny at the Pillow Fight Pit. Each Pillow has a different level of repulsion.
+<gallery>
+Flowery Pillow Droped.png|Flowery Pillow
+Kelp-Stuffed Pillow Droped.png|Kelp-Stuffed Pillow
+Beefalo Wool Pillow Droped.png|Beefalo Wool Pillow
+Steel Wool Pillow Droped.png|Steel Wool Pillow
+</gallery>
+
+
+
+Pillow Armor
+
+|perk = Protection 0.1<br>Prize 0.25}}
+
+|perk = Protection 0.3<br>Prize 0.5}}
+
+|perk = Protection 0.5<br>Prize 0.75}}
+
+|perk = Protection 0.7<br>Prize 1}}
+'''Pillow Armor''' is a padded armor. Depending on the pillow, the level of knockback changes, which gives the player the privilege in battle. This is also the only type of armor that Cozy Bunny can wear. If you throw them on the floor, they will look like large pillows. When Cozy Bunny spawns, they also place large pillows under them, however, they can only be picked up after the death of Cozy Bunny, which belonged to the pillow. With the help of the Deconstruction Staff, they can be dismantled, even if this pillow belongs to a rabbit and cannot be picked up. In this way, you can disassemble the pads, and then drive the rabbits away so that after they return again and put down their pads. 
+
+ Gallery
+<gallery>
+File:Steel Wool Pillow Armor Dropped.png|Steel Wool Pillow Armor
+File:Kelpy Pillow Armor Dropped.png|Kelpy Pillow Armor
+File:Beefalo Pillow Armor Dropped.png|Beefalo Pillow Armor
+File:Flowery Pillow Armor Dropped.png|Flowery Pillow Armor
+</gallery>
+
+
+Food
+Bunny Roll
+ 
+|tier = }}
+Bunny Roll is food that can only be crafted during the event. It cannot be eaten by Wigfrid
+
+
+Moon Cake 
+ 
+|tier = }}
+Moon Cake is food that can only be crafted during the event. It cannot be eaten by Wigfrid
+
+
+Moon Jelly 
+ 
+|tier = }}
+Moon Jelly is food that can only be crafted during the event.
+
+
+Skewered Puffs
+ 
+|tier = }}
+Skewered Puffs is food that can only be crafted during the event.
+
+
+Rabbit Lamp
+
+|image = <gallery>
+Tall Rabbit Lamp Kit.png|Tall
+Short Rabbit Lamp Kit.png|Short
+</gallery>}}
+Rabbit Lamp are decorative structures that you can craft during the event. They can be replenished with fuel, they cannot cook. Coal can also fall from them. 
+
+
+Nightcap
+}}
+Nightcap is a hat that can only be crafted during the event. It does not get used up. If worn while sleeping in a tent, siesta, or bedroll, sanity regenerates 0.5 more.
+
+
+Figure Sketches
+}}
+Bunnyman Figure Sketches can be acquired at the Bunnyman Shrine in exchange for 8 Lucky Gold Nuggets. They can then be given to a Potter's Wheel to sculpt Bunnyman Figure.
+
+
+ Figure 
+ or  or  Placed on the Potter's Wheel
+|tab = Sculpt
+|tier = 7
+|perk = Mobile.
+|spawnCode = 
+|filter = }}
+
+
+ Trivia
+* Promo art, as well as animation in the main menu of the event, are a reference to the famous painting ''La creazione di Adamo''.
+*If one manages to kill a Cozy Bunnyman, they'll drop standard bunnyman loot, alongside their pillow weapon and armor. However, due to their cowardly nature and massive damage resistance, this is virtually impossible without the use of cheats.
+
+ Gallery
+<gallery>
+File:The Year of the Bunnyman Promo.png|Promo
+File:The Year of the Bunnyman Promo2.jpg|Promo
+File:Year of the Bunnyman gif promo.gif|Promo gif
+</gallery>
+
+References
+
+
+
+vi:Year of the Bunnyman

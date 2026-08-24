@@ -1,0 +1,55 @@
+# Frog Legs
+
+&times; 0.5
+|stacklimit1 = 40
+|stacklimit2 = 40
+|droppedBy = 
+   
+|soldBy =   ( &times;1)
+ ( &times;2) 
+|spawnCode1 = "froglegs"
+|spawnCode2 = "froglegs_cooked"}}
+
+'''Frog Legs''' are a Meat Food item that is dropped by Frogs and Merms when they are killed. They can be used to make a Froggle Bunwich in the Crock Pot or dried on a Drying Rack for 1 day to produce Small Jerky. They have a Meat value of 0.5.
+
+Massive amount of Frog Legs may be obtained in a Frog Rain. They can be first converted to Egg through Birdcage and then passed to Pig King for Gold Nugget.
+
+Cooked Frog Legs
+
+'''Cooked Frog Legs''' are made by Cooking Frog Legs on a Campfire, Fire Pit, or Star. They restore 1 Health and do not drain Sanity unlike their raw counterpart. It can also be used to make the Froggle Bunwich, which is cooked in the Crock Pot.
+
+These are commonly used as a food source in the Adventure Mode level, A Cold Reception, due to the abundance of Frogs that spawn from the frequent Frog Rains.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', the Toadstool will also drop Frog Legs when killed.
+
+ Usage
+
+
+
+
+
+
+
+
+ Tips
+* Frog Legs could be a good meat resource for Wigfrid early game, due to her ability to knock out Frogs in 2 hits with her Battle Spear, and she can recover even if she gets hit, since she starts with a Battle Helm and gains health as she kills opponents.
+
+ Trivia
+* Despite being a meat item, Frog Legs cannot be traded to the Pig King for Gold Nuggets. 
+** Eggs gotten from a Birdcage can be traded, making it possible to indirectly obtain Gold Nuggets with Frog Legs.
+* In ''Don't Starve Together'', if Wilson is equipped with his full Survivor Skin, his portrait will show him eating Cooked Frog Legs.
+* Multiple characters state that this item is still twitchy or still jumps. In real life, frog legs are known to do just that, especially when salt is added.
+* Humorously, the gigantic boss Toadstool drops a pair of Frog Legs the same size as those of a Frog or Merm, despite it being much bigger than either of them.
+
+
+
+__NOTOC__
+pl:Żabie udka fr:Cuisses de grenouillevi:Đùi Ếch
+ru:Лягушачьи лапки
+Category:Meats
+Category:Food
+Category:Healing
+Category:Sanity Loss
+Category:Perishables
+Category:Boss Dropped Items

@@ -1,0 +1,58 @@
+# Conspicuous Chest
+
+The '''Conspicuous Chest''' is a naturally spawning structure exclusive to ''Don't Starve Together'', introduced in the ''An Eye for An Eye'' update. It usually spawns in Forest biomes. There will be various loot inside the Conspicuous Chest, but it will always have a Terrarium that can be used to summon the Eye of Terror and Twins of Terror. Besides the special loot, it works identical to a Chest, and can be hammered down to get Boards. Once found, the Conspicuous Chest will display an icon on the Map. If it is found with Pig Torches around it the Guardian Pigs will turn into Werepigs and the Pig Torches will be put out upon opening the chest.
+
+{| class="article-table" style="width: 500px;" cellspacing="1" cellpadding="1" border="0"
+|+Conspicuous Chest contents
+|-
+! scope="col" |Item(s)
+! scope="col" |Chance
+! scope="col" |Quantity
+|-
+| 
+| 100%
+| 1
+|-
+|  or  or  or  or  or or 
+| 100%
+| 1
+|-
+| 
+| 33%
+| 1-3
+|-
+|  or 
+| 33%
+| 3-5
+|-
+| 
+| 50%
+| 1-2
+|-
+| 
+| 50%
+| 2-4
+|-
+|  or 
+| 50%
+| 1
+|-
+| 
+| 50%
+| 2-5
+|-
+| 
+| 50%
+| 6-15
+|}
+
+__NOTOC__
+
+  Trivia 
+* The Conspicuous Chest is introduced in the ''An Eye for An Eye'' update, as a crossover collaboration with Re-Logic's ''Terraria''.
+*It resembles the Crimson Chest found in the Dungeon when Crimson generates in a world in ''Terraria''.
+*The chest's contents (with the exception of the Terrarium) resemble the contents of a surface chest found in a typical ''Terraria'' world, with similar spawn rates.
+
+
+Category:Structures
+vi:Conspicuous Chest

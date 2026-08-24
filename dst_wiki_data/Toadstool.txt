@@ -1,0 +1,185 @@
+# Toadstool
+
+&times;1 &times;3.75 &times;1.66 &times;1.66 &times;1.66 //&times;2.5  for 
+----
+Normal: &times;1<br>
+ for //<br>
+ for  / 
+----
+Misery: &times;2<br>
+&times;2 for //<br>
+ for <br>
+ for 
+|spawnFrom = 
+|spawnCode = "toadstool"<br>"toadstool_dark"
+}}
+
+The '''Toadstool''' is an aggressive Boss Mob in ''Don't Starve Together'', introduced in ''A New Reign''. It is only found in the Caves. Three holes will spawn in the Caves upon world generation, each surrounded by three ponds. Only one of the holes will contain a Toadstool Cap at any time. Chopping it will spawn Toadstool, and if the player leaves the fight, it will burrow back into the hole. If Toadstool is killed, a new Toadstool Cap will spawn in a random hole after 20 days.
+
+Upon death, Toadstool drops 1 Frog Legs, 1 Mushroom Cap of each type with other two 33% chances to get an extra cap for each type, three to five Meat with a 50% chance to get the fourth piece and another 25% chance to get the fifth piece, one Shroom Skin, and 2 Rare Blueprints. The first blueprint will always be of a Funcap (with equal chances) and the second one will always be a Mushroom Light, having a 33% chance of being a Glowcap. It will additionally drop a Shroom Skin every time its health reaches 70% and 40% (and 20% for Misery Toadstool).
+
+The Toadstool has the ability to attach a Spore Bomb to any player within 10 range, providing a bit of light until it explodes into a Spore Cloud 3.5 seconds later, which lingers for 1 minute and damages players as long as they are in it. The Spore Cloud will also rapidly spoil any perishable item within its area, making a fight with a Ham Bat inefficient.
+
+The Toadstool will also hop on the ground when its health reaches less than 40%, causing a Slam attack similar to the one done by Bearger.
+
+It initially takes 4 blasts from the Ice Staff to freeze it and 4 Sleep Darts to put it to sleep, with each number ramping up as the player utilizes these attacks.
+
+The '''Misery Toadstool''' is an advanced variant of the Toadstool. It has the same behavior, but with higher health/attack/defense/etc. Its appearance is slightly changed, carrying black mushrooms with yellow dots on its back, rather than purple ones. All Boomshrooms and Sporecaps spawned by the Misery Toadstool will also have their colors changed. The Misery Toadstool has a guaranteed drop of both the Glowcap and Mushlight blueprints, as well as   the Blueprint required to prototype the Napsack upon death.
+
+The Toadstool respawns after 20 days, same with the Dragonfly and Bee Queen. It spawns randomly in one of the three mushroom holes in the caves, thereby making its shroom skin renewable.
+
+
+ Toadstool Cap 
+
+|biome = Caves
+|tool = 
+|spawnCode = "toadstool_cap"
+}}
+The '''Toadstool Cap''' is a naturally spawning object in the Caves that spawns Toadstool after being chopped enough times with an Axe. 
+
+Exploding a Volatile Canary near Toadstool's Cap will turn it into a Misery Toadstool's Cap, which can then be chopped to spawn a Misery Toadstool. The cap will return to its regular state if left alone for 8 minutes.
+
+
+
+Sporecap
+
+|spawnCode = "mushroomsprout"<br>"mushroomsprout_dark"
+}}
+
+During the fight, the Toadstool will stop in place and start spawning '''Sporecaps'''. During this summoning it will have a -400/minute sanity aura. These sporecaps, while providing light, will also charge up the Toadstool. Based on the number of Sporecaps, the Toadstool gets set to a particular level, which changes its speed, damage, attack period, damage absorption (armor), hit recovery (number of seconds between "hit" animations), and the number of Boomshrooms spawned. Players can easily notice the charge level by checking the mushroom caps on the Sporecaps or on Toadstool's back. The more puffed they are, the stronger the Toadstool will be. When charged, the light radius of the Sporecaps is also significantly increased. If the Sporecaps are not chopped down at all, the Toadstool will have high damage absorption, making him hard to kill. An effective way of removing the Sporecaps would be with the Glass Axe or Weather Pain.  While the Sporecaps can be burned, they will leave behind a poisonous Spore Cloud that damages the player if touched.
+
+{| class="wikitable" border="1"
+|-
+! Sporecaps
+! Level
+! Speed
+! Regular Toadstool Damage
+!Misery Toadstool Damage
+! Attack Period
+! Regular Toadstool Damage Absorption
+!Misery Toadstool Damage Absorption
+! Hit Recovery
+! Extra Boomshrooms
+! Boomshroom spawns in a row
+|-
+! 0
+! 0
+| 0.6
+| 100
+|150
+| 3.5
+| 0%
+|0%
+| 1
+| 0
+| 1
+|-
+! 1-4
+! 1
+| 0.8
+| 120
+|175
+| 3.0
+| 20%
+|25%
+| 1.5
+| 0-1
+| 2
+|-
+! 5-7
+! 2
+| 1.2
+| 150
+|225
+| 2.5
+| 40%
+|50%
+| 2
+| 0-2
+| 3
+|-
+! 8+
+! 3
+| 3.2
+| 250
+|300
+| 2.0
+| 80%
+|99%
+| 3
+| 0-3
+| 5
+|}
+Chopping down Sporecaps will reduce the Toadstool's level. If Toadstool leaves or dies, all spawned Sporecaps will retreat into the ground. Sporecaps spawned by a Misery Toadstool will have 
+different colors.
+  Fight
+|dlc=DST}}
+
+Boomshroom
+
+
+'''Boomshrooms''' will be spawned in groups of four or more by the Toadstool during the fight. They will pop out of the ground, immediately start growing and explode after a few seconds, causing damage to any players or mobs nearby. The amount of Boomshrooms varies by the Toadstool's charge level and by its current health. Boomshrooms spawned by a Misery Toadstool will have different colors.
+
+  Tips 
+
+* Toadstool is aggressive towards all creatures near it, which can be used to your advantage with the many strong creatures in the Caves, such as Rock Lobsters if you don't want to befriend them.
+* When fighting multiplayer, one player can chop the Toadstool's Sporecaps while another player can hit the Toadstool while it is charging its Sporecaps. Due to the -400/minute sanity aura, it is advised for the player hitting the Toadstool to wear a Bee Queen Crown during this phase.  Great character combinations for Toadstool include Woodie (for chopping), Maxwell (shadow-minion chopping and fighting), and Wurt (with merms).
+* When fighting single-player, you can either alternate putting toadstool to sleep and freezing it while you chop Sporecaps, or use a Weather Pain to quickly take out Sporecaps from a distance.  5-7 Weather Pains are typically required for a solo fight without sleeping/freezing, depending on how quickly your character can deal damage.
+* Enough treeguards can kill Toadstool or even Misery Toadstool, and with Woodie being able to summon them, chop sporecaps quickly, and fight viably with the Weremoose, this makes him quite useful when fighting Toadstool.
+
+  Trivia 
+
+* The Toadstool was added in the ''Warts and All'' update, while the Misery Toadstool was added in an unnamed Bonus Update after the completion of ''A New Reign''.
+* The Toadstool was first teased months prior to its official announcement in a ''Rhymes with Play'' developer stream.
+* The Toadstool is a tongue-in-cheek portmanteau of the words "Toad" and "Toadstool", a common term to describe mushrooms.
+** It may have been inspired by [https://plantsvszombies.fandom.com/wiki/Toadstool the plant of the same name] in [https://tr.wikipedia.org/wiki/Plants_vs._Zombies_2:_It%27s_About_Time Plants vs. Zombies 2], as they both share the same naming and both exhibit toad and toadstool features.
+* The Toadstool had 156500 Health and the ability to flee after 5 minutes when it was first released. After Revision 191503, the health value was greatly reduced and the time limit was removed.
+* The Toadstool was the first boss to have its own battle music.
+
+ Animations 
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Sporecap Falling Animation.gif|Animation of a Sporecap falling after being chopped.
+Boomshroom Animation.gif|Animation of a Boomshroom in all its stages.
+Toadstool Sleeping.PNG|A sleeping Toadstool.
+Toadstool Frozen.PNG|A frozen Toadstool.
+Toadstool Dead.PNG|A dead Toadstool.
+Sporebomb.png|A Spore Bomb.
+Sporecloud.png|A Spore Cloud.
+Sporecap Burnt.png|Unused burnt Sporecap texture.
+Toadstool Closeup ANR P2 Trailer.jpg|Toadstool as seen in the ''A New Reign: Part 2'' trailer.
+Toadstool Faraway ANR P2 Trailer.jpg|Toadstool and a few Sporecaps as seen in the ''A New Reign: Part 2'' trailer.
+Toadstool ANR Trailer.jpg|Toadstool as seen in the ''A New Reign'' trailer.
+DSTupdate_wartsandall_sm.png|Toadstool in the ''Warts and All'' update poster.
+Teaser Silhouette 2.png|Toadstool silhouette from the in-game ''Warts and All'' teaser.
+Toadstool Concept Art.png|The concept teased in an episode of ''Rhymes with Play''.
+ds4.png|Official Klei Entertainment concept art for the Toadstool.
+Toadstool_Concept_Art_1.png|More concept art for the Toadstool.
+Toadstool_Concept_Art_2.png|More concept art for the Toadstool.
+Toadstool_Concept_Art_3.png|More concept art for the Toadstool.
+Art Stream 72 Wormwood and Toadstool.png|Toadstool as seen in a drawing from Art Stream # 72.
+Toadstool_Fight_Drawing.png|A drawing of Wigfrid, WX-78, and Wes fighting the Toadstool from ''Rhymes With Play''.
+New reign rough anim 2.gif|Rough animation of Toadstool from [https://64.media.tumblr.com/32bdace5dc4abb0d9e1ecef8da932878/15bfabb7940863e7-8e/s540x810/fcebf8db60e53c687b85f53f1e7295a1dee24c7a.gifv Jeff Agala Tumblr post]
+</gallery>
+
+  Sounds 
+
+{| class="wikitable"
+|Toadstool's battle theme.
+|File:Toadstool-Theme.ogg
+|}
+
+
+__NOTOC__
+pl:Śluzowca (DST)
+fr:Crapaud vénéneux
+vi:Cóc Nấm
+ru:Жаба-поганка
+Category:Boss Monsters
+Category:A New Reign
+Category:Cave Creatures
+Category:Object Destroyers
+Category:Earthshakers
+Category:Don't Starve Together

@@ -1,0 +1,19 @@
+# Sea Sprout Starter
+
+&times;1
+|burnTime = 360/180 sec
+|stack = 10
+|spawnCode = "waterplant_planter"
+}}
+
+
+The '''Sea Sprout Starter''' is an Item exlusive to ''Don't Starve Together'' introduced in ''Return of Them''.
+
+When a Sea Weed is killed, a single Sea Sprout Starter is dropped. It can then be placed on a Sea Stack to grow back into a Sea Sprout.
+
+ Trivia 
+* The Sea Sprout Starter was introduced in the ''Troubled Waters'' update.
+
+
+vi:Mầm Ươm Biển
+Category:Return of Them

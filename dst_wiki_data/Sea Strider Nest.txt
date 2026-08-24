@@ -1,0 +1,35 @@
+# Sea Strider Nest
+
+|renew = Yes
+|spawnCode = "oceanvine_cocoon"
+|biome = Waterlogged
+|spawns = 
+|health = 200}}
+
+
+The '''Sea Strider Nest''' is a naturally spawning object exclusive to ''Don't Starve Together'' and introduced in the ''Waterlogged'' beta. It is the home of Sea Striders, and can be found in Waterlogged biome.
+
+Sea Striders will emerge from the nest at Dusk by climbing down from above in a manner similar to Dangling Depth Dwellers. During the daytime any Sea Striders that are not engaged with an enemy or pursuing food will return to their nest of origin and despawn. Sea Striders will also emerge to investigate when a nearby Mossy Vine is picked, a mob or player moves through the nest (Either by moving on Boat or by jumping between boats) or the Great Tree Trunk the nest is connected to is rammed by a boat.
+
+The max amount of Sea Striders a Nest can have could be 2 or 3. It takes about 2 minutes for a Nest to respawn a new Sea Strider.
+
+The Nest has 200 health and can be destroyed with weapons. Once a nest is destroyed, the Great Tree Trunk it was hanging on will spawn a new nest after 3 to 5 days. If a nest catches on fire and burns down, the Great Tree Trunk will not regrow a new nest.
+
+
+
+
+ Gallery 
+<gallery>
+RWP 282 Waterlogged concept art4.png|Sea Strider Nest concept art from ''Rhymes With Play'' #282.<ref>[https://www.youtube.com/watch?v=x999t_areJ4 ''Rhymes With Play'' #282]</ref>
+RWP 282 Waterlogged concept art1.png|Sea Strider Nest concept art from ''Rhymes With Play'' #282.
+RWP 282 Great Tree Root concept art.png|Sea Strider Nest concept art from ''Rhymes With Play'' #282.
+RWP 282 Sea Strider Nest concept animation.gif|Sea Strider Nest concept animation from ''Rhymes With Play'' #282.
+</gallery>
+
+ References 
+
+
+
+ru:Кокон моремерок
+vi:Sea Strider Nest
+Category:Ocean

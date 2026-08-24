@@ -1,0 +1,24 @@
+# Doydoy Egg
+
+A '''Doydoy Egg''' is a large spotted blue-green egg. They can be found by picking Doydoy Nests, which are spawned when Doydoys mate. Unlike Tallbirds, Doydoys will not chase the player if their egg is stolen. Doydoy Eggs will hatch into Baby Doydoys only when they are in a Doydoy Nest, and unlike Tallbird Eggs they cannot be made to hatch around Campfire. However, placing them in empty Nests allows them to hatch.
+
+When used in Crock Pots, Doydoy eggs will have an Egg value of 1 (this is the same as 1 Egg). Thus, it is not recommended to use Doydoy Eggs in cooking unless you have at least 2 Doydoy Eggs or living Doydoys.
+__NOTOC__
+ Fried Doydoy Egg 
+A Fried Doydoy Egg is the result of cooking a Doydoy Egg over a Campfire, Fire Pit, Obsidian Fire Pit, Chiminea, Krissure, or Star.
+  Trivia 
+
+*Wickerbottom's quote on Fried Doydoy Egg is a reference to children's book by Dr. Seuss "Green Eggs and Ham".
+*There exists an unused item called the Cracked Doydoy Egg that can spawned with the code "doydoyegg_cracked". Examination quotes indicate this is a version of the egg that has been broken and can no longer hatch. It can still be cooked into a Fried Doydoy Egg. Eating the Cracked Doydoy Egg restores the same as the Doydoy Egg.
+
+
+  Usage 
+
+
+
+Category:Items
+Category:Eggs
+Category:Healing
+Category:Perishables
+Category:Non-Flammable
+Category:Mob Dropped Items

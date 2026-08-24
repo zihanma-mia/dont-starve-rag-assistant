@@ -1,0 +1,302 @@
+# World Customization Shipwrecked
+
+The ''Shipwrecked DLC'' replaces most of the options of the original game, as the ''Shipwrecked'' world is separated from the base game world.
+
+Available options
+The 70 available options are listed below in the order they appear in the World Settings screen:
+
+{| style="width: 100%; height: 200px; " class="article-table" border="1" cellpadding="1" cellspacing="1"
+! scope="col" style="text-align:center;" |Type
+! scope="col" style="text-align:center;" |Icon
+! scope="col" style="text-align:center;" |Content
+|-
+| style="text-align:center;" |'''World Size'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |
+Determines the size of the world. This does not appear to increase the number of biomes. It just makes the individual biomes larger.<br />Available options are ''default'', ''medium'', ''large'', and ''huge''.
+|-
+| style="text-align:center;" |'''Length of Mild Season'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of the Mild Season.<br />Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Length of Hurricane Season'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of the Hurricane Season.<br />Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Length of Monsoon'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of the Monsoon Season.<br />Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Length of Dry Season'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of the Dry Season.<br />Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Starting Season'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the starting season.<br />Available options are ''mild'', ''hurricane'', ''monsoon'', ''dry'' and ''random''.
+|-
+| style="text-align:center;" |'''Length of Day'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the length and/or presence/absence of Day, Dusk, and Night.<br />Available options are ''default'', ''long Day'', ''long Dusk'', ''long Night'', ''no Day'', ''no Dusk'', ''no Night'', ''only Day'', ''only Dusk'' and ''only Night''.
+|-
+| style="text-align:center;" |'''Weather'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency of weather events.<br />Available options are ''none'', ''less'', ''default'', ''more ''and ''lots.''
+|-
+| style="text-align:center;" |'''Lightning'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency of lightning strikes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Touch Stones '''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Touchstones.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Boons'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Set Pieces.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Volcano'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of the Volcano.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Dragoon Eggs'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the frequency of volcanic eruptions.<br />Available options are ''none, less, default. more ''and ''lots''.
+|-
+| style="text-align:center;" |'''Tides'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of tides influenced by the Moon Cycle.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Floods'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the frequency of floods.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Waves'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Waves.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Poison'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of Poison.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Flowers'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Flowers.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Grass Tufts'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Grass Tufts.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Saplings'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Saplings.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Reeds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Reeds.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Trees'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Trees.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Flint'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Flint found on the ground. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Boulders'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Boulders.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Shoals'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Shoals.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots.''
+|-
+| style="text-align:center;" |'''Seashells'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Seashells.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots.''
+|-
+| style="text-align:center;" |'''Viney Bushes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Viney Bushes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Seaweed'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Seaweed.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Sandy Piles'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of natuarlly spawning Sandy Piles.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Crates'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of natuarlly spawning Crates.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Bioluminescence'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of natuarlly spawning Bioluminescence.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Coral Reefs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of natuarlly spawning Coral Reefs.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Brainy Sprouts'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of natuarlly spawning Brainy Sprouts.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Bamboo Patches'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of natuarlly spawning Bamboo Patches.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Tidal Pools'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of natuarlly spawning Tidal Pools.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Poisonous Holes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of natuarlly spawning Poisonous Holes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Berry Bushes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of natuarlly spawning Berry Bushes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Sweet Potatoes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of natuarlly spawning Sweet Potatoes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Mushrooms'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Mushrooms.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Limpets'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Limpet Rocks.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Mussels'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Mussel Beds.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Butterflies'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Butterflies that naturally spawn from Flowers. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Birds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Birds that naturally spawn and the frequency with which they appear on screen.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Wildbores'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Wildbore Houses.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Beehives'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Beehives.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Killer Beehives'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Killer Beehives.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Tallbirds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Tallbird Nests.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Whaling'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Suspicious Bubbles.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Crabbits'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Crabbit Dens.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Water Beefalos'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Water Beefalos.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Dogfishes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Dogfishes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Doydoys'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of Doydoys.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Jellyfishes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Jellyfishes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Wobsters'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Wobster Dens.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Seagulls'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Seagulls. This option only affects seagulls that are present in the ocean during all seasons.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Bottlenose Ballphins'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Bottlenose Ballphins.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Prime Apes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Prime Ape Huts.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Spiders'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the number of naturally spawning Spider Dens and free roaming Spiders.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Crocodogs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency of Crocodog attacks.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Merms'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the number of naturally spawning Merm Huts and Merms. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Meat Bulbs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the number and frequency of naturally spawning Lureplants. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Palm Treeguards'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Palm Treeguards.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Krampus'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Krampus.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Sealnado'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Sealnado.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Tiger Shark'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Tiger Shark.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Quacken'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Quacken.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Flups'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Flups.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Poison Mosquitoes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Poison Mosquitoes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Swordfishes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Swordfishes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Stink Rays'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Stink Rays.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|}
+
+*Although they also appear in ''Shipwrecked'' worlds, there are no customization options for Rocks and Mandrakes.
+*The game files also include unused icons for customization options for Electric Isosceles, Floaty Boaty Knights, Dragoons, Obsidian, Sea Hounds and Snakes.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Edit sw.jpg|The customization interface at the default setting.
+</gallery>
+vi:World Customization Shipwrecked

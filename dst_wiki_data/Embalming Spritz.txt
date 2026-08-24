@@ -1,0 +1,85 @@
+# Embalming Spritz
+
+|tier = 31
+|durability = 75 uses
+|perk = Turns Plants into decoration in their current growth stage.
+|stack = Does not stack
+|dst = 1
+|scrapbook = Freeze the stage of a plant. This will make it unproductive, but also not attractive to parasites.
+|spawnCode = "beeswax_spray"
+}}
+
+The '''Embalming Spritz''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be crafted at the Shadowcraft Plinth with 3 Beeswax, 5 Pure Horror, and 2 Mosquito Sacks.
+
+The Embalming Spritz can be used on many Plants to freeze them in their current stage, making them a permanent decoration. This plants receive the state "Scared Stiff" and will stay in their current stage forever, being unproductive. The Embalming Spritz has 75 uses.
+
+ Scared Stiff Plants 
+<hr>
+
+'''Scared Stiff''' plants cannot be harvested, and they cannot burn, be destroyed, or be infested by Deadly Brightshades, and they will not wither in Summer. Digable plants can still be dug with a Shovel and replanted in their frozen stage. On the other hand, Scared Stiff trees cannot be moved, but they can be chopped down to be removed.
+
+Following plants can be frozen with the Embalming Spritz:
+{| class="article-table align2bottom"
+!Plant
+!States
+|-
+|Banana Bush
+|
+|-
+|Berry Bush
+|
+|-
+|Birchnut Tree
+|
+|-
+|Evergreen
+|
+|-
+|Grass Tuft
+|
+|-
+|Juicy Berry Bush
+|
+|-
+|Lumpy Evergreen
+|
+|-
+|Lunar Sapling
+|
+|-
+|Lune Tree
+|
+|-
+|Marble Shrub
+|
+
+
+|-
+|Monkeytails
+|
+|-
+|Palmcone Tree
+|
+|-
+|Sapling
+|
+|-
+|Spiky Bush
+|
+|-
+|Spiky Tree
+|
+|-
+|Stone Fruit Bush
+|
+|-
+|Twiggy Tree
+|
+|}
+
+  Trivia 
+
+*The Embalming Spritz was introduced in the ''Scrappy Scavengers'' update.
+
+
+Category:From Beyond

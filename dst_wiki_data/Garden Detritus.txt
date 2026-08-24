@@ -1,0 +1,16 @@
+# Garden Detritus
+
+|resources= (10%), (6.25%), (5%), (2.5%), (1.25%),
+|spawnCode = "farm_soil_debris"
+}}
+
+'''Garden Detritus''' is an object exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''.
+
+Two to four Garden Detritus appear after creating a Farm Soil Turf by using a Garden Digamajig. They aim to interfere with the farm. They can be dug with a Shovel and have a 75% chance to drop nothing, a 10% chance to yield one Twig, a 6.25% chance for one Rock, a 5% chance for one Flint, a 2.5% chance for one Nitre, and a 1.25% chance for one Gold Nugget. Fully grown Tillweed tries to spawn up to five Garden Detritus around it.
+
+  Trivia 
+
+* The Garden Detritus was introduced in the ''Reap What You Sow'' update.
+
+
+vi:Garden Detritus

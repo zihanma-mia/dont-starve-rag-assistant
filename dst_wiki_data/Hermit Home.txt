@@ -1,0 +1,59 @@
+# Hermit Home
+
+|perk = Emit Light (stage 2-4).<br>
+Stage 4 is required for .
+|ingredient1 = Cookie Cutter Shell
+|multiplier1 = 10
+|ingredient2 = Boards
+|multiplier2 = 10 ×1 (stage 2)<br>
+×10 ×5 ×3 (stage 3)<br>
+×10 ×5 ×5  (stage 4)
+|spawnCode = "hermithouse"
+}}
+<tabber>
+|-|Initial=
+
+|-|Upgraded=
+
+</tabber>
+The '''Hermit Home''', later known as '''Pearl’s Place''' once her name is revealed, is a naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be found on the Hermit Island far out into the Ocean.
+
+The Hermit Home spawns the Crabby Hermit during the day. It can be upgraded three times with material.
+* The first upgrade requires 10 Cookie Cutter Shells, 10 Boards and 1 Fireflies.
+* The second upgrade requires 10 Marbles, 5 Cut Stones and 3 Light Bulbs.
+* The third upgrade requires 10 Moon Rocks, 5 Rope and 5 Carpeted Flooring.
+
+A full upgraded Hermit Home is required to obtain the Pearl's Pearl. From level 8 of friendship, the player will address the Hermit Home as ''Pearl's Place''.
+
+  Trivia 
+
+* The Hermit Home was introduced in the ''She Sells Sea Shells'' update.
+*The music Hermit Home plays before upgrading is actually "Creepy Forest" from the original soundtrack.
+
+  Gallery 
+
+<gallery>
+RWP 278 Crabby Hermit Concept Art.jpg|Hermit House concept art from ''Rhymes With Play'' #278.
+RWP 278 Hermit Home Concept Art.png|Hermit House concept art from ''Rhymes With Play'' #278.
+</gallery>
+
+  Animations 
+
+<gallery>
+Hermit Home building.gif|Animation of the Hermit Home's construction.
+</gallery>
+
+  Sounds 
+
+{| class="wikitable"
+|The song that plays in the home during the night.
+|File:Hermit Home Song Creepy Forest.ogg
+|-
+|The song that plays in the home during the night after its been upgraded.
+|File:Hermit Home Song.ogg
+|}
+
+
+Category:Return of Them
+vi:Hermit Home
+__NOTOC__

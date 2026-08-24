@@ -1,0 +1,20 @@
+# Feathery Canvas
+
+|tier = 2
+|stack = 20
+|spawnCode = "malbatross_feathered_weave"}}
+
+The '''Feathery Canvas''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is found in the Refined Materials Filter and is prototyped at the Think Tank and Alchemy Engine. It requires six Malbatross Feathers and one piece of Silk to craft. Four Feathery Canvases are required to craft the Winged Sail.
+
+ Usage
+
+
+  Trivia 
+* Feathery Canvas was introduced in the ''Salty Dog'' update.
+* The blueprint requirement was replaced with prototyping in the March 2022 QoL update.
+
+
+vi:Feathery Canvas
+Category:Return of Them
+Category:Refine Tab
+Category:Refined Materials Filter

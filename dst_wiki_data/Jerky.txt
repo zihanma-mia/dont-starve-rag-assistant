@@ -1,0 +1,43 @@
+# Jerky
+
+|foodValue = &times; 1
+|droppedBy =  <br>(67%),  ( 4%) 
+|spawnCode = "meat_dried"}}
+
+'''Jerky''' is a product of drying raw Meat on the Drying Rack for two game days. Jerky has a low rate of spoilage of 20 days, and restores 25 Hunger, 20 Health, and 15 Sanity. Jerky provides the same amount of Hunger, but more Health and Sanity than its raw or cooked counterparts. Jerky can also be used in a Crock Pot as normal Meat. See general meat uses. Unharvested Jerky will not start to spoil as long it is left on the Drying Rack, making it possible to keep it fresh for an indefinite amount of time.
+
+Due to the fact that Jerky restores Health, Hunger and Sanity at the same time, this item can be useful for recovering from Woodie's Werebeaver transformation. The same effect can be achieved with Small Jerky, albeit, with weaker restorative properties than normal Jerky.
+__NOTOC__
+  Downloadable Content 
+
+In the ''Reign of Giants'' and ''Shipwrecked'' DLCs, Jerky will begin to spoil immediately upon creation on a Drying Rack, regardless of whether it is harvested or not. This also applies to Don't Starve Together.
+
+Additionally, in the ''Shipwrecked'' DLC, large Fish items such as Dogfish, Raw Fish and Swordfish can be dried to obtain Jerky, allowing them to be used in the Crock Pot as Meat instead.
+
+In the ''Hamlet'' DLC, it has a 67% chance to spawn Jerky from Secret Bandit Camp and have a 4% chance to spawn from A Smashing Pot.
+
+ Usage
+
+
+
+
+
+
+
+
+ Tips
+
+* Without Crock Pots, Jerky is the meat food with the highest Sanity restoration. This makes it great for restoring sanity for Wickerbottom, who can't sleep due to her insomnia, and Wigfrid, who can only eat meat-based food.
+*As Jerky does not technically count as a cooked item, Wagstaff will still suffer a 3  penalty from consuming it, bringing the total healing down to 17 .
+*Unless one wants to make a Meat Effigy or Ham Bat, it is a good idea to convert all Meat into Jerky, as Meat in a Salt Box will last up to 24 days (12 Days in an Ice Box), whereas Jerky in an Ice Box lasts for 40 Days.
+
+ Trivia 
+
+*Jerky was added in ''A Little Rain Must Fall'' update.
+
+
+ru:Вяленое мясо
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Non-Flammable

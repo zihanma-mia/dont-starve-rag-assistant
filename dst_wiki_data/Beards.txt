@@ -1,0 +1,48 @@
+# Beards
+
+'''Beards''' are a type of Curio in ''Don't Starve Together'' that allow the player to apply cosmetic Skins to beards on certain characters. Currently, the only characters this Curio applies to is Wilson and Webber. 
+
+Beards will automatically be equipped for the corresponding head skin. Otherwise, the beard will be the default beard. If the player wishes to do so, The Wilson or Webber can use the Clean Sweeper on himself to get a new beard. When previewing the beard, the character will display the last worn skins.
+
+
+
+ Wilson Skins 
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Beard of Honor Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Beard of Honor'''<br>''It's important that Wilson keeps his beard honorable when things get hairy.''<br>See ingame
+Survivor Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Survivor Beard'''<br>''This beard is scientifically proven to smell horrible.''<br>See ingame
+Triumphant Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Triumphant Beard'''<br>''Wilson's hair-raising experiments have led to a grey-streaked beard.''<br>See ingame
+Piggsbury Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Piggsbury Beard'''<br>''Wilson takes great pride in the hairs on his chinny chin chin.''<br>See ingame
+Gladiator Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Gladiator Beard'''<br>''Wilson's got the chops for fighting in the ring... the mutton chops, anyway.''<br>See ingame
+Roseate Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Roseate Beard'''<br>''Wilson picks flowery facial accessories when he's feeling pastoral.''<br>See ingame
+Snowfallen Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Snowfallen Beard'''<br>''It's hard for Wilson to arctic-ulate how much he loves his beard.''<br>See ingame
+Verdant Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Verdant Beard'''<br>''What is a beard if not a topiary for your face?''<br>See ingame
+Victorian Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Victorian Beard'''<br>''Fashionable facial hair for gentleman scientist types.''<br>See ingame
+Mad Science Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Mad Science Beard'''<br>''The shock of white is the result of one of Wilson's more electrifying experiments.''<br>See ingame
+Magmatic Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Magmatic Beard'''<br>''A sizzling 'stache and beard to match!''<br>See ingame
+Holly Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Holly Beard'''<br>''Wilson is berry proud of his holiday beard.''<br>See ingame
+Moonbound Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Moonbound Beard'''<br>''The awe-inspiring wonders of space pale in comparison to Wilson's beard.''<br>See ingame
+Barber Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Barber Beard'''<br>''Somehow, even in the wilderness, Wilson manages to maintain a neatly trimmed beard and a waxed moustache.''<br>See ingame
+</gallery>
+
+ Webber Skins 
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Silky Formal Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Formal Beard'''<br>''It's quite difficult to keep webs nice and tidy, but Webber does his best.''<br>See ingame
+Silky Survivor Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Survivor Beard'''<br>''These scraggly web strands have seen better days.''<br>See ingame
+Silky Triumphant Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Triumphant Beard'''<br>''Every time Webber tries to devilishly twirl his moustache, the webs stick to his fingers.''<br>See ingame
+Silky Webilisk Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Webilisk Beard'''<br>''This webbed beard's just batty!''<br>See ingame
+Silky Gladiator Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Gladiator Beard'''<br>''Bright coloring is nature's way of saying "stay away!"''<br>See ingame
+Silky Roseate Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Roseate Beard'''<br>''It's so much easier to stop and smell the roses when they're stuck to your face.''<br>See ingame
+Silky Snowfallen Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Snowfallen Beard'''<br>''This spider silk is as white and fluffy as new-fallen snow.''<br>See ingame
+Silky Verdant Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Verdant Beard'''<br>''Webber's beard is naturally stylish.''<br>See ingame
+Silky Victorian Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Victorian Beard'''<br>''It takes time to cultivate a respectable web beard.''<br>See ingame
+Silky Rebel Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Rebel Beard'''<br>''A look for only the most webellious spiders.''<br>See ingame
+Silky Magmatic Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Magmatic Beard'''<br>''It's a good thing this webbing doesn't seem to be flammable.''<br>See ingame
+Silky El Tigre Cub Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky El Tigre Cub Beard'''<br>''Where does the silky fur end and the silky beard begin?''<br>See ingame
+Silky Moonbound Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Moonbound Beard'''<br>''The moonglass threads are fine enough to be spun into a silky soft beard.''<br>See ingame
+Silky Farmspider Beard Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Silky Farmspider Beard'''<br>''Webber always wanted a beard just like his father's.''<br>See ingame
+</gallery>
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+RWP 278 Beards Skins Concept Art.png|Beard skins concept art from ''Rhymes With Play'' #278.
+</gallery>

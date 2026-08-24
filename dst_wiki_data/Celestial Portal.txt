@@ -1,0 +1,37 @@
+# Celestial Portal
+
+The '''Celestial Portal''' is constructed by using the Portal Paraphernalia on the Florid Postern, and adding a Purple Moonlens and twenty Moon Rocks to it. Items can be added incrementally, and adding more than what is required will cause the excess to fall to the ground. Items committed cannot be removed.
+
+When offered a Moon Rock Idol, the Celestial Portal will send the player back to the Character selection screen. When leaving the world, all items in the player's Inventory will be dropped automatically. Upon choosing a new character, the player will be transported back to the same world, keeping their Day count and Map exploration progress, along with any prototyped Crafting recipes and any adopted Critters.
+
+Additionally, the Celestial Portal serves the same functions as the Florid Postern. It still marks the server's spawn point, and, if the server is set to Endless Mode, it can be used by Ghost Characters to resurrect at a cost of 25% of their maximum Health (this penalty can be reversed by using Booster Shots).
+
+  Tips 
+* Players should not build a Celestial Portal in the Caves since it does not work as it should down there.
+
+  Trivia 
+* When it was first introduced in the Celestial Update, changing characters at the Portal used to reset the player's map, day count, and crafting recipes. This is no longer the case as of update 288118.
+** It should be noted that, since Wickerbottom is able to craft Science Items with a lower tier Crafting Station than other Characters from the start, she never properly "learns" those recipes, thus even if the player had crafted any of those recipes, it would appear "locked" when changing from Wickerbottom to another character.
+* The Celestial Portal gives off a small amount of light at night, but is not an appropriate light source to ward off Charlie.
+* The Portal shows different stages of progress based on how close its construction is to being finished.
+* If Woodie offers a Moon Rock Idol to the Portal, Lucy the Axe will turn into a regular Axe when returning as a different character.
+* Using the Celestial Portal to switch character resets Touch Stone usage.
+*The 'eye' of the portal resembles the awakened Alter.
+* Each character has a unique quote before the game returns to the character selection screen.
+
+
+
+  Gallery 
+<gallery hideaddbutton="true" captionalign="center">
+Giphydst1.gif|Wendy working on the Portal's construction.
+Portal Construction Stages.png|The Three Stages of the construction.
+Moonidol.JPG|WX-78 offering a Moon Rock Idol to the Portal.
+Celestial Glowing Demonstration.png|The Celestial Portal glowing in the dark.
+Celestial Portal Promo Image.jpg|The Celestial Portal in a promotional image for its debut, from ''Rhymes with Play'' #208.
+</gallery>
+__NOTOC__
+vi:Cổng Thiên Thể
+pt:Celestial_Portal
+Category:Structures
+Category:Light Sources
+Category:Resurrection

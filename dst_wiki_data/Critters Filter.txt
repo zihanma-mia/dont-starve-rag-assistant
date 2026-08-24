@@ -1,0 +1,26 @@
+# Critters Filter
+
+thumb|96px|Filter Icon
+'''Critters''' is a filter in the crafting menu for ''Don't Starve Together'', introduced in ''A New Reign''. It allows the players to adopt Critter Mobs using the Rock Den. Similar to the Ancient Tab and the Ancient Pseudoscience Station, Critters cannot be prototyped and then made on the go in the future; in order to adopt or abandon a mob under this Filter, the player must always be near the Rock Den.
+
+ Craftable Mobs 
+
+
+
+
+
+
+
+
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Icon Critters Old.png|An earlier version of the Critters Tab icon.
+Icon Critters.png|Old Critters Tab Icon.
+</gallery>
+
+
+__NOTOC__
+Category:A New Reign

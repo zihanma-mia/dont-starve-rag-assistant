@@ -1,0 +1,165 @@
+# Battle Songs
+
+'''Battle Songs''' are ten Wigfrid-exclusive items craftable in the Survivor Items Filter in ''Don't Starve Together''. They can be used to give nearby players boosts to their abilities when her Inspiration meter goes up, and others can be used for an instant effect at the cost of Inspiration. They're not destroyed on use. Attempting to sing a Battle Song without an effect slot free or enough Inspiration to cast the instant effect will result in a special animation being played. The effects are cumulative if several Wigfrid players sing the same song.
+
+ Weaponized Warble 
+
+|tier = 0
+|perk = Weapon durability drains 25% slower
+|burnTime = 15/7.5 sec
+|stack = Does not stack
+|dst = 1
+|spawnCode = "battlesong_durability"
+}}
+
+The '''Weaponized Warble''' reduces weapon durability drain by 25% while active. It can be crafted using 1 Papyrus, 1 Feather Pencil, and 1 Sewing Kit.
+
+
+
+ Heartrending Ballad 
+
+|tier = 0
+|burnTime = 15/7.5 sec
+|perk = Grants +1  per attack for nearby players.<br />Grants +0.5  per attack for Wigfrid players.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "battlesong_healthgain"
+}}
+
+The '''Heartrending Ballad''' grants extra healing to nearby players when fighting mobs. It can be crafted using 1 Papyrus, 1 Feather Pencil, and 1 Life Giving Amulet.
+
+It grants +1  per hit for players other than Wigfrid, but only +0.5  for Wigfrid players.
+
+
+
+ Clear Minded Cadenza 
+
+|tier = 0
+|perk = +1  per hit landed on enemies.
+|burnTime = 15/7.5 sec
+|stack = Does not stack
+|dst = 1
+|spawnCode = "battlesong_sanitygain"
+}}
+
+The '''Clear Minded Cadenza''' gives an extra sanity point per hit landed on enemies. It can be crafted using 1 Papyrus, 1 Feather Pencil, and 1 Moon Moth Wings.
+
+
+
+ Bel Canto of Courage 
+
+|tier = 0
+|perk = Halves negative sanity drain auras.
+|burnTime = 15/7.5 sec
+|stack = Does not stack
+|dst = 1
+|spawnCode = "battlesong_sanityaura"
+}}
+
+The '''Bel Canto of Courage''' halves sanity drain auras. This will also halve sanity gain from auras converted by the Bee Queen Crown. It can be crafted using 1 Papyrus, 1 Feather Pencil, and 1 Thulecite Medallion.
+
+
+ Fireproof Falsetto 
+
+|tier = 0
+|perk = Grants immunity to fire damage.
+|burnTime = 15/7.5 sec
+|stack = Does not stack
+|dst = 1
+|spawnCode = "battlesong_fireresistance"
+}}
+
+The '''Fireproof Falsetto''' provides immunity to fire damage. It can be crafted using 1 Papyrus, 1 Feather Pencil, and 1 Spittlefish.
+
+
+ Rude Interlude 
+
+|tier = 0
+|perk = Taunt nearby enemies.
+|burnTime = 15/7.5 sec
+|stack = Does not stack
+|dst = 1
+|spawnCode = "battlesong_instant_taunt"
+}}
+
+The '''Rude Interlude''' draws attention of nearby enemies towards Wigfrid, turning them hostile. It's an instant effect song, so it costs 16 Inspiration to sing. It can be crafted using 1 Papyrus, 1 Feather Pencil, and 1 Toma Root.
+
+
+ Startling Soliloquy 
+
+|tier = 0
+|perk = Makes nearby enemies panic.
+|burnTime = 15/7.5 sec
+|stack = Does not stack
+|dst = 1
+|spawnCode = "battlesong_instant_panic"
+}}
+
+The '''Startling Soliloquy''' makes nearby enemies panic for 6 seconds. It's an instant effect song, so it costs 16 Inspiration to sing. It can be crafted using 1 Papyrus, 1 Feather Pencil, and 1 Purple Gem.
+
+ Warrior's Reprise 
+
+|skill = 
+|tier = 0
+|perk = Revive up to 2 nearby Ghost Players.
+|burnTime = 15/7.5 sec
+|stack = Does not stack
+|dst = 1
+|scrapbook = Revive nearby allied players.<br><br>This is a Battle Stinger as it completes in an instant.
+|spawnCode = "battlesong_instant_revive"
+}}
+
+The '''Warrior's Reprise''' revives up to two nearby Ghost Players at once. It can be crafted using 1 Papyrus, 1 Feather Pencil and 3 Down Feathers after the Encore skill is unlocked.
+
+ Enlightened Lullaby 
+
+|skill = 
+|tier = 0
+|perk = 10% less damage from Lunar Aligned mobs.<br>5% bonus damage to Shadow Aligned mobs.
+|burnTime = 15/7.5 sec
+|stack = Does not stack
+|dst = 1
+|scrapbook = Wigfrid and nearby allies take 10% less damage from Lunar Aligned enemies and deal 5% bonus damage to Shadow Aligned enemies.<br><br>This is a Battle Song. Wigfrid must continue to sing for its benefit.
+|spawnCode = "battlesong_lunaraligned"
+}}
+
+The '''Enlightened Lullaby''' grants Wigfrid and nearby players +10% protection against Lunar Aligned mobs and +5% damage to Shadow Aligned enemies. It can be crafted using 1 Papyrus, 1 Feather Pencil and 3 Pure Brilliance after the Lunar Melodist skill is unlocked.
+
+ Dark Lament 
+
+|filter = 
+|tier = 0
+|perk = 10% less damage from Shadow Aligned mobs.<br>5% bonus damage to Lunar Aligned mobs.
+|burnTime = 15/7.5 sec
+|stack = Does not stack
+|dst = 1
+|scrapbook = Wigfrid and nearby allies take 10% less damage from Shadow Aligned enemies and deal 5% bonus damage to Lunar Aligned enemies.<br><br>This is a Battle Song. Wigfrid must continue to sing for its benefit.
+|spawnCode = "battlesong_shadowaligned"
+}}
+
+The '''Dark Lament''' grants Wigfrid and nearby players +10% protection against Shadow Aligned mobs and +5% damage to Lunar Aligned enemies. It can be crafted using 1 Papyrus, 1 Feather Pencil and 3 Pure Horror after the Shadow Chanteuse skill is unlocked.
+
+  Tips 
+
+* Clear Minded Cadenza and especially Bel Canto of Courage can be very effective at combating enemies with strong Sanity-draining auras, such as Deerclops, Shadow Pieces, or the Ancient Fuelweaver.
+* Rude Interlude can be useful when fighting Bee Queen, Dragonfly, and other bosses that summon backup, allowing Wigfrid to aggro their minions and protect other players.
+* Fireproof Falsetto can protect the team against fires, an enraged Dragonfly, Lavae and Klaus's Red Gem Deer spell.
+* Startling Soliloquy can be helpful to scare off Grumble Bees during the Bee Queen fight or to prevent Klaus's Gem Deer from casting magic for a time.
+* Heartrending Ballad works well with the Bat Bat to leech health every time Wigfrid hits a foe.
+* With Wigfrid's life steal, the Heartrending Ballad, and powerful armor such as a Marble Suit, it is possible to tank even raid bosses such as Dragonfly while staying at constant max health.
+* Weaponized Warble only works for weapons that lose durability by use. It won't affect tools, Darts, the Morning Star, or the Ham Bat. 
+
+  Trivia 
+
+* Warrior's Reprise, Enlightened Lullaby and Dark Lament were introduced in the ''Skill Spotlight: Wigfrid & Willow'' update.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+RWP 278 Battle Songs Concept Art.png| Battle Songs concept art from ''Rhymes With Play'' #278.
+</gallery>
+
+
+vi:Battle Songs
+Category:Character-Specific
+Category:Survivor Items Filter

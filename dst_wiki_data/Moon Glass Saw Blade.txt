@@ -1,0 +1,26 @@
+# Moon Glass Saw Blade
+
+|tier = 19
+|perk = Can be used to upgrade a Sawhorse.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "carpentry_blade_moonglass"
+|scrapbook = Allows a Sawhorse equipped with it to build new things.
+}}
+
+The '''Moon Glass Saw Blade''' is an item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can only be crafted at the Lunar Altars, requiring 6 Moon Shards and 1 Moon Moth. 
+
+  Usage 
+
+The Moon Glass Saw Blade can be installed on a Sawhorse to upgrade it.
+
+It allows the player to use Cut Stone to make stone furniture. It can also be used to cut 15 Rocks into cut stone at once.
+
+  Trivia 
+
+* The Moon Glass Saw Blade was introduced in the ''Depths of Duplicity'' update.
+
+
+
+
+Category:From Beyond

@@ -1,0 +1,66 @@
+# Fruit Medley
+
+'''Fruit Medley''' is a Fruit Food Item cooked in a Crock Pot by combining Fruits with a minimum fruit value of 3.0 (except Dragon Fruit, which will result in Dragonpie). It takes 10 seconds to cook and 6 Days to Spoil.
+
+When consumed, it restores 20 , 25  and 5 .
+
+Unless a Twig is added, the recipe for Fruit Medley may result in Fist Full of Jam instead, as they share the same Crock Pot Priority.
+
+Adding two or more Durians will result in Monster Lasagna unless a Twig is added. Adding Meats or Vegetables will result in Meatballs or Ratatouille respectively.
+
+Being a fruit food item, Wigfrid will not eat it.
+
+  Downloadable Content 
+
+In ''Don't Starve Together'', ''Reign of Giants'', and ''Shipwrecked'', Fruit Medley decreases the perceived temperature by 1 degrees per second for 5 seconds.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', due to their higher priority, adding two or more Bananas will result in Banana Shake, unless Ice is added, which may result in Frozen Banana Daiquiri without giving either Fist Full of Jam or the Fruit Medley. As Figs only have a fruit value of 0.5, they cannot be used to produce Fruit Medley.
+
+  Prerequisites 
+
+* Requires: link=Fruit
+* Excludes: link=Dragon Fruit
+* Excludes: link=Meats
+* Excludes: link=Vegetables
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+ this will result in Frozen Banana Daiquiri instead.
+}}
+
+
+
+  Usage 
+
+
+
+  Tips 
+
+* Since the individual hunger value of most compatible ingredients is higher than Fruit Medley itself, the use of a Twig as filler is highly recommended to avoid accidentally making a Fist Full of Jam.
+*Despite requiring a higher fruit value than Fist Full of Jam, Fist Full of Jam restores more hunger, as such, Fruit Medleys should be made for healing and cooling purposes as opposed to food over Fist Fulls of Jam.
+
+  Bugs 
+
+* Fruit Medley does not exclude Fishes.
+**''Shipwrecked'' DLC introduces food items that have Fish value without any Meat value, such as Fish Morsel and Jellyfish. This causes using a Fish Morsel or Jellyfish in a recipe with fruit to produce a Fruit Medley despite technically containing meat.
+
+
+
+__NOTOC__
+pl:Koktajl owocowy
+fr:Salade de fruits
+Category:Crock Pot Recipes
+Category:Flammable Objects
+Category:Healing
+Category:Perishables
+Category:Sanity Boost
+Category:Cooling

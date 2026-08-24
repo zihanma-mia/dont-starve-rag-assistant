@@ -1,0 +1,40 @@
+# Cowl
+
+The '''Cowl''' is a craftable Hat Item exclusive to the ''Hamlet'' DLC. It is found in the Light Tab, requires two Pig Skins, a Batilisk Wing and a Compass to craft, and an Alchemy Engine to prototype.
+
+It provides the player a sonar-based night vision when worn. Every 5 seconds, it will produce some sonar waves, which will illuminate the player's screen with black-light (very similar to the Moggles), that will allow the player to see the entire screen for a short time. Then, over these 5 seconds, this light will progressively fade away, acting just like it was truly sound-based. Unlike Moggles, this item cannot be refueled, so the player will have to craft a new one once it runs out of durability.
+
+During Humid Season, when worn, fog will not slow down the player, similar in function to the Pith Hat. It also allows the player to wear something in their chest slot, and not suffer the slowing effect. Furthermore it allows the player to see though fog, unlike Moggles.
+
+  Gallery 
+
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Cowl Wilson.png|Wilson wearing a Cowl.
+Cowl Willow.png|Willow wearing a Cowl.
+Cowl Wolfgang.png|Wolfgang wearing a Cowl.
+Cowl Wendy.png|Wendy wearing a Cowl.
+Cowl WX-78.png|WX-78 wearing a Cowl.
+Cowl Wickerbottom.png|Wickerbottom wearing a Cowl.
+Cowl Woodie.png|Woodie wearing a Cowl.
+Cowl Wes.png|Wes wearing a Cowl.
+Cowl Maxwell.png|Maxwell wearing a Cowl.
+Cowl Wagstaff.png|Wagstaff wearing a Cowl.
+Cowl Wigfrid.png|Wigfrid wearing a Cowl.
+Cowl Webber.png|Webber wearing a Cowl.
+Cowl Walani.png|Walani wearing a Cowl.
+Cowl Warly.png|Warly wearing a Cowl.
+Cowl Wilbur.png|Wilbur wearing a Cowl.
+Cowl Woodlegs.png|Woodlegs wearing a Cowl.
+Cowl Wilba.png|Wilba wearing a Cowl.
+Cowl Wormwood.png|Wormwood wearing a Cowl.
+Cowl Wheeler.png|Wheeler wearing a Cowl.
+</gallery>
+
+<gallery captionalign="center" hideaddbutton="true">
+Wilba Cowl.jpg|Wilba wearing a Cowl.
+</gallery>
+
+
+vi:Cowl
+Category:Hats
+Category:Light Tab

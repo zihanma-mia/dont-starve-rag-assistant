@@ -1,0 +1,15 @@
+# Mud Biome
+
+<br/>
+|name = Mud
+|occasional=32px|link=Rabbit Hutch
+}}
+The Mud Biome (or 'Muddy Light Bulb Biome') is a Cave biome characterized by Mud Turf, Tall Stalagmites, the Nightmare Werepig, and an abundance of Light Flowers.  A comment in `mud.lua` reads, "Mud and spikes form the center of the cave.  Light plants, ferns, slurtles, and cave spikes."  There are occasional clusters of Slurtle Mounds or Mysterious Plants.  Two separate Rabbit Hermit homesteads are found here and are the only Cave Lights in the Mud biome and are typically the closest cave lights to the Ruins.
+
+The Mud Biome forms the backbone of the caves map, connecting to all the other cave biomes via Rocky Turf passages, and also to the Lichen Meadow of the Wilds which begins the Ruins.  The Wilds also has mud turf, but the Mud biome never has Lichen, Splumonkey Pods, or Nightmare Fissures.  The Wilds never has Stalagmites and Light Flowers are few and widely spaced.  The Mud Biome also connects to (or surrounds) two of the three Toadstool arenas, though one arena usually spawns in its own separate Guano Turf room off the Green Mushtree Forest.
+
+The Mud Biome is sprawling, with one or more large mud rooms and many little mud rooms separated from the main biome by passages, or even interspersed with rooms of other biomes.  Hutch is often found here, often in one of the isolated rooms.
+
+
+
+Category:Biomes

@@ -1,0 +1,52 @@
+# Eel
+
+()
+|spawnCode1  = "eel"
+|spawnCode2  = "eel_cooked"}}
+
+'''Eel''' is a Meat food item similar to Fish and can be fished in Wilds Ponds found in the Ruins and Ponds in the Toadstool setpiece. Drying an Eel on a Drying Rack will produce Small Jerky. It can also be used to replace Fish as a prerequisite in Crock Pot recipes.
+
+Trading one Eel with the Pig King will yield five Gold Nuggets, while all other meat items yield one nugget.
+
+Eels can be used for obtaining a large amount of gold in a relatively short amount of time via the Pig King, although by the time the player receives a large amount of Eels, they would have almost no need for gold requiring items.
+
+However the ability to make [https://dontstarve.fandom.com/wiki/Surf_%27n%27_Turf Surf 'n' Turf] while exploring the ruins can keep you fed and sane indefinitely. 
+__NOTOC__
+ Cooked Eel 
+
+'''Cooked Eel''' is obtained from cooking an Eel at a Campfire, Fire Pit, or Dwarf Star. It can be used to cook Fishsticks and Fish Tacos or as a filler in a Crock Pot. Like other cooked foods, it cannot be dried on the Drying Rack.
+
+  Live Eel
+ ()
+|spawnCode = "pondeel"
+|foodValue =  &times;1  &times;0.5
+}}
+In ''Don't Starve Together'', '''Live Eel''' are caught from Cave Pond instead of Eel. They drop ''Eel'' when killed or when spoiling, and ''Cooked Eel'' when cooked. They can be placed in the Fish Scale-O-Matic.
+
+  Usage 
+
+
+
+
+
+
+
+ Trivia 
+
+* Eels were added to Wilds Ponds in the ''Moderately Friendly Update''. Previously, Wilds Ponds used to produce Fish.
+* Warly's quote, "Anguille", is the French name for the European Eel.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+EelandWilson.png|A living Eel.
+EelDead.png|A dead Eel.
+Maxwell and Eel.png|Maxwell reeling in an Eel.
+</gallery>
+
+Category:Food
+Category:Healing
+Category:Items
+Category:Meats
+Category:Perishables
+Category:Non-Flammable
+Category:Fishes

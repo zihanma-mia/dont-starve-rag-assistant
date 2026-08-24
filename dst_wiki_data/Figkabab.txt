@@ -1,0 +1,42 @@
+# Figkabab
+
+'''Figkabab''' is a Meat Food Item exclusive to ''Don't Starve Together'', introduced in the Waterlogged update. It is made by combining a Fig, 1.0 Meat and a Twig in the Crock Pot. It takes 20 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 20 , 37.5  and 10 , and increases the player's perceived temperature by 1 degree per second for 15 seconds.
+
+The recipe does not exclude more Twigs or other Inedibles. Adding more than 1 Monster Food will result in Wet Goop. Due to its high priority most other meat combinations will result in Figkabob nevertheless, overtaking Fishsticks and Leafy Meatloaf. Using a Koalefant Trunk will create a Fig-Stuffed Trunk.
+
+  Prerequisites 
+
+*Requires: link=Figs
+*Requires: link=Meats
+*Requires: link=Twigs
+
+  Recipe 
+
+
+
+Examples
+
+
+
+
+
+
+  Trivia 
+
+*This is the fifth skewered dish in ''Don't Starve Together'' after Kabobs, Melonsicles, Banana Pops, and Fancy Spiralled Tubers.
+*Its name is a portmanteau of Fig and Kebab, latter being the umbrella term for many meat based dishes originating from Middle East and the surrounding area. The dish is specifically based on shish kebab, a meal where small pieces of meat are cut and grilled on a skewer. Traditionally, figs aren't used in shish kebabs. However, other vegetables such peppers, tomatoes or eggplants can be grilled together with the meats on the skewer, constituting the inspiration for this dish. Additionally, figs are sometimes grilled by themselves in several Mediterranean cuisines to enhance their sweet taste.
+*Despite being based on the same dish, Kabobs and Figkababs are spelled differently. 
+**Both spellings go against the commonly used English word for the Middle Eastern originated dish: [https://en.wikipedia.org/wiki/Kebab Kebab].
+
+
+vi: Figkabab
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Warmth
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

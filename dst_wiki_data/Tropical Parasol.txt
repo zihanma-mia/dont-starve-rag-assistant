@@ -1,0 +1,26 @@
+# Tropical Parasol
+
+|stack = Does not stack
+|description = Posh & portable tropical protection.}}
+
+The '''Tropical Parasol''' is the ''Shipwrecked'' version of the Pretty Parasol. It is also found in the Survival Tab, is always available to craft, but instead of using Cut Grass, it requires 3 Palm Leaves to craft. Similar to the Pretty Parasol, it is an easier to craft replacement for the Umbrella.
+
+While equipped, it provides protection against Wetness and Overheating, and slowly restores Sanity. After it is crafted, it will slowly perish over time whether or not it is equipped. Unlike the Pretty Parasol, it cannot be used as Fuel.
+
+There is a chance to acquire this item while spending Dubloons at the Slot Machine.
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Tropical Parasol wielded by Wilson screenshot.jpg|Wilson holding a Tropical Parasol.
+DroppedTropicalParasol.png|A Tropical Parasol dropped on the ground.
+</gallery>
+
+
+Category:Equipable Items
+Category:Sanity Boost
+Category:Water Resistant
+Category:Perishables
+Category:Science
+Category:Survival Tab
+Category:Flammable Objects

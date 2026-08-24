@@ -1,0 +1,52 @@
+# Pure Brilliance
+
+|stack = 40
+|ingredient1 = Infused Moon Shard
+|multiplier1 = 3 ( only)
+|drops = ×2, ×0-1
+×2,×1-2,×1-2
+|skill = 
+|dst = 1
+|spawnCode = "purebrilliance"
+}}
+
+'''Pure Brilliance''' is an item added in From Beyond. It can be obtained from a Ryftstal that appears after opening a Lunar Rift, or from defeating the Crystal Deerclops, Armored Bearger or Possessed Varg. Used in Brightsmithy recipes.
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+vi:Pure Brilliance
+Category:From Beyond
+Category:Resources

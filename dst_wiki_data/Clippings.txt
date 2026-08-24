@@ -1,0 +1,31 @@
+# Clippings
+
+) / &times;1 ()'''
+|stack = 40
+|spawnCode = "clippings"}}
+
+'''Clippings''' are Food Items exclusive to the ''Hamlet'' DLC. They are acquired by trimming Hedges in the Pig City. Clippings can be gathered by using the Razor or Shears. The Razor yields one Clipping while the Shears yield two, but the Razor has infinite durability while the Shears only have twenty uses. 
+
+As with other Foods, Pigs will eat Clippings if left on the ground, producing Manure similar to Vegetables and other plant based edibles.
+
+ Usage 
+Clippings can be sold to the Shopkeep for 1 Oinc each. There is no limit to how many the player can sell per day. They can also be used to craft several variations of Hedges using the Key to the City.
+
+
+
+
+
+
+  Tips 
+* Clippings can be eaten to gain a small amount of Hunger. However they never spoil, so they can make for a good emergency source of food. A full stack of Clippings will take some time to eat but will restore 40  and 188 .
+*Clippings are good to sell for lots of quick Oincs, but if one need manure for farms, fuel, and fertilization, one can drop some Clippings on the floor, Pigs will eat them and produce Manure which one can then pick up for one Oinc each.
+
+  Trivia 
+* The Clippings might be leaves from Ilex paraguariensis, a plant used in urban landscaping. In some South American countries, people use it as an inexpensive substitute for tea.
+* It could also be basil leaves, which are commonly used as a spice for cuisines.
+
+
+vi:Lá Xén
+Category:Food
+Category:Healing
+Category:Fuel

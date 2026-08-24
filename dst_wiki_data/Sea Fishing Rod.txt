@@ -1,0 +1,54 @@
+# Sea Fishing Rod
+
+|tier = 1
+|damage = 
+|perk = Allows the player to catch Ocean Fishes.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "oceanfishingrod"
+}}
+
+The '''Sea Fishing Rod''' is an Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+The Sea Fishing Rod can be used to fish Ocean Fishes, Wobster, Lunar Wobster and Ocean Debris. It has two inventory slots: one is for Floats to improve the casting range and accuracy, and the other slot is for Lures to improve the attractiveness towards Ocean Fishes. The Sea Fishing Rod cannot be used to catch Freshwater Fish or Live Eel at a Pond.
+
+  Usage 
+
+# First, the player baits the Lure on the Sea Fishing Rod with a Berry or a Seed (The lure is technically optional, but without it the player will have a harder time).
+# It is optional to also put a Float on the Sea Fishing Rod, such as a Twig, to help with casting range and accuracy.
+# The player must find dark shadows of Ocean Fish swimming in the water along the coastline of the mainland. This will be a spawn point for a variety of small Ocean Fish.
+# The player can then cast the line into the water near where the shadows of the fish are.
+# The player waits for the fish to bite; when it happens, set hook.
+# Now it's time for the reeling mini-game: fight the fish and bring it in.
+#*The player must pay attention to the Sea Fishing Rod. If it is angled low in the water or angled in the middle between low and high, the player must keep reeling the rod in and the fish will come towards the player. If the fishing rod is angled high and the player's character appears to be struggling to keep the fish from swimming away, the player must stop reeling and wait until the rod lowers, then keep reeling in the fish. If the player keeps reeling when the Sea Fishing Rod is angled high, the line will snap, causing the Lure and Float to disappear. If the player stops reeling when the Sea Fishing Rod is angled low, then the fish will get away.
+#* For more advanced fishing tricks: After setting hook to any fish, the fish will always start fighting, in which case, the player should not click the reel button at all. Whenever the fish is swimming towards the player, they should start reeling as much as possible until the fish is starting to fight back, and then stop.
+# Once successful, the fish will pop up and land near the player's character.
+
+To catch bigger Ocean Fish in the deep ocean, the player can follow these steps again but on a boat and with the usage of more advanced Lures and Floats made from a Tackle Receptacle.
+
+ Skins 
+
+Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Hotline Fishing Rod Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>Hotline Fishing Rod'''<br>''Give em' the ol' hook n' cook.''<br>See ingame
+Ice Fishing Rod Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Ice Fishing Rod'''<br>''Try not to catch a cold.''<br>See ingame
+</gallery>
+
+  Trivia 
+
+* The Sea Fishing Rod was introduced in the ''Hook, Line, and Inker'' update.
+* The Sea Fishing Rod is similar to an Unimplemented Feature, the Big Fishing Rod, which was intended to let players catch better fish.
+
+  Gallery 
+
+<gallery hideaddbutton="true">
+DST Hook Line and Inker Trailer Wilson.png|The Sea Fishing Rod as seen in the ''Hook, Line, and Inker'' trailer.
+</gallery>
+
+
+vi:Sea Fishing Rod
+Category:Tools Filter
+Category:Fishing Filter
+Category:Return of Them
+Category:Equipable Items
+__NOTOC__

@@ -1,0 +1,24 @@
+# Ancient Wall
+
+|resources = 
+|renew = No
+|spawnCode = "wall_pig_ruins"
+}}
+
+The '''Ancient Wall''' is a type of wall introduced in the ''Hamlet'' DLC. They can only be found near the Fountain of Youth and in Wormwood's starting area. When hammered, Ancient Walls will drop one or two Rocks depending on their health. They can be repaired with Rocks.
+
+  Trivia 
+
+* The game files have the Ancient Wall as an item. However, it is impossible to get it in the game.
+
+  Gallery 
+
+<gallery widths="100">
+Ancient Wall Item.png|Unused texture for an Ancient Wall item.
+</gallery>
+
+
+
+vi:Tường Cổ Đại
+Category:Naturally Spawning Objects
+Category:Non-Flammable

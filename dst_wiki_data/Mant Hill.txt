@@ -1,0 +1,39 @@
+# Mant Hill
+
+|renew = Cannot be destroyed
+|biome = Deep Rainforest
+|spawnCode = "anthill"
+}}
+
+
+'''Mant Hills''' are structures exclusive to the ''Hamlet'' DLC which are found in the Deep Rainforest biome. By default, three Mant Hill entrances are generated on the starting island.
+
+On the outside, a Mant Hill entrance resembles a large nest with a hole in the center where the player can enter. On the inside, the Mant Hill consists of a series of tunnels that go from room to room, similar to the Ancient Pig Ruins. Each Mant Hill is connected to the two others via the underground rooms.
+
+The various rooms may contain Lamps, Giant Grubs, Honey Chests, Stalagmites, or Antcomb Homes (where the Mants spawn as larvae). All of these structures can be hammered or mined, though they are not renewable. Mants will not become aggressive upon mining/hammering these structures. The Queen Womant Den entrance is also to be found in here with multiple Warrior Mants guarding it.
+
+When being inside Mant Hills, there is no loss of Sanity in darkness. Mant Hills spawn up to 4 Mants. Each killed Mant take 120 seconds to regen and 30 seconds to release.
+
+  Pathways 
+Each room has 4 walls. On each of these 4 walls there may, or may not be a Door, leading to another similar room. If two rooms are interconnected, the World Map will signal this by a two-way arrow (notice that the Map will only reveal rooms that have already been visited).
+
+Periodically, earthquake-like rumbling will occur, causing many passageways in the Mant Hill to change place, including those in the room the player is standing in. After an earthquake, passageways signaling two previously interconnected rooms will display a "?" instead of the two-ways arrow, signaling that it may have changed. If that room is re-entered, the "?" will either change back into an arrow, or disappear. The exits, however, will never change position and the player will never be unable to reach one.
+
+
+  Bugs 
+*Trying to spawn a Mant hill manually with the console command will crash the game. The bug reporting window will state: "THIS ROOM ALREADY EXISTS".
+*Dying in a different world (any of the three DLC realms, as well as caves, ruins, and the volcano) and respawning from a Meat Effigy or Magic Flower that was placed inside any Hamlet DLC interior (Slanty Shanty etc.) will cause the player to be respawned out in the void of the world holding the respawn structure. It is recommended to use the command c_warp("''prefab''") to teleport the character back into the world, as walking back in can be problematic for world types such as Shipwrecked.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Mant born.gif|A Mant larvae spawning from an Antcomb Home.
+Queen Womant den entrance.PNG|Entrance to Queen Womant den.
+Mant Hill map.PNG|Example map of a fully explored Mant Hill.
+Ant cave floor.png|Ant cave floor.
+Ant cave wall.png|Ant cave wall
+</gallery>
+
+
+vi:Mant Hill
+Category:Naturally Spawning Objects
+Category:Interiors

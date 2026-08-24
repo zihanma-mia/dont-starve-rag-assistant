@@ -1,0 +1,61 @@
+# Trail Mix
+
+)
+|sanityRestored = 5
+|cooktime = 10 sec
+|priority = 10
+|spoil = 15 Days
+}}
+
+'''Trail Mix''' is a Fruit Food Item introduced in the ''Reign of Giants'' DLC. It is cooked in a Crock Pot by combining 1 Roasted Birchnut, 1 Berry, and 1 Fruit. It takes 10 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 30 , 12.5  and 5 .
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Trail Mix can be made with raw Birchnuts.
+
+It is also the Favorite Food of Walter, for whom it restores 27.5  instead of 12.5.
+
+  Prerequisites 
+
+* Requires: link=Roasted Birchnut (link=Birchnut )
+* Requires: link=Berries link=Juicy Berries
+* Requires: link=Fruit
+* Excludes: link=Meats
+* Excludes: link=Vegetables
+* Excludes: link=Eggs
+* Excludes: link=Dairy product
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+  Usage 
+
+
+
+
+  Tips 
+
+* Trail Mix is one of the cheapest healing dishes that can be made, restoring more Health than its components, making it a useful early game healing item.  However, it restores less total Hunger than its individual ingredients, even for Walter.
+* Trail Mix is one of the better healing items for Beefalo, for whom it restores 120 health (due to their 4x food health multiplier). It can be made earlier in the game than Dragonpie and lasts longer than Beefalo Treats (15 days vs. 10).
+
+
+
+fr:Mélange montagnard
+Category:Items
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Crock Pot Recipes
+Category:Perishables
+__NOTOC__

@@ -1,0 +1,33 @@
+# Hot Dragon Chili Salad
+
+The '''Hot Dragon Chili Salad''' is a ''Don't Starve Together'' and Warly specific Food item cooked in the Portable Crock Pot by combining one Dragon Fruit, one Pepper, and two fillers.
+
+Using two Twigs as filler will result in Dragon Pie while using meat will result in Meatballs. Attempting to cook a Hot Dragon Chili Salad in a regular Crock Pot will result in Dragon Pie.
+
+Consuming a Hot Dragon Chili Salad keeps player temperature up to 40° above ambient temperature for 5 minutes. However, it does not make player immune to being frozen over by Deerclops, Blue Hounds or Ice Staffs. 
+
+ Prerequisites 
+* Requires: link=Dragon Fruit
+* Requires:link=Pepper
+* Excludes:link=Eggs
+* Excludes: link=Inedibles
+* Excludes:link=Meats
+
+  Recipe 
+
+
+ Examples 
+
+
+
+
+
+
+
+Category:Portable Crock Pot Recipes
+Category:Character-Specific
+Category:Perishables
+Category:Health Loss
+Category:Sanity Boost
+Category:Warmth
+zh:辣龙椒沙拉

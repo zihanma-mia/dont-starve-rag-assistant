@@ -1,0 +1,37 @@
+# Naked Mole Bat Burrow
+
+|biome = Lunar Grotto
+|spawnCode = "molebathill"
+|tool = 
+|resources =       
+}}
+
+The '''Naked Mole Bat Burrow''' is a naturally spawning object that is exclusive to ''Don't Starve Together'', appearing in the Lunar Grotto. It is made by Naked Mole Bats when they go to sleep.
+
+It can be dug with a Shovel to drop 2 items among:
+{| class="article-table" cellspacing="1" cellpadding="1" border="0"
+|-
+! scope="col" |Item
+! scope="col" |Chance
+|-
+| || 42.6%
+|-
+|  || 42.6%
+|-
+|  || 6.4%
+|-
+|  || 4.3%
+|-
+|  || 2.1% 
+|-
+|  || 1.3%
+|-
+| || 0.9%
+|}
+
+ Trivia 
+* The Naked Mole Bat Burrow was introduced in the ''Forgotten Knowledge'' update.
+
+
+Category:Return of Them
+Vi:Naked Mole Bat

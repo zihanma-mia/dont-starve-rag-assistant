@@ -1,0 +1,31 @@
+# Limpet Rock
+
+|resources =  <br/>   ()
+|renew = No
+|biome = Beach
+}}
+
+'''Limpet Rocks''' are a naturally spawning objects in the ''Shipwrecked'' DLC. They are common in Beach biomes and yield one Limpets each. They can be also mined for Rocks and Flint. If the player does not mine them, they will replenish themselves over 3 days, making them a good food source.
+
+During Hurricane Season, Seagulls will visit land and pick Limpet Rocks for food. During Dry Season, Limpet Rocks can wither, thus stopping Limpet generation. The player must then apply Seaweed to the Limpet Rock for it to begin producing Limpets again during Dry Season.
+
+  Trivia 
+* Picked and withered Limpet Rocks have special examinations.
+
+
+
+  Bugs 
+* Limpets Rocks are always targeted automatically by a working Ice Flingomatic.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+LimpetsRock.png|Limpet Rocks.
+Limpet Rock Seagulls.PNG|A Seagull picking a Limpet Rock.
+Limpet Rock Withered.PNG|Walani next to a withered Limpet Rock in Dry Season.
+</gallery>
+
+
+Category:Mineable Objects
+Category:Resources
+Category:Non-Renewable
+Category:Non-Flammable

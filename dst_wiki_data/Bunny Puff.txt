@@ -1,0 +1,33 @@
+# Bunny Puff
+
+(25%), (, )
+|spawnCode = "manrabbit_tail"}}
+
+
+A '''Bunny Puff''' can be obtained by killing a Bunnyman or by deconstructing a Rabbit Hutch underground with a Hammer or Deconstruction Staff. Bunny Puffs are not dropped by Rabbits.
+
+Bunny Puffs are used to create the Fur Roll and the Rabbit Hutch. They can also be traded to the Pig King for two Gold Nuggets each and fed to Pigs to befriend them. Pigs, Hounds, and Spiders will eat Bunny Puffs on the ground.
+
+ Usage
+
+
+
+
+
+ Trivia
+* In the game files, Bunny Puff is listed as a Food, but it is also listed as "HORRIBLE", which is why it is inedible for players.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+SpiderEatingBunnyPuff.png|A Spider eating a Bunny Puff off the ground.
+PigEatingBunnyPuff.png|A Pig eating a Bunny Puff off the ground.
+</gallery>
+
+
+vi:Bunny Puff
+pl:Króliczy kłębek
+ru:Заячий хвост
+Category:Items
+Category:Flammable Objects
+Category:Resources
+Category:Meats

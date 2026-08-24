@@ -1,0 +1,24 @@
+# Lunar Wobster
+
+|spoil = 4 days
+|drops = ×1
+|tool = 
+|spawnCode = "wobster_moonglass"<br/>"wobster_moonglass_land"
+}}
+
+The '''Lunar Wobster''' is a Mob exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. Lunar Wobsters spawn from Moon Glass Mound during Dusk and Night.
+
+They behave mostly like Ocean Fishes, they can be caught with a Sea Fishing Rod and weigh between 112.06, 224.12.
+
+Unlike a Wobster, the Lunar Wobster cannot be eaten or cooked, but rather, they yield 1 Moon Shard when killed.
+
+  Trivia 
+
+* The Lunar Wobster was introduced in the ''She Sells Sea Shells'' update.
+
+
+
+vi:Lunar Wobster
+Category:Return of Them
+Category:Ocean
+zh:月光龙虾

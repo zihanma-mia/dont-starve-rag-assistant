@@ -1,0 +1,110 @@
+# Sealnado
+
+|spawnCode = "twister"
+|health = 3000
+|damage = 75 (Melee)<br>250 (AoE)
+|attackPeriod = 3
+|attackRange = 6 (Melee)<br>15 (AoE)<br>30 (AoE against player)
+|walkSpeed = 5 (Calm), 8 (Angry)
+|runSpeed = 13
+|sanityaura = 
+|specialAbility = AoE attacks, and can travel both on land and in the sea.
+}}
+
+'''Sealnado''', also known as the '''Twister''', is a Boss Monster introduced in the ''Shipwrecked'' DLC. It spawns during the Hurricane Season. Before its arrival, wind noises will be heard and the characters will quote about an incoming Giant. It can't be put to sleep, frozen or set on Fire. Toothtraps, fleshy bulbs are not effective, it will pull them in and throw them around effectively disarming them. Sealnado receives 34 additional damage when attacked with a Cutlass Supreme. Easiest way to deal with it is fighting it straight up or avoiding it until it despawns. Make sure to have enough armour, healing and sanity healing items. A single cutlass has about 4-5 times the durability needed, but it might be prudent to keep an extra one in a chest as the boss can disarm you and picking the weapon up from the ground can prove tricky. Defeating the boss in the Tornado form will drop Turbine Blades and reveal its true form.
+__TOC__
+
+Seal
+'''&times;4''' (if killed)<br> (either killed or spared)
+|spawnCode = "twister_seal"
+|health = 10
+}}
+
+The '''Seal''' is a passive mob and poses no threat to the player. Killing the seal form will drop 4 Meats and a Magic Seal, and adds 50 points of naughtiness which immediately spawns Krampus.
+
+If the player refuses to kill the Sealnado in its seal form, it will disappear once the player leaves the approximate vicinity of the seal. When it disappears, it will leave behind a Magic Seal. This choice allows obtaining the Magic Seal without having to face Krampus; however, the Meat reward will be unobtainable.
+
+  Behavior 
+
+The Sealnado generally has two patterns: punch and twister. Initially, the Sealnado twister AoE attack can be done as one of the first couple attacks during encounter. Sealnado will throw about 3-6 Sealnado punches between each twister attack.
+
+Sealnado will absorb nearby items continuously. However, it will drop a few when attacked.
+
+Sealnado will create a large twister AoE attack around its area. On land, the twister sucks up the player, causes 250 damage, drains 33 sanity, and absorbs a couple of the player's items. On the Ocean, Sealnado's twister will instead draw in Common Waves inward, and then releases Big Waves outward.
+
+Sealnado will try to go off-screen to despawn once Monsoon season arrives.
+
+When defeated, Sealnado will drop Turbine Blades and Seal. Killing the Seal will incur 50 Naughtiness points, immediately spawning Krampus.
+
+  Strategy 
+
+It is not recommended to fight the Sealnado near a base if the player has Walls and Sandbags, as certain attacks will quickly decimate them. The fight is considerably easier on land, so its recommended to fight this way. 
+
+ Fighting on land 
+
+The basic strategy is to hit the Sealnado 2-3 times and dodge. When the Sealnado performs its twister attack, the player has less than 5 seconds to get away. A safe distance includes the Sealnado off of the screen plus slightly more. Wearing windproof items like Windbreaker allows players to be somewhat closer to Sealnado without being sucked in.
+
+After 2-3 player attacks, the Sealnado will motion one of its arm to land a punch. The player can tell the twister casting is finished when a thunder sound is heard from the distance or by viewing the outer edge of the screen, where the whirl twister will start disappearing.
+
+Walls can be used to protect against the twister by hiding behind them. These walls will still work even if they are flattened (since the 27/04/23 update these walls will ''not'' work even if they are flattened, however it still works on previous versions and possibly on non Steam/PC versions).
+
+Ranged weapons such as the Harpoon and Boomerang can be used, but they will end up being absorbed. For fighting the Sealnado, it is recommended to use a Cutlass Supreme and at least a Log Suit.
+
+ Fighting in the ocean 
+
+The Sealnado's attack timings are the same over the ocean. However, the twister attack will now create waves instead of sucking in the player when on a boat. The Sealnado draws small moving Waves inwards about three times. This is followed by large waves that radiate away from the Sealnado. Damage from the waves can be avoided entirely for 30 seconds by eating a Purple Grouper or a Tropical Bouillabaisse.
+
+  Tips 
+
+* The wind noises can be hard to identify during Strong Winds, making the character quotes the only way to detect Sealnado's approach, therefore Characters that cannot speak are at a disadvantage.
+* As with any other Mob, naughtiness only applies when the player directly makes the killing blow. Therefore the seal can be killed with help of other Mobs (which may eat Meats), fire (which will cause cooked Meats to drop instead), or Poison (which will cause Meats to be stale) to avoid Krampus while still getting the Meat.
+* The player can stand behind stationary objects when Sealnado starts the tornado and will not be sucked in or take damage. Stationary objects include flattened walls (since the 27/04/23 update these walls will ''not'' work if they are flattened, however it still works on previous versions and possibly on non Steam/PC versions).
+* The Sealnado attacks can remove equipped weapons but not armor.
+* The player can ride a boat when Sealnado starts the tornado and will not be sucked in or take damage.
+* Luring Sealnado near a few Dragoon Dens during daytime can easily kill it.
+* Water Beefalo will target Sealnado, potentially leaving the defenseless seal form which the player can then kill or spare. However, it should be noted that Sealnado is capable of completely taking down small herds, so caution is advised.
+* Sealnado will attempt to flee when Hurricane Season ends, even if in combat. If Sealnado successfully flees, he will despawn.
+* Walani is a good choice for fighting Sealnado on her surfboard.
+
+  Trivia 
+
+* The Sealnado was introduced in the ''Wilbur Vs. The Volcano'' update.
+* The Sealnado, along with Ancient Guardian, Spider Queen and (Palm) Treeguards are the only Boss Monsters in the singleplayer game that are not a mix of two living creatures.
+* The name "Sealnado" is a portmanteau of the words "Seal" and "Tornado".
+**The Sealnado may also be a reference to the movie ''[http://www.imdb.com/title/tt2724064/ Sharknado]''.
+* The Sealnado shares several characteristics with Deerclops, such as spawning during Winter/Hurricane Season, being more dangerous than other bosses towards player structures, and sharing the same melee attack period, attack range, and damage towards a player.
+* If the Sealnado absorbs and drops many meat food items in the water, eventually, massive amounts of Sea Hounds and Crocodogs will be summoned until the Sealnado is killed.
+*It's possible that the Seal managed to form and envelop itself in the tornado thanks to the Turbine Blades and its magic; this is suggested and supported by the fact that he drops the item when the tornado spreads out once defeated.
+
+  Bugs 
+
+* If the Sealnado sucks up any items, including special items like the Fishbone, and then despawns when Hurricane season ends any items sucked up will be lost forever.
+* If attempting to craft something while caught inside the Sealnado, the character will disappear and be unable to move or interact with their inventory or the environment.
+* Sometimes when fighting the Sealnado, it will randomly lose interest in the player, and will not fight back even if the player continuously hits it. This is because Sealnado cannot attack when it can do a charge, but cant do a charge when the player is too close to it so it defaults to wandering around as if the player didin't exist.
+* If the Sealnado begins its AoE attack in the exact moment it is killed, the player will be stuck floating in the air and unable to move. Reloading the game or getting attacked by Charlie fixes this issue.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Sealnado Final Form.png|Seal form
+Schermafbeelding 2016-02-05 om 19.15.19.png|Tornado form.
+Schermafbeelding 2016-02-05 om 19.23.35.png|Dizzy Sealnado after it's been killed in tornado form.
+20170607171255_1.jpg|Sealnado's AoE attack blocked by a Chiminea.
+SW Update Wilbur Vs TheVolcano.png|Sealnado as seen in the poster for the ''Wilbur Vs. The Volcano'' update.
+Monkeys_and_Sealnado_Trailer.jpg|Sealnado, as seen in the ''Shipwrecked'' trailer.
+sealnado_concepts.png|Early concept art of the Sealnado.
+</gallery>
+
+
+
+es:Tornafoca
+Category:Aquatic Mobs
+Category:Mobs
+Category:Boss Monsters
+Category:Monsters
+Category:Hostile Creatures
+Category:Ocean
+Category:Periodic Threat
+Category:Area of Effect
+Category:Passive Creatures
+Category:Innocents

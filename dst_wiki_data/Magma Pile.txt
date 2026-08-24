@@ -1,0 +1,20 @@
+# Magma Pile
+
+|resources = 75%, 25%, 0.25%, 0.5%,<br>25% (regular)<br>25% (gold)
+|renew = No <br> Yes (Volcano Biome)
+|spawnCode="magmarock"<br>"magmarock_gold"}}
+
+'''Magma Piles''' are naturally-spawning Structures in the Magma Field and Volcano Biomes in the ''Shipwrecked'' DLC. They are piles of igneous rocks which may be dug using a Shovel, using 4% of the Shovel's durability per dig. They must be dug 6 times to be removed, and 2-3 items will drop every 2 shovel digs. The gold-flecked Magma Pile has a chance to drop Gold Nuggets, while the regular one can drop Nitre. Both types also drop Rocks, Flint, and very rarely, red or blue Gems. Sometimes a Krissure, a sort of flaming geyser, will erupt after digging up a pile. This chance is higher while in the Volcano than in the Magma Field. Upon a Krissure's eruption, the final dropped items will be scattered about half a screen away. Magma Piles in Volcano Biome are renewable after being dug if a Krissure did not erupt. In this case, they fully regrow in a year at the same location.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+magma piles.png|Woodlegs next to a few Magma Piles.
+digging magmapiles.png|Woodlegs digging a Gold Magma Pile.
+Magma Map.png|Magma Piles as seen on the Map.
+</gallery>
+
+
+Category:Diggable Objects
+Category:Non-Renewable
+Category:Non-Flammable
+Category:Structures

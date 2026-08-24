@@ -1,0 +1,23 @@
+# Trusty Slingshot
+
+)
+|filter =  
+|tier= 0
+|damage = 0 - 59.5 (depending on ammo)
+|range = 10
+|perk= Fire Slingshot Ammo.
+|stack = Does not stack.}}
+
+The '''Trusty Slingshot''' is a Character-specific Item craftable only by Walter from the Weapons Filter and Survivor Items Filter using one Twigs and two Mosquito Sacks. Walter also starts the game with one Trusty Slingshot in his inventory. Trusty Slingshots can only be used by Walter.
+
+The Trusty Slingshot is used to shoot Slingshot Ammo with various damages and effects. An inventory slot opens to place Slingshot Ammo when the Trusty Slingshot is equipped.
+
+Its attack speed is 0.9 second / hit, excluding extra time of pre-cast swing. Compared to melee weapons' 0.45 second / hit, its attack speed is half of melee weapons' attack speed.
+
+Attacks from the Trusty Slingshot will not draw aggro if the target is fighting something else.
+
+
+vi:Trusty Slingshot
+Category:Character-Specific
+Category:Equipable Items
+Category:Weapons Filter

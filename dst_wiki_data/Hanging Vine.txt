@@ -1,0 +1,56 @@
+# Hanging Vine
+
+40% <br> 40%
+|renew = No
+|spawnCode = "grabbing_vine"
+|image = Hanging Vine (mob).png
+|spawnFrom = 
+|biome = Deep Rainforest
+}}
+
+|resources = x1
+|renew = Yes
+|spawnCode = "hanging_vine"
+|image = Hanging Vine (plant).png
+|biome = Deep Rainforest
+|spawnFrom = 
+|attackRange =
+}}
+<tabber>
+|-|Mob=
+
+|-|Plant=
+
+</tabber>
+'''Hanging Vines''' are Plants or plant-like Mob exclusive to the ''Hamlet'' DLC. They appear in Deep Rainforest once coming close to them. There are two variants of Hanging Vines. One of them is just a plant and can be destroyed with a Shears to provide a Rope. The other acts like a hostile creature. 
+
+Both kinds of Hanging Vines are renewable, after they are destroyed, a new one has a chance to spawn at the same location after about 2-3 days.<ref>Line 106 in hanging_vine.lua (local spawntime = TUNING.TOTAL_DAY_TIME*2 + (TUNING.TOTAL_DAY_TIME*math.random()))</ref>
+
+  Behavior 
+
+Mob Hanging Vine knocks out items from one's inventory when attacking, like a Frog, Poison Dartfrog or Piko. It also eats all kinds of food left on the ground. It is neutral towards Wormwood.
+
+  Fighting Strategy 
+
+* Mob Hanging Vine cannot be frozen with an Ice Staff and put to sleep with Sleep Darts.
+As their damage is low, one can simply place a high-stack item like Grass on the leftmost inventory slot and tank them. Placing a Food item nearby is another option, as Hanging Vines prioritize eating food over attacking, so players can attack them without retaliation. As a bonus, using this method can cause a chain of Leafy Meat dropping and causing others to head for it, allowing an easy clearing of hanging vines.
+
+  Tips 
+
+* It is difficult to distinguish between plant Hanging Vine and mob Hanging Vine. However, the colour of mob Hanging Vine is brown-green and the colour of plant Hanging Vine is brown. One can also found that mob Hanging Vine has spikes and plant Hanging Vine has leaves.
+* One can put some food which reduces Health, such as Red Mushroom and Monster Meat, near mob Hanging Vine (it is not considered as Monster), it will eat them and die.
+
+  Trivia 
+
+* Wolfgang's examination quote is likely a reference to the theme song of ''George of the Jungle''.
+
+vi:Hanging Vine
+
+References
+<references />
+
+
+Category:Hamlet
+Category:Plants
+Category:Hostile Creatures
+__NOTOC__

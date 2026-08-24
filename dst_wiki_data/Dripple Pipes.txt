@@ -1,0 +1,35 @@
+# Dripple Pipes
+
+|spawnCode = "ox_flute"
+|description = Make the world weep.}}
+
+The '''Dripple Pipes''' is a craftable musical instrument introduced in the ''Shipwrecked'' DLC. It can be found in the Magic Tab. It requires a Piratihatitator to prototype, and can be crafted using 1 Horn, 2 Nightmare Fuel, and 1 Rope. It has 5 uses. When used, it creates a light Rain for a half-day (4 minutes), unless it is Winter, in which it will create a light Snow instead.
+
+The Dripple Pipes will not function if used in Caves or Ruins.
+
+  Hamlet 
+In the ''Hamlet'' DLC, the Dripple Pipes crafting recipe is unavailable, however, a Blueprint for it can be bought with 100 Oincs from The Tinkerer's Tower. The Horn is available at 'The Sty' Oddities Emporium. When used in Humid Season, it creates Heavy Fog instead.
+
+ Tips 
+* Rain will allow Mushrooms to grow.
+* In rain, Farm crops grow up to 300% faster.
+* Rain will cause Flowers to spawn.
+* Bringing it to a ''Hamlet'' world through the Skyworthy is a good way to make it rain to allow Nettle Vines to grow.
+* Bringing it to a ''Reign of Giants'' world through the Seaworthy is a good way to prevent wildfires during Summer.
+*Dripple Pipes work well with the Morning Star, as they make enemies wet.
+
+ Trivia 
+* Dripple Pipes were introduced in the ''Release the Quacken'' update.
+* It shares an animation with the pan flute.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+dropped dripplepipe.png|Walani standing next to dropped Dripple Pipes.
+dripplepipeplay.gif|Walani playing the Dripple Pipes.
+</gallery>
+
+
+Category:Magic Tab
+Category:Non-Flammable
+Category:Limited use
+Category:Weather

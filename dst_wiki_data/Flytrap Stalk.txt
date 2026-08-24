@@ -1,0 +1,23 @@
+# Flytrap Stalk
+
+|stack = 20
+|spawnCode = "venus_stalk"}}
+
+The '''Flytrap Stalk''' is a Food Item exclusive to the ''Hamlet'' DLC. It is dropped only by fully grown Snaptooth Flytraps and when consumed, restores 12.5 Hunger and depletes the player's Sanity by 10. Flytrap Stalks cannot be cooked or used in the Crock Pot, but can be dried on a Drying Rack to turn them into Stalking Sticks (the ''Hamlet'' equivalent of the Walking Cane), or used to craft the Bug B'Gone repellent and the Root Trunk.
+
+It is the only Meat Food Item that can be set on fire.
+ Usage
+
+
+
+
+
+
+  Trivia
+* The Flytrap Stalk used not to be flammable. This was later changed in the February 13, 2019 update.
+
+vi:Thân Hoa Săn Mồi
+Category:Perishables
+Category:Sanity Loss
+Category:Mob Dropped Items
+Category:Flammable Objects

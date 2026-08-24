@@ -1,0 +1,5 @@
+# Wood Armor
+
+Wood Armor is an item added to The Forge in Don't Starve Together. Available immediately from Wilson, Wolfgang, WX-78, Woody and Winona.
+
+It is armor for the body cell. Blocks damage by 75%. It has no additional special effects.

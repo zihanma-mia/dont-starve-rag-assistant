@@ -1,0 +1,36 @@
+# Honey Crystals
+
+}}
+
+'''Honey Crystals''' are an Item exclusive to ''Don't Starve Together''. They can only be crafted by Warly in the Seasonings Tab using three Honey at the Portable Grinding Mill.
+
+Honey Crystals can be added to Crock Pot dishes in a Portable Seasoning Station. Seasoned Dishes gain the adjective ''Sweet'' before their names. When eaten, they double the player's effectiveness in mining, chopping, and hammering. The effect lasts half a day.
+
+While eating multiple dishes seasoned with Honey Crystals does not stack the effect, it does reset the cooldown period. Maxwell's Shadow Puppets do not benefit from Honey Crystals.
+
+ Example 
+
+
+ Tips 
+
+* As tools do not consume extra durability during the buff's duration, this effectively increases their durability on top of the benefits of faster gathering speeds.
+* A Mighty Wolfgang with this buff active can easily chop trees and mine boulders in 1-3 hits, making him great at gathering resources.
+
+ 32px Quotes 
+<tabber>
+When the buff starts=
+
+|-|
+When the buff ends=
+
+</tabber>
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Honey Crystals (Overlay).png|Overlay for dishes seasoned with Honey Crystals.
+Sweet Meatballs Ground.png|Dishes seasoned with Honey Crystals appear with a plate on the ground.
+</gallery>
+
+
+pt:Cristais de Mel (Honey Crystals)
+Category:Seasonings Tab
+Category:Character-Specific

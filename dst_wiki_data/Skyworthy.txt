@@ -1,0 +1,29 @@
+# Skyworthy
+
+<tabber>
+|-|In Hamlet world=
+
+|-|Outside Hamlet world=
+
+</tabber>
+The '''Skyworthy''' is the ''Hamlet'' DLC's equivalent of ''Shipwrecked''<nowiki>'</nowiki>s Seaworthy. It is found in the Magic Tab, requires 4 Nightmare Fuel, 4 Living Logs, and the Can of Silly String to craft, and a Shadow Manipulator to prototype.
+
+The Skyworthy allows the player to travel to both a ''Shipwrecked'' or vanilla/''Reign of Giants'' world (if DLCs are installed). It may be crafted again to travel back to the ''Hamlet'' world. In ''Shipwrecked'' or vanilla/''Reign of Giants'' worlds, the required Can of Silly String may be found by hammering a Wicker Basket which is generated somewhere in the world. Can of Silly String can also be obtained in the Royal Gallery in the ''Hamlet'' world. Once traveled to a different world, the player can also find/craft the Seaworthy to use for travel between ''Shipwrecked'' and ''Reign of Giants'' worlds.
+
+  Tips 
+* A Skyworthy tends to prioritize linking to another Skyworthy in another connected world (the same applies to the Seaworthy). With this mechanism, a player can utilize it for quick travel in a ''Hamlet''-compatible world. For example, with a ''Hamlet''-compatible ''Shipwrecked'' world, the player can build a Skyworthy in their main base and then build a Seaworthy near a Slot Machine in a different island. To quick travel to the Slot Machine the player must have a connected vanilla/''Reign of Giants'' (RoG) world with a Skyworthy and a Seaworthy built next to each other (the player must obtain the Sea Worther and the Can of Silly String to craft them). Use the Skyworthy to go to the vanilla/RoG world, then use the Seaworthy, and upon entering the ''Shipwrecked'' world the player would be on the Slot Machine Island.
+* If a player have spent more than 61 days in ''Reign of Giants'' or ''Shipwrecked'' world before entering a new ''Hamlet'' world by Skyworthy, the ''Hamlet'' world will be locked in Aporkalypse state when the player arrive until the player reverse the Aporkalypse Calendar. So it is recommended to bring everything needed for reaching the Aporkalypse Calendar before using Skyworthy in the circumstance.
+
+  Trivia 
+* When the ''Shipwrecked'' DLC is not installed, the structure itself refers ''Hamlet'' world as "a deeply dangerous jungle".
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+WilsonSkyworthy.png|Wilson next to the Skyworthy.
+RoG_to_HAM.gif|Wilson using the Skyworthy in a RoG world.
+</gallery>
+
+
+vi:Skyworthy
+Category:Magic Tab
+Category:Portal

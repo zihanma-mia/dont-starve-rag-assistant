@@ -1,0 +1,41 @@
+# Stuffed Pepper Poppers
+
+'''Stuffed Pepper Poppers''' are a Meat Food Item exclusive to ''Don't Starve Together''. They are cooked in a Crock Pot by combining a Pepper and Meats with a total Meat value of 1.5 or below. They take 40 seconds to cook and 15 Days to Spoil.
+
+When consumed, they restore 30 , 25  at the cost of 5 , and increase the player's temperature by 1 degree per second over 15 seconds.
+
+Using a Twig as filler will result in Kabobs while adding two Twigs will make Wet Goop. Using extra Meats will result in Meatballs or Meaty Stew, adding Eggs has a chance to result in Pierogi.
+
+  Prerequisites 
+
+* Requires:link=Pepper
+* Requires:link=Meats
+* Excludes: link=Twigs
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+  Trivia 
+
+* Stuffed Pepper Poppers were added to ''Don't Starve Together'' in Warly's Character Update.
+*Despite Wigfrid's comment showing disgust, Stuffed Pepper Poppers still count as a meat item; as such, she can eat it.
+**Similarly, Wurt comments on the spiciness, despite not being able to eat it.  
+* Walter’s quote implies that he has eaten a Stuffed Pepper Popper that Wortox has stuffed with toothpaste, alluding to his own quote.
+
+
+
+__NOTOC__
+Category:Crock Pot Recipes
+Category:Food
+Category:Perishables
+Category:Healing
+Category:Sanity Loss
+Category:Meats
+Category:Flammable Objects
+Category:Warmth

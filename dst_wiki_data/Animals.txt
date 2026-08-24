@@ -1,0 +1,226 @@
+# Animals
+
+'''Animals''' are Mobs found throughout the world and are typically not hostile unless provoked (with the exception of Beefalo in heat and hungry Smallish Tallbirds). Some Animals are passive and will never attack. They simply flee from danger or ignore the attacker, which typically results in their death.
+
+Some of the creatures below will raise a player's naughtiness rating when directly killed. Some passive creatures are protected by stronger, neutral Mobs, attacking them may incur the wrath of the stronger Mob. Main example of this is Tiger Shark protecting its Sharkitten. When a neutral creature is attacked, nearby members of the same or similar species may join the fight against the attacker.
+
+Traders are passive mob that cannot be attacked or killed, and the player can give Trinkets and certain Foods to these mobs in exchange for various rewards.
+
+ Vanilla 
+ Neutral Animals 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Bee.png|Bee|link=Bee
+Pig.png|Pig|link=Pig
+Koalefant.png|Koalefant|link=Koalefant
+Winter Koalefant.png|Winter Koalefant|link=Winter Koalefant
+Smallish Tallbird.png|Smallish Tallbird|link=Smallish Tallbird
+Splumonkey.png|Splumonkey|link=Splumonkey
+Slurtle.png|Slurtle|link=Slurtle
+Beefalo.png|Beefalo|link=Beefalo
+Penguin.png|Pengull|link=Pengull
+Bunnyman2.png|Bunnyman|link=Bunnyman
+Beardlord.png|Beardlord|link=Bunnyman
+Rock Lobster.png|Rock Lobster|link=Rock Lobster
+
+</gallery></div>
+
+ Passive Animals 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Redbird.png|Redbird|link=Redbird
+Crow.png|Crow|link=Crow
+Snowbird.png|Snowbird|link=Snowbird
+Smallbird.png|Smallbird|link=Smallbird
+Baby Beefalo.png|Baby Beefalo|link=Baby Beefalo
+Chester.png|Chester|link=Chester
+Gobbler.png|Gobbler|link=Gobbler
+Snurtle.png|Snurtle|link=Snurtle
+Butterfly.png|Butterfly|link=Butterfly
+Rabbit.png|Rabbit|link=Rabbit
+Mandrake Mob.png|Mandrake|link=Mandrake
+Beardling.png|Beardling|link=Rabbit#Beardling
+
+</gallery></div>
+
+ Traders 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Pig King.png|Pig King|link=Pig King
+
+</gallery></div>
+
+
+ 32px|Reign of Giants Reign of Giants 
+ Neutral Animals 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Volt Goat.png|Volt Goat|link=Volt Goat
+Catcoon.png|Catcoon|link=Catcoon
+Buzzard.png|Buzzard|link=Buzzard
+Mosling.png|Mosling|link=Mosling
+
+</gallery></div>
+
+ Passive Animals 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Moleworms.png|Moleworms|link=Moleworms
+Glommer.png|Glommer|link=Glommer
+
+</gallery></div>
+
+ 32px|Shipwrecked Shipwrecked 
+ Neutral Animals 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Bottlenose Ballphin.png|Bottlenose Ballphin|link=Bottlenose Ballphin
+Blue Whale.png|Blue Whale|link=Blue Whale
+Water Beefalo.png|Water Beefalo|link=Water Beefalo
+Prime Ape.png|Prime Ape|link=Prime Ape
+Wildbore.png|Wildbore|link=Wildbore
+
+</gallery></div>
+
+ Passive Animals 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Crabbit.png|Crabbit|link=Crabbit
+Dogfish.png|Dogfish|link=Dogfish
+Doydoy.png|Doydoy|link=Doydoy
+Parrot.png|Parrot|link=Parrot
+Parrot Pirate.png|Parrot Pirate|link=Parrot Pirate
+Seagull.png|Seagull|link=Seagull
+Toucan.png|Toucan|link=Toucan
+Wobster.png|Wobster|link=Wobster
+Sharkitten.png|Sharkitten|link=Sharkitten
+Packim Baggims.png|Packim Baggims|link=Packim Baggims
+Fishermerm.png|Fishermerm|link=Fishermerm
+Teen Doydoy.png|Teen Doydoy|link=Doydoy
+Baby Doydoy.png|Baby Doydoy|link=Doydoy
+Seal.png|Seal|link=Sealnado
+Jellyfish.png|Jellyfish|link=Jellyfish
+Rainbow Jellyfish.png|Rainbow Jellyfish|link=Rainbow Jellyfish
+Cormorant.png|Cormorant|link=Cormorant
+
+</gallery></div>
+
+ Traders 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Yaarctopus.png|Yaarctopus|link=Yaarctopus
+
+</gallery></div>
+
+ 32px|Hamlet Hamlet 
+ Neutral Animals 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Elder Mandrake.png|Elder Mandrake|link=Elder Mandrake
+Hippopotamoose.png|Hippopotamoose|link=Hippopotamoose
+Mant.png|Mant|link=Mant
+Piko.png|Piko|link=Piko
+Platapine.png|Platapine|link=Platapine
+Pog.png|Pog|link=Pog
+
+</gallery></div>
+
+ Passive Animals 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Dung Beetle.png|Dung Beetle|link=Dung Beetle
+Kingfisher.png|Kingfisher|link=Kingfisher
+Pangolden.png|Pangolden|link=Pangolden
+Parrot (Hamlet).png|Parrot (Blue)|link=Parrot (Blue)
+Peagawk.png|Peagawk|link=Peagawk
+Pigeon.png|Pigeon|link=Pigeon
+Ro Bin.png|Ro Bin|link=Ro Bin
+Thunderbird.png|Thunderbird|link=Thunderbird
+
+</gallery></div>
+
+ Traders 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Pig Mayor.png|Pig Traders|link=Pig Traders
+
+</gallery></div>
+
+ Other 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+BFB Head.png|BFB|link=BFB
+Maxameleon.png|Maxameleon|link=Maxameleon
+
+</gallery></div>
+
+ 32px|Don't Starve Together Don't Starve Together 
+ Neutral Animals 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Gnarwail.png|Gnarwail|link=Gnarwail
+Saladmander.png|Saladmander|link=Saladmander
+Skittersquid.png|Skittersquid|link=Skittersquid
+Sea Weed.png|Sea Weed|link=Sea Weed
+Mush Gnome.png|Mush Gnome|link=Mush Gnome
+Greater Gestalt.png|Greater Gestalt|link=Greater Gestalt
+
+</gallery></div>
+
+ Passive Animals 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Lavae.png|Extra-Adorable Lavae|link=Extra-Adorable Lavae
+Grass Gekko.png|Grass Gekko|link=Grass Gekko
+Hutch.png|Hutch|link=Hutch
+Canary.png|Canary|link=Canary
+Moon Moth.png|Moon Moth|link=Moon Moth
+No-Eyed Deer Horned.png|No-Eyed Deer|link=No-Eyed Deer
+Stalker minion1.png|Woven Shadow|link=Woven Shadow
+Carrat.png|Carrat|link=Carrat
+Puffin.png|Puffin|link=Puffin
+Bulbous Lightbug.png|Bulbous Lightbug|link=Bulbous Lightbug
+Dust Moth.png|Dust Moth|link=Dust Moth
+Friendly Fruit Fly.png|Friendly Fruit Fly|link=Friendly Fruit Fly
+Lunar Wobster Land.png|Lunar Wobster|link=Lunar Wobster
+Wavey Jones.png|Wavey Jones|link=Wavey Jones
+Gingerbread Pig.png|Gingerbread Pig<br>Only during Winter's Feast event|link=Gingerbread Pig
+The Gorge Old Beefalo.png|Old Beefalo<br>Only during The Gorge event|link=Old Beefalo
+Pebble Crab.png|Pebble Crab<br>Only during The Gorge event|link=Pebble Crab
+Pigeon.png|Pigeon (The Gorge)<br>Only during The Gorge event|link=Pigeon (The Gorge)
+
+</gallery></div>
+
+ Traders 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Antlion.png|Antlion|link=Antlion
+Crabby Hermit.png|Crabby Hermit|link=Crabby Hermit
+King of the Merms.png|King of the Merms|link=King of the Merms
+The Gorge Billy.png|Billy<br>Only during The Gorge event|link=Billy
+The Gorge Mumsy.png|Mumsy<br>Only during The Gorge event|link=Mumsy
+The Gorge Pipton.png|Pipton<br>Only during The Gorge event|link=Pipton
+The Gorge Sammy.png|Sammy<br>Only during The Gorge event|link=Sammy
+The Gorge Swamp Pig Elder.png|Swamp Pig Elder<br>Only during The Gorge event|link=Swamp Pig Elder
+Corvus Goodfeather.png|Corvus Goodfeather<br>Only during Midsummer Cawnival event|link=Corvus Goodfeather
+
+</gallery></div>
+
+ Other 
+<div style="clear:both; font-weight: bold"><gallery columns="4" position="center" widths="120" captionalign="center" captionsize="large" bordersize="none" spacing="large" hideaddbutton="true" navigation="true">
+
+Bernie Inactive.png|Bernie|link=Bernie
+Vargling.png|Critters|link=Critters
+Gestalt.png|Gestalt|link=Gestalt
+Pipspook.png|Pipspook|link=Pipspook
+Woby.png|Woby|link=Woby
+Swamp Pig.png|Swamp Pig<br>Only during The Gorge event|link=Swamp Pig
+Elite Pig Wade.png|Elite Pig<br>Only during Year of the Pig King event|link=Year of the Pig King#Elite Pigs
+Crow Kid 1.png|Crow Kid<br>Only during Midsummer Cawnival event|link=Crow Kid
+
+</gallery></div>
+
+
+pl:Zwierzęta
+fr:Animaux
+Category:Mobs

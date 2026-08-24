@@ -1,0 +1,4 @@
+# Honey Trail
+
+#redirect Bee_Queen#Honey_Trail
+__STATICREDIRECT__

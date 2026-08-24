@@ -1,0 +1,29 @@
+# Pinchin' Winch
+
+|tier = 6
+|spawnCode = "winch"
+|perk = Allows recovering of Underwater Salvageables.}}
+
+The '''Pinchin' Winch''' is a craftable Structure exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. The Pinchin' Winch Blueprint can be bought in the Bottle Exchange Filter for an Empty Bottle. It requires 2 Boards, 1 Cut Stone and 2 Ropes to craft.
+
+It can be placed on a Boat and is used to recover Ocean Debris, Knobbly Tree Nuts or Underwater Salvageables.
+
+  Trivia 
+
+* The Pinchin' Winch was introduced in the ''She Sells Sea Shells'' update.
+*The Pinchin' Winch can be built on land. If it is  activated on land, it clinks against the ground. This is also its behaviour on docks.
+
+  Gallery 
+
+<gallery>
+Pinchin'_Winch_Placed_Animation.gif|Animation of the Pinchin' Winch placed.
+Pinchin'_Winch_Drop_Animation.gif|Animation of the Pinchin' Winch dropped into the water.
+Pinchin'_Winch_Pull_Animation.gif|Animation of the Pinchin' Winch pulled out of the water.
+Pinchin'_Winch_Pull_Heavy_Animation.gif|Animation of the Pinchin' Winch pulling a heavy object.
+Pinchin'_Winch_Drop_Ground_Animation.gif|Animation of the Pinchin' Winch dropped, when build on the ground.
+</gallery>
+
+
+vi:Pinchin' Winch
+Category:Seafaring Tab
+Category:Return of Them

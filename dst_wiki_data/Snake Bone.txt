@@ -1,0 +1,20 @@
+# Snake Bone
+
+|stack = 20
+|spawnCode = "snake_bone"}}
+
+'''Snake Bones''' are a loot Item exclusive to the ''Hamlet'' DLC. They are acquired after defeating the Pugalisk boss. They can be used in the Crock Pot to produce Snake Bone Soup. The recipe has a higher priority than Monster Lasagna, so two Monster Meats can safely be used to make it.
+
+Unlike Twigs, Snake Bones are considered an edible ingredient in the crockpot and can be used as filler for Meatballs, Pierogi, Fishsticks, Honey Nuggets, etc.
+
+Snake Bones can also be Hammered to obtain 2 Bone Shards.
+
+  Usage 
+
+
+
+
+
+
+vi:Snake Bone
+Category:Boss Dropped Items

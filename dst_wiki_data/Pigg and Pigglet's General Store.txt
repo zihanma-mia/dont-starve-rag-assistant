@@ -1,0 +1,110 @@
+# Pigg and Pigglet's General Store
+
+'''Pigg and Pigglet's General Store''' is a naturally spawning Pig Shop Structure exclusive to the ''Hamlet'' DLC. It is found in Swinesbury Pig City and sells a variety of Tools, Survival items and Crafting materials to the player.
+
+If the player obtains the Key to the City, Pigg and Pigglet's General Store also becomes craftable in the City Planning Tab using four Boards, three Axes and four Pig Skins.
+
+32px Interior
+Upon entering Pigg and Pigglet's General Store, the player will find a variety of Items that are sold in exchange for Oincs. A Banker Pig shopkeeper works at the desk.
+
+During a Pig Fiesta, Firecrackers are sold in exchange for 1 oinc. Firecrackers appear 4 times as often.
+
+The following items can be found on displays in the center of the shop which will be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width="45%;"
+! width="25%" | Item
+! width="50%" | Name
+! width="25%" | 
+|-
+|
+|Miner Hat
+|'''20'''
+|-
+|
+|Bug Net
+|'''20'''
+|-
+|
+|Fishing Rod
+|'''10'''
+|-
+|
+|Umbrella
+|'''10'''
+|-
+|
+|Axe
+|'''5'''
+|-
+|
+|Pickaxe
+|'''5'''
+|-
+|
+|Shovel
+|'''5'''
+|-
+|
+|Machete
+|'''5'''
+|-
+|
+|Pitchfork
+|'''5'''
+|-
+|
+|Backpack
+|'''5'''
+|-
+|
+|Cloth
+|'''5'''
+|-
+|
+|Razor
+|'''3'''
+|-
+|
+|Flint
+|'''1'''
+|-
+|
+|Firecrackers
+|'''1'''
+|}
+
+Additionally, the following items can be bought from shelves which will not be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width="45%;"
+! width="25%" | Item
+! width="30%" | Name
+! width="20%" | 
+! width="25%" | Amount
+|-
+|
+|Cut Grass
+|'''1'''
+|'''4'''
+|-
+|
+|Rocks
+|'''1'''
+|'''4'''
+|}
+
+ Trivia
+* Before the introduction of the Swinesbury Mineral Exchange, Pigg and Pigglet's General Store also used to sell Gold Nuggets.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Pigg and Pigglet's General Store interior.png|The interior of Pigg and Pigglet's General Store.
+</gallery>
+
+
+vi:Tiệm Công Cụ
+Category:City Planning Tab
+Category:Interiors
+Category:Naturally Spawning Objects
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Flammable Objects

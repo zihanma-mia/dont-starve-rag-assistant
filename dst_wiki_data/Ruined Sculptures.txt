@@ -1,0 +1,49 @@
+# Ruined Sculptures
+
+<br>Mine: 
+|resources = Chisel:<br> ()<br> ()<br> ()<br> ()<br> ()<br> ()<br>
+Mine: &times;2, , /
+|spawns = 
+|renew = No
+|biome = Rainforest<br>Gas Rainforest<br>Deep Rainforest<br>Ancient Pig Ruins
+|spawnCode = "pig_ruins_pig"<br>
+"pig_ruins_ant"<br>
+"pig_ruins_head"<br>
+"pig_ruins_plaque"<br>
+"pig_ruins_idol"<br>
+"pig_ruins_sow"<br>
+"pig_ruins_truffle"
+}}
+<tabber>
+Visage A=
+
+|-|Visage C=
+
+|-|Eroding Totem=
+
+|-|Tempting Idol=
+
+</tabber>
+'''Ruined Sculptures''' are naturally spawning objects exclusive to the ''Hamlet'' DLC. They can be found occasionally in the Rainforest and Deep Rainforest biomes, as well as the Ancient Pig Ruins. 
+There are seven different Ruined Sculptures that have different loot, including the '''Eroding Totem''', the '''Tempting Idol''', three types of '''Crumbling Visages''', '''The Blue Sow''', and '''The Jeweled Truffle'''.
+
+To get the Gold Nuggets or Lost Relics, the sculptures have to be chiseled using a Ball Pein Hammer. After a sculpture has been chiseled, it is labeled '''Chiseled Stone'''. At that point they can be furthered mined with a Pickaxe for 2 Rocks and a chance for 1 Flint, 1 Nitre or 1 Gold Dust. An Ancient Spirit can spawn when mining a Crumbling Visage. Mining a sculpture before chiseling it, will destroy the special loot.
+
+Mining or chiseling the Ruined Sculptures found within Ancient Pig Ruins may trigger nearby Striking Carvings.
+
+The Blue Sow and The Jewelled Truffle are unique in that they can only be found in special rooms of the Ancient Pig Ruins, which are typically hidden behind Suspicious Cracks.
+
+  Trivia 
+
+*The Crumbling Visage A (smiling pig) has a string named "Crumbling Icon", but it is not used in the game.
+*The Crumbling Visage B (ant), the Blue Sow, and the Jeweled Truffle don't have their own quotes. Instead, the quotes from Boulders are used.
+*After chiseling a Ruined Sculpture, turning into a Chiseled Stone, the Characters will still use the initial quotes, even if many of them don't fit anymore.
+
+
+vi:Ruined Sculptures
+Category:Mineable Objects
+Category:Naturally Spawning Objects
+Category:Resources
+Category:Non-Flammable
+Category:Non-Renewable
+Category:Mob Spawning Entities

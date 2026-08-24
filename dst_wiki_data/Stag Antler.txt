@@ -1,0 +1,23 @@
+# Stag Antler
+
+|stack = Does not stack
+|spawnCode = "klaussackkey"}}
+
+The '''Stag Antler''' is an Item exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It is dropped by Klaus when he's killed, and is used to open the Loot Stash. It serves no other purpose.
+
+The Stag Antler cannot be put inside Bundling Wrap or Gift Wrap.
+
+ Trivia
+* The Stag Antler was introduced in the ''Winter's Feast'' update, alongside the Event of the same name.
+* Though the antler comes from Klaus, it bears no resemblance to the ones on Klaus' head. The one on his head are curved inward in one large tusk either red and white or dark brown, while the Stag Antler is stretched into several nooks and crannies (resembling a caribou antler) and is colored bone-white.
+
+ Gallery
+<gallery captionalign="center">
+Dropped Stag Antler.png|A Stag Antler dropped on the ground.
+</gallery>
+
+
+fr:Ramure de cerf
+ru:Рог зрелого оленя
+Category:A New Reign
+Category:Boss Dropped Items

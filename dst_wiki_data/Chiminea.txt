@@ -1,0 +1,31 @@
+# Chiminea
+
+only)
+|description = Fire and wind don't mix.
+}}
+
+The '''Chiminea''' is a Structure in the ''Shipwrecked'' DLC, which works just like the Firepit. It provides light and heat, allows food to be cooked, and doesn't set surrounding objects on Fire (unlike the Campfire). It requires 2 Limestone, 2 Sand and 2 Logs to be crafted, and it is available from the beginning of the game without any stations.
+
+The Chiminea is essential during the Hurricane Season, since Campfires and Firepits are extinguished much faster by Strong Winds and Rain. It is also immune to Tides, and Flooding during Monsoon Season, meaning the fire will not immediately extinguish itself if there is flooding below the Chiminea.
+
+The Ice Flingomatic can still extinguish the Chiminea if within range. The structure itself cannot be burned or catch fire. One Charcoal will be dropped by a Chiminea that has reached at least 3/4 of the way to maximum fuel (or 3 logs) when it goes out.
+
+ Tips 
+* While the Chiminea does not require a Science Machine to build, two of the ingredients, Limestone and Sand, are difficult to obtain without one (or otherwise having access to the required recipes through Wickerbottom).
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Chiminea lit screenshot.jpg|A lit Chiminea.
+Chiminea lit flooded screenshot.jpg|A Chiminea functioning on flooded ground.
+</gallery>
+
+
+
+vi:Chiminea
+ru:Камин
+Category:Light Tab
+Category:Non-Flammable
+Category:Structures
+Category:Craftable Structures
+Category:Light Sources
+Category:Warmth

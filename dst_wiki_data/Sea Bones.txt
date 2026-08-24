@@ -1,0 +1,15 @@
+# Sea Bones
+
+'''Sea Bones''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them'', and found exclusively on the Lunar Island in the Rocky Beach Biome.
+
+They can be hammered to obtain 2 Bone Shards plus 50% to get an extra one.
+
+  Trivia 
+* Sea Bones were introduced in the ''Turn of Tides'' update.
+
+
+vi:Sea Bones
+Category:Return of Them
+Category:Naturally Spawning Objects
+Category:Non-Flammable
+Category:Non-Renewable

@@ -1,0 +1,37 @@
+# Refine Tab
+
+link=Refine|frame|Tab Icon
+
+'''Refine '''items are used in the construction of more difficult to obtain items, requiring large amounts of a particular resource. For example, to gain anything that requires four Boards, the player must collect 16 Logs. Eight items fall under the Refine category, or 13 in the ''Shipwrecked'' DLC. Refine Items are generally used in Tier Two recipes, such as the Alchemy Engine. Purple Gems and Nightmare Fuel are often used in the Magic recipes, such as the Shadow Manipulator. The Refine tab is not automatically unlocked at the beginning of the game but is acquired through a Science Machine.
+
+32px Downloadable Content
+In the ''Shipwrecked'' DLC, the player can refine materials into Cloth, Limestone, Gold Nuggets, Coral Nubbins, Ice, and Empty Bottles in the Refine Tab.
+
+The ''Hamlet'' DLC adds Claw Palm Saplings and Venom Glands to this tab. Additionally, it includes a different crafting recipe for Gold Nuggets.
+
+ Craftable Items 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+es:Refinado
+pl:Materiały
+fr:Raffinage
+vi:Thẻ Tinh Chế
+ko:가공 탭

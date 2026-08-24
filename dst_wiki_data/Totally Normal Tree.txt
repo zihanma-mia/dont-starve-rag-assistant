@@ -1,0 +1,50 @@
+# Totally Normal Tree
+
+|resources = ×2 (25% )
+|renew = No
+Yes ( during Hallowed Nights)	
+|biome = Forest
+|spawnCode = "livingtree"
+}}
+
+The '''Totally Normal Tree''' is a Tree found in the Forest Biome. It can be chopped down, giving the player 2 Living Logs. The player can then use a Shovel to dig up the stump to gain an additional Living Log. If burned, it will drop Charcoal when chopped just like other Trees.
+
+These trees will have a randomized number of Evil Flowers growing near them. When cutting it down, it will make a groaning/moaning noise with every chop.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Totally Normal Trees have a 25% chance to drop a Clean Sweeper when cut down.
+
+During the Hallowed Nights event, the Arboretum Experiment can be conducted to plant a Totally Normal Tree. Also, Halloween Decorations found during this event can be used to decorate Totally Normal Trees.
+
+  Tips 
+
+* When chopped down and dug up, a single Totally Normal Tree will provide enough Living Logs to craft a Shadow Manipulator, without having to summon a Treeguard.
+* A Totally Normal Sapling can be planted using an Arboretum Experiment crafted from the Mad Scientist Lab obtained in the Hallowed Nights event. 
+
+  Bugs 
+
+* Burning a Totally Normal Tree's stump will turn it into a Burnt Totally Normal Tree instead of dropping an Ash. These burnt Trees cannot be chopped down; one must use a Shovel to dig it up and receive 1 Charcoal.
+
+  Gallery 
+
+<gallery captionalign="center">
+Totally Normal Tree grove.png|A Totally Normal Tree surrounded by Evergreens and Evil Flowers.
+Totally Normal Tree Stump.png|The stump of a Totally Normal Tree.
+Nonpetrifiednormal.jpeg|A Totally Normal Tree surrounded by Petrified Trees in ''Don't Starve Together''.
+Burnttree.PNG|A burnt Totally Normal Tree stump. Notice how the prompt is "Dig".
+</gallery>
+
+
+
+es:Árbol totalmente normal
+ru:Совершенно нормальное дерево
+vi:Cây Toàn Thường
+de:Total Normaler Baum
+Category:Trees
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Resources
+Category:Flammable Objects
+__NOTOC__

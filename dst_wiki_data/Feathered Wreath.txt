@@ -1,0 +1,5 @@
+# Feathered Wreath
+
+The Feathered Wreath is an item added to The Forge in Don't Starve Together.
+
+It is put on the cell of the head. Increases the character's movement speed by 20%.

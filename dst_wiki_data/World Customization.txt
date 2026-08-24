@@ -1,0 +1,14 @@
+# World Customization
+
+There are several customization options available when creating a new world. These customization options serve to allow the player to tweak a world to their liking. Note that setting many of the options that concern spawn rates to anything above the "default" value will cause those resources to spawn outside of their native biomes. See the page corresponding to each game world customization:
+<div style="clear:both; font-weight: bold"><gallery columns="5" position="center" widths="96" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Don't Starve icon.png|World Customization Don't Starve|link=World Customization Don't Starve
+Reign of Giants icon.png|World Customization Reign of Giants|link=World Customization Reign of Giants
+Shipwrecked icon.png|World Customization Shipwrecked|link=World Customization Shipwrecked
+Hamlet icon.png|World Customization Hamlet|link=World Customization Hamlet
+Don't Starve Together icon.png|World Customization Don't Starve Together|link=World Customization Don't Starve Together
+</gallery></div>
+
+Category:Gameplay
+Category:Multipage articles
+Category:Menu

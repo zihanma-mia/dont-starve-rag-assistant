@@ -1,0 +1,57 @@
+# Pugalisk
+
+&times;6-16<br>
+ &times;42-55<br> &times;22-46<br> &times;0-3 <br> &times;0-3<br> &times;1-4'''<br>
+|runSpeed = 4.5
+|specialAbility = Freezes enemies with eye beam.<br>Heals itself 1  per 2 seconds.<br> Cannot be put to sleep.<br>Cannot be ignited.<br>Cannot be frozen.
+|spawnFrom = 
+|spawnCode = "pugalisk"
+|attackPeriod = Head: 3 <br> Tail: 3 <br> Ground Pound: 1
+|attackRange = Head: 6 <br> Tail: 6 <br> Ground Pound: 2
+|sanitydrain = |walkSpeed = 4.5|sanityaura = -100|dlc = Hamlet}}
+
+The '''Pugalisk''' is a Boss Monster exclusive to the ''Hamlet'' DLC. It is found at the Fountain of Youth, on the second-smallest island.
+
+Upon interacting with the Fountain of Youth, the player will receive a Magic Water, and the Pugalisk will spawn from Ominous Carving.
+
+The Pugalisk is immune to any damage until its scales are broken off. Parts unprotected by scales will cause the Pugalisk to take damage if hit. It heals itself by 1  per 2 seconds.
+
+Once the Pugalisk has taken enough damage, it will start attacking by a ranged attack, freezing the player in place for 3-5 seconds.
+
+if the Pugalisk continues its Range Freezing attack non-stop this means it has entered Defense mode and will try to stop the player from getting close.
+
+Pugalisk can knock down Trees and uproot Tall Grass, Saplings, bushes and other plants, and destroy walls.
+
+  Tips 
+
+* Drinking Coffee, Tea, using a Stalking Stick or a Walking Cane are ways to have an advantage over the Pugalisk, as its Freezing Attack has a Range.
+* Pugalisk will stop the Freezing Range Attack if the players moves too far.
+* It is not advised to tank the Pugalisk as his head does 150 Damage.
+* Standing next to the fountain will cause Pugalisk to start circling it. This allows the player to keep Pugalisk at bay if done correctly until it starts using its ranged attack.
+* Explosives can kill Pugalisk instantly. Easiest way to do it is to equip a Coconade, light it with a torch then throw it near the opened skin.
+
+  Trivia 
+
+* The Pugalisk is a portmanteau of a pug, referring to it's narrow nose and wrinkly mouth, and a basilisk.
+** The Pugalisk's ranged attack may be referencing the purported ability of a basilisk to kill or petrify victims by looking at them.
+**Its name may also be a reference to the word ''pugilist'', meaning "fighter."
+**It horns may be inspired by [https://en.wikipedia.org/wiki/Cerastes_cerastes Cerastes] that the vipers have horns.
+* Sometimes the Pugalisk will taunt the player after killing them, by sticking its tongue out and hissing.
+* AoE attacks will cause the Pugalisk much more damage.
+* The Pugalisk drops the highest amount of Monster Meat out of all the Mobs, even more so than the Varg.
+
+ Animations 
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Pugalisk EA Hamlet Trailer.jpg|The Pugalisk as it appears in the ''Hamlet'' Early Access trailer.
+RWP 236 Pugalisk Concept Art.jpg|Concept art for the Pugalisk from ''Rhymes with Play'' #236.
+Art Stream 49 Pugalisk.png|The Pugalisk as seen in a drawing from Art Stream # 49.
+</gallery>
+
+
+vi:Pugalisk
+Category:Hostile Creatures
+Category:Boss Monsters
+Category:Sanity Loss

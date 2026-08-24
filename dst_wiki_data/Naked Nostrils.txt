@@ -1,0 +1,26 @@
+# Naked Nostrils
+
+&times; 0.5
+|droppedBy   =  (33%)
+|stacklimit1 = 40
+|stacklimit2 = 40
+|spawnCode1  = batnose
+|spawnCode2  = batnose_cooked
+}}
+
+'''Naked Nostrils''' are Food items exclusive to ''Don't Starve Together''. They are dropped by Naked Mole Bats upon death. 
+
+Raw Naked Nostrils are needed to craft the Milkmade Hat, when combined with Kelp Fronds and a dairy product inside of a Crock Pot.
+ Charred Nostrils 
+
+'''Charred Nostrils''' are Food items obtained by cooking Naked Nostrils over a fire.
+
+ Usage
+
+
+ Trivia 
+* Naked Nostrils and Charred Nostrils were introduced in the ''Forgotten Knowledge'' update.
+
+Category:Items
+Category:Mob Dropped Items
+Category:Return of Them

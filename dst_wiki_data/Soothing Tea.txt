@@ -1,0 +1,55 @@
+# Soothing Tea
+
+The '''Soothing Tea''' is a recipe exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates. It can be cooked in a Crock Pot by adding 1 Forget-Me-Lots, 1 Honey or Honeycomb, 1 Ice, and 1 Filler. It takes 20 seconds to cook and 3 Days to Spoil.
+
+It restores 3 health and 15 sanity and an additional 30 sanity over 1 minute. It increases the temperature perceived by the player by 1 degree per second over 5 seconds.
+
+  Prerequisites 
+
+* Requires: link=Forget-Me-Lots
+* Requires:link=Sweetener
+* Requires: link=Ice
+* Excludes: link=Meats
+* Excludes: link=Fishes
+* Excludes: link=Monster Food
+* Excludes: link=Eggs
+* Excludes: link=Dairy
+* Excludes: link=Inedible
+* Excludes: link=Vegetable
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+  Tips 
+
+* After Ice Cream, this dish has the highest efficiency in terms of sanity gain per honey. 
+* Wortox will gain the 30 points of sanity over time (but not the initial 15 points for drinking it).
+* The 30 seconds of sanity boosts completely offsets equipping Night Armor, a Dark Sword and most boss sanity drains.  This generally works out better for Wes than eating Jelly Salads because he goes insane so quickly (Jelly Salad generally works better for other characters).
+* Bundling Wrap is the most practical way to stockpile Forget-Me-Lots or Tea because both spoil extremely quickly.  Neither Forget-Me-Lots nor Tea can be put in a Salt Box, nor can Salt Crystals restore freshness to either.
+* This recipe is an effective method of restoring sanity starting a little before the first Winter. Ice is easily available from Mini Glaciers when the temperature is low and can be stockpiled forever in an Ice Box. Forget-Me-Lots will grow on empty farm plots, even in Winter. Honey can be stocked up in advance thanks to its long shelf life, or obtained daily by hammering the Gigantic Beehive.
+* The sanity-over-time effect is not affected by spoilage.  A spoiled Soothing Tea will still restore 5 sanity immediately, plus 30 more over 30 seconds.
+
+  Trivia 
+
+* The Soothing Tea was introduced in the ''Reap What You Sow'' update.
+* Warly's Quote translates to “Ah... I feel relaxed.” from French to English.
+* According to the Quotes, it's recipe and the Stem sticking out of the tea, it closely resembles to [https://en.wikipedia.org/wiki/Poppy_tea Poppy tea]. a tea consumed with similar effects, on how the survivors describe the Soothing Tea itself.
+
+
+
+vi:Soothing Tea
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

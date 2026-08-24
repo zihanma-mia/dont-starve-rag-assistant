@@ -1,0 +1,41 @@
+# Purple Grouper
+
+|spawnCode1 = "fish3"
+|spawnCode2 = "fish3_cooked"
+}}
+
+'''Purple Groupers''' are a Fish Food Item introduced in the ''Shipwrecked'' DLC. They can be obtained by stocking Fish Farms with Roe, together with Pierrot Fish, Neon Quattro Fish, and Tropical Fish. They can be used in the Crock Pot, and count as 0.5 units of Meat and 1 unit of Fish. They are specifically required to cook the Tropical Bouillabaisse. Purple Groupers cannot be dried using a Drying Rack.
+
+When consumed, Purple Groupers grant the player a speed increase of 2 and prevent the player from having their wetness increased or their boat damaged by both common and big waves for 30 seconds. The speed bonus will stack with the bonus from Pierrot Fish and other sources, but will not stack with the bonus from Tropical Bouillabaisse.
+__NOTOC__
+Cooked Purple Grouper
+A '''Cooked Purple Grouper''' is a Purple Grouper that has been cooked over a Campfire, Fire Pit, Chiminea or Star. It can also be used in various Crock Pot recipes. Cooked Purple Grouper grants the same buffs as the uncooked variant, but restores slightly more health.
+
+ Usage
+
+
+
+
+
+  Tips 
+* In addition to the wetness and damage protection, this food allows the player to receive the speed boost granted by riding waves regardless of which direction the boat hits the waves. Considering the 4x speed boost that the Encrusted Boat receives from hitting waves, this buff becomes very powerful at times when waves are ubiquitous such as the storms of hurricane season and encounters with bosses and whales.
+
+ Trivia
+* Purple Groupers were added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+* Purple Groupers are based on real-life groupers, a commonly eaten fish related to sea bass.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Purple Grouper on ground.png|Woodlegs standing next to a Purple Grouper and a Cooked Purple Grouper on the ground.
+Fish Farm Purple Grouper.png|A Fish Farm stocking Purple Groupers, visible from the purple fish on the small sign.
+</gallery>
+
+vi:Cá Mú Tím
+zh:紫石斑鱼
+Category:Items
+Category:Fishes
+Category:Perishables
+Category:Meats
+Category:Healing
+Category:DLC
+Category:Ocean

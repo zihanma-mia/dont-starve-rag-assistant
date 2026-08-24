@@ -1,0 +1,33 @@
+# Lunar Aligned
+
+thumb|64px
+This is a category that includes many lunar Creatures from ''Don't Starve Together''. Basically, it is necessary to determine whether a Weapon with additional Damage for lunar deals damage, this very additional damage to certain creatures. Below is a list of all the creatures that are included here:
+
+<gallery columns="8" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Navbox_Glommer.png|Glommer
+Navbox_Shattered_Spider.png|Shattered Spider
+Navbox_Horror_Hound.png|Horror Hound
+Navbox_Moonrock_Pengull.png|Moonrock Pengull
+Navbox_Carrat.png|Carrat
+Navbox_Saladmander.png|Saladmander
+Navbox_Lunar_Wobster.png|Lunar Wobster
+Navbox_Misshapen_Bird.png|Misshapen Bird
+Navbox_Moonblind_Crow.png|Moonblind Crow
+Navbox_Greater_Gestalt.png|Greater Gestalt
+Navbox_Celestial_Champion.png|Celestial Champion
+Navbox_Celestial_Champion2.png|Celestial Champion
+Navbox_Celestial_Champion3.png|Celestial Champion
+Navbox_Crab_King.png|Crab King
+Crab Guard.png|Crab Guard
+Crab Knight.png|Crab Guard
+Navbox_Grazer.png|Grazer
+Navbox_Deadly_Brightshade.png|Deadly Brightshade
+Bright-Eyed Frog.png|Bright-Eyed Frog
+Crystal Deerclops.png|Crystal Deerclops
+Armored Bearger.png|Armored Bearger
+Possessed Varg.png|Possessed Varg
+Bright Boxer Build.png|Bright Boxer
+</gallery>
+
+
+vi:Lunar Aligned

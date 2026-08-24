@@ -1,0 +1,30 @@
+# Snake Bone Soup
+
+'''Snake Bone Soup''' is a Crock Pot dish introduced in the ''Hamlet'' DLC. The recipe calls for 2 Snake Bones and a Meat value of 2. It takes 20 seconds to cook, and takes 10 days to spoil.
+
+The recipe has a higher priority than Monster Lasagna, so it is possible to put 2 Monster Meat in the Crock Pot instead of normal Meat.__NOTOC__
+ Prerequisites 
+* Requires: link=Snake Bone
+* Requires: link=Meats
+
+  Recipe 
+
+
+ Examples 
+
+
+ Tips 
+*Not being a very filling food item, the Snake Bone Soup is best consumed if the player needs to heal and gain a small amount of .
+*The player can choose to make this food whenever they need to, as Snake Bones don't spoil. 
+
+ Trivia
+right
+* During the Pig Fiesta event, Snake Bone Soup takes on a more festive appearance.
+
+
+
+
+Category:Crock Pot Recipes
+Category:Perishables
+Category:Healing
+Category:Sanity Boost

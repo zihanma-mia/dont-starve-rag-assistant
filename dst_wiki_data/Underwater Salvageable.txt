@@ -1,0 +1,17 @@
+# Underwater Salvageable
+
+'''Underwater Salvageables''' are objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+Underwater Salvageables appears when a Heavy Object sinks into the Ocean. Heavy objects are Chess Pieces, Suspicious Marble, Celestial Altar Pieces, Inactive Celestial Tribute, Cave-in boulders, Shell Clusters, Giant Vegetables, and Sunken Chests.
+
+A Pinchin' Winch can be used to recover the sunken objects.
+
+  Trivia 
+
+* The Underwater Salvageable was introduced in the ''She Sells Sea Shells'' update.
+* Any pieces of the three Celestial Altars (Altar, Sanctum or Tribute) that are currently underwater can be pointed out by an Astral Detector
+
+vi:Underwater Salvageable
+
+Category:Return of Them
+Category:Ocean

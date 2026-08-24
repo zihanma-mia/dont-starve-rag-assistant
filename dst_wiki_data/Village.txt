@@ -1,0 +1,14 @@
+# Village
+
+28px|link=Relic
+|occasional = 
+|rare=}}
+
+The '''Village''' biome is found in the Ruins. It was once the residential area of the Ancient's civilization. Splumonkeys are frequently found in the area, along with numerous Cave Banana Trees. Much of the area around the crumbling buildings resembles the Wilds, and the occasional Pond, Light Flower, and Lichen can be found.
+
+The crumbling buildings are denoted by blocks of light and dark Runic Turf, and within, both intact and broken Relics can be found.
+
+
+Category:Biomes
+Category:Naturally Spawning Objects
+vi:Village

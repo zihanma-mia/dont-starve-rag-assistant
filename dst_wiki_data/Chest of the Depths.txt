@@ -1,0 +1,49 @@
+# Chest of the Depths
+
+|renew= Yes
+|spawnCode= "krakenchest"
+}}
+
+The '''Chest of the Depths''' is a Structure spawned after the Quacken is defeated. When it spawns, it always has 7 Items inside, one from each row in the following chart. The Quacken Beak will always be contained in the Chest.
+
+{| class="wikitable" style="text-align:center" align="center"
+!Item 1
+!Item 2
+!Durability<br />or Amount
+|-
+| colspan=2 | 
+| 1
+|-
+|
+|
+|75%-100%
+|-
+| colspan=2 | 
+|75%-100%
+|-
+|
+|
+|3-5 uses
+|-
+|Random<br />
+|
+| 1
+|-
+|
+|
+|7-14
+|-
+|
+|
+|7-10
+|}
+
+ Tips 
+* When blown up, items inside the Chest are not dropped.
+* It drops nothing when hammered outside of the items stored inside, so it is advisable not to destroy the Chest unless it is in a very inconvenient location.
+
+
+__NOTOC__
+fr:Coffre des profondeurs
+Category:Boss Dropped Items
+Category:Flammable Objects

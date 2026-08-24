@@ -1,0 +1,236 @@
+# Scrapbooking
+
+thumb
+
+
+
+The '''Scrapbook''' is a feature added to Don't Starve Together in the Terrors Below update. It is a collection of Items and Creatures that have previously been discovered by the Player, containing details such as creature Health and Attack damage, Items, Food (while Crock Pot dishes are listed, their recipes are listed separately in the Cookbook) and the stats they give, and examination quotes from each of the playable characters. You can use Scrapbook Pages to discover things you don't know. In this case, the object will be displayed in black and white, and its characteristics will not be displayed until you examine the object directly.
+
+The scrapbook can be fully unlocked with this command;
+ TheScrapbookPartitions:DebugUnlockEverything()
+ Creature 
+To write a creature to the Scrapbook, you must either examine it or kill it.
+{| class="fandom-table" style="width:100%;"
+|-
+!Image
+!Meaning
+!Value
+|-
+|
+|Health
+|[int]
+|-
+|
+|Damage
+|[int]
+|-
+|
+|Perish Time
+|[int] Days
+|-
+|
+|Lunar Aligned
+|Lunar Aligned
+|-
+|
+| Shadow Aligned
+| Shadow Aligned
+|-
+|
+| Sanity Aura
+|Quite Scary
+|-
+|
+|Emits Light
+|Emits Light
+|}
+Giants 
+To write a giant (boss) to the Scrapbook, you must either examine it or kill it.
+{| class="fandom-table" style="width:100%;"
+|-
+!Image
+!Meaning
+!Value
+|-
+|
+|Health
+|[int]
+|-
+|
+|Damage
+|[int]
+|-
+|
+|Lunar Aligned
+|Lunar Aligned
+|-
+|
+|Shadow Aligned
+|Shadow Aligned
+|-
+|
+|Sanity Aura
+|<nowiki>Quite Scary|Very Scary</nowiki>
+|}
+ Items
+To write an item to the Scrapbook, you must examine it. If an item is crafted by the player, it is considered examined upon the craft finishing. 
+{| class="fandom-table" style="width:100%;"
+|-
+!Image
+!Meaning
+!Value
+! colspan="2" | Additional Information
+! colspan="2" |Additional Value
+|-
+|
+|Stack Size
+|[int] items
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Damage
+|[int]
+|Planar Damage
+| Range
+| +[int] Planar Damage
+| +[int] Range
+|-
+|
+|Armor
+|[int] 
+|Absorbs
+|Planar Defense
+|[int]%
+| +[int] Planar Defense
+|-
+|
+|Water Resistance
+|Stops [int]%
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Freezing Resistance
+|[int]
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Overheating Resistance
+|[int]
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Discharge Rate
+|(<nowiki>|</nowiki><nowiki>|</nowiki><nowiki>|</nowiki><nowiki>|</nowiki>) [int] Days
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Uses
+|[int] Uses
+| colspan="2" |Use Type
+| colspan="2" |<nowiki>Scythe|Dig|Hammer|Mine|Chop|Net|Play</nowiki>
+|-
+|
+|Perish Time
+|[int] Days
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Wears out
+|[int] Days
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Sanity Aura
+| +[int]/sec
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Mob Food Type
+|<nowiki>Roughage|Elemental|Gears|Horrible</nowiki>
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Hunger Restores for Mob
+| +[int]
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Health Restores for Mob
+| +[int]
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Sanity Restores for Mob
+| +[int]
+| colspan="2" |
+| colspan="2" |
+|-
+|
+|Fuel Value
+|(<nowiki>|</nowiki><nowiki>|</nowiki><nowiki>|</nowiki>) [int]
+| colspan="2" |
+| colspan="2" |
+|}
+Food
+To write an item to the Scrapbook, you must examine it. Like with the prior section, food is considered examined upon being crafted, as well as upon being consumed.
+{| class="fandom-table" style="width:100%;"
+|-
+!Image
+! Meaning
+!Value 
+|-
+|
+|Stack Size 
+|[int] items
+|-
+|
+|Mob Food Type
+|<nowiki>Veggie|Meat|Generic|Goodies|Seeds|Horrible</nowiki>
+|-
+|
+|Hunger Restores
+| +[int]
+|-
+|
+|Health Restores
+| +[int]
+|-
+|
+|Sanity Restores
+| +[int]
+|-
+|
+|Fuel Value
+|(<nowiki>|</nowiki><nowiki>|</nowiki>) [int]
+|-
+|
+|Perish Time
+|[int] Days
+|-
+|
+|Emits Light
+|Emits Light
+|}
+
+ Trivia 
+*The Scrapbooking was introduced in the ''Terrors Below'' update.
+*The game file shows that Scrapbook also has an unused "Biomes", "Seasons", "Things" and "POI" (Point of interest) categories, which may be something that will be added in the future.
+**"Things" and "POI" categories were then later added to the Scrapbook in the ''Host of Horrors'' update. 
+*The game file shows that Scrapbook also has an unused sorting dividing food into "GENERIC", "INSECT", "BERRY", "RAW", "BURNT", "WOOD", "MONSTER".
+*The game file shows that Scrapbook also has an unused sorting dividing sanity auras into "A LITTLE SCARY", "A LITTLE CALMING", "QUITE CALMING", "VERY CALMING".
+
+
+Category:Don't Starve Together
+
+zh:图鉴

@@ -1,0 +1,36 @@
+# Bones
+
+|resources = 24px|link=Bone Shards 24px|link=Hound's Tooth 
+|renew = Cannot be destroyed<br>No 
+|biome = Desert <br>
+Mushtree Forest 
+|spawnCode = "houndbone" (bone spawned is random)}}
+
+'''Bones''' are naturally spawning objects that can be found around Hound Mounds or certain Set Pieces such as the Disused Beefalo Pen Trap. 
+
+Players are to be wary around Bones, as they may indicate the presence of Hound Mounds nearby, which will spawn numerous aggressive Hounds that will attack the player or the Bones may be part of traps.
+
+ Reign of Giants
+In the ''Reign of Giants'' DLC, Bones can be found randomly scattered in the Desert Biome. They can also be hammered for Bone Shards. Type 3 bone piece (skull) has a 50% chance to also drop a Hound's Tooth.
+
+ Don't Starve Together
+In ''Don't Starve Together, ''Bones can also be found in Caves, typically in the Blue Mushtree Forest and on Stalagmite Terrain. Similar to the surface world variety, they also signal danger in the Caves, as they are often surrounded with nests of Dangling Depth Dwellers.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+bonepieces.png|Bone pieces types 1 through 4 in order.
+Spider Trap 1.png|Bones as seen in the Spider Trap set piece.
+Maxwell's Tooth Traps.png|Many Bones among Maxwell's Tooth Traps in Adventure Mode.
+Bones Trap 1.png|Bones as part of the Disused Beefalo Pen Trap.
+Desert in Summer.png|Bones as found in the Desert.
+Bones_in_DST_caves_-_spilagmite.png|Bones in the Spilagmite biome in ''Don't Starve Together''.
+Bones_in_DST_caves_-_mushtree.png|Bones in the Blue Mushtree Forest in ''Don't Starve Together''.
+A Little Rain Must Fall.jpg|Bones as seen in the poster for ''A Little Rain Must Fall'' update.
+</gallery>
+
+
+es:Huesos
+__NOTOC__
+Category:Naturally Spawning Objects
+Category:Indestructible Object
+Category:Non-Flammable

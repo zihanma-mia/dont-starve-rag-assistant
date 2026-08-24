@@ -1,0 +1,62 @@
+# Kelp Fronds
+
+)
+|health2 = 0
+|hunger1 = 9.375
+|hunger2 = 9.375
+|sanity1 = -10 (0 )
+|sanity2 = -5 (0 )
+|spoil1 = 10 Days
+|spoil2 = 10 Days
+|droppedBy =   (Loot & Trade)
+|foodValue =  &times; 0.5
+|spawnCode1 = "kelp"
+|spawnCode2 = "kelp_cooked"
+|stacklimit1 = 40
+|stacklimit2 = 40}}
+
+
+'''Kelp Fronds''' are a Vegetable Food Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are harvested from Bull Kelp plants in the Ocean and in the Rocky Beach Biome. When eaten, they restore a bit of Hunger, but reduce both the player's Health and Sanity.
+
+Kelp Fronds can be dried on Drying Racks to acquire Dried Kelp Fronds and can be used in the Crock Pot. They are also required to cook California Rolls, to craft the Seawreath and to construct the Royal Tapestry.
+__NOTOC__
+ Cooked Kelp Fronds 
+
+'''Cooked Kelp Fronds''' are a Vegetable food item acquired by cooking Kelp Fronds on Fire. They do not deduct Health unlike their raw counterpart.
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+}}
+
+
+
+
+
+
+
+ Recipes 
+
+
+
+
+
+
+ Trivia
+* Kelp Fronds were introduced in the ''Turn of Tides'' update. The ability to add them to the Crock Pot was introduced in the ''Hook, Line, and Inker'' update.
+
+pl:Wodorosty (DSS)
+fr:Algues
+Category:Return of Them
+Category:Vegetables
+Category:Perishables
+Category:Health Loss
+Category:Sanity Loss

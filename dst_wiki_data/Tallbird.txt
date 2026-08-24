@@ -1,0 +1,144 @@
+# Tallbird
+
+|damage         = 50
+|drops          = '''&times;2'''
+|attackPeriod   = 2
+|attackRange    = 3
+|walkSpeed      = 7
+|runSpeed       = 7
+|spawnFrom      = 
+|specialAbility = Lays a  in its nest.
+|spawnCode      = "tallbird"
+}}
+
+'''Tallbirds''' are black, two-legged, flightless Birds with tiny wings normally found in Rockyland biomes. They guard their Tallbird Nest, attacking anything nearby. They are considered innocent creatures even though they are not passive or neutral, and killing one adds 2 points to the player's naughtiness level. Tallbirds take three blasts from the Ice Staff to be frozen. If killed, they drop 2 Meat and will respawn from their nest after 2.5 days (5 days in DST).
+
+Tallbirds lay a speckled, pale-blue Tallbird Egg. Tallbird Eggs do not spoil and can be used in a Crock Pot or hatched into a Smallbird. If a Tallbird Egg is stolen, the Tallbird will chase the player for 3-5 screens. At night (and sometimes during the day), the Tallbird will curl up in its nest. If a Tallbird is attacked while it is asleep, it will remain curled up for a few seconds, allowing the player to land a few free hits before it can attack. Tallbirds can create new nests on rocky tiles or tiles that were dug up, allowing for Tallbirds to be relocated anywhere.
+
+Tallbirds may be found clustered together in a Set Piece called ''Tallfort'', where 20 or so Tallbird Nests are placed in a square around multiple Boulders.
+
+Smallbird
+
+
+|damage         = 10
+|attackPeriod   = 1
+|attackRange    = 3
+|walkSpeed      = 6
+|runSpeed       = 6
+|spawnFrom      = 
+|specialAbility = Grows into a <br>Does not spook passive Birds.
+|spawnCode      = "smallbird"
+}}
+
+'''Smallbirds''' are passive mobs that have been hatched from a Tallbird Egg and can fly briefly, unlike teens and adults. A Smallbird will grow into a Teenbird (or Smallish Tallbird) after 10 full days. They are considered innocent creatures and killing one adds 6 points to the player's naughtiness level.
+
+Smallbirds require 20 hunger points per day and will demand food by chirping when hungry ( < 50%). When starving ( = 0), they will die after 4 game hours (2 minutes). They can be fed any type of Seeds. They will eat seeds off the ground when they are hungry. Eating anything heals them to full health.
+
+Smallbirds will follow the player and attack the player's targets. If the player moves far enough away from the Smallbird while it is sleeping at night, it will wake up to move closer to the player before falling asleep again. Since they have very small Health, players must be careful when fighting strong mobs or groups of them. Other birds won't run away from Smallbirds and can be a good way to get Feathers and Morsels. Note that Smallbirds can trigger Tooth Traps and Bee Mines, likely killing them.
+
+When idle, a Smallbird will either bounce around or cock its head/body at an angle with a puzzled look.
+
+Smallish Tallbird
+
+|damage         = 37.5 (peck: 2)
+|attackPeriod   = 2 (peck: 4)
+|attackRange    = 3
+|drops          = 
+|walkSpeed      = 6
+|runSpeed       = 6
+|specialAbility = Grows into a 
+|spawnCode      = "teenbird"
+}}
+
+Commonly known as '''Teenbirds''', '''Smallish Tallbirds''' are neutral Mobs that were once Smallbirds. After 18 full days, Smallish Tallbird will grow into a Tallbird, becoming aggressive when approached.
+
+Like Smallbirds, Smallish Tallbirds will follow the player from a distance, and they will also attack the player's targets or enemies that are nearby. They are considered innocent creatures and killing one adds 2 points to the player's naughtiness level.
+
+Smallish Tallbirds require 60 hunger points per day and will begin to chirp more and more until fed. When starving, they will peck the player (2 damage per hit), and will die after 8 segments (4 minutes) if not fed. Eating anything restores 1/3 of their maximum health. They will eat any meats, fruits or vegetables, including Glow Berries, Rotten Eggs, and Rot. Smallish Tallbirds will eat food left on the ground.
+
+If the player is wearing a Spiderhat, the Smallish Tallbird will attack until the hat is removed.
+
+After turning into adult Tallbirds they will target the player.
+
+
+
+32px Downloadable Content
+In the ''Reign of Giants'' DLC, Tallbird Eggs that are unharvested from their nest will hatch at the beginning of Spring and one or more Smallbirds will spawn near the nest.
+Tallbirds in ''Hamlet'' worlds can spawn near the BFB's nest.
+
+ Fighting Strategy 
+Tallbirds cannot be stun-locked, but can be kited. There is only a short interval between their attacks. The safe method is to dodge its attack, attack it once, then dodge again. It's possible to attack twice and run out of its pecking range after it scratches the ground. Note that Tallbirds can leap over small gaps between two landmasses.
+
+Unlike many other creatures, Tallbirds will not defend each other. Tallbirds will only chase the target that aggroed them. They will not change targets even if something else attacks them. This can be exploited to kill them safely by making them aggro on Chester or other followers and then attack the Tallbird without retaliation (however, this has been changed in ''Don't Starve Together''). A very easy way to kill Tallbirds is to lure them to a Lureplant's Eyeplants. As they ignore anything other than their target, they die quickly. Placing Fleshy Bulbs close to a large Tallbird nesting area is an easy way to clear it out. However, this method makes it difficult to obtain their Meat drops, since Lureplants will digest them in a short amount of time.
+
+Tallbirds can be put to sleep with Sleep Dart or Pan Flute. They can also be set on fire using Fire Dart or a Fire Staff, causing it to panic. Usually, the fire will go out before doing enough damage to kill the bird. Note that they can spread fire to their nests, which will permanently stop it from respawning.
+
+Below is the number of hits it takes (with a default damage modifier) to kill a Tallbird (The Weather Pain is not included due to the random nature of its projectile).
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+! sab="480" |
+! sab="481" |
+! sab="483" |
+! sab="483" |
+! sab="482" | 
+
+
+! sab="483" | 
+! sab="485" |
+! sab="486" |  
+! sab="488" |
+! sab="489" |
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''95'''
+| sab="506" |'''30'''
+| sab="509" |'''24'''
+| sab="512" |'''15'''
+| sab="515" |'''14'''
+| sab="518" |'''12'''
+| sab="521" |'''10'''
+| sab="524" |'''7-14'''
+| sab="524" |'''6 or 10'''
+| sab="524" |'''8'''
+| sab="527" |'''7'''
+| sab="533" |'''6'''
+| sab="536" |'''4'''
+| sab="542" |'''2'''
+| sab="545" |'''1'''
+|}
+
+  Trivia 
+* In previous versions, the Tallbird's chase timer would only reset after they attempted to attack. As they would outrun any character with normal movement speed, this resulted in them chasing the player indefinitely.
+* Maxwell states that Tallbirds were a failed experiment upon examination.
+* The term "Magnus Avis," which Wickerbottom uses in her quote to refer to the size of the Tallbird, means "Great Bird" in Latin.
+* Although eggs hatched by the player create Smallbirds, eggs left in a nest without an adult Tallbird present will create an instant adult.
+* Tallbirds may have been inspired by an illustration in Ralph Waldo Emerson's [https://en.wikipedia.org/wiki/Nature_(essay)#/media/File:Houghton_MS_Am_1506_(4)_-_Cranch,_edit.jpg ''Nature''].
+* The design of Tallbirds also shares similarities with several species of [https://en.wikipedia.org/wiki/Wader waders] (or shorebirds) which have long, slender legs and often stand upright.
+* Meanwhile, their behaves are quite similarly to [https://en.wikipedia.org/wiki/Ostrich the Ostrich], like guarding their eggs, even though they rather to peck player with its beak than kick with their thinner feet.
+* Additionally, the color of Tallbird's egg is similiar to [https://en.wikipedia.org/wiki/Emu the Emu's], and they are quite large in size.
+
+ Gallery
+
+
+
+pl:Wysoki Ptak
+Category:Hostile Creatures
+Category:Birds
+Category:Surface Creatures
+Category:Innocents
+Category:Diurnals
+Category:Passive Creatures

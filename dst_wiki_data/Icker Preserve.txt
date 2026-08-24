@@ -1,0 +1,34 @@
+# Icker Preserve
+
+|tier_text = 
+|stack = Does not stack
+|perk = Stops food from spoiling.
+|dst = 1
+|spawnCode = "gelblob_storage_kit"<br>"gelblob_storage"
+|scrapbook = The Icker completely stops the spoilage of food placed in it.
+}}
+<tabber>
+Kit=
+
+|-|Empty=
+
+|-|Full=
+
+</tabber>
+The '''Icker Preserve Kit''' is an item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can only be crafted at a Shadowcraft Plinth, requiring 3 Icker Jars and 5 Dreadstone. Crafting it will return the Empty Bottles used for the Icker Jars.
+
+  Usage 
+
+The Icker Preserve Kit can be placed to build the '''Icker Preserve''' to store one stack of food items in it. The food will not spoil as long as it remains in the Icker Preserve. The stored food cannot be eaten by mobs or bosses.
+
+Storing Light Bulbs or Glow Berries in the Icker Preserve will make it glow in a small radius. Scorching Sunfishes will create a heat source and can set nearby items on fire, Ice Breams will create a cold source.
+
+  Trivia 
+
+* The Icker Preserve was added in the ''Depths of Duplicity'' update.
+
+
+
+Category:From Beyond
+Category:Craftable Items
+Category:Items

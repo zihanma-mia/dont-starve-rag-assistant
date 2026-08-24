@@ -1,0 +1,79 @@
+# Bee Queen Crown
+
+|stack = Does not stack
+|spawnCode = "hivehat"
+|waterResistance = 20% resistance
+|sanityRestored = 
+|drops =  x4  x2  x3  x4 ()
+|protection=70%}}
+
+The '''Bee Queen Crown''' is a head slot Armor Item exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It is obtained by killing the Bee Queen or from Gifts dropped by the Loot Stash. The Bee Queen Crown has 945 durability and absorbs 70% of physical damage. It also provides 20% Wetness resistance.
+
+While worn, it converts any Sanity drain auras into half as much sanity gain (for example if player is affected by -400/min sanity aura, then wearing the crown will convert it to +200/min aura). It should be noted that it ''only ''grants sanity from insanity ''auras''. This means that no sanity is gained from items with a passive sanity drain, sanity reducing food sources, and Charlie. Additionally, the Bee Queen Crown will trigger the Bow Emote on all nearby players when idle.
+
+As of the October QoL update, it can be deconstructed using a Deconstruction Staff for 4 Honeycombs, 2 Royal Jelly, and 3 Honey. It will also spawn 4 Bees.
+
+__NOTOC__
+  Quotes 
+'''Triggered when inspiring nearby survivors to use the bow emote:'''
+* "Your majesty."
+* "Your highness."
+* "My liege!"
+
+'''Walter's special lines:'''
+
+* "Hey! Nice crown!"
+* "Your royal crowned-ness."
+* "Your majesty.."
+
+'''Warly's special lines:'''
+* "Your grace."
+* "Your exellency."
+* "Mon empereur!"
+
+'''Wurt's special lines:'''
+
+* "Big important!"
+* "Crowny head!"
+* "Any fairy stories about you, florp?"
+
+ Tips 
+
+*Certain creatures and structures have insanity auras and are or can be passive to the player. Easy and safe ways to perpetually gain sanity include standing near pacified Tree Guards, on top of Evil Flowers, near a Houndius Shootius, or near passive Beardlords or Bearger.
+
+  Trivia 
+* The Bee Queen Crown was added in the ''Herd Mentality'' update.
+
+  Gallery 
+<gallery widths="350" hideaddbutton="true" type="slideshow" position="left">
+Bee Queen Crown Wilson.png|Wilson wearing a Bee Queen Crown.
+Bee Queen Crown Willow.png|Willow wearing a Bee Queen Crown.
+Bee Queen Crown Wolfgang.png|Wolfgang wearing a Bee Queen Crown.
+Bee Queen Crown Wendy.png|Wendy wearing a Bee Queen Crown.
+Bee Queen Crown WX-78.png|WX-78 wearing a Bee Queen Crown.
+Bee Queen Crown Wickerbottom.png|Wickerbottom wearing a Bee Queen Crown.
+Bee Queen Crown Woodie.png|Woodie wearing a Bee Queen Crown.
+Bee Queen Crown Wes.png|Wes wearing a Bee Queen Crown.
+Bee Queen Crown Maxwell.png|Maxwell wearing a Bee Queen Crown.
+Bee Queen Crown Wigfrid.png|Wigfrid wearing a Bee Queen Crown.
+Bee Queen Crown Webber.png|Webber wearing a Bee Queen Crown.
+Bee Queen Crown Winona.png|Winona wearing a Bee Queen Crown.
+Bee Queen Crown Warly.png|Warly wearing a Bee Queen Crown.
+Bee Queen Crown Wortox.png|Wortox wearing a Bee Queen Crown.
+Bee Queen Crown Wormwood.png|Wormwood wearing a Bee Queen Crown.
+Bee Queen Crown Wurt.png|Wurt wearing a Bee Queen Crown.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+DST Update Herd Mentality.png|Bee Queen Crown as seen in the poster for the ''Herd Mentality'' update.
+Bow.jpeg|Webbers bowing down to the Crown wearer.
+</gallery>
+
+
+Category:Boss Dropped Items
+Category:A New Reign
+Category:Armor
+Category:Equipable Items
+Category:Limited use
+Category:Water Resistant
+Category:Hats
+vi:Bee Queen Crown

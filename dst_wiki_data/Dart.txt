@@ -1,0 +1,287 @@
+# Dart
+
+'''Darts''' are craftable Ranged Weapons that cost 2 Cut Reeds, a type of Feather, & another item to prototype at a Science Machine. Blow Dart, Fire Dart, and Sleep Dart are present in the base game; Poison Dart is available in the ''Shipwrecked'' DLC; and Electric Dart is exclusive to ''Don't Starve Together''. Each dart has only one use.
+
+ Blow Dart 
+
+|ingredient1 = Cut Reeds
+|multiplier1 = 2
+|ingredient2 = Hound's Tooth
+|multiplier2 = 1
+|ingredient3 = Azure Feather
+|multiplier3 = 1
+|damage = 100
+|range = 8
+|description = Spit teeth at your enemies.
+|droppedBy =  ( )
+ 
+  ( )
+|soldBy =  ( &times;10) 
+|stack = 20
+|spawnCode = "blowdart_pipe"}}
+
+'''Blow Dart''' costs 2 Cut Reeds, 1 Hound's Tooth, & 1 Azure Feather to craft. It is also dropped by MacTusk. On use, it deals 100 damage to its target.
+
+1 shot will turn neutral Mobs, such as Koalefants, hostile. 2 shots destroy a Beehive. 1-5 shots can kill normal Mobs (e.g. Guardian Pigs, MacTusk, Merms).
+
+  Downloadable Content 
+
+In ''Shipwrecked'', the Slot Machine may drop Blow Darts.
+
+In ''Hamlet'', Blow Darts drop when using Disarming Tools on Striking Carvings or Striking Statues in the ruins. They can also be bought for 10 Oincs at The Boar's Tusk Weapon Shop. 
+
+
+Fire Dart
+
+|ingredient1 = Cut Reeds
+|multiplier1 = 2
+|ingredient2 = Charcoal
+|multiplier2 = 1
+|ingredient3 = Crimson Feather
+|multiplier3 = 1
+|damage = 0 (direct damage)<br>)}}<br>up to 120 (fire damage)
+|range = 8
+|description = Spit fire at your enemies.
+|stack = 20
+|spawnCode = "blowdart_fire"
+|droppedBy =    }}
+
+'''Fire Dart''' costs 2 Cut Reeds, 1 Charcoal, & 1 Crimson Feather to craft. On use, it deals 0 direct damage but up to 120 fire damage.
+
+Mobs killed by fire drop food as cooked (e.g. a Rabbit would drop a cooked Morsel); most other drops turn to Ashes. Firing at a Spider Den will destroy it (without dropping any loot) and force Spiders out. Fire Darts can also set Hay and Wood walls on fire. 
+
+Abigail, Baby Tentacles, Big Tentacles, Depths Worms, Frogs, Ghosts, Houndius Shootius, Shadow Creatures, and Tentacles are immune to catching fire but not to fire damage. Red Hounds are immune to fire.
+
+  Downloadable Content 
+In all DLCs, Mobs take 5 points of direct damage from Fire Darts.
+
+In ''Reign of Giants (RoG),'' Dragonfly is immune to fire.
+
+In ''Shipwrecked,'' Dragoons are immune to fire. Elephant Cacti, Tiger Shark, and aquatic Mobs do not catch fire but take fire damage. The Slot Machine may drop Fire Darts.
+
+In ''Hamlet,'' Gnat Swarms and Large Iron Hulk are immune to fire. Ancient Herald, Ancient Spirits, Hanging Vines, Pugalisk, and Queen Womant do not catch fire but take fire damage. Mobs that live in water are not immune to fire. Frogs in ''Hamlet''-compatible worlds can catch fire.
+
+
+ Sleep Dart 
+
+|ingredient1 = Cut Reeds
+|multiplier1 = 2
+|ingredient2 = Stinger
+|multiplier2 = 1
+|ingredient3 = Jet Feather
+|multiplier3 = 1
+|stack = 20
+|range = 8
+|description = Spit sleepiness at your enemies.
+|spawnCode = "blowdart_sleep"
+|droppedBy =    
+|soldBy =  ( &times;10) }}
+
+'''Sleep Dart''' costs 2 Cut Reeds, 1 Stinger, & 1 Jet Feather to craft. On use, it puts the target to sleep; however, the creature will wake up immediately if attacked. Some Mobs are sleep-resistant, requiring up to five darts.
+
+Butterflies, Depths Worms, Ghosts, Mandrakes, Shadow Creatures, and Tentacles are immune to Sleep Darts.
+
+  Hamlet 
+
+In the ''Hamlet'' DLC, Ancient Herald, Large Iron Hulk, Pugalisk, BFB, Ancient Spirit, Dung Beetle, Gnat Swarm, Hanging Vine, Snaptooth Flytrap, and Weevole can't be put to sleep.
+
+  Don't Starve Together 
+
+In ''DST'', selected Mobs (mostly bosses) have the ''diminishing returns'' trait ('''bolded''' in the table below). Their sleep time will be gradually reduced each time they are put to sleep, down to a minimum of 0.2 seconds; otherwise, it will return to normal duration.
+
+ Required shots per Mob 
+
+'''1 shot:'''
+* Baby Beefalo
+* Redbird / Snowbird / Crow / Gobbler
+* Bee / Killer Bee
+* Krampus
+* MacTusk / Wee MacTusk
+* Merm
+* Mosquito
+* Rabbit / Beardling
+* Splumonkey
+* Mosling  
+* Moose/Goose  
+* Catcoon  
+* Moleworm  
+* Varg  
+* Bottlenosed Ballphin 
+* Crabbit 
+* Dogfish 
+* Doydoy 
+* Fishermerm 
+* Flup 
+* Jellyfish 
+* Parrot / Parrot Pirate / Seagull / Toucan 
+* Poison Mosquito 
+* Prime Ape 
+* Sharkitten 
+* Snake / Poison Snake 
+* Swordfish 
+* Wobster 
+* Dung Beetle 
+* Giant Grub 
+* Glowfly 
+* Kingfisher / Parrot (Blue) / Pigeon 
+* Peagawk 
+* Piko 
+* Platapine 
+* Poison Dartfrog 
+* Queen Womant 
+* Spider Monkey 
+* Thunderbird 
+* Viper 
+
+'''2 Shots:'''
+* Toddler Beefalo / Teen Beefalo
+* Bunnyman
+* Cave Spider
+* Pig
+* Spider
+* Spider Warrior
+* Spitter
+* Stink Ray 
+* Wildbore 
+* Elder Mandrake 
+* Mant 
+* Pig Traders 
+* Scorpion 
+* Snaptooth Seedling 
+
+
+
+'''3 shots:'''
+* Ancient Guardian
+* Batilisk
+* Beefalo
+* Chester
+* Clockwork Bishop
+* Clockwork Knight
+* Clockwork Rook
+* Ewecus
+* Guardian Pig / Werepig
+* Hound / Red Hound / Blue Hound
+* Koalefant / Winter Koalefant
+* Pengull
+* Rock Lobster
+* Smallbird / Smallish Tallbird / Tallbird
+* Treeguard
+* Catcoon   
+* Glommer  
+* Critters 
+* Grass Gekko 
+* '''Elite Pigs''' 
+* Extra-Adorable Lavae 
+* Hutch 
+* Blue Whale 
+* Floaty Boaty Knight 
+* Packim Baggims 
+* Palm Treeguard 
+* Sea Hound 
+* Water Beefalo 
+* Hippopotamoose 
+* Pangolden 
+* Pog 
+* Rabid Beetle 
+* Ro Bin 
+* Vampire Bat 
+
+'''4 shots:'''
+* Deerclops
+* Spider Queen
+* Tree Guard
+* Bearger  
+* Buzzard  
+* Dragonfly  
+* Mosling  
+* Volt Goat  
+* '''Antlion''' 
+* '''Bee Queen''' 
+* '''Gem Deer''' 
+* '''Grumble Bee''' 
+* '''Klaus''' 
+* No-Eyed Deer 
+* '''Toadstool''' 
+* Tiger Shark 
+
+'''5 shots:'''
+* White Whale 
+
+
+
+​  Poison Dart 
+
+|range = 8
+|perk = Poisons the target.
+|droppedBy =  
+|stack = 20
+|ds = 1
+|spawnCode = "blowdart_poison"
+}}
+
+'''Poison Dart''' is exclusive to ''Shipwrecked''. It requires 2 Cut Reeds, 1 Venom Gland, & 1 Jet Feather to craft. On use, it applies Poison to the target, which deals 2 damage every 10 seconds for 2 minutes, resulting in 26 total damage on top of its damage-reducing and slowing effects. It does not cause direct damage. Any food dropped by poisoned Mobs will be stale. 
+
+
+ ​ Electric Dart 
+
+|tier = 1
+|damage =  
+|range = 8
+|perk = Electrocutes the target.
+|stack = 20
+|dst = 1
+|spawnCode = "blowdart_yellow"
+}}
+
+'''Electric Dart''' was introduced to ''DST'' in the ''A New Reign'' update. It requires 2 Cut Reeds, 1 Gold Nugget, & 1 Saffron Feather to craft. The base damage is 60, but being electrical gives it a 1.5x modifier, raising damage to 90; moreover, a wet target provides an additional 1x modifier for a total of 150 damage (for characters with normal damage modifiers). Like the Morning Star, it can electrify Volt Goats for acquiring Electric Milk.
+
+
+  Trivia 
+
+* The Sleep Dart was added in ''The Birds and the Bees and the Dogs That Want to Kill You'' update. The Fire Dart was added in ''Long Live the Queen!''. The Blow Dart was added in ''A Winter's Tale'', and the Electric Dart was added in ''Warts and All''.
+* MacTusk deals only 33 damage with the Blow Dart.
+* Striking Carving and Striking Statue deals only 34 damage with the Blow Dart.
+* In the old Research system, the research cost for every dart was 100.
+* Should one die to a Volt Goat electrified by Electric Dart, their cause of death will be listed as "Shenanigans".
+
+  Bugs 
+
+* Shooting a dart with certain headgears equipped will cause Wilson's hair to briefly glitch through them.
+* When shooting wet darts in ''RoG'', one dart may slip out of grasp and the rest will disappear.
+* Sometimes, especially when attacking stationary targets, the dart will not disappear after being shot but instead hover erratically near the target.
+* A bird shot with a Fire Dart while on fire will behave normally, despite showing flames and taking fire damage; it may even fly off, with a cooked Morsel or Ashes falling from the sky shortly.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+WilsonBlowDart.jpg|Wilson with a Blow Dart.
+2 blow dart shooting.png|Attacking with a Blow Dart.
+MacTusk's Blow Dart.png|MacTusk using a Blow Dart. It has a longer range but does less damage.
+MacTusk shooting at Wilson.png|MacTusk Front view, shooting diagonally.
+Wilson about to use Dart.jpg|Wilson about to shoot a Fire Dart.
+Gobbler on fire.jpg|Gobbler after being shot by a Fire Dart.
+Gobbler spreading fire.jpg|A Gobbler killed by a Fire Dart; notice the burning trees.
+Bird shot by fire dart.png|A Redbird set on fire.
+Blowdart glitch.gif|A glitching Blow Dart projectile.
+The Birds and the Bees & Dogs That Want to Kill You.jpg|Blow Dart as seen on the poster for the ''Birds and the Bees & Dogs That Want to Kill You'' update.
+Long Live the Queen.jpg|Fire Dart as seen on the poster for the ''Long Live the Queen!'' update.
+</gallery>
+
+
+
+vi:Tiêu Thổi
+Category:Science
+Category:Equipable Items
+Category:Weapons
+Category:Ranged Weapons
+Category:Fight Tab
+Category:Weapons Filter
+Category:Fire Starter
+Category:Limited use
+Category:Non-Flammable
+Category:Venomous
+Category:Shipwrecked
+Category:Don't Starve Together
+Category:Hamlet
+Category:A New Reign

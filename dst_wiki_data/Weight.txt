@@ -1,0 +1,121 @@
+# Weight
+
+thumb|right|200px|Wilson weighing a heavy fish.
+'''Weight''' is a characteristic of some Mobs exclusive to ''Don't Starve Together''. Only Vegetables, Ocean Fishes, Freshwater Fish, Live Eel, Wobster and Lunar Wobster have weights. 
+
+Fishes
+Weight of fish can be measured with Pocket Scale and Fish Scale-O-Matic. The weight of a fish is chosen at random from the range of values possible for its species.
+
+Weights of Ocean Fishes are evenly distributed:
+ weight = random * (max_weight - min_weight) + min_weight
+
+
+Weights of Wobster and Lunar Wobster are concentrated towards the minimum:
+ weight = random^3 * (max_weight - min_weight) + min_weight
+
+
+Weights of Freshwater Fish and Live Eel are concentrated towards the average:
+ weight = ((2 * random - 1)^3 - 1) * (max_weight - min_weight) + min_weight
+
+
+The Crabby Hermit accepts only fish that weigh more than 70% of the maximum weight for their type. The Heavy Weighted Lure attracts only fish that weigh more than 80% of the maximum weight for their type.
+
+Below is a table of weight range for each species and the corresponding Crabby Hermit and Heavy Weighted Lure threshold:
+{| class="wikitable sortable" style="text-align:center"
+! scope="col" class=unsortable|Fish
+! scope="col" |Name
+! scope="col" |Min weight
+! scope="col" |Max weight
+! scope="col" data-sort-type="number" |x32px|link=Crabby Hermit threshold
+! scope="col" data-sort-type="number" | threshold
+|-
+| || Freshwater Fish || 40.89  || 55.28 ||  N/A || N/A
+|-
+| || Live Eel || 165.16 || 212.12 ||  N/A || N/A
+|-
+| || Runty Guppy || 48.34 || 60.30 || 56.71 || 57.91
+|-
+| || Needlenosed Squirt || 37.57 || 57.62 || 51.6 || 53.61
+|-
+| || Bitty Baitfish || 39.66 || 63.58 || 56.4 || 58.8
+|-
+| || Smolt Fry || 39.70 || 56.26 || 51.29 || 52.95
+|-
+| || Popperfish || 33.08 || 47.74 || 43.34 || 44.81
+|-
+| || Fallounder || 28.87 || 44.44 || 39.77 || 41.33
+|-
+| || Bloomfin Tuna || 53.64 || 63.36 || 60.44 || 61.42
+|-
+| || Scorching Sunfish || 41.14 || 56.78 || 52.09 || 53.65
+|-
+| || Mudfish || 154.32 || 214.97 || 196.77 || 202.84
+|-
+| || Deep Bass || 172.41 || 228.88 || 211.94 || 217.59
+|-
+| || Dandy Lionfish || 246.77 || 302.32 || 285.66 || 291.21
+|-
+| || Black Catfish || 193.27 || 278.50 || 252.93 || 261.45
+|-
+| || Corn Cod || 161.48 || 241.80 || 217.7 || 225.74
+|-
+| || Dappled Koi (24px|link=Year of the Carrat) || 188.88 || 238.88 || 223.88 || 228.88
+|-
+| || Golden Koi (24px|link=Year of the Carrat) || 188.88 || 238.88 || 223.88 || 228.88
+|-
+| || Ice Bream || 190.90 || 270.70  || 246.76 || 254.74
+|-
+| || Sweetish Fish || 210.50 || 315.14  || 283.75 || 294.21
+|-
+| || Wobster || 153.67 || 307.34  ||  N/A || 276.61
+|-
+| || Lunar Wobster || 112.06 || 224.12 ||  N/A || 201.71
+|}
+
+Vegetables
+Vegetables can be weighted with a Produce Scale. Regular vegetables are too light and the scale display a weight inferior to 1. Giant Vegetables have a weight given be the formula:
+<pre>
+if random < coefficient then 
+   weight = (random + random) / 2  * (max - min) + min
+else
+   weight = random  * (max - min) + min
+</pre>
+with  is a uniform random variable between 0 and 1, and  is a variable proper to each vegetable. A small coefficient indicates that weights probabilities are evenly distributed between all possible value, a high coefficient indicates than weights are more likely to be close to the average value and less likely to be extreme.
+{| class="wikitable sortable" style="text-align:center"
+! scope="col" class=unsortable|Vegetable
+! scope="col" |Name
+! scope="col" |Min weight
+! scope="col" |Max weight
+! scope="col" |Coefficient
+|-
+|  || Giant Carrots || 361.51 || 506.04 || .28
+|-
+|  || Giant Corn || 384.90 || 444.47 || .34
+|-
+|  || Giant Potato || 340.20 || 582.64 || .48
+|-
+|  || Giant Toma Root || 328.14 || 455.31 || .22
+|-
+|  || Giant Asparagus || 323.11 || 398.46 || .06
+|-
+|  || Giant Eggplant || 372.82 || 465.65 || .26
+|-
+|  || Giant Pumpkin || 424.55 || 659.01 || .39
+|-
+|  || Giant Watermelon || 462.37 || 688.45 || .93
+|-
+|  || Giant Dragon Fruit || 384.59 || 662.77 || .18
+|-
+|  || Giant Durian || 525.14 || 592.92 || .21
+|-
+|  || Giant Garlic || 421.89 || 510.10 || .15
+|-
+|  || Giant Onion || 463.85 || 518.73 || .32
+|-
+|  || Giant Pepper || 368.55 || 486.32 || .11
+|-
+|  || Giant Pomegranate || 404.38 || 547.80 || .48
+|}
+
+
+vi:Trọng Lượng

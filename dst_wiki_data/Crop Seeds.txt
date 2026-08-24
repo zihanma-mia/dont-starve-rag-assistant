@@ -1,0 +1,238 @@
+# Crop Seeds
+
+<hr>:  <hr>:  see table<hr>: <br>Farm Plant<br>Giant Vegetables
+|stack = 40
+|spawnCode1 = see below
+|spawnCode2 = "seeds_cooked"
+}}
+
+'''Crop Seeds''' are a specialized version of Seeds, used primarily for Farming. When planted in a Basic/Improved Farm, they produce the crop they are named after (for example, Carrot Seeds produce Carrots).
+
+Crop Seeds can be obtained by feeding a Bird imprisoned in a Birdcage any raw Crop from Farm Plots (except Berries and Mandrake, which do not have Seeds). The Bird will drop 1–2 Crop Seeds per Crop fed, plus a 50% chance for 1 regular Seeds. Birds will not eat Crop Seeds.
+
+When eaten, Crop Seeds provide 0.5 Health and 9.375 Hunger. Like regular Seeds, Crop Seeds spoil in 40 days, and they turn into Toasted Seeds when cooked.
+
+32px Downloadable Content 
+In the ''Reign of Giants'' DLC, friendly Catcoons may puke Crop Seeds.
+
+In the ''Hamlet'' DLC, Crop Seeds can be purchased from Miss Sow's Floral Arrangements.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Crop seeds have different visuals but they have the same functionality. Initially crop seeds have an assumed name related to their shape, once the player have accumulated enough knowledge by researching Farm Plant with a Gardeneer Hat their name change to the regular name.
+
+They are obtained by harvesting Farm Plants, by hammering Giant Vegetables or by feeding a Vegetable to a Birdcage. The Birdcage drops only 1 seeds. The Lord of the Fruit Flies drops 4 to 8 plant seeds upon death.
+
+There is a 33% chance that Carrats will drop Carrot Seeds upon death.
+Durian, Eggplant, Pumpkin, Onion, Garlic and Pepper seeds can be obtained by trading with a King of the Merms.
+
+The Seed Pack-It will slow spoilage of any contained seeds by 50%.
+
+During the Midsummer Cawnival, Seed Clusters can be crafted at the Prize Booth at a cost of 12 Prize Tickets, yielding 4 Clustered Seeds (Corn Seeds) when opened.
+
+Seed Types
+{| class="article-table" style="width:100%;"
+! style="text-align:center;" scope="col" |Image 
+! style="text-align:center;" scope="col" |Name
+! style="text-align:center; width:26px" scope="col" |DLC
+! style="text-align:center;" scope="col" |Image 
+! style="text-align:center;" scope="col" |Assumed Name 
+! style="text-align:center; width:160px" scope="col" |Spawn From
+! style="text-align:center; width:160px" scope="col" |Spawn Code
+|-
+|
+|Carrot Seeds
+|
+| 
+|Oblong Seeds
+|  (33% )
+|<code>"carrot_seeds"</code>
+|-
+|
+|Corn Seeds
+|
+| 
+| Clustered Seeds|Clustered Seeds
+|  (&times;1 )
+|<code>"corn_seeds"</code>
+|-
+|
+|Dragon Fruit Seeds
+|
+|  
+| Bulbous Seeds
+|  (&times;10 )
+|<code>"dragonfruit_seeds"</code>
+|-
+|
+|Durian Seeds
+|
+| 
+| Brittle Seed Pods
+| (&times;1 )
+ ()
+|<code>"durian_seeds"</code>
+|-
+|
+|Eggplant Seeds
+|
+|  
+| Swirly Seeds
+| (&times;1 )
+ ()
+|<code>"eggplant_seeds"</code>
+|-
+|
+|Pomegranate Seeds
+|
+|  
+| Windblown Seeds
+| (&times;1 )
+|<code>"pomegranate_seeds"</code>
+|-
+|
+|Pumpkin Seeds
+|
+|  
+| Sharp Seeds
+| (&times;1 )
+ ()
+|<code>"pumpkin_seeds"</code>
+|-
+|
+|Watermelon Seeds 
+|
+| 
+| Square Seeds
+| (&times;1 )
+|<code>"watermelon_seeds"</code>
+|-
+|
+|Sweet Potato Seeds 
+|
+|
+|
+|
+|<code>"sweet_potato_seeds"</code>
+|-
+|
+|Aloe Seeds 
+|
+|
+|
+|
+|<code>"aloe_seeds"</code>
+|-
+|
+|Asparagus Seeds 
+|
+|  
+| Tubular Seeds
+|
+|<code>"asparagus_seeds"</code>
+|-
+|
+|Radish Seeds 
+|
+| 
+|
+|
+|<code>"radish_seeds"</code>
+|-
+|
+|Toma Root Seeds 
+| 
+|  
+| Spiky Seeds
+|
+|<code>"tomato_seeds"</code>
+|-
+|
+|Potato Seeds 
+|
+|  
+| Fluffy Seeds
+|
+|<code>"potato_seeds"</code>
+|-
+|
+|Onion Seeds 
+|
+|  
+| Pointy Seeds
+|  ()
+|<code>"onion_seeds"</code>
+|-
+|
+|Pepper Seeds 
+|
+|  
+| Lumpy Seeds
+|
+|<code>"pepper_seeds"</code>
+|-
+|
+|Garlic Seeds 
+|
+|  
+| Seed Pods
+|  ()
+|<code>"garlic_seeds"</code>
+|}
+
+Quotes
+48px File:Oblong Seeds.png '''Carrot Seeds (Oblong Seeds)'''
+
+
+48px File:Clustered Seeds.png '''Corn Seeds (Clustered Seeds)'''
+
+
+48px48px '''Dragon Fruit Seeds (Bulbous Seeds)'''
+
+
+48pxFile:Brittle Seed Pods.png '''Durian Seeds (Brittle Seed Pods)'''
+
+
+48px File:Swirly Seeds.png '''Eggplant Seeds (Swirly Seeds)'''
+
+
+48px File:Windblown Seeds.png '''Pomegranate Seeds (Windblown Seeds)'''
+
+
+48px File:Sharp Seeds.png '''Pumpkin Seeds (Sharp Seeds)'''
+
+
+48px  File:Square Seeds.png '''Watermelon Seeds (Square Seeds)''' 
+
+
+48px '''Sweet Potato Seeds''' 
+
+
+48px '''Aloe Seeds''' 
+
+
+48px File:Tubular Seeds.png '''Asparagus Seeds (Tubular Seeds)''' 
+
+
+48px '''Radish Seeds''' 
+
+
+File:Spiky Seeds.png '''Toma Root Seeds (Spiky Seeds)''' 
+
+
+File:Fluffy Seeds.png '''Potato Seeds (Fluffy Seeds)''' 
+
+
+File:Pointy Seeds.png '''Onion Seeds (Pointy Seeds)''' 
+
+
+48px '''Pepper Seeds (Lumpy Seeds)''' 
+
+
+File:Seed Pods.png '''Garlic Seeds (Seed Pods)''' 
+
+
+vi:Crop Seeds
+Category:Healing
+Category:Mob Dropped Items
+Category:Flammable Objects
+Category:Perishables

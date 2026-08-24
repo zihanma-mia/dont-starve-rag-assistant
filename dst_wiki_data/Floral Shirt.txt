@@ -1,0 +1,67 @@
+# Floral Shirt
+
+<br> ×3 ×3 ×5 
+|tab = Dress
+|filter =  
+|tier = 2
+|perk = Delays overheating in Summer/Dry Season.<br>Raises sanity over time.
+|sanityRestored = +3.3/min
+|overheatingResistance = 240
+|droppedBy =   
+|spoil = 15 Days
+|description = Fun in the sun. Or on Casual Fridays.}}
+
+The '''Floral Shirt''', also colloquially known as '''Hawaiian Shirt''', is a craftable Dress item from the ''Reign of Giants'' DLC. It requires 3 Papyrus, 3 Silk, and 5 Cactus Flowers to craft and an Alchemy Engine to prototype. It restores 3.3 Sanity/min and provides 240 points of protection from Overheating while worn.
+
+The Floral Shirt spoils after 15 days similarly to the Fashion Melon and the Garland instead of losing durability as it's worn, thus it cannot be repaired with a Sewing Kit. Storing it inside an Insulated Pack or Snow Chester will slow its spoilage rate.  
+
+Since the item requires Cactus Flowers to be crafted, it cannot be crafted until the first Summer. Unfortunately, it only lasts for 12 days after that, due to the 25% faster spoilage during Summer.
+
+  Shipwrecked 
+The Floral Shirt is also included in the ''Shipwrecked'' DLC, where it is helpful against Overheating during the Dry Season. It requires 5 Petals to craft instead of 5 Cactus Flowers, as Cacti are not present in the ''Shipwrecked'' world.
+
+  Trivia 
+* The Floral Shirt used to be crafted using Petals, Silk, and Butterfly Wings, and it wasn't as effective against heat.
+* Even though it requires a Cactus Flower to craft (suggesting that is the flower on the shirt), typical "Hawaiian" shirts depict the Hibiscus, the Hawaiian state flower.
+
+  Gallery 
+<gallery hideaddbutton="true" widths="350" position="left" type="slideshow">
+Floral Shirt Wilson.png|Wilson wearing a Floral Shirt.
+Floral Shirt Willow.png|Willow wearing a Floral Shirt.
+Floral Shirt Wolfgang.png|Wolfgang wearing a Floral Shirt.
+Floral Shirt Wendy.png|Wendy wearing a Floral Shirt.
+Floral Shirt WX-78.png|WX-78 wearing a Floral Shirt.
+Floral Shirt Wickerbottom.png|Wickerbottom wearing a Floral Shirt.
+Floral Shirt Woodie.png|Woodie wearing a Floral Shirt.
+Floral Shirt Wes.png|Wes wearing a Floral Shirt.
+Floral Shirt Maxwell.png|Maxwell wearing a Floral Shirt.
+Floral Shirt Wagstaff.png|Wagstaff wearing a Floral Shirt.
+Floral Shirt Wigfrid.png|Wigfrid wearing a Floral Shirt.
+Floral Shirt Webber.png|Webber wearing a Floral Shirt.
+Floral Shirt Walani.png|Walani wearing a Floral Shirt.
+Floral Shirt Warly.png|Warly wearing a Floral Shirt.
+Floral Shirt Wilbur.png|Wilbur wearing a Floral Shirt.
+Floral Shirt Woodlegs.png|Woodlegs wearing a Floral Shirt.
+Floral Shirt Wilba.png|Wilba wearing a Floral Shirt.
+Floral Shirt Wormwood.png|Wormwood wearing a Floral Shirt.
+Floral Shirt Wheeler.png|Wheeler wearing a Floral Shirt.
+Floral Shirt Winona.png|Winona wearing a Floral Shirt.
+Floral Shirt Wortox.png|Wortox wearing a Floral Shirt.
+Floral Shirt Wurt.png|Wurt wearing a Floral Shirt.
+</gallery>
+
+
+fr:Chemise à fleurs
+Category:Reign of Giants
+Category:Items
+Category:Equipable Items
+Category:Craftable Items
+Category:Cooling
+Category:Perishables
+Category:Dress Tab
+Category:Science
+Category:Sanity Boost
+Category:Limited use
+Category:Summer
+Category:Non-Flammable
+Category:Shipwrecked

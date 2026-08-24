@@ -1,0 +1,16 @@
+# Thundernest
+
+x1
+|spawns = 
+|biome = Painted
+|spawnCode = "thunderbirdnest"|renew = Cannot be destroyed}}
+
+
+The '''Thundernest''' is a naturally-spawning Structure exclusive to ''Don't Starve: Hamlet'' DLC. It can be found in the Painted biome with a Thunderbird on the top of it, smoldering it. 
+
+If the player gets too close to it, the Thunderbird will strike a set of 3 lightnings, which may hit the player and/or burn any nearby Trees or Tuber Trees. The Thunderbird will then run off its nest, allowing the player to pick the Iron Ore in it.
+
+If the Thunderbird is killed, it will respawn after five days. The iron on the nest will not respawn.
+
+
+vi:Tổ Gà Lôi

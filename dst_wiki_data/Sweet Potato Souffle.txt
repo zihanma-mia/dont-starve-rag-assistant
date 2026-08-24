@@ -1,0 +1,35 @@
+# Sweet Potato Souffle
+
+'''Sweet Potato Souffle''' is a Warly-specific Food item cooked in the Portable Crock Pot by adding 2 Raw Sweet Potatoes and 2.0 units of Eggs. It takes 40 seconds to cook. Using Cooked Sweet Potatoes will result in Ratatouille instead.
+
+It's ''Don't Starve Together'' counterpart is Puffed Potato Soufflé, which functions exactly the same, but is made with Potato instead.
+
+ Prerequisites 
+* Requires: link=Sweet Potato
+* Requires: link=Eggs
+
+ 32px Recipe 
+
+
+Examples
+
+
+
+
+
+
+
+
+
+
+
+Category:Food
+Category:Perishables
+Category:Healing
+Category:Sanity Boost
+Category:Flammable Objects
+Category:Character-Specific
+Category:Portable Crock Pot Recipes
+
+fr:Soufflé de patates douces
+zh:红薯舒芙蕾

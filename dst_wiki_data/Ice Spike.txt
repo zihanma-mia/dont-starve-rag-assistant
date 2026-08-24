@@ -1,0 +1,11 @@
+# Ice Spike
+
+|tool = 
+|resources = &times;1-2
+|spawnCode = "sharkboi_icespike"
+}}
+The '''Ice Spike''' or '''Ice''' is an object exclusive to ''Don't Starve Together''. It is spawned from the attacking Frostjaw and is remaining unless it melts or get destroyed. It can be mined with a Pickaxe dropping 1-2 Ice.
+
+  Trivia 
+
+* The Ice Spike was introduced in the ''Skill Spotlight: Wigfrid & Willow'' update.

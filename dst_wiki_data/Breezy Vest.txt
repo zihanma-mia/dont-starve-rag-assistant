@@ -1,0 +1,69 @@
+# Breezy Vest
+
+|ingredient1 = Koalefant Trunk
+|multiplier1 = 1
+|ingredient2 = Silk
+|multiplier2 = 8
+|stack = Does not stack
+|durability = 15 days
+|perk = Restores Sanity over time.<br>Delays freezing during Winter.
+|sanityRestored = +2/min
+|spawnCode = "trunkvest_summer"
+|waterResistance = 20% resistance
+|freezingResistance = 60
+|description = Warm, but not that warm.}}
+
+The '''Breezy Vest''' is a wearable Dress Item. It requires 1 Koalefant Trunk and 8 Silk to craft and an Alchemy Engine to prototype. A Sewing Kit repairs 33.3% of its Durability. It restores 2 Sanity/min while worn.
+
+It is a ''tier 1'' warm clothing, increasing the time a character can be without a fire during the Winter before Freezing. It has an insulation factor of 60.
+
+  Downloadable Content 
+In all DLCs, the Breezy Vest provides 20% protection from Wetness during Rain.
+
+  Trivia 
+* The Breezy Vest was added in the ''Progress!'' update.
+* The Puffy Vest is the Winter counterpart to the Breezy Vest.
+* The Breezy Vest is equal in insulation to the Dapper Vest; the latter restores sanity faster but it has less durability.
+* While the Breezy Vest provides protection from Wetness in rain, the Puffy Vest does not.
+
+  Gallery 
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Breezy Vest Wilson.png|Wilson wearing a Breezy Vest.
+Breezy Vest Willow.png|Willow wearing a Breezy Vest.
+Breezy Vest Wolfgang.png|Wolfgang wearing a Breezy Vest.
+Breezy Vest Wendy.png|Wendy wearing a Breezy Vest.
+Breezy Vest WX-78.png|WX-78 wearing a Breezy Vest.
+Breezy Vest Wickerbottom.png|Wickerbottom wearing a Breezy Vest.
+Breezy Vest Woodie.png|Woodie wearing a Breezy Vest.
+Breezy Vest Wes.png|Wes wearing a Breezy Vest.
+Breezy Vest Maxwell.png|Maxwell wearing a Breezy Vest.
+Breezy Vest Wagstaff.png|Wagstaff wearing a Breezy Vest.
+Breezy Vest Wigfrid.png|Wigfrid wearing a Breezy Vest.
+Breezy Vest Webber.png|Webber wearing a Breezy Vest.
+Breezy Vest Walani.png|Walani wearing a Breezy Vest.
+Breezy Vest Warly.png|Warly wearing a Breezy Vest.
+Breezy Vest Wilbur.png|Wilbur wearing a Breezy Vest.
+Breezy Vest Woodlegs.png|Woodlegs wearing a Breezy Vest.
+Breezy Vest Wilba.png|Wilba wearing a Breezy Vest.
+Breezy Vest Wormwood.png|Wormwood wearing a Breezy Vest.
+Breezy Vest Wheeler.png|Wheeler wearing a Breezy Vest.
+Breezy Vest Winona.png|Winona wearing a Breezy Vest.
+Breezy Vest Wortox.png|Wortox wearing a Breezy Vest.
+Breezy Vest Wurt.png|Wurt wearing a Breezy Vest.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+Progress!.jpg|Breezy Vest as seen in the poster for the ''Progress!'' update.
+</gallery>
+
+
+es:Chaleco ventoso
+__NOTOC__
+Category:Science
+Category:Equipable Items
+Category:Dress Tab
+Category:Sanity Boost
+Category:Warmth
+Category:Water Resistant
+Category:Limited use
+Category:Non-Flammable
+vi: Breezy Vest

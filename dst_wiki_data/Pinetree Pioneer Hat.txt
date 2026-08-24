@@ -1,0 +1,26 @@
+# Pinetree Pioneer Hat
+
+)
+|filter =  
+|tier = 0
+|durability = 
+|sanityRestored = +0.03/sec
+|waterResistance = 20% resistance
+|overheatingResistance = 60
+|perk = Halves Walter's sanity loss when losing health and reduces sanity drain from missing health to 25% of the rate. <br>Delays Overheating (60).
+|stack = Does not stack.
+|spawnCode = "walterhat"|wearsOut=10 days}}
+
+The '''Pinetree Pioneer Hat''' is a Characters-exclusive Dress Item craftable only by Walter, using 4 Silk. Walter also starts the game with 1 Pinetree Pioneer Hat in his inventory.
+
+It restores 2 Sanity per minute while worn, provides 20% Wetness resistance and 60 of Overheating protection. It divides the sanity loss of Walter when taking damage by two.
+
+  Skins 
+
+Walter has a unique Pinetree Pioneer Hat Skin corresponding to each of his collections. However he always spawns in the Constant with the default look of the hat and must either use a Clean Sweeper to change skin of his hat or craft a new one with the desired skin.
+
+
+
+vi:Pinetree Pioneer Hat
+Category:Hats
+Category:Equipable Items

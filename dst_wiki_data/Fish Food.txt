@@ -1,0 +1,29 @@
+# Fish Food
+
+from )
+|filter = /
+|tier_text =  ( lvl. 8)
+|stack = 20
+|perk = Attract Ocean Fishes.
+|dst = 1
+|spawnCode = "chum"
+ }}
+
+'''Fish Food''' is an Item exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates. 3 Fish Foods can be obtained from the level 8 Crabby Hermit in exchange for 1 Empty Bottle.
+
+The Rare Blueprint for Fish Food can be bought for five Empty Bottles from the Crabby Hermit at lv. 8. After learning the blueprint, the Fish Food can be crafted with 2 Rot, 3 Barnacles, and 1 Silk.
+
+  Usage 
+
+Fish food can be thrown into the Ocean to attract nearby Ocean Fishes and create new temporary schools of fish if there are not too many fish nearby. This effect lasts 20 seconds.
+
+When thrown, similiar to the Napsack, it creates a cloud.
+
+  Trivia 
+
+* Fish Food was introduced in the ''She Sells Sea Shells'' update.
+* Fish Food originally cost 3 empty bottles, this was reduced to 1 in the ''The Curse of Moon Quay'' update.
+
+
+vi:Mồi Dụ Cá
+Category:Return of Them

@@ -1,0 +1,54 @@
+# Iced Tea
+
+)
+|spoil          = 6 days
+|stack          = 40
+|hpRestored     = 3
+|hungerRestored = 12.5
+|sanityRestored = 33
+|cooktime       = 10 sec
+|priority       = 30
+|spawnCode      = "icedtea"
+|perk           = Grants a speed boost.
+}}
+
+'''Iced Tea''' is a Food Item exclusive to the ''Hamlet'' DLC. It can be cooked in the Crock Pot by combining two Orange Pikos, a Sweetener, and 1 Ice. It takes 10 seconds too cook and 6 Days to spoil. Iced Tea also can be obtained by cooking Tea in the Crock Pot, and waiting a Day for it to cool down.
+
+When consumed, it restores 3 , 12.5  and 33 , lowers body temperature by 10 and increases Walking Speed by 1.67 (1/3 as much as Coffee) for 80 seconds.
+
+  Prerequisites 
+
+* Requires: link=Orange Piko
+* Requires: link=Sweetener
+* Requires: link=Ice
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+  Tips 
+
+* If opting for the second solution (to make normal Tea and wait a day), players should avoid putting the Tea in an Ice Box, since it will, paradoxically, make the cooling time twice as long.
+
+  Trivia 
+
+* During the Pig Fiesta event, Iced Tea takes on a more festive appearance, looking like green tea.
+* The use of Orange Pikos in making Tea and Iced Tea is a pun on orange pekoe tea.
+* Tea and Icedtea overrides the effect of coffee and each other respectively.
+
+
+__NOTOC__
+vi:Trà Đá
+Category:Crock Pot Recipes
+Category:Speed Boost
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects

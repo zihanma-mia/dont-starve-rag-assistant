@@ -1,0 +1,67 @@
+# Endothermic Fire
+
+|tier        = 1
+|perk        = Provides light.<br>Cools the player.
+|sanityRestored = up to +10/min (30px|link=Willow only)
+|spawnCode   = "coldfire"
+|description = This fire is from opposite day.}}
+
+The '''Endothermic Fire''' is a craftable Light Tab Structure introduced in the ''Reign of Giants'' DLC. It requires a Science Machine to prototype and costs 2 Nitre and 3 Cut Grass to craft.
+
+An Endothermic Fire provides light and cools the player. It can be fueled with the same items as a regular fire (see Fuel), in addition to Nitre. An Endothermic Fire is unable to cook food. When burnt out, it drops Ashes.
+
+
+ Endothermic Fire Pit 
+ 
+|tier        = 2
+|perk        = Provides light.<br>Cools the player.
+|sanityRestored = up to +10/min (30px|link=Willow only)
+|spawnCode   = "coldfirepit"
+|description = More efficient, but still backwards.}}
+
+The '''Endothermic Fire Pit''' is the permanent version of the Endothermic Fire. It requires an Alchemy Engine to prototype and costs 2 Nitre, 4 Cut Stone, and 2 Electrical Doodads to craft.
+
+The Endothermic Fire Pit is more fuel-efficient than the Endothermic Fire. Each fuel item burns as long as they would in a Fire Pit, which is twice as long as the burn time in a Campfire or Endothermic Fire.
+
+
+
+  Shipwrecked 
+Endothermic Fires and Endothermic Fire Pits are also included in the ''Shipwrecked'' DLC, where they can be used to deal with Overheating during the Dry Season. They work exactly as they do in the ''Reign of Giants'' DLC.
+
+  Tips 
+* An Ice Flingomatic will attempt to put out an Endothermic Fire the same way it does with regular fires.
+* Building an Ice Box to cool Thermal Stone may be cheaper and more effective than building an Endothermic Fire Pit, due to there being a lack of a maintenance cost. A Thermal Stone cooled using Ice Box is also cooled to a lower temperature compared to Endothermic Fire, allowing the Thermal Stone to remain cooler.
+
+  Trivia 
+* In thermodynamics, the term ''endothermic'' describes a process that absorbs heat energy from its surroundings, "endo" meaning 'inner' as in "going into" thus "absorbing", while the term ''exothermic'' is the opposite, "exo" meaning "outer", as in "coming out of" thus "dispersing".
+* The Endothermic Fire is blue, meant to represent a lack of heat, but in reality, blue flames are hotter than yellow flames.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+EndothermicFirePit.png|Endothermic Fire Pit without fuel.
+endo2.jpg|A moderately fueled Endothermic Fire Pit.
+Endothermic Firepit ingame.png|Willow and some friendly Pigs standing next to a fully fueled Endothermic Fire Pit.
+Woodie Endothermic Fire Don't Starve.jpg|Woodie standing between an Endothermic Fire Pit and a Fire Pit.
+File:Endothermic Firepit Cold Radiation.png|Cold from an Endothermic Fire Pit radiates 1 tile
+</gallery>
+
+
+__NOTOC__
+pl:Endotermiczne ognisko (DLC)
+ru:Эндотермический костёр
+Category:Craftable Structures
+Category:Light Tab
+Category:Light Sources
+Category:Light Sources Filter
+Category:Summer Items Filter
+Category:Cooling
+Category:Structures
+Category:Science
+Category:Science Tier 1
+Category:Science Tier 2
+Category:Non-Flammable
+Category:Limited use
+Category:Sanity Boost
+Category:Reign of Giants
+Category:Shipwrecked
+Category:Don't Starve Together

@@ -1,0 +1,25 @@
+# Pangolden
+
+'''&times;3'''
+|spawnCode="pangolden"
+|specialAbility = Can poop Gold Nuggets. 75% damage resistance in ball form.}}
+
+The '''Pangolden''' is a large passive Mob exclusive to the ''Hamlet'' DLC. They are found in the Painted Biome and roll up when they face any danger. While rolled up, Pangoldens take 75% reduced damage.
+
+Pangoldens produce Gold nuggets and poop them out. In order to do that, they must eat either three Gold Dust, eat enough food on the ground, or slurp from a Sparkling Pool eight times.
+
+Occasionally, a Pangolden will sit and lick its legs.
+
+  Trivia 
+* The Pangolden's name is a portmanteau of the words "pangolin", the animal the mob is based off of, and the act of gold panning, which refers to the Mob's ability to gather gold dust from water.
+
+* The Pangolden is not incapable of attack. It's just that in most cases, by the time they leave the defensive state, the rage is over, so players rarely see Pangolden attacks. If the player attacks it with a weapon that consistently deals damage, (like Weather Pain or Poison Spear) the player will be attacked by the Pangolden.
+
+  Animations 
+<gallery>
+Pangolden Attack Up.gif|attack animation
+Pangolden Attack Side.gif|attack animation
+Pangolden Attack Down.gif|attack animation
+</gallery>
+vi:Pangolden
+Category:Innocents

@@ -1,0 +1,41 @@
+# Tar
+
+()
+|burnTime = 360/180 sec
+|stack = 40
+|spawnCode = "tar"
+}}
+
+'''Tar''' is a resource Item introduced in the ''Shipwrecked'' DLC. It can be gathered from Tar Slicks using a Tar Extractor and is required for a variety of crafting recipes.
+
+Tar can be used as an excellent Fuel in Camp Fires, Fire Pits, as well as their endothermic versions, and in the Tar Trap. It can also be used to refuel the Tar Extractor and the Sea Yard.
+
+Tar Trap
+
+
+Tar can be planted on the ground to produce a flammable '''Tar Trap''' that slows down anything walking on it, including the player. Tar Traps can be refueled with Tar, restoring it to full durability regardless of which stage it used to be on (this includes the "full" stage).
+
+ Usage
+
+
+
+
+
+
+ Trivia
+* Tar was added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Stages Tar Trap.png|The four stages of the Tar Trap.
+Flaming Tar Trap In-Game.gif|A Flaming Tar Trap in-game.
+DS Shipwrecked Home Sea Home Update.png|Tar as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+
+
+pl:Smoła (DSS)
+vi:Dầu
+Category:Flammable Objects
+Category:Fuel
+__NOTOC__

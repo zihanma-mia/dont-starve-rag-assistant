@@ -1,0 +1,22 @@
+# Cannonball
+
+|damage = 200 (120 in the region)
+|tier = 11
+|stack = 20
+|description = It's sure to make a splash.}}
+
+The '''Cannonball''' is a item exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update. It's crafted in the Seafaring Filter from two Cut Stone and one Gunpowder. Cannonballs can be loaded into a Cannon mounted on a Boat or Dock. A loaded Cannon deals 200 (120 area of effect) damage and can uproot Kelp and kill Ocean Fish, as well as defend against Pirate Raids.
+
+The Cannonball crafting recipe can be obtained from a Blueprint given by the Queen of Moon Quay in exchange for Bananas if the player does not have any Accursed Trinkets.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Cannon ball.png|Cannonball texture that was found in the Don't Starve: Newhome beta files.
+Cannon ball in air.png|Cannonball texture that was found in the Don't Starve: Newhome beta files in air
+Cannon ball flies.gif|Cannonball texture that was found in the Don't Starve: Newhome beta files flies
+Cannon ball splash.gif|Cannonball texture that was found in the Don't Starve: Newhome beta files splash
+Old Cannonball.png|Cannonball texture from The Curse of Moon Quay beta
+
+</gallery>
+Category:Weapons Filter
+vi:Cannonball

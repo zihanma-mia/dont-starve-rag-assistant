@@ -1,0 +1,55 @@
+# Nautopilot
+
+|tier = 9
+|spawnCode ="boat_magnet_kit"<br>"boat_magnet"
+|stack = Does not stack
+|description = Your personality isn't the only thing that's magnetic.
+}}
+<tabber>
+|-|Item =
+
+|-|Build =
+
+|-|Activated =
+
+</tabber>
+The '''Nautopilot Kit''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update.
+
+It is used to place a Nautopilot on a Boat. An activated Nautopilot finds an activated Nautopilot Beacon within six squares of turf and pulls the Boat towards it with a force of ×0.6. This mechanic allows you to carefully park the Boat to a coast without causing damage to it. To activate the Nautopilot, you need to click on it with the left mouse button, after which it will search for an unpaired Nautopilot Beacon and pair with it. If no Nautopilot Beacon was found, the Nautopilot will turn inactive.
+
+ Nautopilot Beacon
+
+|tier = 20
+|spawnCode = "boat_magnet_beacon"
+|stack = Does not stack
+|description = Draw in any comically oversized magnets that might be nearby.}}
+<tabber>
+|-|Inactive =
+
+|-|Activated =
+
+</tabber>
+The '''Nautopilot Beacon''' is an item created in the seafaring filter. It can be activated in the inventory and dropped on the ground to create a Nautopilot landmark. When active, the Nautopilot pulls the Boat towards the active Nautopilot Beacon.
+
+
+
+ Gallery
+<gallery>
+Nautopilot activated.png|Nautopilot activated
+Nautopilot Beacon activated.png|Nautopilot Beacon activated
+Nautopilot burnt.png|Nautopilot burnt
+Nautopilot Beacon burnt.png|Nautopilot Beacon burnt
+RWP Nautopilot Concept Art.png|Concept art of the Nautopilot shown in Rhymes With Play stream.
+RWP Nautopilot Concept Art 2.png|Concept art of the Nautopilot shown in Rhymes With Play stream.
+RWP Nautopilot Concept Art 3.gif|Concept art of the Nautopilot shown in Rhymes With Play stream.
+File:Sea Conga Line.png|Beacons and Nautiplots paired to another boat's in order for "follower boats" to be lead by a "leading boat".
+File:Eternal Motion Boat Carousel.png|Eternal Motion Boat Carousel with paired Nautipilots and Beacons. Map-visible by use of Ocuvigils.
+File:Goose-Chariot.png|Nautiplot Boat lead by Weregoose carrying paired Beacons in its inventory.
+</gallery>
+ Tips
+*Beacons can be placed on a "leading boat", while its paired Nautopilot is placed on a "follower boat" to create increasingly long moving Boat lines, though poor control/planning may cause collisions to occur.
+*Similarly, one can create an [https://www.youtube.com/watch?v=H9_xU77j6yU Eternal Motion Boat Carousel] (Youtube video aid) with at least 3 boats, each with a Beacon and a Nautopilot, by ways of linking the "leading boat" Nautopilot with the Beacon of the last "follower boat".
+*Woodie in [https://dontstarve.fandom.com/wiki/Woodie/Don%27t_Starve_Together#Weregoose Weregoose] form's Ocean-walking ability, when carrying activated Beacons in its inventory, can [https://www.youtube.com/watch?v=vyL-DLahTf0 Goose-Chariot] (Youtube video aid) Boats whose Nautopilots are paired to the Weregoose's inventory Beacons.
+
+vi:Nautopilot
+Category:Seafaring Filter

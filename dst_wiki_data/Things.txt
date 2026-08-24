@@ -1,0 +1,70 @@
+# Things
+
+'''Things''' are pieces used to build a portal to the next world. Each Thing has a designated set piece that will spawn with it. Including the Wooden Thing, there are five different pieces, and as such, 5 different Structures.
+
+thumb|250px|Things are widely dispersed around the world.Things will tend to spawn with large distances separating them, and as such will encourage the player to explore the world to find all of them. A Divining Rod can help locate Things. One is given to the player in Adventure Mode, or can be crafted.
+
+'''Things''' can't be stolen by Krampus or Splumonkeys and won't be eaten by Eyeplants.
+
+ Thing Pieces 
+
+''Don't Starve''
+{| class="article-table" style="float: left; width: 100%;"
+|-
+| style="text-align: center;"|link=Crank Thing
+| style="text-align: center;"|link=Box Thing
+| style="text-align: center;"|link=Metal Potato Thing
+| style="text-align: center;"|link=Wooden Thing
+| style="text-align: center;"|link=Ring Thing
+|-
+| style="text-align: center;"|Crank Thing
+| style="text-align: center;"|Box Thing
+| style="text-align: center;"|Metal Potato Thing
+| style="text-align: center;"|Wooden Thing
+| style="text-align: center;"|Ring Thing
+|}
+
+
+''Shipwrecked''
+{| class="article-table" style="float: left; width: 100%;"
+|-
+| style="text-align: center;"|link=Grassy Thing
+| style="text-align: center;"|link=Screw Thing
+| style="text-align: center;"|link=Wooden Potato Thing
+| style="text-align: center;"|155px|link=Wooden Platform Thing
+| style="text-align: center;"|link=Ring Thing
+|-
+| style="text-align: center;"|Grassy Thing
+| style="text-align: center;"|Screw Thing
+| style="text-align: center;"|Wooden Potato Thing
+| style="text-align: center;"|Wooden Platform Thing
+| style="text-align: center;"|Ring Thing
+|}
+
+
+''Hamlet''
+{| class="article-table" style="float: left; width: 100%;"
+|-
+| style="text-align: center;"|link=Lever Thing
+| style="text-align: center;"|link=Rock Thing
+| style="text-align: center;"|link=Relic Thing
+| style="text-align: center;"|155px|link=Stone Thing
+| style="text-align: center;"|link=Iron Thing
+|-
+| style="text-align: center;"|Lever Thing
+| style="text-align: center;"|Rock Thing
+| style="text-align: center;"|Relic Thing
+| style="text-align: center;"|Stone Thing
+| style="text-align: center;"|Iron Thing
+|}
+
+
+vi:Đồ
+Category:Adventure Mode
+Category:Unstealable Object
+Category:Naturally Spawning Objects
+Category:Items
+Category:Structures
+Category:Non-Flammable
+Category:Indestructible Object
+Category:World

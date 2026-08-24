@@ -1,0 +1,70 @@
+# Gears
+
+)
+|hungerRestored = 75<br>(+6.66 max<br>only in )
+|sanityRestored = 50<br>(+13.33 max<br>only in )
+|affectsOnly = 
+|droppedBy =  (&times;2)<br><br>32px|Large Ornate Chest|link=Ornate Chest#Large Ornate Chest (29.7%)<br>30px|link=Grave (, 3.07%) 30px|link=Broken Clockworks|text-bottom<br>(24px|Hammer (11.11%)) 30px|link=Ancient Pseudoscience Station|Ancient Pseudoscience Station(24px|Hammer (11.17%))<br>( (1% &times;3) )<br>((&times;1-3) () (0.2%)   )<br>( )
+|soldBy =  ( &times;20) 
+|spawnCode = "gears"}}
+
+'''Gears''' are Items dropped by Clockwork Knights, Clockwork Bishops, and Clockwork Rooks. They can also be found by digging up Graves (chance of 3.07%). 
+
+Gears can be used to build an Ice Box and a Divining Rod, as well as boost the max stats of WX-78 by simply consuming them. In the Ruins, repairing Broken Clockworks with 3 Gears will spawn a friendly damaged chess monster (Damaged Bishop, Damaged Knight, or Damaged Rook).
+
+Clockwork Knights, Clockwork Bishops, and Clockwork Rooks will not respawn, nor will graves after being dug. However, regenerating the ruins via the Seed of Ruin obtained by killing the Ancient Guardian will respawn all damaged clockworks in the ruins thus making gears renewable.
+
+ Downloadable Content
+
+In the ''Reign of Giants'' DLC, renewable Tumbleweeds have a chance to drop Gears, thus making gears renewable in this DLC. Also, there are significantly more Chess biomes on a map, including some with Gears lying on the ground, making Gears much easier to get.
+
+In the ''Shipwrecked'' DLC, Floaty Boaty Knights drop Gears, thus making gears renewable in this DLC. These are currently the only reliable source of Gears in this DLC. Each Floaty Boaty Knight drops one to three Gears. There is also a small chance of obtaining Gears from digging Sandy Piles, using the Slot Machine, or digging up X Marks the Spot chests spawned by Message in a Bottle. Gears can be used to craft the Quacken Drill and to restore the durability of the Iron Wind by 25%.
+
+In the ''Hamlet'' DLC, Gears drop from clockworks that guard Stone Thing. Gears can be bought in 'The Sty' Oddities Emporium for 20 Oincs. They are also dropped by killing Large Iron Hulk. The last two ways makes them also renewable in this DLC.
+
+ Don't Starve Together
+
+Unlike the base game, in Don't Starve Together, Gears are a renewable resource. Additional ways to obtain gears exclusive to Don't Starve Together include:
+
+* Upon defeating Ancient Guardian, the Large Ornate Chest has a 77% chance to contain between 3-6 Gears.
+*The seed of ruin does not drop in DST, though killing the Ancient Fuelweaver will regenerate the Ruins. All Broken Clockworks and the Ancient Guardian will respawn as a result.
+* If a repaired Marble Sculpture of a Rook, Knight or Bishop is mined during a full moon, the respective clockwork spawns which the player can kill for gears. If these sculptures are mined during a new moon, the gears drop immediately from mining the sculpture as the shadow piece is spawned.
+* The player can summon Twins of Terror using the Terrarium. Each of them drops 3-5 gears (6-10 in total) and can be summoned every 15 days.
+* Tumbleweeds have a 1% chance of dropping Gears, as they do in Reign of Giants.
+
+As of the WX-78 Character Rework Update, WX-78 can no longer increase their maximum stats by consuming Gears. They can still consume them to restore 75 Hunger, 60 Health and 50 Sanity.
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Valentines 2018 2.png|Gears as seen on the 2018 Valentine Cards.
+</gallery>
+
+
+vi:Bánh Răng
+Category:Food
+Category:Non-Renewable
+Category:Non-Flammable
+Category:Sanity Boost
+Category:Healing
+Category:Naturally Spawning Objects
+Category:Non-Survivor Foods

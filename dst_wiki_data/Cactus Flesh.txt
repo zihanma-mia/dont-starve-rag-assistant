@@ -1,0 +1,32 @@
+# Cactus Flesh
+
+'''Cactus Flesh''' is a Vegetable Food Item from the ''Reign of Giants'' DLC. It can be harvested from Cactus at the cost of 6 . Eating it raw will cost the player 5 Sanity and 3 Health.
+
+Cactus Flesh can be used as an ingredient in many Crock Pot recipes, where it counts as one unit of vegetables. Only Guacamole requires it specifically.
+
+Feeding Cactus Flesh to Pigs will result in them producing Manure.
+
+Depending on what type it is, wearing Armor while harvesting a cactus can reduce damage down to 1 . Since Cooked Cactus Flesh heals this amount, one can negate the harvesting damage entirely.
+
+Since Cacti are unaffected by cold during Winter, one can easily harvest Cactus Flesh and eat it cooked to regain Sanity lost from the long nights, or used in lieu of farmed vegetables in Crock Pot recipes. Cactus is easily renewable in the Desert biomes which makes it a good base location.
+
+Cooked Cactus Flesh
+
+'''Cooked Cactus Flesh''' is acquired by cooking Cactus Flesh on a Campfire, Fire Pit or Star. It restores the same Hunger as its raw form, but does not hurt the player's Health and restores 15  instead.
+
+ Usage
+
+
+
+
+vi:Cactus Flesh
+pl:Kaktus (DLC)
+ru:Мякоть кактуса
+Category:Food
+Category:Items
+Category:Healing
+Category:Reign of Giants
+Category:Sanity Boost
+Category:Sanity Loss
+Category:Vegetables
+Category:Health Loss

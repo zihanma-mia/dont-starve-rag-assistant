@@ -1,0 +1,88 @@
+# Chairs Tab
+
+thumb|104x104px|Tab Icon.
+The '''Chairs Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab. All Chairs can be rotated in multiple directions.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Chairs Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Fancy Chaise || 32px|link=Oinc×15 || ''"Hoity toity place for your bottom."'' || deco_chaise
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Classic Chair || 32px|link=Oinc×2 || ''"A rosy little chair."'' || deco_chair_classic
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Corner Chair || 32px|link=Oinc×2 || ''"For side sitting."'' || deco_chair_corner
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Bench || 32px|link=Oinc×2 || ''"The ominous look."'' || deco_chair_bench
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Horned Chair || 32px|link=Oinc×2 || ''"Grim and comfortable."'' || deco_chair_horned
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Footrest || 32px|link=Oinc×2 || ''"Take a load off."'' || deco_chair_footrest
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Lounge Chair || 32px|link=Oinc×2 || ''"Molded wood."'' || deco_chair_lounge
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Massager Chair || 32px|link=Oinc×2 || ''"You'll never need another chair."'' || deco_chair_massager
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Stuffed Chair || 32px|link=Oinc×2 || ''"Bagged."'' || deco_chair_stuffed
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Rocking Chair || 32px|link=Oinc×2 || ''"It rocks."'' || deco_chair_rocking
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Ottoman Chair || 32px|link=Oinc×2 || ''"You oughta love it!"'' || deco_chair_ottoman
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|}
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Chairs concept art and textures.png|Chairs concept art and textures|
+</gallery>
+Category:Crafting Tabs

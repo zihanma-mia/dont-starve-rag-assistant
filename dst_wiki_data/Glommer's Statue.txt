@@ -1,0 +1,46 @@
+# Glommer's Statue
+
+|tool = 
+|renew = Cannot be destroyed
+|biome = Deciduous Forest
+|resources =  &times;3<br> for  ()<br> (During Full Moon)
+|spawnCode = "statueglommer"}}
+
+'''Glommer's Statue''' is a unique Structure that appears in the ''Reign of Giants'' DLC. It spawns in the Deciduous Forest Biome. When mined, it drops three Marble and the Old Bell Blueprint. Mining the statue does not completely destroy it.
+
+On a Full Moon, a Glommer's Flower will spawn at the base of Glommer's Statue (even if it has been mined). Picking up Glommer's Flower will trigger Glommer to become a permanent "follower" (until Glommer dies). After mining the statue, the base will remain, allowing Glommer and Glommer's Flower to respawn at a full moon. The statue has a 75% chance to spawn with a Pan Flute.
+
+Glommer's Flower can only be picked once per full moon, on either night. If a player picks it on the first night of the full moon, and then Glommer dies before the following night, they cannot pick it again the second night - they must wait until the next full moon. If a player picked the flower the ''previous'' full moon and Glommer dies on either day, the flower can still be picked that night. 
+
+There seems to be a high chance that Glommer's Statue will spawn next to a Pig King village, which might make collecting Glommer's Flower difficult due to Werepigs.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', the Glommer's Statue will not drop the Old Bell Blueprint when mined, because the Old Bell does not exist in DST. Mining the statue will only yield 3 Marble. The Pan Flute will always be found near Glommer's Statue in ''Don't Starve Together''.
+
+Appears in Cult of the Lamb as a decoration offered from the Mystic Seller
+
+  Bugs 
+
+* Sometimes the statue will not spawn. This can be the result of an error in the world generation.
+* If the statue is destroyed by any other means than mining (e.g. a Clockwork Rook), the blueprint may not drop.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Glommer's Statue Mined 2.png|Glommer's Statue after being mined.
+Glommer's Statue Mined.png|Glommer's Statue after being mined.
+Gloomer Statue ingame.png|Glommer's Statue as it is found next to a Pan Flute and two Birchnut Tree stumps.
+Glommer's Statue Full Moon.png|Glommer's Statue during a Full Moon with Glommer and its flower present.
+Glommer Statue Mined.png|Glommer and the flower spawn even if the Statue has been mined.
+Glommer Statue Map.png|Glommer's Statue as it appears on the Map.
+Glommer bad world gen.jpg|An example of bad world generation in which Glommer's Statue did not spawn.
+</gallery>
+
+
+__NOTOC__
+Category:Mob Spawning Entities
+Category:Mineable Objects
+Category:Structures
+Category:Indestructible Object
+Category:Non-Flammable

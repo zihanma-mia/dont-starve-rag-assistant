@@ -1,0 +1,16 @@
+# Creeping Vines
+
+|perk = Prevent the player from entering Ancient Pig Ruins and their rooms.
+|resources = None
+|spawnFrom = 32px|Ruinous Entrance 32px|Ruinous Entrance 32px|Ruinous Entrance 32px|Ruinous Entrance
+|renew = No (outside)<br>Yes (inside)
+|biome = Deep Rainforest<br>Gas Rainforest<br>Ancient Pig Ruins
+|spawnCode = "door_vines"
+"pig_ruins_creeping_vines"}}
+
+
+'''Creeping Vines''' are plants which grow in and outside the special Ruinous Entrance which has a statue above it, blocking the entrances and some passages within. It takes 12 strikes from a Machete or Luxury Machete or 3 hits from Shears or a Living Artifact to clear an entrance to the ruins, and 4 strikes from a Machete or 2 hits from Shears or a Living Artifact to clear one of the passageways inside the ruins. Vines in rooms can regrow upon next entering in the Ruins.
+
+
+vi:Creeping Vines
+Category:Plants

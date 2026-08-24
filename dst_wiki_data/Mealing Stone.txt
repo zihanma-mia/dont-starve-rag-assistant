@@ -1,0 +1,19 @@
+# Mealing Stone
+
+The '''Mealing Stone''' is a structure exclusive to The Gorge event in ''Don't Starve Together''. It is located in the town rubble area. It is used to grind Wheat into Flour, Salt Crystals into Salt, and Spotty Sprigs into Spot Spice.
+
+ Recipes 
+
+
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Mealing Stone ingame.png|The Mealing Stone as found in the event.
+</gallery>
+
+
+Vi:Mealing Stone
+Category:Structures
+Category:Indestructible Object
+Category:Events

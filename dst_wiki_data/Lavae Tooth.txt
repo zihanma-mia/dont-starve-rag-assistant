@@ -1,0 +1,19 @@
+# Lavae Tooth
+
+into a follower.
+|stack = Does not stack
+|image = File:Lavae_Tooth.png
+|imagewidth = 64
+|droppedBy = 
+|spawnCode = "lavae_tooth"}}
+
+The '''Lavae Tooth''' is an item exclusive to ''Don't Starve Together''. Once a Lavae Egg hatches, it will yield a Lavae Tooth and an Extra-Adorable Lavae. The Extra-Adorable Lavae will follow the Lavae Tooth that spawned from the same egg, similar to Chester and his Eye Bone.
+
+Dropping the Tooth on the ground or leaving it in a stationary container will cause the Extra-Adorable Lavae to stay by that location. If the Extra-Adorable Lavae dies, the Lavae Tooth will turn to Ashes.
+
+ Tips 
+* Lavae Eggs can be obtained by killing the Dragonfly. They will hatch after leaving them near a constant heat source for 2 days.
+* If Krampus steals this item, the Extra-Adorable Lavae will start to follow Krampus.
+vi:Lavae Tooth
+Category:Non-Flammable
+Category:Indestructible Object

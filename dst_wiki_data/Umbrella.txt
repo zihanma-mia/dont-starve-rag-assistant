@@ -1,0 +1,64 @@
+# Umbrella
+
+The '''Umbrella''' is a Survival item that negates Sanity loss caused by the Rain while equipped. If playing as WX-78, the Umbrella will prevent damage caused by Rain and prevent being struck by Lightning. It requires 6 Twigs, 1 Pig Skin, and 2 Silk to craft and a Science Machine to prototype. 
+
+The Umbrella can also be used as a Melee Weapon, but this is not recommended as it deals only 17 damage and breaks after 20 uses. Otherwise, the Umbrella will never break no matter how often the player uses it.
+
+  Downloadable Content 
+
+|tab = Survival
+|ingredient1 = Twigs
+|multiplier1 = 6
+|ingredient2 = Pig Skin
+|multiplier2 = 1
+|ingredient3 = Silk
+|multiplier3 = 2
+|perk = Protects from rain and the sun.
+|droppedBy =   
+|soldBy =  ( &times;10) 
+|stack = Does not stack
+|durability = 6 days
+|waterResistance = 90% resistance
+|overheatingResistance = 120
+|spawnCode = "umbrella"
+}}
+In DLCs as well as ''Don't Starve Together'', the Umbrella slows the rate at which the player gains Wetness by 90% and provides moderate protection from Overheating. It now also loses durability when passively held, like other Dress items. It can be repaired with a Sewing Kit for 83% durability. It will no longer prevent WX-78 from being struck by Lightning.
+
+Because the durability has been tied to time being equipped, the umbrella is no longer a weapon, and attacking with it causes a generic punch damage (10 by default), costing no extra durability when used this way.
+
+In the ''Hamlet'' DLC, Umbrellas can be bought for 10 Oincs at the Pigg and Pigglet's General Store.
+
+  Usage 
+
+
+
+  Tips 
+
+* For 100% water resistance, a player can hold an umbrella while wearing a Battle Helm, Beefalo Hat, Breezy Vest, Football Helmet, Miner Hat, Rain Hat, Shelmet, Spiderhat, Straw Hat, Summer Frest, or Top Hat.
+
+  Trivia 
+
+* The Umbrella was added during ''A Little Rain Must Fall'' update of ''Don't Starve's'' beta testing period.
+* Using Pig Skin to make an Umbrella may be a reference to Robinson Crusoe's umbrella.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+WilsonUmbrella.png|The Umbrella on the ground and equipped.
+Umbrella during rain.png|Wilson with an Umbrella in the rain so Sanity stays intact.
+A Little Rain Must Fall.jpg|The update ''A Little Rain Must Fall'' introduced rain and the Umbrella.
+Wes-Umbrella.png|Wes figurine with an Umbrella.
+</gallery>
+
+
+vi:Dù
+Category:Science
+Category:Equipable Items
+Category:Survival Tab
+Category:Weapons
+Category:Melee Weapons
+Category:Water Resistant
+Category:Limited use
+Category:Non-Flammable
+Category:Fuel
+__NOTOC__

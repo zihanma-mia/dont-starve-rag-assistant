@@ -1,0 +1,55 @@
+# Astral Detector
+
+|tier = 11
+|stack = Does not stack}}
+
+The '''Astral Detector''' is an Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It requires 1 Moon Rock and 1 Thulecite to craft and requires the Blueprint unlocked by the Distilled Knowledge from a blue Fountain of Knowledge to prototype.
+
+It can be placed on the ground to indicate the direction of the nearest buried Celestial Sanctum Piece, the Celestial Altar Pieces or the Celestial Tribute (in the form of Crab King, who will drop the Inactive form of the tribute the first time it is killed). 
+
+It has 10 uses. Hammering an Astral detector gives back all the ingredients, thus it is possible to craft a full one at no cost.
+
+
+
+ Structure 
+
+
+
+Once placed on the ground, the Astral Detector will point a beam in the direction of the nearest Celestial Piece 5 seconds later. The direction arrow stays visible for 1 day. The order of detection is the following:
+# Buried Celestial Sanctum Pieces.
+# Any sunk Celestial Pieces as Underwater Salvageable.
+# Inviting Formation.
+# The Crab King if the Inactive Celestial Tribute has not yet dropped.
+
+If a Celestial Sanctum Piece is buried not farther than 1 tile, the Astral Detector drills the ground and reveals the Celestial Sanctum Piece. 
+
+Both Celestial Sanctum Pieces are buried on the main island. The Astral Detector does not indicate anything underground if it is used in the Caves.
+
+Once all the celestial parts have been found, or if used in the caves, the astral detector no longer disassembles itself and remains active indefinitely. In this state it emits a permanent light in a small radius.
+
+  Trivia 
+* The Astral Detector was introduced in the ''Forgotten Knowledge'' update.
+* It used to not lose durability when digging a celestial piece, when placed on caves and on the surface with all the celestial sanctum pieces uncovered.
+* Initially the Astral detector required 1 Moon Rock and 2 Thulecite Fragments to craft.
+
+  Gallery 
+
+<gallery>
+Astral Detector Packed Build.png|Inactive Astral Detector.
+Astral Detector Place Animation.gif|Astral Detector after placed on the ground.
+Astral Detector Locating Animation.gif|Astral Detector locating for the nearest Celestial Piece.
+Astral Detector Beam Animation.gif|Astral Detector beaming in the direction of the nearest Celestial Piece.
+Astral Detector Drill Animation.gif|Astral Detector drilling for a Celestial Piece.
+Astral Detector Idle Animation.gif|Astral Detector idling.
+Astral Detector Pack Animation.gif|Astral Detector turning into its item.
+</gallery>
+
+
+Category:Items
+Category:Craftable Items
+Category:Tools Filter
+Category:Light Sources Filter
+Category:Limited use
+Category:Rare Blueprint Exclusive
+Category:Don't Starve Together
+Category:Return of Them

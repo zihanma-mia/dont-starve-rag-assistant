@@ -1,0 +1,35 @@
+# Graveyard
+
+<br/>
+()
+|occasional = <br/>
+()
+|image = Graveyard_map.png|rare=}}
+
+
+
+A '''Graveyard''' (or '''Cemetery''') is found in one of the Forest patches of a world's Mosaic Biome or in the Ruins in the Labyrinth Biome with a layer of fog covering the ground. It contains numerous Graves (with and without Headstones) and often has Gold Nuggets lying on the ground. There are few Trees in this biome and occasionally a few Boulders.
+
+Graveyards are a good source of Gold Nuggets for players just starting out. Any Trinkets acquired from digging up Graves can be traded to the Pig King for even more Gold Nuggets. Graves can sometimes contain Red Gems, Gears, Blue Gems, etc., but digging too many Graves at once will reduce a player's Sanity level significantly. Additionally, each Grave has a 10% chance to spawn a Ghost when dug up.
+
+In the middle of the Labyrinth, where the Ancient Guardian resides, an outskirt of land reveals a Graveyard of graves in nice, even rows. Once the fight with the Guardian is done, one can help themselves to the excess of Items from shoveling up the Graves.
+
+  Tips 
+
+* In the ''Reign of Giants'' and ''Shipwrecked'' DLCs, Ghosts will come out of all graves on Full Moons, making a Graveyard a relatively dangerous place to be in.
+* In ''Don't Starve Together'', Wendy can safely base near or within a graveyard as ghosts will be passive, Pipspooks are plenty, and insanity auras emitted by the undead do not affect Wendy.
+
+  Gallery 
+
+<gallery>
+Graves In-game.png|A Graveyard is characterized by its white fog.
+Gy.png|Another example of a Graveyard.
+Gravestone.png|Examples of all possible tombstones that can be used in a graveyard.
+</gallery>
+
+
+pl:Cmentarz
+pt:Cemitério
+vi:Nghĩa Địa
+Category:Biomes
+Category:Gameplay

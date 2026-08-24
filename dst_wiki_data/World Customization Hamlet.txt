@@ -1,0 +1,346 @@
+# World Customization Hamlet
+
+<br />
+The ''Hamlet'' DLC replaces most of the options of the original game, as the ''Hamlet'' world is separated from the base game world.
+
+Available options
+The 81 available options are listed below in the order they appear in the World Settings screen:
+
+{| class="article-table" style="width: 100%; height: 200px; " border="1" cellpadding="1" cellspacing="1"
+! scope="col" style="text-align:center;" |Type
+! scope="col" style="text-align:center;" |Icon
+! scope="col" style="text-align:center;" |Content
+|-
+| style="text-align:center;" |'''World Size'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the size of the world. This does not appear to increase the number of biomes. It just makes the individual biomes larger.<br />Available options are ''default'', ''medium'' and ''large''.
+|-
+| style="text-align:center;" |'''Length of Temperate Season'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of Temperate Season. Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Length of Humid Season'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of Humid Season. Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Length of Lush Season'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of Lush Season. Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Starting Season'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the starting season.<br />Available options are ''Temperate'', ''Humid'', ''Lush'', and ''random''.
+|-
+| style="text-align:center;" |'''Length of Day'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the length and/or presence/absence of Day, Dusk, and Night. Available options are ''only Day'', ''only Dusk'', ''only Night'', ''default'', ''long Day'', ''long Dusk'' and ''long Night''.
+|-
+| style="text-align:center;" |'''Weather'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency of weather events.<br />Available options are ''none'', ''less'', ''default'', ''more ''and ''lots.''
+|-
+| style="text-align:center;" |'''Lightning'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency of lightning strikes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Fog'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of Fog.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Brambles'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of Brambles and Bramble Blooms.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Hay Fever'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of Hay Fever.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Boons'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Set Pieces.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Glowfly Cycle'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of the Glowfly life cycle.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Jungle Floor Ferns'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of decorative Jungle Floor Ferns.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Jungle Canopy Vines'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of decorative Jungle Canopy Vines.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Lost Relics'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Lost Relics.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Crumbling Braziers'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Crumbling Braziers.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Vampire Bats'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency of Vampire Bat attacks.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Cave Clefts'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Cave Clefts.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Town Houses'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of naturally spawning Town Houses.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Watch Towers'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of naturally spawning Watch Towers.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Masked Pigs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Masked Pigs.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Ruinous Entrances'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Ruinous Entrances.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Dart Traps'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of naturally spawning Dart Traps.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Spear Traps'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of naturally spawning Spear Traps.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Creeping Vines'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of naturally spawning Creeping Vines.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Fountain of Youth'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of the Fountain of Youth.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Flowers'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Flowers.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Exotic Flowers'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Exotic Flowers.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Tall Grass'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Tall Grass.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Tall Grass Fields'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Tall Grass Field.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Saplings'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Saplings.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Reeds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Reeds.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Rainforest Trees'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Rainforest Trees.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Claw Palm Trees'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Claw Palm Trees.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Tuber Trees'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Tuber Trees.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Tea Trees'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Tea Trees.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Stone Slabs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Stone Slabs. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Dung Piles'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Dung Piles. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Gnat Mounds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Gnat Mounds. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Lily Pads'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Lily Pads. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Lotus Plants'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Lotus Plants. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Nettle Vines'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Nettle Vines. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Decorative Hanging Vines'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of plant Hanging Vines. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Ruined Sculptures'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Ruined Sculptures. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Antcomb Homes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of naturally spawning Antcomb Homes.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Lamps'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of naturally spawning Lamps.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Lamp Posts'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of naturally spawning Lamp Posts.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Rusted Hulks'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of naturally spawning Iron Hulks.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Aloe'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Aloe.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Asparagus'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Asparagus.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Radishes'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Radishes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Mushrooms'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Mushrooms.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Butterflies'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Butterflies that naturally spawn from Flowers. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Birds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Birds that naturally spawn and the frequency with which they appear on screen.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Glowflies'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Glowflies.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Hippopotamoose'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Hippopotamoose.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Pogs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Pogs.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Pangoldens'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Pangoldens.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Peagawks'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Peagawks.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Thunderbirds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Thunderbirds.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Dung Beetles'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Dung Beetles.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Pikos'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Pikos and Orange Pikos.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Mandrake Hills'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Mandrake Hills.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Mant Hills'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Mant Hills.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Giant Grubs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Giant Grubs.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Poison Dartfrogs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Poison Dartfrogs.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Mosquitoes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Mosquitoes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Batilisks'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Batilisks.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Weevoles'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Weevoles.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Gnat Swarms'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Gnat Swarms.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Platapines'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Platapines.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Vipers'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Vipers.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Scorpions'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Scorpions.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Hanging Vines'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning mob Hanging Vines.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Snaptooth Seedlings'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Snaptooth Seedlings.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Snaptooth Flytraps'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Snaptooth Flytraps.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Ancient Spirits'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of Ancient Spirits.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''BFB'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of the BFB.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Pugalisk'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of the Pugalisk.<br />Available options are ''yes'' and ''no''.
+|-
+| style="text-align:center;" |'''Queen Womant'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the presence/absence of the Queen Womant.<br />Available options are ''yes'' and ''no''.
+|}
+
+* Although they also appear in ''Hamlet'' worlds, there are no customization options for Boulders and Mandrakes.
+* The game files also include unused icons for customization options for the Aporkalypse, Great Leafy Stalks, Honey Chests, Mant Hill Stalagmites, regular Pikos and Rabid Beetles.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Edit ham.jpg|The customization interface at the default setting.
+</gallery>
+vi:World Customization Hamlet

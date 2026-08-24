@@ -1,0 +1,163 @@
+# Bernie
+
+|tier = 0
+|sanityRestored = +2/min ( when equipped)
+|freezingResistance = 60 ( when equipped)
+|durability = 15 days
+|stack = Does not stack
+|dropsItem =  (after dead Bernie left for 3 days on the ground)
+|spawnCode = "bernie_inactive"<br>"bernie_active"<br>"bernie_big"
+}}
+<tabber>
+|-|Inactive=
+
+|-|Active=
+
+|-|BERNIE!=
+
+|-|Dead=
+
+</tabber>
+'''Bernie''' is an Item/Mob in ''Don't Starve Together'', which can only be crafted by Willow with 2 Beard Hair, 2 Beefalo Wool and 2 Silk. Bernie can be equipped to the hand slot to exclusively provide Willow 60 freezing insulation and 2 Sanity per minute. While equipped, Bernie will last 15 days.
+
+  Behavior 
+
+When Willow is below 15% sanity, a Bernie within 8m will become '''BERNIE!'''. BERNIE! has 2,000 Health and deals 50 damage per hit. BERNIE! can taunt non-boss enemies within 16m to draw aggro, and is capable of damaging Shadow Creatures. Shadow Creatures killed by BERNIE! will only drop one Nightmare Fuel each. Only one BERNIE! will become active for each insane Willow player. BERNIE! cannot be placed in the player's inventory. If Willow is above 15% sanity, and BERNIE! is not attacked for 16 seconds or BERNIE! does not attack for 16 seconds, BERNIE! will revert to Bernie.
+
+If there is already a BERNIE! accounted for each Willow, remaining Bernies within 16m will become active but not grow in size. This smaller form can walk around and taunt Shadow Creatures within 16m, causing shadow creatures to target Bernie. This Bernie has 1,000 Health. When Bernie's health drops to 0%, he will stop attracting Shadow Creatures. His appearance and icon change to reflect that he is "dead", and examining him will provide a different quote. BERNIE! will also become this form when he loses all Health. Using a Sewing Kit on Bernie will restore him to 100% durability. Bernie is also deactivated when there are no longer any insane players within 30m.
+
+If Bernie is left dead on the ground for a total of 3 Days, he will disintegrate, dropping Beard Hair, Beefalo Wool, and Silk. Picking him up does not reset the decay.
+
+Since the Lunar Island turns Sanity into Enlightenment, Bernie will not become active or turn into BERNIE!. If he was active before entering the Lunar Island, he will immediately deactivate.
+
+ Skills 
+
+Willow has skills, which can be unlocked to upgrade Bernie:
+
+ Health regeneration 
+
+With unlocked Patch Up I skill Bernie's health regenerates 1 /second, with Patch Up II 2 /second.
+
+ Sanity Treshold 
+
+With unlocked Bearly Sane I skill Bernie will turn into BERNIE! when Willow's Sanity falls below 36, with Bearly Sane II below 60.
+
+ Running Speed 
+
+With unlocked Accelerant I skill BERNIE! gains a 15% speed boost, with Accelerant II a 30% speed boost.
+
+ Auto-attack 
+
+With unlocked Hot-Headed skill BERNIE! take it upon himself to taunt and attack any nearby Lunar Aligned or Shadow Aligned mobs.
+
+ Max Health 
+
+With unlocked Tough Stuffing I skill BERNIE!'s max health is set to 2300, with Tough Stuffing II to 2600.
+
+ Burning Bernie 
+
+With unlocked Burning Bernie BERNIE! can be ignited giving him a firey aura for a short time. Mobs that attack an ignited Bernie will take damage back.
+
+
+ Shadow Bernie 
+
+With unlocked Shadow Bernie skill BERNIE! deals +5 Planar Damage and receives 15 Planar Defense against Lunar Aligned mobs.
+
+ Lunar Bernie 
+
+With unlocked Lunar Bernie skill BERNIE! deals +5 Planar Damage and receives 15 Planar Defense against Shadow Aligned mobs.
+
+
+  The Forge 
+
+
+In ''The Forge'' event, Bernie plays the same role as he does in the main game, drawing aggro from mobs while not returning fire. When Bernie loses all his health, all monsters will stop attacking and wander to the nearest player. Willow is able to revive Bernie in three seconds for him to start drawing aggro again.
+
+In the second season of ''The Forge'', when Willow wore the Whispering Grand Armor, Bernie would grow larger and get increased speed and hp. His revive time was also reduced.
+
+  Trivia 
+
+* Bernie first appeared in Willow's ''Don't Starve'' character portrait as an unnamed prop. He was officially introduced as an exclusive item for Willow in ''Don't Starve Together''.
+** Developers revealed during the preview stream for ''A Little Rain Must Fall'' that Bernie was originally intended to make Willow look "cute and innocent".<ref>[http://archive.li/OfRbm Archive of forum thread "What the Devs said during the live stream"], March 11, 2013</ref>
+* Bernie's name is a pun of the word "burn."
+* Bernie's crafting description may be a reference to the song "Mad World" by Tears for Fears, in particular the lyrics "all around me are familiar faces".
+* Characters have alternate examination quotes for Bernie in the Forge, but the regular quotes were triggered instead, leaving the Forge quote unimplemented.
+* According to developers in ''Rhymes With Play'' #228, a scrapped idea for Winona revolved around her providing upgrades to the other survivors. One concept of this idea presented in the stream was a mechanized Bernie with defensive capabilities.
+* Bernie was updated alongside Willow on May 7th, 2019 in Willow's character refresh.<ref>[https://forums.kleientertainment.com/forums/topic/105367-willow-refresh-info-and-roadmap-schedule-update/ Willow Refresh Info and Roadmap Schedule Update]. Posted on April 25, 2019</ref><ref>[https://forums.kleientertainment.com/forums/topic/105789-willow-character-update-and-more/ Willow Character Update and More!]. Posted on May 7, 2019</ref> Before this update, he did not have a BERNIE! form.
+* BERNIE!'s voice is that of a person giggling along with the sound of an animal growling.
+* If Bernie is dropped in the water, he sinks.
+* Bernie has an alternative skin named "Ashley" which is a pun for the word "ashes"
+*Willow and Bernie is likely a reference to Annie and Tibbers from ''League of Legends.'' 
+**Annie and Willow are both associated with fire. Annie is a pyromantic mage and Willow loves fire.
+**Annie and Willow both have stuffed bears that can help in battle.
+**Both will yell "GET 'EM, [name].
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Bernie.png|Bernie's icon when "inactive".
+Bernie Dead.png|Bernie's icon when "dead".
+Old Bernie Big.png|Old texture of BERNIE! (before the ''Skill Spotlight: Wigfrid and Willow'' update).
+Bernie Promo.png|Promotional image of Bernie fighting a Crawling Horror.
+RWP 220 Doodle Jam.png|Bernie as seen in a drawing from ''Rhymes with Play'' #220.
+Art Stream 43 Funko Pop! Willow.jpg|Bernie as seen in a drawing from Art Stream # 43.
+Art Stream 67 Big Bernie.png|Bernie as seen in a drawing from Art Stream # 67.
+RWP 228 Winona's Gadgets.png|Concept art of gadgets for Winona's 2019 rework including an unused concept of a Bernie upgrade from ''Rhymes with Play'' #128.
+RWP 236 Bernie Concept Art 1.jpg|Concept art for Bernie from ''Rhymes with Play'' #236.
+RWP 236 Bernie Concept Art 2.jpg|Concept art for Bernie from ''Rhymes with Play'' #236.
+RWP 236 Bernie Concept Art 3.jpg|Concept art for Bernie from ''Rhymes with Play'' #236.
+RWP 236 Bernie Concept Art 4.jpg|Concept art for Bernie from ''Rhymes with Play'' #236.
+RWP 276 Doodle Jam 2.png|Bernie confused at Willow dressed as a bear  from ''Rhymes with Play'' #276.
+From the Ashes 2.png|Bernie fending off a Terrorbeak in ''From the Ashes''.
+From the Ashes 3.png|Bernie and Willow with the orphanage matrons in ''From the Ashes''.
+From the Ashes 4.png|Captive Bernie in the hands of the short matron in ''From the Ashes''.
+From the Ashes 7.png|Bernie and Willow at the end of ''From the Ashes''.
+Bernie in Terraria.gif|Bernie in Terraria
+Bernie's Button in Terraria.png|Bernie's Button in Terraria
+</gallery>
+
+  Sounds 
+
+{| class="wikitable"
+! colspan="2"| BERNIE!'s voice.
+|-
+|BERNIE! attacking.
+|File:Bernie Big Attack Voice.ogg
+|-
+|BERNIE! attacking continued.
+|File:Bernie Big Attack Pre Voice.ogg
+|-
+|BERNIE! hurt.
+|File:Bernie Big Hurt Voice.ogg
+|-
+|BERNIE! dying.
+|File:Bernie Big Death Collapse Voice.ogg
+|-
+|BERNIE! dying continued.
+|File:Bernie Big Death Drop Voice.ogg
+|-
+|BERNIE! running.
+|File:Bernie Big Run Start Voice.ogg
+|-
+|BERNIE! taunting.
+|File:Bernie Big Taunt Voice.ogg
+|}
+
+ References 
+
+
+
+
+
+vi:Bernie
+fr:Bernie
+Category:Don't Starve Together
+Category:Survivor Items Filter
+Category:Character-Specific
+Category:Non-Flammable
+Category:Mobs
+Category:Limited use
+Category:Equipable Items
+Category:Sanity Boost
+Category:Warmth
+Category:Willow

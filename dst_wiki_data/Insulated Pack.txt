@@ -1,0 +1,66 @@
+# Insulated Pack
+
+|tier = 2
+|perk = +8 inventory slots, Contents receive 50% spoilage rate.
+|description = Small capacity, but keeps stuff fresh.}}
+
+The '''Insulated Pack''' is a backpack from the ''Reign of Giants'' DLC, used to expand the character's inventory. Having 8 inventory slots, perishable items contained within will spoil at half the speed, same as an Ice Box. It requires 1 Thick Fur, 1 Gears, and 1 Electrical Doodad to craft and an Alchemy Engine to prototype.
+
+The Pack itself cannot be placed in one's inventory or a Chest, and only one may be equipped at a time. When an Insulated Pack is created, it automatically equips itself in the Chest Slot, if it is available. This item uses the same equipment slot as Armor and Vests, which means wearing one requires sacrificing the benefits of the other. The '''Insulated Pack''' cannot be burned.
+
+Although Insulated Packs cannot be placed in the inventory or in Chests, they can be placed on the ground and used for storage. Any item clicked on an Insulated Pack which is on the ground will give the 'Store' option, allowing the pack to be filled without equipping it. 
+
+Despite slowing the spoilage of food items, the Insulated Pack does not completely work the same way as an Ice Box. Unlike the Box, the Pack will not stop the spoilage of Ice and Ice Cubes and will not be able to freeze a Thermal Stone. Additionally, it will completely prevent hot food from cooling off over time.
+
+  Downloadable Content 
+In the ''Shipwrecked'' DLC, the Insulated Pack is the only backpack that will sink in the ocean and thereby losing the backpack and its contents. And due to having a container, it can never be retrieved by using a Trawl Net.
+
+In the ''Hamlet'' DLC, the Insulated Pack crafting recipe is unavailable, however, a Blueprint for it can be bought with 100 Oincs from The Tinkerer's Tower. The Thick Fur is available at 'The Sty' Oddities Emporium.
+
+ Don't Starve Together 
+In the [https://forums.kleientertainment.com/game-updates/dst/355234-r833/ July 25, 2019 patch,] the amount of inventory slots was increased from 6 to 8, to compete with Warly's Chef Pouch. In the May 28, 2020 patch, the Gears and Electrical Doodad cost was reduced to 1.
+
+  Tips 
+* In ''Don't Starve Together'', by the second Autumn and after killing a Bearger, an Insulated Pack can completely substitute a Backpack, since the slots have been increased from 6 to 8 as of the patch of July 25, 2019, and it can slow down food spoilage along with conservation of their side effects.
+* in Don't Starve Together, you can use deconstruction staff to turn a Thick Fur into 30 Fur Tufts. If you gather 15 more while fighting the Bearger, you can then use a construction amulet to get three Thick Fur's, allowing both Insulated Pack and Hibearnation vest to be achieved by first Autumn.
+
+  Gallery 
+<gallery widths="350" hideaddbutton="true" type="slideshow" position="left">
+Insulated Pack Wilson.png|Wilson wearing an Insulated Pack.
+Insulated Pack Willow.png|Willow wearing an Insulated Pack.
+Insulated Pack Wolfgang.png|Wolfgang wearing an Insulated Pack.
+Insulated Pack Wendy.png|Wendy wearing an Insulated Pack.
+Insulated Pack WX-78.png|WX-78 wearing an Insulated Pack.
+Insulated Pack Wickerbottom.png|Wickerbottom wearing an Insulated Pack.
+Insulated Pack Woodie.png|Woodie wearing an Insulated Pack.
+Insulated Pack Wes.png|Wes wearing an Insulated Pack.
+Insulated Pack Maxwell.png|Maxwell wearing an Insulated Pack.
+Insulated Pack Wagstaff.png|Wagstaff wearing an Insulated Pack.
+Insulated Pack Wigfrid.png|Wigfrid wearing an Insulated Pack.
+Insulated Pack Webber.png|Webber wearing an Insulated Pack.
+Insulated Pack Walani.png|Walani wearing an Insulated Pack.
+Insulated Pack Warly.png|Warly wearing an Insulated Pack.
+Insulated Pack Wilbur.png|Wilbur wearing an Insulated Pack.
+Insulated Pack Woodlegs.png|Woodlegs wearing an Insulated Pack.
+Insulated Pack Wilba.png|Wilba wearing an Insulated Pack.
+Insulated Pack Wormwood.png|Wormwood wearing an Insulated Pack.
+Insulated Pack Wheeler.png|Wheeler wearing an Insulated Pack.
+Insulated Pack Winona.png|Winona wearing an Insulated Pack.
+Insulated Pack Wortox.png|Wortox wearing an Insulated Pack.
+Insulated Pack Wurt.png|Wurt wearing an Insulated Pack.
+</gallery>
+
+
+Category:Reign of Giants
+Category:Items
+Category:Craftable Items
+Category:Equipable Items
+Category:Containers
+Category:Unstealable Object
+Category:Survival Tab
+Category:Storage Solutions Filter
+Category:Cooking Filter
+Category:Science
+Category:Flammable Objects
+Category:Backpacks
+zh:隔热背包

@@ -1,0 +1,22 @@
+# Flags
+
+The flag is not a structure in the game. They display what an object refers to. In total there are 4 types of flags in the game. The first indicates that the object belongs to the Pig City of Swinesbury. The second that the object belongs to the Palace City. Third, that the object is located on the territory of the Palace. Fourth, that the object was created by the player. The fourth flag can also be found on the Watch Tower next to the Lever Thing. Flags appear on Watch Tower, Palace Watch Tower and City Hall. 
+
+  Trivia 
+
+* The Palace Watch Tower will always have the Queen Flag, however if you spawn it with a command it will have the player's flag.
+* All flags have unrealized burnt models.
+* There are unused flags that also have burnt models, but do not have a flagpole.
+* There is a model of an unused shadow flag.
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Watch Tower Flags.png|Flags on Watch Towers
+File:Palace City Flag Burnt Unused.png|Unused Burnt Palace City Flag
+File:Swinesbury Flag Burnt Unused.png|Unused Burnt Swinesbury Flag
+File:Queen Flag Burnt Unused.png|Unused Burnt Queen Flag
+File:Character Flag Burnt Unused.png|Unused Burnt Character Flag
+</gallery>
+ Animations

@@ -1,0 +1,52 @@
+# DLC
+
+'''Downloadable content (DLC)''' is additional content created for ''Don't Starve''. There are 3 single-player DLCs so far, those being ''Don't Starve: Reign of Giants'', ''Don't Starve: Shipwrecked'', and ''Don't Starve: Hamlet''.
+
+
+<h2 width = 100% style = " background-color: #482d37;  border: 1px solid #aaaaaa;  border-radius: 2px;  box-shadow:0px 2px 2px rgba(0, 0, 0, 0.1);  color: #fff;  font-size: 130%;  padding: 0.3em 0.5em;  padding-top: 4px;  padding-bottom: 6px;  text-shadow: 1px 3px 3px black; text-align: center;"> '''Downloadable Content'''</h2>
+
+<center>
+
+
+
+center|420px
+<div style="background:#f9f9f9; padding: 10px 20px;">
+
+;Don't Starve: Reign of Giants
+
+* Released in April, 2014.
+* An expansion of the current ''Don't Starve'' game.
+* Introducing 2 additional Seasons, new Characters, Mobs, Biomes and Items.
+* '''Price''': 4.99 USD on [http://store.steampowered.com/app/282470/ Steam]
+</div>
+
+
+center|420px
+<div style="background:#f9f9f9; padding: 10px 20px;">
+
+;Don't Starve: Shipwrecked
+
+* Released in December, 2015.
+* A new theme and world of ''Don't Starve''.
+* Introducing new Characters, Mobs, Biomes, Seasons and Items.
+* '''Price''': 4.99 USD on [http://store.steampowered.com/app/393010/ Steam]
+</div>
+
+
+</center>
+<center>
+center
+<div style="background:#f9f9f9; width:420px; padding: 10px 20px; text-align:left;">
+
+;Don't Starve: Hamlet
+
+* Released in November, 2018.
+* A new theme and world of ''Don't Starve''.
+* Introducing new Characters, Mobs, Biomes, Seasons and Items.
+* '''Price''': 6.99 USD on [http://store.steampowered.com/app/712640/Dont_Starve_Hamlet/ Steam]
+</div>
+
+</center>
+ 
+Category:Content
+Category:Games

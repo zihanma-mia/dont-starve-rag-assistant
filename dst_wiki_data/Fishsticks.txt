@@ -1,0 +1,52 @@
+# Fishsticks
+
+'''Fishsticks''' is a Meat Food Item cooked in the Crock Pot by combining 1 Fishes and exactly 1 Twig. It takes 40 seconds to cook and 10 Days to Spoil.
+
+When consumed, it restores 40 , 37.5  and 5 
+
+Adding more than 1 Twig in will result in Wet Goop. Adding Corn may result in Fish Tacos. Using 2 Monster Meat is ''acceptable ''since Monster Lasagna recipe excludes Twigs. In the ''Shipwrecked'' DLC, adding more than 2.0 units of Fishes may result in Seafood Gumbo instead.
+
+Fishsticks are particularly good for restoring large chunks of Health without using any expensive resources.
+
+  Prerequisites 
+
+* Requires: link=Fishes
+* Requires: link=Twig
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+
+
+
+  Usage 
+
+
+
+  Trivia 
+
+* Wanda's quote for the fishsticks is a reference to Doctor Who, and how one of The Doctor's favorite foods is fishsticks and custard.
+
+
+
+__NOTOC__
+fr:Bâtonnets de poisson
+pt:Palitos de Peixe (Fishsticks)
+zh:鱼排
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Meats
+Category:Flammable Objects
+Category:Perishables

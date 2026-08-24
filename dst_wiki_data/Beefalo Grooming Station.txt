@@ -1,0 +1,108 @@
+# Beefalo Grooming Station
+
+|tier = 2
+|image = Grooming Station Build.png
+|perk = Dress up a bonded Beefalo
+|spawnCode = "beefalo_groomer"
+}}
+<tabber>
+Build=
+
+|-|In use=
+
+|-|Burnt=
+
+</tabber>
+The '''Beefalo Grooming Station''' is a craftable Structure exclusive to ''Don't Starve Together''. It is found in the Decorations Filter and Beefalo Riding Filter, requiring two Beefalo Wool, four Boards, and an Alchemy Engine to prototype. It allows players to dress up their bonded Beefalo with various skins. All Beefalo skins are free, aside from the Selenial and Sanguine skins. The Beefalo has to be hitched to the station first.
+
+Beefalo Skins
+Warrior
+<gallery widths="120" captionalign="center" position="center" hideaddbutton="true">
+Warrior Caparison Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Warrior Caparison'''<br>''Strike fear into the hearts of your enemies!''<br>See ingame
+Warrior Horns Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Warrior Horns'''<br>''The only downside to these mighty war horns is you can't play them.''<br>See ingame
+Warrior Headgear Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Warrior Headgear'''<br>''Reserved for only the most bull-headed warriors.''<br>See ingame
+Warrior Shoes Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Warrior Shoes'''<br>''A steed must have sturdy footwear before going into battle.''<br>See ingame
+Warrior Tail Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Warrior Tail'''<br>''This tail has been tied back to keep it out of the way in battle.''<br>See ingame
+</gallery>
+
+Dolled-Up
+<gallery widths="120" captionalign="center" position="center" hideaddbutton="true">
+Dolled-Up Caparison Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Dolled-Up Caparison'''<br>''Isn't it just darling?''<br>See ingame
+Dolled-Up Horns Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Dolled-Up Horns'''<br>''These horns are curli-cute!''<br>See ingame
+Dolled-Up Headgear Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Dolled-Up Headgear'''<br>''Style your beefalo with adorable ringlets and ribbons.''<br>See ingame
+Dolled-Up Shoes Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Dolled-Up Shoes'''<br>''The daintiest beefalo shoes you ever did see!''<br>See ingame
+Dolled-Up Tail Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Dolled-Up Tail'''<br>''This tail is tied with a darling pink ribbon.''<br>See ingame
+</gallery>
+
+Festive
+<gallery widths="120" captionalign="center" position="center" hideaddbutton="true">
+Festive Caparison Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Festive Caparison'''<br>''All pom-pom and circumstance!''<br>See ingame
+Festive Horns Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Festive Horns'''<br>''These horns are adorned with colorful ribbons.''<br>See ingame
+Festive Headgear Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Festive Headgear'''<br>''Give your beefalo a pair of pom-pom pigtails.''<br>See ingame
+Festive Shoes Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Festive Shoes'''<br>''Footloose and fancy feet!''<br>See ingame
+Festive Tail Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Festive Tail'''<br>''A poofy pom-pom tail.''<br>See ingame
+</gallery>
+
+Ironclad
+<gallery widths="120" captionalign="center" position="center" hideaddbutton="true">
+Ironclad Caparison Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Ironclad Caparison'''<br>''It gives new meaning to the phrase "iron stomach".''<br>See ingame
+Ironclad Horns Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Ironclad Horns'''<br>''Industrial strength horns for the industrious beefalo.''<br>See ingame
+Ironclad Headgear Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Ironclad Headgear'''<br>''Beefalo are hard-headed creatures even at the best of times.''<br>See ingame
+Ironclad Shoes Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Ironclad Shoes'''<br>''Put some spring in your beefalo's step!''<br>See ingame
+Ironclad Tail Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Ironclad Tail'''<br>''An exceptionally wiry beefalo tail.''<br>See ingame
+</gallery>
+
+Flowery
+<gallery widths="120" captionalign="center" position="center" hideaddbutton="true">
+Flowery Caparison Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Flowery Caparison'''<br>''Your beefalo might be tempted to take a bite out of it.''<br>See ingame
+Flowery Horns Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Flowery Horns'''<br>''With these floral horns, your beefalo will be there with bells on!''<br>See ingame
+Flowery Headgear Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Flowery Headgear'''<br>''Adorn your beefalo with a sweet-smelling crown of flowers.''<br>See ingame
+Flowery Shoes Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Flowery Shoes'''<br>''Gives your beefalo a simple, all-natural look.''<br>See ingame
+Flowery Tail Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Flowery Tail'''<br>''A braided tail, decorated with wildflowers.''<br>See ingame
+</gallery>
+
+Formal
+<gallery widths="120" captionalign="center" position="center" hideaddbutton="true">
+Formal Caparison Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Formal Caparison'''<br>''Why shouldn't a beefalo get to be dapper too?''<br>See ingame
+Formal Horns Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Formal Horns'''<br>''Horns that evoke the feeling of a twirled mustache.''<br>See ingame
+Formal Headgear Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Formal Headgear'''<br>''It's rare to see a beefalo with such perfectly coiffed fur.''<br>See ingame
+Formal Shoes Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Formal Shoes'''<br>''Sport some sophisticated spats.''<br>See ingame
+Formal Tail Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Formal Tail'''<br>''Even tails are fancier with a cravat.''<br>See ingame
+</gallery>
+
+Victorian
+<gallery widths="120" captionalign="center" position="center" hideaddbutton="true">
+Victorian Caparison Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Victorian Caparison'''<br>''You really can't go wrong with ruffles.''<br>See ingame
+Victorian Horns Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Victorian Horns'''<br>''Meticulously polished to be as gleaming white as your best bone china.''<br>See ingame
+Victorian Headgear Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Victorian Headgear'''<br>''No Victorian ensemble is complete without a fine hat.''<br>See ingame
+Victorian Shoes Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Victorian Shoes'''<br>''It might behoove you to adorn your beefalo in these ruffled cuffs.''<br>See ingame
+Victorian Tail Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Victorian Tail'''<br>''It is imperative for one to brush a beefalo's tail often to maintain its softness and natural luster.''<br>See ingame
+</gallery>
+
+Lucky Beast
+<gallery widths="120" captionalign="center" position="center" hideaddbutton="true">
+Lucky Beast Caparison Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Lucky Beast Caparison'''<br>''Add a little luck to your beefalo's look.''<br>See ingame
+Lucky Beast Horns Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Lucky Beast Horns'''<br>''Magnificent horns of shining gold.''<br>See ingame
+Lucky Beast Headgear Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Lucky Beast Headgear'''<br>''This beefalo is lucky that the beast is just a costume.''<br>See ingame
+Lucky Beast Shoes Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Lucky Beast Shoes'''<br>''These lucky shoes will take you places!''<br>See ingame
+Lucky Beast Tail Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Lucky Beast Tail'''<br>''This fanciful covering gives your beefalo's tail a more lizard-like appearance.''<br>See ingame
+</gallery>
+
+Frostbitten
+<gallery widths="120" captionalign="center" position="center" hideaddbutton="true">
+Frostbitten Caparison Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Frostbitten Caparison'''<br>''A woolly blanket for a chilly beefalo.''<br>See ingame
+Frostbitten Horns Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Frostbitten Horns'''<br>''A cold winter gale has frozen these horns solid.''<br>See ingame
+Frostbitten Headgear Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Frostbitten Headgear'''<br>''That fuzzy face could make the coldest heart melt.''<br>See ingame
+Frostbitten Shoes Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Frostbitten Shoes'''<br>''Looks like this beefalo's getting cold feet.''<br>See ingame
+Frostbitten Tail Icon.png|'''<span style="color:#AFC1C5;background:#666666">Complimentary</span><br>Frostbitten Tail'''<br>''A fluffy winter tail.
+''<br>See ingame
+</gallery>
+
+
+  Trivia 
+
+* The Beefalo Grooming Station was introduced in the ''Year of the Beefalo''.
+** During the event the Beefalo Grooming Station could be crafted as a kit. After the event the station was kept, but was changed to a structure that could be placed immediately.
+
+
+vi:Beefalo Grooming Station

@@ -1,0 +1,25 @@
+# Balloonomancy Tab
+
+thumb|Tab Icon.
+
+The '''Balloonomancy Tab''' was a ''Don't Starve Together'' exclusive tab that was exclusive to Wes and allowed him to craft Balloons.
+
+As of the March 2022 QoL update, the Balloonomancy Tab has been removed from ''Don't Starve Together''. 
+
+ Craftable Items 
+The following items could be crafted within the Balloonomancy Tab:
+
+<div style="clear:both; font-weight: bold"><gallery columns="5" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Pile o' Balloons.png|Pile o' Balloons|link=Pile o' Balloons
+Balloon Icon.png|Balloon|link=Pile o' Balloons#Balloon
+Speedy Balloon 1.png|Speedy Balloon|link=Pile o' Balloons#Speedy Balloon
+Party Balloon.png|Party Balloon|link=Pile o' Balloons#Party Balloon
+Inflatable Vest.png|Inflatable Vest|link=Pile o' Balloons#Inflatable Vest
+Balloon Hat.png|Balloon Hat|link=Pile o' Balloons#Balloon Hat
+</gallery></div>
+
+  Trivia 
+* The Balloonomancy Tab was introduced in the Wes Character Update.
+
+Category:Crafting Tabs
+Category:Character-Specific

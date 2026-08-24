@@ -1,0 +1,41 @@
+# Sandy Turf
+
+|numtogive = 4
+|filter = 
+|tier = 26
+|droppedBy = Sandy Turf tiles ()
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_desertdirt"}}
+
+'''Sandy Turf''' is one of the Turf Items that appears in the ''Reign of Giants'' DLC, acquired by digging Desert tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Lureplants can be planted on these turfs but its Eyeplants will be prevented from spawning.
+
+When placed on the Surface World and the area is large enough, Crows are the only Birds that will spawn and land on these turfs.
+
+Farm Plots can be placed on Sandy Turf, so one does not need to worry about not being able to build farms in a desert.
+
+In SW, Floods can spawn on this turf.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Sandy Turf can be crafted and prototyped with 1 Rocks and 1 Bone Shards in the Decorations Filter at Terra Firma Tamper.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Sandy Turf Texture.png|Sandy Turf texture.
+Sandy Turf In-Game.png|Wilson standing on Sandy Turf.
+Sandy Turf Map.png|Sandy Turf as it appears on the Map. Sandy Turf is a darker shade than barren turf.
+</gallery>
+
+
+es:Suelo Arenoso
+Category:Items
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects
+Category:Reign of Giants

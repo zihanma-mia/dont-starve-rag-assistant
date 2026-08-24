@@ -1,0 +1,42 @@
+# Glass Cutter
+
+|tier = 19
+|stack = Does not stack
+|damage = 
+|durability = 75 uses.<br>
+150 uses against shadows.
+|dst = yes
+|spawnCode = "glasscutter"
+}}
+
+The '''Glass Cutter''' is a craftable Weapon exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be prototyped with 1 Log and 5 Moon Shards, however doing so requires that the player be near a Lunar Altar. It deals 68 damage per hit, equivalent to a Dark Sword.
+
+Durability loss is halved when using the Glass Cutter to attack Shadow Creatures, the Shadow Pieces, Maxwell's Shadow Tab minions, the Ancient Fuelweaver or its minions (both Woven Shadows and Unseen Hands), or Ink Blights. This means the Glass Cutter can be used a total of 150 times if it is used exclusively to attack shadows. Additionally, the Glass Cutter deals 85 damage per hit to Shadow Creatures.  
+
+  Skins 
+
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Terraprisma Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>Terraprisma'''<br>''Strike true with hallowed beauty.''<br>See ingame
+</gallery>
+
+  Tips 
+
+* Paired with Volt Goat Chaud-Froid and Chili Flakes on a wet target with no damage modification, a Glass Cutter deals 204 damage per hit, making it more powerful than Gunpowder. If the player is playing as Wolfgang in his Mighty form, it is possible to deal up to 408 damage per hit. 
+* Due to the extra damage against Shadow Creatures, a player playing as Wolfgang in his Mighty form is able to kill one in two hits using a glass cutter. As a result, it is possible for the player to attack immediately without dodging and kill the Shadow Creature before it attacks back. 
+
+  Trivia 
+
+* The Glass Cutter was introduced in the ''Turn of Tides'' update.
+
+
+
+vi:Glass Cutter
+Category:Return of Them
+Category:Melee Weapons
+Category:Weapons
+Category:Celestial Tab
+Category:Celestial Tier 2
+Category:Equipable Items
+Category:Limited use

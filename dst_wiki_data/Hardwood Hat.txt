@@ -1,0 +1,21 @@
+# Hardwood Hat
+
+)
+|filter = 
+|skill = 
+|description = Your head will stay nice and safe (knock on wood).
+|protection = 70%
+|durability = 262.5 hp<br>375true hp
+|burnTime = 360/180 sec.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "woodcarvedhat"
+}}
+
+The '''Hardwood Hat''' is a Woodie-exclusive helmet, it can be crafted once the Hat Carving skill is unlocked and provides 70% protection.
+
+The true durability of this item is comparable to other popular armors, which makes this armor potentially good for protecting more expensive and better armor.
+
+
+vi:Hardwood Hat
+Category:Flammable Objects

@@ -1,0 +1,155 @@
+# Trusty Tape
+
+|tier = 0
+|spawnCode = "sewing_tape"
+|durability = 1 use}}
+
+The '''Trusty Tape''' is a Character-specific Item craftable only by Winona through the Tools Filter, Clothing Filter and Survivor Items Filter using three Cut Grass and one Silk. Winona also starts the game with three Trusty Tapes in her inventory.
+
+It can be used to repair degraded clothing, similar to the Sewing Kit, repairing 5 days of degradation on the item on which it is used. Trusty Tape can also be used to repair Boat Leaks. It is required to craft Winona's Spotlight, Catapult, Generator, and G.E.M.erator.
+__NOTOC__
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+Eligible Items
+The Trusty Tape may be used to repair the following items:
+{| class="article-table sortable" border="0" cellpadding="1" cellspacing="1"
+|-
+! scope="col" class="unsortable" width="40px" |
+! scope="col" |Name
+! scope="col" width="80px" |Durability Repaired
+|-
+|
+|Rabbit Earmuffs
+|100%
+|-
+|
+|Beefalo Hat
+|50%
+|-
+|
+|Feather Hat
+|62.5%
+|-
+|
+|Winter Hat
+|50%
+|-
+|
+|Tam o' Shanter
+|20%
+|-
+|
+|Top Hat
+|62.5%
+|-
+|
+|Dapper Vest
+|50%
+|-
+|
+|Breezy Vest
+|33.3%
+|-
+|
+|Puffy Vest
+|33.3%
+|-
+|
+|Belt of Hunger
+|63%
+|-
+|
+|Hibearnation Vest
+|71%
+|-
+|
+|Umbrella
+|83%
+|-
+|
+|Eyebrella
+|55.5%
+|-
+|
+|Rain Hat
+|50%
+|-
+|
+|Rain Coat
+|50%
+|-
+|
+|Cat Cap
+|50%
+|-
+|
+|Summer Frest
+|62.5%
+|-
+|
+|Straw Hat
+|100%
+|-
+|
+|Desert Goggles
+|50%
+|-
+|
+|Thermal Stone
+|100%
+|-
+|
+|Bernie 
+|100%
+|-
+|
+|Pinetree Pioneer Hat 
+|50%
+|-
+|
+|Astroggles
+|100%
+|-
+|
+|Chirpy Scarf
+|100%
+|-
+|
+|Chirpy Cloak
+|100%
+|-
+|
+|Chirpy Capelet
+|100%
+|}
+
+  Tips 
+* Five pieces of Trusty Tape can fix the the same amount of items as a Sewing Kit, while using only 5 Silk instead of 8. Unlike 2 Hound's Teeth, 15 Grass can be gathered faster, easier and without putting the player in danger. This makes using Trusty Tape a safer and much more affordable way to repair items.
+* When planning for boat sailing, the most preferable option to repair boat leaks in boats are trusty tapes. they are far cheaper and have ingredients that are easier to get than boat patches.
+
+  Trivia
+* After Winona's introduction, the Trusty Tape used to be found in the Dress Tab. This was changed in the Winona Character Update.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Trusty_Tape_Dropped.png|The appearance of Trusty Tape dropped on the ground.
+Boat Leak Repaired Tape.png|Boat Leak repaired with a Trusty Tape.
+</gallery>
+
+
+ru:Винона лента
+zh:Trusty Tape
+fr:Ruban de réparation
+vi:Trusty Tape
+Category:Craftable Items
+Category:Character-Specific
+Category:Limited use
+Category:Engineering Tab
+Category:Tools Filter

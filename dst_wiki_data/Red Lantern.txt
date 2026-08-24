@@ -1,0 +1,28 @@
+# Red Lantern
+
+|tier = 14
+|durability = 12 days
+|stack = Does not stack
+|spawnCode = "redlantern"
+|burnTime = 30/15 sec
+}}
+
+'''Red Lanterns''' are Items exclusive to New Year Events in ''Don't Starve Together''.
+They can be acquired in exchange for 3 Lucky Gold Nuggets at a Shrine and can be equipped in the hand slot.
+
+They do not produce as much light as regular Lanterns, but last much longer at 12 Days.
+
+
+  Trivia 
+* The Red Lantern was introduced during the Year of the Gobbler event.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+RedLanternScreenshot.png|Wilson holding a Red Lantern.
+</gallery>
+
+vi:Red Lantern
+Category:Items
+Category:Equipable Items
+Category:Light Sources

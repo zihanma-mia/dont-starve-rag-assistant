@@ -1,0 +1,18 @@
+# Ethereal Embers
+
+'''Ethereal Embers''' are an Item exclusive to ''Don't Starve Together''. They are dropped by Mobs when they die while on Fire, except from smaller mobs like Butterflies or Birds. Ethereal Embers can only be collected by Willow with her Lighter when the Ember Tender skill is unlocked. An Ember can be used to refill the Lighter by 45%.
+
+Unlike Souls Ethereal Embers do not despawn unless left on the ground and the server is restarted. They do not have a limit in Willow's inventory, but can not be stored in containers like Backpacks or Chests. They stack up to 40 items and can be recollected when dropped on Death.
+
+Willow can use Ethereal Embers to cast spells when one of these skills are unlocked:
+
+* Spontaneous Combustion
+* Fire Ball
+* Burning Frenzy
+* Shadow Fire-Raiser
+* Lunar Fire-Raiser
+
+  Trivia 
+
+* Ethereal Embers were introduced in the ''Skill Spotlight: Wigfrid & Willow'' update.
+* In the beta Ethereal Embers were named "Hot Embers". This was changed with the release to more accurately describe them.

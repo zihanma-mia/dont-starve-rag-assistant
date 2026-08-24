@@ -1,0 +1,27 @@
+# Stagecraft Tab
+
+thumb|Tab Icon.
+
+
+The '''Stagecraft Tab''' was a ''Don't Starve Together'' exclusive tab that was only available to Wigfrid and allowed her to craft her Battle Songs.
+
+As of the March 2022 QoL update, the Stagecraft Tab has been removed from ''Don't Starve Together''.
+
+ Craftable Items 
+The following items could be crafted within the Stagecraft Tab:
+
+<div style="clear:both; font-weight: bold"><gallery columns="5" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Weaponized Warble.png|Weaponized Warble|link=Battle Songs#Weaponized Warble
+Heartrending Ballad.png|Heartrending Ballad|link=Battle Songs#Heartrending Ballad
+Clear Minded Cadenza.png|Clear Minded Cadenza|link=Battle Songs#Clear Minded Cadenza
+Bel Canto of Courage.png|Bel Canto of Courage|link=Battle Songs#Bel Canto of Courage
+Fireproof Falsetto.png|Fireproof Falsetto|link=Battle Songs#Fireproof Falsetto
+Rude Interlude.png|Rude Interlude|link=Battle Songs#Rude Interlude
+Startling Soliloquy.png|Startling Soliloquy|link=Battle Songs#Startling Soliloquy
+</gallery></div>
+
+  Trivia 
+* The Stagecraft Tab was introduced in the Wigfrid Character Update.
+
+Category:Game Tabs
+Category:Character-Specific

@@ -1,0 +1,75 @@
+# Fish
+
+''Not to be confused with other Fishes.''
+
+  ()  ()<br>Ocean () <br>  () 
+|spawnCode1 = "fish"
+|spawnCode2 = "fish_cooked"
+|foodValue =  &times;1  &times;0.5}}
+
+'''Fish''' is a Meat Food Item that typically comes from Ponds. It is also dropped by Merms. It restores 12.5 Hunger and stacks to 40 in the inventory. Fish can be dried on the Drying Rack for 1 day to produce Small Jerky, and are the main ingredient in Fishsticks and Fish Tacos using a Crock Pot. Fishing (like killing Gobblers) does not increase the player's Naughtiness level, meaning it is a safe food source for those fearing Krampus.
+
+Unlike most other Meat Foods, Fish can be eaten raw without losing Sanity.
+__NOTOC__
+Cooked Fish
+'''Cooked Fish''' is obtained by cooking Fish at a Campfire, Fire Pit or Star. Unlike most foods, it is no different in hunger and health restoration than its raw version, though it spoils slower than raw fish. Like all cooked foods, it cannot be dried on a Drying Rack.
+
+  Gathering 
+Fish can be obtained by using a Fishing Rod at a Pond or Lake, or dropped by Merms when killed (along with Frog Legs).
+
+  Downloadable Content 
+
+In the ''Shipwrecked'' DLC, Fish can be obtained by using a Trawl Net in the Ocean.
+
+50px|right 50px|right
+In the ''Hamlet'' DLC, Fish and Cooked Fish have an alternate appearance based on carp. Fish can be obtained from Kingfishers or by destroying a Tasteful Fish Mounting.
+
+  Freshwater Fish
+  ()<br> 
+  <br>
+  ()
+|spawncode = "pondfish"
+|foodValue =  &times;0.5  &times;0.5
+|spawnCode = "pondfish"}}
+
+
+'''Freshwater Fish''' replaced Fish in ''Don't Starve Together'' since ''Return of Them''. It can be killed to produce one Fish Morsel. When cooked, it produces a Cooked Fish Morsel.
+
+Wurt regains +3.33 /min when at least one Fish is in her inventory. Wurt or another player wearing a Clever Disguise can trade Fishes with the King of the Merms for Kelp Fronds, Seeds, specific Crop Seeds, Cut Reeds, Tentacle Spots, and certain Trinkets. Fish can be placed in Fish Scale-O-Matic.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+* When a Fish is on the ground, it flops around, then perishes, its eyes becoming crossed out.
+* Fish having a spoilage time of 3 days could be a reference to one of Benjamin Franklin's quotes, "Guests are like fish. They stink after 3 days."
+* Wilson’s and Winona's quotes “now I shall eat for a day” and "I'd rather eat for a day than not at all." might be a reference to the saying “give a man a fish and you’ll feed him for a day, teach a man to fish and you’ll feed him for the rest of his life”
+
+ Bugs
+* The ''Hamlet'' Fish has no unique Drying Rack texture.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Fishing in moquito pond.png|Wilson reeling in a Fish.
+Fish Alive.png|Alive Fish.
+Fish Dead.png|Dead Fish.
+Autumn_RoG_poster.png|Fish as seen in the Autumn promo for ''Reign of Giants''.
+</gallery>
+
+pl:Ryba
+vi:Cá
+ru:Рыба
+Category:Healing
+Category:Mob Dropped Items
+Category:Perishables
+Category:Fishes
+Category:Sanity Boost

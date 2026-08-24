@@ -1,0 +1,25 @@
+# Dense Turf
+
+'''Dense Turf''' is a craftable Turf Item introduced in the ''Hamlet'' DLC. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Dense Turf allows Nettle Vines to grow and is also visually identical to the turfs found in the Deep Rainforest Biome. However, unlike the Deep Rainforest Turf, Dense Turf doesn't have randomly spawned jungle floor ferns that obstruct structure placement, shadows of leaves projected on the ground, a foliage effect on the sides of the screen, and it can be dug up with a Pitchfork.
+
+Grass Tufts planted on Dense Turf will grow into Tall Grass insead of normal one. Additionally, this turf allows Cocooned Trees to convert regular Rainforest Trees into cocooned ones.
+
+When placed on the Surface World and covering a large enough area, no Birds will spawn and land on these turfs. In the ''Shipwrecked'' DLC, this Turf will not spawn Puddles. Tides and expanding Puddles can still flood this turf, however.
+
+ Trivia 
+* Dense Turf was added in the March 18, 2019 update.
+* The fact that this soil is made with ash, and that when planting plants, they grow even higher level, can be a reference to the [https://en.wikipedia.org/wiki/Terra_preta terra preta] a soil made by the Brazilian natives with carbon ashes and organic waste that converted soils with poor mineral contents (jungle terrain) into farmland.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Dense Turf Texture.png|Dense Turf texture.
+</gallery>
+
+
+
+vi:Dense Turf
+Category:Structures Tab
+Category:Fuel
+Category:Flammable Objects

@@ -1,0 +1,677 @@
+# Clothes
+
+: ''This article is about the gameplay affecting items. For the cosmetic clothes in Don't Starve Together, see Skins.''
+
+'''Clothes''' are any in-game Items that can be worn and provide the Character a variety of bonuses. Unlike Armor, Clothes do not mitigate damage from attacks and usually their Durability is decreased over time as long as they're equipped. Bonuses from different Clothes that can be equipped at the same time will stack with each other.
+
+All the Clothes, except for those that need specific fuel or spoil over time, can be repaired with a Sewing Kit, which will add 5 more days of usage, until fully repaired.
+
+Comparison Chart
+{| class="wikitable sortable" style="text-align:center; width:100%"
+|- align="center"
+! rowspan=2 scope=col | Icon
+! rowspan="2" scope="col" | Item
+! rowspan="2" scope="col" | DLC
+! rowspan="2" scope="col" | Perk
+! rowspan="2" scope="col" | Durability
+! rowspan="2" scope="col" | 28px|Sanity Regeneration|link=Sanity
+! rowspan="2" scope="col" | 28px|Freezing Resistance|link=Freezing
+! rowspan="2" scope="col" | 28px|Overheating Resistance|link=Overheating
+! rowspan="2" scope="col" | 28px|Wetness Resistance|link=Wetness
+! rowspan="2" scope="col" | Tier
+|-
+| link=Astroggles
+| Astroggles
+| 24px
+| Lets players see through Moonstorms and Sandstorms.<br/>Shows the location of Wagstaff in the moonstorm.
+| 1 day
+| None
+| None
+| None
+| None
+| 
+|-
+| link=Beefalo Hat
+| Beefalo Hat
+|
+| Prevents Beefalo attacks.
+| 10 days
+| None
+| 240
+| None
+| 20%
+| 
+|-
+| link=Beekeeper Hat
+| Beekeeper Hat
+|
+| Absorbs 80% damage from Bees.
+| 750 hp<br />1050 hp
+| None
+| None
+| None
+| 20%
+| 
+|-
+| link=Belt of Hunger
+| Belt of Hunger
+|
+| Reduces hunger loss by 40%.
+| 8 days
+| +2/min
+| None
+| None
+| None
+| 
+|-
+| link=Blubber Suit
+| Blubber Suit
+| 24px
+| Provides 100% protection against wetness.
+| 3 days
+| None
+| 240
+| None
+| 100%
+| 
+|-
+| link=Brain of Thought
+| Brain of Thought
+| 24px
+| Prototyping without Crafting Stations.
+| 4 uses
+| None
+| None
+| None
+| None
+| 
+|-
+| link=Breezy Vest
+| Breezy Vest
+|
+| N/A
+| 15 days
+| +2/min
+| 60
+| None
+| 20%
+| 
+|-
+| link=Bush Hat
+| Bush Hat
+|
+| Hides the player.
+| Infinite
+| None
+| None
+| None
+| None
+| 
+|-
+| link=Captain Hat
+| Captain Hat
+| 24px
+| Boat loses durability slower.
+| 2 days
+| None
+| None
+| None
+| None
+| 
+|-
+| link=Cat Cap
+| Cat Cap
+| 24px
+| N/A
+| 10 days
+| +3.3/min
+| 60
+| None
+| None
+| 
+|-
+| link=Chirpy Scarf
+| Chirpy Scarf
+| 
+| N/A
+| 5 days
+| +2/min
+| None
+| 120
+| None
+| 
+|-
+| link=Chirpy Cloak
+| Chirpy Cloak
+| 
+| N/A
+| 5 days
+| +2/min
+| None
+| 240
+| None
+| 
+|-
+| link=Chirpy Capelet
+| Chirpy Capelet
+| 
+| N/A
+| 5 days
+| +2/min
+| None
+| 240
+| None
+| 
+|-
+| link=Clever Disguise
+| Clever Disguise<br>link=Wurt|24px
+| 24px
+| A player is considered a Merm by other Mobs.
+| 15 days
+| None
+| None
+| None
+| None
+| None
+|-
+| link=Cork Candle Hat
+| Cork Candle Hat
+| 24px
+| Provides light while worn.
+| 2 min
+| None
+| None
+| None
+| 20%
+| 
+|-
+| link=Dapper Vest
+| Dapper Vest
+|
+| N/A
+| 10 days
+| +3.3/min
+| 60
+| None
+| None
+| 
+|-
+| link=Desert Goggles
+| Desert Goggles
+| 24px
+| Protect from Sandstorms.
+| 10 days
+| +3.3/min
+| None
+| 120
+| 20%
+| 
+|-
+| link=Dumbrella
+| Dumbrella
+| 24px
+| Insulates from Lightning.
+| 12 days
+| None
+| None
+| 240
+| 100%
+| 
+|-
+| link=Enlightened Crown
+| Enlightened Crown
+| 24px
+| Provides light while worn (while Sanity is above 85%).<br>Summons Minor Gestalts on hit at cost of 1 Sanity per hit (while Sanity is above 85%).<br>Prevent natural Gestalt from attacking wearer.
+| Infinite
+| +10/min<br>-1/hit (while Sanity is above 85%)
+| None
+| None
+| None
+| 
+|-
+| link=Eyebrella
+| Eyebrella
+| 20px
+| Insulates from Lightning.
+| 9 days
+| None
+| None
+| 240
+| 100%
+| 
+|-
+| link=Fashion Goggles
+| Fashion Goggles
+| 24px
+| N/A
+| 10 days
+| +3.3/min
+| None
+| None
+| None
+| 
+|-
+| link=Fashion Melon
+| Fashion Melon
+| 24px24px
+| Increases Wetness (up to 33).
+| 3 days
+| -2/min
+| None
+| 55°C in 24px but not 24px  
+120  
+| 20%
+| 
+|-
+| link=Feather Hat
+| Feather Hat
+|
+| Attracts Birds.
+| 8 days
+| +2/min
+| None
+| None
+| None
+| 
+|-
+| link=Floral Shirt
+| Floral Shirt
+| 24px24px
+| N/A
+| 15 days
+| +3.3/min
+| None
+| 240
+| None
+| 
+|-
+| link=Funcaplink=Funcaplink=Funcap
+| Funcap
+| 24px
+| Slows Hunger loss by 25% and spawns Mushroom Spores.
+| 6 days
+| None
+| None
+| 60
+| 20%
+| 
+|-
+| link=Gardeneer Hat
+| Gardeneer Hat
+| 
+| Allow players to research Farm Plant and know if they are stressed.<br> Player can check their Plant Registry
+| Infinite
+| None
+| None
+| 60
+| None
+| 
+|-
+| link=Garland
+| Garland
+|
+| N/A
+| 6 days
+| +1.33/min<br>(-1.33/min link=Wurt|24px)
+| None
+| None
+| None
+| None
+|-
+| link=Gas Mask
+| Gas Mask
+| 24px
+| Protects the player from toxic gas.
+| 3 days
+| -10/min
+| None
+| None
+| None
+| 
+|-
+| link=Hibearnation Vest
+| Hibearnation Vest
+| 24px
+| Slows Hunger loss by 25%.
+| 7 days
+| +4.4/min
+| 240
+| None
+| None
+| 
+|-
+| link=Miner Hat
+| Miner Hat
+|
+| Provides light while worn.
+| 7 min 48 sec
+| None
+| None
+| None
+| 20%
+| 
+|-
+| link=Moggles
+| Moggles
+| 24px
+| Grants Nightvision.
+| 12 min
+| None
+| None
+| None
+| None
+| 
+|-
+| link=Lucky Beastlink=Lucky Beastlink=Lucky Beast
+| Lucky Beast
+| 24px
+| Restores sanity over time when worn and dancing.
+| 1 day
+| None
+| None
+| None
+| None
+|     
+|-
+| link=Lucky Hat
+| Lucky Hat<br>link=Woodlegs|24px
+| 24px
+| Periodically creates a new X Marks the Spot
+| 10 days
+| None
+| None
+| None
+| None
+| None
+|-
+| link=Ice Cube
+| Ice Cube
+| 24px24px
+| Slows by 10% and increases Wetness (up to 50).
+| 4 days
+| None
+| None
+| 40°C
+| None
+| 
+|-
+| link=Particulate Purifier
+| Particulate Purifier
+| 24px
+| Protects the player from Poisonous Gas.
+| 10 days
+| None
+| None
+| None
+| None
+| 
+|-
+| link=Pinetree Pioneer Hat
+| Pinetree Pioneer Hat<br>link=Walter|24px
+| 24px
+| Halves Walter's sanity loss when losing health.
+| 10 days
+| +2/min
+| None
+| 60
+| 20%
+| None
+|-
+| link=Pirate Hat
+| Pirate Hat
+| 24px
+| Increases Map reveal range while sailing by 25%.
+| 2 days
+| +2/min
+| None
+| None
+| 20%
+| 
+|-
+| link=Pith Hat
+| Pith Hat
+| 24px
+| Prevents slowdown from Fog when body slot items equipped.
+| 8 days
+| +2/min
+| None
+| None
+| 50%
+| 
+|-
+| link=Premier Gardeneer Hat
+| Premier Gardeneer Hat
+| 
+| Allow players to research Farm Plant and know their source of stress plus see Nutrient in soil. <br> Player can check their Plant Registry
+| Infinite
+| None
+| None
+| 60
+| None
+| 
+|-
+| link=Puffy Vest
+| Puffy Vest
+| 
+| N/A
+| 15 days
+| +2/min
+| 240
+| None
+| None
+| 
+|-
+| link=Rabbit Earmuffs
+| Rabbit Earmuffs
+| 
+| N/A
+| 5 days
+| None
+| 60
+| None
+| None
+| <br>(None )
+|-
+| link=Rain Coat
+| Rain Coat
+| 24px
+| Insulates from Lightning.
+| 10 days
+| None
+| 60
+| None
+| 100%
+| 
+|-
+| link=Rain Hat
+| Rain Hat
+| 24px
+| Insulates from Lightning.
+| 10 days
+| None
+| None
+| None
+| 70%
+| 
+|-
+| link=Seawreath
+| Seawreath
+| 24px
+| N/A
+| 6 days
+| -1.33/min<br>(+1.33/min link=Wurt|24px)
+| None
+| None
+| 70%
+| None
+|-
+| link=Shamlet Mask
+| Shamlet Mask<br>link=Webber|24px
+| 24px
+| Webber is considered a Pig by other Mobs.
+| Infinite
+| None
+| None
+| None
+| None
+| None
+|-
+| link=Shark Tooth Crown
+| Shark Tooth Crown
+| 24px
+| N/A
+| 9 days
+| +6.6/min (only on Boats)
+| None
+| None
+| None
+| 
+|-
+| link=Sleek Hat
+| Sleek Hat
+| 24px
+| 25% faster movement speed and medium Wind resistance.
+| 3 days
+| +2/min
+| None
+| None
+| None
+| 
+|-
+| link=Snakeskin Hatlink=Snakeskin Hat
+| Snakeskin Hat
+| 24px24px
+| Insulates from Lightning and Jellyfish electrocution.
+| 8 days
+| None
+| 60
+| None
+| 70%
+| 
+|-
+| link=Snakeskin Jacketlink=Snakeskin Jacket
+| Snakeskin Jacket
+| 24px24px
+| Insulates from Lightning and Jellyfish electrocution.
+| 8 days
+| None
+| 60
+| None
+| 70%
+| 
+|-
+| link=Spiderhat
+| Spiderhat
+| 
+| Control Spiders.
+| 2 min
+| -2/min
+| None
+| None
+| 20%
+| 
+|-
+| link=Straw Hat
+| Straw Hat
+|
+| N/A
+| Infinite<br />5 days (DLC)
+| None
+| None
+| 60
+| 20%
+| 
+|-
+| link=Summer Frest
+| Summer Frest
+| 24px24px
+| N/A
+| 8 days
+| +2/min
+| None
+| 120
+| 20%
+| 
+|-
+| link=Swashy Hat
+| Swashy Hat
+| 24px
+| It allows the player to "sneak" around normally hostile mobs without being attacked.
+| 1 Day
+| +2/min
+| None
+| None
+| None
+|
+|-
+| link=Tam o' Shanter
+| Tam o' Shanter
+|
+| N/A
+| 25 Days
+| +6.7/min
+| 120
+| None
+| None
+|
+|-
+| link=Tar Suit
+| Tar Suit
+| 24px
+| N/A
+| 1 day
+| None
+| None
+| None
+| 100%
+| 
+|-
+| link=Thunderhat
+| Thunderhat
+| 24px
+| Acts as a lightning rod.
+| 4 days or 10 lightning strikes
+| None
+| None
+| None
+| 100%
+| 
+|-
+| link=Top Hat
+| Top Hat
+|
+| N/A
+| 8 days
+| +3.3/min
+| None
+| None
+| 20%
+| 
+|-
+| link=Windbreaker
+| Windbreaker
+| 24px
+| Prevents from being slowed by the Wind.
+| 15 days
+| +2/min
+| None
+| None
+| 20%
+| 
+|-
+| link=Winter Hat
+| Winter Hat
+| 
+| N/A
+| 10 days
+| +1.33/min
+| 120
+| None
+| None
+| 
+|}
+
+Category:Equipable Items
+Category:Gameplay
+Category:Items
+Category:Limited use

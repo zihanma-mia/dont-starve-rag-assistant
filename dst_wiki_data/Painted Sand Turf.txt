@@ -1,0 +1,20 @@
+# Painted Sand Turf
+
+)}}
+
+'''Painted Sand Turf''' is a Turf Item exclusive to the ''Hamlet'' DLC. Like other Turfs, it can be placed on any bare ground tile or used as fuel. It spawns naturally in the Painted Biome and can be acquired with a Pitchfork.
+
+When placed on the Surface World covering a large enough area, Crows and Kingfishers are the only Birds that will spawn and land on these turfs. In the ''Shipwrecked'' DLC, Floods can start on this turf.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Painted Sand Turf Texture.png|Painted Sand Turf texture.
+</gallery>
+
+
+vi:Painted Sand Turf
+ru:Цветной песчаный дёрн
+Category:Fuel
+Category:Non-Renewable
+Category:Naturally Spawning Objects
+Category:Flammable Objects

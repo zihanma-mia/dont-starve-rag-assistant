@@ -1,0 +1,135 @@
+# Mandrake
+
+Mob 
+
+|drops = 
+|specialAbility = Follows the player when picked at dusk/night.
+|spawnCode = "mandrake_active"<br>"mandrake_planted"
+}}
+<tabber>
+Planted=
+
+|-|Active=
+
+</tabber>
+A '''Mandrake''' is a very rare, passive Mob found in Grasslands. They are very useful, and on average only 2-5 Mandrakes will spawn per World.  Mandrakes cannot be farmed and there is a limited number of them in a world.  They often spawn together in the same area, so finding one will usually result in finding them all.
+
+When picked during the day, a Mandrake will die instantly and can be obtained as an item.  When picked at dusk or night (or when underground), it will turn into a living Mandrake, following the player around (through Wormholes as well) and constantly making noise until morning. Like Pigs, they will back away when the player gets too close. If the Mandrake is attacked, it will run away from the player indefinitely. Once it becomes daytime, the Mandrake will root itself back into the ground.
+
+With normal damage modifiers, it takes one hit from a Spear to kill a Mandrake (any version of an Axe or Pickaxe will do the same).
+
+ '''Don't Starve'''
+
+In ''Don't Starve'', Mandrakes can also be found in the Caves, what makes them renewable by using the Seed of Ruin for caves regeneration.
+
+ '''Shipwrecked'''
+
+In the ''Shipwrecked'' DLC, Mandrakes can be found in the Meadow Biome. They are renewable by using a Trawl Net to obtain a Pan Flute, then using a Deconstruction Staff to dismantle it.
+
+ '''Hamlet'''
+
+In the ''Hamlet'' DLC, Mandrakes can be found in the Deep Rainforest Biome near Mandrake Hills. Mandrakes also can be bought in 'The Sty' Oddities Emporium for 50 Oincs, which makes them renewable.
+
+ '''Don't Starve Together'''
+
+In ''Don't Starve Together'', Mandrakes can only be found in the grasslands part of the Mandrake Forest. The Loot Stash has a 20% chance to yield a dead Mandrake, thus making them renewable since the Loot Stash respawns every Winter, but they are still one of the most limited-availability items in the game.
+
+ Item 
+<br>()
+|soldBy =  ( &times;50) 
+|spawnCode1  = "mandrake"
+|spawnCode2  = "cookedmandrake"}}
+
+A '''Mandrake''' is a food item that can be obtained by killing an alive Mandrake or by picking a planted Mandrake. 
+
+Eating a raw Mandrake, restores 60  and 75 .
+
+Eating a '''Cooked Mandrake''' restores 100  and 150 .
+
+Both, Mandrake and Cooked Mandrake do not spoil.
+
+Werepigs and Gobblers will eat raw and cooked Mandrakes left on the ground. Pigs and Pengulls will only eat Cooked Mandrakes. Pigs and Werepigs will also produce Manure (as they would with other Vegetable) if they eat a Mandrake.
+
+ Sleeping Effect 
+<hr>
+Eating a raw or Cooked Mandrake will cause nearby mobs (and in most cases also the player) to sleep, no matter if eaten by the player or a mob. This also applies to cooking a raw Mandrake. There are some differences between the singleplayer and multiplayer game, which are explained in more detail in the following sections.
+
+ '''Don't Starve'''
+
+In ''Don't Starve'', nearby mobs will sleep for 10 seconds after a raw Mandrake is eaten, but the player will stay awake. When a Mandrake gets cooked, the player and all nearby mobs will sleep until the beginning of the next cycle of the day, skipping this cycle. When a Cooked Mandrake is eaten, the player and all nearby mobs will sleep until the beginning of the next day, skipping the day.
+
+Gobblers and Werepigs will also eat planted Mandrakes (also Bearger in ).
+
+ '''Don't Starve Together'''
+
+In ''Don't Starve Together'', after a Mandrake is eaten or cooked, the player and all nearby players and mobs within a radius of 15m (25m when eating a Cooked Mandrake) will sleep for 10 seconds. As characters have a long yawn animation before falling asleep, mobs will wake up earlier. Additionaly, after waking up, characters will receive grogginess for a few seconds.
+
+Unlike in Don't Starve, no mob will eat planted Mandrakes.
+
+  Usage 
+<hr>
+Mandrakes are required for making Pan Flutes which in turn are critical for fighting bosses like Bee Queen and Dragonfly.  Mandrakes *can* be eaten raw, or cooked, or made into Mandrake Soup, but this should generally only be done when when playing solo and the alternative is death.  Flutes put Mobs to sleep while leaving the player awake to attack them or flee to safety.  Each flute can be used 10 times (or 9 times before using a Deconstruction Staff on it and re-crafting it), whereas cooking or eating a mandrake puts ''the player'' and nearby mobs to sleep only once.
+
+Flutes can be used to tend Farm Plants, though a One-man Band is more efficient (and much more renewable) for this purpose.  For mob sleep without a Pan Flute, consider a Stuffed Night Cap instead of a mandrake.  For personal sleep, try a Tent, Bed Roll, or Moon Shroom.  For raw calories, eat a Pumpkin.  For Hunger with a Crock Pot, make Tall Scotch Eggs or Meaty Stew.
+
+
+
+
+
+
+  Tips 
+
+* Since Mandrakes are extremely fast creatures and will keep their distance from the player even if they follow them, it's recommended to only pick them during the day if this is the item the player wants. If one is picked at dusk while the player has no weapons, it is best to let it replant itself in the morning because punching the Mandrake will cause it to run away from the player, where it might be killed and eaten by something else.
+* When picking a planted Mandrake during Dusk or Night, the player can try to force attack it by clicking on the Mandrake with the mouse while holding the force attack key.
+* A Mandrake can be rather easily killed by spiders, which will also not eat it, making it a feasable way of harvesting a Mandrake at all times of the day (or getting rid of their annoyance).
+* A riled-up Abigail will not attack a live mandrake.
+* Changing settings so that mandrakes are set to lots allows the player to obtain many mandrakes. Because cooking and eating them each set the time forward one day, they can be used to unlock all the characters quickly.
+
+  Trivia 
+
+* The Mandrake (raw and cooked) is one of the few foods in the game that do not spoil, along with raw/hatching Tallbird Eggs, Guardian's Horn, and Deerclops Eyeball. However, Mandrake Soup will still spoil.
+* Ghosts will often float above Mandrakes.
+* There is a [https://web.archive.org/web/20150315152837/http://www.dontstarvegame.com/science/mandrake/meep.html page] on the Klei website that is nothing more than multiple looping gifs of hopping Mandrakes along with looping audio of the "meep" sound they make.
+* The Mandrake, ''Mandragora officinarum'' as per Wickerbottom's identification, is a real-life plant that has roots in European folklore. Its roots can bear a vaguely human shape and were said to scream when uprooted. The sleep effect caused by cooking and eating Mandrakes is based on the myth that those who hear the scream of a mandrake die, which itself is based around the fact that the real plant can cause unconsciousness when eaten in sufficient quantities.
+
+  Bugs 
+
+* Even though Mandrakes are flammable, they will not turn into Ashes when killed with a Fire Dart.
+* (PC) When the player picks up a Mandrake using the Spacebar, the Mandrake can be planted again, but if the player tries to pick the Mandrake when it has been replanted, the character will start to shake out of control upon attempting and will be unable to interact with the Mandrake again.
+* (PC) Mandrakes spawned into the player's inventory can be replanted when 'dropped' on the ground. Stacks of Mandrakes will be replanted as if there is only one, and when picked at dusk or night, only one Mandrake will actually follow the player. If killed, a stack of however many Mandrakes was originally spawned will be the number the player receives.
+* If a Mandrake runs into a Tooth Trap, the game may crash.
+* In , sometimes a Mandrake can follow the player into the Ocean, essentially walking on water. At daybreak, it will plant itself in the water.
+* Mandrakes in the player's inventory can sometimes be lost when using the Seaworthy to cross over to SW.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+different mandrakes.png|Dead, planted, and recently deceased Mandrakes.
+Mandrakes Jumping.png|Two hopping Mandrakes.
+Mandrake in cave.jpg|A Mandrake found underground.
+full gang.png|Three mandrakes following Wilson.
+Mandrake mid-hop.jpg|A Mandrake mid-hop.
+Eating Mandrake can sometimes save lives..png|Hounds asleep due to eating Mandrakes.
+Mandrake_Photoshoot_Drawing.jpg|A drawing of Wendy and Webber taking pictures of a live Mandrake from ''Rhymes With Play''.
+Mandrake Plush.jpg|A Mandrake plush.
+Mandrake Figure.jpg|The Mandrake is a mystery accessory for the Blind Box Figures.
+</gallery>
+
+
+
+
+de:Alraune
+ru:Мандрагора
+pl:Mandragora (stworzenie)
+vi:Nhân Sâm
+Category:Flammable Objects
+Category:Followers
+Category:Healing
+Category:Items
+Category:Mobs
+Category:Plants
+Category:Passive Creatures
+Category:Surface Creatures
+Category:Mob Dropped Items
+Category:Nocturnals
+Category:Naturally Spawning Objects

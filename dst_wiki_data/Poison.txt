@@ -1,0 +1,74 @@
+# Poison
+
+'''Poison''' is a new mechanic found in the ''Shipwrecked'' DLC. If a player Character is hit by a Mob or an environmental hazard that has a naturally poisonous attack they will become poisoned. When a character is poisoned, they will slowly lose health and sanity. The poison will theoretically wear off after 3 game days, but multiple users have experienced it lasting 5-6 game days. The effects of poison can be cured by consuming an Anti Venom. Poison can also be cured by using a Venom Gland, however, the gland will deal up to 75 poison damage when used, but it will not kill the player character. If the player character has less than 80 health, the damage of the gland is reduced to leave 5 health after consumption.thumb|A [[Crabbit suffering from venom.]] The effect of poisoning will progressively worsen over time. Initially, poison will deal 1 damage every 10 seconds for the duration of a day. Over the next 2 days, poison will deal increasing amounts of damage, and more frequently. As the damage increases, the poison effect in the UI will become more pronounced. The sanity is lost at a rate of 6 per minute, and will not increase over time. While poisoned, player characters will gain a -0.2 hunger drain modifier, meaning characters with default hunger drain will get hungry 20% ''slower''. Following table describes the increase of the poison effect over time:
+{| class="wikitable" style="text-align:center;"
+|-
+! Time since poisoning
+! Poison Damage
+! Damage interval
+|-
+| < 1 day     ||1  ||10 seconds
+|-
+| < 1.75 days ||1.5||10 seconds
+|-
+| < 2.25 days ||2  ||10 seconds
+|-
+| < 2.7 days  ||2.5||9 seconds
+|-
+| < 2.9 days  ||3  ||7 seconds
+|-
+| >= 2.9 days ||4  ||5 seconds
+|}
+
+When fighting poisonous enemies, wearing a Seashell Suit or a Horned Helmet will prevent poisoning through physical contact, and wearing a Particulate Purifier will prevent poisoning through gas attacks. WX-78 is immune to poison, therefore they do not require additional protection.
+
+Poison can also affect Mobs, which reduces their damage and movement speed by 25%, and increases their attack period by 25% (in other words, they attack 20% less frequently). Some Mobs are naturally immune to poison. It should be taken into account that upon a poisoned creature dying, all food items will instead be dropped at half freshness making them stale on drop. Poison lasts 120 seconds for Mobs, after which the poison will wear off.
+
+  Hamlet
+The ''Hamlet'' DLC also includes this mechanic. There are two new ways to get poisoned: Eating poisonous Food such as a Tuber and being attacked by a Scorpion with its sting. Besides, there are also three new ways to cure poison: Giving treasures to the Wishing Well, eating Magic Water and using Poison Balm which is exclusive to Wormwood.
+
+Causes
+{| class="wikitable sortable" style="text-align:center; font-weight: bold; width: 100%"
+|-
+! scope="col" style="text-align:center;" | Mob
+! scope="col" style="text-align:center;" | Name
+! scope="col" style="text-align:center;" | Attack type
+! scope="col" style="text-align:center;" | Required Protection
+! scope="col" style="text-align:center;" | DLC
+|-
+|||Poisonous Hole||Gas|| or ||
+|-
+|||Poison Mosquito||Physical|| or ||
+|-
+|||Poison Snake||Physical|| or ||
+|-
+|||Spider Warrior||Physical|| or ||
+|-
+|||Stink Ray||Gas|| or ||
+|-
+|||Yellow Crocodog||Physical|| or ||
+|-
+|||Scorpion||Physical|| or ||
+|-
+|||Poison Dartfrog Legs,<br />raw or cooked||Alimentary||None Available||
+|-
+|||Tuber,<br />raw or cooked||Alimentary||None Available||
+|}
+
+ Trivia
+* Out of the six poisonous creatures, only the poisonous Spider Warrior and Scorpion can be inflicted with Poison.
+* Prior to the ''Hang Ten'' update, food drops from poisoned mobs lost all their freshness instantly, making them Rot.
+* Before the ''Seas the Day'' update, characters would remain poisoned indefinitely until an Anti Venom was applied.
+* Regardless of being immune to poison damage, WX-78 still gets a visual effect from being poisoned.
+* The total poison damage is 289.54 over 3 days, which can kill any Character (except Wolfgang) without healing.
+
+ Bugs
+* Eating Poison Dartfrog Legs or Tubers while wearing Seashell Suit or Horned Helmet won't poison the player.
+
+
+vi:Độc
+Category:Venomous
+Category:Gameplay
+Category:Health Loss
+Category:Sanity Loss
+Category:Hamlet

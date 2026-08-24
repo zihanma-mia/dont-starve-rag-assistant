@@ -1,0 +1,73 @@
+# Communal Kelp Dish
+
+__TOC__
+ Communal Kelp Dish 
+)
+|filter = 
+|skill = 
+|perk = 
+*Increases the respawn rate of nearby Merms.
+*Feeds and gathers nearby Merms.
+|dst = 1
+|spawnCode = "offering_pot"
+|scrapbook = Speeds up the respawning of Merm in Craftsmerm Houses, Merm Flort-ifications and Leaky Shacks.<br><br>Can be used to call nearby merm to come eat the kelp and follow the Merm who summoned them.
+}}
+<tabber>
+Empty=
+
+|-|Some Kelp=
+
+|-|Full=
+
+</tabber>
+The '''Communal Kelp Dish''' is a character-specific structure exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Wurt with 2 Boards and 2 Cut Reeds after mastering the Community Feeder I skill. The Communal Kelp Dish can only be build on Marsh Turf.
+
+  Usage 
+
+A Communal Kelp Dish increases the respawn rate of Merms for all Craftsmerm Houses and Merm Flort-ifications within a 7m radius depending on the amount of Kelp Fronds. Up to 4 Kelp Fronds can be placed in it and each of them will make Merms respawn faster by 8% up to a maximum of 32%. Wurt can interact with the Communal Kelp Dish to gather all nearby Merms. Each Merm will eat 1 Kelp Fronds from it and start following Wurt.
+
+The Communal Kelp Dish can only be filled by Wurt or players wearing a Clever Disguise.
+
+
+Superior Communal Kelp Dish
+)
+|filter = 
+|skill = 
+|perk = 
+*Increases the respawn rate of nearby Merms.
+*Feeds and gathers nearby Merms.
+|dst = 1
+|spawnCode = "offering_pot_upgraded"
+|scrapbook = Speeds up the respawning of Merm in Craftsmerm Houses, Merm Flort-ifications and Leaky Shacks.<br><br>Can be used to call nearby merm to come eat the kelp and follow the Merm who summoned them.
+}}
+<tabber>
+Empty=
+
+|-|Some Kelp=
+
+|-|Full=
+
+</tabber>
+The '''Superior Communal Kelp Dish''' is a character-specific structure exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Wurt with 3 Boards, 3 Cut Reeds, and 1 Tentacle Spot after mastering the Community Feeder II skill. The Superior Communal Kelp Dish can only be build on Marsh Turf.
+
+  Usage 
+
+A Superior Communal Kelp Dish increases the respawn rate of Merms for all Craftsmerm Houses and Merm Flort-ifications within a 7m radius depending on the amount of Kelp Fronds. Up to 6 Kelp Fronds can be placed in it and each of them will make Merms respawn faster by 8% up to a maximum of 48%. Wurt can interact with the Superior Communal Kelp Dish to gather all nearby Merms. Each Merm will eat 1 Kelp Fronds from it and start following Wurt.
+
+The Superior Communal Kelp Dish can only be filled by Wurt or players wearing a Clever Disguise.
+
+
+  Trivia 
+
+* The Communal Kelp Dish and Superior Communal Kelp Dish were added in the ''Skill Spotlight: Wurt & Winona'' update.
+
+  Gallery 
+
+<gallery>
+Communal Kelp Dish Burnt.png|A burnt Communal Kelp Dish.
+Superior Communal Kelp Dish Burnt.png|A burnt Superior Communal Kelp Dish.
+</gallery>
+
+
+Category:Character-Specific
+Category:Flammable Objects

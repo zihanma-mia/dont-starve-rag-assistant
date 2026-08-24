@@ -1,0 +1,24 @@
+# Mossy Turf
+
+)}}
+
+
+'''Mossy Turf''' is a Turf Item exclusive to the ''Hamlet'' DLC, spawning in the Suburbs Biome. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+When placed on the Surface World covering a large enough area, Redbirds, Crows and Pigeons are the only Birds that will spawn and land on these turfs.
+
+In SW, Puddles can spawn on this turf.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Mossy Turf Texture.png|Mossy Turf texture.
+Mossy Turf Terrain.jpg|Wilson standing on placed Mossy Turf.
+Mossy Turf Map.jpg|Mossy Turf as seen on the Map.
+</gallery>
+
+
+vi:Mossy Turf
+Category:Fuel
+Category:Non-Renewable
+Category:Flammable Objects
+Category:Naturally Spawning Objects

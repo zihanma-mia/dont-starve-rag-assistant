@@ -1,0 +1,32 @@
+# Guardian's Horn
+
+|stack = Does not stack <br>10 
+|hungerRestored = 75
+|spoil = Does not spoil
+|hpRestored = 60
+|sanityRestored = -15
+|spawnCode = "minotaurhorn"
+}}
+
+The '''Guardian's Horn''' is an Item dropped by Ancient Guardian, which is found in the Ruins. The horn can be used to craft a Houndius Shootius.
+
+It is similar to the Deerclops Eyeball: it does not spoil, drains the same amount of Sanity when eaten, restores the same amount of Health and Hunger when eaten, and is dropped by a boss mob.
+
+As it is a Meat item, Pigs and Spiders will try to eat a Guardian's Horn, and Bunnymen will be hostile to players carrying it in their inventory.
+
+  Usage 
+
+
+
+  Trivia 
+
+* With the ''Scrappy Scavengers'' update, the Guardian's Horn became stackable in ''Don't Starve Together''.
+
+
+
+vi:Sừng Quản Thần
+Category:Food
+Category:Sanity Loss
+Category:Meats
+Category:Boss Dropped Items
+Category:Healing

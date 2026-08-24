@@ -1,0 +1,49 @@
+# Water Balloon
+
+|ingredient1 = Mosquito Sack
+|multiplier1 = 2
+|ingredient2 = Ice
+|multiplier2 = 1
+|numtogive = 4
+|durability = 1 use
+|perk = Puts out fires.
+Causes wetness
+|stack = 20
+|spawnCode = "waterballoon"}}
+
+The '''Water Balloon''' is a craftable Item exclusive to ''Don't Starve Together''. It can be used to extinguish Fires by throwing it at the fire. It can be crafted with a Science Machine using 2 Mosquito Sacks and 1 Ice, which gives the player 4 water balloons. Alternatively, mosquito sacks can be filled at Ponds, however this only yields a single water balloon.
+
+In addition to putting out fires in a small area, it also protects objects from catching fire for 30 seconds, subtracts 5 degrees from players' temperatures, and adds 20 Wetness. However, only the players and the Dragonfly can get wetness from water balloons. If a player is 100% waterproof the water balloon won't burst upon contact and will simply roll away, essentially wasting it.
+
+  Usage
+
+
+  Tips
+* Water Balloons can also be useful when fighting the Dragonfly, since players can throw them at themselves and at others players to cool them down and extinguish them if they are hit by Lavae.
+* Water Balloons are also very useful when used in conjunction with a Morning Star, Electric Darts, or Volt Goat Chaud-Froid.
+* In PvP, getting these early is very effective against WX-78.
+* Water balloons can be used to moisturize farm soil.
+
+  Trivia
+* Because they add wetness (which can cause freezing and insanity) and can be used to extinguish fires at night, Water Balloons could be used to kill other players even outside of PvP.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Water Balloon Wilson.png|Wilson with a Water Balloon equipped.
+On floor.png|A dropped Water Balloon.
+Screen Shot 2015-04-25 at 9.00.22 PM.png|Wendy and Wigfrid throwing Water Balloons at each other. Notice the "Toss" option.
+</gallery>
+
+
+__NOTOC__
+
+fr:Ballon d'eau
+es:Globo de agua
+vi:Bóng Nước
+Category:Items
+Category:Craftable Items
+Category:Weapons Filter
+Category:Limited use
+Category:Non-Flammable
+Category:Science
+Category:Equipable Items

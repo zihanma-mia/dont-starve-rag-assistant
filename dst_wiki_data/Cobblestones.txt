@@ -1,0 +1,79 @@
+# Cobblestones
+
+|ingredient1 = Rocky Turf
+|multiplier1 = 1
+|ingredient2 = Boards
+|multiplier2 = 1 <br> ×1 
+|multiplier3=1 <br> ×1  ×2 
+|numtogive = 1 <br>4 
+|stack = 20
+|description = Build your own road to nowhere.
+|perk = 30% faster movement.
+|burnTime = 90/45 sec <br>15/7.5 sec 
+|scrapbook = Can be placed on dirt ground to change the type of ground.
+|spawnCode = "turf_road"
+}}
+
+'''Cobblestones''' are a craftable Turf Item found in the Structures Tab. They require 1 Rocky Turf and 1 Board to craft and an Alchemy Engine to prototype. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Cobblestones allow players to lay down their own Roads. Similar to natural Roads, they will speed up the player by 30%. Unlike natural Roads, Cobblestones can be moved using the Pitchfork. Small patches of it can be found in Mosaic biomes.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Pine Cones, and Birchnuts can't be planted on these Turfs, unless they were planted before the Turfs were placed. It will also stop the Lureplants' Eyeplants from spawning.
+
+When placed on the Surface World covering a large enough area, Crows are the only Birds that will spawn and land on these turfs.
+
+  Shipwrecked 
+
+In the ''Shipwrecked'' DLC, the crafting recipe for Cobblestone requires Magma Turf instead of Rocky Turf. During Monsoon Season, this Turf will not spawn Puddles. Expanding Puddles can still flood this Turf, however.
+
+When placed on the Surface World covering a large enough area, Toucans are the only Birds that will spawn and land on these turfs. During Hurricane Season, there are no birds that spawn and land on these turfs.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Cobblestone turf is crafted in sets of 4 which require 1 Cut Stone, and 2 Flint to craft and an Alchemy Engine to prototype. It is found in the Decorations filter.
+
+ Brick Flooring 
+
+()
+|filter = 
+|numtogive = 4
+|stack = 20
+|perk = 30% faster movement.
+|burnTime = 15/7.5 sec
+|dst = 1
+|scrapbook = Can be placed on dirt ground to change the type of ground.
+|spawnCode = "turf_cotl_brick"
+}}
+
+'''Brick Flooring''' is a craftable Turf Item exclusive to ''Don't Starve Together'', introduced in the ''Cult of the Lamb Crossover'' update. Its rare Blueprint can be obtained by contributing a Red Crown to the Antlion. It is crafted with 1 Cut Stone and 2 Flint, producing 4 turf items.
+
+Like the Cobblestones turf the Brick Flooring is providing a 30% speed boost.
+
+
+  Trivia 
+
+* Before the introduction of Stone Road Turf in the ''Hamlet'' DLC, Cobblestones were the only craftable Turf that provides a faster movement speed.
+* Before Cobblestones were implemented, players were able to dig up Road Turf.
+*  Brick Flooring was added in the ''Cult of the Lamb Crossover'' update.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Cobblestones Texture.png|Cobblestones texture.
+Cobblestone.jpg|A patch of player-placed Cobblestones.
+</gallery>
+
+
+
+es:Adoquines
+Category:Science
+Category:Turf Items
+Category:Structures Tab
+Category:Decorations Filter
+Category:Fuel
+Category:Non-Renewable
+Category:Flammable Objects
+zh:Cobblestones
+Category:Speed Boost
+Category:Cult of the Lamb Crossover
+__NOTOC__

@@ -1,0 +1,44 @@
+# Royal Crown
+
+|sanityRestored = +4.4/min
+|stack = Does not stack
+|spawnCode = "pigcrownhat"
+|perk = Unlocks Wilba}}
+
+The '''Royal Crown''' is a Hat Item exclusive to the ''Hamlet'' DLC. It is dropped when the Queen Womant is killed and can be given to the Pig Queen in exchange for a Royal Gallery Key.
+
+To unlock Wilba, the player must give the crown to Queen Malfalfa. Wilba will disappear from her room and become unlocked. When worn, the Royal Crown restores 4.4  per minute for the player.
+
+  Tips 
+* Unlike most other items that passively restore sanity, the Royal Crown is unique in that it does so without being able to get worn out.
+* Since the Royal Crown is non-renewable and has an effect, it may be worth to give Blue Sow, Jeweled Truffle and Regal Scepter to the Pig Queen in order to obtain all gallery items. Or killing the queen afterwards.
+**Once Wilba is unlocked, the Royal Crown becomes more worth keeping. 
+
+ Usage
+
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Royal Crown Wilson.png|Wilson wearing a Royal Crown.
+Royal Crown Willow.png|Willow wearing a Royal Crown.
+Royal Crown Wolfgang.png|Wolfgang wearing a Royal Crown.
+Royal Crown Wendy.png|Wendy wearing a Royal Crown.
+Royal Crown WX-78.png|WX-78 wearing a Royal Crown.
+Royal Crown Wickerbottom.png|Wickerbottom wearing a Royal Crown.
+Royal Crown Woodie.png|Woodie wearing a Royal Crown.
+Royal Crown Wes.png|Wes wearing a Royal Crown.
+Royal Crown Maxwell.png|Maxwell wearing a Royal Crown.
+Royal Crown Wagstaff.png|Wagstaff wearing a Royal Crown.
+Royal Crown Wigfrid.png|Wigfrid wearing a Royal Crown.
+Royal Crown Webber.png|Webber wearing a Royal Crown.
+Royal Crown Walani.png|Walani wearing a Royal Crown.
+Royal Crown Warly.png|Warly wearing a Royal Crown.
+Royal Crown Wilbur.png|Wilbur wearing a Royal Crown.
+Royal Crown Woodlegs.png|Woodlegs wearing a Royal Crown.
+Royal Crown Wilba.png|Wilba wearing a Royal Crown.
+Royal Crown Wormwood.png|Wormwood wearing a Royal Crown.
+Royal Crown Wheeler.png|Wheeler wearing a Royal Crown.
+</gallery>
+
+
+Category:Hats

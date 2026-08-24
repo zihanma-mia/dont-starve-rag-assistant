@@ -1,0 +1,11 @@
+# Spooky Hole
+
+The '''Spooky Hole''' is a Structure exclusive to the ''Hamlet'' DLC. It is a large cavity present in the middle of every Cave Cleft.
+
+Although many of the examinations quotes would imply that it spawns Vampire Bats, the Spooky Hole has no known functionality and cannot be destroyed or interacted with in any way.
+
+
+vi:Hố Ma Quái
+Category:Naturally Spawning Objects
+Category:Indestructible Object
+Category:Non-Flammable

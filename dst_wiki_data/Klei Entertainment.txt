@@ -1,0 +1,232 @@
+# Klei Entertainment
+
+'''Klei Entertainment''' is an indie game development studio located in Vancouver, Canada. Klei Entertainment was formed in July 2005 by Jamie Cheng.
+
+
+
+Games developed by Klei Entertainment
+{| class="wikitable"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Title
+! colspan="10" | Platform(s)
+! rowspan="2" | Notes
+|-
+! style="width:3em; font-size:90%" | Linux
+! style="width:3em; font-size:90%" | Mac
+! style="width:3em; font-size:90%" | Win
+! style="width:3em; font-size:90%" | NDS
+! style="width:3em; font-size:90%" | Wii U
+! style="width:3em; font-size:90%" | Switch
+! style="width:3em; font-size:90%" | PS3
+! style="width:3em; font-size:90%" | PS4
+! style="width:3em; font-size:90%" | X360
+! style="width:3em; font-size:90%" | PSP
+|-
+| 2006
+| ''Eets''
+|  No
+|  Yes
+|  Yes
+|  No
+|  No
+|  No
+|  No
+|  No
+|  Yes
+|  Yes
+|
+|-
+| 2008
+| ''N+''
+|  No
+|  No
+|  No
+|  Yes
+|  No
+|  No
+|  No
+|  No
+|  Yes
+|  Yes
+|
+|-
+| 2010
+| ''Sugar Rush''
+|  No
+|  No
+|  Yes
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|  Cancelled
+|-
+| 2010
+| ''Shank''
+|  Yes
+|  Yes
+|  Yes
+|  No
+|  No
+|  No
+|  Yes
+|  No
+|  Yes
+|  No
+|
+|-
+| 2012
+| ''Shank 2''
+|  Yes
+|  Yes
+|  Yes
+|  No
+|  No
+|  No
+|  Yes
+|  No
+|  Yes
+|  No
+|
+|-
+| 2012
+| ''Mark of the Ninja''
+|  Yes
+|  Yes
+|  Yes
+|  No
+|  No
+|  Yes
+|  No
+|  No
+|  Yes
+|  No
+|
+|-
+| 2012
+| ''Torchlight II''
+|  No
+|  No
+|  Yes
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|  Cinematics only
+|-
+| 2013
+| ''Don't Starve''
+|  Yes
+|  Yes
+|  Yes
+|  No
+|  Yes
+|  Yes
+|  No
+|  Yes
+|  No
+|  No
+|Also on iOS
+|-
+| 2014
+| ''Eets Munchies''
+|  Yes
+|  Yes
+|  Yes
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|  Also on iOS
+|-
+| 2015
+| ''Invisible, Inc''
+|  Yes
+|  Yes
+|  Yes
+|  No
+|  No
+|  No
+|  No
+|  Yes
+|  No
+|  No
+|
+|-
+| 2015
+| ''Don't Starve Together''
+|  Yes
+|  Yes
+|  Yes
+|  No
+|  No
+|  Yes
+|  No
+|  Yes
+|  No
+|  No
+|
+|-
+| 2019
+| ''Hot Lava''
+|  Yes
+|  Yes
+|  Yes
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|
+|-
+| 2019
+| ''Oxygen Not Included''
+|  Yes
+|  Yes
+|  Yes
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|
+|-
+| 2021
+| ''Griftlands''
+|  No
+|  No
+|  Yes
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|  No
+|
+|}
+
+  Gallery 
+
+<gallery hideaddbutton="true">
+Klei Entertainment Studio Visit|A tour of the Klei studio by Electric Playground Network, published in 2015.
+Developer autographs1.png|An easter egg from one of the developers found in the game's files.
+Developer autographs2.png|An easter egg from one of the developers found in the game's files.
+</gallery>
+vi:Klei Entertainment
+Category:Supplemental material
+Category:Content

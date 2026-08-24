@@ -1,0 +1,25 @@
+# Obsidian Workbench
+
+The '''Obsidian Workbench''' is a naturally spawning Structure introduced in the ''Shipwrecked'' DLC. It is found inside the Volcano. It functions similarly to the Ancient Pseudoscience Station, and allows players to craft items from the Volcanic Tab while they are near the workbench. If the player is wearing a Brain of Thought, they can craft Volcanic items without being near the workbench.
+
+ Craftable Items 
+The following Items can be crafted at the Obsidian Workbench:
+
+<gallery columns="4" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Obsidian Machete.png|Obsidian Machete|link=Obsidian Machete
+Obsidian Axe.png|Obsidian Axe|link=Obsidian Axe
+Obsidian Spear.png|Obsidian Spear|link=Obsidian Spear
+Volcano Staff.png|Volcano Staff|link=Volcano Staff
+Obsidian Armor.png|Obsidian Armor|link=Obsidian Armor
+Obsidian Coconade.png|Obsidian Coconade|link=Obsidian Coconade
+Howling Conch.png|Howling Conch|link=Howling Conch
+Sail Stick.png|Sail Stick|link=Sail Stick
+</gallery>
+
+
+Category:Structures
+Category:Non-Renewable
+Category:Crafting Stations
+Category:Non-Flammable
+Category:Naturally Spawning Objects
+Category:Indestructible Object

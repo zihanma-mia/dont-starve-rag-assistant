@@ -1,0 +1,32 @@
+# Don't Starve Wiki
+
+<mainpage-leftcolumn-start />
+
+
+
+
+
+<mainpage-endcolumn/>
+
+<mainpage-rightcolumn-start />
+
+
+
+
+
+
+
+
+
+
+
+
+
+<mainpage-endcolumn/>
+
+__NOTOC__ 
+__NOEDITSECTION__
+
+de:es:fr:ja:it:ru:pl:pt:vi:zh:ko:th:
+Category:Don't Starve Wiki
+Category:Community

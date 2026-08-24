@@ -1,0 +1,20 @@
+# Poison Balm
+
+The '''Poison Balm''' is a character-exclusive item craftable only by Wormwood in the ''Hamlet'' DLC. It is found in the Green Thumb Tab and requires a Living Log and a Venom Gland to craft. Similar to the Anti Venom, it is used to remove the effects of Poison.
+
+Each Poison Balm can only be used once, and is consumed when used while not currently poisoned.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+RWP 241 Green Thumb Tab Concept Art.png|Concept art of Poison Balm (left center) from ''Rhymes With Play'' #241.
+</gallery>
+
+
+vi:Poison Balm
+Category:Items
+Category:Craftable Items
+Category:Character-Specific
+Category:Green Thumb Tab
+Category:Always Available
+Category:Non-Flammable
+Category:Hamlet

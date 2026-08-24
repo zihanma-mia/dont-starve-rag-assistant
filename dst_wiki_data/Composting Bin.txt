@@ -1,0 +1,58 @@
+# Composting Bin
+
+|tier = 2
+|spawnCode = "compostingbin"}}
+
+The '''Composting Bin''' is a Structure exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''. It is used to produce Compost.
+
+The Composting Bin accepts items that fall under two categories:
+{|class="article-table"
+! Category
+! Items
+|-
+|Wet
+| All Foods,       
+|-
+|Dry
+|            
+|}
+
+After a period of time, the Compost Bin consumes two items and produces Compost. If possible, it consumes one item from each category, otherwise it consumes two from the same category.
+
+The composting time depends on the current load of the compost bin: The more items, the quicker the composting is done. Composting time also depends on the ratio of wet and dry items. It is fastest when there is 50% of each category and slowest when there are only items of one category.
+
+{|class="article-table" style="text-align:center"
+|+ Next Compost Time
+! rowspan = 2 style="text-align:center" | Items Loaded
+! colspan = 2 style="text-align:center" | Time (days)
+|- 
+! Balanced
+! Unbalanced
+|-
+| 6
+| 0.56
+| 1.12
+|-
+| 4 - 5
+| 0.68
+| 1.36
+|-
+| 2 - 3
+| 0.8
+| 1.6
+|-
+| Total <br>(for 3 composts <br>without reload)
+| 2.04
+| 4.08
+|}
+
+  Tips 
+* For Rot, turning it into Compost and then burning it makes it more efficient.
+
+ Trivia 
+* The Composting Bin was introduced in the ''Reap What You Sow'' update.
+
+
+vi:Composting Bin
+Category:Return of Them
+Category:Food & Gardening Filter

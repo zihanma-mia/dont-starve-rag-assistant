@@ -1,0 +1,29 @@
+# Coat of Carrots
+
+|tier_text = 
+|spoil = 25 min
+|sanitybonus = +1.33/min
+|perk = *Makes Bunnyman loyal to the player. 
+*Hides carried meat items from Bunnymen.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "armor_carrotlure"
+|scrapbook = Bunnymen are drawn to its alluring scent, powerful enough to mask the musk of meats.
+}}
+
+'''Coat of Carrots''' is a craftable item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can only be crafted when standing close to the Benevolent Rabbit King and requires 8 Carrots and 3 Ropes to craft.
+
+Wearing the Coat of Carrots will befriend up to 10 Bunnymen within a 12m radius without the need of feeding them. The loyalty of the following Bunnymen will increase by 3 points per second. The Coat of Carrots will spoil after 25 min, but can be refreshed with a Carrot, restoring 25% of the durability.
+
+Characters wearing a Coat of Carrots can safely carry Meat items without the risk of getting attacked by Bunnymen.
+
+  Trivia 
+
+* The Coat of Carrots was added in the ''Depths of Duplicity'' update.
+
+
+
+Category:From Beyond
+Category:Equipable Items
+Category:Perishables
+Category:Sanity Boost

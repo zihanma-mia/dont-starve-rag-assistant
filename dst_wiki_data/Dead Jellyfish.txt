@@ -1,0 +1,26 @@
+# Dead Jellyfish
+
+|stacklimit1 = 20
+|stacklimit2 = 20}}
+
+'''Dead Jellyfish''' are a Fish Food Item in the ''Shipwrecked'' DLC. Dead Jellyfish can be obtained by murdering Jellyfish. Both Dead Jellyfish and Cooked Jellyfish can be used in the Crock Pot and count also as Monster Food, but not as Meat.
+
+A Dead Jellyfish picked up off the ground or taken from a Crock Pot will shock the Character and cause 5 points of Health damage. This damage can be prevented by wearing Lightning resistant clothing, such as a Snakeskin Hat or a Snakeskin Jacket.
+
+ Cooked Jellyfish 
+
+Cooked Jellyfish are a fish food item made by cooking Dead Jellyfish on a Campfire, Fire Pit, Krissure, Star, Chiminea, or Obsidian Fire Pit. They restore nearly twice as much hunger, and take longer to spoil. They can be used as an ingredient in several Crock Pot recipes.
+
+ Usage
+
+
+
+
+
+
+
+Category:Items
+Category:Fishes
+Category:Healing
+Category:Monster Foods
+Category:Perishables

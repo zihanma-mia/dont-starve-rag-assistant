@@ -1,0 +1,202 @@
+# Ornate Chest
+
+<br> ( only)
+|renew = Yes
+|biome = Labyrinth
+|spawnCode = "pandoraschest" (Normal)<br>"minotaurchest" (Large)
+}}
+
+An '''Ornate Chest''' is a Structure found in the Labyrinth biome of the Ruins. Ornate Chests are usually surrounded by Dangling Depth Dweller webbing.
+
+Ornate Chests do not drop anything when destroyed.
+
+  Shipwrecked 
+
+In the ''Shipwrecked'' DLC, Ornate Chests have a chance to randomly be dug in X Marks the Spot locations, with no items in it.
+
+ Loot 
+
+Up to 9 different items can be found in an Ornate Chest with following chances, durabilities, and quantities:
+
+{| class="sortable article-table"
+|+Ornate Chest contents
+|-
+! scope="col" |'''Item(s)'''
+! scope="col" |'''Chance'''
+! scope="col" |'''Durability'''
+! scope="col" |'''Quantity'''
+|-
+| 
+| 5%
+| 30%-50%
+| 1
+|-
+| '' or  or ''
+| 5%
+| 30%-50%
+| 1
+|-
+| '' or  or ''
+| 7%
+| '''N/A'''
+| 1
+|-
+| 
+| 10%
+| '''N/A'''
+| 1-3
+|-
+| '' or  or ''
+| 15%
+| '''N/A'''
+| 1-2
+|-
+| 
+| 20%
+| '''N/A'''
+| 1-3
+|-
+| 
+| 20%
+| '''N/A'''
+| 2-4
+|-
+| '' or ''
+| 20%
+| 33%-80%
+| 1
+|-
+| 
+| 20%
+| 33%-80%
+| 1
+|}
+
+ Traps 
+
+Opening an Ornate Chest has a 66% chance to trigger a random effect out of five possibilities. The type of trap is determined randomly, but changes each time the game is reloaded. Each Ornate Chest can only trigger a trap once. After the Ruins are reset, all Ornate Chests will again have a 66% chance to trigger a trap:
+
+{| class="article-table align1center"
+|+Ornate Chest traps
+|-
+! scope="col" |'''Trap'''
+! scope="col" |'''Effect'''
+! scope="col" |'''Amount'''
+! scope="col" |'''Notes'''
+|-
+| <br>Sanity Trap
+| Raises or lowers the player's Sanity
+| -20 to +20
+|
+|-
+| <br>Health Trap
+| Raises the player's Health
+| 0 to +20
+| Cannot kill the player. Code comment reads "Changes health (For the better! We don't want the player to die from this)"
+|-
+| <br>Hunger Trap
+| Raises or lowers the player's Hunger
+| -20 to +20
+|
+|-
+| <br>Monster Trap
+| Spawns 30px|link=Dangling Depth Dweller or 30px|link=Terrorbeak 
+| 1-3
+| Nightmarebeaks do not spawn from this trap in 
+|-
+| <br>Inventory Trap
+| Raises or lowers the durability or spoilage of a random item in the player's Inventory
+| -20% to +20%
+| This may lead to unorthodox percentages on tools or armor.
+|}
+
+ Large Ornate Chest 
+
+A '''Large Ornate Chest''' spawns when the Ancient Guardian is killed.  6-8 of the items are guaranteed to be chosen. There will always be a Seed of Ruin in Don't Starve, and an Ancient Key in ''Don't Starve Together''. 
+
+
+
+{| class="sortable article-table article-table-selected" style="width: 500px;" cellspacing="1" cellpadding="1" border="0"
+|+Large Ornate Chest
+!Items(s)
+!Chance
+!Durability (%)
+!Quantity
+|-
+|''oror''
+|77%
+|100
+|1
+|-
+|''or<br />''
+|77%
+|100
+|1
+|-
+|'' or ''
+|77%
+|100
+|1
+|-
+|
+|77%
+|'''N/A'''
+|8-14
+|-
+|
+|77%
+|'''N/A'''
+| 12-36
+|-
+| 
+|77%
+|'''N/A'''
+|2-3
+|-
+|
+|77%
+|'''N/A'''
+|2-4
+|-
+|
+|77%
+|'''N/A'''
+|2-4
+|-
+|
+|77%
+|'''N/A'''
+|3-6
+|-
+|''( only)''
+|100%
+|'''N/A'''
+|'''N/A'''
+|-
+|''( only)''
+|100%
+|'''N/A'''
+|'''N/A'''
+|}
+
+  Trivia 
+
+* The name "pandoraschest" is a reference to the Greek myth of Pandora's box, a box that contained all the evils in the world. The fact that the chest can spawn Terrorbeaks and Dangling Depth Dwellers when opened is likely a reference to this.
+* In DST, the Large Ornate Chest's drops were improved in the March 2022 QoL update.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Chestloot.png|Example of contents found in a Large Ornate Chest.
+Large ornate chest DST.png|An example of the contents in a large ornate chest in ''Don't Starve Together''.
+</gallery>
+
+
+
+pl:Zdobiona skrzynia
+Category:Naturally Spawning Objects
+Category:Containers
+Category:Boss Dropped Items
+Category:Mob Spawning Entities
+Category:Structures
+Category:Non-Flammable

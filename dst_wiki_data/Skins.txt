@@ -1,0 +1,492 @@
+# Skins
+
+: ''This article is about the cosmetic clothes in ''Don't Starve Together''. For the gameplay-affecting items,<br />see Clothes.''
+
+'''Skins''' are a type of Curio in ''Don't Starve Together''. They are cosmetic items that players can use to customize their Characters. Players can choose their character's Skins when they join a server for the first time, or in-game by activating a Wardrobe. There are five different types of Skins (Body, Hands, Legs, Feet and Heads) All of them are purely cosmetic, and have no effect on gameplay besides visuals. They are stored in the Curio Cabinet in the Wardrobe section, where the player can view their collection and preview skins not yet obtained.
+
+Skins are, alongside Belongings, the only Curios that can be used in the Trade Inn interface, where a player can exchange nine unwanted Skins for a skin of higher Rarity. '''<span style="color:#BA74A5;">Distinguished</span>, <span style="color:#BD4646;">Elegant</span>''', '''<span style="color:#92B45F;">Loyal</span>''', '''<span style="color:#6cc17e;">Timeless</span>''', '''<span style="color:#B49400;">Event</span>''' or '''<span style="color:#EE5D40;">Heirloom</span>''' Skins, as well as those with a '''Woven''' modifier, cannot be traded in.
+
+
+__TOC__
+ Skins 
+<gallery columns="7" position="center" widths="100" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Guest of Honor Wilson Icon.png|link=Head Skins|'''Head Skins'''
+Higgsbury Red T-Shirt Icon.png|link=Body Skins|'''Body Skins'''
+Smoke White Hand Covers Icon.png|link=Hands Skins|'''Hands Skins'''
+Scribble Black Jeans Icon.png|link=Legs Skins|'''Legs Skins'''
+Catcoon Blue Sneakers Icon.png|link=Feet Skins|'''Feet Skins'''
+</gallery>
+ Outfit Sets 
+
+<tabber>
+Guest of Honor Sets =
+
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Guest of Honor Portrait.png|'''Guest of Honor<br>Wilson'''<br><br>
+
+Willow Guest of Honor Portrait.png|'''Guest of Honor<br>Willow'''<br><br>
+
+Wolfgang Guest of Honor Portrait.png|'''Guest of Honor<br>Wolfgang'''<br><br>
+
+Wendy Guest of Honor Portrait.png|'''Guest of Honor<br>Wendy'''<br><br>
+
+WX-78 Guest of Honor Portrait.png|'''Guest of Honor<br>WX-78'''<br><br>
+
+Wickerbottom Guest of Honor Portrait.png|'''Guest of Honor<br>Wickerbottom'''<br><br>
+
+Woodie Guest of Honor Portrait.png|'''Guest of Honor<br>Woodie'''<br><br>
+
+Wes Guest of Honor Portrait.png|'''Guest of Honor<br>Wes'''<br><br>
+
+Maxwell Guest of Honor Portrait.png|'''Guest of Honor<br>Maxwell'''<br><br>
+
+Wigfrid Guest of Honor Portrait.png|'''Guest of Honor<br>Wigfrid'''<br><br>
+
+Webber Guest of Honor Portrait.png|'''Guest of Honor<br>Webber'''<br><br>
+
+Winona Guest of Honor Portrait.png|'''Guest of Honor<br>Winona'''<br><br>
+
+Warly Guest of Honor Portrait.png|'''Guest of Honor<br>Warly'''<br><br>
+
+Wortox Guest of Honor Portrait.png|'''Guest of Honor<br>Wortox'''<br><br>
+
+Wormwood Guest of Honor Portrait.png|'''Guest of Honor<br>Wormwood'''<br><br>
+
+Wurt Guest of Honor Portrait.png|'''Guest of Honor<br>Wurt'''<br><br>
+
+Walter Guest of Honor Portrait.png|'''Guest of Honor<br>Walter'''<br><br>
+
+Wanda Guest of Honor Portrait.png|'''Guest of Honor<br>Wanda'''<br><br>
+</gallery></center>
+|-|
+The Survivor Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Survivor Portrait.png|'''The Survivor<br>Wilson'''<br><br>
+Willow Survivor Portrait.png|'''The Survivor<br>Willow'''<br><br>
+Wolfgang Survivor Portrait.png|'''The Survivor<br>Wolfgang'''<br><br>
+Wendy Survivor Portrait.png|'''The Survivor<br>Wendy'''<br><br>
+WX-78 Survivor Portrait.png|'''The Survivor<br>WX-78'''<br><br>
+Wickerbottom Survivor Portrait.png|'''The Survivor<br>Wickerbottom'''<br><br>
+Woodie Survivor Portrait.png|'''The Survivor<br>Woodie'''<br><br>
+Wes Survivor Portrait.png|'''The Survivor<br>Wes'''<br><br>
+Maxwell Survivor Portrait.png|'''The Survivor<br>Maxwell'''<br><br>
+Wigfrid Survivor Portrait.png|'''The Survivor<br>Wigfrid'''<br><br>
+Webber Survivor Portrait.png|'''The Survivor<br>Webber'''<br><br>
+Winona Survivor Portrait.png|'''The Survivor<br>Winona'''<br><br>
+Wortox Survivor Portrait.png|'''The Survivor<br>Wortox'''<br><br>
+Walter Survivor Portrait.png|'''The Survivor<br>Walter'''<br><br>
+</gallery></center>
+|-|
+The Triumphant Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Shadow Skin Portrait.png|'''The Triumphant<br>Wilson'''<br><br>
+Willow Shadow Skin Portrait.png|'''The Triumphant<br>Willow'''<br><br>
+Wolfgang Shadow Skin Portrait.png|'''The Triumphant<br>Wolfgang'''<br><br>
+Wendy Shadow Skin Portrait.png|'''The Triumphant<br>Wendy'''<br><br>
+WX-78 Shadow Skin Portrait.png|'''The Triumphant<br>WX-78'''<br><br>
+Wickerbottom Shadow Skin Portrait.png|'''The Triumphant<br>Wickerbottom'''<br><br>
+Woodie Shadow Skin Portrait.png|'''The Triumphant<br>Woodie'''<br><br>
+Wes Shadow Skin Portrait.png|'''The Triumphant<br>Wes'''<br><br>
+Waxwell Shadow Skin Portrait.png|'''The Untriumphant<br>Maxwell'''<br><br>
+Wigfrid Shadow Skin Portrait.png|'''The Triumphant<br>Wigfrid'''<br><br>
+Webber Shadow Skin Portrait.png|'''The Triumphant<br>Webber'''<br><br>
+Winona Triumphant Portrait.png|'''The Triumphant<br>Winona'''<br><br>
+Warly Triumphant Portrait.png|'''The Triumphant<br>Warly'''<br><br>
+Wortox Shadow Portrait.png|'''The Triumphant<br>Wortox'''<br><br>
+Wormwood Triumphant Portrait.png|'''The Triumphant<br>Wormwood'''<br><br>
+Wurt Triumphant Portrait.png|'''The Triumphant<br>Wurt'''<br><br>
+Walter Triumphant Portrait.png|'''The Triumphant<br>Walter'''<br><br>
+Wanda Triumphant Portrait.png|'''The Triumphant<br>Wanda'''<br><br>
+</gallery></center>
+|-|
+Halloween Costumes Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson-Halloween.png|'''Guardian Pig Costume<br>Wilson'''<br><br>
+Willow-Halloween.png|'''Dragonfly Costume<br>Willow'''<br><br>
+Wolfgang-Halloween.png|'''MacTusk Costume<br>Wolfgang'''<br><br>
+Wendy-Halloween.png|'''Lureplant Costume<br>Wendy'''<br><br>
+WX-78-Halloween.png|'''Rook Costume<br>WX-78'''<br><br>
+Wickerbottom-Halloween.png|'''Volt Goat Costume<br>Wickerbottom'''<br><br>
+Woodie-Halloween.png|'''Treeguard Costume<br>Woodie'''<br><br>
+Wes-Halloween.png|'''Mandrake Costume<br>Wes'''<br><br>
+Maxwell-Halloween.png|'''Krampus Costume<br>Maxwell'''<br><br>
+Wigfrid-Halloween.png|'''Deerclops Costume<br>Wigfrid'''<br><br>
+Webber-Halloween.png|'''Batilisk Costume<br>Webber'''<br><br>
+Winona-Halloween.png|'''Grass Gekko Costume<br>Winona'''<br><br>
+Warly-Halloween.png|'''Carrat Costume<br>Warly'''<br><br>
+Wortox-Halloween.png|'''No-Eyed Deer Costume<br>Wortox'''<br><br>
+Wormwood-Halloween.png|'''Saladmander Costume<br>Wormwood'''<br><br>
+Wurt-Halloween.png|'''Toadstool Costume<br>Wurt'''<br><br>
+Walter-Halloween.png|'''Bee Costume<br>Walter'''<br><br>
+Wanda-Halloween.png|'''Clockwork Bishop Costume<br>Wanda'''<br><br>
+</gallery></center>
+|-|
+The Gladiator Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Warrior Skin Portrait.png|'''The Gladiator<br>Wilson'''<br><br>
+
+Willow Warrior Skin Portrait.png|'''The Gladiator<br>Willow'''<br><br>
+
+Wolfgang Warrior Skin Portrait.png|'''The Gladiator<br>Wolfgang'''<br><br>
+
+Wendy Warrior Skin Portrait.png|'''The Gladiator<br>Wendy'''<br><br>
+
+WX-78 Warrior Skin Portrait.png|'''The Gladiator<br>WX-78'''<br><br>
+
+Wickerbottom Warrior Skin Portrait.png|'''The Gladiator<br>Wickerbottom'''<br><br>
+
+Woodie Warrior Skin Portrait.png|'''The Gladiator<br>Woodie'''<br><br>
+
+Wes Warrior Skin Portrait.png|'''The Gladiator<br>Wes'''<br><br>
+
+Maxwell Warrior Skin Portrait.png|'''The Gladiator<br>Maxwell'''<br><br>
+
+Wigfrid Warrior Skin Portrait.png|'''The Gladiator<br>Wigfrid'''<br><br>
+
+Webber Warrior Skin Portrait.png|'''The Gladiator<br>Webber'''<br><br>
+
+Winona Warrior Skin Portrait.png|'''The Gladiator<br>Winona'''<br><br>
+</gallery></center>
+|-|
+The Roseate Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Roseate Portrait.png|'''The Roseate<br>Wilson'''<br><br>See ingame
+Willow Roseate Portrait.png|'''The Roseate<br>Willow'''<br><br>See ingame
+Wolfgang Roseate Portrait.png|'''The Roseate<br>Wolfgang'''<br><br>See ingame
+Wendy Roseate Portrait.png|'''The Roseate<br>Wendy'''<br><br>See ingame
+WX-78 Roseate Portrait.png|'''The Roseate<br>WX-78'''<br><br>See ingame
+Wickerbottom Roseate Portrait.png|'''The Roseate<br>Wickerbottom'''<br><br>See ingame
+Woodie Roseate Portrait.png|'''The Roseate<br>Woodie'''<br><br>See ingame
+Wes Roseate Portrait.png|'''The Roseate<br>Wes'''<br><br>See ingame
+Maxwell Roseate Portrait.png|'''The Roseate<br>Maxwell'''<br><br>See ingame
+Wigfrid Roseate Portrait.png|'''The Roseate<br>Wigfrid'''<br><br>See ingame
+Webber Roseate Portrait.png|'''The Roseate<br>Webber'''<br><br>See ingame
+Winona Roseate Portrait.png|'''The Roseate<br>Winona'''<br><br>See ingame
+Warly Roseate Portrait.png|'''The Roseate<br>Warly'''<br><br>See ingame
+Wormwood Roseate Portrait.png|'''The Roseate<br>Wormwood'''<br><br>See ingame
+Wurt Roseate Portrait.png|'''The Roseate<br>Wurt'''<br><br>See ingame
+</gallery></center>
+|-|
+The Snowfallen Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Snowfallen Portrait.png|'''The Snowfallen<br>Wilson'''<br><br>See ingame
+Willow Snowfallen Portrait.png|'''The Snowfallen<br>Willow'''<br><br>See ingame
+Wolfgang Snowfallen Portrait.png|'''The Snowfallen<br>Wolfgang'''<br><br>See ingame
+
+Wendy Snowfallen Portrait.png|'''The Snowfallen<br>Wendy'''<br><br>See ingame
+
+WX-78 Snowfallen Portrait.png|'''The Snowfallen<br>WX-78'''<br><br>See ingame
+Wickerbottom Snowfallen Portrait.png|'''The Snowfallen<br>Wickerbottom'''<br><br>See ingame
+Woodie Snowfallen Portrait.png|'''The Snowfallen<br>Woodie'''<br><br>See ingame
+Wes Snowfallen Portrait.png|'''The Snowfallen<br>Wes'''<br><br>See ingame
+Maxwell Snowfallen Portrait.png|'''The Snowfallen<br>Maxwell'''<br><br>See ingame
+Wigfrid Snowfallen Portrait.png|'''The Snowfallen<br>Wigfrid'''<br><br>See ingame
+Webber Snowfallen Portrait.png|'''The Snowfallen<br>Webber'''<br><br>See ingame
+Winona Snowfallen Portrait.png|'''The Snowfallen<br>Winona'''<br><br>See ingame
+Warly Snowfallen Portrait.png|'''The Snowfallen<br>Warly'''<br><br>See ingame
+Wormwood Snowfallen Portrait.png|'''The Snowfallen<br>Wormwood'''<br><br>See ingame
+Wurt Snowfallen Portrait.png|'''The Snowfallen<br>Wurt'''<br><br>See ingame
+Wortox Snowfallen Portrait.png|'''The Snowfallen<br>Wortox'''<br><br>See ingame
+Walter Snowfallen Portrait.png|'''The Snowfallen<br>Walter'''<br><br>See ingame
+Wanda Snowfallen Portrait.png|'''The Snowfallen<br>Wanda'''<br><br>See ingame
+</gallery></center>
+|-|
+The Verdant Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Verdant Portrait.png|'''The Verdant<br>Wilson'''<br><br>See ingame
+Willow Verdant Portrait.png|'''The Verdant<br>Willow'''<br>
+Wolfgang Verdant Portrait.png|'''The Verdant<br>Wolfgang'''<br><br>See ingame
+Wendy Verdant Portrait.png|'''The Verdant<br>Wendy'''<br><br>See ingame
+WX-78 Verdant Portrait.png|'''The Verdant<br>WX-78'''<br><br>See ingame
+Wickerbottom Verdant Portrait.png|'''The Verdant<br>Wickerbottom'''<br>
+Woodie Verdant Portrait.png|'''The Verdant<br>Woodie'''<br><br>See ingame
+Wes Verdant Portrait.png|'''The Verdant<br>Wes'''<br><br>See ingame
+Maxwell Verdant Portrait.png|'''The Verdant<br>Maxwell'''<br><br>See ingame
+Wigfrid Verdant Portrait.png|'''The Verdant<br>Wigfrid'''<br><br>See ingame
+Webber Verdant Portrait.png|'''The Verdant<br>Webber'''<br><br>See ingame
+Winona Verdant Portrait.png|'''The Verdant<br>Winona'''<br><br>See ingame
+Warly Verdant Portrait.png|'''The Verdant<br>Warly'''<br><br>See ingame
+Wortox Verdant Portrait.png|'''The Verdant<br>Wortox'''<br><br>See ingame
+Wormwood Verdant Portrait.png|'''The Verdant<br>Wormwood'''<br>
+Wurt Verdant Portrait.png|'''The Verdant<br>Wurt'''<br>
+Walter Verdant Portrait.png|'''The Verdant<br>Walter'''<br><br>See ingame
+Wanda Verdant Portrait.png|'''The Verdant<br>Wanda'''<br>
+</gallery></center>
+|-|
+The Victorian Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Victorian Portrait.png|'''The Victorian<br>Wilson'''<br><br>See ingame
+Willow Victorian Portrait.png|'''The Victorian<br>Willow'''<br><br>See ingame
+Wolfgang Victorian Portrait.png|'''The Victorian<br>Wolfgang'''<br><br>See ingame
+Wendy Victorian Portrait.png|'''The Victorian<br>Wendy'''<br><br>See ingame
+WX-78 Victorian Portrait.png|'''The Victorian<br>WX-78'''<br><br>See ingame
+Wickerbottom Victorian Portrait.png|'''The Victorian<br>Wickerbottom'''<br><br>See ingame
+Woodie Victorian Portrait.png|'''The Victorian<br>Woodie'''<br><br>See ingame
+Wes Victorian Portrait.png|'''The Victorian<br>Wes'''<br><br>See ingame
+Maxwell Victorian Portrait.png|'''The Victorian<br>Maxwell'''<br><br>See ingame
+Wigfrid Victorian Portrait.png|'''The Victorian<br>Wigfrid'''<br><br>See ingame
+Webber Victorian Portrait.png|'''The Victorian<br>Webber'''<br><br>See ingame
+Winona Victorian Portrait.png|'''The Victorian<br>Winona'''<br><br>See ingame
+Warly Victorian Portrait.png|'''The Victorian<br>Warly'''<br><br>See ingame
+Wortox Victorian Portrait.png|'''The Victorian<br>Wortox'''<br><br>See ingame
+Wormwood Victorian Portrait.png|'''The Victorian<br>Wormwood'''<br><br>See ingame
+Wurt Victorian Portrait.png|'''The Victorian<br>Wurt'''<br><br>See ingame
+Walter Victorian Portrait.png|'''The Victorian<br>Walter'''<br><br>See ingame
+</gallery></center>
+|-|
+Hallowed Nights Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Mad Scientist Portrait.png|'''The Mad Scientist<br>Wilson'''<br><br>See ingame
+Willow Woeful Portrait.png|'''The Woeful<br>Willow'''<br><br>See ingame
+Wolfgang Wolfman Portrait.png|'''The Wolfman<br>Wolfgang'''<br><br>See ingame
+Wendy Supernatural Portrait.png|'''The Supernatural<br>Wendy'''<br><br>See ingame
+WX-78 Unfinished Portrait.png|'''The Unfinished<br>WX-78'''<br><br>See ingame
+Wickerbottom Bewitched Portrait.png|'''The Bewitched<br>Wickerbottom'''<br><br>See ingame
+Woodie Tree Hugger Portrait.png|'''The Tree Hugger<br>Woodie'''<br><br>See ingame
+Wes Pierrot Portrait.png|'''The Pierrot<br>Wes'''<br><br>See ingame
+Maxwell Vampiric Portrait.png|'''The Vampiric<br>Maxwell'''<br><br>See ingame
+Wigfrid Straw-Stuffed Portrait.png|'''The Straw-Stuffed<br>Wigfrid'''<br><br>See ingame
+Webber Rebel Portrait.png|'''The Rebel<br>Webber'''<br><br>See ingame
+Winona Creature Portrait.png|'''The Creature<br>Winona'''<br><br>See ingame
+Warly Candy Man Portrait.png|'''The Candy Man<br>Warly'''<br><br>See ingame
+Wortox Draconic Portrait.png|'''The Draconic<br>Wortox'''<br><br>See ingame
+Wormwood Wormwood O' Lantern Portrait.png|'''The Wormwood O' Lantern<br>Wormwood'''<br><br>See ingame
+Wurt Little Sinker Portrait.png|'''The Little Sinker<br>Wurt'''<br><br>See ingame
+Walter Chatterbox Portrait.png|'''The Chatterbox<br>Walter'''<br><br>See ingame
+</gallery></center>
+|-|
+The Magmatic Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Magmatic Portrait.png|'''The Magmatic<br>Wilson'''<br><br>See ingame
+Willow Magmatic Portrait.png|'''The Magmatic<br>Willow'''<br><br>See ingame
+Wolfgang Magmatic Portrait.png|'''The Magmatic<br>Wolfgang'''<br><br>See ingame
+Wendy Magmatic Portrait.png|'''The Magmatic<br>Wendy'''<br><br>See ingame
+WX-78 Magmatic Portrait.png|'''The Magmatic<br>WX-78'''<br><br>See ingame
+Wickerbottom Magmatic Portrait.png|'''The Magmatic<br>Wickerbottom'''<br><br>See ingame
+Woodie Magmatic Portrait.png|'''The Magmatic<br>Woodie'''<br><br>See ingame
+Wes Magmatic Portrait.png|'''The Magmatic<br>Wes'''<br><br>See ingame
+Maxwell Magmatic Portrait.png|'''The Magmatic<br>Maxwell'''<br><br>See ingame
+Wigfrid Magmatic Portrait.png|'''The Magmatic<br>Wigfrid'''<br><br>See ingame
+Webber Magmatic Portrait.png|'''The Magmatic<br>Webber'''<br><br>See ingame
+Winona Magmatic Portrait.png|'''The Magmatic<br>Winona'''<br><br>See ingame
+</gallery></center>
+|-|
+The Contender Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wolfgang Giant Portrait.png|'''The Giant<br>Wolfgang'''<br><br>See ingame
+WX-78 Midori Roboto Portrait.png|'''The Midori Roboto<br>WX-78'''<br><br>See ingame
+Wes Lover Portrait.png|'''The Lover<br>Wes'''<br><br>See ingame
+Wigfrid Ultimate Performer Portrait.png|'''The Ultimate Performer<br>Wigfrid'''<br><br>See ingame
+Webber El Tigre Cub Portrait.png|'''El Tigre Cub<br>Webber'''<br><br>See ingame
+Winona Fixer Portrait.png|'''The Fixer<br>Winona'''<br><br>See ingame
+</gallery></center>
+|-|
+The Merrymaker Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Merrymaker Portrait.png|'''The Merrymaker<br>Wilson'''<br><br>See ingame
+
+Willow Merrymaker Portrait.png|'''The Merrymaker<br>Willow'''<br><br>See ingame
+
+Wendy Merrymaker Portrait.png|'''The Merrymaker<br>Wendy'''<br>
+
+WX-78 Merrymaker Portrait.png|'''The Merrymaker<br>WX-78'''<br><br>See ingame
+
+Wickerbottom Merrymaker Portrait.png|'''The Merrymaker<br>Wickerbottom'''<br><br>See ingame
+
+Woodie Merrymaker Portrait.png|'''The Merrymaker<br>Woodie'''<br><br>See ingame
+
+Wes Merrymaker Portrait.png|'''The Merrymaker<br>Wes'''<br><br>See ingame
+
+Maxwell Merrymaker Portrait.png|'''The Merrymaker<br>Maxwell'''<br><br>See ingame
+
+Wigfrid Merrymaker Portrait.png|'''The Merrymaker<br>Wigfrid'''<br><br>See ingame
+
+Webber Merrymaker Portrait.png|'''The Merrymaker<br>Webber'''<br>
+
+Winona Merrymaker Portrait.png|'''The Merrymaker<br>Winona'''<br><br>See ingame
+
+Wormwood Merrymaker Portrait.png|'''The Merrymaker<br>Wormwood'''<br><br>See ingame
+
+Wurt Merrymaker Portrait.png|'''The Merrymaker<br>Wurt'''<br><br>See ingame
+
+Walter Merrymaker Portrait.png|'''The Merrymaker<br>Walter'''<br>
+
+Wanda Merrymaker Portrait.png|'''The Merrymaker<br>Wanda'''<br><br>See ingame
+</gallery></center>
+|-|
+The Swashbuckler Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Willow Swashbuckler Portrait.png|'''The Swashbuckler<br>Willow'''<br><br>See ingame
+Wolfgang Swashbuckler Portrait.png|'''The Swashbuckler<br>Wolfgang'''<br><br>See ingame
+Woodie Swashbuckler Portrait.png|'''The Swashbuckler<br>Woodie'''<br><br>See ingame
+Wes Swashbuckler Portrait.png|'''The Swashbuckler<br>Wes'''<br><br>See ingame
+Wigfrid Swashbuckler Portrait.png|'''The Swashbuckler<br>Wigfrid'''<br><br>See ingame
+Winona Swashbuckler Portrait.png|'''The Swashbuckler<br>Winona'''<br><br>See ingame
+Warly Swashbuckler Portrait.png|'''The Swashbuckler<br>Warly'''<br><br>See ingame
+Wortox Swashbuckler Portrait.png|'''The Swashbuckler<br>Wortox'''<br><br>See ingame
+Wurt Swashbuckler Portrait.png|'''The Swashbuckler<br>Wurt'''<br><br>See ingame
+</gallery></center>
+|-|
+The Moonbound Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Moonbound Portrait.png|'''The Moonbound<br>Wilson'''<br><br>See ingame
+Willow Moonbound Portrait.png|'''The Moonbound<br>Willow'''<br><br>See ingame
+Wolfgang Moonbound Portrait.png|'''The Moonbound<br>Wolfgang'''<br><br>See ingame
+Wendy Moonbound Portrait.png|'''The Moonbound<br>Wendy'''<br><br>See ingame
+WX-78 Moonbound Portrait.png|'''The Moonbound<br>WX-78'''<br><br>See ingame
+Wickerbottom Moonbound Portrait.png|'''The Moonbound<br>Wickerbottom'''<br><br>See ingame
+Wes Moonbound Portrait.png|'''The Moonbound<br>Wes'''<br>
+Maxwell Moonbound Portrait.png|'''The Moonbound<br>Maxwell'''<br><br>See ingame
+Wigfrid Moonbound Portrait.png|'''The Moonbound<br>Wigfrid'''<br><br>See ingame
+Webber Moonbound Portrait.png|'''The Moonbound<br>Webber'''<br><br>See ingame
+Winona Moonbound Portrait.png|'''The Moonbound<br>Winona'''<br><br>See ingame
+Warly Moonbound Portrait.png|'''The Moonbound<br>Warly'''<br>
+Wormwood Moonbound Portrait.png|'''The Moonbound<br>Wormwood'''<br><br>See ingame
+Walter Moonbound Portrait.png|'''The Moonbound<br>Walter'''<br><br>See ingame
+Wanda Moonbound Portrait.png|'''The Moonbound<br>Wanda'''<br><br>See ingame
+</gallery></center>
+|-|
+The Masquerader Sets =
+<center><gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Willow Masquerader Portrait.png|'''The Masquerader<br>Willow'''<br><br>See ingame
+Woodie Masquerader Portrait.png|'''The Masquerader<br>Woodie'''<br><br>See ingame
+Wes Masquerader Portrait.png|'''The Masquerader<br>Wes'''<br><br>See ingame
+Warly Masquerader Portrait.png|'''The Masquerader<br>Warly'''<br><br>See ingame
+Wortox Masquerader Portrait.png|'''The Masquerader<br>Wortox'''<br><br>See ingame
+</gallery></center>
+|-|
+Ancient Collection=
+
+<center>
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wolfgang Archaic Portrait.png|'''The Archaic<br>Wolfgang'''<br>
+Woodie Archaic Portrait.png|'''The Archaic<br>Woodie'''<br>
+Wormwood Archaic Portrait.png|'''The Archaic<br>Wormwood'''<br>
+</gallery></center>
+</tabber>
+ Single Sets 
+<tabber>
+The Industrious Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Winona Industrious Portrait.png|'''The Industrious<br>Winona'''<br><br>See ingame
+</gallery>
+|-|
+The Minotaur Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wortox Minotaur Portrait.png|'''The Minotaur<br>Wortox'''<br><br>See ingame
+</gallery>
+|-|
+The Uncorrupted Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wortox Uncorrupted Portrait.png|'''The Uncorrupted<br>Wortox'''<br><br>See ingame
+</gallery>
+|-|
+The Forlorn Doll Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Willow Forlorn Doll Portrait.png|'''The Forlorn Doll<br>Willow'''<br><br>See ingame
+</gallery>
+|-|
+The Hollow Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wormwood Hollow Portrait.png|'''The Hollow<br>Wormwood'''<br><br>See ingame
+</gallery>
+|-|
+The Oasis Bound Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wormwood Oasis Bound Portrait.png|'''The Oasis Bound<br>Wormwood'''<br><br>See ingame
+</gallery>
+|-|
+The Trawler Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Warly Trawler Portrait.png|'''The Trawler<br>Warly'''<br><br>See ingame
+</gallery>
+|-|
+The Team Player Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Woodie Team Player Portrait.png|'''The Team Player<br>Woodie'''<br><br>See ingame
+</gallery>
+|-|
+The Abyssal Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wurt Abyssal Portrait.png|'''The Abyssal<br>Wurt'''<br><br>See ingame
+</gallery>
+|-|
+The Nostalgic Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wendy Nostalgic Portrait.png|'''The Nostalgic<br>Wendy'''<br><br>See ingame
+</gallery>
+|-|
+The Detective Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Walter Boy Detective Portrait.png|'''The Boy Detective<br>Walter'''<br><br>See ingame
+</gallery>
+|-|
+The Head Chef Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Warly Head Chef Portrait.png|'''The Head Chef<br>Warly'''<br><br>See ingame
+</gallery>
+|-|
+The Winged Victory Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wigfrid Winged Victory Portrait.png|'''The Winged Victory<br>Wigfrid'''<br><br>See ingame
+</gallery>
+|-|
+The Fool Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wes Fool Portrait.png|'''The Fool<br>Wes'''<br><br>See ingame
+</gallery>
+|-|
+The Farmspider Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Webber Farmspider Portrait.png|'''The Farmspider<br>Webber'''<br><br>See ingame
+</gallery>
+|-|
+The Tinkersmith Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wanda Tinkersmith Portrait.png|'''The Tinkersmith<br>Wanda'''<br><br>See ingame
+</gallery>
+|-|
+The Incredible Strongman Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wolfgang Strongman Portrait.png|'''The Incredible Strongman<br>Wolfgang'''<br><br>See ingame
+</gallery>
+|-|
+The Experiment Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+WX-78 Experiment Portrait.png|'''The Experiment<br>WX-78'''<br><br>See ingame
+</gallery>
+|-|
+The Nom de Plume Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wickerbottom Nom de Plume Portrait.png|'''The Nom de Plume<br>Wickerbottom'''<br><br>See ingame
+</gallery>
+|-|
+The Dark Wizard Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Maxwell Dark Wizard Portrait.png|'''The Dark Wizard<br>Maxwell'''<br><br>See ingame
+</gallery>
+|-|
+The Barber Set =
+<gallery widths="200" captionalign="center" position="center" hideaddbutton="true">
+Wilson Barber Portrait.png|'''The Barber<br>Wilson'''<br><br>See ingame
+</gallery>
+</tabber>
+
+  Trivia 
+ In-Game 
+* The Friendly Scarecrow can be dressed with all kinds of clothes type Skins by the players.
+* The original description for Wolfgang's Contender skin was "Wolfgang says his prayers and eats his vitamins." This was also his quote for the skin. It seems to be referencing retired wrestler Hulk Hogan's "demandments" which included saying prayers and eating vitamins.
+* The Mad Lab Shoes were only added on August 31, 2022, despite the fact that the full set became available a few years earlier. Those who bought any set of skins that included the Wilson’s Mad Scientist skin received a red chest with Mad Lab Shoes upon entering the game. The chest appeared before the player could open the daily gift. Mad Lab Shoes were added in [https://forums.kleientertainment.com/forums/topic/142926-game-update-520864/?tab=comments#comment-1596381 update 520864].
+*Initially, Wigfrid Moonbound Portrait featured a star instead of Alter's symbol. It was changed presumably due to associations with the Star of David. <ref>[https://forums.kleientertainment.com/forums/topic/148464-wigfrids-new-helm-skin-looks-a-bit-too-close-to-the-star-of-david/#comment-1641617 Tin Can on forums]: A friend of mine [who is Jewish] pointed out that the star in Wigfrid's new helm skin [which is visible in her portrait] looks a bit too close to the Star of David and it made them uncomfortable. I suggest changing the shape of the star to be something more like these. both the portrait and skin for reference. note that the resemblance is more apparent in her portrait. </ref>
+ Cultural References 
+* The description for the Letterman Jacket might be referencing ''Scooby-Doo'', in which the characters Shaggy and the eponymous Scooby-Doo are known for eating a lot and running from supernatural threats.
+* The names of Wes' The Verdant Set clothing (Fauvist's X) is a reference to the artistic movement of Fauvism.
+
+  Gallery 
+
+
+
+pl:Skórki (DST)
+ru:Гардероб
+Category:Don't Starve Together
+Category:Curios

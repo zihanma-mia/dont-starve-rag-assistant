@@ -1,0 +1,75 @@
+# Dapper Vest
+
+|ingredient1 = Hound's Tooth
+|multiplier1 = 8
+|ingredient2 = Silk
+|multiplier2 = 6
+|stack = Does not stack
+|name = Dapper Vest
+|durability = 10 days
+|perk = Restores sanity over time<br>Delays freezing during Winter
+|sanityRestored = +3.3/min
+|freezingResistance = 60
+|spawnCode = "sweatervest"
+|droppedBy = 
+|description = Rugged, yet stylish.}}
+
+The '''Dapper Vest''' is a Dress item. It requires 8 Hound's Tooth and 6 Silk to craft and an Alchemy Engine to prototype. The Sewing Kit repairs 50% of its durability.
+
+It restores 3.3 Sanity/min while worn.
+
+It is a ''tier 1'' warm clothing, increasing the time a character can be without a fire during the Winter before Freezing. It has an insulation factor of 60, the same as the Rabbit Earmuffs and the Breezy Vest, but provides sanity restoration unlike either item. 
+__NOTOC__
+  Downloadable Content 
+In the ''Reign of Giants'' DLC, the Dapper Vest can be used to craft the Hibearnation Vest.
+
+In the ''Shipwrecked'' DLC, the Dapper Vest is not available to craft, unless it has been prototyped before in a merged base game or ''Reign of Giants'' world.
+
+  Usage 
+
+
+  Trivia 
+* The Dapper Vest was added in the ''The Birds and the Bees &amp; Dogs That Want to Kill You'' update.
+* The Dapper Vest requires Hound's Teeth to make because its pattern is called houndstooth. This is a pun by the developers.
+* Because the Dapper Vest restores 3.3 Sanity/min and Rain drains a maximum of 3.3 Sanity/min, the Dapper Vest can be used to negate or reverse the Sanity drain of Rain.
+* The Dapper Vest is one out of the two best Sanity restoring body items in the game, excluding the ''RoG'' exclusive Hibearnation Vest.
+* Along with several other clothing items, the Dapper Vest used to not have any durability.
+
+  Gallery 
+<gallery widths="350" hideaddbutton="true" type="slideshow" position="left">
+Dapper Vest Wilson.png|Wilson wearing a Dapper Vest.
+Dapper Vest Willow.png|Willow wearing a Dapper Vest.
+Dapper Vest Wolfgang.png|Wolfgang wearing the Dapper Vest.
+Dapper Vest Wendy.png|Wendy wearing a Dapper Vest.
+Dapper Vest WX-78.png|WX-78 wearing a Dapper Vest.
+Dapper Vest Wickerbottom.png|Wickerbottom wearing a Dapper Vest.
+Dapper Vest Woodie.png|Woodie wearing a Dapper Vest.
+Dapper Vest Wes.png|Wes wearing a Dapper Vest.
+Dapper Vest Maxwell.png|Maxwell wearing a Dapper Vest.
+Dapper Vest Wagstaff.png|Wagstaff wearing a Dapper Vest.
+Dapper Vest Wigfrid.png|Wigfrid wearing a Dapper Vest.
+Dapper Vest Webber.png|Webber wearing a Dapper Vest.
+Dapper Vest Walani.png|Walani wearing a Dapper Vest.
+Dapper Vest Warly.png|Warly wearing a Dapper Vest.
+Dapper Vest Wilbur.png|Wilbur wearing a Dapper Vest.
+Dapper Vest Woodlegs.png|Woodlegs wearing a Dapper Vest.
+Dapper Vest Wilba.png|Wilba wearing a Dapper Vest.
+Dapper Vest Wormwood.png|Wormwood wearing a Dapper Vest.
+Dapper Vest Wheeler.png|Wheeler wearing a Dapper Vest.
+Dapper Vest Winona.png|Winona wearing a Dapper Vest.
+Dapper Vest Wortox.png|Wortox wearing a Dapper Vest.
+Dapper Vest Wurt.png|Wurt wearing a Dapper Vest.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+The Birds and the Bees & Dogs That Want to Kill You.jpg|Dapper Vest as seen in the poster for the ''The Birds and the Bees & Dogs That Want to Kill You'' update.
+</gallery>
+
+
+__NOTOC__
+Category:Science
+Category:Equipable Items
+Category:Dress Tab
+Category:Sanity Boost
+Category:Warmth
+Category:Limited use
+Category:Non-Flammable

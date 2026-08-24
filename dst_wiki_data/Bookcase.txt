@@ -1,0 +1,29 @@
+# Bookcase
+
+|tier = 1
+|spawnCode = "bookstation"
+|description = All books must be arranged using the Dewey Decimal System.
+|perk = Unlock additional book crafting recipes, can hold up to 20 Books or Papyrus, regenerates books inside it over time.
+}}
+
+A '''Bookcase''' is a structure added in ''Don't Starve Together'' and only craftable by Wickerbottom in her Survivor Items Filter. It requires one Feather Pencil, two Living Logs and four Papyrus to build. It allows to prototype most of her unique Books (with the exception of Sleepytime Stories and The End is Nigh!). It has twenty slots for storing her Books as well as the Cookbook and Papyrus.
+
+It restores the durability of her books inside it at a rate of 1 % per 30 seconds. The restoration rate is double while a Wickerbottom is within a three turf cell radius of a Bookcase. The additional restoration rate does not stack with more than one Wickerbottom in range.
+
+In addition, the Bookcase is a science station that unlocks Alchemy Engine level recipes for all characters.
+
+  Trivia 
+* The Dewey Decimal System referenced in the item description is a system of library organization
+* During the beta testing of the Wickerbottom Character Update, it was possible to put Codex Umbra in a bookcase despite the fact that when looking at the Codex Umbra, Wickerbottom says: "I'm not letting THAT in MY library!". This feature was later removed in beta update 516063.
+
+  Gallery 
+<gallery>
+Bookcase slots.png|Bookcase slots
+Bookcase burned.png|Bookcase burned
+RWP(August 4, 2022) Bookcase concept art1.png|Bookcase concept art for Wickerbottom Rework from ''Rhymes With Play'' August 4, 2022.
+RWP(August 4, 2022) Bookcase concept art2.png|Bookcase concept art for Wickerbottom Rework from ''Rhymes With Play'' August 4, 2022.
+RWP(August 4, 2022) Bookcase concept art3.png|Bookcase concept art for Wickerbottom Rework from ''Rhymes With Play'' August 4, 2022.
+</gallery>
+
+
+vi:Bookcase

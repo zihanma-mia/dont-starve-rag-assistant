@@ -1,0 +1,101 @@
+# Pig King
+
+(Traded for  or )<br>( for 20px|link=Marble Sculptures 20px|link=Marble Sculptures 20px|link=Marble Sculptures (Traded for ) )
+|biome = Pig Village
+|spawnCode = "pigking"}}
+
+The '''Pig King''' can be found in one of the Pig Villages that generally spawn in or on the borders of a Deciduous Forest biome, usually at the end of a path. He can be found laying on Wooden Flooring surrounded by Obelisks, and may be guarded by Guardian Pigs if playing in Adventure Mode. He is immune to any damage and cannot be attacked.
+
+During the day, the player can make offerings to the Pig King in exchange for Gold Nuggets. At Night, the Pig King goes to sleep and cannot be traded with. He will not hold any grudge towards the player, even if they kill his fellow Pigs or his Guardian Pigs. Despite Pigs' hostility to Webber and Wortox, the Pig King will still trade with them, but he will never trade with Wurt (Wurt can at least feed trinkets to Antlion for Desert Stones).
+
+In Adventure Mode, worlds may have different chances of encountering the Pig King based on the specific world's individual rules. 
+__NOTOC__
+
+Exchange rates 
+{| class="wikitable" style="text-align:center"
+|- sab="473"f
+! sab="474"|Item
+! sab="475"|Gold Value
+|- sab="499"
+| sab="500" |
+
+| sab="503" |'''&times;1'''
+|-
+| sab="500" |32px|link=Bunny Puff32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets
+| sab="503" |'''&times;2'''
+|-
+| sab="500" |32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets
+| sab="503" |'''&times;3'''
+|-
+| sab="500" |32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets
+| sab="503" |'''&times;4'''
+|-
+| sab="500" |32px|link=Eel32px|link=Eel32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets 32px|link=Trinkets
+| sab="503" |'''&times;5'''
+|-
+| sab="500" |32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets
+| sab="503" |'''&times;6'''
+|-
+| sab="500" |32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets
+| sab="503" |'''&times;7'''
+|-
+| sab="500" |32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32px|link=Trinkets32x32px
+| sab="503" |'''&times;8'''
+|-
+| sab="500" |32px|link=Trinkets
+| sab="503" |'''&times;9'''
+|-
+| sab="500" |32px|link=Trinkets
+| sab="503" |'''&times;10'''
+|}
+
+ Don't Starve Together
+During the Hallowed Nights event in ''Don't Starve Together'', the Pig King gives Halloween Candy in addition to Gold Nuggets. If the player is wearing a Halloween Costume Skin, the amount of Candy will be increased.
+
+If given a Golden Belt, he will initiate the Pig King Wrestling Match.
+
+Knight, Rook, and Bishop trinkets can be traded to the Pig King in exchange for their respective figure sketches, making these sketches renewable if the originals are lost.
+
+ Tips
+* Meat that is not accepted by the King can be converted into Eggs by a Bird in a Birdcage, and then offered to the King. This makes Gold Nuggets an infinite resource, as Meat is a renewable resource in the game.
+* Since trinkets are renewable through multiple means in ''Don't Starve Together'', gold can be easily mass-farmed this way as well.
+*A low cost method of obtaining Gold from the Pig King would be to place Lureplants on a boat or surrounded by turf, such as Rocky Turf or Wooden Flooring, where they can't spawn Eyeplants, and repeatedly harvest the bait. 
+
+ Trivia
+* The Pig King will throw the Gold Nuggets towards the player's camera. Turning the camera will cause the Gold Nuggets to land in a different place.
+* Humorously, the Pig King will refuse a haunting from a Ghost Character in ''Don't Starve Together''.
+*There is a Pig King Vignette in ''Don't Starve Together''. Its flavor text provides a little background for the Pig King and his followers: "Legend has it the Pig King and his followers left their home long ago to rule freely in The Constant." Their previous home could possibly be the world of ''Hamlet''.
+* Depictions of the Pig King appear in the ''Hamlet'' DLC. For example, one of the Intricate Topiaries is shaped like him.
+* The way he obtains the gold is currently unknown.
+
+ Bugs
+* Sometimes, a Pig King does not spawn in Sandbox Mode because there isn't enough space for his Set Piece to be created during the world generation.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+The Pig King sleeping.png|The Pig King sleeping.
+Pig King not accepting roasted berries.gif|Pig King not accepting Roasted Berries.
+Pig King giving Gold Nuggets for Meat.gif|Pig King exchanging Meat with Gold Nuggets.
+Pig King recent capture.png|The Pig King surrounded by some Obelisks.
+Theres No Such Thing As Too Much Gold.png|The Pig King can give an infinite amount of Gold Nuggets.
+Old piggy.png|The Pig King's old look when he was first introduced.
+Unphased..PNG|The Pig King and the Obelisks are completely immune to the Old Bell's effect.
+Topiary pigking.png|An Intricate Topiary shaped like the Pig King in ''Hamlet''.
+Pig King Candy.png|The Pig King dropping Halloween Candy during ''Don't Starve Together''<nowiki>'</nowiki>s Hallowed Nights seasonal event.
+Pig King Loading Screen.png|Pig King Vignette in ''Don't Starve Together''.
+Art Stream 22 Pig King.png|The Pig King as seen in a drawing from Art Stream # 22.
+RWP 222 YoTPK Pig King Concept Art.png|Concept art of the Lunar New Year Pig King design from ''Rhymes With Play'' #222.
+RWP 222 YoTPK Pig King Concept Art 2.png|Concept art of the Lunar New Year Pig King design from ''Rhymes With Play'' #222.
+Stream Smash 5 Wolfgang and Pig King.png|Pig King as seen in a stream smash #005
+Make it Rain.jpg|In "Make it Rain" achivment
+</gallery>
+
+
+
+
+es:Rey cerdo
+zh:豬豬國王
+Category:Naturally Spawning Objects
+Category:Surface Creatures
+Category:Diurnals
+Category:Indestructible Object

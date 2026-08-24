@@ -1,0 +1,13 @@
+# Fire Nettle Fronds
+
+|perk = Increase player temperature
+|stack = 40
+|spawnCode = "firenettles"
+}}
+
+'''Fire Nettle Fronds''' are a Vegetable Food exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''.
+
+They can be harvested from Fire Nettles. Upon consumption, they cost 3 health, 5 sanity and increase the player's perceived temperature by 60° for 1 minute, making them less susceptible to freezing.
+
+ Trivia 
+* The Fire Nettle Frond was introduced in the ''Reap What You Sow'' update.

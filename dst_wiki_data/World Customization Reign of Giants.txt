@@ -1,0 +1,281 @@
+# World Customization Reign of Giants
+
+In the ''Reign of Giants'' DLC, in addition to most options in the base game there are 17 more for a total of 64 customization options.
+
+Available options
+All available options are listed below in the order they appear in the World Settings screen:
+
+{| class="article-table" style="width: 100%; height: 200px; " border="1" cellpadding="1" cellspacing="1"
+! scope="col" style="text-align:center;" |Type
+! scope="col" style="text-align:center;" |Icon
+! scope="col" style="text-align:center;" |Content
+|-
+| style="text-align:center;" |'''World Size'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the size of the world. This does not appear to increase the number of biomes. It just makes the individual biomes larger.<br />Available options are ''default'', ''medium'', ''large'', and ''huge''.
+|-
+| style="text-align:center;" |'''Land Branching'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the degree to which the land will branch off and be connected by bridging pieces.<br />Available options are ''least'', ''default'' and ''most.''
+|-
+| style="text-align:center;" |'''Land Looping'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the degree to which Roads will tend to lead you in circles, in addition to determining the degree to which the land will curve.<br />Available options are ''none'', ''default'' and ''always''.
+|-
+| style="text-align:center;" |'''Length of Autumn'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of the Autumn season. Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Length of Winter'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of the Winter season. Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Length of Spring'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of the Spring season. Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Length of Summer'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the length of the Summer season. Available options are ''none'', ''very short'', ''short'', ''default'', ''long'', ''very long'' and ''random''.
+|-
+| style="text-align:center;" |'''Starting Season'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the starting season.<br />Available options are ''Autumn or Spring'', ''Autumn'', ''Winter'', ''Spring'', ''Summer'' and ''random'' .
+|-
+| style="text-align:center;" |'''Length of Day'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the length and/or presence/absence of Day, Dusk, and Night. Available options are ''only Day'', ''only Dusk'', ''only Night'', ''default'', ''long Day'', ''long Dusk'' and ''long Night''.
+|-
+| style="text-align:center;" |'''Sinkholes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines whether Sinkholes are generated.<br />Available options are ''yes'' or ''no''.
+|-
+| style="text-align:center;" |'''Weather'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency of weather events.<br />Available options are ''none'', ''less'', ''default'', ''more ''and ''lots.''
+|-
+| style="text-align:center;" |'''Lightning'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency of lightning strikes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Frog Rain'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the frequency of Frog Rain.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Smoldering'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the rate at which objects start smoldering and/or the rate at which crops wilt.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Touch Stones'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Touchstones.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Boons'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Set Pieces.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Flowers'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Flowers.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Grass Tufts'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Grass Tufts.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Saplings'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Saplings.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Spiky Bushes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Spiky Bushes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Tumbleweeds'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Tumbleweeds.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Reeds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Reeds.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Trees'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Trees.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Flint'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Flint found on the ground. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Boulders'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Boulders.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Mini Glaciers'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Mini Glaciers.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Berry Bushes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Berry Bushes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots.''
+|-
+| style="text-align:center;" |'''Carrots'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Carrots.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots.''
+|-
+| style="text-align:center;" |'''Mushrooms'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Mushrooms.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Cacti'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Cacti.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Mandrakes'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Mandrakes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Rabbits'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Rabbit Holes.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Moleworms'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the population of Burrows and/or the amount of Moleworms spawning.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Butterflies'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Butterflies that naturally spawn from Flowers. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Birds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Birds that naturally spawn and the frequency with which they appear on screen.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Buzzards'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Buzzards.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Catcoons'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the population of Hollow Stumps and the amount of lives Catcoons have.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Gobblers'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency of spawning Gobblers.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Pigs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Pig Houses.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Volt Goats'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the population of Volt Goats, possibly affecting their breeding. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Beefalos'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Beefalos.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Beefalo in Heat'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency at which Beefalo will go into heat.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Suspicious Dirt Piles'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning animal tracks.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Vargs '''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the likelihood of a Varg being tracked down instead of a Koalefant when following animal tracks.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Pengulls'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Pengulls that naturally spawn.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Ponds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Ponds.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Beehives'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Beehives.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Killer Beehives'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Killer Beehives.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Tallbirds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the population of Tallbird Nests.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Spiders'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the number of naturally spawning Spider Dens and free roaming Spiders.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Hounds'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the frequency of Hound attacks.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Hound Mounds'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Hound Mounds.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Merms'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the number of naturally spawning Rundown Houses and Merms. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Tentacles'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the amount of naturally spawning Tentacles.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Clockwork Mobs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the number of naturally spawning Clockwork Mobs. Available options are ''none, less, default, more ''and ''lots''.
+|-
+| style="text-align:center;" |'''Meat Bulbs'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the number and frequency of naturally spawning Lureplants. Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''MacTusks'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the number of naturally spawning Walrus Camps.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Treeguards'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Treeguards.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Poison Birchnut Trees'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the rate at which Birchnut Trees become angered.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Krampus'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Krampus.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Bearger'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Bearger.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Deerclops'''
+| style="text-align:center;vertical-align:middle;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Deerclops.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Moose/Goose'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Geese.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|-
+| style="text-align:center;" |'''Dragonfly'''
+| style="text-align:center;" |64px|center
+| style="text-align:left;" |Determines the spawn rate of Dragonfly.<br />Available options are ''none'', ''less'', ''default'', ''more'' and ''lots''.
+|}
+
+* The options determining general season length and the amount of naturally spawning Rocks from the base game have been removed.
+* Autumn and Spring last 20 days in ''default'', 12 in ''short'', 5 in ''very short,'' 30 in ''long ''and 50 in ''very long.''
+* Winter and Summer last 15 days in ''default'', 10 in ''short'', 5 in ''very short,'' 22 in ''long ''and 40 in ''very long.''
+* Setting seasons to ''random'' will randomize them between the lengths above (as well as none) every time you re-open the world, and will occasionally boot you into the next season, if the current season gets set to none.
+* Giants set to ''less'' will have a 33% chance to spawn, while the ''default'' is 67%, ''more'' is 100%, and ''lots'' allows them to spawn in any season.
+* In the mobile version, the option of lots is not available.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Edit rog.jpg|The customization interface at the default setting.
+</gallery>
+vi:World Customization Reign of Giants

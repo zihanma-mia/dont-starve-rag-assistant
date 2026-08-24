@@ -1,0 +1,27 @@
+# Watery Grave
+
+|resources =  <br/> (one time only)
+|biome = Ocean
+|renew = No
+|spawnCode="waterygrave"
+}}
+
+'''Watery Graves''' are naturally occurring structures found in the ''Shipwrecked'' DLC. They can be found in the dark colored ship graveyards in the Ocean and can be fished out of the water. Collecting them costs 10 Sanity. When retrieved, they have a 10% chance to spawn a Pirate Ghost. Otherwise, they will always yield a Seaweed. In addition, they may yield a Coral (75% chance) and a random Trinket (50% chance). If the Bone Key, one of the keys needed to unlock the playable Woodlegs character, does not exist in the world yet, each Watery grave will have a chance to contain it. This chance is equal to 1 / (Number of Watery Graves left in the world), meaning the key is guaranteed to be obtained by fishing all the Watery Graves.
+
+During Full Moons, a Watery Grave will spawn a Pirate Ghost.
+
+  Trivia 
+* Watery Graves were introduced in the ''Release the Quacken'' update.
+
+  Gallery 
+<gallery orientation="none" widths="178" captionalign="center" hideaddbutton="true">
+wg.png|A Watery Grave.
+</gallery>
+
+
+Category:Structures
+Category:Non-Renewable
+Category:Ocean
+Category:Mob Spawning Entities
+Category:Sanity Loss
+Category:Non-Flammable

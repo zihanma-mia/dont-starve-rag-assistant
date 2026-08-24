@@ -1,0 +1,23 @@
+# Cartography Filter
+
+thumb|96px|Filter Icon
+
+'''Cartography''' is a filter in the crafting menu for ''Don't Starve Together''. It allows the players to craft objects using the Cartographer's Desk. Similar to the Ancient Tab and the Ancient Pseudoscience Station, items under this tab cannot be prototyped and then made on the go in the future; in order to craft an item under this tab, the player must always be near a Cartographer's Desk, no matter how many times the item has been crafted.
+
+ Craftable Items 
+
+
+
+  Trivia 
+* Cartography Tab was introduced in ''A New Reign'' update.
+* Before Crafting Filters were introduced the Player was not able to access the Cartography Tab while creative mode was turned on because the Cartography Tab shared the same space with the Ancient Tab.
+* Cartography is the science and practice of making maps.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Icon Cartography.png|Old Cartography Tab Icon.
+</gallery>
+
+
+vi:Cartography Tab
+Category:A New Reign

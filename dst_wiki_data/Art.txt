@@ -1,0 +1,22 @@
+# Art?
+
+|tier = 32
+|perk = Can be placed on a Wooden Table.
+|stack = Does not stack items
+|dst = 1
+|spawnCode = "decor_centerpiece"
+}}
+
+'''Art?''' is a craftable Item exclusive to ''Don't Starve Together'', introduced within the ''From Beyond'' updates. It can be crafted in the Decorations Filter with 1 Twigs, 1 Rocks, 1 Flint and 1 Gold Nugget and requires a Sawhorse to prototype. 
+
+It can be placed on a Wooden Table.
+
+  Trivia 
+
+* "Art?" was introduced in the ''Host of Horrors'' update.
+
+
+Category:Don't Starve Together
+Category:Decorations Filter
+Category:Flammable Objects
+Category:From Beyond

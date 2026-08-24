@@ -1,0 +1,157 @@
+# Construction Amulet
+
+|tier           = 5
+|sanityRestored = +2/min
+|durability     = 5 uses
+|perk           = Halves crafting requirements<br>Raises Sanity over time
+|droppedBy      = 24px|link=Ancient Pseudoscience Station
+|stack          = Does not stack
+|spawnCode      = "greenamulet"
+|description = Craft with a discount!}}
+
+
+The '''Construction Amulet''' is a  craftable item found in the Ancient Tab. It requires 1 Green Gem, 3 Nightmare Fuel and 2 Thulecite, and at least a Broken Ancient Pseudoscience Station to craft. It also can randomly drop from an Ancient Pseudoscience Station when the latter is damaged with a Hammer, Gunpowder/Slurtle Slime etc. Like all items from the Ancient Tab, Construction Amulets cannot be prototyped and Characters always need to be near an Ancient Pseudoscience Station to craft them again.
+
+While having it equipped in the chest slot, crafting items requires half the materials they would normally consume, rounded up. It degrades by 20% each time an item is crafted. It will also provide the player with a passive +2 per minute.
+
+ Common Uses 
+Each use of the Construction Amulet is a trade-off: 1/5 the cost of the amulet is spent to decrease the cost of constructing another item (the amulet has 5 uses).  The scarcity of green gems makes the Construction Amulet worth saving to craft items that require doubles (or triples, quadruples...) of hard-to-find resources.
+
+The Deconstruction Staff, Lazy Explorer and Star Caller's Staff should always be crafted with this amulet (The first to conserve the rare green gems, the other two to conserve the similarly rare yellow and orange gems).  The Thulecite Suit, Crown, and Club are generally crafted with this amulet as well (the suit can be deconstructed to make more thulecite).  Other crafting recipes may benefit in specific circumstances.
+
+Resources vary from world to world and early vs. late game.  The time spent gathering a resource (butterfly wings, green gems, thulecite, steel wool, living logs, etc.) is hard to account for, as is the benefit of crafting something otherwise unachievable early in the game.  The following table analyzes a few common uses, roughly from best use to worst.  The last 2 rows are generally unfavorable as explained in footnotes.
+
+{| class="wikitable" style="margin:auto"
+|-
+! Item !! Base Cost !! Cost With Amulet !! Net Cost !! Net Savings
+
+|-
+| Deconstruction Staff
+| ×2 ×2 ×4
+| ×1.2 ×0.4 ×1 ×2.6
+| ×0.4
+| ×0.8 ×1 ×1.4
+
+|-
+| Star Caller's Staff
+| ×2 ×2 ×4
+| ×1 ×0.2 ×0.4 ×1 ×2.6
+| ×0.2 ×0.4
+| ×1 ×1 ×1.4
+
+|-
+| The Lazy Explorer
+| ×2 ×1 ×2
+| ×1 ×0.2 ×0.4 ×1 ×1.6
+| ×0.2 ×0.4
+| ×1 ×0.4
+
+|-
+| Thulecite Suit
+| ×6 ×4
+| ×0.2 ×3.4 ×2.6
+| ×0.2
+| ×2.6 ×1.4
+
+|-
+| Thulecite Club
+| ×4 ×3 ×4
+| ×0.2 ×2.4 ×2 ×2.6
+| ×0.2
+| ×1.6 ×1 ×1.4
+
+|-
+| Thulecite Crown
+| ×4 ×4
+| ×0.2 ×2.4 ×2.6
+| ×0.2
+| ×1.6 ×1.4
+
+|-
+| War Saddle
+| ×4 ×4 ×10
+| ×2 ×0.2 ×0.4 ×2 ×0.6 ×5
+| ×0.2 ×0.4 ×0.6
+| ×2 ×2 ×5
+
+|-
+| Glossamer Saddle
+| ×2 ×4 ×68
+| ×0.2 ×0.4 ×1 ×0.6 ×2 ×34
+| ×0.2 ×0.4 ×0.6
+| ×1 ×2 + ×34
+
+|-
+| Telelocator Focus<sup>1</sup>
+| ×4 ×4 ×8
+| ×0.2 ×0.4 ×2 ×2.6 ×4
+| ×0.2 ×0.4
+| ×2 ×1.4 ×4
+
+|-
+| Construction Amulet<sup>2</sup>
+| ×1 ×2 ×3
+| ×1.2 ×1.4 ×2.6
+| ×0.2
+| ×0.6 ×0.4
+
+|}
+
+# <small>Living logs, nightmare fuel, and gold are generally more plentiful than the partial gem and thulecite, but a 4x 4x 8x crafting recipe lends itself to being halved in the right circumstance.  In a solo Wurt world, 4 gold might be more scarce than a partial green gem (Wurt can't trade with the Pig King).  Wurt might need to create gold by constructing/deconstructing Telelocator Foci.</small>
+# <small>Avoid crafting additional construction amulets using the first one.  A green gem is at least three times as rare as thulecite.  If thulecite is scarce, it's more efficient to construct and deconstruct Thelucite Suits (assuming you have the 3 thulecite to construct the first suit).</small>
+
+'''Explanation'''
+
+Since the amulet has 5 uses, 1/5 of its construction cost is consumed with each use: ×0.2 ×0.4 ×0.6.  '''Base Cost''' is the cost without the amulet.  '''Cost With Amulet''' takes half the base cost of construction and adds 1/5 of the amulet's construction cost.  The '''Net Cost''' and '''Net Savings''' columns illustrate the trade-off of using the amulet: what you spend and what you gain.
+
+'''Conclusion'''
+
+Desperate times call for desperate measures.  Depending on world resources and player goals, other worthwhile uses might include the Weather Pain, Beanbooster Circuit, Winged Sail, Ice Flingomatic, bunny and pig houses...  Any of these could also be combined with the Deconstruction Staff to quickly double less common resources (see the Wurt/Telelocator-Focus/Gold example above).
+
+  Trivia
+* The Construction Amulet shares the same in-game model with the Life Giving Amulet but its gem is green instead of red.
+
+  Bugs 
+* When left with only 20% durability remaining (its last use), the Amulet's effect '''will only partially work'''. The amulet will properly allow the player to completely build something with only the first half of its normal material cost. However, it will erroneously cause the second half of the cost to be consumed as well, if the player has the materials.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Construction Amulet Crafting Icon.png|When crafting with the Construction Amulet equipped, an icon appears next to the "Build" button.
+Construction Amulet In-Game.png|A Construction Amulet dropped on the ground.
+</gallery>
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Construction Amulet Wilson.png|Wilson wearing a Construction Amulet.
+Construction Amulet Willow.png|Willow wearing a Construction Amulet.
+Construction Amulet Wolfgang.png|Wolfgang wearing a Construction Amulet.
+Construction Amulet Wendy.png|Wendy wearing a Construction Amulet.
+Construction Amulet WX-78.png|WX-78 wearing a Construction Amulet.
+Construction Amulet Wickerbottom.png|Wickerbottom wearing a Construction Amulet.
+Construction Amulet Woodie.png|Woodie wearing a Construction Amulet.
+Construction Amulet Wes.png|Wes wearing a Construction Amulet.
+Construction Amulet Maxwell.png|Maxwell wearing a Construction Amulet.
+Construction Amulet Wagstaff.png|Wagstaff wearing a Construction Amulet.
+Construction Amulet Wigfrid.png|Wigfrid wearing a Construction Amulet.
+Construction Amulet Webber.png|Webber wearing a Construction Amulet.
+Construction Amulet Walani.png|Walani wearing a Construction Amulet.
+Construction Amulet Warly.png|Warly wearing a Construction Amulet.
+Construction Amulet Wilbur.png|Wilbur wearing a Construction Amulet.
+Construction Amulet Woodlegs.png|Woodlegs wearing a Construction Amulet.
+Construction Amulet Wilba.png|Wilba wearing a Construction Amulet.
+Construction Amulet Wormwood.png|Wormwood wearing a Construction Amulet.
+Construction Amulet Wheeler.png|Wheeler wearing a Construction Amulet.
+Construction Amulet Winona.png|Winona wearing a Construction Amulet.
+Construction Amulet Wortox.png|Wortox wearing a Construction Amulet.
+Construction Amulet Wurt.png|Wurt wearing a Construction Amulet.
+</gallery>
+
+
+es:Amuleto de construcción
+vi:Construction Amulet
+__NOTOC__
+zh:建造護符
+Category:Equipable Items
+Category:Sanity Boost
+Category:Ancient Tab
+Category:Non-Renewable
+Category:Limited use
+Category:Non-Flammable

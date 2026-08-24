@@ -1,0 +1,43 @@
+# Thick Fur
+
+×1,
+ ()
+|soldBy =  ( &times;40) 
+|stack = 10
+|filter = 
+|tier = 2
+|ingredient1 = Fur Tuft
+|multiplier1 = 90 
+|numtogive = 3
+|spawnCode = "bearger_fur"}}
+
+'''Thick Fur''' is an Item from the ''Reign of Giants'' DLC. It is dropped by the Bearger. Its only purpose is to be used to craft the Hibearnation Vest and the Insulated Pack.
+__NOTOC__
+ Hamlet
+Thick Fur is also included in the ''Hamlet'' DLC, however, the Bearger is not present. Instead, Thick Fur can be bought for 40 Oincs at 'The Sty' Oddities Emporium in the Pig City.
+
+ Don't Starve Together
+In ''Don't Starve Together'', 3 Thick Fur can be crafted from 90 Fur Tufts under the Refined Materials Filter.
+
+Thick Fur can also be crafted into a polar bearger bin in this game version.
+
+ Crafting Recipes
+
+
+
+
+
+
+
+
+es:Pelaje_espeso
+vi:Lông Dày
+Category:Items
+Category:Mob Dropped Items
+Category:Reign of Giants
+Category:Boss Dropped Items
+Category:Resources
+Category:Refine Tab
+Category:Refined Materials Filter
+Category:Don't Starve Together
+Category:Flammable Objects

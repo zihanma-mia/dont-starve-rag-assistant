@@ -1,0 +1,33 @@
+# Pillars
+
+'''Pillars''' are Structures found in Caves and Ruins. They cannot be interacted with or removed without the use of Console Commands. They can obstruct the player's view and movement, and only serve a decorative role.
+
+  Don't Starve Together 
+
+''Don't Starve Together'' introduced 2 new varieties of Pillars, Cave Rock and Flintless, matching other resources in the biomes they are found in. While visually  distinct, they are functionally identical to the original Cave Pillar. 
+
+In the ''A New Reign'' expansion, a new variant of Pillars can be found in the Atrium Biome. Similar to the Ruins version, they will change colors when the Ancient Gateway is activated.
+
+In the ''Return of Them'' expansion, the ''Forgotten Knowledge'' update introduced Archive Pillars in the Ancient Archive biome. They come in normal and broken versions.
+
+
+ Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Atrium Pillar Nightmare.png|An Atrium Pillar during the Nightmare phase.
+Cave Pillar 1.jpg|Pillar found in the Caves level.
+Ruins Pillar 2.jpg|Ancient pillars change color during the Nightmare phase of the Nightmare Cycle.
+Maxwell with Pillar.png|A Slimy Pillar found in the Ruins during the Calm Phase of the Nightmare Cycle.
+</gallery>
+
+
+fr:Pilier
+vi:Pillars
+Category:Naturally Spawning Objects
+Category:Nightmare State Indicator
+Category:Indestructible Object
+Category:Structures
+Category:Non-Flammable
+Category:Don't Starve Together
+Category:A New Reign
+Category:Return of Them

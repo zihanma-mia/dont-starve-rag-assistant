@@ -1,0 +1,229 @@
+# Crabby Hermit
+
+<div class="navbuttons">
+
+
+</div>
+
+|specialAbility = Grants access to Bottle Exchange Filter.<br>Rewards players with ,  and .
+|health = Cannot be killed
+|spawnCode = "hermitcrab"
+}}
+
+The '''Crabby Hermit''', or '''Pearl''', is a Mob exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. She can be found on the Hermit Island.
+
+Becoming friends with the Crabby Hermit is the only way to acquire Pearl's Pearl which is a critical part of the long chain of events necessary to summon the Celestial Champion.  Players help the Crabby Hermit in various ways to increase friendship.  Each time her friendship level increases, she drops Bundles of Thanks (see below) or offers increased access to the Bottle Exchange Filter.  She is immune to all damage.
+
+  Behavior 
+
+The Crabby Hermit goes out of the Hermit Home during the day. She roams her island fishing, harvesting, and offering crabby comments.  As friendship increases, her tone softens.  In worlds where daytime is turned off, she will roam her island regardless of the time of day.
+
+  Friendship 
+
+Completing various acts of service for the Crabby Hermit makes her more friendly.  Friendship level 1 grants access to the Bottle Exchange Filter when a player clicks on the Crabby Hermit. New crafting recipes are unlocked at friendship levels 3, 6, 8, and 9.  She drops a Bundle of Thanks at other levels.  She also drops a Bundle of Thanks when certain tasks are repeated, though repeating a task does not advance her friendship level.  When all three of the Hermit Home upgrades are completed, plus any 7 of the other tasks below, she will award the player with Pearl's Pearl.
+
+Some tasks can be repeated for extra Bundles of Thanks (and duplicate adverts), but friendship points are only granted the first time a task is completed.  Friendship points remain even if players take back their gifts after the point is earned.
+
+Here are all the ways to earn friendship points:
+
+* Tasks completed on (or around) Hermit Island:
+** Upgrading the Hermit Home.  Three upgrades are available for a total of 3 points.
+** Drying 6 Food items simultaneously.  The Bull Kelp Stalks on her island can be dried into Kelp Fronds for an easy first point.
+** Planting 10 Flowers.  Once this task is completed, Pearl's Bundles of Thanks will include honey.
+** Planting ''and Fertilizing'' 8 Berry Bushes or Juicy Berry Bushes.
+** Removing all Underwater Salvageables around the Island.
+** Killing the Meat Bulb (Lureplant) that appears at the beginning of spring.  A Lureplant planted on Hermit Island by the player cannot be killed for a friendship point.
+** Building a Wooden Chair (when Pearl sits on it).  Pearl gives a blueprint for this chair after a Replica Relic Chair is built on the island.  The Wooden Chair can then be crafted at a Sawhorse.
+* Gifts given to Pearl:
+** A Pretty Parasol, Umbrella or Eyebrella, but only when it's Raining.
+** An insulated chest-slot item when Snow is falling such as the Breezy Vest, Puffy Vest, Dapper Vest, or Rain Coat.  Head slot clothing doesn't count.
+** A Flower Salad.
+** A heavy Fallounder.  Pearl awards the player an Advert for the Stupefying Lure in return.
+** A heavy Bloomfin Tuna.  Pearl awards an advert for the Rainy Day Lure.
+** A heavy Scorching Sunfish.  Pearl awards an advert for the Heavy Weighted Lure.
+** A heavy Ice Bream.  Pearl awards an advert for the Snow Day Lure.
+** 5 heavy Ocean Fish, excluding the four seasonal fish.
+
+An Ocean Fish is heavy if it's in the upper 70% of its Weight range. Heavy fishes produce an extra examination quote when weighed with a Pocket Scale. The player can also offer all fish to Pearl and she will rudely return any that are underweight. A Heavy Weighted Lure will only attract the heavy fishes within a shoal, saving the player time catching and weighing all of the fish. A Tin Fishing Bin will keep all Ocean fishes fresh until they can be shown to Pearl.
+
+To finish Pearl's quests and obtain the maximum level of friendship the player will need to bring many of the following resources:
+
+* 10 Cookie Cutter Shells 
+* 12 Boards (10 for the home upgrade, 2 for the Pinchin' Winch)
+* Any boat and an oar
+* 1 Firefly
+* 10 Marbles
+* 6 Cut Stone (5 for the home upgrade, 1 for the Pinchin' Winch)
+* 3 Light bulbs
+* 10 Moon Rocks
+* 7 Ropes (5 for the home upgrade, 2 for the Pinchin' Winch)
+* 5 Carpeted Flooring
+* 1 Empty Bottle
+* 10 Butterflies (or 1 butterfly and a Bug Net with at least 9 uses left to catch more butterflies on the island once you plant the flower).
+* 8 Berry Bushes
+* 8 Fertilizer
+* 1 rain protection item while it's raining (tip: the player can pick the flowers they planted to craft a Pretty Parasol as soon as it starts to rain)
+* 1 body insulation item while it's snowing
+* Any weapon or tool to destroy the Lureplant
+* 6 meats (Or kelps from the island)
+* A Flower Salad
+
+The color of the Crabby Hermit's speech goes from light pink at level 1, to magenta at level 4 and light purple at level 8.  Players begin to see her as '''Pearl''' and her Hermit Home as ''Pearl's Place'' at level 8.  As she gets friendlier, she becomes more likely to dance, particularly when a player performs the dance emote.
+
+  Bottle Exchange 
+
+
+Below is a table of the levels of friendship required to unlock each of the Bottle Exchange Filter items.
+{| class="article-table mw-collapsible-content" style="text-align:center;"
+! style="text-align:center;"| Item
+! style="text-align:center;"| Name
+! style="text-align:center;"| Level
+! style="text-align:center;"| Price
+|-
+|
+|Shell Bell Bundle
+|1
+|
+|-
+|
+|Pinchin' Winch Blueprint
+|1
+|
+|-
+|
+|Shell Beach Turf Blueprint
+|1
+|'''×3'''
+|-
+|
+|Jet Quill Float
+|3
+|
+|-
+|
+|Crimson Quill Float
+|3
+|
+|-
+|
+|Azure Quill Float
+|3
+|
+|-
+|
+|Saffron Quill Float
+|3
+|
+|-
+|
+|Tackle Box
+|3
+|'''×3'''
+|-
+|
+|Rainy Day Lure
+|6
+|
+|-
+|
+|Snow Day Lure
+|6
+|
+|-
+|
+|Stupefying Lure
+|6
+|
+|-
+|
+|Heavy Weighted Lure
+|6
+|
+|-
+|
+|Down Quill Float
+|8
+|
+|-
+|
+|Malbatross Quill Float
+|8
+|
+|-
+|
+|Fish Food
+|8
+|
+|-
+|
+|Fish Food Blueprint
+|8
+|'''×5'''
+|-
+|
+|Spectackler Box
+|9
+|'''×6'''
+|}
+
+  Bundle of Thanks 
+
+|drops =   <br>
+|stack = Does not stack
+|dst = 1
+|spawnCode = "hermit_bundle"
+}}
+
+A '''Bundle of Thanks''' is given by the Crabby Hermit to reward tasks.
+
+Bundle of Thanks contains 3 random Shell Bells (40%, 40%, 20%), except at level 2 where there aren't any. It also contains 1 Honey if the Flower task has been completed.
+
+At level 2, 4, 5 and 7 the Bundle of Thanks also contains one random Lure from the following: Rainy Day Lure, Snow Day Lure, Stupefying Lure and Heavy Weighted Lure, with a 25% chance each.
+
+  Shell Bell Bundle 
+
+|drops = 
+|stack = Does not stack
+|dst= 1
+|spawnCode = "hermit_bundle_shells"
+}}
+
+The '''Shell Bell Bundle''' is an Item that can be obtained in exchange for 1 Empty Bottle in the Bottle Exchange Filter of the Crabby Hermit.
+
+A Shell Bell Bundle contains 8 random Shell Bells with a 40% chance for Soprano Shell Bells, a 40% chance for Alto Shell Bells and a 20% chance for Baritone Shell Bells.
+
+
+  Trivia 
+
+* The Crabby Hermit and the Bundle of Thanks were introduced in the ''She Sells Sea Shells'' update.
+*Based on the gifts she gives the player (along with her appearance, and the update that added her), she appears to be based on Mary Anning, a fossil collector, palaeontologist, and dealer who inspired the popular tongue twister "She sells seashells".
+*The name "Crabby Hermit" could be a play on Hermit Crab
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+She Sells Sea Shells Beta Promo.png|Promo image of the Crabby Hermit released along with the ''She Sells Sea Shells'' beta forum post.
+ROT She Sells Sea Shells Update Promo.gif|The Crabby Hermit featured in a promotional animation for the ''She Sells Sea Shells'' update.
+She Sell Sea Shell Trailer Crabby Hermit.jpg|Crabby Hermit in the ''She Sells Sea Shells'' Trailer.
+RWP 278 Crabby Hermit Concept Art.jpg|Crabby Hermit concept art from ''Rhymes With Play'' #278.
+File:Pearl in the eyeofthestorm trailer..png|Crabby hermit as seen in the Eye of the Storm trailer
+Crabby Hermit emoji from official Klei Discord server.png|Crabby Hermit emoji from official Klei Discord server.
+</gallery>
+
+  Sounds 
+
+{| class="wikitable"
+|Crabby Hermit's voice.
+|File:Crabby Hermit Voice L1.oggFile:Crabby Hermit Voice L2.oggFile:Crabby Hermit Voice L3.ogg
+|-
+|The musical stings that sound when a new level of friendship has been achieved.
+|File:Crabby Hermit Friendship Sting 1.oggFile:Crabby Hermit Friendship Sting 2.oggFile:Crabby Hermit Friendship Sting 3.oggFile:Crabby Hermit Friendship Sting 4.oggFile:Crabby Hermit Friendship Sting 5.oggFile:Crabby Hermit Friendship Sting 6.oggFile:Crabby Hermit Friendship Sting 7.oggFile:Crabby Hermit Friendship Sting 8.oggFile:Crabby Hermit Friendship Sting 9.oggFile:Crabby Hermit Friendship Sting 10.ogg
+|}
+
+
+
+vi:Crabby Hermit
+zh:寄居蟹隐士
+Category:Talkers
+Category:Return of Them
+Category:Crafting Stations

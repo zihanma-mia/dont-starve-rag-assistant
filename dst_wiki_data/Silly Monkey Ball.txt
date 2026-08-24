@@ -1,0 +1,21 @@
+# Silly Monkey Ball
+
+The '''Silly Monkey Ball''' is a craftable Item in the ''Shipwrecked'' DLC. It is found in the Survival Tab, requires 2 Snakeskin, 2 Rope and a Banana to craft, and a Science Machine to prototype. Silly Monkey Balls can be used to distract Prime Apes.
+
+When used, Prime Apes in the area will focus on the Silly Monkey Ball, and will no longer chase the player if they were aggressive, nor will they pick up items in the area until the Silly Monkey Ball is gone.
+
+ Trivia
+* The Silly Monkey Ball was introduced in the ''Hang Ten'' update.
+* Silly Monkey Ball may be a reference to [http://supermonkeyball.wikia.com/wiki/Super_Monkey_Ball_Wiki Super Monkey Ball].
+* The inspection text from Wilson is a reference to Wilson the volleyball, from the 2000 film Cast Away, of whom Wilson himself is named after.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+SW Update Hang Ten.png|Silly Monkey Ball as seen in the poster for the ''Hang Ten'' update.
+</gallery>
+
+
+Category:Craftable Items
+Category:Limited use
+Category:Non-Flammable
+Category:Survival Tab

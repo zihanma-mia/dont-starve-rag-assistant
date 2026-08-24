@@ -1,0 +1,51 @@
+# Butterfly Wings
+
+98%,  1% &times;3'''
+|spawnCode = "butterflywings"}}
+</span><b>”</b><br><b>“</b><span class="DSWQuoteText">Sorry! Sorry! How awful. 
+|maxwell = Ha ha ha. I got him!
+|wagstaff = Delightful! Deceased butterfly wings have medicinal properties here.
+|wigfrid = A pretty söuvenir.
+|webber = Pick our teeth with butterfly bones.
+|walani = I feel pretty bad about that.
+|warly = I wonder what dishes I could create with these?
+|woodlegs = I got me th'prettiest part.
+|wilba = WILBA HATH WINGS!
+|wormwood = Not for flying
+|wheeler = If I launch it with my Pew-matic, will it start fluttering again?
+|winona = There's no flight in their future.
+|wortox = Fly away, sweet soul.
+|wurt = Pluck, pluck!
+|walter = Nature's pretty amazing, isn't it?
+|wanda = Careful with those!
+|choose = woodie}}
+'''Butterfly Wings''' are a Food item dropped by killing Butterflies. They are a very reliable drop (98%), although there is a small chance of getting Butter instead (2%).
+
+Eating Butterfly Wings will restore 8 Health, the same as a Spider Gland, and a little bit of Hunger. They can be used to create Butter Muffins in a Crock Pot. Butterfly Wings can be easily farmed by setting up a Butterfly Farm, with Beefalo in heat, Hounds, or even Catcoons in RoG.
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' DLC, Butterfly Wings can be acquired by destroying Tumbleweeds. Doing this will not provoke Krampus. Butterfly Wings can also be given to Catcoons to befriend them.
+
+In the ''Shipwrecked'' DLC, Butterfly Wings take on a blue appearance as do the tropical Butterflies they drop from.
+
+In the ''Hamlet'' DLC, Butterfly Wings can still be obtained by killing butterflies that spawn from evil flower, or normal flowers in areas without turf.
+
+  Usage 
+
+
+
+
+
+  Tips 
+
+* Butterfly Wings are a good healing item during early game and in a pinch. They provide the same amount of healing as Spider Glands do. However, Butterfly Wings can be obtained easier, and with less risk. On the other hand, unlike Spider Glands, Butterfly Wings spoil over time, and are difficult to obtain during the Night or Winter. While the Spider Glands can be used to make Healing Salves, Butterfly Wings can be used to make Butter Muffins to heal same amount of additional hit points, however the latter requires a Crock Pot.
+* Even though it is dropped by an animal, it is not considered meat. This means it cannot be eaten by Wigfrid, but can be eaten by Wurt (this is probably due to the fact that butterflies are considered to be flying flowers and therefore a plant based food)
+
+
+
+pl:Skrzydła motyla
+fr:Ailes de papillon
+Category:Healing
+Category:Perishables
+Category:Non-Flammable

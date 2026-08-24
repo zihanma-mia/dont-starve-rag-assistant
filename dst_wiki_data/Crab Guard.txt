@@ -1,0 +1,111 @@
+# Crab Guard
+
+Crab Guard 
+&times;1 + 25%<br>&times;1 + 25%<br>50% + 15%
+|health = 200 - 840
+|damage = 30
+|sanitydrain= -25/min
+|lunarAligned = 1
+|spawnCode = "crabking_mob"
+}}
+
+'''Crab Guards''' are hostile mobs exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. They spawn during the Crab King fight after an area of Ice Floe is created. Between 3 and 8 Crab Guards spawn depending on the amount of socketed Purple Gems on the Crab King.
+
+Crab Guards have 200 - 840 health, depending on the amount of socketed Purple Gems. When killed, they drop 1-2 Meat, 1-2 Rocks, and 0-2 Flint.
+
+  Behavior 
+
+Crab Guards are hostile towards players. They deal 30 damage and have a sanity aura of -25/min.  
+Crab Guards can be put to sleep with 2 Sleep Darts; this number increases with every socketed Purple Gem up to 22.
+
+
+ Crab Knight 
+&times;1 + 50% + 25%<br>&times;1 + 50% + 50%<br>&times;1 + 25%
+|health = 1000
+|damage = 80
+|sanitydrain= -40/min
+|lunarAligned = 1
+|spawnCode = "crabking_mob_knight"
+}}
+
+'''Crab Knights''' are hostile mobs exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. They spawn during the Crab King fight after the health of the Crab King gets below 3000 and an area of Ice Floe is created. 
+
+Crab Knights have 1000 health. When killed, they drop 1-3 Meat, 1-3 Rocks, and 1-2 Flint.
+
+  Behavior 
+
+Crab Knights are hostile towards players. They deal 80 damage and have a sanity aura of -40/min. Crab Knights can perform a special attack, spinning quickly in one direction for a short time.
+
+Crab Knights can be put to sleep with 12 Sleep Darts; this number increases with every socketed Purple Gem up to 32.
+
+
+  Gem Effects 
+
+The Crab King's fighting abilities depend on the number of gems of each color socketed into him. Iridescent Gems count as 1 of each color and the Pearl's Pearl counts as 3 of each color.
+
+Below is the table showing the effects for Purple Gems on Crab Guards and Crab Knights.
+
+{| class="wikitable" style="text-align:center"
+|-
+!Gem count
+!Number of Crab Guards
+!Crab Guard health
+!Crab Guard sleep resistance
+!Crab Knight sleep resistance
+|-
+!&times;0
+| rowspan="2" |3
+|200
+| rowspan="5" |2
+| rowspan="5" |12
+|-
+!&times;1
+|220
+|-
+!&times;2
+| rowspan="2" |4
+|240
+|-
+!&times;3
+|260
+|-
+!&times;4
+| rowspan="2" |5
+|280
+|-
+!&times;5
+|350
+| rowspan="3" |12
+| rowspan="3" |22
+|-
+!&times;6
+| rowspan="2" |6
+|380
+|-
+!&times;7
+|410
+|-
+!&times;8
+| rowspan="2" |7
+|520
+| rowspan="4" |22
+| rowspan="4" |32
+|-
+!&times;9
+|560
+|-
+!&times;10
+| rowspan="2" |8
+|600
+|-
+!&times;11
+|840
+|}
+
+  Trivia 
+
+* Crab Guards and Crab Knights were introduced in the ''Staying Afloat'' update.
+
+
+Category:Hostile Creatures
+Category:Sanity Loss

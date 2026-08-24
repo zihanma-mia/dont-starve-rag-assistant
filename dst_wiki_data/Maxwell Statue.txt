@@ -1,0 +1,50 @@
+# Maxwell Statue
+
+<br>  
+|perk=Unlocks  for ()
+|resources =  x2-3<br/>( )
+|renew = No
+|biome = Chess
+|spawnCode = "statuemaxwell"
+|imagewidth = 151px}}
+
+The '''Maxwell Statue''' is a naturally-spawning Structure that can be found in all worlds of Adventure Mode and rarely in Sandbox Mode in various Set Pieces. It can be mined with a Pickaxe, Opulent Pickaxe or Pick/Axe to obtain Marble. Gunpowder and Slurtle Slime can also be used for the same effect. It is also used by Maxwell to lock Wes in an invisible chamber.
+
+If the player destroys the Maxwell Statue that is present in the final chapter of Adventure Mode ''(Epilogue: Checkmate''), 3-4 Clockwork Monsters will spawn around the statue, and the player's sanity level will drop to 0 immediately. The player must kill all the mobs to restore sanity. 
+
+32px Reign of Giants
+In the ''Reign of Giants'' DLC, the Maxwell Statue is more common in Sandbox Mode and is usually found in small Chess Biome Set Pieces guarded by Clockwork Monsters. The Old Bell and the Weather Pain can also be used to destroy the Statue.
+
+  Don't Starve Together
+
+In ''Don't Starve Together'', mining the Maxwell Statue will additionally drop a Sketch for Sculpting a Kingly Figure. Mining the statue also unlocks the chess piece in the world, allowing Tumbleweeds to drop the sketch. Because of the Story Line progressing, characters have different quotes for the statue. Also, instead of the usual statue, an overgrown statue of Maxwell may appear
+
+
+ Trivia
+* This structure was added in ''A Little Rain Must Fall'' Update, but only naturally generated following the ''Doorway to Adventure'' Update.
+
+ Gallery
+<gallery captionalign="center">
+statue mined.png|Maxwell Statue when mined.
+statuebroken.png|Maxwell Statue when mined, almost broken.
+Sandbox Maxwell Statue.jpg|Maxwell Statue in the Maxwell's Cemetery Set Piece in Sandbox Mode.
+World 6 Maxwell Statue Before Mined.png|Maxwell Statue in the Locked Wes Set Piece in Adventure Mode.
+World 6 Maxwell Statue After Mined.png|The Statue spawning Clockwork Bishops after being mined.
+The_End_is_Nigh.jpg|''The End is Nigh'' artwork with a Maxwell Statue.
+Trailer DST Maxwell Statue.png|A Maxwell Statue, as seen in the ''A New Reign'' cinematic.
+DST Nightmare Wallpaper.jpg|A Maxwell Statue as seen on the Steam "Nightmare" wallpaper.
+</gallery>
+
+
+
+__NOTOC__
+vi:Maxwell Statue
+fr:Statue de Maxwell
+Category:Mineable Objects
+Category:Resources
+Category:Non-Renewable
+Category:Adventure Mode
+Category:Non-Flammable
+Category:Structures
+Category:Mob Spawning Entities
+Category:Don't Starve Together

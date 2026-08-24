@@ -1,0 +1,42 @@
+# Cannon
+
+|tier = 6
+|stack = Does not stack
+|spawnCode = "boat_cannon_kit"<br>"boat_cannon"
+}}
+
+<tabber>
+|-|Kit=
+
+|-|Empty=
+
+|-|Loaded=
+
+|-|Out of ammo=
+
+</tabber>
+The '''Cannon Kit''' is a craftable Structure exclusive to ''Don't Starve Together'' introduced in ''The Curse of Moon Quay'' update. Its crafting recipe can be obtained from the Queen of Moon Quay in exchange for Bananas if the player does not have any Accursed Trinkets. Once obtained the recipe can be found in the Sailing Filter.
+
+The Cannon Kit can be deployed on a Boat. It can be loaded with Cannonballs and be fired at a target in front of it. The Cannon's range of attack depends on the player's position, it will aim towards the opposite direction from where the player is standing which allows the Cannon to fire in any direction.
+
+Cannons can be placed on a Boat or on the ground. Boats get pushed back in the opposite direction of a shot. On Moon Quay, Cannons can be found on Docks inhabited by Powder Monkeys, who use them as weapons and shoot at any approaching player Boats.
+
+
+  Gallery 
+
+<gallery>
+RWP Cannon Concept Art.png|Concept art of the Cannon shown in Rhymes With Play stream.
+RWP Cannon Concept Art2.gif|Concept art of the Cannon shown in Rhymes With Play stream.
+Boat cannon.png|Old Boat cannon from ''Don't Starve: Newhome'' beta files.
+Boat cannon loaded.png|Old Boat cannon loaded from ''Don't Starve: Newhome'' beta files.
+Boat cannon launch pre.gif|Old Boat cannon launch pre from ''Don't Starve: Newhome'' beta files.
+Boat cannon launch pst.gif|Old Boat cannon launch pst from ''Don't Starve: Newhome'' beta files.
+Boat cannon loaded pre.gif|Old Boat cannon loaded pre from ''Don't Starve: Newhome'' beta files.
+</gallery>
+
+  Trivia 
+
+* If you accidentally set fire to a loaded cannon, it will shoot.
+
+Category:Weapons Filter
+vi:Cannon Kit

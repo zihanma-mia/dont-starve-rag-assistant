@@ -1,0 +1,43 @@
+# Hay Wall
+
+|tier = 1
+|burnTime = 30/15 sec
+|stack = 20
+|spawnCode = "wall_hay_item"
+}}
+
+|resources = 
+|renew = Yes
+|spawnCode = "wall_hay"
+}}
+
+The '''Hay Wall''' is the weakest of the four (six in don't starve together) Walls, a craftable Item and a deployable Structure that prevents the player's and Mobs' movement. Once built, it can be repaired or upgraded to a second tier with another piece of Hay Wall or enough Cut Grass. It can be attacked and destroyed, leaving a destroyed Hay Wall. Hammering the wall will yield two Cut Grass from the second tier and one Cut Grass from other tiers. It has a maximum of 100 health and 50 health when first built before upgrades. The Hay Wall is highly flammable and one should exercise caution when fighting Red Hounds near it, or during a ''Reign Of Giants'' Summer. If burned, they will drop one Ash.
+
+In the ''Shipwrecked'' and ''Hamlet'' DLC, Strong Winds can erode and destroy Hay Walls.
+
+ Recipe 
+
+
+
+  Trivia 
+* Prior to the ''Moderately Friendly Update'', walls could be repaired using healing items, such as the Honey Poultice.
+
+  Gallery 
+<gallery captionalign="center">
+Old Hay Wall Build.png|Old Hay Wall
+Hay Wall tiers.png|All Old Hay Wall tiers.
+File:Build Wall interface.png|Build Wall interface.
+Walls.PNG|All types of walls (not including DLC) built next to each other. In order, from outside to inside: Stone Wall, Thulecite Wall, Wood Wall, Hay Wall.
+</gallery>
+
+
+vi:Hay Wall
+Category:Items
+Category:Science
+Category:Structures Tab
+Category:Structures Filter
+Category:Decorations Filter
+Category:Structures
+Category:Naturally Spawning Objects
+Category:Craftable Items
+Category:Craftable Structures

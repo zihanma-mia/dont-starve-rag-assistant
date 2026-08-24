@@ -1,0 +1,65 @@
+# Red Cap
+
+× 0.5
+|droppedBy = ,  ()<br> <br> 
+|spawnCode1 = "red_cap"
+|spawnCode2 = "red_cap_cooked"
+|burnTime1 = none
+|burnTime2 = 15/7.5 sec
+}}
+
+The '''Red Cap''' is a Vegetable food item that can be harvested from Red Mushrooms or Red Mushtrees. Eating it raw will restore 12.5  at the cost of 20 , making it unviable as a food source for every character except for Wormwood. However, it can be used as a Crock Pot filler without any health penalty. Red Caps can be dropped on the ground to indirectly damage Mobs if they eat it.
+
+ Cooked Red Cap 
+
+'''Cooked Red Cap''' is a Vegetable Food item made by Cooking a Red Cap on a fire (Campfire, Fire Pit, or a Dwarf Star). Unlike its raw counterpart, the Cooked Red Cap will not deduct any health points, instead restoring 1 . However, it will now take away 10  instead, while restoring no hunger. The Cooked Red Cap can also be used as fuel.
+
+  Downloadable Content 
+
+In the ''Shipwrecked'' DLC, Red Caps can be obtained by using the Slot Machine.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', the Toadstool has a chance to drop Red Caps upon death. Red Caps are required to craft Sunrise Lures and the Red Funcap. A Mushroom Planter can be used to grow Red Mushrooms by planting a Red Cap or Red Mushroom Spores in it.
+
+  Usage 
+
+
+
+
+  Crafting Recipes 
+
+
+
+
+
+
+ Crock Pot Recipes
+
+
+
+  Tips 
+
+* Red Caps damaging Mobs that eat it is especially useful when dealing with Gobblers as 3 Red Caps in a stack can kill one Gobbler, providing Drumsticks. 13 Red Caps fed to Beefalo in a row will kill it without attracting attention of the herd.
+* Wormwood can eat Red Caps to gain easy Hunger, as he doesn't lose Health when eating them.
+
+  Trivia 
+
+* The Red Cap's appearance and toxicity is likely based on the Amanita muscaria which contain a toxin that causes hallucinations and intoxication.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Giant Edition Wii U.png|Wilson in a poster announcing the release of ''Don't Starve: Giant Edition'' on the Wii U.
+</gallery>
+
+
+__NOTOC__
+vi:Nấm Rơm
+Category:Perishables
+Category:Vegetables
+Category:Health Loss
+Category:Healing
+Category:Sanity Loss
+Category:Mob Dropped Items
+Category:Boss Dropped Items

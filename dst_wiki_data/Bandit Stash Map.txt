@@ -1,0 +1,24 @@
+# Bandit Stash Map
+
+|stack = Does not stack
+|spawnCode = "banditmap"}}
+
+The '''Bandit Stash Map''' is an Item exclusive to ''Hamlet'' DLC that is dropped by the Masked Pig upon death. If the player reads it, a red '''X''' appears on their Map indicating the location of a Secret Bandit Camp.
+
+Upon reaching the Bandit Camp, it must be dug up using a Shovel. This will produce a Peagawk Plume and a Chest which will contain rare/valuable items, such as Food, Gold, Armor, or Oincs.
+
+  Trivia
+* The Bandit Stash Map acts similarly to a Message in a Bottle from the ''Shipwrecked'' DLC.
+* It is impossible to read a Bandit Stash Map inside a house. If the player tries to do it, the Map will open, but no X mark will be displayed. However, when the player leaves the house, the X will be on the map.
+* If the player uses Console Commands to spawn a Bandit Stash Map, it will not be readable by the Character, and will vanish from the Inventory upon trying.
+* The chests can be damaged/discovered if smaller parts of the Iron Hulk perform a leap attack and their AoE hits an area where the chest is hidden, even if you haven't discovered it with a Bandit Stash Map. Though, this is obviously an unreliable method of finding these chests.
+
+  Gallery 
+<gallery hideaddbutton="true" captionalign="center">
+Minimap X Marks the Spot.png|The X symbol appearing on the Map to indicate a Secret Bandit Camp's location.
+Secret Bandit Camp Wolfgang.png|Wolfgang next to a Secret Bandit Camp.
+Bandit Stash Map Range.jpg|The Secret Bandit Camp can only appear at a certain distance from the player. Here, the purple zone.
+</gallery>
+
+
+vi:Bandit Stash Map

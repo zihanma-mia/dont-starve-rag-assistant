@@ -1,0 +1,31 @@
+# Snakeskin
+
+(16%),  (10%) , (Snake Den, )
+ (16%) 
+|stack = 40
+|spawnCode="snakeskin"
+}}
+
+'''Snakeskin''' is a resource introduced in the ''Shipwrecked'' DLC. It is obtained by killing Snakes or by digging up a Snake infested Viney Bush. Snakeskin is used in a number of crafting recipes and can be used to craft Wetness resistant clothing, a Sail, flooring, and a Ball to distract Prime Apes.
+
+ Hamlet
+Snakeskin is also included in the ''Hamlet'' DLC, however, it can only be obtained by killing Vipers and has a very different appearance.
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+ Tips
+* Since Snakes are hostile to most mobs, Snake Skin can be farmed easily by placing other mobs near snake-infested Viney Bushes. However, The mobs need to be active at dusk and night, since Snakes are only active during those times. Prime Apes and Spiders work well for this purpose. Prime Apes will collect the drops (except with Wilbur), which means the player will need to kill or befriend them to obtain the Snake Skin.
+
+
+es:Piel de serpiente
+Category:Flammable Objects
+Category:Hamlet

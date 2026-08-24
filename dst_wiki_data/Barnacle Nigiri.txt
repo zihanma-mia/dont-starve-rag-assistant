@@ -1,0 +1,26 @@
+# Barnacle Nigiri
+
+'''Barnacle Nigiri''' is a Crock Pot recipe exclusive to ''Don't Starve Together'' introduced in ''Return of Them''. It is made of 1 Barnacles, 1 Kelp Fronds and 1 Eggs. It takes 10 seconds to cook and 10 Days to Spoil.
+
+When consumed, it restores 40 , 37.5  and 15 .
+
+Only Raw and Cooked Kelp Fronds are accepted. Using Dried Kelp Fronds will result in Barnacle Pita instead.
+
+  Prerequisites 
+
+* Requires: link=Barnacle
+* Requires: link=Kelp Fronds
+* Requires: link=Eggs
+* Excludes: 400px|link=Dried Kelp Fronds
+
+  Recipe 
+
+
+
+  Trivia 
+
+* Barnacle Nigiri was introduced in the ''Troubled Waters'' update.
+* Barnacle Nigiri appears to be Tamagoyaki (aka Tamago) a rolled sweet egg omelette often put on top of sushi or in bento, as referenced by the necessity of egg in the recipe, with the barnacle replacing the sushi rice.
+
+
+Category:Return of Them

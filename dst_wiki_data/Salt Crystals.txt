@@ -1,0 +1,55 @@
+# Salt Crystals
+
+|hpRestored = 1
+|hungerRestored = 0
+|spoil = Does not spoil
+|droppedBy = &times; 3-4
+|stack = 40
+|spawnCode = "saltrock"
+}}
+
+'''Salt Crystals''' are an item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They are dropped by destroyed or mined Salt Formations found in the Ocean.
+
+  Usage 
+
+Salt Crystals are required to craft the Salt Box, the Gourmet Salt Lick, and Collected Dust. Three Salt Crystals can also be ground into two Seasoning Salt spices by Warly using the Portable Grinding Mill.
+
+Salt Crystals can be used to add 50% freshness to perishable Foods (up to a maximum of 100% freshness). If used on a stack of Food, the effect is divided by the size of the stack such that 5 foods of 45% freshness would become 55% freshness (50 / 5 = 10 freshness each). Salt Crystals can only be used on food items that can be put in a Salt Box.
+
+Salt Crystals can also be used to restore the durability of a Gourmet Salt Lick by 80.
+
+  Crafting Recipes 
+
+
+
+
+
+
+  The Gorge 
+
+
+
+<tabber>
+Salt Crystals=
+
+|-|Salt=
+
+</tabber>
+Salt Crystals were initially introduced in ''The Gorge'' event. In this event, in order to receive Salt Crystals, one must install a Salt Rack at a Salt Pond and wait two minutes until it is ready to be harvested. Once the time is up, Salt Crystals will appear out of the pond and can then be harvested, resulting in a Salt Crystal which can be ground up with the Mealing Stone, granting the player three Salt.
+
+'''Salt''' is very useful as it can be used to extend the freshness of cooked meals while also increasing the value of the food item that is given to the Gnaw. In addition, three Salt can be traded with the Swamp Pig Elder for a Key.
+
+  Trivia 
+
+*Salt Crystals were introduced to the main game in the ''Salty Dog'' update.
+*Warly, Wortox, and Wormwood have unimplemented quotes for Salt Crystals and Salt in ''The Gorge'' event.
+**For Salt Crystals, Warly says, "Salt. The tastiest mineral.", Wortox says, "Humans use it as a "spice"." and Wormwood says, "Rock Tongue Stinger".
+**For Salt, Warly says, "It's full of salt.", Wortox says, "Mortals tongues seem to like it." and Wormwood says, "Tasty Rocks. Mmmmm...".
+
+
+
+vi:Salt Crystals
+Category:Events
+Category:Return of Them
+Category:Food
+Category:Non-Survivor Foods

@@ -1,0 +1,61 @@
+# Bumpers
+
+Kelp Bumper 
+
+|durability = 20
+|stack = 20
+|dst = 1
+|spawnCode = "boat_bumper_kelp_kit"<br>"boat_bumper_kelp"
+|scrapbook = Absorbs collision damage of the boat it is mounted on. Can be repaired with Kelp.
+}}
+<tabber>
+Structure=
+
+|-|Kit=
+
+</tabber>
+The '''Kelp Bumper Kit''' is a craftable Item in the Seafaring filter, exclusive to ''Don't Starve Together'' introduced in ''The Curse of Moon Quay'' update. It requires 3 Kelp Fronds and 3 Cut Grass to craft. It is used to strengthen a Boat by installing a bumper on the edge of the vessel. It has 20 durability, which provides a small protection for the raft from collision damage. If it is damaged and not destroyed, the player can use Kelp Fronds to repair it.
+
+
+ Shell Bumper 
+
+|durability = 40
+|stack = 20
+|dst = 1
+|spawnCode = "boat_bumper_shell_kit"<br>"boat_bumper_shell"
+|scrapbook = Absorbs collision damage of the boat it is mounted on. Can be repaired with Broken Shells.
+}}
+<tabber>
+Structure=
+
+|-|Kit=
+
+</tabber>
+The '''Shell Bumper''' is a hardened version of the bumper. The kit requires 3 Broken Shells and a Rope to craft. It has 40 durability. If it is damaged and not destroyed, the player can use a Broken Shells to repair it.
+
+
+ Crab King Bumper 
+&times;8
+|stack = 20
+|spawnCode = "boat_bumper_crabking_kit"<br>"boat_bumper_crabking"
+|scrapbook = A roctake damage when bumping into land. Take that, land!
+}}
+<tabber>
+Structure=
+
+|-|Kit=
+
+</tabber>
+The '''Crab King Bumper Kit''' is an Item exclusive to ''Don't Starve Together'', introduced in ''From Beyond'' updates. It cannot be crafted. The Crab King drops 8 Bumper Kits upon defeat. 
+
+The '''Crab King Bumper''' is used to strengthen a Boat by installing a bumper on the edge of the vessel. It has 150 durability, which provides a huge protection for the raft from collision damage and is immune to damage from bumping into land. If it is damaged and not destroyed, the player can use Rocks, Cut Stone, or Stone Walls to repair it.
+
+
+ Gallery
+<gallery>
+RWP Bumper Concept Art.png|Concept art of the Bumpers shown in Rhymes With Play stream.
+RWP Bumper Concept Art 2.png|Concept art of the Bumpers shown in Rhymes With Play stream.
+</gallery>
+
+
+ru:Набор для бампера

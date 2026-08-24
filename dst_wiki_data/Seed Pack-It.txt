@@ -1,0 +1,59 @@
+# Seed Pack-It
+
+|tier = 2
+|perk = Store Seeds.
+Contents receive 50% spoilage rate.
+|stack = Does not stack
+|spawnCode = "seedpouch"
+}}
+
+The '''Seed Pack-It''' is a Backpack item exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''.
+
+The Seed Pack-It has 14 slots, but it can only contain Seeds, Plant Seeds, Birchnuts, Pine Cones, Twiggy Tree Cones and Marble Beans. When a seed is picked up by the player, it will go into the Seed Pack-It with priority.
+
+Storing items in the Seed Pack-It will decrease their spoilage rate by 50%.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Homespun Seed Pouch Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Homespun Seed Pouch'''<br>''Sturdily hand-stitched for rambunctious gardeners.''<br>See ingame
+</gallery>
+
+ Trivia
+* The Seed Pack-It was introduced in the ''Reap What You Sow'' update.
+* The reduced spoilage rate was introduced in the March 2022 QoL update.
+
+  Gallery 
+<gallery widths="350" hideaddbutton="true" type="slideshow" position="left">
+Seed Pack-It Wilson.png|Wilson wearing a Seed Pack-It.
+Seed Pack-It Willow.png|Willow wearing a Seed Pack-It.
+Seed Pack-It Wolfgang.png|Wolfgang wearing a Seed Pack-It.
+Seed Pack-It Wendy.png|Wendy wearing a Seed Pack-It.
+Seed Pack-It WX-78.png|WX-78 wearing a Seed Pack-It.
+Seed Pack-It Wickerbottom.png|Wickerbottom wearing a Seed Pack-It.
+Seed Pack-It Woodie.png|Woodie wearing a Seed Pack-It.
+Seed Pack-It Wes.png|Wes wearing a Seed Pack-It.
+Seed Pack-It Maxwell.png|Maxwell wearing a Seed Pack-It.
+Seed Pack-It Wigfrid.png|Wigfrid wearing a Seed Pack-It.
+Seed Pack-It Webber.png|Webber wearing a Seed Pack-It.
+Seed Pack-It Winona.png|Winona wearing a Seed Pack-It.
+Seed Pack-It Warly.png|Warly wearing a Seed Pack-It.
+Seed Pack-It Wortox.png|Wortox wearing a Seed Pack-It.
+Seed Pack-It Wormwood.png|Wormwood wearing a Seed Pack-It.
+Seed Pack-It Wurt.png|Wurt wearing a Seed Pack-It.
+Seed Pack-It Walter.png|Walter wearing a Seed Pack-It.
+</gallery>
+<gallery>
+Seed Pack-It Old.png|The old sprite of the Seed Pack-It.
+</gallery>
+
+
+vi:Seed Pack-It
+ru:Рюкзак для семян
+Category:Backpacks
+Category:Craftable Items
+Category:Flammable Objects
+Category:Equipable Items
+Category:Food Tab
+Category:Food & Gardening Filter

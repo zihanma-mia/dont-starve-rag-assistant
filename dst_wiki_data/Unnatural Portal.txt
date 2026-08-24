@@ -1,0 +1,21 @@
+# Unnatural Portal
+
+.}}
+
+The '''Unnatural Portal''' is a naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update. It can be found on Moon Quay Island.
+
+The portal will steadily generate new resources every 15 seconds(will drop one of these items Twigs(?%), Cut Grass(?%), Rocks(?%), Banana Bush(?%), Monkeytails(9,4%), Palmcone Sprout(9,4%), Powder Monkey(?%), Crustashine(3,8%)), and will occasionally generate a large batch of resources in a portal event, including a new Powder Monkey. Items generated include 1  Twigs, 1 Cut Grass, 1Rocks, 1 Banana Bushes, 1 Monkeytails, and 1 Palmcone Sprouts.
+
+You can force creating large batch of items by feeding the portal a Moongleam.
+
+ Trivia 
+* It appears to have been created by Wagstaff / the Grainy Transmission.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Moon Quay Unnatural Portal In.png|Unused "In" animation
+</gallery>
+
+
+ru:Неестественный портал
+vi:Unnatural Portal

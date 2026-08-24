@@ -1,0 +1,50 @@
+# Koalefant Trunk
+
+(Summer)
+|spawnCode1 = "trunk_summer"
+|spawnCode2 = "trunk_cooked"
+|foodValue=(&times;1 )}}
+
+A '''Koalefant Trunk''' is a Meat Food item dropped by Koalefants. It can be used to craft a Breezy Vest.
+
+Unlike most meats, Koalefant Trunks cannot be used in the Crock Pot or dried on the Drying Rack; however, they can be fed to a bird in a Birdcage to produce an Egg. Cooking increases the Health and Hunger benefits of the Trunk as well as more than doubling the spoil time.
+
+ Winter Koalefant Trunk 
+
+thumb|Winter Koalefant Trunk
+
+A '''Winter Koalefant Trunk''' is a Meat Food item dropped by Winter Koalefants. It does the exact same benefits as a '''Koalefant Trunk''' when consumed. It can be used to craft a Puffy Vest.
+
+ Koalefant Trunk Steak 
+
+
+A '''Koalefant Trunk Steak''' is made by cooking a Koalefant Trunk or a Winter Koalefant Trunk over a Campfire, Fire Pit or Star.
+
+Although the Koalefant Trunk is a hearty food it may be wiser to make one first into a Breezy Vest for the Winter, due to the rarity of Koalefants. However, if it is near spoiling, it can be eaten to prevent it going to waste.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', as of the ''Waterlogged'' update, the Koalefant Trunk can be used in the Crock Pot with a Meat value of one. A Koalefant Trunk can also be obtained from a Koalefant Carcass.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+
+es:Trompa de koalefante
+Category:Healing
+Category:Food
+Category:Winter
+Category:Summer
+Category:Items
+Category:Mob Dropped Items
+Category:Meats
+Category:Perishables
+__NOTOC__

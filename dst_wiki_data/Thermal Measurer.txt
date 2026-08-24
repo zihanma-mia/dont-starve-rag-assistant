@@ -1,0 +1,35 @@
+# Thermal Measurer
+
+|tier = 1
+|perk = Displays the temperature.
+|spawnCode = "winterometer"}}
+
+The '''Thermal Measurer''' is a craftable Structure. It requires 2 Boards and 2 Gold Nugget to craft and a Science Machine to prototype.
+
+The Thermal Measurer is used to approximate the current ambient temperature. It can measure temperatures in a range from 0 to 35 degrees (actual temperature can go outside of this range). The gauge goes up as temperature increases (signifying Summer's approach) and goes down as the temperature falls (signifying Winter's approach). During the winter, it turns blue.
+
+  Downloadable Content 
+
+In the ''Shipwrecked'' DLC, the Thermal Measurer can be flooded. When flooded, it will visually emit sparks and cease to function.
+
+  Trivia 
+
+* The reading from the Thermal Measurer goes down in the Night due to the lack of heat from the sun. It goes back up in the Daytime.
+* It was added in ''A Winter's Tale'' update.
+* Before the release of the ''Reign of Giants'' DLC, the Thermal Measurer was called the Winterometer.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Winterometer summer.png|Summer.
+Winterometer almost to winter.PNG|Close to winter.
+Winterometer winter.png|During mid-winter.
+Burnt Thermal Measurer.png|A burnt Thermal Measurer from the ''Reign of Giants'' DLC.
+A Winter's Tale.jpg|Thermal Measurer as seen in the poster for ''A Winter's Tale'' update.
+</gallery>
+
+
+Category:Science
+Category:Science Tab
+Category:Structures
+Category:Weather

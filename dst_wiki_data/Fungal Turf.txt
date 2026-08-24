@@ -1,0 +1,50 @@
+# Fungal Turf
+
+//&times;1 
+|numtogive = 4
+|filter = 
+|tier = 26
+|droppedBy = Blue/Red/Green Forest tiles (24px|link=Pitchfork)
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|name = Fungal Turf
+|image = <gallery>
+Fungal Turf.png|Blue
+Fungus Turf Red.png|Red
+Fungus Turf Green.png|Green
+</gallery>
+|spawnCode = "turf_fungus"<br>"turf_fungus_red"<br>"turf_fungus_green"}}
+
+'''Fungal Turfs''' are Turf items acquired by digging Fungal Turf tiles with a Pitchfork. Like other turfs, it can be placed on any bare ground tile or used as fuel.
+
+They are only found in caves and come in three different colors: blue, red, and green. Variants of Mushtrees and Mushrooms can be found on these Turfs and they cover the ground of a Mushtree Forest.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Pine Cones, and Birchnuts can be planted on all types of Fungal Turfs. Green and red will prevent Eyeplants from spawning when transplanted on the surface, while blue will not. 
+All types of Fungal Turf, when placed on the Surface World in an area large enough, will only allow Crows to spawn on the turf. In SW, floods can spawn on this turf.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Fungal Turf can be crafted and prototyped with 1 Lichen and 1 type of Mushroom Spore at Terra Firma Tamper in the Decorations Filter. Blue, red, and green Spores can only be used to craft blue, red, and green Fungal Turf, respectively. Eyeplants can spawn on all fungal turfs.
+
+ Trivia
+* Currently, red and green fungal turfs are referred to as the standard "Fungal Turf".
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Blue Fungus Turf Texture.png|Blue Fungus Turf texture.
+Red Fungus Turf Texture.png|Red Fungus Turf texture.
+Green Fungus Turf Texture.png|Green Fungus Turf texture.
+Blue Forest Stand.jpg|Wolfgang standing on some placed Blue Fungal Turf.
+Red Forest Stand.jpg|Wolfgang standing on some placed Red Fungal Turf.
+Green Forest Stand.jpg|Wolfgang standing on some placed Green Fungal Turf.
+Fungal Forest Map.jpg|The three varieties of Fungal Turf as seen in the Map.
+</gallery>
+
+
+es:Suelo fúngico
+Category:Items
+Category:Turf Items
+Category:Landscaping Tab
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects

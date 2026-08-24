@@ -1,0 +1,8 @@
+# Cork Bowl Canoe
+
+The '''Cork Bowl Canoe''' is a craftable Boat Item exclusive to the ''Hamlet'' DLC. It is found in the Nautical Tab. It requires 4 Cork and 1 Rope to craft, and a Science Machine to prototype. Canoes have a sail slot for Sails or a Trawl Net, and a light slot for a Boat Lantern or Boat Torch.
+
+Like a Surfboard, Cork Bowl Canoes can be retrieved by the player and transported in their Inventory.
+
+vi:Cork Bowl Canoe
+Category:Nautical Tab

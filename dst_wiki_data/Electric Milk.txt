@@ -1,0 +1,38 @@
+# Electric Milk
+
+During Winter's Feast )
+|stack = 40
+|spoil = 6 Days
+|foodValue =  &times; 1
+|hungerRestored = 12.5
+|hpRestored = 3
+|sanityRestored = 10
+|spawnCode = "goatmilk"}}
+
+'''Electric Milk''' is a Dairy Food item from the ''Reign of Giants'' DLC. It is dropped by killing a Volt Goat that has been charged, i.e. struck by Lightning, or attacked with a Morning Star or an Electric Dart. Electric Milk can be consumed as it is, or used as an ingredient for recipes in the Crock Pot, such as Ice Cream.
+
+When consumed, it restores 10 , making it a mediocre Sanity-restoring item; this is far lower than the Sanity restored from Ice Cream, a food that requires a dairy item such as Electric Milk to create.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', WX-78 can receive one unit of Charge when consuming Electric Milk. He can also use Electric Milk to craft the Electrification Circuit. Wigfrid's Elding Spear can also be used to charge a Volt Goat.
+
+  Crafting Recipes 
+
+
+
+  Crock Pot Recipes 
+
+
+
+
+
+Category:Items
+Category:Food
+Category:Mob Dropped Items
+Category:Reign of Giants
+Category:Healing
+Category:Sanity Boost
+Category:Non-Flammable
+Category:Dairy
+Category:Perishables

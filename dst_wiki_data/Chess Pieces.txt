@@ -1,0 +1,418 @@
+# Chess Pieces
+
+'''Chess Pieces''' are craftable objects exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. There are eight different variants that can be crafted at a Potter's Wheel.  Most need to be unlocked by giving their respective Sketch to the Potter's Wheel, but the wheel comes with 2 sketches unlocked.
+
+Most of these pieces are for decoration only, but the Rook, Knight, and Bishop can be used to spawn their corresponding Shadow Pieces when made from Marble or Cut Stone and hammered (not mined) during a New Moon.  Other nearby chess pieces of these three types made from appropriate material will similarly spring to life when the first is hammered.  Eligible pieces for this transformation will rattle and shake when the moon is right for hammering.  Unlike the Marble Sculptures, they cannot be activated during the Full Moon.
+
+Chess Pieces can be carried by players in the chest slot, just like Suspicious Marble, slowing down their movement speed and preventing them from several inventory actions, such as equipping a handheld item.  Riding a Beefalo allows carrying these pieces at full speed.
+
+
+Carved Hornucopia
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 0
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_hornucopia_marble"<br>"chesspiece_hornucopia_stone"<br>"chesspiece_hornucopia_moonglass"}}
+
+The sculpture depicts a Cornucopia, a horn of plenty which can be depicted as a horn-shaped, hollow bread filled with food. The shape of the horn resembles a Beefalo Horn. The sculpture may be a reference to the fact that a Cornucopia is an over-used example of pottery.<br />
+
+This sculpture doesn't need the Sketch to unlock and can be built at any time.
+
+
+Bubble Pipe Carving
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 0
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_pipe_marble"<br>"chesspiece_pipe_stone"<br>"chesspiece_pipe_moonglass"}}
+
+The sculpture depicts a Bubble Pipe which is a toy that acts similarly to a bubble-blowing stick, except it's shaped like a tobacco pipe. The sculpture is possibly a reference to Markus Raetz's pipe sculpture which can be interpreted as either a tobacco pipe or a shapeless metal blob.
+
+This sculpture doesn't need the Sketch to unlock and can be built at any time.
+
+
+Anchor Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier_text = 
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_anchor_marble"<br>"chesspiece_anchor_stone"<br>"chesspiece_anchor_moonglass"}}
+
+The sculpture depicts an anchor using to stop the boat. Its Sketch can be crafted in Seafaring Tab at Think Tank.
+
+
+Pawn Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_pawn_marble"<br>"chesspiece_pawn_stone"<br>"chesspiece_pawn_moonglass"}}
+
+The sculpture depicts a pawn from the board game Chess. It may be a reference to giant chess pieces.
+
+
+Rook Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.<br>Spawns a Shadow Rook during a new moon.
+|spawns =  ()
+|dst = 1
+|spawnCode = "chesspiece_rook_marble"<br>"chesspiece_rook_stone"<br>"chesspiece_rook_moonglass"}}
+
+The sculpture depicts a rook from the board game Chess.  It also bears resemblance to the nose of a Clockwork Rook.  It can be used to Spawn a Shadow Rook (details are at the top of this article).
+
+
+Knight Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.<br>Spawns a Shadow Knight during a new moon.
+|spawns =  ()
+|dst = 1
+|spawnCode = "chesspiece_knight_marble"<br>"chesspiece_knight_stone"<br>"chesspiece_knight_moonglass"}}
+
+The sculpture depicts a Knight from the board game Chess.  It also bears resemblance to the head of a Clockwork Knight.  It can be used to Spawn a Shadow Knight (details are at the top of this article).
+
+
+Bishop Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.<br>Spawns a Shadow Bishop during a new moon.
+|spawns =  ()
+|dst = 1
+|spawnCode = "chesspiece_bishop_marble"<br>"chesspiece_bishop_stone"<br>"chesspiece_bishop_moonglass"}}
+
+The sculpture depicts a bishop from the board game Chess.  It also bears resemblance to a head of a Clockwork Bishop.  It can be used to Spawn a Shadow Bishop (details are at the top of this article).
+
+
+Queenly Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_muse_marble"<br>"chesspiece_muse_stone"<br>"chesspiece_muse_moonglass"}}
+
+The sculpture depicts a queen from the board game Chess, though it appears more like a Greek tragedy actor. Its overall style and the fact that it is carrying a mask may be a reference to the Greek Muse of Tragedy, Melpomene.
+
+
+Kingly Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_formal_marble"<br>"chesspiece_formal_stone"<br>"chesspiece_formal_moonglass"}}
+
+The sculpture depicts a king from the board game Chess, though it appears more like a suited man. The fact that it has no arms may be a reference to the sculpture Venus de Milo.
+
+
+Deerclops Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_deerclops_marble"<br>"chesspiece_deerclops_stone"<br>"chesspiece_deerclops_moonglass"}}
+
+The sculpture depicts the Deerclops. Its Sketch will drop upon death of the Deerclops.
+
+
+Bearger Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_bearger_marble"<br>"chesspiece_bearger_stone"<br>"chesspiece_bearger_moonglass"}}
+
+The sculpture depicts the Bearger. Its Sketch will drop upon death of the Bearger.
+
+
+Moose/Goose Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_moosegoose_marble"<br>"chesspiece_moosegoose_stone"<br>"chesspiece_moosegoose_moonglass"}}
+
+When inspecting a Moose/Goose Figure, there is 50% chance to show the text Moose Figure, and 50% chance to show Goose Figure. 
+Wortox's quote also has 50% chance to say "goose" instead of "moose".
+
+Its Sketch will drop upon death of the Moose/Goose.
+
+
+Dragonfly Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+v
+|spawnCode = "chesspiece_dragonfly_marble"<br>"chesspiece_dragonfly_stone"<br>"chesspiece_dragonfly_moonglass"}}
+
+The sculpture depicts the Dragonfly. Its Sketch will drop upon death of the Dragonfly.
+
+
+Ancient Guardian Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_minotaur_marble"<br>"chesspiece_minotaur_stone"<br>"chesspiece_minotaur_moonglass"}}
+
+The sculpture depicts the Ancient Guardian. Its Sketch will drop upon death of the Ancient Guardian.
+
+
+
+Toadstool Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_toadstool_marble"<br>"chesspiece_toadstool_stone"<br>"chesspiece_toadstool_moonglass"}}
+
+The sculpture depicts the Toadstool. Its Sketch will drop upon death of the Toadstool.
+
+
+Bee Queen Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_beequeen_marble"<br>"chesspiece_beequeen_stone"<br>"chesspiece_beequeen_moonglass"}}
+
+The sculpture depicts the Bee Queen. Its Sketch will drop upon death of the Bee Queen.
+
+
+Klaus Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_klaus_marble"<br>"chesspiece_klaus_stone"<br>"chesspiece_klaus_moonglass"}}
+
+The sculpture depicts the Klaus. Its Sketch will drop upon death of the Klaus.
+
+
+
+Antlion Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_antlion_marble"<br>"chesspiece_antlion_stone"<br>"chesspiece_antlion_moonglass"}}
+
+The sculpture depicts the Antlion. Its Sketch will drop upon death of the Antlion.
+
+
+Ancient Fuelweaver Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_stalker_marble"<br>"chesspiece_stalker_stone"<br>"chesspiece_stalker_moonglass"}}
+
+The sculpture depicts the Ancient Fuelweaver. Its Sketch will drop upon death of the Ancient Fuelweaver.
+
+
+Malbatross Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier_text = 
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_malbatross_marble"<br>"chesspiece_malbatross_stone"<br>"chesspiece_malbatross_moonglass"}}
+
+The sculpture depicts the Malbatross. Its Sketch will drop upon death of the Malbatross.
+
+
+Crab King Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier_text = 
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_crabking_marble"<br>"chesspiece_crabking_stone"<br>"chesspiece_crabking_moonglass"}}
+
+The sculpture depicts the Crab King. Its Sketch will drop upon death of the Crab King.
+
+
+Moon Moth Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier_text = 
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_butterfly_marble"<br>"chesspiece_butterfly_stone"<br>"chesspiece_butterfly_moonglass"}}
+
+The sculpture depicts a Moon Moth. Its Sketch can be crafted in Celestial Tab at Lunar Altars or upgraded Celestial Orb.
+
+
+"Moon" Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_moon_marble"<br>"chesspiece_moon_stone"<br>"chesspiece_moon_moonglass"}}
+
+The sculpture depicts the "Moon". Its Sketch can be crafted in Celestial Tab at Lunar Altars or upgraded Celestial Orb.
+
+
+Celestial Champion Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier_text = 
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_guardianphase3_marble"<br>"chesspiece_guardianphase3_stone"<br>"chesspiece_guardianphase3_moonglass"}}
+
+The sculpture depicts the Celestial Champion. Its Sketch will drop upon death of the Celestial Champion.
+
+
+Eye of Terror Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_eyeofterror_marble"<br>"chesspiece_eyeofterror_stone"<br>"chesspiece_eyeofterror_moonglass"}}
+
+The sculpture depicts the Eye of Terror. Its Sketch will drop upon death of the Eye of Terror.
+
+
+
+Twins of Terror Figure
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_twinsofterror_marble"<br>"chesspiece_twinsofterror_stone"<br>"chesspiece_twinsofterror_moonglass"}}
+
+The sculpture depicts the Twins of Terror. Its Sketch will drop upon death of the Twins of Terror.
+
+
+
+ Nightmare Werepig Figure 
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier_text = 
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_daywalker_mutated_marble"<br>
+"chesspiece_daywalker_mutated_stone"<br>
+"chesspiece_daywalker_mutated_moonglass"
+}}
+
+The sculpture depicts the Nightmare Werepig. Its Sketch will drop upon death of the Nightmare Werepig.
+
+
+ Crystal Deerclops Figure 
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_deerclops_mutated_marble"<br>
+"chesspiece_deerclops_mutated_stone"<br>
+"chesspiece_deerclops_mutated_moonglass"
+}}
+
+The sculpture depicts the Crystal Deerclops. Its Sketch will drop upon death of the Crystal Deerclops.
+
+
+ Possessed Varg Figure 
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_warg_mutated_marble"<br>
+"chesspiece_warg_mutated_stone"<br>
+"chesspiece_warg_mutated_moonglass"}}
+
+The sculpture depicts the Possessed Varg. Its Sketch will drop upon death of the Possessed Varg.
+
+
+ Armored Bearger Figure 
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_bearger_mutated_marble"<br>
+"chesspiece_bearger_mutated_stone"<br>
+"chesspiece_bearger_mutated_moonglass"
+}}
+
+The sculpture depicts the Armored Bearger. Its Sketch will drop upon death of the Armored Bearger.
+
+
+ Frostjaw Figure 
+ or  or  Placed on the Potter's Wheel
+|filter = 
+|tier = 7
+|perk = Mobile.
+|dst = 1
+|spawnCode = "chesspiece_sharkboi_marble"<br>"chesspiece_sharkboi_stone"<br>"chesspiece_sharkboi_moonglass"
+}}
+
+The sculpture depicts the Frostjaw. Its Sketch will drop after trading with the Frostjaw.
+
+
+
+ Events 
+
+Below are Chess Pieces introduced in the ''Don't Starve Together'' Events. Their Sketches are only obtainable during corresponding Events, but once players put the Sketch into the Potter's Wheel, they can be built at any time.
+
+
+
+
+
+
+
+
+
+
+
+ Tips 
+* These structures act as impenetrable walls except to certain bosses. This can be used in the Moon Caller's Staff event to block off the Werepigs and Hounds that spawn.
+
+ Trivia 
+* Most Chess Pieces were added in the ''A Little Fixer Upper'' update, while the Giant Figures were introduced in an unnamed Bonus Update after the completion of ''A New Reign''. The Bee Queen, Toadstool, Antlion, Ancient Fuelweaver, and Klaus figures were added in the May QoL update.
+* Based off of character quotes, it is implied that the Kingly Figure refers to Maxwell, the Queenly figure to Charlie, and the Pawn to all the other playable characters.
+*Maxwell's examination quote of the Pawn Figure lampshades the lack of a Clockwork Pawn enemy by stating that he doesn't know what a Pawn is.
+* The Queenly Figure used to have speech file lines referring to it having a "struggling" state, but these were later removed or commented out.
+* The Moon Shard figure type as well as the Moon Moth, Anchor, and "Moon" Figures were introduced in the ''Turn of Tides'' update.
+* Knight, Bishop, and Rook Figures made from Moon Shards will not spawn Shadow Pieces if hammered during a new moon. This is intentional.<ref>https://forums.kleientertainment.com/klei-bug-tracker/dont-starve-together-return-of-them/shadow-pieces-wont-spawn-upon-destroying-respective-chess-pieces-made-of-moon-shards-at-a-new-moon-night-r20548/</ref>
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+DSTupdate artsandcrafts.png|Chess Pieces as seen in the poster for the ''Arts and Crafts'' update.
+RWP aEFaE Twins of Terror Figure concept art.png|Eye of Terror Figure concept art from ''Rhymes With Play'' #An Eye for An Eye
+</gallery>
+
+ References 
+
+fr:Pièces d'échecvi:Quân Cờ
+Category:Non-Flammable
+Category:A New Reign
+Category:Mob Spawning Entities
+Category:Craftable Structures
+Category:Return of Them
+Category:Blueprint Exclusive
+Category:Rare Blueprint Exclusive

@@ -1,0 +1,21 @@
+# Tidal Pool
+
+|resources = 
+|renew = Cannot be destroyed
+|biome = Tidal Marsh
+|spawnCode = "tidalpool"}}
+
+'''Tidal Pools''' are small bodies of water that spawn in Tidal Marsh biomes in the ''Shipwrecked'' DLC. They are available in 3 different sizes. Each Tidal Pool is surrounded by 2 to 4 Plants based on its size. 
+
+By using a Fishing Rod, the player can obtain Tropical Fish from Tidal Pools. Fishermerms can also harvest Tropical Fish from Tidal Pools, however they will not eat the fish, allowing the player to collect them. Tidal Pools contain a maximum of 10 Tropical Fish, and they spawn a new one every 160 seconds if there are less than 10.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+TidalPool Walani.png|Walani standing next to a Tidal Pool.
+Tidal Marsh map.png|Tidal Pools as seen on the Map.
+</gallery>
+
+
+Category:Structures
+Category:Indestructible Object
+Category:Non-Flammable

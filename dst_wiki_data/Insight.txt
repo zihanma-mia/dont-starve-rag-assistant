@@ -1,0 +1,1332 @@
+# Insight
+
+100x100px|thumb
+'''Insight''' is an in-game point system used to progress Skill Trees for following Characters in Don't Starve Together:
+
+* Wilson
+* Willow
+* Wolfgang
+* Woodie
+* Wigfrid
+* Wormwood
+* Wurt
+* Winona
+* Wendy
+
+These Characters can gain Insight Points and use them to unlock unique Skills. Insight Points are awarded after a number of days survived as the character, up to 15 total points after 68 days. Insight persists between games/worlds, as it is linked to a player's account. Note that time as a Ghost does not count toward gaining Insight Points.
+
+There are more Skills to select from than total available Insight, meaning the player must deliberate between which Skills are to be unlocked. A character's unlocked Skills are reset on joining a new world/server, and can be reset in-game via using a Moon Rock Idol on the Celestial Portal in an existing world, allowing players to unlock different skills if they wish.
+{| class="fandom-table" style="text-align:center"
+!Insight Points
+!1 
+!2 
+!3 
+!4 
+!5 
+!6 
+!7 
+!8 
+!9 
+!10 
+!11 
+!12 
+!13 
+!14 
+!15 
+|-
+!Days to Acquire
+|3
+|3
+|4
+|4
+|4
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|-
+!Total Days to Acquire
+|3
+|6
+|10
+|14
+|18
+|23
+|28
+|33
+|38
+|43
+|48
+|53
+|58
+|63
+|68
+|}
+
+ Skill Trees 
+
+<center>
+ Wilson 
+</center>
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Torch '''</big>
+|-
+! style="width:15%;" |Skill 
+! style="width:20%;" |Description
+! style="width:10%;" |Prerequisites
+|-
+|<center><br>Torch Longevity I</center>
+| Torches last a little longer.
+|None
+|-
+|<center><br>Torch Longevity II</center>
+| Torches last a fair amount longer.
+| Torch Longevity I
+|-
+|<center><br>Torch Longevity III</center>
+| Torches last a lot longer.
+|Torch Longevity II
+|-
+|<center><br>Torch Range I</center>
+|Torches are a little brighter.
+|None
+|-
+|<center><br>Torch Range II</center>
+|Torches are a fair amount brighter.
+|Torch Range I
+|-
+|<center><br>Torch Range III</center>
+|Torches are a lot brighter.
+| Torch Range II
+|-
+|<center><br>Torch Toss</center>
+|Uses a scientifically formulated trajectory to always land right side up.
+|*Unlock at least 3 torch skills
+|}
+
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Alchemy '''</big>
+|-
+!Skill
+!Description
+!Prerequisites
+|-
+|<br>Transmutation
+|Transform 3 Twigs into a Log.<br>Transform a Log into 2 Twigs.
+|None
+|-
+|<br>Transmute Ore I
+|Transform 3 Rocks into a Flint.<br>Transform 2 Flint into Rocks.
+|Transmutation
+|-
+|<br>Transmute Ore II
+|Transform 3 Nitre into a Gold Nugget.<br>Transform 2 Gold Nuggets into Nitre.
+|Transmute Ore I
+|-
+|<br>Transmute Ore III
+|Transform 2 Cut Stone into Marble.<br>Transform Marble into Cut Stone.<br>Transform 2 Marble into Moon Rock.
+|Transmute Ore II
+|-
+|<br>Transmute Gems I
+|Transform 2 Red Gems into a Blue Gem.<br>Transform 2 Blue Gems into a Red Gem.<br>Transform a Blue and Red Gem into a Purple Gem.
+|Transmutation
+|-
+|<br>Transmute Gems II
+|Transform 3 Purple Gems into an Orange Gem<br>Transform 3 Orange Gems into a Yellow Gem.
+|Transmute Gems I
+|-
+|<br>Transmute Gems III
+|Transform 3 Yellow Gems into a Green Gem.<br>Transform 6 Gems of different colors into an Iridescent Gem.
+|Transmute Gems II
+|-
+|<br>Transmute Icky I
+|Transform 3 Morsels into a Meat.<br>Transform a Meat into 2 Morsels.
+|Transmutation
+|-
+|<br>Transmute Icky II
+|Transform 2 Beard Hair into Beefalo Wool.<br> Transform 2 Beefalo Wool into Beard Hair.
+|Transmute Icky I
+|-
+|<br>Transmute Icky III
+|Transform 6 Rot into Manure.<br>Transform 2 Hound's Teeth into a Bone Shards.<br>Transform 2 Bone Shards into a Hound's Tooth.
+
+|Transmute Icky II
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>'''Beard'''</big>
+|-
+! style="width:15%;" |Skill
+! style="width:20%;" |Description
+! style="width:10%;" |Prerequisites
+|-
+|<br>Beard Insulation I
+|Gain high insulation from your beard.
+|None
+|-
+|<br>Beard Insulation II
+|Gain higher insulation from your beard.
+|Beard Insulation I
+|-
+|<br>Beard Insulation III
+|Gain highest insulation from your beard.
+|Beard Insulation II
+|-
+|<br>Beard Growth I
+|Your magnificent beard grows a little faster.
+|None
+|-
+|<br>Beard Growth II
+|Your magnificent beard grows a fair amount faster.
+|Beard Growth I
+|-
+|<br>Beard Growth III
+|Your magnificent beard grows much faster.
+|Beard Growth II
+|-
+|<br>Beard Hair Storage
+|Stash food in your beard.
+|*Unlock at least 3 beard skills
+|}
+
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%;"
+! colspan="3" |<big>''' Affinity '''</big>
+|-
+!Skill
+!Description
+!Prerequisites
+|-
+|<Center><br>Shadow Courtier
+|The Queen will reward your loyalty with the secrets of Shadow Transmutation.
+|
+*Unlock at least 12 skills
+*Find and defeat the Ancient Fuelweaver
+*Have no lunar affinity
+|-
+|<center><br>Lunar Innovator
+|The Cryptic Founder will reward your curiosity with the secrets of Lunar Transmutation.
+|
+*Unlock at least 12 skills
+*Find and defeat the Celestial Champion
+*Have no shadow affinity
+|}
+
+<center>
+ Willow 
+</center>
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Lighter  '''</big>
+|-
+! style="width:15%;" |Skill
+! style="width:20%;" |Description
+! style="width:10%;" |Prerequisites
+|-
+|<center><br>Controlled Burning</center>
+| "Fires you set won't spread, and burnable loot will just smolder.
+Items like torches and Willow's lighter have a 100% chance to ignite targets."
+|None
+|-
+|<center><br>Burn Duration</center>
+|"Creatures burn for a longer time."
+|Controlled Burning
+|-
+|<center><br>Fire Fighter</center>
+|"Your fires deal more damage to creatures over time."
+|Burn Duration
+|-
+|<center><br>Brighter Lighter I</center>
+|"Increase your lighter's brightness a little."
+|None
+|-
+|<center><br>Brighter Lighter II</center>
+|"Increase your lighter's brightness a lot." 
+|Brighter Lighter I
+|-
+|<center><br>Hungry Lighter</center>
+|"Stop things from burning by absorbing the flame (even when they're only smoldering) with your lighter."
+|None
+|-
+|<center><br>Ember Tender</center> 
+|"Collect and use Embers to perform Pyrokinetic effects.
+You can collect Embers from burned creatures with your lighter." 
+|Hungry Lighter
+|-
+|<center><br>Spontaneous Combustion</center>
+|"Use Embers to ignite creatures in an area near you."
+|Ember Tender
+|-
+| <center><br>Fire Ball</center>
+|"Use Embers to create a ball of flame for heat and light."
+|Ember Tender
+|-
+|<center><br>Burning Frenzy</center>
+| "For 30 seconds, add 25% weapon damage when attacking burning targets."
+|Ember Tender
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Bernie  '''</big>
+|-
+! style="width:15%;" |Skill
+! style="width:20%;" |Description
+! style="width:10%;" | Prerequisites 
+|-
+|<center><br>Patch Up I</center>
+|"Bernie's health regenerates slowly."
+|None
+|-
+! colspan="3" |Bernie regenerates 0.5  per second.
+|-
+|<center><br>Patch Up II</center>
+|"Bernie's health regenerates quicker."
+|Patch Up I
+|-
+! colspan="3" | Bernie regenerates 1  per second.
+|-
+|<center><br>Bearly Sane I</center>
+|"Bernie will become animated at a higher sanity threshold."
+|None
+|-
+! colspan="3" |Bernie will become big, when Willows sanity falls below 36.
+|-
+|<center><br>Bearly Sane II</center>
+|"Bernie will become animated at an even higher sanity threshold."
+|Bearly Sane I
+|-
+! colspan="3" |Bernie will become big, when Willows sanity falls below 60.
+|-
+|<center><br>Accelerant I</center>
+|"Bernie's movement speed is a little faster."
+|None
+|-
+! colspan="3" |Bernie's movement speed is increased by 15%.
+|-
+|<center><br>Accelerant II</center>
+| "Bernie's movement speed is much faster."
+|Accelerant I
+|-
+! colspan="3" |Bernie's movement speed is increased by 30%.
+|-
+| <center><br>Hot-Headed</center> 
+|"Bernie will take it upon himself to taunt and attack any nearby lunar-aligned or shadow-aligned creatures."
+|Bearly Sane II
+|-
+! colspan="3" |Bernie will activate regardless of Willow’s sanity if there are lunar or shadow aligned creatures nearby.
+|-
+|<center><br>Tough Stuffing I</center> 
+|"Bernie's total health is a little higher."
+|Learn at least 4 Bernie skills
+|-
+! colspan="3" |Bernie has 15% more health.
+|-
+|<center><br>Tough Stuffing II</center>
+|"Bernie's total health is much higher." 
+|Tough Stuffing I
+|-
+! colspan="3" | Bernie has 30% more health.
+|-
+|<center><br>Burning Bernie</center>
+|"Igniting Bernie will give him a firey aura for a short time.
+Enemies that attack an ignited Bernie will take damage back." 
+|Learn at least 8 Bernie skills
+|-
+! colspan="3" |Ignited Bernie deals 50 damage to attacking creatures.
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Affinity  '''</big>
+|-
+! style="width:15%;" |Skill 
+! style="width:20%;" |Description
+! style="width:10%;" |Prerequisites 
+|-
+|<center><br>Shadow Fire-Raiser</center>
+|"The Queen will reward your loyalty with the power of shadow fire.
+Summon multiple tendrils of black flame to seek out hostile targets."
+|Find and defeat the Ancient Fuelweaver.
+<br>Have no Lunar Allegiance Skills.
+<br>Learn 7 Lighter skills.
+|-
+|<center><br>Shadow Bernie</center>
+|"Tap into the darkness to strengthen Bernie's planar attack and defense, particularly against lunar enemies."
+|Find and defeat the Ancient Fuelweaver.
+<br>Have no Lunar Allegiance Skills.
+<br>Learn 6 Bernie skills.
+|-
+! colspan="3" |Bernie deals +5 planar damage to lunar-aligned targets and receives 15 planar protection against them.
+|-
+|<center><br>Lunar Fire-Raiser</center>
+|"The Cryptic Founder will reward your curiosity with the formula for lunar flames.
+Use Embers to blast cold lunar flames."
+|Find and defeat the Celestial Champion.
+<br>Have no Shadow Allegiance Skills.
+<br>Learn 7 Lighter skills. 
+|- 
+|<center><br>Lunar Bernie</center>
+|"Entreat the moon to strengthen Bernie's planar attack and defense, particularly against shadow enemies."
+|Find and defeat the Celestial Champion.
+<br>Have no Shadow Allegiance Skills.
+<br>Learn 6 Bernie skills.
+|-
+! colspan="3" |Bernie deals +5 planar damage to shadow-aligned targets and receives 15 planar protection against them.
+|}
+
+<center>
+
+ Wolfgang 
+</center>
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>'''  Chores '''</big>
+|-
+! style="width:15%;" |Skill
+! style="width:20%;" | Description
+! style="width:10%;" |Prerequisites
+|-
+|<center><br>Chore Workout I</center>
+|Chance to one-shot while working improved to 5%.
+|None
+|-
+|<center><br>Chore Workout II</center>
+|Chance to one-shot while working improved to 10%.
+|Chore Workout I
+|-
+|<center><br>Chore Workout III</center>
+|Chance to one-shot while working improved to 15%.
+|Chore Workout II 
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>'''  Training '''</big>
+|-
+! style="width:15%;" |Skill 
+! style="width:20%;" |Description
+! style="width:10%;" |Prerequisites
+|-
+|<center><br>Gym Mastery</center>
+|Perfect your gym workout.
+Mini game will complete automatically.
+|None
+|-
+|<center><br>Coach Wolfgang</center>
+|Learn to craft a Coaching Whistle.
+While coaching, Normal Wolfgang will raise friends' sanity and boost followers' damage.
+|None
+|-
+|<center><br>Leg Day</center>
+| +10% speed boost when Normal.
+|Coach Wolfgang
+|-
+|<br>Dumbbell Developer
+|Learn to craft several new dumbbells. 
+|None
+|-
+| <br>Heavy Hitter I
+|Increase the damage of thrown dumbbells by 50%.
+| Dumbbell Developer
+|-
+|<br>Heavy Hitter II
+|Increase the damage of thrown dumbbells by 100%.
+|Heavy Hitter I
+|-
+|<br>Push the Limits I
+|Use the gym to push your Mighty Meter past its limit.
+Mighty Meter can go up to 110.
+| None
+|-
+|<br>Push the Limits II
+|Use the gym to push your Mighty Meter past its limit.
+Mighty Meter can go up to 120.
+|Push the Limits I 
+|-
+|<br>Push the Limits III
+|Use the gym to push your Mighty Meter past its limit.
+Mighty Meter can go up to 130.
+|Push the Limits II
+|-
+|<br>Push the Limits IV
+|Use the gym to push your Mighty Meter past its limit.
+Mighty Meter can go up to 140.
+|Push the Limits III
+|-
+|<br>Push the Limits V
+|Use the gym to push your Mighty Meter past its limit.
+Mighty Meter can go up to 150. 
+|Push the Limits IV
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>'''  Might '''</big>
+|-
+! style="width:15%;" |Skill
+! style="width:20%;" |Description
+! style="width:10%;" |Prerequisites 
+|-
+|<br>Mighty Weapons I
+|Bring out the full strength of planar weapons.
+Add +5 Planar Damage to planar weapons when Mighty.
+|None 
+|-
+|<br>Mighty Weapons II
+|Bring out the full strength of planar weapons.
+Add +10 Planar Damage to planar weapons when Mighty.
+|Mighty Weapons I
+|-
+|<br>Mighty Weapons III
+|Bring out the full strength of planar weapons.
+Add +15 Planar Damage to planar weapons when Mighty. 
+|Mighty Weapons II
+|-
+|<br>Mighty Weapons IV
+| Bring out the full strength of planar weapons.
+Add +20 Planar Damage to planar weapons when Mighty.
+|Mighty Weapons III
+|-
+|<br>Mighty Weapons V
+|Bring out the full strength of planar weapons.
+Add +25 Planar Damage to planar weapons when Mighty. 
+|Mighty Weapons IV
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>'''  Affinity '''</big>
+|-
+! style="width:15%;" |Skill
+! style="width:20%;" |Description
+! style="width:10%;" |Prerequisites
+|-
+|<br>Shadow Guard I
+|The Queen will reward your loyalty with devastating strength.
+Add +10% of total damage fighting Lunar-aligned creatures when Mighty. 
+|Find and defeat the Ancient Fuelweaver.
+<br>Have no lunar affinity. 
+|-
+|<br>Shadow Guard II
+|The Queen will reward your loyalty with devastating strength.
+Add +20% of total damage fighting Lunar-aligned creatures when Mighty. 
+|Shadow Guard I
+|-
+|<br>Shadow Guard III
+|The Queen will reward your loyalty with devastating strength.
+Add +30% of total damage fighting Lunar-aligned creatures when Mighty. 
+|Shadow Guard II
+|-
+| <br>Lunar Strategist I
+|The Cryptic Founder will reward your curiosity by revealing the enemy's weaknesses.
+Add +10% of total damage fighting Shadow-aligned creatures when Mighty. 
+| Find and defeat the Celestial Champion.
+<br>Have no shadow affinity. 
+|-
+| <br>Lunar Strategist II
+|The Cryptic Founder will reward your curiosity by revealing the enemy's weaknesses.
+Add +20% of total damage fighting Shadow-aligned creatures when Mighty.
+|Lunar Strategist I
+|-
+|<br>Lunar Strategist III
+|The Cryptic Founder will reward your curiosity by revealing the enemy's weaknesses.
+Add +30% of total damage fighting Shadow-aligned creatures when Mighty. 
+| Lunar Strategist II
+|}
+<center>
+ Woodie 
+</center>
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>'''  Curse '''</big>
+|-
+! style="width:15%;" |Skill
+! style="width:20%;" |Description
+! style="width:10%;" |Prerequisites
+|-
+|<center><br>Transformation Timer I</center>
+|Were-forms last a little longer. (20% longer or 48 seconds)
+| None
+|-
+|<center><br>Transformation Timer II</center>
+| Were-forms last a fair amount longer. (40% longer or another 48 seconds)
+|Transformation Timer I
+|-
+|<center><br>Transformation Timer III</center>
+|Were-forms last much longer. (80% longer or another 96 seconds)
+|Transformation Timer II
+|-
+|<center><br>Curse Embracer</center>
+|Suffer no health or sanity penalties for eating Kitschy Idols.
+Return to human form without having an empty stomach. 
+|Learn 6 Curse skills to unlock.
+|-
+|<center><br>The Werebeaver I</center>
+|Mine faster in your Werebeaver form.
+|None
+|-
+| <center><br>The Werebeaver II</center>
+|Chop faster in your Werebeaver form.
+|The Werebeaver I 
+|-
+|<center><br>The Werebeaver III</center>
+| Chop, mine and break hard materials in your Werebeaver form.
+|The Werebeaver II
+|-
+|<center><br>Werebeaver Mastery</center>
+|The Werebeaver learns to smack the ground with his tail, destroying everything around him. 
+|The Werebeaver III
+Only one were-form can be fully mastered. Choose wisely. 
+|-
+|<center><br>The Weremoose I</center>
+|Your Weremoose form is more resistant to hitting obstacles and walks a little faster.
+|None
+|-
+|<center><br>The Weremoose II</center>
+|Gain slow health regeneration in your Weremoose form.
+| The Weremoose I 
+|-
+|<center><br>The Weremoose III</center>
+|You can stop mid-charge in your Weremoose form. 
+|The Weremoose II
+|-
+|<center><br>Weremoose Mastery</center>
+|The Weremoose learns to throw a strong planar punch on every 3rd hit, and gains a natural defense against planar damage.
+|The Weremoose III
+Only one were-form can be fully mastered. Choose wisely.
+|-
+|<center><br>The Weregoose I</center>
+|Run faster in your Weregoose form. 1.66 instead of 1.4 movement speed.
+|None
+|-
+|<center><br>The Weregoose II</center>
+|Become completely waterproof in Weregoose form.
+|The Weregoose I 
+|-
+|<center><br>The Weregoose III</center>
+|Occasionally dodge an incoming attack in Weregoose form. Once every 5 seconds.
+|The Weregoose II
+|-
+| <center><br>Weregoose Mastery</center>
+|The Weregoose learns to fly around to explore the world, but it's a little out of control.
+|The Weregoose III
+Only one were-form can be fully mastered. Choose wisely.
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>'''  Lumberjack '''</big>
+|-
+! style="width:15%;" |Skill
+! style="width:20%;" |Description
+! style="width:10%;" |Prerequisites
+|-
+| <center><br>Quick Picker I</center>
+|Collect stuff a little faster. 10%
+| None
+|-
+|<center><br>Quick Picker II</center>
+|Collect stuff a fair amount faster. 20%
+|Quick Picker I
+|-
+|<center><br>Quick Picker III</center>
+|Collect stuff much faster. 33.3%
+|Quick Picker II 
+|-
+|<center><br>Woodworker</center>
+|Use Lucy to carve boards more efficiently. 3 logs instead of 4.
+|None 
+|-
+|<center><br>Hat Carving</center>
+|Use Lucy to carve a nice Hardwood Hat for protection.
+|Woodworker
+|-
+|<br>Cane Carving
+|Use Lucy to carve a Wooden Walking Stick for easy mobility.
+|Woodworker
+|-
+|<br>Treeguard Feller I
+|Deal a fair amount more damage to Treeguards. 41%
+|None
+
+|-
+|<br>Treeguard Feller II
+|Deal much more damage to Treeguards. 100%
+|Treeguard Feller I
+|-
+|<br>Treeguard Feller III
+|Learn to craft the Treeguard Idol, an extremely burnable effigy. The effigy spawns Treeguards when burned.
+|Treeguard Feller II
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%;"
+! colspan="3" |<big>''' Affinity '''</big>
+|-
+!Skill
+!Description
+!Prerequisites
+|-
+| <center><br>Shadow Wrangler</center>
+|The Queen will reward your loyalty by calling off her shadow creatures.
+(But only when you're in a were-form.)
+| 
+*Unlock at least 12 skills
+*Find and defeat the Ancient Fuelweaver
+*Have no lunar affinity
+|-
+|<center><br>Lunar Renegade</center> 
+|The Cryptic Founder will reward your curiosity by blocking the moon's ability to trigger your curse.
+|
+*Unlock at least 12 skills
+*Find and defeat the Celestial Champion
+*Have no shadow affinity
+|}
+<center>
+
+ Wigfrid <br>
+</center>
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Mystic Resilience '''</big>
+|-
+!Skill
+!Description
+!Prerequisites
+|-
+|<br>Mystic Resilience
+|Receive a divine blessing that will provide you with +5 Planar Defense.
+|None
+|}
+
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Arsenal '''</big>
+|-
+!Skill
+!Description
+!Prerequisites
+|-
+|<br>Bragi's Blessing I
+|Inspiration gain rate will increase a little when attacking using Battle Spears.
+|None
+|-
+|<br>Bragi's Blessing II
+|Inspiration gain rate will increase a fair amount when attacking using Battle Spears.
+|Bragi's Blessing I
+|-
+|<br>Elding Spear
+|Learn to craft the Elding Spear: an electric weapon that does more damage to wet targets.
+|Bragi's Blessing II
+|-
+|<br>Elding Spear Enhancement I
+|The Elding Spear can now perform a special attack.
+This attack repairs Charged Elding Spears if it hits a target.
+|Elding Spear Skill
+|-
+|<br>Elding Spear Enhancement II
+|Upgrade the Elding Spear using Restrained Static to deal +20 Planar Damage.
+|Elding Spear Skill
+|-
+|<br>Hard Helm I
+|Battle Helms will be a little more durable when worn by Wigfrid.
+|None
+|-
+|<br>Hard Helm II
+|Battle Helms will be a fair amount more durable when worn by Wigfrid.
+|Hard Helm I
+|-
+|<br>Commander's Helm
+|Learn to craft the Commander's Helm: a helm that protects against knockback attacks.
+|Hard Helm II
+|-
+|<br>Commander's Helm Enhancement I
+|The Commander's Helm now has protection against planar damage.
+|Commander's Helm Skill
+|-
+|<br>Commander's Helm Enhancement II
+|Wigfrid's natural healing ability will repair her Commander's Helm when she continues to fight at maximum health.
+|Commander's Helm Skill
+|-
+|<br>Battle Rönd
+|Learn to craft the Battle Rönd. This shield can be used to attack, block attacks, and provide extra protection while equipped.
+|Elding Spear Skill or Commander's Helm Skill
+|-
+|<br>Battle Rönd Enhancement I
+|The duration of the Battle Rönd's ability to block attacks will be increased.
+|Battle Rönd Skill
+|-
+|<br>Battle Rönd Enhancement II
+|After blocking an attack with the Battle Rönd, your next attack within 5 seconds will deal +15-30 damage based on the damage blocked.
+|Battle Rönd Skill
+|}
+
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Rider '''</big>
+|-
+!Skill
+!Description
+!Prerequisites
+|-
+|<br>Noble Mount I
+|Beefalos will be domesticated 15% faster.
+|None
+|-
+|<br>Noble Mount II
+|Beefalos will allow you to ride them for 30% longer.
+|Noble Mount I
+|-
+|<br>Noble Mount III
+|Riding a beefalo will make your inspiration slowly rise until it reaches the halfway mark. (Prevents any inspiration decay overtime as long as you're riding a beefalo)
+|Noble Mount II
+|-
+|<br>Battle Saddle
+|Learn to craft a new Beefalo Saddle that protects your Beefalo.
+|Noble Mount III
+|}
+
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Head Liner '''</big>
+|-
+! style="width:15%;" |Skill 
+! style="width:20%;" |Description
+! style="width:10%;" |Prerequisites
+|-
+|<center><br>Fighting Words</center>
+|Battle Stingers will no longer consume Inspiration, and instead have a cooldown.
+|Performe Battle Stingers 10 times to unlock.
+|-
+|<center><br>Battle Call Canister</center>
+|Learn to craft the Battle Call Canister, a storage solution for Battle Songs and Battle Stingers.
+|Have 6 different Battle Calls in your inventory to unlock.
+|-
+|<center><br>Encore</center>
+|Learn to craft the Warrior's Reprise: Bring your allies back to life for an encore performance.
+|Play a Beefalo Horn to unlock.
+|}
+
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Affinity '''</big>
+|-
+!Skill
+!Description
+!Prerequisites
+|-
+|<br>Lunar Melodist
+|The Cryptic Founder will reward your curiosity with the ability to craft the Enlightened Lullaby.<br>Allies take less damage from Lunar Aligned enemies (-10%) and deal bonus damage to Shadow Aligned enemies (+10%)."
+| class="alignleft" |
+*Learn 12 Skills.
+*Find and defeat the Celestial Champion.
+*Have no shadow affinity
+|-
+|<br>Shadow Chanteuse
+|The Queen will reward your loyalty with the ability to craft the Dark Lament.<br>Allies take less damage from Shadow Aligned enemies (-10%) and deal bonus damage to Lunar Aligned enemies (+10%).
+| class="alignleft" |
+*Learn 12 Skills.
+*Find and defeat the Ancient Fuelweaver.
+*Have no lunar affinity
+|}
+<center>
+
+ Wormwood 
+</center>
+{| class="fandom-table dark-invert"
+|+'''<big></big>  <big>Starting Skill  </big>'''
+|Skill
+|Description
+|Details
+|Prerequisites
+|-
+|<br>Seed Sleuth
+|Learn to identify seeds that
+have just been planted, to
+determine what they will
+grow into. 
+|Allows you to see the type of crop a planted wild seed will grow into by examining it.
+|None
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="4" |<big>'''Right-Branch Skills'''</big>
+|-
+! style="width:15%;" |Skill
+! style="width:20%;" |Description
+! Details 
+! style="width:10%;" |Prerequisites
+|-
+|<center><br>Growth Spurt I</center>
+|Reach full bloom a bit quicker. 
+|Require 10% less Bloomness to advance to the next stage.
+(432 instead of 480)
+|Seed Sleuth
+|-
+|<center><br>Growth Spurt II</center>
+|Reach full bloom much quicker.
+|Require 25% less Bloomness to advance to the next stage.
+(360 instead of 480) 
+|Growth Spurt I
+|-
+|<center><br>Shade Plant</center>
+|Gain increased protection from overheating when in full bloom.
+|Bonus 120 Overheating Resistance while in full bloom.
+(180 instead of 60) 
+|Growth Spurt II 
+|-
+|<center><br>Flower Power</center>
+|Stay in full bloom longer.
+|In Stage 3, Initial Bloomness and Maximum Bloomness are both increased by 50%. 
+
+*Initial: 2160 or 4.5 days (instead of 1440 or 3 days)
+*Maximum: 3600 or 7.5 days (instead of 2400 or 5 days)
+|Growth Spurt II
+|-
+|<center><br>Photosynthesis</center> 
+|Slowly regenerates health when exposed to strong sunlight while in full bloom.
+|Heal 1 HP every 20 seconds during daytime on the surface or when next to a Dwarf Star.
+|Flower Power
+|-
+| colspan="4" |<center>'''Top-Right Branch'''</center>
+|-
+|<center><br>Farmhand</center>
+|Tend farm plants within a larger range while full bloom.
+Harvest farm plants faster. 
+|Range increased by 50%.
+(6 units instead of 4) 
+|Seed Sleuth
+|-
+| <center><br>Skilled Self-fertilizer</center>
+|Self-fertilizes faster with Compost Wraps.
+| Animation is approximately 60% shorter.
+|Farmhand
+|-
+|<center><br>Bee Kind</center>
+|Bees and butterflies will tolerate Wormwood, unless provoked.
+|Butterflies will not run away from Wormwood, and Bees/Killer Bees will not attack Wormwood unless Wormwood attacks first. Bees will also not attack Wormwood when he harvests a Bee Box.
+|Skilled Self-fertilizer
+|-
+|<center><br>Bramble Trap Specialist</center>
+|Reset nearby Bramble Traps while in full bloom.
+|Resets nearby Bramble Traps every 3 seconds. (~1.4 tile radius)
+|Skilled Self-fertilizer
+|-
+|<center><br>Bramble Husk Specialist</center>
+| Bramble Husk will release spikes when you hit your target 3 times without being attacked.
+|Deals 22.6 average damage each time the effect triggers. This effect won't deal damage to followers and '''will''' work while riding a Beefalo.
+|Bramble Trap Specialist
+|}
+
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="4" |'''Left-Branch Skills'''
+|-
+! style="width:15%;" |Skill
+! style="width:20%;" |Description
+!Details
+! style="width:10%;" |Prerequisites 
+|-
+|<center></center>Sapling Crafting
+|Sacrifice health to craft Lunar Saplings.
+|Recipe: 5 + 5 Twigs
+
+|Seed Sleuth
+|-
+|<br>Berry Bush Crafting
+|Sacrifice health to craft Berry Bushes.
+|Recipe: 10 + 8 Juicy Berries + 3 Rot
+|Sapling Crafting
+|-
+|<br>Juicy Berry Bush Crafting
+|Sacrifice health to craft Juicy Berry Bushes.
+|Recipe: 10 + 8 Berries + 3 Rot
+|Berry Bush Crafting 
+|-
+|<br>Monkeytail Crafting
+| Sacrifice health to craft Monkeytails.
+|Recipe: 15 + 1 Banana + 4 Reeds
+|Berry Bush Crafting
+|-
+|<br>Lureplant Crafting
+|Sacrifice health to craft Lureplants.
+| Recipe: 25 + 2 Compost Wraps + 5 Leafy Meat
+|Monkeytail Crafting
+|-
+| colspan="4" |'''Top-Left Branch'''
+|-
+| <br>Mushroom Mastery
+|Mushrooms planted in a Mushroom Planter grow a little faster.
+|Require 10% less time to fully grow.
+(3.38 days instead of 3.75 days) 
+|Seed Sleuth 
+|-
+|<br>Mushroom Mastery II 
+| Mushrooms planted in a Mushroom Planter grow much faster.
+|Require 20% less time to fully grow.
+(3 days instead of 3.75 days)
+|Mushroom Mastery
+|-
+|<br>Poor Sap
+|Learn to craft Ipecaca Syrup to induce pooping in other creatures.
+|Recipe: 1 Red Cap + 1 Honey + 1 Rot
+Feed either Beefalo, Pig or Werepig. Causes them to spawn 16 Manure and be hurt for 45 damage in total. 1 Manure per 3 seconds for 45 seconds, 5 damage for each Manure. 
+|Mushroom Mastery II
+|-
+|<br>Mushroom Multiplier
+|Mushrooms planted in a Mushroom Planter produce a higher yield.
+|Yield increased to 6 caps.
+|Mushroom Mastery II
+|-
+|<br>Moon Shroom Cloud
+|Learn how to plant Moon Shrooms in Mushroom Planters, and release sleep-inducing spores when eating them.
+|This Skill provides the unique ability to plant Moon Shrooms inMushroom Planters.
+Eating a raw Moon Shroom will cause a sleep cloud (similar to one made by the Napsack) to appear where Wormwood stands. Beware eating a raw Moon Shroom will still apply Grogginess to Wormwood. 
+|Mushroom Multiplier
+|}
+
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%;"
+! colspan="3" |<big>''' Affinity '''</big>
+|-
+!Skill
+!Description
+!Prerequisites
+|-
+|<center><br>Lunar Cultivator I</center>
+|Tap into your lunar roots to transform Carrots into Carrats for 3 days.
+It costs 1 Carrot and 5 HP to summon 1 Carrat.
+You can have up to 4 Carrats at the same time.
+They gather and give Wormwood a majority of edible items from the ground in a radius of 5 tiles from Wormwood as long as inventory slots are available (Ignores things like Light Bulb / Powdercake / Birchnuts). 
+
+It's possible to unsummon a Carrat by attacking it. This action does not cause Soul to drop for a nearby Wortox. When a summoned Carrat dies or is unsummoned, it drops a Carrot. Catcoons are hostile to Carrats and will kill them in one hit. Carrats are vulnerable to fire damage, and if ignited they drop a Roasted Carrot upon death. 
+|
+*Learn at least '''5 Left-Branch skills''' to unlock.
+*Find and defeat the Celestial Champion
+|-
+|<center><br>Lunar Cultivator II</center>
+|Tap into your lunar roots to transform Light Bulbs into Bulbous Lightbugs for 2.5 days.
+It costs 1 Light Bulb and 10 HP to summon 1 Bulbous Lightbug.
+You can have up to 6 Bulbous Lightbugs at the same time. 1 Bulbous Lightbug is enough to not die to Darkness and 2 will completely negate sanity loss from it.
+
+They keep an orbit at a distance of around 1.4 tiles away from Wormwood, circling counterclockwise. Despite their fast movement speed, it's still possible to outrun them and end up in the darkness—especially in the Caves, where the edge of the world can prevent them from properly following Wormwood.
+
+It's possible to unsummon a Lightbug by attacking it, though not without a ranged weapon. Catcoons are hostile to Bulbous Lightbugs and will kill them in one hit. Bulbous Lightbugs are vulnerable to fire damage and if ignited they drop Ashes upon death. 
+|Lunar Cultivator I
+|-
+|<center><br>Lunar Cultivator III</center>
+|Tap into your lunar roots to transform Dragon Fruit into Saladmander for 2 days.
+It costs 1 Dragon Fruit and 25 HP to summon 1 Saladmander.
+You can have up to 2 Saladmanders at the same time.
+
+Summoned Salamanders have 600 health (900 health if two summoned), regenerate health at a rate of 5 HP every 2.5 seconds (outside of the battle) and deal an average damage of 40 at all times. An important distinction to wild Saladmanders, which have 900 health and deal 30 damage by default and 50 damage when ripe.
+
+Salamanders will engage in combat if their owner targets an enemy (as long as they are in a radius of 3 tiles away from the enemy), if an enemy damages their owner or if they are attacked themselves.
+
+They will try to flee and follow if the owner is at least 4 tiles away from the enemy, but won't forget their target until the owner is at least 5 tiles away and a couple of seconds have passed.
+
+It's possible to unsummon a Saladmander by attacking it. When a summoned Saladmander dies or is unsummoned, it drops a Dragon Fruit.
+|Lunar Cultivator I
+|-
+
+|<center><br>Lunar Guardian I</center>
+|Seize foes and keep them rooted in place while wearing Brightshade Armor.<br>Fuse Bramble Husks with Brightshade Armor to create [[Brambleshade Armor].
+|
+*Learn at least '''5 Right-Branch''' '''skills''' to unlock.
+*Find and defeat the Celestial Champion
+|-
+|<center><br>Lunar Guardian II</center>
+|Summon vines to join the fray while attacking with Brightshade weapons.
+|Lunar Guardian I
+|}
+<center>
+
+ Winona <br>
+</center>
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Shelf 1 '''</big>
+|-
+! style="width:15%;" |Skill 
+! style="width:20%;" |Description
+! style="width:10%;" |Requisites
+|-
+|<center><br>Hotlight</center>
+|Upgrade your Spotlights to give off heat.
+|None
+|-
+|<center><br>Spacious Spotlight</center>
+|Upgrade your Spotlights to illuminate a larger area.
+|None
+|-
+|<center><br>Portability</center>
+|Easily dismantle your machines, and learn how to build a Handy Remote to remotely control Catapults.
+|None
+|-
+|<center><br>Quick Charge</center>
+|Gadgets placed next to a Generator or G.E.M.erator recharge 100% faster.
+|Portability
+|-
+|<center><br>Energy-Saver</center>
+|Generators and G.E.M.erators no longer consume energy while they're not in use.<br>Machines connected to Generators won't consume energy while in sleep mode.
+|None
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Shelf 2 '''</big><br>Learn 3 skills on the shelf below to unlock the skills on the shelf above.
+|-
+! style="width:15%;" |Skill 
+! style="width:20%;" |Description
+! style="width:10%;" |Requisites
+|-
+|<center><br>Rapid-Fire I</center>
+|Tune-up your Catapults to increase their firing rate by 5%.
+|Learn 3 skills on the shelf below to unlock the skills on the shelf above.
+|-
+|<center><br>Rapid-Fire II</center>
+|Tune-up your Catapults to increase their firing rate by 10%.
+|Rapid-Fire I
+|-
+|<center><br>Rapid-Fire III</center>
+|Tune-up your Catapults to increase their firing rate by 20%.
+|Rapid-Fire II
+|-
+|<center><br>Explosive Volley I</center>
+|Modify your Catapults to deal damage to a 25% larger area.
+|Learn 3 skills on the shelf below to unlock the skills on the shelf above.
+|-
+|<center><br>Explosive Volley II</center>
+|Modify your Catapults to deal damage to a 50% larger area.
+|Explosive Volley I
+|-
+|<center><br>Explosive Volley III</center>
+|Modify your Catapults to deal damage to a 100% larger area.
+|Explosive Volley II
+|-
+|<center><br>Greater Generator I</center>
+|Boost the efficiency of Generators and G.E.M.erators by 25%.
+|Learn 3 skills on the shelf below to unlock the skills on the shelf above.
+|-
+|<center><br>Greater Generator II</center>
+|Boost the efficiency of Generators and G.E.M.erators by 50%.
+|Greater Generator I
+|-
+|<center><br>Greater Generator III</center>
+|Boost the efficiency of Generators and G.E.M.erators by 100%.
+|Greater Generator II
+|-
+|<center><br>Precise Targeting</center>
+|All Catapults within range of your Handy Remote fire at your selected target.
+|
+*Learn 3 skills on the shelf below to unlock the skills on the shelf above.
+*Portability
+|-
+|<center><br>Barrage</center>
+|All Catapults within range of your Handy Remote have an increased firing rate for a short period of time.
+|
+*Learn 3 skills on the shelf below to unlock the skills on the shelf above.
+*Portability
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Shelf 3 '''</big><br>Learn 6 skills on the shelf below to unlock the skills on the shelf above.
+|-
+! style="width:15%;" |Skill 
+! style="width:20%;" |Description
+! style="width:10%;" |Requisites
+|-
+|<center><br>Shadow Seeker I</center>
+|The Queen imparts a design for enchanted glasses that reveal hidden traces of shadow magic. Does she want you to find her?
+|Learn 6 skills on the shelf below to unlock the skills on the shelf above.
+|-
+|<center><br>Shadow Seeker II</center>
+|Become more adept at locating traces of shadow magic.<br>The Queen will watch over you.
+|Requires the Shadow Seeker I skill, and to not have Founder's Keepers II to unlock.
+|-
+|<center><br>Nightmare Generator</center>
+|Learn how to utilize Nightmare Fuel as a fuel source for Generators.
+|Learn 6 skills on the shelf below to unlock the skills on the shelf above.
+|-
+|<center><br>Pure Horror Generator</center>
+|Learn how to utilize Pure Horror as a fuel source for Generators.
+|Nightmare Generator
+|-
+|<center><br>Shadow Strike</center>
+|Use your Handy Remote to select a target for a shadow-infused Catapult attack.
+|
+*Nightmare Generator
+*Portability
+|-
+|<center><br>Founder's Keepers I</center>
+|Build a device inspired by the Cryptic Founder's designs to track down hidden supply caches.<br>Gain mastery over all technology found in Cacheboxes.
+|Learn 6 skills on the shelf below to unlock the skills on the shelf above.
+|-
+|<center><br>Founder's Keepers II</center>
+|Broaden the scope of your Inspectacles to locate higher-grade supply caches.<br>Gain mastery over all technology found in Advanced Cacheboxes.
+|Requires the Founder's Keepers I skill, and to not have Shadow Seeker II to unlock.
+|-
+|<center><br>Enlightened G.E.M.erator</center>
+|Learn how to utilize Enlightened Shards as a fuel source for G.E.M.erators.
+|Learn 6 skills on the shelf below to unlock the skills on the shelf above.
+|-
+|<center><br>Brilliance G.E.M.erator</center>
+|Learn how to utilize Pure Brilliance as a fuel source for G.E.M.erators.
+|Enlightened G.E.M.erator
+|-
+|<center><br>Enlightened Strike</center>
+|Use your Handy Remote to select a target for a lunar essence-infused Catapult attack.
+|
+*Brilliance G.E.M.erator
+*Portability
+|}
+<center>
+ Wurt <br>
+</center>
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Amphibian '''</big>
+|-
+! style="width:15%;" |Skill 
+! style="width:20%;" |Description
+! style="width:10%;" |Requisites
+|-
+|<center><br>Mental Fluidity I</center>
+|Restore some sanity over time when wet. The more wet you are, the more sanity you restore.
+|None
+|-
+|<center><br>Mental Fluidity II</center>
+|Restore a fair amount of sanity over time when wet.
+|Mental Fluidity I
+|-
+|<center><br>All-Weather Scales</center>
+|Greatly reduce the effect of wetness on body temperature.
+|Mental Fluidity II
+|-
+|<center><br>Slippery Hide I</center>
+|Use wetness as protection. Damage will consume wetness instead of health.
+|All-Weather Scales
+|-
+|<center><br>Slippery Hide II</center>
+|Use wetness as protection more effectively.
+|Slippery Hide I
+|-
+|<center><br>Hydrous Healing I</center>
+|Slowly regenerate health when wet. The more wet you are, the more health you regenerate.
+|All-Weather Scales
+|-
+|<center><br>Hydrous Healing II</center>
+|Regenerate health when wet more effectively.
+|Hydrous Healing I
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Swamp Master '''</big>
+|-
+! style="width:15%;" |Skill 
+! style="width:20%;" |Description
+! style="width:10%;" |Requisites
+|-
+|<center><br>Sensible Swamp Fighter</center>
+|Merm Guards will retreat from combat when low on health, and wait to be healed.
+|None
+|-
+|<center><br>Swamp Pathfinder</center>
+|Survivors near Wurt will move like her through the Marsh.
+|None
+|-
+|<center><br>Mosquito Incognito</center>
+|Learn to craft a cuddly buddy making Mosquitoes neutral to you.
+|None
+|-
+|<center><br>Itchcraft I</center>
+|Learn to craft Mosquito based items: Skeeter Bomb, Fertilizzzer and Blood Shot
+|Mosquito Incognito
+|-
+|<center><br>Itchcraft II</center>
+|Master the use of the Mosquito based items.
+|Itchcraft I
+|-
+|<center><br>The King's Pauldron Quest</center>
+|Add stony armor to the King's statuesque shoulders for greater stoutness in your Merm soldiers.
+|None
+|-
+|<center><br>The King's Crown Quest</center>
+|Gift him a crown worn by kings long passed, and your merms will fight smarter so their lives may last.
+|The King's Pauldron Quest
+|-
+|<center><br>The King's Trident Quest</center>
+|Offer this weapon best wielded at sea, and your Merms will attack with the deftness of three.
+|The King's Crown Quest
+|-
+|<center><br>Sated Sovereign I</center>
+|Increase the Merm King's maximum hunger.
+|None
+|-
+|<center><br>Sated Sovereign II</center>
+|Increase the Merm King's maximum hunger even more.
+|Sated Sovereign I
+|-
+|<center><br>Sated Sovereign III</center>
+|Slow the Merm King's digestion, so he takes longer to get hungry.
+|Sated Sovereign II
+|-
+|<center><br>Community Feeder I</center>
+|Craft a Communal Kelp Dish to entice faster Merm growth.
+|None
+|-
+|<center><br>Community Feeder II</center>
+|Craft a Superior Communal Kelp Dish that holds more kelp for even faster Merm growth.
+|Community Feeder I
+|-
+|<center><br>Industrious Merm I</center>
+|Craft a Shoddy Tool Shed to equip your Merm workers with Shoddy Tools.
+|None
+|-
+|<center><br>Industrious Merm II</center>
+|Craft a Slightly Less Shoddy Tool Shed that provides Slightly Less Shoddy Tools.
+|Industrious Merm I
+|-
+|<center><br>Hardheaded I</center>
+|Craft an Armermry to equip your Loyal Merm Guards with Swamp Brawler Helmets.
+|None
+|-
+|<center><br>Hardheaded II</center>
+|Craft a Superior Armermry that provides Swamp Warrior Helmets.
+|Hardheaded I
+|}
+{| class="mw-collapsible mw-collapsed fandom-table dark-invert" style="width:100%; text-align:center;"
+! colspan="3" |<big>''' Affinity '''</big>
+|-
+! style="width:15%;" |Skill 
+! style="width:20%;" |Description
+! style="width:10%;" |Requisites
+|-
+|<center><br>Lunar Mutated Merm</center>
+|Grant your loyal merms the wondrous gift of Lunar mutation by feeding them Moon Shards.
+Empower your mutant merms with Planar power using Pure Brilliance.
+|
+*Unlock at least 12 skills
+*Find and defeat the Celestial Champion
+*Have no shadow affinity
+|-
+|<center><br>Terra Mutation</center>
+|Morph any piece of land into sweet sweet Marsh.
+|Lunar Mutated Merm
+|-
+|<center><br>Shadow Resurrection Merm</center>
+|Your merm followers may die, but their shadows live on.<br>Infuse fallen merms' shadows with Planar power using Pure Horror.
+|
+*Unlock at least 12 skills
+*Find and defeat the Ancient Fuelweaver
+*Have no lunar affinity
+|-
+|<center><br>Terra Corruption</center>
+|No land shall be safe from the dark and beautiful corruption of the Marsh
+|Shadow Resurrection Merm
+|}
+
+  Tips 
+
+*One only need to kill the celestial champion/ancient fuelweaver with one character and this will unlock the corresponding affinity to all characters.
+*To gain the Insight Points faster, PC players can use Console Commands to either skip the days, or they can use this command: <pre>TheSkillTree:AddSkillXP(10000, "wilson")</pre> (instead of "wilson" you can write any character name you want all Insight Points for - for Maxwell use "waxwell", for Wigfrid "wathgrithr").
+**As console players cannot use Console Commands to gain Insight Points faster, they can keep the game open with certain settings to gain the points without actively playing. As an example for the Switch: Keep your console plugged in and on relaxed mode, put a cloth under it to muffle any vibration from hunger damage, turn off all non autumn-seasons and keep it to day only, and leave it overnight. Your character’s health will remain at 30.
+
+ Trivia  
+
+*The skill "Petal Production" has been replaced by the skill "Photosynthesis" in Beta Update 565757.
+*The skill “Farm Hand II" has been replaced by the skill "Skilled Self-fertilizer" in Beta Update 565757.
+*The skill “Farm Hand III" has been replaced by the skill "Bramble Trap Specialist" in Beta Update 565757.
+*The skill “Farmhand I" has been replaced by the skill "Farmhand" in Beta Update 565757.
+*Wormwood's Bulbous Lightbugs could previously be caught with the Bug Net, that was changed in Beta Update 565757.
+*Wormwood's Carrats could previously be caught with Traps, that was changed in Beta Update 565757.
+*Bees were previously bothered when their bee box was harvested by Wormwood while Wormwood had the "Bee Kind" Skill, that was changed in Beta Update 565757.
+*The "Farm Hand" Skill previously wouldn't make Wormwood harvest farm crops faster, that was changed in Beta Update 565757.
+*Before the ''Scrappy Scavengers'' update, it took 160 days to receive all 15 Insight Points.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+File:Farmhand I.png|Removed "Farmhand I" Icon
+File:Farmhand III.png|Removed "Farmhand II" Icon
+File:Petal Production.png|Removed "Petal Production" Icon
+File:Skill Unused I.png|Unused Skill I
+File:Skill Unused II.png|Unused Skill II
+File:Skill Unused III.png|Unused Skill III
+</gallery>
+
+
+vi:Insight

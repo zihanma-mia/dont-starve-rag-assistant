@@ -1,0 +1,4 @@
+# Old Boot
+
+#REDIRECT Trinkets#Old BootAn Old Boot is an item retrieved by snagging Flotsam from the sea. It can be given to the Pig King in exchange for two Gold Nuggets.
+__STATICREDIRECT__

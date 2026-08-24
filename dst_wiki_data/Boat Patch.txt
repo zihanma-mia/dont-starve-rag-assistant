@@ -1,0 +1,32 @@
+# Boat Patch
+
+'''&times;1''' (during Year of the Dragonfly)
+|filter =  
+|perk = Repairs a leak on a boat
+|tier_text = Always available<br>(for crafting)<br>( for offering)
+|stack = 20
+|dst = 1
+|spawnCode = "boatpatch"
+}}
+
+The '''Boat Patch''' is a craftable Item in the Seafaring Filter, exclusive to ''Don't Starve Together'', and introduced in ''Return of Them''.
+
+Boat Patch can be used to patch a leak in a Boat and repair 25 . It can also be used directly to repair 25 .
+
+
+  Trivia 
+
+* The Boat Patch was introduced in the ''Turn of Tides'' update.
+* Its recipe and repair value were altered in the March 2022 QoL update.
+* During the Year of the Dragonfly event the Boat Patch can also be offered at the Dragonfly Shrine for 1 Lucky Gold Nugget.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Boat Leak Repaired.png|A Boat leak repaired by a Boat Patch.
+</gallery>
+
+
+Category:Return of Them
+zh:船只补丁
+vi:Boat Patch

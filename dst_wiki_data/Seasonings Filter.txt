@@ -1,0 +1,22 @@
+# Seasonings Filter
+
+thumb|96px|Filter Icon
+'''Seasonings''' is a filter in the crafting menu for ''Don't Starve Together'' that is only available to Warly when he stands near his Portable Grinding Mill.
+
+ Craftable Items and Structures 
+
+The following items can be crafted in the Seasonings Filter:
+
+
+
+
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Icon Seasonings.png|Old Seasonings Tab Icon.
+</gallery>
+
+
+pt:Aba de Temperos (Seasonings Tab)

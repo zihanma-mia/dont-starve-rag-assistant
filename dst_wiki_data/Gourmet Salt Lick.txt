@@ -1,0 +1,25 @@
+# Gourmet Salt Lick
+
+|tier = 2
+|tool = 
+|durability = 480 uses
+|perk = Keeps Beefalo domestication from reducing over time.
+|dst = 1
+|spawnCode = "saltlick_improved"
+}}
+
+The '''Gourmet Salt Lick''' is a craftable structure exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It requires 2 Boards and 6 Salt Crystals to craft and needs an Alchemy Engine to prototype. 
+
+  Usage 
+
+The Gourmet Salt Lick works similarly to the Salt Lick, but has twice the durability and can be refilled with Salt Crystals, each restoring 80 durability. It can still be refilled with Salt Crystals when at 0 durability.
+
+At full durability, a Gourmet Salt Lick can keep a Beefalo from losing domestication for approximately 30 days, at 16 uses per day with 480 durability.
+
+  Trivia 
+
+* The Gourmet Salt Lick was added in the ''Staying Afloat'' update.
+
+
+Category:From Beyond
+Category:Flammable Objects

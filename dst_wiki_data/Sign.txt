@@ -1,0 +1,40 @@
+# Sign
+
+|tier = 1
+|perk = Can be seen on the Map.
+|spawnCode = "homesign"
+}}
+
+The '''Sign''' is a craftable Structure. While it cannot be written on, it shows up as an icon on the Map. As such, it can be used as a marker for areas of interest which do not show up on the Map (such as Blue Mushrooms and/or Mushroom Rings, or Beefalo herds).
+
+The Sign requires 1 set of Boards to craft and a Science Machine to prototype. If it is destroyed, the Boards are returned, allowing the player to build a new Sign elsewhere.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Signs can be written on after being placed, much like the Directional Signs. When writing on a sign, the dialog will give the option to cancel, generate random text, or write to the sign. The text box can also be selected and typed into. There is no restriction on who can write or what can be written on them, but they can only be written on once. When examined, the character whose player examined it will say what is written on the sign. When the sign is burnt, the character will say something about it being burnt, thus losing its written information.
+
+  Trivia 
+
+* Signs were added in ''A Little Rain Must Fall'' update.
+* Naturally occurring Signs can be found in Adventure Mode, usually near Maxwell's Tooth Traps.
+* One can craft Signs for free by clicking the Boards and then crafting a Sign while having the boards still selected.
+* Despite Wolfgang not being able to read, in ''Don't Starve Together'' he is able to do so.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Sign Burnt.png|Burnt Sign.
+Marking the mushrooms1.png|A Sign marking a Mushroom ring.
+Maxwell's Tooth Trap biome.png|Maxwell's Tooth Traps and a couple of world-spawned Signs.
+Metal Potato's Setpiece.jpg|In ''Hamlet'', the Relic Thing's Set Piece contains a Sign.
+Old Sign Icon.png|Old Crafting Menu Sign Icon
+</gallery>
+
+
+fr:Panneau
+Category:Structures
+Category:Craftable Structures
+Category:Flammable Objects
+Category:Non-Flammable
+Category:Structures Tab
+Category:Decorations Filter

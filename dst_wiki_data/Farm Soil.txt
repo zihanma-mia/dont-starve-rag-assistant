@@ -1,0 +1,22 @@
+# Farm Soil
+
+'''Farm Soil''' is an object exclusive to ''Don't Starve Together,'' introduced in the ''Return of Them'' update.
+
+Farm Soil only appears on Farm Soil Turf. It is created with a Garden Digamajig or with a Garden Hoe. It is the base support to farm Farm Plants by planting Plant Seeds or regular Seeds.
+
+A Fruit Fly plants Weeds on all Farm Soil in its sight.
+
+ Farm Soil Turf 
+
+'''Farm Soil Turf''' is a Turf exclusive to ''Don't Starve Together,'' introduced in the ''Return of Them'' update.
+
+Farm Soil Turf is created by a Garden Digamajig. It contains Farm Soil that is used to grow. It can be removed with a Pitchfork but yields no item. The original tile is conserved under the Farm Soil Turf.
+
+Each farm soil tile has its own moisture and quantity of Nutrients and there are no exchange between tile. Plant growth is affected only by the tile on which they are planted.
+
+  Trivia 
+
+* The Farm Soil and the Farm Soil Turf were introduced in the ''Reap What You Sow'' update.
+
+
+vi:Farm Soil

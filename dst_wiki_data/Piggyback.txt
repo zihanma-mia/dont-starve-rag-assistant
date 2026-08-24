@@ -1,0 +1,81 @@
+# Piggyback
+
+|perk = *+12 Inventory slots
+*Slows movement speed by:
+** 20%  (vanilla)
+** 10% 
+*Waterproofs items 
+|stack = Does not stack
+|spawnCode = "piggyback"
+}}
+
+The '''Piggyback''' is a type of Backpack which requires 4 Pig Skins, 6 Silk, and 2 Ropes to craft and an Alchemy Engine to prototype. It is a larger Backpack which has 12 Inventory slots but reduces walking speed by 10% (20% in vanilla ) while equipped. It has 4 more slots than a Backpack, but 2 less than the Krampus Sack. It cannot be placed in the inventory or in Chests. Unlike the regular backpack, it is fireproof.
+
+  Downloadable Content
+
+In all DLCs and ''Don't Starve Together'', the Piggyback and its contents are waterproof and will not cause sanity drain while equipped. The speed penalty is also reduced from -20% to -10%. 
+
+  Skins 
+
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Elephant Pack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Elephant Pack'''<br>''It really puts the "pack" in pachyderm!''<br>See ingame
+Piggy Backpack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Piggy Backpack'''<br>''This little piggy will carry your things all the way home.''<br>See ingame
+</gallery>
+
+  Tips 
+
+* This is a good replacement for the backpack until you get the Krampus Sack.
+* Using a Walking Cane, roads and other means of speed increase can mitigate or negate the speed penalty.
+*In the ''Hamlet'' DLC, the speed penalty can be mitigated with the Stalking Stick.
+*The Piggyback does not give the player any rain resistance, and using it in conjunction with an Umbrella will not protect the rest of the player's items from wetness.
+*In ''Don't Starve Together,'' Wolfgang, when in Mighty form, ignores the item's speed penalty, making Piggyback a direct upgrade from the Backpack to him.
+*In ''Don't Starve Together,'' Wormwood gains +6/13/20% Movement speed when in stages 1/2/3 of Bloom, reducing or ignoring the -10% from the Piggyback.
+*In ''Don't Starve Together,'' Woodie doesn't suffer from the Piggyback's speed penalty, but only when he is transformed in one of his Wereforms. This makes the Piggyback useful to equip for extra storage, when going out to gather lots of items using the Wereforms, such as logs and loot from Lunar Island.
+
+  Trivia 
+
+* The Piggyback was added in the ''Doorway to Adventure'' update.
+* The Piggyback's name is a pun, on both the fact it is a backpack made from a pig's skin and on the action of giving a piggyback.
+
+ Gallery
+
+<gallery>
+Doorway to Adventure.jpg|Piggyback as seen in the poster for the ''Doorway to Adventure'' update.
+</gallery>
+<gallery type="slideshow" widths="350" position="center" hideaddbutton="true">
+Piggyback Wilson.png|Wilson wearing a Piggyback.
+Piggyback Willow.png|Willow wearing a Piggyback.
+Piggyback Wolfgang.png|Wolfgang wearing a Piggyback.
+Piggyback Wendy.png|Wendy wearing a Piggyback.
+Piggyback WX-78.png|WX-78 wearing a Piggyback.
+Piggyback Wickerbottom.png|Wickerbottom wearing a Piggyback.
+Piggyback Woodie.png|Woodie wearing a Piggyback.
+Piggyback Wes.png|Wes wearing a Piggyback.
+Piggyback Maxwell.png|Maxwell wearing a Piggyback.
+Piggyback Wagstaff.png|Wagstaff wearing a Piggyback.
+Piggyback Wigfrid.png|Wigfrid wearing a Piggyback.
+Piggyback Webber.png|Webber wearing a Piggyback.
+Piggyback Walani.png|Walani wearing a Piggyback.
+Piggyback Warly.png|Warly wearing a Piggyback.
+Piggyback Wilbur.png|Wilbur wearing a Piggyback.
+Piggyback Woodlegs.png|Woodlegs wearing a Piggyback.
+Piggyback Wilba.png|Wilba wearing a Piggyback.
+Piggyback Wormwood.png|Wormwood wearing a Piggyback.
+Piggyback Wheeler.png|Wheeler wearing a Piggyback.
+Piggyback Winona.png|Winona wearing a Piggyback.
+Piggyback Wortox.png|Wortox wearing a Piggyback.
+Piggyback Wurt.png|Wurt wearing a Piggyback.
+File:Piggy Backpack Icon.png|Reskined Piggyback
+</gallery>
+
+
+Category:Backpacks
+Category:Craftable Items
+Category:Equipable Items
+Category:Containers
+Category:Speed Loss
+Category:Survival Tab
+Category:Non-Flammable
+zh:小猪包

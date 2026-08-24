@@ -1,0 +1,47 @@
+# Moon Shroom
+
+&times; 0.5
+|droppedBy   = (&times;1), (4.3%), (&times;2)
+|stacklimit1 = 40
+|stacklimit2 = 40
+|spawnCode1  = moon_cap
+|spawnCode2  = moon_cap_cooked
+}}
+The '''Moon Shroom''' is a vegetable food item exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates.
+
+ Raw Moon Shroom 
+
+Moon Shrooms can be harvested from Lunar Mushtrees or Naked Mole Bat Burrows, both inside the Lunar Grotto. Eating it raw will restore 12.5  and 10 . It also applies 6.6 seconds of Grogginess, slowing down the player (except Wormwood, if he have learned the Moon Shroom Cloud skill).
+
+Mixing uncooked Moon Shrooms along with uncooked Red, Green and Blue Caps inside a Crock Pot will make the Mushy Cake, which increases sleep resistance. They are also used to make Stuffed Night Cap, which puts enemy to sleep when they eat it.
+
+Moon Shrooms can be used to craft the Lunar Funcap and Mutated Fungal Turf.
+
+Cooked Moon Shroom
+
+'''Cooked Moon Shroom''' is a vegetable food item made by Cooking a Moon Shroom on a fire. Eating it will cost 12.5  and 10 . It will also remove all effects of Grogginess from the player.
+
+  Crafting
+
+ 
+
+
+  Crock Pot Recipes 
+
+
+ 
+
+  Trivia 
+
+* The Moon Shroom and Cooked Moon Shroom were introduced in the ''Forgotten Knowledge'' update.
+* All other mushrooms stem faces left, while the moon shrooms faces right.
+
+
+Category:Items
+Category:Food
+Category:Sanity Boost
+Category:Sanity Loss
+Category:Don't Starve Together
+Category:Return of Them
+Category:Perishables
+vi:Moon Shroom

@@ -1,0 +1,627 @@
+# Body Skins
+
+* The '''<span style="color:#68457C;">Spiffy</span> Letterman Jacket''' and '''Smart Sweater''' skins were awarded for visiting the Klei Entertainment booth during the PAX festival in 2016.
+* The '''<span style="color:#EE5D40;">Heirloom Distinguished</span> Catty Costume''', '''Cheeky Chester Costume''', '''Glommy Guise''' and '''Hutch Disguise''' skins were only obtainable during official Hallowed Nights events until 2020.
+* The '''<span style="color:#BA74A5;">Inspired - Distinguished</span> Merchant Coat''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''.
+* The '''<span style="color:#B49400;">Event</span> Lucky Beast Attire''', '''Lucky Beast Outfit''', '''Silk Brocade Coat''' and '''Silk Pajamas''' skins do not drop normally. Instead, they are usable by everyone during the official Year of the Gobbler and Year of the Varg events.
+
+ Original 
+
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Disilluminated Black Buttoned Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buttoned Shirt'''<br>''A shirt that buttons up the front, in a 'disilluminated black' color. Luckily for you, the fabric is a non-iron material. Unfortunately, the placket will still wrinkle as you wear it.''<br>See ingame
+
+Blue Gem Blue Buttoned Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buttoned Shirt'''<br>''A shirt that buttons up the front, in a 'blue gem blue' color. Luckily for you, the fabric is a non-iron material. Unfortunately, the placket will still wrinkle as you wear it.''<br>See ingame
+
+Schematic Blue Buttoned Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buttoned Shirt'''<br>''A shirt that buttons up the front, in a 'schematic blue' color. Luckily for you, the fabric is a non-iron material. Unfortunately, the placket will still wrinkle as you wear it.''<br>See ingame
+
+Silver Gray Buttoned Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buttoned Shirt'''<br>''A shirt that buttons up the front, in a 'silver gray' color. Luckily for you, the fabric is a non-iron material. Unfortunately, the placket will still wrinkle as you wear it.''<br>See ingame
+
+Willful Green Buttoned Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buttoned Shirt'''<br>''A shirt that buttons up the front, in a 'willful green' color. Luckily for you, the fabric is a non-iron material. Unfortunately, the placket will still wrinkle as you wear it.''<br>See ingame
+
+Pigman Pink Buttoned Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buttoned Shirt'''<br>''A shirt that buttons up the front, in a 'pigman pink' color. Luckily for you, the fabric is a non-iron material. Unfortunately, the placket will still wrinkle as you wear it.''<br>See ingame
+
+Plethora Of Purple Buttoned Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buttoned Shirt'''<br>''A shirt that buttons up the front, in a 'plethora of purple' color. Luckily for you, the fabric is a non-iron material. Unfortunately, the placket will still wrinkle as you wear it.''<br>See ingame
+
+Wormgut Red Buttoned Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buttoned Shirt'''<br>''A shirt that buttons up the front, in a 'wormgut red' color. Luckily for you, the fabric is a non-iron material. Unfortunately, the placket will still wrinkle as you wear it.''<br>See ingame
+
+Doydoy Teal Buttoned Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buttoned Shirt'''<br>''A shirt that buttons up the front, in a 'doydoy teal' color. Luckily for you, the fabric is a non-iron material. Unfortunately, the placket will still wrinkle as you wear it.''<br>See ingame
+
+Ghost White Buttoned Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Buttoned Shirt'''<br>''A shirt that buttons up the front, in a 'ghost white' color. Luckily for you, the fabric is a non-iron material. Unfortunately, the placket will still wrinkle as you wear it.''<br>See ingame
+
+Hyper-Intelligent Blue Collared Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Collared Shirt'''<br>''A 'hyper-intelligent blue' colored polo shirt. Don't let your collar flap in the wind.''<br>See ingame
+
+Rubber Glove Blue Collared Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Collared Shirt'''<br>''A 'rubber glove blue' colored polo shirt. Don't let your collar flap in the wind.''<br>See ingame
+
+Science Experiment Green Collared Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Collared Shirt'''<br>''A 'science experiment green' colored polo shirt. Don't let your collar flap in the wind.''<br>See ingame
+
+Fishy Tincture Orange Collared Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Collared Shirt'''<br>''A 'fishy tincture orange' colored polo shirt. Don't let your collar flap in the wind.''<br>See ingame
+
+Pigman Pink Collared Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Collared Shirt'''<br>''A 'pigman pink' colored polo shirt. Don't let your collar flap in the wind.''<br>See ingame
+
+Higgsbury Red Collared Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Collared Shirt'''<br>''A 'Higgsbury red' colored polo shirt. Don't let your collar flap in the wind.''<br>See ingame
+
+Marble White Collared Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Collared Shirt'''<br>''A 'marble white' colored polo shirt. Don't let your collar flap in the wind.''<br>See ingame
+
+Downright Neighborly Yellow Collared Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Collared Shirt'''<br>''A 'downright neighborly yellow' colored polo shirt. Don't let your collar flap in the wind.''<br>See ingame
+
+Electrolytic Blue Lumberjack Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Lumberjack Shirt'''<br>''Well, it's not buckskin but it's still skookum. It's 'electrolytic blue' colored with no foofaraw.''<br>See ingame
+
+Cumulus Gray Lumberjack Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Lumberjack Shirt'''<br>''Well, it's not buckskin but it's still skookum. It's 'cumulus gray' colored with no foofaraw.''<br>See ingame
+
+Being Uneasy Green Lumberjack Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Lumberjack Shirt'''<br>''Well, it's not buckskin but it's still skookum. It's 'being uneasy green' colored with no foofaraw.''<br>See ingame
+
+Lumberjack Orange Lumberjack Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Lumberjack Shirt'''<br>''Well, it's not buckskin but it's still skookum. It's 'lumberjack orange' colored with no foofaraw.''<br>See ingame
+
+Tentacle Purple Lumberjack Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Lumberjack Shirt'''<br>''Well, it's not buckskin but it's still skookum. It's 'tentacle purple' colored with no foofaraw.''<br>See ingame
+
+Higgsbury Red Lumberjack Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Lumberjack Shirt'''<br>''Well, it's not buckskin but it's still skookum. It's 'Higgsbury red' colored with no foofaraw.''<br>See ingame
+
+Schematic Blue Pleated Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pleated Shirt'''<br>''Get your glad rags on with this 'schematic blue' colored shirt.''<br>See ingame
+
+Shipwrecked Green Pleated Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pleated Shirt'''<br>''Get your glad rags on with this 'shipwrecked green' colored shirt.''<br>See ingame
+
+Pigman Pink Pleated Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pleated Shirt'''<br>''Get your glad rags on with this 'pigman pink' colored shirt.''<br>See ingame
+
+Higgsbury Red Pleated Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pleated Shirt'''<br>''Get your glad rags on with this 'Higgsbury red' colored shirt.''<br>See ingame
+
+Pure White Pleated Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pleated Shirt'''<br>''Get your glad rags on with this 'pure white' colored shirt.''<br>See ingame
+
+Follicle Yellow Pleated Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pleated Shirt'''<br>''Get your glad rags on with this 'follicle yellow' colored shirt.''<br>See ingame
+
+Cobaltous Oxide Blue T-Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>T-Shirt'''<br>''A 'cobaltous oxide blue' colored shirt. Wilson is working on a W-shirt, but this prototype came out more T-shaped.''<br>See ingame
+
+Cumulus Gray T-Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>T-Shirt'''<br>''A 'cumulus gray' colored shirt. Wilson is working on a W-shirt, but this prototype came out more T-shaped.''<br>See ingame
+
+Lief Green T-Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>T-Shirt'''<br>''A 'lief green' colored shirt. Wilson is working on a W-shirt, but this prototype came out more T-shaped.''<br>See ingame
+
+Pumpkin Orange T-Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>T-Shirt'''<br>''A 'pumpkin orange' colored shirt. Wilson is working on a W-shirt, but this prototype came out more T-shaped.''<br>See ingame
+
+Snail Mucus Purple T-Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>T-Shirt'''<br>''A 'snail mucus purple' colored shirt. Wilson is working on a W-shirt, but this prototype came out more T-shaped.''<br>See ingame
+
+Higgsbury Red T-Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>T-Shirt'''<br>''A 'Higgsbury red' colored shirt. Wilson is working on a W-shirt, but this prototype came out more T-shaped.''<br>See ingame
+
+Smoke White T-Shirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>T-Shirt'''<br>''A 'smoke white' colored shirt. Wilson is working on a W-shirt, but this prototype came out more T-shaped.''<br>See ingame
+
+Disilluminated Black Cardigan Icon.png|'''<span style="color:#415078;">Classy</span><br>Cardigan'''<br>''A 'disilluminated black' colored cardigan. As soft as it is comfortable.''<br>See ingame
+
+Combobulated Red Cardigan Icon.png|'''<span style="color:#415078;">Classy</span><br>Cardigan'''<br>''A 'combobulated red' colored cardigan. As soft as it is comfortable.''<br>See ingame
+
+Doydoy Teal Cardigan Icon.png|'''<span style="color:#415078;">Classy</span><br>Cardigan'''<br>''A 'doydoy teal' colored cardigan. As soft as it is comfortable.''<br>See ingame
+
+Ghost White Cardigan Icon.png|'''<span style="color:#415078;">Classy</span><br>Cardigan'''<br>''A 'ghost white' colored cardigan. As soft as it is comfortable.''<br>See ingame
+
+Disilluminated Black Suspension Shirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Suspension Shirt'''<br>''Wearing this 'disilluminated black' colored shirt makes you feel like the cat's pajamas.''<br>See ingame
+
+Rubber Glove Blue Suspension Shirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Suspension Shirt'''<br>''Wearing this 'rubber glove blue' colored shirt makes you feel like the cat's pajamas.''<br>See ingame
+
+Pigman Pink Suspension Shirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Suspension Shirt'''<br>''Wearing this 'pigman pink' colored shirt makes you feel like the cat's pajamas.''<br>See ingame
+
+Pure White Suspension Shirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Suspension Shirt'''<br>''Wearing this 'pure white' colored shirt makes you feel like the cat's pajamas.''<br>See ingame
+
+Follicle Yellow Suspension Shirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Suspension Shirt'''<br>''Wearing this 'follicle yellow' colored shirt makes you feel like the cat's pajamas.''<br>See ingame
+
+Electrolytic Blue Sweater Vest Icon.png|'''<span style="color:#415078;">Classy</span><br>Sweater Vest'''<br>''An 'electrolytic blue' colored vest made of the finest beefalo wool. Unfortunately, it's not actually warm.''<br>See ingame
+
+Unsuitably Blue Sweater Vest Icon.png|'''<span style="color:#415078;">Classy</span><br>Sweater Vest'''<br>''An 'unsuitably blue' colored vest made of the finest beefalo wool. Unfortunately, it's not actually warm.''<br>See ingame
+
+Werebeaver Brown Sweater Vest Icon.png|'''<span style="color:#415078;">Classy</span><br>Sweater Vest'''<br>''A 'werebeaver brown' colored vest made of the finest beefalo wool. Unfortunately, it's not actually warm.''<br>See ingame
+
+Cumulus Gray Sweater Vest Icon.png|'''<span style="color:#415078;">Classy</span><br>Sweater Vest'''<br>''A 'cumulus gray' colored vest made of the finest beefalo wool. Unfortunately, it's not actually warm.''<br>See ingame
+
+Forest Guardian Green Sweater Vest Icon.png|'''<span style="color:#415078;">Classy</span><br>Sweater Vest'''<br>''A 'forest guardian green' colored vest made of the finest beefalo wool. Unfortunately, it's not actually warm.''<br>See ingame
+
+Firehound Red Sweater Vest Icon.png|'''<span style="color:#415078;">Classy</span><br>Sweater Vest'''<br>''A 'firehound red' colored vest made of the finest beefalo wool. Unfortunately, it's not actually warm.''<br>See ingame
+
+Lightning Goat Blue Tweed Waistcoat Icon.png|'''<span style="color:#415078;">Classy</span><br>Tweed Waistcoat'''<br>''Don't get lost in the tweeds wearing this 'lightning goat blue' colored souvenir from the Village of Tweed.''<br>See ingame
+
+Insufficient Chocolate Brown Tweed Waistcoat Icon.png|'''<span style="color:#415078;">Classy</span><br>Tweed Waistcoat'''<br>''Don't get lost in the tweeds wearing this 'insufficient chocolate brown' colored souvenir from the Village of Tweed.''<br>See ingame
+
+Colloidal Silver Gray Tweed Waistcoat Icon.png|'''<span style="color:#415078;">Classy</span><br>Tweed Waistcoat'''<br>''Don't get lost in the tweeds wearing this 'colloidal silver gray' colored souvenir from the Village of Tweed.''<br>See ingame
+
+Forest Guardian Green Tweed Waistcoat Icon.png|'''<span style="color:#415078;">Classy</span><br>Tweed Waistcoat'''<br>''Don't get lost in the tweeds wearing this 'forest guardian green' colored souvenir from the Village of Tweed.''<br>See ingame
+
+Wibbly Wobbly Pinky Winky Pink Tweed Waistcoat Icon.png|'''<span style="color:#415078;">Classy</span><br>Tweed Waistcoat'''<br>''Don't get lost in the tweeds wearing this 'wibbly wobbly pinky winky pink' colored souvenir from the Village of Tweed.''<br>See ingame
+
+Dry Grass Tan Tweed Waistcoat Icon.png|'''<span style="color:#415078;">Classy</span><br>Tweed Waistcoat'''<br>''Don't get lost in the tweeds wearing this 'dry grass tan' colored souvenir from the Village of Tweed.''<br>See ingame
+
+Flat Fish Tan Cable Knit Sweater Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Cable Knit Sweater'''<br>''A 'flat fish tan' colored sweater. It'll keep you warm, but it's oh so itchy.''<br>See ingame
+
+Dainty Coatdress Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Dainty Coatdress'''<br>''A cute and snuggly coat dress in 'Higgsbury red'.''<br>See ingame
+
+Forest Guardian Green Jammie Shirt Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Jammie Shirt'''<br>''Don't worry if this 'forest guardian green' colored pajama top is too big on you. That just makes it cuter.''<br>See ingame
+
+High pH Blue Jammie Shirt Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Jammie Shirt'''<br>''Don't worry if this 'high pH blue' colored pajama top is too big on you. That just makes it cuter.''<br>See ingame
+
+Redbird Red Jammie Shirt Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Jammie Shirt'''<br>''Don't worry if this 'redbird red' colored pajama top is too big on you. That just makes it cuter.''<br>See ingame
+
+Snail Mucus Purple Jammie Shirt Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Jammie Shirt'''<br>''Don't worry if this 'snail mucus purple' colored pajama top is too big on you. That just makes it cuter.''<br>See ingame
+
+Bumbling Honey Orange Jammie Shirt Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Jammie Shirt'''<br>''Don't worry if this 'bumbling honey orange' colored pajama top is too big on you. That just makes it cuter.''<br>See ingame
+
+Dry Macaroni Beige Letterman Jacket Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Letterman Jacket'''<br>''Run from ghosts and eat copious amounts in style in this slick Letterman Jacket!''<br>See ingame
+
+Scribble Black Overalls Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Overalls'''<br>''These sturdy 'scribble black' colored overalls are great for plumbing the depths.''<br>See ingame
+
+Hyper-Intelligent Blue Overalls Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Overalls'''<br>''These sturdy 'hyper-intelligent blue' colored overalls are great for plumbing the depths.''<br>See ingame
+
+Unsuitably Blue Overalls Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Overalls'''<br>''These sturdy 'unsuitably blue' colored overalls are great for plumbing the depths.''<br>See ingame
+
+Werebeaver Brown Overalls Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Overalls'''<br>''These sturdy 'werebeaver brown' colored overalls are great for plumbing the depths.''<br>See ingame
+
+Dry Grass Tan Overalls Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Overalls'''<br>''These sturdy 'dry grass tan' colored overalls are great for plumbing the depths.''<br>See ingame
+
+Combobulated Red Quilted Outerwear Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Quilted Outerwear'''<br>''A majestic quilted outfit with just the right amount of poofiness.''<br>See ingame
+
+High Elevation Blue Silk Robe Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Silk Robe'''<br>''So smooth, you'll never want to let go of this 'high elevation blue' colored robe.''<br>See ingame
+
+Ewecus Pink Silk Robe Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Silk Robe'''<br>''So smooth, you'll never want to let go of this 'ewecus pink' colored robe.''<br>See ingame
+
+Rump Red Silk Robe Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Silk Robe'''<br>''So smooth, you'll never want to let go of this 'rump red' colored robe.''<br>See ingame
+
+Downright Neighborly Yellow Silk Robe Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Silk Robe'''<br>''So smooth, you'll never want to let go of this 'downright neighborly yellow' colored robe.''<br>See ingame
+
+Downright Neighborly Yellow Sleeveless Blouse Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Sleeveless Blouse'''<br>''This 'downright neighborly yellow' top just screams "springtime"! Seriously. Please make it stop screaming.''<br>See ingame
+
+Lightning Goat Blue Suit Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Suit'''<br>''A 'lightning goat blue' colored suit for swimming in, if you could swim. Which you can't.''<br>See ingame
+
+High pH Blue Smart Sweater Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Smart Sweater'''<br>''Donning this Smart Sweater impels the wearer to burgeon a broad, patrician lexicon.''<br>See ingame
+
+Red Gem Red Swimming Costume Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Swimming Costume'''<br>''A daring 'red gem red' colored outfit for swimming.''<br>See ingame
+
+Pure White Toga Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Toga'''<br>''As they say, "when in Rome"!''<br>See ingame
+
+Werebeaver Brown Trench Coat Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Trench Coat'''<br>''A fashionable but unprotective trench coat in a 'werebeaver brown' color.''<br>See ingame
+
+Stormcloud Gray Trench Coat Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Trench Coat'''<br>''A fashionable but unprotective trench coat in a 'stormcloud gray' color.''<br>See ingame
+
+Muddy Shoes Tan Trench Coat Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Trench Coat'''<br>''A fashionable but unprotective trench coat in a 'muddy shoes tan' color.''<br>See ingame
+
+Sulfuric Yellow Trench Coat Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Trench Coat'''<br>''A fashionable but unprotective trench coat in a 'sulfuric yellow' color.''<br>See ingame
+
+Abigail's Overalls Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Abigail's Overalls'''<br>''Its previous owner doesn't need it anymore.''<br>See ingame
+
+Barber's Apron Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Barber's Apron'''<br>''A protective apron to keep your clothes as flawless as your hair.''<br>See ingame
+
+Catty Costume Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Catty Costume'''<br>''This Catty Costume will make you look like one fine feline!''<br>See ingame
+
+Cheeky Chester Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Cheeky Chester Costume'''<br>''Don't worry, that's faux-Chester fur.''<br>See ingame
+
+Crime Solving Overcoat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Crime Solving Overcoat'''<br>''This classic coat lets everyone know you're on the case.''<br>See ingame
+
+Dark Wizard's Robe Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Dark Wizard's Robe'''<br>''The well-worn robes of a master practitioner of the dark arts.''<br>See ingame
+
+Deep Sea Chest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Deep Sea Chest'''<br>''You'll fit right in with the creatures of the deep.''<br>See ingame
+
+Experimental Chassis Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Experimental Chassis'''<br>''There is no heart to be found inside this metal monster.''<br>See ingame
+
+Feather-Fringed Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Feather-Fringed Dress'''<br>''This feathered frock gives its wearer an air of mysterious eccentricity.''<br>See ingame
+
+No-Tan-Lines Tan Flouncy Dress Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Flouncy Dress'''<br>''Flouncy, bouncy, and so much fun!''<br>See ingame
+
+Fool's Ensemble Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Fool's Ensemble'''<br>''The loud pattern complements a silent wearer.''<br>See ingame
+
+Forest Fawn Chest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Forest Fawn Chest'''<br>''Complete with cozy neck fur!''<br>See ingame
+
+Forlorn Doll Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Forlorn Doll Frock'''<br>''The red brooch affixed to the collar is so big and beautiful. You can't miss it.''<br>See ingame
+
+Glommy Guise Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Glommy Guise'''<br>''Cover up your full moon with this adorable Glommy Guise!''<br>See ingame
+
+Head Chef's Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Head Chef's Coat'''<br>''The crisp coat of a seasoned Head Chef.''<br>See ingame
+
+Hockey Jersey Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hockey Jersey'''<br>''A jersey fit for the playoffs.''<br>See ingame
+
+Hollow Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hollow Trunk'''<br>''A dead, hollow stump, granted new life by a colony of little blue mushrooms.''<br>See ingame
+
+Hutch Disguise Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Hutch Disguise'''<br>''The perfect look for going underground and undercover.''<br>See ingame
+
+Merchant Coat Icon.png|'''<span style="color:#BA74A5;">Inspired - Distinguished</span><br>Merchant Coat'''<br>''Not even an interdimensional anomaly can stop capitalism. Let's do some business.''<br>See ingame
+
+Minotaur Chest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Minotaur Chest'''<br>''The torso of a clever and fearsome minotaur.''<br>See ingame
+
+Anthropomorphic Feline Blue Nightgown Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Nightgown'''<br>''It might look a bit itchy, but this 'anthropomorphic feline blue' nightgown is actually the coziest thing in the world.''<br>See ingame
+
+Peripeteia Purple Nightgown Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Nightgown'''<br>''It might look a bit itchy, but this 'peripeteia purple' nightgown is actually the coziest thing in the world.''<br>See ingame
+
+Oasis Bound Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Oasis Bound Trunk'''<br>''The spiky trunk of a cactus, embedded with a glittery purple gem.''<br>See ingame
+
+Fishy Tincture Orange Shearling Coat Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Shearling Coat'''<br>''The floofy collar of this 'fishy tincture orange' coat won't keep you any warmer, but it looks incredible!''<br>See ingame
+
+Disilluminated Black Silk Loungewear Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Silk Loungewear'''<br>''Bathe under the new moon in comfort and luxury with this silk 'disilluminated black' colored loungewear.''<br>See ingame
+
+Willful Green Silk Loungewear Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Silk Loungewear'''<br>''Bathe under the new moon in comfort and luxury with this silk 'willful green' colored loungewear.''<br>See ingame
+
+Apidae Maxwellius Red Silk Loungewear Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Silk Loungewear'''<br>''Bathe under the new moon in comfort and luxury with this silk 'apidae maxwellius red' colored loungewear.''<br>See ingame
+
+Marble White Silk Loungewear Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Silk Loungewear'''<br>''Bathe under the new moon in comfort and luxury with this silk 'marble white' colored loungewear.''<br>See ingame
+
+Strongman Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Strongman Tunic'''<br>''A strong sense of style to complement strong muscles.''<br>See ingame
+
+Tinkersmith's Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Tinkersmith's Frock'''<br>''This frock has been fine-tuned to be the most comfortable workshop wear.''<br>See ingame
+
+Monastral Blue Toggle Jacket Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Toggle Jacket'''<br>''This is one of those jackets where the pockets are just decorative. Oh well, at least it looks nice.''<br>See ingame
+
+Trawler's Rain Slicker Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Trawler's Rain Slicker'''<br>''It used to be waterproof. Not so much, these days.''<br>See ingame
+
+Ugly Chester Sweater Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ugly Chester Sweater'''<br>''Warm and fuzzy, like Chester himself.''<br>See ingame
+
+Ugly Deer Sweater Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ugly Deer Sweater'''<br>''This one's a real gem!''<br>See ingame
+
+Ugly Deerclops Sweater Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ugly Deerclops Sweater'''<br>''No one would ever accuse you of having an eye for fashion.''<br>See ingame
+
+Ugly Gingerbread Sweater Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ugly Gingerbread Sweater'''<br>''Somehow it's always full of crumbs.''<br>See ingame
+
+Ugly Klaus Sweater Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ugly Klaus Sweater'''<br>''Dress up like the big guy in red.''<br>See ingame
+
+Ugly Treeguard Sweater Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ugly Treeguard Sweater'''<br>''Don't worry, it's not made with real fir.''<br>See ingame
+
+Ugly Winter Sweater Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ugly Winter Sweater'''<br>''If it looks good on your head it should look good on your body, right?''<br>See ingame
+
+Voxola Work Uniform Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Voxola Work Uniform'''<br>''Winona's uniform from her short-lived stint at the Voxola factory.''<br>See ingame
+
+Winged Armor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Winged Armor'''<br>''This decorative armor is ready to take its wearer to new heights.''<br>See ingame
+
+Woolen Jumper Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Woolen Jumper'''<br>''Lovingly knitted with homespun goat wool.''<br>See ingame
+
+Pure White Yachtsuit Dress Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Yachtsuit Dress'''<br>''"Yacht not included."''<br>See ingame
+
+Yuletide Frock Icon.png|'''<span style="color:#BA74A5;">Distinguished</span> /<br><span style="color:#B49400;">Event</span><br>Yuletide Frock'''<br>''A dashing frock for dashing through the snow!''<br>See ingame
+
+Yuletide Overcoat Icon.png|'''<span style="color:#BA74A5;">Distinguished</span> /<br><span style="color:#B49400;">Event</span><br>Yuletide Overcoat'''<br>''Put another log on the fire! No, seriously, it's about to go out.''<br>See ingame
+
+Ugly Pink Winter Sweater Icon.png|'''<span style="color:#007A4D;">Proof Of Purchase</span><br>Ugly Pink Winter Sweater'''<br>''If it looks good on your head it should look good on your body, right?''<br>See ingame
+
+Ugly Grey Winter Sweater Icon.png|'''<span style="color:#007A4D;">Proof Of Purchase</span><br>Ugly Grey Winter Sweater'''<br>''If it looks good on your head it should look good on your body, right?''<br>See ingame
+
+Lucky Beast Attire Icon.png|'''<span style="color:#B49400;">Event</span><br>Lucky Beast Attire'''<br>''The perfect outfit for a dance or two.''<br>See ingame
+
+Lucky Beast Outfit Icon.png|'''<span style="color:#B49400;">Event</span><br>Lucky Beast Outfit'''<br>''All ready for a spectacular performance!''<br>See ingame
+
+Silk Brocade Coat Icon.png|'''<span style="color:#B49400;">Event</span><br>Silk Brocade Coat'''<br>''A silken brocade coat in a lovely 'willful green' shade.''<br>See ingame
+
+Silk Pajamas Icon.png|'''<span style="color:#B49400;">Event</span><br>Silk Pajamas'''<br>''Luxurious PJs in a handsome 'doydoy teal'.''<br>See ingame
+</gallery>
+ Guest of Honor Outfits 
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Tuxedo Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Tuxedo'''<br>''Some events ask for white tie, and some ask for black tie. Well, this is red tie.''<br>See ingame
+Cocktail Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Cocktail Dress'''<br>''Everybody needs a little black dress. (Conveniently, it hides ash stains.)''<br>See ingame
+Mess Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Mess Dress'''<br>''Formal dinner attire for military officers.''<br>See ingame
+Party Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Party Frock'''<br>''A cute party dress with puffed sleeves.''<br>See ingame
+Formal Body Shell Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Formal Body Shell'''<br>''But of course it has a cummerbund.''<br>See ingame
+Ball Gown Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Ball Gown'''<br>''Be the life of the party in this gray silk ball gown.''<br>See ingame
+Canadian Jacket Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Canadian Jacket'''<br>''A real Canadian Jacket, made for real Canadians. (Not out of real Canadians.)''<br>See ingame
+Evening Attire Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Evening Attire'''<br>''A fancy flowing shirt with formal trousers.''<br>See ingame
+Striking Tuxedo Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Striking Tuxedo'''<br>''The delightful aroma of mothballs and decay wafts off it.''<br>See ingame
+Valkyrie Armor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Valkyrie Armor'''<br>''Be a knight in shining armor. Or at least look like one. (It's just a costume, not real armor.)''<br>See ingame
+Formal Jacket Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Formal Jacket'''<br>''A black blazer with a red scarf.''<br>See ingame
+Skirt and Blazer Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> / <span style="color:#EE5D40;">Heirloom Distinguished</span><br>Skirt and Blazer'''<br>''A formal blazer and matching skirt for a sensible party gal.''<br>See ingame
+Fancy Ruffed Chest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Fancy Ruffed Chest'''<br>''A shimmering gold fish belly.''<br>See ingame
+Dress Shirt and Sash Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Dress Shirt and Sash'''<br>''The complete regalia of a full-fledged Pinetree Pioneer.''<br>See ingame
+Traveling Ensemble Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Traveling Ensemble'''<br>''A striking outfit for a well-traveled guest.''<br>See ingame
+Upper Crust Vest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Upper Crust Vest'''<br>''This fancy vest is a cut above the rest.''<br>
+Smoulder Jacket Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Smoulder Jacket'''<br>''This fur-lined loungewear gives off a debonair air.''<br>
+Fir Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Fir Coat'''<br>''This well-fitted leafy blazer is perfect for the most elegant forest soiree.''<br>
+</gallery>
+</center>
+
+ The Survivor Outfits 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Rumpled Outfit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Rumpled Outfit'''<br>''This outfit may have been attacked by weevils. Or something worse.''<br>See ingame
+Raggedy Rags Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Raggedy Rags'''<br>''These clothes aren't good for anything except fueling a fire.''<br>See ingame
+Patched Bodysuit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Patched Bodysuit'''<br>''Wearing fur makes you feel like mighty animal!''<br>See ingame
+Shredded Skirt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shredded Skirt'''<br>''This skirt has had a close brush with the forces of darkness.''<br>See ingame
+Battered Body Case Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Battered Body Case'''<br>''It may have seen better days, but this body is still minimally functional.''<br>See ingame
+Tattered Togs Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Tattered Togs'''<br>''Living outdoors may be healthy, but it's sure hard on your clothing.''<br>See ingame
+Grubby Gear Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Grubby Gear'''<br>''Trees are great, but clothing doesn't grow on them.''<br>See ingame
+Threadbare Clothing Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Threadbare Clothing'''<br>''If these clothes could talk just imagine the stories they would tell.''<br>See ingame
+Frayed Finery Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Frayed Finery'''<br>''A tragic end to a once-dapper three piece suit.''<br>See ingame
+Torn Costume Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Torn Costume'''<br>''This costume looks a little the worse for wear, but the performance must go on.''<br>See ingame
+Bandaged Body Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Bandaged Body'''<br>''Spiderwebs are pretty useful for bandaging scrapes.''<br>See ingame
+Worn Workwear Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> / <span style="color:#EE5D40;">Heirloom Distinguished</span><br>Worn Workwear'''<br>''You're just about overall this wilderness survival.''<br>See ingame
+Grimy Goblin Chest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Grimy Goblin Chest'''<br>''One doesn't survive in the forest this long without picking up a few tricks.''<br>See ingame
+Tattered Uniform Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Tattered Uniform'''<br>''A seasoned Pioneer knows to never underestimate the wilderness.''<br>See ingame
+</gallery>
+ The Triumphant Outfits 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Shadow Suit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shadow Suit'''<br>''A suit made of shadows. Quite the opposite of flashy.''<br>See ingame
+Shadow Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shadow Dress'''<br>''This dress flickers as if it were on fire... If that fire were made of shadows.''<br>See ingame
+Shadow Jumpsuit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shadow Jumpsuit'''<br>''These clothes put hair on your chest.''<br>See ingame
+Shadow Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shadow Frock'''<br>''Finally the darkness envelops you, as you always knew it would.''<br>See ingame
+Shadow Chassis Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shadow Chassis'''<br>''A dark automaton chassis with a lovely decorative gemstone.''<br>See ingame
+Shadow Gown Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shadow Gown'''<br>''This dress is made from many shadow fragments sewn together.''<br>See ingame
+Shadow Feller's Kit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shadow Feller's Kit'''<br>''Clothes for leaping from tree to tree and eating buttered scones.''<br>See ingame
+Cool Shadow Clothes Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Cool Shadow Clothes'''<br>''Dark clothes for cool people.''<br>See ingame
+Unshadow Suit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Unshadow Suit'''<br>''This look hearkens back to a simpler time. You are missed, Charlie.''<br>See ingame
+Shadow Armor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shadow Armor'''<br>''Dark armor. It looks nice, but unfortunately shadows have no substance.''<br>See ingame
+Shadow Spider Body Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shadow Spider Body'''<br>''The hollowed out body of an elegant black widow.''<br>See ingame
+Shadow Coverall Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Shadow Coverall'''<br>''Blood is thicker than water. Oil is thicker than both.''<br>See ingame
+Shadow Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shadow Trunk'''<br>''Darkness has twisted the trunk of this plant into an unnatural form.''<br>See ingame
+Shady Shark Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shady Shark Trunk'''<br>''An equal blend of darkness and sharkness.''<br>See ingame
+Shadow Overcoat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shadow Overcoat'''<br>''It's time to accept your dark fate, in a coat of blackest shadow.''<br>See ingame
+File:Shadow Torso.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shadow Torso'''<br>''The shaggy mane of a shadowy prankster.''<br>See ingame
+File:Shadow Shirt.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shadow Shirt'''<br>''The striped shirt of a knavish ne'er-do-well.''<br>See ingame
+File:Shadow Jacket.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shadow Jacket'''<br>''A jacket of darkest shadows, befitting the creme de la creme of the Constant.''<br>See ingame
+</gallery>
+ Halloween Costumes Outfits 
+* The '''<span style="color:#EE5D40;">Heirloom Distinguished</span>''' versions of these skins were only obtainable during official Hallowed Nights events until 2020.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Pig Guard Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Pig Guard Costume Top'''<br>''Dress up like an intimidating Pig Guard for Hallowed Nights!''<br>See ingame
+Dragonfly Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Dragonfly Costume Top'''<br>''Be a terrifying Dragonfly for Hallowed Nights!''<br>See ingame
+MacTusk Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>MacTusk Costume Top'''<br>''Dress up as an old MacTusk for Hallowed Nights!''<br>See ingame
+Lureplant Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Lureplant Costume Top'''<br>''Look the part of an alluring Lureplant.''<br>See ingame
+Rook Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Rook Costume Top'''<br>''This Rook Hallowed Nights costume will give you a run for your money.''<br>See ingame
+Volt Goat Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Volt Goat Costume Top'''<br>''This electrifying costume will let you dress up like a cute Volt Goat!''<br>See ingame
+Treeguard Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Treeguard Costume Top'''<br>''This Treeguard Hallowed Nights costume will really grow on you.''<br>See ingame
+Mandrake Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Mandrake Costume Top'''<br>''A Hallowed Nights costume fashioned after a delightfully annoying vegetable.''<br>See ingame
+Krampus Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Krampus Costume Top'''<br>''Dress up as a spooky Krampus for Hallowed Nights.''<br>See ingame
+Deerclops Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Deerclops Costume Top'''<br>''Look like an intimidating Deerclops with this Hallowed Nights costume.''<br>See ingame
+Batilisk Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Batilisk Costume Top'''<br>''Look the part of a spooky Batilisk.''<br>See ingame
+Grass Gekko Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Grass Gekko Costume Top'''<br>''Dress up like a cute Grass Gekko for Hallowed Nights.''<br>See ingame
+Carrat Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Carrat Costume Top'''<br>''A fine carrat dressing, prepared by an esteemed chef.''<br>See ingame
+No-Eyed Deer Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>No-Eyed Deer Costume Top'''<br>''A fawntastic costume.''<br>See ingame
+Saladmander Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Saladmander Costume Top'''<br>''This leafy ensemble is surprisingly warm.''<br>See ingame
+Toadstool Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Toadstool Costume Top'''<br>''Wurt feels quite at home among the fungus.''<br>See ingame
+Bee Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Bee Costume Top'''<br>''To bee, or not to bee?''<br>See ingame
+Clockwork Bishop Costume Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Clockwork Bishop Costume Top'''<br>''This clockwork costume ticks all the boxes.''<br>See ingame
+</gallery>
+ The Gladiator Outfits 
+* These skins were introduced during the official The Forge event in 2017.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Forging Chestcover Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Forging Chestcover'''<br>''Trimmed with the fur of felled quarry.''<br>See ingame
+Fighter's Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Fighter's Tunic'''<br>''This battle tunic screams "warrior chic".''<br>See ingame
+Berserker's Chest Paint Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Berserker's Chest Paint'''<br>''Bare your mighty muscles and let your foes know what they're up against.''<br>See ingame
+Usurper's Drapery Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Usurper's Drapery'''<br>''A belt of fangs suits any steadfast fighter.''<br>See ingame
+Cast Iron Chassis Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cast Iron Chassis'''<br>''Make sure your minions know who's top robot.''<br>See ingame
+Metallurgist's Robe Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Metallurgist's Robe'''<br>''Bend the metallic elements to your will in this sleek purple robe.''<br>See ingame
+Brawler's Harness Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Brawler's Harness'''<br>''Let everyone know you're ready for a brawl with this harness.''<br>See ingame
+Duelist's Armor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Duelist's Armor'''<br>''Stun your enemies into silence.''<br>See ingame
+Alchemist's Robe Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Alchemist's Robe Top'''<br>''Brew alchemical mixtures in style with this alchemist's robe top.''<br>See ingame
+Battlemaster's Chestplate Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Battlemaster's Chestplate'''<br>''This decorative battle armor is sure to strike fear into the foes of the Valkyrie.''<br>See ingame
+Fiend's Exoskeleton Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Fiend's Exoskeleton'''<br>''You don't want to know what spiders do with their prey.''<br>See ingame
+Smelter's Apron Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Smelter's Apron'''<br>''An apron to wear to the sweltering fires of The Forge.''<br>See ingame
+</gallery>
+ The Roseate Outfits 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Gardenrose Attire Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Gardenrose Attire'''<br>''Rose cultivation is truly a most delicate science.''<br>See ingame
+Velvet Rose Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Velvet Rose Frock'''<br>''Momentarily slake your thirst for fire and brimstone by wrapping yourself in a lovely frock.''<br>See ingame
+Circus Rose Attire Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Circus Rose Attire'''<br>''When the muscle is stripped away all that remains is a sweet, delicate flower.''<br>See ingame
+Blushrose Capelet Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Blushrose Capelet'''<br>''The captive rose is bound by the lattice.''<br>See ingame
+Fieldrose Vessel Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Fieldrose Vessel'''<br>''Vines wrapped around wires, wires wrapped around vines.''<br>See ingame
+Heirloom Rosegown Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Heirloom Rosegown'''<br>''All the culture and elegance of an Old Garden rose.''<br>See ingame
+Wildrose Duds Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Wildrose Duds'''<br>''Wildrose, grow wild and free.''<br>See ingame
+Greenrose Ensemble Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Greenrose Ensemble'''<br>''No outfit is too loud when you're a rosy-cheeked mime.''<br>See ingame
+Twisted Rose Attire Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Twisted Rose Attire'''<br>''People should know better than to grow too close to you.''<br>See ingame
+Stagerose Wardrobe Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> /<br><span style="color:#EE5D40;">Heirloom Distinguished</span><br>Stagerose Wardrobe'''<br>''The perfect ensemble for a Buff Beauty.''<br>See ingame
+Mossrose Drapery Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> / <span style="color:#EE5D40;">Heirloom Distinguished</span><br>Mossrose Drapery'''<br>''Wild flowers are just as beautiful as any fancy show rose.''<br>See ingame
+Coral Rose Slacks Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span> / <span style="color:#EE5D40;">Heirloom Distinguished</span><br>Coral Rose Slacks'''<br>''Wild roses don't claim hillsides by being delicate.''<br>See ingame
+Sugar Rose Vest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sugar Rose Vest'''<br>''Richest embroidery adorns this rose-colored vest.''<br>See ingame
+Hedgerose Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hedgerose Trunk'''<br>''A knotted, tangled mass of rosevines, bound together by the magics of a mysterious jewel.''<br>See ingame
+Swamp Rose Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Swamp Rose Frock'''<br>''Beauty is often found in the most unlikely places.''<br>See ingame
+</gallery>
+ The Snowfallen Outfits 
+* These skins were introduced during the official Winter's Feast event in 2017.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Hoarfrost Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hoarfrost Tunic'''<br>''This frosted tunic smells like fresh snow.''<br>See ingame
+Coldfire Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Coldfire Dress'''<br>''Much like coldfire itself, this cape and frock shalln't warm their wearer.''<br>See ingame
+Aged Frost Robe Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Aged Frost Robe'''<br>''The robe of a man who embodies the spirit of giving.''<br>See ingame
+Snowchild Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Snowchild Frock'''<br>''A lovely dress in which to wander the frozen glades.''<br>See ingame
+Sub-Zero Containment Unit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sub-Zero Containment Unit'''<br>''Cold metal encasing a colder heart.''<br>See ingame
+Ice Floe Gown Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ice Floe Gown'''<br>''An elegant dress to wear while keeping the common folk at arm's length.''<br>See ingame
+Mountaineer's Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Mountaineer's Coat'''<br>''Even seasoned mountaineers bring an emergency horn (the mountains have amazing acoustics).''<br>See ingame
+Winter Sprite's Suit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Winter Sprite's Suit'''<br>''A suit of glittering frost goes well with that mischievous twinkle in your eyes.''<br>See ingame
+Ice Mogul Overcoat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ice Mogul Overcoat'''<br>''A fur-lined coat for one cool customer.''<br>See ingame
+Frost Giant Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Frost Giant Tunic'''<br>''Accented with heavy furs, to fight the cold.''<br>See ingame
+Snowspider Torso Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Snowspider Torso'''<br>''This fluffy white spider body comes with a warm scarf!''<br>See ingame
+Power Snowsuit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Power Snowsuit'''<br>''The shoulder pads say "I mean business".''<br>See ingame
+Winter Soiree Jacket Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Winter Soiree Jacket'''<br>''A fine coat to keep out the chill.''<br>See ingame
+Reindeer Chest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Reindeer Chest'''<br>''Fluffy fur as cold and white as fallen snow under pale moonlight.''<br>See ingame
+Snowdrop Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Snowdrop Trunk'''<br>''An icy blue gem belies the warm-hearted soul within.''<br>See ingame
+Winter Rabbit Torso Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Winter Rabbit Torso'''<br>''Despite the cold, there's a warm, fuzzy feeling in your chest.''<br>See ingame
+Snowy Winter Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Snowy Winter Coat'''<br>''All bundled up and ready for the snow!''<br>See ingame
+Arctic Explorer's Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Arctic Explorer's Coat'''<br>''This heavy coat should keep you warm through any sudden drops in temperature.''<br>See ingame
+</gallery>
+ The Verdant Outfits 
+* These skins were introduced during the official Year of the Varg event in 2018.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Botanist's Waistcoat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Botanist's Waistcoat'''<br>''Outfitted with specialized specimen-storing receptacles, otherwise known as pockets.''<br>See ingame
+Golden Harvest Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Golden Harvest Frock'''<br>''A swishy dress of tinder-dry grass.''
+Springtime Lederhosen Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Springtime Lederhosen'''<br>''A traditional garment embroidered with springtime flowers.''<br>See ingame
+Fluttery Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Fluttery Dress'''<br>''A delicate dress of wings and petals.''<br>See ingame
+Timber Golem Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Timber Golem Trunk'''<br>''This chassis is all bark and no byte.''<br>See ingame
+Forest Witch Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Forest Witch Dress'''<br>''This witchy dress comes complete with a bustle of rustling leaves.''
+Orchardist's Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Orchardist's Tunic'''<br>''Tincap not included.''<br>See ingame
+Fauvist's Smock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Fauvist's Smock'''<br>''These artist's tools are mostly for show. It's not easy to get ahold of paints in the wilderness.''<br>See ingame
+Dryad's Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Dryad's Tunic'''<br>''The leaves on this tunic never wilt nor die, but neither do they grow.''<br>See ingame
+Grove Sentinel Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Grove Sentinel Tunic'''<br>''The folds of this fabric sway in the breeze, reminding the wearer of leaves on the wind.''<br>See ingame
+Warrior Spider Trappings Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Warrior Spider Trappings'''<br>''Look like a natural-born warrior spider.''<br>See ingame
+Gardening Apron Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Gardening Apron'''<br>''This delightful frock is cool and comfortable, perfect for an afternoon of gardening.''<br>See ingame
+Druidic Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Druidic Tunic'''<br>''Made by hand with woven natural fibers.''<br>See ingame
+Wood Imp Torso Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Wood Imp Torso'''<br>''Many imps have the ability to quite literally become one with nature.''<br>See ingame
+Tree Spirit Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Tree Spirit Trunk'''<br>''A trunk adorned with freshly sprouted leaves.''
+Leafy Seadragon Torso Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Leafy Seadragon Torso'''<br>''Petal-like fins allow the seadragon to blend in amongst the aquatic plant life.''
+Adventurer's Garb Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Adventurer's Garb'''<br>''When braving the wild unknown, always pack a sensible cape.''<br>See ingame
+Naturalist Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Naturalist Tunic'''<br>''Blending into the natural world is key to observing it.''
+</gallery>
+
+ The Victorian Outfits 
+* These skins were introduced during the official The Gorge event in 2018.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Physician's Topcoat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Physician's Topcoat'''<br>''Have you tried amputating what ails you?''<br>See ingame
+Street Peddler's Tatters Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Street Peddler's Tatters'''<br>''These rags keep most of the cold out on those bitter nights in the rookeries.''<br>See ingame
+Pugilist's Overcoat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Pugilist's Overcoat'''<br>''For when you've a match scheduled naught an hour after high tea.''<br>See ingame
+Mourning Weeds Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Mourning Weeds'''<br>''No expense has been spared in these grimly beautiful mourning clothes.''<br>See ingame
+Diving Suit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Diving Suit'''<br>''It seems this elaborate diving suit was constructed with artistic taste in mind. It has no functional purpose.''<br>See ingame
+Aristocrat's Haughty Attire Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Aristocrat's Haughty Attire'''<br>''The perfect outfit for lounging in the drawing room, or putting the upper crust in their place.''<br>See ingame
+Trader's Furs Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Trader's Furs'''<br>''A gentleman's overcoat embellished with fine, rare furs.''<br>See ingame
+Sooty Sweep's Rags Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sooty Sweep's Rags'''<br>''It's a good bet that the owner of these clothes spent significant time in a chimney.''<br>See ingame
+Aristocrat's Fine Overcoat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Aristocrat's Fine Overcoat'''<br>''The extravagant attire of an influential upper cruster.''<br>See ingame
+Tragedienne Costume Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Tragedienne Costume'''<br>''This actress fought tooth and nail for this prestigious Shakespearean role.''<br>See ingame
+Schoolboy Uniform Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Schoolboy Uniform'''<br>''Someone's mother dressed them this morning.''<br>See ingame
+Blacksmith's Apron Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Blacksmith's Apron'''<br>''Keep oil and automaton grease off your clothing with this fine leather apron.''<br>See ingame
+Naval Uniform Shirt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Naval Uniform Shirt'''<br>''The correct term is "Culinary Specialist".''<br>See ingame
+Grotesque Torso Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Grotesque Torso'''<br>''Stone wings aren't of much use flying, which is why gargoyles stick to the rafters.''<br>See ingame
+Polished Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Polished Trunk'''<br>''A fine trunk of expertly carved mahogany.''<br>See ingame
+Kid Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Kid Frock'''<br>''Reminiscent of another world, another time...''<br>See ingame
+Paperboy Shirt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Paperboy Shirt'''<br>''Perfect for rolling up your sleeves to sell rolls of newspapers.''<br>See ingame
+</gallery>
+ Hallowed Nights Outfits 
+* These skins were introduced during the official Hallowed Nights event in 2018, 2019, and 2020.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Mad Lab Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Mad Lab Coat'''<br>''A lab coat for doing science in. Keeps the stains off your clothes.''<br>See ingame
+Woeful Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Woeful Dress'''<br>''You have more important things to worry about than your appearance.''<br>See ingame
+Torn Wolfman Shirt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Torn Wolfman Shirt'''<br>''A look that'll put hair on your chest.''<br>See ingame
+Supernatural Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Supernatural Frock'''<br>''A dress for a supernatural child.''<br>See ingame
+Unfinished Robot Body Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Unfinished Robot Body'''<br>''A partially constructed robot body. You can see the gears inside.''<br>See ingame
+Bewitching Gown Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Bewitching Gown'''<br>''A frightful frock woven from spider silk.''<br>See ingame
+Bohemian Shirt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Bohemian Shirt'''<br>''A boho shirt for those who go with the flow.''<br>See ingame
+Pierrot Suit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Pierrot Suit'''<br>''The veneers of a clown.''<br>See ingame
+Vampiric Cloak Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Vampiric Cloak'''<br>''A cloak fit for a Count.''<br>See ingame
+Straw-Stuffed Overalls Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Straw-Stuffed Overalls'''<br>''Strike fear into the hearts of crows everywhere.''<br>See ingame
+Punk Shirt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Punk Shirt'''<br>''Spiderpunk. It's a thing now.''<br>See ingame
+Stitched Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Stitched Coat'''<br>''A threadbare jacket for a thrifty Hallowed Nights costume.''<br>See ingame
+Candy-Striped Shirt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Candy-Striped Shirt'''<br>''The candy bowtie adds a touch of sweetness.''<br>See ingame
+Draconic Chest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Draconic Chest'''<br>''The scaly torso of a wily dragon.''<br>See ingame
+Squashed Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Squashed Trunk'''<br>''A hollowed out pumpkin, animated by an eerie gem.''<br>See ingame
+Sinker Swim Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sinker Swim Trunk'''<br>''Squid tentacles have a way of grabbing your attention.''<br>See ingame
+Spooky Striped Suit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Spooky Striped Suit'''<br>''A fine suit jacket for spooky storytellers of all stripes.''<br>See ingame
+</gallery>
+ The Magmatic Outfits 
+* These skins were introduced during the official The Forge event in 2018.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Obsidian's Armor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Obsidian's Armor'''<br>''It's not my fault I lava well-coordinated outfit.''<br>See ingame
+Pyrestarter's Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Pyrestarter's Dress'''<br>''A frock with the power to appease the Fire Gods.''<br>See ingame
+Inferno's Toga Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Inferno's Toga'''<br>''Incinerate your competition with the strength of an inferno.''<br>See ingame
+Phoenix's Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Phoenix's Dress'''<br>''A frock of flames to rise from the ashes.''<br>See ingame
+Furnace Vent Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Furnace Vent'''<br>''Stoke the fires of this furnace carapace.''<br>See ingame
+Volcanologist's Robe Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Volcanologist's Robe'''<br>''The arm wrappings and leather robe protect when scrutinizing lava flows.''<br>See ingame
+Hot Rod's Jacket Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hot Rod's Jacket'''<br>''Sport a hot new look in this cool jacket and T-shirt combo.''<br>See ingame
+Sulphur Pimpernel's Blouse Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sulphur Pimpernel's Blouse'''<br>''A passion for justice fuels the fire within this blouse.''<br>See ingame
+Fissure's Armor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Fissure's Armor'''<br>''Armor that can barely contain your fiery anger.''<br>See ingame
+Surtr's Armor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Surtr's Armor'''<br>''Shroud yourself in the burning fires of Ragnarok.''<br>See ingame
+Incombustible's Abdomen Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Incombustible's Abdomen'''<br>''Add some much needed fire to your fur.''<br>See ingame
+Welder's Apron Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Welder's Apron'''<br>''Multipurpose armor that also works as welding gear.''<br>See ingame
+</gallery>
+ The Contender Outfits 
+* These skins were introduced during the official Year of the Pig King event in 2019.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Giant's Singlet Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Giant's Singlet'''<br>''A wrestling singlet fit for a giant strongman.''<br>See ingame
+Midori Roboto Chassis Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Midori Roboto Chassis'''<br>''Delivers cold, hard body slams.''<br>See ingame
+The Lover's Body Tight Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>The Lover's Body Tight'''<br>''A ravishing one-piece to make you dazzle!''<br>See ingame
+Ultimate Performer's Body Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ultimate Performer's Body'''<br>''This bodysuit and sash make for a dynamic look in the ring.''<br>See ingame
+El Tigre Cub Torso Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>El Tigre Cub Torso'''<br>''Six tiger arms are better than two.''<br>See ingame
+Workout Top Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Workout Top'''<br>''Rule the ring and look rad doing it in this trendy crop top.''<br>See ingame
+</gallery>
+ The Merrymaker Outfits 
+* These skins were introduced during the official Winter's Feast event in 2019 and 2021.
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Hollygreen Overcoat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hollygreen Overcoat'''<br>''The berry-red scarf gives this overcoat a festive touch.''<br>See ingame
+Heartwarming Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Heartwarming Frock'''<br>''This heavy capelet will keep you warm and toasty.''<br>See ingame
+Festive Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Festive Frock'''<br>''Fur-lined finery fit for fancy festivities.''<br>See ingame
+Woodcarved Torso Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Woodcarved Torso'''<br>''A festive chassis to go nuts over.''<br>See ingame
+Cranberry Red Jacket Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cranberry Red Jacket'''<br>''A jacket to keep you sensibly and seasonally dressed.''<br>See ingame
+Winter Warden Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Winter Warden Coat'''<br>''Sometimes in the dead of winter, when all is still, you can hear the ring of a bell resonating through the crisp forest air.''<br>See ingame
+Jolly Elf Jingler Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Jolly Elf Jingler'''<br>''Make sure everyone hears your festive bells ring for miles around with this Jolly Elf Jingler!''<br>See ingame
+Homebody Housecoat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Homebody Housecoat'''<br>''Give yourself the most precious gift this holiday season: the gift of canceling plans.''<br>See ingame
+Ice Warrior's Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ice Warrior's Coat'''<br>''A coat for long treks through the frozen tundra.''<br>See ingame
+Gingerbread Body Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Gingerbread Body'''<br>''Embody the sweetness of the holidays.''<br>
+Caroler's Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Caroler's Coat'''<br>''It looks warm, but a stiff breeze will blow right through. From your days in the tenement house.''<br>See ingame
+Poinsettia Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Poinsettia Trunk'''<br>''A festive chassis to go nuts over.''<br>See ingame
+Sugarplum Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sugarplum Dress'''<br>''This sweet little dress is plum perfect for the season.''<br>See ingame
+O Tannenbaumer Jacket Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>O Tannenbaumer Jacket'''<br>''Look your festive best while scouting out the perfect Winter's Feast tree.''
+Toymaker's Work Apron Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Toymaker's Work Apron'''<br>''A vital part of any tireless toy tinkerer's attire.''<br>See ingame
+</gallery>
+</center>
+
+ Line Cook Outfits 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Maxwell's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Maxwell's Gorge Garb'''<br>''Starched and pressed, for the well-dressed chef.''<br>See ingame
+
+Webber's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Webber's Gorge Garb'''<br>''Every kitchen needs a dishwasher.''<br>See ingame
+
+Wendy's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Wendy's Gorge Garb'''<br>''An outfit that says "let's get cooking!"''<br>See ingame
+
+Wes' Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Wes' Gorge Garb'''<br>''Starched and pressed, for the well-dressed chef.''<br>See ingame
+
+Wickerbottom's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Wickerbottom's Gorge Garb'''<br>''An outfit that says "let's get cooking!"''<br>See ingame
+
+Wigfrid's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Wigfrid's Gorge Garb'''<br>''Starched and pressed, for the well-dressed chef.''<br>See ingame
+
+Willow's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Willow's Gorge Garb'''<br>''Every kitchen needs a dishwasher.''<br>See ingame
+
+Wilson's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Wilson's Gorge Garb'''<br>''Starched and pressed, for the well-dressed chef.''<br>See ingame
+
+Winona's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Winona's Gorge Garb'''<br>''A battered apron. Cake batter, if I'm not mistaken.''<br>See ingame
+
+Wolfgang's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Wolfgang's Gorge Garb'''<br>''A battered apron. Cake batter, if I'm not mistaken.''<br>See ingame
+
+Woodie's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Woodie's Gorge Garb'''<br>''A battered apron. Cake batter, if I'm not mistaken.''<br>See ingame
+
+WX-78's Gorge Garb Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>WX-78's Gorge Garb'''<br>''Every kitchen needs a dishwasher.''<br>See ingame
+</gallery>
+ The Swashbuckler Outfits 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Stowaway's Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Stowaway's Frock'''<br>''Keep your fiery flair, even out at sea.''<br>See ingame
+Pirate's Chest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Pirate's Chest'''<br>''After so much time at sea, this pirate's body is covered in mussels.''<br>See ingame
+Shipwright's Mantle Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shipwright's Mantle'''<br>''Much rests on a shipwright's shoulders. They might as well be fashionable.''<br>See ingame
+Mariner's Frock Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Mariner's Frock Coat'''<br>''Some nautical accessories really help shell the look.''<br>See ingame
+Captain's Jacket Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Captain's Jacket'''<br>''A buckled jacket befitting a high-ranking buccaneer.''<br>See ingame
+Helmswoman's Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Helmswoman's Coat'''<br>''You won't get fine threads like these on a sailor's pay.''<br>See ingame
+Buccaneer's Blouse Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Buccaneer's Blouse'''<br>''The outfit of a well seasoned pirate.''<br>See ingame
+Sea-Frayed Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Sea-Frayed Tunic'''<br>''An outfit for living fancy free out on the sea.''<br>See ingame
+Deck Swabster Shell Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Deck Swabster Shell'''<br>''This jewel-toned carapace seems awfully fancy for a common deck swab.''<br>See ingame
+</gallery>
+ The Moonbound Outfits 
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Moon-Studded Overshirt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Moon-Studded Overshirt'''<br>''The moonglass studs are almost as sharp as your intellect.''<br>See ingame
+Moon Witch Frock Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Moon Witch Frock'''<br>''This bewitching dress will make you starry-eyed.''
+File:Breezy Lunar Armor.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Breezy Lunar Armor'''<br>''There's no air on the moon, but that doesn't mean your armor shouldn't breathe.''<br>See ingame
+Ethereal Gown Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ethereal Gown'''<br>''In the moonlight, it has an almost otherworldly appearance.''<br>See ingame
+Moonbot Chassis Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Moonbot Chassis'''<br>''A robotic body built to withstand the pressures of space, and leadership.''<br>See ingame
+Lofty Gown Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Lofty Gown'''<br>''The height of fashion for a learned lunar lady.''<br>See ingame
+Old Habit Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Old Habit'''<br>''To harness the power of the moon, the darkness must be kept in check.''<br>See ingame
+Princely Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Princely Coat'''<br>''Even a fool can pass for nobility in this ensemble.''
+File:Moon Warrior Cuirass.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Moon Warrior Cuirass'''<br>''This armor's delicate appearance belies the steely resolve of its wearer.''<br>See ingame
+Mutated Spider Torso Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Mutated Spider Torso'''<br>''The moon has transformed this once-huggable spider body into something cold and sharp.''<br>See ingame
+Gilded Crescents Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Gilded Crescents Coat'''<br>''A fusion of strength and elegance.''
+Lune Tree Trunk Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Lune Tree Trunk'''<br>''Home is where the heart is, even if your heart is a mysterious green gem.''<br>See ingame
+Lunar Scout Shirt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Lunar Scout Shirt'''<br>''The standard uniform of a lunar Scout.''<br>See ingame
+Diviner Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Diviner Dress'''<br>''This style is truly ahead of its time.''<br>See ingame
+File:Lunar Overseer's Robe.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Lunar Overseer's Robe'''<br>''It's made of management material.''<br>See ingame
+</gallery>
+</center>
+
+ The Masquerader Outfits 
+<center><gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Daring Shirt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Daring Shirt'''<br>''A bold experiment to discover the maximum depth to which a neckline is capable of plunging.''<br>
+Flamedancer Ballgown Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Flamedancer Ballgown'''<br>''A flowing dress of smoky black and burning red.''<br>See ingame
+Hunter Green Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Hunter Green Coat'''<br>''Despite its posh appearance, you get the strange impression it would look more at home in the woods.''<br>See ingame
+Fancy Jacket Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Fancy Jacket'''<br>''The puffed shoulders are supposed to help one look confident.''<br>See ingame
+Curtain Rose Cloak Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Curtain Rose Cloak'''<br>''This resplendant caped costume really steals the show.''<br>
+Ragnarok Reveler Coat Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Ragnarok Reveler Coat'''<br>''Take command of the celebration.''<br>
+Extravagant Vest Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Extravagant Vest'''<br>''The eclectic attire of a party-goer who savors every moment.''<br>See ingame
+Cherubic Toga Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cherubic Toga'''<br>''The draped fabric makes for a light and airy look.''<br>See ingame
+Swamp Lily Gown Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Swamp Lily Gown'''<br>''Dress to impress from swamp to soirée.''<br>
+Evening Star Dress Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Evening Star Dress'''<br>''Sparkle in this timeless dress.''<br>
+</gallery></center>
+
+ Ancient Collection 
+<center><gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Antiquated Armor Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Antiquated Armor'''<br>''This old leather armor has seen a lot of use over the ages.''<br>
+
+Archaic Tunic Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Archaic Tunic'''<br>''This old leather armor has seen a lot of use over the ages.''<br>
+
+Lunar_Mushtree_Trunk_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Lunar Mushtree Trunk'''<br>''The gem set within this fungal growth pulses with an unearthly glow.''<br>
+</gallery>
+</center>
+
+ Trivia 
+In-Game
+
+* The description for the Obsidian's Armor used to be "Wear this decorative armor while carrying out your obsidious plans."
+
+ Cultural References 
+
+* The Yuletide Frock's description (''A dashing frock for dashing through the snow!'') is a reference to the song ''Jingle Bells.''
+* In the description for the Hutch Disguise, the fact that it mentions going "undercover" may be a reference to Hutch and Star-Sky's inspiration, ''Starsky &amp; Hutch'', a television show about police detectives.

@@ -1,0 +1,46 @@
+# Tar Suit
+
+The '''Tar Suit''' is a craftable Dress Item exclusive to the ''Shipwrecked'' DLC. It is found in the Dress Tab, requires a Science Machine to prototype, and 4 Tar, 2 Palm Leaves, and 2 Cloth to craft. The Sewing Kit doesn't repair its durability, instead it can be repaired with tar restoring 25% durability.
+
+When worn during Rain, the player's Wetness will not increase at all.
+
+ Trivia
+* The Tar Suit was added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+*The Tar Suit is most likely made out of [https://en.wikipedia.org/wiki/Tar_paper tar paper], which was commonly used in Hoovervilles to keep out rain from cardboard houses.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Tar Suit Wilson.png|Wilson wearing a Tar Suit.
+Tar Suit Willow.png|Willow wearing a Tar Suit.
+Tar Suit Wolfgang.png|Wolfgang wearing a Tar Suit.
+Tar Suit Wendy.png|Wendy wearing a Tar Suit.
+Tar Suit WX-78.png|WX-78 wearing a Tar Suit.
+Tar Suit Wickerbottom.png|Wickerbottom wearing a Tar Suit.
+Tar Suit Woodie.png|Woodie wearing a Tar Suit.
+Tar Suit Wes.png|Wes wearing a Tar Suit.
+Tar Suit Maxwell.png|Maxwell wearing a Tar Suit.
+Tar Suit Wagstaff.png|Wagstaff wearing a Tar Suit.
+Tar Suit Wigfrid.png|Wigfrid wearing a Tar Suit.
+Tar Suit Webber.png|Webber wearing a Tar Suit.
+Tar Suit Walani.png|Walani wearing a Tar Suit.
+Tar Suit Warly.png|Warly wearing a Tar Suit.
+Tar Suit Wilbur.png|Wilbur wearing a Tar Suit.
+Tar Suit Woodlegs.png|Woodlegs wearing a Tar Suit.
+Tar Suit Wilba.png|Wilba wearing a Tar Suit.
+Tar Suit Wormwood.png|Wormwood wearing a Tar Suit.
+Tar Suit Wheeler.png|Wheeler wearing a Tar Suit.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+DS Shipwrecked Home Sea Home Update.png|Tar Suit as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+
+pl:Kurtka_ze_smoły_(DSS)
+vi:Tar Suit
+Category:Craftable Items
+Category:Equipable Items
+Category:Dress Tab
+Category:Water Resistant
+Category:Science
+Category:Limited use
+Category:Non-Flammable

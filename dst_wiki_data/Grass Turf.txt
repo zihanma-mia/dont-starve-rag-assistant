@@ -1,0 +1,42 @@
+# Grass Turf
+
+|numtogive = 4
+|filter = 
+|tier= 26
+|droppedBy = Grasslands tiles ()
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_grass"
+}}
+
+'''Grass Turf''' is one of the Turf Items, acquired by digging Grassland tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile, or used as fuel.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Pine Cones, and Birchnuts can be planted on these Turfs. It will not stop the Lureplants' Eyeplants from spawning.
+
+When placed on the Surface World and the area is large enough, only Redbirds will spawn and land on these Turfs. During Winter Redbirds are replaced by Snowbirds.
+
+  Shipwrecked 
+
+In the ''Shipwrecked'' DLC, Grass Turf behaves like Jungle Turf: Parrots and Parrot Pirates are the only birds that spawn. During Hurricane Season, there are no birds that spawn and land on these turfs. Floods can spawn on this turf.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Grass Turf can be crafted and prototyped at Terra Firma Tamper with 1 Cut Grass and 1 Petals in the Decorations Filter.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+GRasslandTerrain.jpg|Wilson standing on placed Grass Turf.
+Grassland Map.jpg|Grass Turf as seen on the Map.
+</gallery>
+
+
+es:Suelo de hierba
+ru:Дёрн поляны
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects

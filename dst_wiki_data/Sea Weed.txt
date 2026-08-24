@@ -1,0 +1,56 @@
+# Sea Weed
+
+__NOTOC__
+,<br>Spawns .
+|drops= &times;2-3 (3-5 Yellow), 
+|spawnFrom=  (During Full Moon)
+|spawnCode="waterplant"
+}}
+''This is the mob exclusive to Don't Starve Together, for the food item see Seaweed.''
+The '''Sea Weed''' is a plant-like Mob exclusive to ''Don't Starve Together'' introduced in ''Return of Them''. They appear in groups of 8 to 15 in the Rough Ocean. There are 3 species of Sea Weed: Pink, Yellow, and White.
+
+Every 2.5 to 3.5 minutes (1 to 2 minutes for Pink Sea Weeds), they release a pollen cloud. The cloud attracts nearby Ocean Fishes similarly to Fish Food. If no other fishes are present, one Spittlefish appears. When killed or caught, the Spittlefish regenerates in 4 minutes (2 minutes for White Sea Weeds).
+
+The base of a Sea Weed grows up to 3 Barnacles. They can be harvested directly or by using a Razor. The Barnacles regrow in 2.5 to 4 days each. Upon harvesting, the Sea Weed and all nearby Sea Weeds wake up and attack the player, unless the player is Wormwood or they used Razor when the Sea Weed is sleeping (like during the night).
+
+Sea Weeds attack by launching projectiles in the air. They do 68 damage to the player. If these projectiles miss, they will instead make a leak in the boat. All nearby Sea Weeds will wake up and attack the player if one is attacked or if a Boat is rammed into them too fast. Sea Weeds will not wake up at night, so it is safe to attack one without the others waking.
+
+Upon death, they drop 2 or 3 Seedshells (3 plus two times a 50% chance for Yellow Sea Weed), unharvested Barnacles, one Sea Sprout Starter, and a Sea Stack which can be mined for 2 Rocks.
+
+Sea Sprout
+.
+|spawnFrom= 
+|spawnCode="waterplant_baby"
+}}
+
+A '''Sea Sprout''' is obtained by planting a Sea Sprout Starter on a Sea Stack.
+
+A bud appears on the Sea Sprout after 2 days and Barnacles start to grow every 2.5 to 4 days.
+
+A Sea Sprout turns into a Sea Weed during a Full Moon, only if there are 3 Barnacles on the base.
+
+ Hunting
+
+
+ Tips
+*Though slow and expensive, a way to safely eliminate Sea Weeds without sustaining damage would be through the use of a Houndius Shootius
+*Attacking a Sea Weed while all the surrounding ones are sleeping, like during night, is a safe way to kill them. The nearby Sea Weeds will not notice the player attacking other Sea Weeds while they are sleeping.
+
+ Trivia
+*The Sea Weed and Sea Sprouts were introduced in the ''Troubled Waters'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Sea Weed Calm.png|Calm Pink Sea Weed.
+Sea Weed Calm (Yellow).png|Calm Yellow Sea Weed.
+Sea Weed Calm (White).png|Calm White Sea Weed.
+Sea Weed pollen cloud.jpg|Sea Weed release a pollen cloud.
+RWP 278 Sea Weed Concept Art.png|Sea weed concept art from ''Rhymes With Play'' #278.
+Menu Sea Weed Animation Troubled Waters.gif|Sea Weed's main menu animation after the ''Troubled Waters'' update
+</gallery>
+
+
+vi:Sea Weed
+zh:海草
+Category:Return of Them
+Category:Ocean

@@ -1,0 +1,55 @@
+# Moon Dial
+
+}}
+
+The '''Moon Dial''' is a craftable structure exclusive to ''Don't Starve Together'', introduced in ''A New Reign'', found in the Shadow Magic Filter and Structures Filter. It can be used to see the Moon Cycle, which are reflected in the water inside the structure. 
+
+The closer the world is to a full moon, the higher the water level will be, with the Moon Dial overflowing during a full moon. It also provides light depending on the current moon phase, with the new moon causing the Moon Dial to emit no light, and the full moon causing it to emit the most light. 
+
+During nighttime, the player may inspect the dial for a different quote, depending on where the moon is in the cycle. A Moon Dial built in the Caves will not work, and character examination quotes will be different.
+
+The Moon Dial can be useful when playing as Woodie, as it can be a more obvious indicator of when a Full Moon is about to occur.
+
+When the Mysterious Energy is summoned, the Moon Dial will glass over. After the Celestial Champion is defeated, the Moon Dial will drop a Moon Shard.
+
+  Quotes 
+'''From New Moon to Full Moon'''
+*New Moon
+*Waxing Crescent
+*Waxing Half
+*Waxing Gibbous
+*Full Moon
+
+'''From Full Moon to New Moon'''
+*Full Moon
+*Waning Gibbous
+*Waning Half
+*Waning Crescent
+*New Moon
+
+  Trivia 
+* The Moon Dial was introduced in the ''Arts and Crafts'' update.
+*Curiously, Wolfgang's quote says he cannot see his own reflection in the pool, while Wortox says he can.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+DSTupdate artsandcrafts.png|Moon Dial as seen in the poster for the ''Arts and Crafts'' update.
+20161015111322 1.jpg|The Moon Dial as seen in the game. Note that the half moon is reflected on the Moon Dial.
+Moondial as seen on the map.jpg|The Moon Dial as seen on the map.
+Moon Dial Quarter Animation.gif|The Moon Dial on a waxing crescent.
+Moon Dial Half Animation.gif|The Moon Dial on a waxing half moon.
+Moon Dial Threequarter Animation.gif|The Moon Dial on a waxing gibbous.
+Moon Dial Full Animation.gif|The Moon Dial on a full moon.
+Moon Dial Glassed Animation.gif|The Moon Dial on a moonstorm.
+RWP280 Dial test animation.gif|Dial test animation from ''Rhymes With Play'' #280.
+RWP280 Dial animations Concept Art.png|Dial animations Concept Art from ''Rhymes With Play'' #280.
+</gallery>
+
+
+__NOTOC__
+vi:La Bàn Mặt Trăng
+Category:Structures
+Category:A New Reign
+Category:Light Sources
+Category:Magic Tab
+Category:Shadow Magic Filter

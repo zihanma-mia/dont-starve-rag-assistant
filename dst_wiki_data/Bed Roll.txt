@@ -1,0 +1,116 @@
+# Bed Roll
+
+__NOTOC__
+
+'''Bed Rolls''' are craftable items that can be used to sleep through the night. There are two types of bed rolls: Straw Rolls and Fur Rolls. 
+
+At dusk or night, the item can be used by dragging and dropping on a character (which causes the 'Sleep' option to appear) or by right-clicking them from the inventory. The character will place it on the ground and lie down, and time will advance to the beginning of the next day. When going to sleep in a bed roll, the character takes an immediate hunger penalty. If the hunger penalty causes hunger to reduce to 0, the character will lose health in their sleep. Considering that this item allows a player to skip the dusk/night sanity loss, this makes the bed roll's sanity benefits even more pronounced.
+
+Bed rolls cannot be used in "dangerous" situations, such as near a Spider Nest, in a Marsh (if Tentacles are nearby, as any Tentacles count as dangerous mobs even if they're under the surface), during combat, when monsters are nearby, and when Hounds or Depths Worms are approaching. This also includes Shadow Creatures.
+
+Bed Rolls are unusable by Wickerbottom due to her insomnia.
+Straw Roll
+
+|ingredient1 = Cut Grass
+|multiplier1 = 6
+|ingredient2 = Rope
+|multiplier2 = 1
+|ingredient3 = 
+|multiplier3 = 
+|burnTime = 
+|stack = 10
+|hungerRestored = -75 (on use) <br>-1/second 
+|sanityRestored = 33 (on use) <br>+0.67/second 
+|spawnCode = "bedroll_straw"
+|perk = Lets the character skip through the night .<br>
+Lets the character Sleep .
+|droppedBy =   
+|durability = 1 use
+|description = Sleep through the night.|hpRestored=0.0 (on use) <br>+0.5/second }}
+
+The '''Straw Roll''' is a one time use survival item that can be used to skip dusk and night. Using it restores 33 sanity but consumes 75 hunger. Additionally, it will set the user's temperature to 15. It requires 6 Cut Grass and 1 Rope to craft and a Science Machine to prototype. A Straw Roll can be used to craft a Fur Roll, which has multiple uses. The player is also immune to any damage during the sleep animation. A Straw Roll burns longer than the sum of its components (360 seconds versus 270 seconds, respectively, when used in a Fire Pit).
+
+
+Fur Roll
+
+|ingredient1 = Straw Roll
+|multiplier1 = 1
+|ingredient2 = Bunny Puff
+|multiplier2 = 2
+|ingredient3 = 
+|multiplier3 = 
+|burnTime = 
+|stack = Does not stack
+|hungerRestored = -75 (on use) <br> -1/second 
+|sanityRestored = 50 (on use) <br> +1/second 
+|hpRestored = 30 (on use) <br>+1/second 
+|name = Fur Roll
+|perk = Lets the character skip through the night.<br>
+Raise body temperature (up to 30) 
+|durability = 3 uses
+|spawnCode = "bedroll_furry"
+|description = Sleep through the night in comfort!}}
+
+The '''Fur Roll''' is a survival item that can be used to sleep through Dusk and Night, restoring Sanity and Health. It requires 1 Straw Roll, 2 Bunny Puffs to make, and an Alchemy Engine to prototype. It is similar to the Straw Roll; however, the Straw Roll is single use, while the Fur Roll can be used until it runs out of durability. The player is, like with the Straw Roll, immune to any damage during the sleep animation.
+
+The Fur Roll can be used three times. Using it restores 50 Sanity and 30 Health but consumes 75 hunger. Additionally, it will set the user's temperature to maximum, which is useful during winter.
+
+  Skins 
+
+In ''Don't Starve Together'', Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Bumbling Honey Orange Patchwork Quilt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Patchwork Quilt'''<br>''Nothing says "bedtime" quite like a bunch of little fabric squares sewn into one bigger, 'bumbling honey orange' fabric square.''<br>See ingame
+Redbird Red Patchwork Quilt Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Patchwork Quilt'''<br>''Nothing says "bedtime" quite like a bunch of little fabric squares sewn into one bigger, 'redbird red' fabric square.''<br>See ingame
+Forest Guardian Green Patchwork Quilt Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Patchwork Quilt'''<br>''Nothing says "bedtime" quite like a bunch of little fabric squares sewn into one bigger, 'forest guardian green' fabric square.''<br>See ingame
+High Elevation Blue Patchwork Quilt Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Patchwork Quilt'''<br>''Nothing says "bedtime" quite like a bunch of little fabric squares sewn into one bigger, 'high elevation blue' fabric square.''<br>See ingame
+Houndbone White Patchwork Quilt Icon.png|'''<span style="color:#BA74A5;">Distinguished</span><br>Patchwork Quilt'''<br>''Nothing says "bedtime" quite like a bunch of little fabric squares sewn into one bigger, 'houndbone white' fabric square.''<br>See ingame
+Potato Nap Sack Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Potato Nap Sack'''<br>''Sleeping on a potato sack usually leads to potato-filled dreams.''<br>See ingame
+</gallery>
+
+ Downloadable Content
+In the ''Reign of Giants'' DLC, the behavior changes so that upon the Fur Roll's use, if the sleeper's temperature is below 35, it will be set to 35, but if it is above 52.5, it will increase by 17.5, making it dangerous to use in the heat of Summer when overheating is a possibility.
+
+The Straw Roll will not affect the sleeper's temperature.
+
+ Don't Starve Together
+In ''Don't Starve Together'', sleeping in a Bed Roll affects stats over time rather than instantly, and sleeping won't skip time. If Hunger reaches 0, the character will automatically wake up to avoid starvation.
+
+Players can not use Bed Roll in several circumstances: when it's daytime, they are below 25 , a hound attack is coming or near a monster.
+
+Using the Straw Roll restores 0.67 Sanity/second, 0.5 Health/second, and costs 1 Hunger/second.
+
+The sleeping animation will not prevent damage from falling minerals during earthquakes.
+
+Using the Fur Roll restores 1 Sanity/second, 1 Health/second, and costs 1 Hunger/second. Additionally, it will increase the user's temperature by 1/second if it is less than 30, and decrease the user's temperature by 1/second if it is greater than 45.
+
+The Fur Roll will not prevent the user's temperature from being affected by other sources, so its temperature effect may be counteracted, and will also stack with other sources.
+
+ Recipe
+
+
+ Trivia 
+*The Straw Roll was added in the ''October 2, 2012 ''update, and the Fur Roll was added in the ''Underground'' update.
+*In ''Don't Starve Together'', Charlie will not attack you when you are sleeping, making bed rolls an effective backup plan if you have no light source.
+
+ Bugs
+*Using a straw roll and then immediately examining it will cause the character to just lie on the mat, instead of sleeping.
+*By using a Straw/Fur Roll right before daytime, but still before the next day, you can skip 'two' days (the day counter skips a day, e.g.: goes from day 7 to day 9).
+
+ Gallery
+<gallery captionalign="center">
+Straw_Roll_in_use.png|Wilson about to use a Straw Roll.
+Webber sleeping on Straw Roll.jpg|Webber sleeping next to a spider den
+Wes sleeping on Fur Roll.jpg|Wes about to sleep on a Fur Roll.
+</gallery>
+
+
+Category:Sanity Boost
+Category:Fuel
+Category:Flammable Objects
+Category:Items
+Category:Craftable Items
+Category:Warmth
+Category:Healing
+Category:Survival Tab
+Category:Healing Filter
+Category:Limited use

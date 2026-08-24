@@ -1,0 +1,43 @@
+# Great Tree Trunk
+
+, , , , 
+|renew = Cannot be destroyed
+|spawnCode = "watertree_pillar"
+|perk = Spreads its canopy over an area}}
+
+The '''Great Tree Trunk''' is an indestructible Plant object exclusive to ''Don't Starve Together'' and introduced in the ''Waterlogged'' beta. They can be rammed into with a boat no more than once per day to drop Cut Grass, Twigs, and a Knobbly Tree Nut (which can be fertilized to grow a similar type of giant tree).  Ramming into the trunk also causes Sea Striders, to drop from their Nests to investigate.
+
+Each Great Tree Trunk will extend a circular canopy over a large area around them. The shade from the canopy protects objects under it from wildfires in the Summer, reduces 35% Wetness from Rain, and mitigates Overheating (180). When Lightning strikes an area under the canopy the tree will block it and drop 0-3 Cut Grass and 1-3 Twigs.
+
+Grass Gators will fall from the canopy on occasion, with up to one Gator spawning per trunk.
+
+If less than 10 Fireflies are under the canopy, there is a 70% chance one firefly will spawn per day.
+
+
+ Great Tree Root 
+
+
+'''Great Tree Roots''' spawn around Great Tree Trunks and can be chopped or rammed with a boat to produce Driftwood Pieces.  Tree roots do not respawn.
+
+  Trivia 
+* According to ''Rhymes With Play'' #282, the Great Tree Trunk's assets were inspired by the Great Leafy Stalks and foliage from the Deep Rainforest biome of the ''Hamlet'' DLC. They used those assets as stand-ins when prototyping the Waterlogged biome.
+
+ Gallery 
+<gallery>
+RWP 282 Waterlogged concept art2.png|Great Tree Trunk concept art from ''Rhymes With Play'' #282.<ref>[https://www.youtube.com/watch?v=x999t_areJ4 ''Rhymes With Play'' #282]</ref>
+RWP 282 Waterlogged concept art3.png|Great Tree Trunk concept art from ''Rhymes With Play'' #282.
+RWP 282 Waterlogged concept art4.png|Great Tree Trunk concept art from ''Rhymes With Play'' #282.
+RWP 282 Waterlogged concept art5.png|Great Tree Trunk concept art from ''Rhymes With Play'' #282.
+RWP 282 Great Tree Trunk concept art.png|Great Tree Trunk concept art from ''Rhymes With Play'' #282.
+RWP 282 Great Tree Root concept art.png|Great Tree Root concept art from ''Rhymes With Play'' #282.
+</gallery>
+
+ References 
+
+
+
+
+vi:Great Tree Trunk
+Category:Ocean
+Category:Indestructible Object
+Category:Non-Flammable

@@ -1,0 +1,128 @@
+# Eggs
+
+There are 2 basic '''Egg''' food items in-game, each with a cooked version. (There is one additional Egg item in the ''Shipwrecked'' 24px|link=Shipwrecked  DLC.)
+
+There are also 3 Crock Pot recipes that require Eggs to be made (2 additional recipes in ''Shipwrecked'' and 1 additional recipe in ''Don’t Starve Together''). Crock Pot recipes will accept both Egg and Tallbird Egg. However, Tallbird Eggs have an Egg value of 4 while Eggs only have an Egg value of 1. (Doydoy Eggs can also be accepted and have an Egg value of 1.)
+
+Both of them can be found naturally in the world either in Tallbird Nests or Pengull breeding grounds.
+
+Eggs technically are classified as meat items: Wigfrid can eat them, Wurt will refuse to, and Bunnymen will be aggressive towards players if they have any item on this list.
+
+{| align="center"
+|-
+| link=Egg — Egg || link=Egg#Cooked Egg — Cooked Egg
+|-
+| link=Tallbird Egg — Tallbird Egg || link=Tallbird Egg#Fried Tallbird Egg — Fried Tallbird Egg
+|-
+| link=Doydoy Egg — Doydoy Egg 24px|link=Shipwrecked  || link=Doydoy Egg#Fried Doydoy Egg — Fried Doydoy Egg 24px|link=Shipwrecked 
+|}
+
+Crock Pot Meals that require Eggs
+
+{| class="wikitable sortable" style="text-align:center; font-weight: bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" width="0px" | Food
+! rowspan="2" scope="col" width="150px" | Name
+! rowspan="2" scope="col" width="0px" | DLC
+! rowspan="2" scope="col" width="0px" | 28px|Health
+! rowspan="2" scope="col" width="0px" | 28px|Hunger
+! rowspan="2" scope="col" width="0px" | 28px|Sanity
+! rowspan="2" scope="col" width="0px" | 28px|Perish time (days)
+! rowspan="2" scope="col" width="0px" | 28px|Cook time (sec)
+! rowspan="2" scope="col" width="0px" | 24px|Priority
+! colspan="2" | Recipe
+|-
+!Requirements*
+!Filler<br />Restrictions
+|-
+| 
+| '''Barnacle Nigiri'''
+| 
+| +40
+| +37.5
+| +5
+| 10d
+| 10s
+| 30
+|  ×1.0 ×1.0
+×1.0
+| 
+|-
+|48px|link=Bacon and Eggs|| '''Bacon and Eggs'''|| || +20|| +75|| +5||20d||40s||10
+|32px|link=Meats×1.2532px|link=Eggs×2.0
+|no 32px|link=Vegetables
+|-
+|48px|link=Monster Tartare|| '''Monster Tartare'''||24px|link=Shipwrecked|| +3|| +37.5|| +10||10d||40s||30
+|32px|link=Monster Foods×2.0 32px|link=Eggs×1.0
+32px|link=Vegetables×1.0
+|Cooked in 
+|-
+|48px|link=Pierogi|| '''Pierogi'''|| || +40|| +37.5|| +5||20d||20s||5
+|32px|link=Eggs×1.0  32px|link=Meats×0.25 
+32px|link=Vegetables×0.5
+|no 32px|link=Twigs
+|-
+| 
+| '''Puffed Potato Soufflé'''
+| 
+| +20
+| +37.5
+| +15
+| 10d
+| 40s
+| 30
+| &times;2.0 &times;1.0
+|No 
+|-
+|48px|link=Sweet Potato Souffle|| '''Sweet Potato Souffle'''||24px|link=Shipwrecked|| +20|| +37.5|| +15||10d||20s||30
+|32px|link=Sweet Potato×2.0 32px|link=Eggs×2.0
+|Cooked in 
+|-
+|48px|link=Waffles|| '''Waffles'''|| || +60|| +37.5|| +5||6d||10s||10
+|32px|link=Butter×1.0 32px|link=Eggs×1.0 
+32px|link=Berries×1.0
+|
+|-
+|48x48px
+|'''Plain Omelette'''
+|
+| +3
+| +50
+| +5
+|20d
+|20s
+|1
+|32x32px×3.0
+|
+|-
+|48x48px
+|'''Breakfast Skillet'''
+|
+| +20
+| +37.5
+| +5
+|20d
+|20s
+|1
+|32x32px×1.0 32x32px×1.0
+|no32x32px32x32px
+|-
+|48x48px
+|'''Tall Scotch Eggs'''
+|
+| +60
+| +150
+| +5
+|20d
+|20s
+|1
+|32x32px×1.0 32x32px×1.0
+|
+|}
+
+
+
+es:Huevos
+Category:Naturally Spawning Objects
+Category:Mob Dropped Items
+Category:Perishables

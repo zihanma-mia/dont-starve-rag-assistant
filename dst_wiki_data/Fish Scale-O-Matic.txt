@@ -1,0 +1,24 @@
+# Fish Scale-O-Matic
+
+|tier = 2
+|perk = Expose Weight of fishes.
+|spawnCode = "trophyscale_fish"}}
+
+The '''Fish Scale-O-Matic''' is a craftable Structure exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+Players can submit a Fish to the Fish Scale-O-Matic to display its Weight. If the new Fish is heavier than the current Fish, the new Fish takes its place and the old one is discarded. Examining the Fish Scale-O-Matic gives the name of the player who caught the Fish.
+
+ Trivia
+* The Fish Scale-O-Matic was introduced in the ''Hook, Line, and Inker'' update.
+* The Fish Scale-O-Matic displays the fisher's name. If the fish falls from a mob or structure, it is indicated instead.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Fish Scale-O-Matic Burnt.png|A burnt Fish Scale-O-Matic.
+</gallery>
+
+
+vi:Fish Scale-O-Matic
+Category:Decorations Filter
+Category:Fishing Filter
+Category:Return of Them

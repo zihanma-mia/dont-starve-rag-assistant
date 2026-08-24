@@ -1,0 +1,12 @@
+# Sea Lab
+
+The '''Sea Lab''' is a craftable Structure in the ''Shipwrecked'' DLC. It requires 4 Limestone, 2 Sand and 2 Electrical Doodads to craft, and a Science Machine to prototype. It works similar to an Alchemy Engine which means it can be used to unlock Crafting recipes of the science 2 tier, but it can only be placed on the Ocean.
+
+ Trivia
+* The Sea Lab was added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+
+
+vi:Sea Lab
+Category:Science Tab
+Category:Ocean
+Category:Prototypers

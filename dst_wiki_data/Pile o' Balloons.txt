@@ -1,0 +1,104 @@
+# Pile o' Balloons
+
+'''Pile o' Balloons''' is a Character-specific object belonging to Wes, placed in his inventory at the beginning of the game. It allows Wes to blow up balloons, at a cost of 5 Sanity each.
+
+Balloon
+
+
+Balloons spawn in a variety of colors and shapes, and they can be pushed around. Balloons have a small chance of distracting mobs (who will attack the balloons instead of the player). They will pop if attacked, or if a nearby balloon pops, setting off a chain reaction. Popping a balloon causes 5 damage. Like all Character-Specific Items, this item shows on the map when dropped. 
+
+ Reign of Giants
+In the ''Reign of Giants'' DLC, Wes can give his Pile o' Balloons to a Catcoon in order to befriend it. If the Catcoon dies, he will be able to get it back.
+
+ Don't Starve Together 
+ Pile o' Balloons (DST) 
+ 
+|tier           = 0
+|durability = 3 days}}
+In ''Don't Starve Together'' (DST), Wes can craft Pile o' Balloons using 4 Water Balloons from his Balloonomancy Tab. The item can be used to make Balloons and other items from the Balloonomancy Tab; it will not be consumed when crafting, and can be used to craft as many items as long as Wes has at least 5 . If the Pile o' Balloons is left on the ground for 3 days it will become 2 Mosquito Sacks.
+
+
+ Balloon (DST) 
+ 
+|tier           = 0
+|sanityRestored = -5}}
+In DST, Balloons can be crafted from the Balloonomancy Tab with 5  and a Pile o' Balloons. There are additional balloon designs exclusive to DST. Together with the four classic designs, there are nine balloon designs in total. Besides the classic oblong balloon, the eight other models are designed after the mobs of the constant: Spiders, Beefalos, Pigmen, Bunnymen, Mermfolk, Hounds, Tentacles and Butterflies. They can be held by equipping them to the hand slot, and can be picked up and put in the player's inventory, getting hit by any source of damage will drop the balloon if held in the hand slot. Each model has their unique icon for inventory slots but they will all appear orange inside the inventory. Including Orange, the six possible balloon colors are Red, Yellow, Green, Blue and Purple.
+
+
+ Speedy Balloon 
+ 
+|tier           = 0
+|sanityRestored = -5
+|durability = 0.25 Days}}
+
+The '''Speedy Balloon''' is crafted from the Balloonomancy Tab with 5  and a Pile o' Balloons. When equipped, it increases the player's movement speed for a limited amount of time, as indicated by the balloon slowly shrinking into itself until the hole in the middle is closed completely. If the player lets go of the balloon while it isn't at 0% durability, it will float away after 1.5 second of being on the ground. Getting hit while holding the balloon will drop it on the ground and if not picked up immediately will float away and disappear. The floating balloon has the benefit of being seen on other players' maps, so that players can indicate their position similar to the use of a Flare.
+
+
+ Party Balloon 
+ 
+|tier           = 0
+|sanityRestored = -5
+|durability = }}
+
+The '''Party Balloon''' is crafted from the Balloonomancy Tab with 5  and a Pile o' Balloons. When popped, it provides an area of effect sanity equal to 4x the amount of players in its radius to all players up to a maximum gain of 16 sanity per balloon (4 from each of the four sanity ticks.) Getting hit while holding the balloon in the hand slot will drop it on the ground.
+
+
+ Inflatable Vest 
+  
+|tier           = 0
+|sanityRestored = 
+|durability = |damage=5|dischargeRate= 1 Day}}
+
+The '''Inflatable Vest''' is crafted from the Balloonomancy Tab with 5  and a Pile o' Balloons. When equipped to the chest slot, it will prevent any damage from falling into the ocean and arriving on land. Taking any physical damage, letting it reach 0% or falling into the ocean with it equipped will pop it and deal an additional 5 damage that does not bypass armor
+
+
+ Balloon Hat 
+  
+|tier           = 0
+|sanityRestored = +1.33/min
+|durability = |waterResistance=20% Resistance|damage=5|dischargeRate= 1 Day}}
+
+The '''Balloon Hat''' is crafted from the Balloonomancy Tab with 5  and a Pile o' Balloons. When equipped to the head slot, it will prevent lightning strikes and provide wetness resistance. Much like the vest, taking any physical damage or letting it reach 0% with it equipped will pop it and deal an additional 5 damage that does not bypass armor
+
+
+
+  Tips 
+* Balloons only pop when triggered and won't go away otherwise. This makes them a useful bait to place in the center of a Tooth Trap field for Hounds or other hostiles.
+* Because of the 5  drained with each balloon, using this item is a reliable way to go insane if the player wishes to farm Nightmare Fuel. Crafting balloons is especially an easy way to mitigate Enlightenment. 
+* Speedy Balloons are useful in early game when playing with other people, as they can be given to other players.
+* Party balloons have the identical crafting recipe to regular balloons. Unless regular balloons are desired for their aesthetics, crafting party balloons is almost always a better option as they can later be used by Wes or other characters as a source of sanity.
+* Wes can take advantage of sanity giving actions such as Prototyping, Sleeping and Reviving Players to craft more balloons beforehand. This is especially useful for party balloons as they can be stored together for a sanity boost in the future.
+
+  Trivia 
+* Wes got his Pile o' Balloons with the ''Strange New Powers'' update.
+* Wes can pop his balloons to damage himself, and it takes 15 balloons to kill him from full health in DST.
+* In DST, Wes' Pile o' Balloons used to be craftable in the Survival Tab before his rework.
+* Six possible colors of the balloons correspond to the colors of the six elemental gems in the game.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Wes with balloons.jpg|Wes surrounded by balloons in a promotional image.
+Balloon shape.png|All the shapes and colors of balloons in DSA, from top to bottom: normal Balloon, Beefalo, Pig and Spider.
+Strange New Powers.jpg|One of Wes' balloons appearing on the right in the poster for the ''Strange New Powers'' update.
+Wes Strange New Powers.png|Wes's balloons as they appear in the trailer for the ''Strange New Powers'' update.
+RWP 279 Wes Balloon Items Concept Art.jpg|Inflatable Vest, Party Balloon, Balloon Hat, and unused Balloon items concept art from ''Rhymes with Play'' #279.
+RWP 279 Wes Balloon Items Concept Art 2.jpg|Balloon Hat concept art from ''Rhymes with Play'' #279.
+File:Wes Balloons DST.png|All designs of the basic balloon in ''Don't Starve Together''
+</gallery>
+
+
+fr:Pile de ballons
+pl:Stos Balonów
+ru:Кучка шариков
+Category:Character-Specific
+Category:Sanity Loss
+Category:Unstealable Object
+Category:Craftable Items
+Category:Survival Tab
+Category:Tools Filter
+category:Non-Flammable
+Category:Speed Boost
+Category:Hats
+Category:Limited use
+Category:Tab Icons
+vi:Pile o' Balloons

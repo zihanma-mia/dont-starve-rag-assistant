@@ -1,0 +1,20 @@
+# Boat Cannon
+
+<br> (exchanged for )
+|spawnCode = "boatcannon"
+|perk = Lobs Coconades at targets.
+|description= It's got your boat's back.}}
+
+A '''Boat Cannon''' is a Weapon introduced in the ''Shipwrecked'' DLC. It requires 5 Logs, 4 Gunpowder and 6 Coconuts to craft and a Science Machine to prototype. It can only be used while attached to a Boat's light slot. It does 100 damage and uses 6.66% of its durability per shot, allowing 15 shots per cannon.
+
+Boat Cannons and its ingredients can be obtained by giving Lobster Dinner to Yaarctopus, using the Slot Machine to obtain Gunpowder, or by digging up an X Marks the Spot.
+
+ Usage 
+
+
+
+Category:Weapons
+Category:Ranged Weapons
+Category:Nautical Tab
+Category:Non-Flammable
+Category:Limited use

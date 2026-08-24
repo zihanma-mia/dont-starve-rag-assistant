@@ -1,0 +1,20 @@
+# Dried Seaweed
+
+'''Dried Seaweed''' is a Vegetable Food Item introduced in the ''Shipwrecked'' DLC. It is produced by drying Seaweed on a Drying Rack for 1/4 of a Day.
+
+Dried Seaweed restores 3 , 12 , 10  and lasts 20 days. In comparison, Cooked Seaweed restores same , a bit less  and no  benefit and lasts half as long. Neither Cooked nor Dried Seaweed can be used for California Rolls, so its only use in the Crock Pot is as general Vegetable filler.
+
+ Recipe
+
+
+  Trivia 
+* Seaweed is one of the few non-Meat Items that can be dried by the player, the others being the Flytrap Stalk in the ''Hamlet'' DLC and Kelp Fronds in ''Don't Starve Together''.
+
+
+pl:Suszone wodorosty (DSS)
+fr:Algues
+Category:Flammable Objects
+Category:Food
+Category:Healing
+Category:Perishables
+Category:Vegetables

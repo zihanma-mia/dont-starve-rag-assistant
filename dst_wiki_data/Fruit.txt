@@ -1,0 +1,153 @@
+# Fruit
+
+There are five basic '''Fruit''' food items in-game — each with a cooked version. There is one additional Fruit in the ''Reign of Giants'' DLC, two additional Fruits in the ''Shipwrecked'' DLC, and three additional Fruits in ''Don't Starve Together''.
+
+There are five Crock Pot recipes that require Fruit. There are two additional recipes in the ''Reign of Giants'' DLC and two additional recipes in the ''Shipwrecked'' DLC. Warly's Portable Crock Pot also has three recipes that require Fruit: two in ''Don't Starve Together'', and one in both ''Shipwrecked'' and ''Don't Starve Together''. Crock Pot recipes differentiate ingredients between Fruits and Vegetables. The cooked version of a Fruit always rots faster than the non-cooked version (except for Coffee Beans). Glow Berries can only be put in the Crock Pot in ''Don't Starve Together'', and are considered Vegetables in all other versions of the game.
+
+Berries and Cave Bananas can be found naturally in the world. However, the rest of the Fruits have to be Farmed by planting Seeds. Halved Coconuts are obtained by chopping down fully mature Palm Trees, then using a Machete to split obtained Coconuts. Coffee Beans are harvested from Coffee Plants. Juicy Berry Bushes have a chance to replace Berry Bushes in ''Don't Starve Together''.
+
+{| class="sortable wikitable" style="text-align:center; font-weight: bold" align="center"
+! colspan="2" scope="col" | Raw
+! colspan="2" scope="col" | Cooked
+! scope="col" | DLC
+! scope="col" | Fruit Value
+|-
+|48px|link=Berries||Berries||48px|link=Roasted Berries||Roasted Berries||||0.5
+|-
+|48px|link=Cave Banana||Cave Banana||48px|link=Cooked Cave Banana||Cooked Cave Banana||||1
+|-
+|48px|link=Dragon Fruit||Dragon Fruit||48px|link=Prepared Dragon Fruit||Prepared Dragon Fruit||||1
+|-
+|48px|link=Durian||Durian||48px|link=Extra Smelly Durian||Extra Smelly Durian||||1
+|-
+|48px|link=Pomegranate||Pomegranate||48px|link=Sliced Pomegranate||Sliced Pomegranate||||1
+|-
+|48px|link=Watermelon||Watermelon||48px|link=Grilled Watermelon||Grilled Watermelon||24px|link=Reign of Giants 24px|link=Shipwrecked||1
+|-
+|48px|link=Coffee Beans||Coffee Beans||48px|link=Cooked Coffee Beans||Cooked Coffee Beans||24px|link=Shipwrecked||1
+|-
+|48px|link=Halved Coconut||Halved Coconut||48px|link=Roasted Coconut||Roasted Coconut||24px|link=Shipwrecked||1
+|-
+|48px|link=Juicy Berries||Juicy Berries||48px|link=Roasted Juicy Berries||Roasted Juicy Berries||24px|link=Don't Starve Together||0.5
+|-
+|48px|link=Glow Berry||Glow Berry||N/A||N/A||24px|link=Don't Starve Together||1
+|-
+|48px|link=Lesser Glow Berry||Lesser Glow Berry||N/A||N/A||24px|link=Don't Starve Together||0.5
+|-
+|48px|link=Fig||Fig||48px|link=Cooked Fig||Cooked Fig||24px|link=Don't Starve Together||0.5
+|}
+
+Crock Pot Meals that require Fruits
+
+Note that while Turkey Dinner requires Fruit, it is considered a Meat Meal. It will cause Bunnymen to attack and can be eaten by Wigfrid.
+
+<div style="overflow-x: scroll">
+{| class="wikitable sortable" style="text-align:center; font-weight: bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | DLC
+! rowspan="2" scope="col" | 28px|Health
+! rowspan="2" scope="col" | 28px|Hunger
+! rowspan="2" scope="col" | 28px|Sanity
+! rowspan="2" scope="col" | 28px|Perish time (days)
+! rowspan="2" scope="col" | 28px|Cook time (sec)
+! rowspan="2" scope="col" | 24px|Priority
+! colspan="2" | Recipe
+|-
+!Requirements**
+!Filler<br/>Restrictions
+|-
+|48px|link=Banana Pop||Banana Pop||24px|link=Shipwrecked 24px|link=Don't Starve Together||+20||+12.5||+33||10||10||20||32px|link=Banana&times;1 32px|link=Ice&times;1 <br/> 32px|link=Twigs&times;1||No 32px|link=Meats32px|link=Fishes
+|-
+|48px|link=Banana Shake||Banana Shake||24px|link=Don't Starve Together||+8||+25||+33||15||10||1||32px|link=Banana&times;2
+|-
+|48px|link=Coffee||Coffee||24px|link=Shipwrecked||+3||+9.375||-5||10||10||30||32px|link=Roasted Coffee Beans&times;3||Only 32px|link=Dairy <br/> 32px|link=Sweetener 32px|link=Roasted Coffee Beans
+|-
+|48px|link=Dragonpie||Dragonpie||||+40||+75||+5||15||40||1||32px|link=Dragon Fruit&times;1||No 32px|link=Meats
+|-
+|  48px|link=Figatoni
+| Figatoni
+| 
+| +30
+| +56.25
+| +15
+| 6d
+| 40s
+| 30
+|  + &times;2.0
+| No 
+|-
+|  48px|link=Figgy Frogwich
+| Figgy Frogwich
+| 
+| +8
+| +18.75
+| +15
+| 15d
+| 20s
+| 1
+|  + 
+|
+|-
+|  48px|link=Figkabab
+| Figkabab
+| 
+| +20
+| +25
+| +15
+| 15d
+| 20s
+| 30
+|  + &times;1.0 + 
+|
+|-
+|  48px|link=Fig-Stuffed Trunk
+| Fig-Stuffed Trunk
+| 
+| +60
+| +56.25
+| 0
+| 10d
+| 40s
+| 40
+|  + 
+|
+|-
+|48px|link=Fist Full of Jam||Fist Full of Jam||||+3||+37.5||+5||15||10||0||32px|link=Fruits&times;0.5||No 32px|link=Meats <br/> 32px|link=Vegetables 32px|link=Inedibles
+|-
+|48px|link=Fresh Fruit Crepes||Fresh Fruit Crepes||24px|link=Shipwrecked 24px|link=Don't Starve Together||+60||+150||+15||10||20||30||32px|link=Fruit&times;1.5 32px|link=Butter&times;1 <br/> 32px|link=Honey&times;1||Cooked in 
+|-
+| 
+| Frozen Banana Daiquiri
+| 
+| +30
+| +18.75
+| +15
+| 15d
+| 20s
+| 1
+| &times;1 + 
+| No 
+|-
+|48px|link=Fruit Medley||Fruit Medley||||+20||+25||+5||6||10||0||32px|link=Fruits&times;3.0||No 32px|link=Meats <br/> 32px|link=Vegetables 32px|link=Dragon Fruit
+|-
+|48px|link=Glow Berry Mousse||Glow Berry Mousse||24px|link=Don't Starve Together||+3||+37.5||+10||8||20||30||32px|link=Glow Berry&times;1 or 32px|link=Lesser Glow Berry&times;2 <br/> 32px|link=Fruit&times;1.0||No 32px|link=Meats 32px|link=Inedibles <br/> Cooked in 
+|-
+|48px|link=Hot Dragon Chili Salad||Hot Dragon Chili Salad||24px|link=Don't Starve Together||-3||+25||+10||15||15||30||32px|link=Dragon Fruit&times;1 32px|link=Pepper&times;1||No 32px|link=Meats <br/> 32px|link=Inedibles 32px|link=Eggs <br/> Cooked in 
+|-
+|48px|link=Melonsicle||Melonsicle||24px|link=Reign of Giants||+3||+12.5||+20||3||10||10||32px|link=Watermelon&times;1 32px|link=Ice&times;1 <br/> 32px|link=Twigs&times;1||No 32px|link=Meats <br/> 32px|link=Eggs32px|link=Vegetables
+|-
+|32px|link=Trail Mix||Trail Mix||24px|link=Reign of Giants||+30||+12.5||+5||15||10||10||32px|link=Roasted Birchnut&times;1 32px|link=Berries&times;1 <br/> 32px|link=Fruits&times;0.5||No 32px|link=Meats 32px|link=Eggs <br/> 32px|link=Vegetables32px|link=Dairy
+|-
+|48px|link=Turkey Dinner||Turkey Dinner||||+20||+75||+5||6||60||10||32px|link=Drumstick&times;2 32px|link=Meats&times;0.25 <br/> (32px|link=Vegetables or 32px|link=Fruits)&times;0.5||
+|-
+|48px|link=Waffles||Waffles||||+60||+37.5||+5||6||10||10||32px|link=Butter&times;1 32px|link=Berries&times;1 <br/> 32px|link=Eggs&times;1.0||
+|}
+</div>
+<nowiki>**</nowiki>All Food values are shown with decimal points.
+
+
+Category:Items
+Category:Food
+Category:Fruits

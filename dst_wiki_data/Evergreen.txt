@@ -1,0 +1,84 @@
+# Evergreen
+
+|resources = &times;3 &times;2  (Tall) <br>
+&times;2   (Medium)<br>
+  (Small)<br>
+  (Old)
+|renew = Yes
+|spawns = 
+|biome = Forest<br>Grassland
+|spawnCode = "evergreen"<br>"evergreen_tall"<br>"evergreen_normal"<br>"evergreen_short"<br>"evergreen_burnt"
+}}
+
+|resources = ×1
+|renew = Yes
+|spawnCode = "evergreen_stump"
+}}
+<br>Regrowth 
+|tool = 
+|resources = ×1
+|renew = Yes
+|spawnCode = "pinecone_sapling"
+}}
+
+'''Evergreens''' are Plants generated randomly with each new map and can be naturally found anywhere except in Rockyland or Savanna Biomes (although they may still be planted there). Evergreens are most commonly found in Forests and Grasslands.
+
+Trees are the primary source of Logs and Pine Cones. They can be chopped down with an Axe or by Pig or Merm followers. A felled tree leaves behind a tree stump, which can be dug up with a Shovel for an extra Log.
+
+  Behavior 
+
+Evergreens have a 4-stage life cycle (small, medium, large, and aged) which they continuously cycle through. The time for each stage to grow to the next one is, respectively, 0.625-1.25 days (5-10 min), 1.875-4.375 days (15-35 min), 1.875-4.375 days (15-35 min) and 0.3125-0.9375 days (2.5-7.5 min). Once cut, stumps do not regrow into trees nor do new trees spawn naturally; the only way to get more trees is to plant them with Pine Cones. Tree stumps, however, are treated as normal trees by the game: they are shown on the map as normal trees and they change their size from small to aging continuously like trees do. Planting a Pine Cone will produce a sapling tree which will grow into a small Evergreen in 0.3125-0.625 (2.5-5 min) day and follow the life cycle until it is chopped down or burned. The number of strikes needed to chop down a tree varies by its size and state. Basic Axe can chop down small trees in 5, medium trees in 10, and large trees in 15 strikes. Aged or Burned trees take a single strike to be chopped down.
+
+When a tree is chopped down, a nearby Evergreen may stand up and become a Treeguard. After day 3, each tree felled has a 1.3% percent chance of spawning a Treeguard from a nearby Evergreen, including trees that have been planted by the player. The Treeguard will chase whoever chopped down trees near them until the player plants enough Pine Cones to pacify it or runs beyond the Treeguard's attack range. Since Treeguards are quite slow, they're relatively easy to outrun. Note that a pacified Treeguard will "hibernate" into a normal Evergreen - it will appear as a normal Evergreen but will actually be identified as a Treeguard when hovered-over. Treeguards that have been simply outrun will wander about in their active form.
+
+Tips for Applied Horticulture
+
+Since the grow timer of Pinecone, Short, Medium, Large and Old Trees are all randomized, it`s best to wait exactly 16-20 minutes in real time [2-2.5 days in game] before reading Applied Horticulture (Applied Silviculture in Don`t Starve Together) to the planted pinecones. 
+
+Waiting 16 minute will make sure all the Planted Tree will become Medium Tree, which will turn them into Tall Tree after 1 Reading
+
+ Burning 
+
+If a tree is exposed to fire (such as from an uncontrolled Campfire, a Torch, or other nearby burning object) it will quickly ignite and can rapidly spread to nearby trees or other plants. Forests in particular are prone to large forest fires. The damage caused by fire will kill small creatures like Birds and Rabbits almost instantly and can damage the player if they stand too close. Burning trees produce a great deal of light and heat, however they burn out quickly. Once a tree is consumed by fire, it will be reduced to a burnt tree, which can be chopped down with an Axe to produce a piece of Charcoal (and occasionally a pine cone or two, and a 50% chance to drop another charcoal). On occasion, a burnt tree will drop a piece of charcoal. Stumps that have been burned will turn into Ashes.
+
+ Reign of Giants
+
+In the ''Reign of Giants ''DLC, standing under an Evergreen will provide shelter, granting 35% Wetness resistance, and preventing held Torches from being affected by Rain. If the player's temperature is greater than 63°, it will also provide a cooling effect of 45°. For every item the player has equipped that provides resistance from Overheating, they will receive an extra 180 points of protection.
+
+Burnt trees will not provide shelter. However, Aged trees will.
+
+ Petrified Trees
+
+
+In ''Don't Starve Together'', Evergreens may petrify after an unknown period of time, followed by an announcement from the character. Petrified Trees are mined instead of being chopped, and may result in Rocks, Nitre and Flint.
+
+There are Minimap icons for tree stumps and burnt trees instead of showing as normal trees.
+
+Aged trees will not provide shelter, unless they are petrified. Shelter will always provide 180 points of protection from Overheating, regardless of how many items the player has equipped that provide resistance from Overheating.
+
+ Bugs
+
+*When chopping down a burning tree (not one that has already burnt) with any Axe or as a Werebeaver, the game will sometimes crash, but when it doesn't, the tree will drop as many Logs and Pine Cones as listed above using only 1% of the used Axe, as if it was a burnt tree. This bug was fixed in the ''Reign of Giants'' DLC.
+*When dying near a tree, items will sometimes land on top of it in an unreachable location. This could be worked around by chopping down the tree and digging up the stump.
+*When rapidly chopping down a tree by left-clicking, sometimes the player's Axe will say 0% and take up one inventory space.
+*Sometimes, whilst a tree is burning, it will grow and appear as a nonburnt tree, but when cut down, it drops charcoal.
+
+ Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Evergreen Sapling Ingame.png|An Evergreen sapling found ingame.
+Broken tree.png|Wolfgang chopping a burnt Evergreen.
+Flying tree.png|A bugged flying tree, which cannot be chopped.
+Bugged Tree on Ocean (2nd copy).png|Another bugged tree, which appeared on the Ocean.
+Don't Starve early Alpha.jpg|A group of Evergreens in the very early alpha of ''Don't Starve''.
+Valentines 2018 1.png|Evergreen sapling and stumps as seen on the 2018 Valentine Cards.
+Evergreen_Sapling_Unused.png|Unused sprites of an Evergreen Sapling.
+</gallery>
+
+
+Category:Trees
+Category:Plants
+Category:Naturally Spawning Objects
+Category:Flammable Objects
+Category:Mob Spawning Entities
+Category:Resources

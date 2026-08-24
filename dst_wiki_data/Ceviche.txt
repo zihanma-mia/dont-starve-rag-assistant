@@ -1,0 +1,46 @@
+# Ceviche
+
+'''Ceviche''' is a Crock Pot dish introduced in the ''Shipwrecked'' DLC. It is made by combining 2.0 units of Fishes and 1 Ice. It takes 10 seconds to cook and 10 Days to Spoil.
+
+Adding a Wobster will yield Lobster Bisque instead. Adding Jellyfish and Twigs may yield Jelly-O Pop instead. Adding Shark Fin may yield Shark Fin Soup instead. More than one Monster Foods can be added when making this recipe without the fear of turning it into Monster Lasagna, since this recipe has a higher Crock Pot Priority.
+
+Ceviche restores 20 , 25 , and 5 , and reduces body temperature by 1 degree per second for 10 seconds. It can be given to the Yaarctopus in exchange for a Spyglass.
+
+  Don't Starve Together 
+
+Ceviche is also included in ''Don't Starve Together''. The recipe is the same with the exception that Eggs or Inedible items cannot be used as fillers. Since Freshwater Fish only counts as 0.5 Fish units, at least a large Ocean Fish or Raw Fish is required to make this recipe.
+
+  Recipe 
+
+)
+}}
+
+ Examples 
+
+
+
+
+
+
+
+  Exchange 
+
+
+
+  Trivia 
+
+*Ceviche was introduced to ''Don't Starve Together'' in the Warly Character Update.
+*Ceviche is a popular seafood dish in the coastal areas of Latin America. It's usually fresh raw fish cured in citrus juice and spiced with chili peppers or aji (a sauce made of tomatoes, cilantro, aji peppers, onions, and water).
+
+
+
+__NOTOC__
+fr:Ceviche
+zh:酸橘汁腌鱼
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Crock Pot Recipes
+Category:Cooling
+Category:Flammable Objects

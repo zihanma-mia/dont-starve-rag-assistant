@@ -1,0 +1,306 @@
+# Soundtrack
+
+thumb|right|350px
+
+The ''Don't Starve'' soundtrack was composed by Vince de Vera and Jason Garner. Not all of the tracks are listed as several of them lack official names.
+
+The soundtrack can be found on:
+*[http://www.amazon.co.uk/Dont-Starve-Original-Soundtrack/dp/B00CISZVJM/ref=sr_1_1?ie=UTF8&qid=1370090145&sr=8-1&keywords=don%27t+starve Amazon]
+*[https://itunes.apple.com/us/album/dont-starve-original-soundtrack/id640688957 iTunes]
+*[http://www.dontstarvegame.com/official-soundtrack Official Don't Starve Site]
+*[http://store.steampowered.com/app/219750/?snr=1_7_15__13 Steam]
+*[http://open.spotify.com/album/2WJi7JBYNsVuscCX7j8AkB Spotify]
+
+ Track listing 
+{|class="wikitable sortable plainlinks"
+! scope="col"| ID
+! scope="col"| Name
+! scope="col"| Link
+! scope="col"| Played
+|-
+|1
+|Don't Starve Theme
+|File:01 Main.ogg
+|Main Menu
+|-
+|2
+|Dawn
+|File:02 Dawn.ogg
+|Beginning of a new day (Dawn)
+|-
+|3
+|Work To Be Done
+|File:03 Work To Be Done.ogg
+|Chopping down Trees, mining, crafting, etc. in Summer (Autumn in RoG)
+|-
+|4
+|Danger
+|File:04 Danger.ogg
+|Attacking a hostile Monster besides bosses during Summer (Autumn in RoG)
+|-
+|5
+|E.F.S
+|File:05 E.F.S.ogg
+|Fighting a boss such as the Spider Queen or Treeguard during Summer (Autumn in RoG)
+|-
+|6
+|D.R Style
+|File:06 D.R Style.ogg
+|In certain update trailers, not found in game, remixed in ''[https://en.wikipedia.org/wiki/Invisible,_Inc. Invisible Inc]''.
+|-
+|7
+|Creepy Forest
+|File:07 Creepy Forest.ogg
+|In certain update trailers, can also be heard from the Hermit Home.
+|-
+|8
+|Dusk
+|File:08 Dusk.ogg
+|Dusk
+|-
+|9
+|Ragtime
+|File:09 Ragtime.ogg
+|Certain update trailers, at the final stage of Adventure Mode, in the credits of the game, and also with a spawned Gramaphone
+|-
+|10
+|Cave Work
+|File:10 Cave Work.ogg
+|Chopping down Trees, mining, crafting, attacking a hostile Monster, etc. in a Cave
+|-
+|11
+|Hoedown
+|File:11 Hoedown.ogg
+|While in WereBeaver form as Woodie
+|-
+|12
+|Epic Ruins
+|File:12 Epic Ruins.ogg
+|
+Fighting the Ancient Guardian in the Ruins. Also found in certain update trailers. Fighting level 2-3 Shadow Pieces in ''Don't Starve Together''.
+|-
+|13
+|Working For The Ruins
+|File:13 Working The Ruins.ogg
+|Chopping down Trees, mining, crafting, etc. in the Ruins
+|-
+|14
+|Fight For Ruin
+|File:14 Fight For Ruin.ogg
+|Attacking a hostile Monster besides the Ancient Guardian in the Ruins
+|-
+|15
+|The EFS Of Winter
+|File:15 The EFS Of Winter.ogg
+|Fighting a boss such as the Deerclops during Winter
+|-
+|16
+|Winters Alright For Fighting
+|File:16 Winters Alright For Fighting.ogg
+|Attacking a hostile Monster besides bosses during Winter
+|-
+|17
+|Working Through Winter
+|File:17 Working Through Winter.ogg
+|Chopping down Trees, mining, crafting, etc. during Winter
+|-
+|18
+|Spring Into A Fight
+|File:18 Spring Into A Fight - Reign Of Giants.ogg
+|Attacking a hostile Monster besides bosses during Spring
+|-
+|19
+|Spring Cleaning
+|File:19 Spring Cleaning - Reign Of Giants.ogg
+|Chopping down Trees, mining, crafting, etc. during Spring
+|-
+|20
+|For The Glory of Spring
+|File:20 For The Glory of Spring - Reign Of Giants.ogg
+|Fighting a boss such as the Moose/Goose during Spring
+|-
+|21
+|Summertime and The Fighting is Easy
+|File:21 Sumertime and The Fighting Is Easy - Reign Of G.ogg
+|Attacking a hostile Monster besides bosses during Summer in RoG
+|-
+|22
+|Summer Jobs
+|File:22 Summer Jobs - Reign Of Giants.ogg
+|Chopping down Trees, mining, crafting, etc. during Summer in RoG
+|-
+|23
+|A Summer Showdown
+|File:23 A Summer Showdown - Reign Of Giants.ogg
+|Fighting a boss such as the Dragonfly during Summer in RoG
+|-
+|24
+|Reign Of Giants Trailer
+|File:Rogtrailer.ogg
+|During the launch trailer for the ''Reign of Giants'' DLC.
+|-
+|25
+|The Theme To Shipwrecked
+|File:swtheme.ogg
+|Shipwrecked main menu
+|-
+|26
+|Working On Island Time
+|File:Workingonislandtime.ogg
+|Chopping down Trees, mining, crafting, etc. during Mild Season in SW
+|-
+|27
+|On Every Occasion Ready For The Fight
+|File:oneveryoccasionreadytofight.ogg
+|Attacking a hostile Monster besides bosses during Mild Season in SW
+|-
+|28
+|Big Time Island Fight
+|File:Bigtimeislandfight.ogg
+|Fighting a boss during Mild Season in SW
+|-
+|29
+|Work It Like A Hurricane
+|File:Workitlikehurricane.ogg
+|Chopping down Trees, mining, crafting, etc. during Hurricane Season in SW
+|-
+|30
+|Fighting On The Storm
+|File:Fightingthestorm.ogg
+|Attacking a hostile Monster besides bosses during Hurricane Season in SW
+|-
+|31
+|Fighting The Storm Out
+|File:Fightingthestormboss.ogg
+|Fighting a boss during Hurricane Season in SW
+|-
+|32
+|Working In The Rain
+|File:Workingintherain.ogg
+|Chopping down Trees, mining, crafting, etc. during Monsoon Season in SW
+|-
+|33
+|Here Come The Rainy Fights Again
+|File:Rainyfights.ogg
+|Attacking a hostile Monster besides bosses during Monsoon Season in SW
+|-
+|34
+|Rainy Days And Epic Fights
+|File:Rainyfightsboss.ogg
+|Fighting a boss during Monsoon Season in SW
+|-
+|35
+|Working The Heat
+|File:Workingtheheat.ogg
+|Chopping down Trees, mining, crafting, etc. during Dry Season in SW
+|-
+|36
+|Feeling Like A Fight Fight Fight
+|File:Dryfight.ogg
+|Attacking a hostile Monster besides bosses during Dry Season in SW
+|-
+|37
+|When Fights Were Hotter And Lived Near The Water
+|File:Dryfightboss.ogg
+|Fighting a boss during Dry Season in SW
+|-
+|38
+|Surfing Everyday
+|File:Surfingaswalani.ogg
+|Surfing as Walani in SW
+|-
+|39
+|Nightsurfing (Deserves A Quiet Night)
+|File:Surfingaswalaniatnight.ogg
+|Surfing as Walani at night in SW
+|-
+|40
+|Sailing The Seas Of DS
+|File:Sailing.ogg
+|Sailing in SW
+|-
+|41
+|Sailing In The Moonlight
+|File:Nightsailing.ogg
+|Sailing at night in SW
+|-
+|42
+|Wilson vs. The Volcano
+|File:wilsonvsvolcano.ogg
+|Volcano warning in SW
+|-
+|43
+|Gonna Blow Yur Top
+|File:Gonnablowyurtop.ogg
+|Volcano eruption in SW
+|-
+|44
+|Don't Starve Theme (Island Style)
+|File:Swstyletheme.ogg
+|Earliest version of Shipwrecked main menu
+|-
+|45
+|Hamlet Launch Trailer
+|File:hamlettrailer.ogg
+|During the launch trailer for the ''Hamlet'' DLC.
+|-
+|46
+|From The Ashes (Score)
+|File:Fromtheashes.ogg
+|During the Willow animated short, ''From the Ashes''.
+|-
+|47
+|Lunar Roots (Score)
+|File:Lunarroots.ogg
+|During the Wormwood animated short, ''Lunar Roots''.
+|-
+|48
+|New Reign (Score)
+|File:Newreign.ogg
+|During the animated short from the Cyclum Puzzles and for the DST series of updates, ''A New Reign''.
+|-
+|49
+|Next Of Kin (Score)
+|File:Nextofkin.ogg
+|During the Winona animated short, ''Next of Kin''.
+|-
+|50
+|Possessions (Score)
+|File:Possessions.ogg
+|During the Wortox animated short, ''Possessions''.
+|-
+|51
+|Trees A Crowd (Score)
+|File:Treesacrowd.ogg
+|During the Woodie animated short, ''Trees a Crowd''.
+|-
+|52
+|Return of Them - Hook Line Inker Trailer
+|File:Hooklineinker.ogg
+|During the trailer for the ''Return of Them'' update, ''Hook, Line and Inker''.
+|-
+|53
+|Return of Them - Turn Of Tides Trailer
+|File:Turnoftides.ogg
+|During the trailer for the ''Return of Them'' update, ''Turn Of Tides''.
+|-
+|54
+|Taste Of Home (Score)
+|File:Tasteofhome.ogg
+|During the Warly animated short, ''Taste of Home''.
+|-
+|55
+|The Monster Marsh (Score)
+|File:Marshturf.ogg
+|During the Wurt animated short, ''The Monster Marsh''.
+|-
+|}
+ Trivia
+*Track #16's name is a reference to "Saturday Night's Alright For Fighting" by Elton John.
+*Track #21's name is a direct reference to the song "Summertime" by George Gershwin.
+*Track #37's name is a reference to When People Were Shorter and Lived Near the Water.
+*Track #39's name is a reference to the song Nightswimming by R.E.M., which begins with the lyrics "nightswimming deserves a quiet night".
+*The Cave Work track actually has two versions in game, the first one (0:00-0:50 or 1:42-2:07) only plays when the player is working, while the other (0:51-1:41) only plays when the player is fighting.
+*Most of the Hamlet music has not been included in this soundtrack, such as working, fighting and Boss music during the Temperate, Humid and Lush season.
+Category:Content
+Category:Gameplay

@@ -1,0 +1,103 @@
+# Directional Sign
+
+|tier = 1}}
+
+The '''Directional Sign''' is a craftable Structure in ''Don't Starve Together''. It can be written on, and it shows up on the map like a regular Sign. Unlike the normal sign, and indeed almost every other entity, the sign's orientation is not fixed relative to the camera. When built, the sign points to the right, and will remain pointing that direction.
+
+The Directional Sign requires Boards to craft and a Science Machine to prototype. If it is destroyed, the Boards are returned, allowing the player to build a new Directional Sign elsewhere.
+
+When first built, the sign is blank, and examining it will yield a character quote. Clicking the sign will bring up a dialog to write on the sign, after which examining the sign will yield whatever has been written on it. Directional Signs cannot be rewritten, but deconstructing a sign with a hammer will return a board, so they can be replaced virtually at will.
+
+When writing on a sign, the dialogue will give the option to cancel, generate random text, or write to the sign. The text box can also be selected and typed into. The random function generates text for the sign which features a random noun based on the type of Turf the sign is placed on, as well a random adjective describing the place. Sometimes there will be an quantifier modifying the adjective, and sometimes there will be an additional phrase after the name, or possibly both. Once written on, the sign will have small lines on it, indicating text.
+
+{|class="wikitable"
+!Part
+!Possible text
+|-
+|'''Quantifiers'''
+|Really, Very, Quite, Very Very, Extremely, Moderately, Minimally, Sort of, Totally
+|-
+|'''Adjectives'''
+|Sunny, Danker, Dark, Morose, Morbid, Awful, Horrible, Perfectly Normal, Ordinary, Perilous, Dangerous, Hazardous, Creepy, Empty, Lonely, Wet, Dry, Huge, Small, Little, Picturesque, Hideous, Dreary, Repulsive, Boring, Good, Striking, Uninteresting, Fascinating, Magnificent, Souless''<sup>[sic]</sup>'', Echoing, Sleepy, Smelly, Mediocre, Awesome, Brilliant, Excellent
+|-
+|'''Nouns'''
+|
+{|class="wikitable"
+!Turf type
+!Possible names
+|-
+|Cobblestones
+|Road, Path
+|-
+|Rocky
+|Crag, Area, Region, Rocky Place
+|-
+|Turfless
+|Patch, Turf, Area, Tract
+|-
+|Savanna
+| Savannah, Grassland, Prairie
+|-
+|Grass
+|Field, Pasture, Meadow, Garden
+|-
+|Forest/Deciduous
+|Forest, Woods, Thicket, Grove
+|-
+|Marsh
+|Marsh, Swamp, Bog, Fen
+|-
+|Web
+|Web, Cobweb
+|-
+|Wooden Flooring
+|Place, Corner, Spot, Base, Hidey-Hole
+|-
+|Carpeted Flooring
+|Place, Corner, Spot, Base, Hidey-Hole, Carpet, Rug
+|-
+|Checkerboard Flooring
+|Place, Corner, Spot, Base, Checkerboard, Zone
+|-
+|Cave Turfs
+|Cave
+|-
+|Sandy
+|Desert, Badlands, Flats
+|-
+|Scaled Flooring
+|Place, Corner, Spot, Base, Hidey-Hole, Zone, Scale
+|-
+|Other Turf (such as from a mod)
+|Spot, Area, Region, Point, Locality, Site
+|}
+|-
+|'''Additions'''
+|of Perilousness, of Horribleness, of Loneliness, of Sorrow, of Danger, of Hunger, of Shadows, infested with Monsters, crawling with Horrors, of Happiness, of Dreariness, of Death, full of Bees
+|}
+
+32px Trivia 
+* In spite of the fact that the Savanna biome is coded by that name, the Directional Sign uses the alternative spelling: "Savannah".
+*There appears to be a running joke with Directional Signs, as most of the character quotes for blank and burnt sighs reference "Thataway" in some form
+
+ Bugs 
+* If the player comes by a Directional Sign, rotates the camera while it is off-screen, then returns to it, the sign will point to the wrong way. Rotating the camera while it is on-screen fixes this.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+RelativeSign.png|A blank Directional Sign.
+HoverSign.png|Wilson preparing to write on a Directional Sign.
+WrittenSign.png|A Directional Sign that has been written on.
+Directional Sign Burnt.png|A burnt Directional Sign.
+</gallery>
+
+
+
+
+vi:Directional Sign
+Category:Don't Starve Together
+Category:Structures Tab
+Category:Decorations Filter
+Category:Craftable Structures
+Category:Structures
+Category:Flammable Objects

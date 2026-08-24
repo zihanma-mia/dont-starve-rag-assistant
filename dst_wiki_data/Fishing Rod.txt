@@ -1,0 +1,66 @@
+# Fishing Rod
+
+|ingredient1 = Twigs
+|multiplier1 = 2
+|ingredient2 = Silk
+|multiplier2 = 2
+|damage = 4.25
+|durability = 9 uses<br>3 uses (as a weapon)
+|droppedBy =  
+|soldBy =  ( &times;10) 
+|stack = Does not stack
+|spawnCode = "fishingrod"
+|description = Go fishing. For fish.
+|perk = Allows the player to catch Fish and Trinkets.}}
+
+A '''Fishing Rod''' is a Survival Item used to catch Fish or Eels at a Pond. It requires 2 Twigs and 2 Silk to craft and a Science Machine to prototype. The Fishing Rod can be used to catch up to 9 fish/eels before breaking. Fishing does not count towards Naughtiness, so the player is in no danger from Krampus.
+
+The Fishing Rod can also be used to catch Flotsam from the coast, which returns various resources and Trinkets. This action also degrades the Fishing Rod. The magnifying glass, bug net and fishing rod are the weakest weapons in the game, dealing 4.25 damage.
+
+
+__NOTOC__
+ Usage
+thumbPonds can be found in any part of the map, but they are most common in Marshes, Forests, and Grasslands. To begin fishing, drag and drop the Fishing Rod on the pond or equip the rod and click the pond, and the character will cast a line into the pond. After 5–40 seconds, the line will tug and the "Hook" option will appear. Clicking the left mouse button on the pond will hook the fish, and an additional click will reel it in.
+
+If the player does not reel the fish in shortly after "Reel in" appears after "Hook", the fish will escape and the Fishing Rod will be lost. The player can stop fishing any time by walking away or clicking the pond again.
+
+The time required for the fish to bite depends on the amount of fish remaining in the pond. It will require a minimum of 5 seconds when the pond has maximum amount of fish. As more fish are caught, the time will increase to 5 + 35 * (percentage of the pond fished). For example, if half of the fish in a pond are caught, the next fish will take 22.5 seconds to bite. Fish respawn in ponds over time. After the last fish has been caught, any fishing attempts started before a new fish spawns will never catch a fish. In other words, there must be at least one fish remaining when the fishing is started for any fish to be caught.
+
+  Downloadable Content
+In the ''Shipwrecked'' DLC, Shoals and Tidal Pools can also be fished. Both yield Tropical Fish, though Shoals have a chance of additionally spawning Crocodogs.
+
+In the ''Hamlet'' DLC, Fishing Rods can be used to retrieve sunken Lost Relics in the Lily Pond Biome. They can be bought for ten Oincs in the Pigg and Pigglet's General Store in the Pig City.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', the Lake at the Oasis can also be fished, yielding Fish or Crumpled Packages which contain Trinkets and rare Blueprints. It's name has also been changed to '''Freshwater Fishing Rod'''. To go fishing in the ocean, a Sea Fishing Rod is needed instead of a normal one. Attempting to fish in the ocean will result in a unique character quote.
+
+  The Gorge 
+In ''The Gorge'' event, Fishing Rods can be bought from Billy for 3 Old Coins each. They are used to catch Salmon from Salt Ponds. Unlike in normal gameplay, Fishing Rods in ''The Gorge'' do not have a limited durability and can be used an infinite amount of times.
+
+  Tips 
+* When trying to fish in surface ponds, dangerous creatures will be present depending on the time of day. Grasslands Ponds will spawn Frogs during the day time, while Marsh Ponds will spawn Mosquitos during dusk and night.
+
+ Bugs 
+* Sometimes a glitch occurs where the fishing hooks ends up in the ground instead of the pond, depending on the direction the player is facing and proximity to the pond. This can be fixed by changing the position where the player was fishing.
+* Sometimes when a Fish is reeled in but the character tries to pick up another item before it hits the ground, the Fish will disappear.
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Fishing stage 1.png|Wilson fishing.
+Fishing stage 2.png|The Fish took the bait.
+Wilson fishing hooking.png|The Fish is hooked and ready to get reeled in.
+Wickerbottom eyes while fishing.png|Wickerbottom getting a bite while fishing, with the "Hook" prompt.
+Fishing Glitch.png|The lure is in the ground rather than the water.
+</gallery>
+
+
+pl:Wędka
+vi:Cần Câu
+ru:Удочка
+Category:Science
+Category:Equipable Items
+Category:Survival Tab
+Category:Tools Filter
+Category:Fishing Filter
+Category:Limited use
+Category:Non-Flammable

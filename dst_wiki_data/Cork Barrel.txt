@@ -1,0 +1,17 @@
+# Cork Barrel
+
+The '''Cork Barrel''' is a craftable Structure exclusive to the ''Hamlet'' DLC. It has 4 storage slots, and cannot be opened by Pogs. They also cannot be opened by Splumonkeys and Krampus cannot break them or steal items from them, although Slurtles will still pull Rocks out of them and Bearger can still break them to search for food.
+
+  Trivia
+* According to Willow's quote, this item is not flammable, even though it is.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Cork Barrel Burnt.png|A burnt Cork Barrel.
+Cork Barrel (old).png|The old icon for the Cork Barrel.
+</gallery>
+
+
+vi:Cork Barrel
+Category:Structures Tab
+Category:Containers

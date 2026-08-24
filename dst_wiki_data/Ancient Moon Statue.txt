@@ -1,0 +1,17 @@
+# Ancient Moon Statue
+
+|biome = Ancient Archive
+|resources = &times;1, &times;1.05
+|spawnCode = "archive_moon_statue"
+}}
+
+'''Ancient Moon Statues''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They can be found in the Ancient Archive biome.
+
+They can be mined to drop 1 Thulecite and 1 Moon Rock with a 5% to get one extra.
+
+ Trivia 
+* The Ancient Moon Statues were introduced in the ''Forgotten Knowledge'' update.
+
+
+Category:Return of Them
+Category:Structures

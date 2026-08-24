@@ -1,0 +1,26 @@
+# Volt Goat Horn
+
+&times; 1 )
+|droppedBy =  '''25%'''
+|soldBy      =  ( &times;5) 
+|spawnCode = "lightninggoathorn"
+}}
+
+The '''Volt Goat Horn''' is an Item with a 25% chance to be dropped by Volt Goats in the ''Reign of Giants'' DLC. It is an ingredient for crafting the Morning Star and the Weather Pain, making Volt Goats a worthwhile Mob to farm.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+vi:Sừng Vôn Dương
+ru:Рог вольт-козы
+Category:Items
+Category:Resources
+Category:Non-Flammable

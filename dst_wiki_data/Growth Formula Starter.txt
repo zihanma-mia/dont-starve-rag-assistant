@@ -1,0 +1,85 @@
+# Growth Formula Starter
+
+|tier = 2
+|compost = 0
+|growthFormula = +8 / +16 / +32
+|manure = 0
+|perk = Fertilize Farm
+|stack = Does not stack.
+|dst = 1
+|spawnCode = "soil_amender"
+}}
+<tabber>
+Starter=
+
+|-|
+Fermenting=
+
+|-|
+Fermented=
+
+|-|
+Super=
+
+</tabber>
+'''Growth Formula Starter''' is an Item exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates. It is crafted using 1 Empty Bottle, 1 Kelp Fronds, and 1 Ashes and requires an Alchemy Engine to prototype.
+
+  Usage 
+
+The Growth Formula is used once to enrich Farm Soil Turf with 8 to 24 Growth Formula Nutrients. Once consumed, it returns one Empty Bottle.
+
+Growth Formula becomes more potent the more fermented (spoiled) it becomes. After the full 3 days of spoilage, it becomes '''Super Growth Formula''' with 5 uses.
+
+Like other perishables, it spoils faster when wet or on the ground and slower when stored.
+
+Wormwood can use growth formula to trigger bloom for a short amount of time.
+
+{| class="wikitable sortable" style="text-align:center;"
+! Fertilizer
+! Name
+! Uses
+! Growth Formula <br>Nutrient
+!  Bloom
+|-
+| 
+| Growth Formula Starter
+| 1
+| 8
+| 1 minute
+|-
+| 
+| Fermenting Growth Formula
+| 1
+| 16
+| 2 minutes
+|-
+| 
+| Fermented Growth Formula
+| 1
+| 32
+| 4 minutes
+|-
+| 
+| Super Growth Formula
+| 5
+| 32
+| 4 minutes
+|}
+
+  Tips 
+
+* It's greatly recommended to let the Formula ferment faster on the ground, more so floating on the Ocean, as wetness speeds up the spoilage time even further. The item cannot be eaten by Ocean Fish.
+
+  Trivia 
+
+* Growth Formula Starter was added in the ''Reap What You Sow'' update.
+
+
+
+  Gallery 
+<gallery>
+File:Growth Formula Starter Stages.jpg|Stage 1, 2, 3 and 4
+</gallery>
+Category:Fertilizer
+Category:Food & Gardening Filter
+vi:Growth Formula Starter

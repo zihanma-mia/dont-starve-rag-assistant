@@ -1,0 +1,43 @@
+# Moon Shard
+
+&times;2.25()&times;1
+&times;1()
+&times;5()
+&times;6-9
+&times;2-3</br> 
+24px|link=Celestial Champion&times;4-6
+24px|link=Celestial Champion&times;13-26<br/>(spoiled)
+|spawnCode = "moonglass"
+|stack = 40}}
+
+'''Moon Shards''' are a resource exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+There are various ways to obtain Moon Shards. They can be mined from Moon Glass boulders and Glassed Hot Springs in the Lunar Island Biome and can be found naturally on the ground of the Lunar Mine Biome, and also can be mined from Vitreoasis in the Lunar Grotto. Infused Moon Shard would turn into Moon Shard as it spoiled. Lunar Wobster drops one Moon Shard when killed, and Celestial Champion will drop a lot of shards in the fight and upon its death. Glass-overed Moon Dials will also drop a shard as Celestial Champion dies and the Moonstorm subsequently ceases.
+
+Hot Springs that have Bath Bombs thrown in will become glassed on a Full Moon and can be mined for Moon Shards, mined Vitreoasis also have a chance to reappear on a Full Moon.
+
+Moon Shards can be used to craft items from the Celestial Tab via the Celestial Altar. They can also be used on a Potter's Wheel to produce green Sculptures.
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Trivia
+* Moon Shards were introduced in the ''Turn of Tides'' update.
+
+
+Category:Return of Them
+Category:Minerals
+Category:Non-Flammable
+Category:Boss Dropped Items
+vi:Moon Shard

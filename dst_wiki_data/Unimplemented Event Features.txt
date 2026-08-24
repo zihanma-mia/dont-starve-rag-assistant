@@ -1,0 +1,143 @@
+# Unimplemented Event Features
+
+Hallowed Nights
+
+ Halloween Potions 
+The '''Halloween Potions''' was found in the ''Don't Starve: Newhome'' beta files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+swap_halloweenpotions.png
+</gallery>
+Duplicated Pumpkin
+An unused item that may have been added to the game for Hallowed Nights. Its name references the characters in Klei's other game ''Oxygen Not Included''.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Duplicated Pumpkin.gif
+</gallery>
+
+ Halloween Pig or Jiaolian 
+The '''Halloween Pig''' or '''Jiaolian''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Jiaolian.png
+Jiaolian atk down.gif|atk down
+Jiaolian atk side.gif|atk side
+Jiaolian atk up.gif|atk up
+Jiaolian death.gif|death
+Jiaolian frozen.png|frozen
+Jiaolian hit.gif|hit
+Jiaolian loop down and side.gif|loop down and side
+Jiaolian loop up.gif|loop up
+Jiaolian run down.gif|run down
+Jiaolian run side.gif|run side
+Jiaolian run up.gif|run up
+</gallery>
+
+Midsummer Cawnival
+New Trader Inn swapshoppe
+Was found in DST files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Unused swapshoppe.png
+</gallery>
+Carnival Ball
+
+The '''Carnival Ball''' was found in the ''Don't Starve Together'' quote files. After his files were found in the files of the Don't Starve Newhome beta test
+<gallery>
+Carnival Ball.png|Carnival Ball
+Carnival Ball jump.gif|jump
+Carnival Ball rolling down.gif|rolling down
+Carnival Ball rolling side.gif|rolling side
+Carnival Ball rolling up.gif|rolling up
+Carnival Ball texture.png|texture
+</gallery>
+
+Year of the Beefalo
+Beefalo Doll
+Beefalo Doll is a beefalo toy that is not associated with any Beefalo skin. Since the type of Beefalo Doll depends on the type of Pattern learned, this toy cannot be obtained in the game.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Beefalo Doll.png
+</gallery>
+The Forge
+Ancient Key
+
+A part of the key was found in the DST files as part of the lock texture, but then a complete model of the key was found in the ''Don't Starve: Newhome'' files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Ancient Key Forge.png
+Datamined Ancient Anchor 1.png|Image textures for the Ancient Anchor
+Datamined Ancient Anchor 2.png|Image textures for the Ancient Anchor's key
+Forge Ancient Anchor Key.png|An Ancient Anchor with its key.
+</gallery>
+Lavaarena Seat
+The '''Lavaarena Seat''' was found in the ''Don't Starve: Newhome'' beta files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Lavaarena Seat.png
+</gallery>
+Extraheavy Hat
+The '''Extraheavy Hat''' was found in the ''Don't Starve: Newhome'' beta files. It was also featured in the teaser of The Forge event and is the head version of the Extraheavy Armor.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Extraheavy hat texture.png
+Forge combo.gif|In the teaser of The Forge event
+</gallery>
+Centaurpede and Centaurpede's Torso
+The '''Centaurpede''' was found in the ''Don't Starve: Newhome'' beta files. It is likely that multiple Centaurpedes were meant to be attached to the torso, similarly to how Pugalisk is made out of multiple parts.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Centaurpede downside.png
+Centaurpede upside.png
+Centaurpede torso.png
+Centaurpede torso idle downside.gif|Centaurpede torso idle downside
+Centaurpede torso idle side.gif|Centaurpede torso idle side
+Centaurpede torso idle upside.gif|Centaurpede torso idle upside
+</gallery>
+Hat Occultcirclet
+The '''Hat Occultcirclet''' was found in the ''Don't Starve: Newhome'' beta files. The texture is very similar to the Clairvoyant Crown that appeared in the event.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Hat Occultcirclet.png
+Hat Occultcirclet down.png|on down
+Hat Occultcirclet side.png|on side
+Hat Occultcirclet up.png|on up
+</gallery>
+The Gorge
+Cotton Bud
+The '''Cotton Bud''' was found in the ''Don't Starve: Newhome'' beta files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Cotton bud The Gorge.png
+Cotton bud The Gorge Flower.png|flower
+Cotton bud The Gorge Nut.png|nut
+</gallery>
+Gate
+The '''Gate''' was found in the ''Don't Starve: Newhome'' beta files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">Gate The Gorge.png</gallery>
+Silver
+The '''Silver''' was found in the ''Don't Starve: Newhome'' beta files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">Silver The Gorge.png</gallery>
+Rocks
+The '''Rocks''' were found in the ''Don't Starve: Newhome'' beta files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Quagmire Rock1.png
+Quagmire Rock1-2.png
+Quagmire Rock2.png
+Quagmire Rock3.png
+Quagmire Rock4.png
+Quagmire Rock5.png
+Quagmire Rock6.png
+</gallery>
+Rubble
+The '''Rubble''' was found in the ''Don't Starve: Newhome'' beta files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Quagmire Rubble.png
+</gallery>
+Rundown House
+There are unused textures for a '''Rundown House''' and a Dilapidated Door that would have been used in The Gorge.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+The Gorge Rundown House.png
+File:Quagmire door.png</gallery>
+Drawers
+The '''Drawers''' were found in the ''Don't Starve: Newhome'' beta files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Drawer.png
+Drawer Burnt.png|burnt
+Drawer open.gif|open
+Drawer close.gif|close
+Drawer hit.gif|hit
+Drawer place.gif|place
+</gallery>
+Blackfly
+The '''Blackfly''' was found in the ''Don't Starve: Newhome'' beta files.
+Tentacle Root
+The '''Tentacle Root''' was found in the ''Don't Starve: Newhome'' beta files.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Tentacle root.png
+Tentacle root textures.png|textures
+Tentacle root atk.gif|atk
+Tentacle root atk pre.gif|atk pre
+Tentacle root atk pst.gif|atk pst
+Tentacle root atk loop.gif|atk loop
+Tentacle root breach.gif|breach
+Tentacle root breach pre.gif|breach pre
+Tentacle root breach pst.gif|breach pst
+Tentacle root breach.gif|breach
+Tentacle root death.gif|death
+Tentacle underground animation.gif|ground
+</gallery>
+Rock Crab
+The '''Rock Crab''' was found in the ''Don't Starve: Newhome'' beta files.

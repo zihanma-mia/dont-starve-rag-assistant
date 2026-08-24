@@ -1,0 +1,52 @@
+# Tree Jam
+
+)
+|ingredient1 = Fig
+|multiplier1 = 2
+|ingredient2 = Glommer's Goop
+|multiplier2 = 1
+|spoil = 
+|durability = 
+|filter = 
+|tier = 2
+|compost = +32
+|growthFormula = +8
+|manure = +8
+|perk = Can be used to instantly grow a tree by one stage, and functions as fertilizer
+|stack = 10
+|dst = 1
+|spawnCode = "treegrowthsolution"
+}}
+
+'''Tree Jam''' is an item exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates.
+
+It is crafted using two Figs and a Glommer's Goop, requiring an Alchemy Engine to prototype. 
+
+  Usage 
+
+Tree Jam can be used to enrich Knobbly Trees to eventually turn them into Above-Average Tree Trunks, and can also be used on any Tree to instantly grow it by one stage. 
+
+It can also serve as Fertilizer, restoring 32 Compost, 8 Growth Formula, and 8 Manure to Farm Soil Turf. 
+
+Wormwood can fertilize himself with Tree Jam to heal 2 + 32 (over 32 sec) , and trigger his blooming. 
+
+Additionally, Tree Jam can be used to seal the leak on a Boat without leaving any patch. Doing so will also repair 20  of the boat.
+
+  Tips 
+
+* Tree Jam is the only way to completely remove leaks on a boat, as Wavey Jones will attempt to remove Boat Patches and Trusty Tapes at 25% Sanity.
+* Knobbly Trees not fully grown after sprouting from a Knobbly Seed will advance their growth as well, rather than be enriched. To avoid the potential waste of a Tree Jam, make sure that the Knobbly Tree is at its final stage before attempting to enrich it.
+
+  Gallery 
+
+<gallery>
+RWP 282 Sweetish Fig concept art.png|Tree Jam concept art from ''Rhymes With Play'' #282.<ref>[https://www.youtube.com/watch?v=x999t_areJ4 ''Rhymes With Play'' #282]</ref>
+RWP 282 Great Tree Root concept art.png|Tree Jam concept art from ''Rhymes With Play'' #282.
+</gallery>
+
+ References 
+
+
+
+Category:Fertilizer
+vi:Tree Jam

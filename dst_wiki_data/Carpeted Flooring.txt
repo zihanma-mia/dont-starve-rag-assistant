@@ -1,0 +1,51 @@
+# Carpeted Flooring
+
+|ingredient1 = Boards
+|multiplier1 = 1
+|ingredient2 = Beefalo Wool
+|multiplier2 = 1
+|numtogive = 1<br>4 
+|description = Super soft. Smells like Beefalo.
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_carpetfloor"}}
+
+'''Carpeted Flooring '''is a craftable Turf Item. It requires 1 Beefalo Wool and 1 Board to craft and an Alchemy Engine to prototype. Like other turfs, it can be placed on any bare ground tile or used as fuel.
+
+Players can find Carpeted Flooring around Chess biomes; for example, a Wooden Thing's spawn location has several among the Checkerboard Flooring. There are also some Set Pieces that spawn a few tiles of Carpeted Flooring.
+
+Eyeplants cannot spawn on this Turf, making it an expensive and artificial way of protecting oneself from Lureplants. Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Pine Cones, and Birchnuts can't be planted on these turfs, unless these were planted before the turfs were placed.
+
+When placed on the Surface World and the area is large enough, Crows are the only Birds that will spawn and land on these turfs.
+
+Although 1 Beefalo Wool is used to craft the Carpeted Flooring and Beefalo Wool is mainly used to craft warm clothing for Winter, Carpeted Flooring does not provide the player with any warmth.
+
+In the ''Shipwrecked'' DLC, this Turf will not spawn Puddles. Expanding Puddles can still flood this Turf, however.
+
+  Usage 
+
+
+  Trivia 
+* Carpeted Flooring was introduced in the ''A Little Rain Must Fall'' update.
+* Before the ''Hungry For Your Hunger'' update, Carpeted Flooring required the Shadow Manipulator to prototype.
+* It is one of four craftable turfs in base Don't Starve (the others being Cobblestones, Wooden Flooring, and Checkerboard Flooring).
+* In older versions of ''Don't Starve'', Carpeted Flooring could be found in the same area as Maxwell's Door, along with Marble Pillars.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Carpet Turf Texture.png|Carpeted Flooring Texture
+Carpeted Flooring Forest.png|Carpeted Flooring placed in Grasslands.
+Maxwell's Door old.jpg|An older version of the game showing Carpeted Flooring beneath Maxwell's Door.
+Maxwell cemetery.jpg|A Set Piece with lots of Carpeted Flooring.
+Spider Trap 1.png|Spider Warrior sleeping on one tile of Carpeted Flooring, part of another Set Piece.
+</gallery>
+
+
+
+es:Suelo alfombrado
+Category:Turf Items
+Category:Fuel
+Category:Flammable Objects
+Category:Structures Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects

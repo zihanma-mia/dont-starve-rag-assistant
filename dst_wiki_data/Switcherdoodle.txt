@@ -1,0 +1,132 @@
+# Switcherdoodle
+
+'''Switcherdoodles''' are 7 character-exclusive Items craftable by Webber in the Survivor Items Filter, only in ''Don't Starve Together''.
+
+In order to unlock the recipe, Webber needs to befriend the Spider type he wants to make a Switcherdoodle of.
+
+Switcherdoodles don't work if the spider type is the same as the Switcherdoodle, for example: A Warrior Switcherdoodle won't work if the Spider is already a warrior.
+
+If a hat is on the spider it will be removed after the transformation and will have to be put back on manually.
+
+They can also be eaten by any survivor (with the exception of Wurt), recovering a small amount of hunger, but also reducing their health and sanity. Webber won't receive any drawbacks from eating it, as it is monster food.
+
+Warrior Switcherdoodle
+
+|tier = Unlocked after Befriending a Spider Warrior.
+|perk = 
+|stack = 20
+|spawnCode = "mutator_warrior"
+|hpRestored = -3
+|hungerRestored = 12.5
+|sanityRestored = -10}}
+
+When fed to any type of spider it will transform it into a Spider Warrior and befriend them.
+
+
+Dangler Switcherdoodle
+
+|tier = Unlocked after Befriending a Dangling Depth Dweller.
+|perk = 
+|stack = 20
+|spawnCode = "mutator_dropper"
+|hpRestored = -3
+|hungerRestored = 12.5
+|sanityRestored = -10}}
+
+When fed to any type of spider it will transform it into a Dangling Depth Dweller and befriend them.
+
+
+Cave Switcherdoodle
+
+|tier = Unlocked after Befriending a Cave Spider.
+|perk = 
+|stack = 20
+|spawnCode = "mutator_hider"
+|hpRestored = -3
+|hungerRestored = 12.5
+|sanityRestored = -10}}
+
+When fed to any type of spider it will transform it into a Cave Spider and befriend them.
+
+
+Spitter Switcherdoodle
+
+|tier = Unlocked after Befriending a Spitter.
+|perk = 
+|stack = 20
+|spawnCode = "mutator_spitter"
+|hpRestored = -3
+|hungerRestored = 12.5
+|sanityRestored = -10}}
+
+When fed to any type of spider it will transform it into a Spitter and befriend them.
+
+
+Shatter Switcherdoodle
+
+|tier = Unlocked after Befriending a Shattered Spider.
+|perk = 
+|stack = 20
+|spawnCode = "mutator_moon"
+|hpRestored = -3
+|hungerRestored = 12.5
+|sanityRestored = -10}}
+
+When fed to any type of spider it will transform it into a Shattered Spider and befriend them.
+
+
+Nurse Switcherdoodle
+
+|tier = Unlocked after Befriending a Nurse Spider.
+|perk = 
+|stack = 20
+|spawnCode = "mutator_healer"
+|hpRestored = -3
+|hungerRestored = 12.5
+|sanityRestored = -10}}
+
+When fed to any type of spider it will transform it into a Nurse Spider and befriend them.
+
+Strider Switcherdoodle
+
+|tier = Unlocked after Befriending a Sea Strider.
+|perk = 
+|stack = 20
+|spawnCode = "mutator_water"
+|hpRestored = -3
+|hungerRestored = 12.5
+|sanityRestored = -10}}
+
+When fed to any type of spider it will transform it into a Sea Strider and befriend them.
+
+
+ Gallery
+<gallery>
+RWP 281 Spider eat Switcherdoodle animation.gif|Spider eat Switcherdoodle animation from ''Rhymes With Play'' #281.
+RWP 281 Spider eat Switcherdoodle animation concept art.gif|Spider eat Switcherdoodle concept art animation from ''Rhymes With Play'' #281.
+RWP 281 Healing Glop concept art.png|Switcherdoodle concept art from ''Rhymes With Play'' #281.
+RWP 281 Switcherdoodle concept art.png|Switcherdoodle concept art from ''Rhymes With Play'' #281.
+RWP 282 Sea Strider Switcherdoodle concept art.png|Sea Strider Switcherdoodle concept art from ''Rhymes With Play'' #282.<ref>[https://www.youtube.com/watch?v=x999t_areJ4 ''Rhymes With Play'' #282]</ref>
+RWP 282 Great Tree Root concept art.png|Sea Strider Switcherdoodle concept art from ''Rhymes With Play'' #282.
+</gallery>
+
+ Trivia
+* Switcherdoodles were introduced in the Webber Character Update as part of the character overhaul for ''Don't Starve Together''.
+*The Switcherdoodles are a portmanteau of "snickerdoodle" cookies and "switch".
+*All survivors can feed the Switcherdoodles to any type of spiders.
+*Before the the March 2022 QoL update Switcherdoodles were available under the Spider Care Tab.
+
+ References 
+
+
+
+Category:Character-Specific
+Category:Always Available
+Category:Tab Icons
+Category:Survivor Items Filter
+Category:Food
+Category:Monster Foods
+Category:Meats
+Category:Sanity Loss
+Category:Health Loss
+vi:Switcherdoodle

@@ -1,0 +1,18 @@
+# Junk Yard
+
+The '''Junk Yard''' is a Set Piece exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It usually can be found in a Forest biome. The Set Piece consists of a small area of barren Turf surrounded by Junky Fences and some Grass Tufts. Within the fences there are placed some Junk Piles, a big Teetering Junk Pile, and W.O.B.O.T. laying on the ground.
+
+10 days after defeating the Nightmare Werepig, the Scrappy Werepig can be found trapped in the Teetering Junk Pile.
+
+After Lunar Rifts have been activated, Abandoned Junk will begin to spawn periodically within the Junk Yard.
+
+  Tips 
+
+* The Junk Yard can be spawned via the Console with the following code:<br><pre>require("debugcommands");d_spawnlayout("junk_yard")</pre>However, the fences will not spawn unless reloading the world or rollback the following day.
+
+  Trivia 
+
+* The Junk Yard was introduced in the ''Scrappy Scavengers'' update.
+
+Category:Naturally Spawning Objects
+Category:From Beyond

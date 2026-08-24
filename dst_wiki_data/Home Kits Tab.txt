@@ -1,0 +1,45 @@
+# Home Kits Tab
+
+thumb|104x104px|Tab Icon.
+The '''Home Kits Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Home Kits Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px 32px<br>Cottage Kit || 32px|link=Oinc×10 || ''"A comfortable cozy facade."''<br>Cottage Kit can be used to "renovate" Slanty Shanty into Cozy Cottage. || player_house_cottage_craft
+|-
+|colspan="4"| 
+|-
+| 32px 32px<br>Villa Kit || 32px|link=Oinc×30 || ''"A towering elegant surface."''<br>Villa Kit can be used to "renovate" Slanty Shanty into Glorious Villa. || player_house_villa_craft
+|-
+|colspan="4"| 
+|-
+| 32px 32px<br>Tudor Home Kit || 32px|link=Oinc×10 || ''"The beauty of the middle ages."''<br>Tudor Home Kit can be used to "renovate" Slanty Shanty into Tudor Home. || player_house_tudor_craft
+|-
+|colspan="4"| 
+|-
+| 32px 32px<br>Manor Kit || 32px|link=Oinc×30 || ''"Ominously comfortable."''<br>Manor Kit can be used to "renovate" Slanty Shanty into Impressive Manor. || player_house_manor_craft
+|-
+|colspan="4"| 
+|-
+| 32px 32px<br>Gothic Home Kit || 32px|link=Oinc×10 || ''"Bats sold seperately."''<br>Gothic Home Kit can be used to "renovate" Slanty Shanty into Gothic Home. || player_house_gothic_craft
+|-
+|colspan="4"| 
+|-
+| 32px 32px<br>Brick Home Kit || 32px|link=Oinc×10 || ''"Proven better than wood and hay."''<br>Brick Home Kit can be used to "renovate" Slanty Shanty into Brick Home. || player_house_brick_craft
+|-
+|colspan="4"| 
+|-
+| 32px 32px<br>Turreted Home Kit || 32px|link=Oinc×10 || ''"Practical? Maybe. Cool? Probably."''<br>Turreted Home Kit can be used to "renovate" Slanty Shanty into Turreted Home. || player_house_turret_craft
+|-
+|colspan="4"| 
+|}
+
+Category:Crafting Tabs

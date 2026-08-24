@@ -1,0 +1,19 @@
+# Pearl's Pearl
+
+'''Pearl's Pearl''' is an item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be obtained from the Crabby Hermit by following her questline.
+
+Its main purpose is to be socketed into the Crab King for the boss fight. Socketing the pearl buffs the Crab King significantly, but it makes the King drop the Inactive Celestial Tribute. When the Crab King is defeated, Pearl's Pearl turns into a '''Cracked Pearl'''.
+
+
+Cracked Pearl
+
+
+The '''Cracked Pearl''' is the second form of Pearl's Pearl, and can only be retrieved from the Crab King after it is defeated. It can be given back to the Crabby Hermit for extra dialogue.
+
+ Trivia
+* The Pearl's Pearl and the Cracked Pearl were introduced in the ''She Sells Sea Shells'' update.
+
+
+vi:Pearl's Pearl
+Category:Return of Them
+Category:Boss Dropped Items

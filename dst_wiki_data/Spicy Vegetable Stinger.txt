@@ -1,0 +1,67 @@
+# Spicy Vegetable Stinger
+
+|inventoryImage2 = Spicy Vegetable Stinger (Pig Fiesta).png
+|inventoryImage2Name = Pig Fiesta ()
+|inventoryImage3 = Vegetable Stinger.png
+|inventoryImage3Name = Default 
+|stack          = 40
+|hpRestored     = 3
+|hungerRestored = 25<br>40 ()
+|sanityRestored = 33
+|spoil          = 15 days
+|priority       = 15
+|cooktime       = 10 sec
+|spawnCode      = "spicyvegstinger"<br>"vegstinger"
+}}
+
+'''Spicy Vegetable Stinger''' is a Vegetable Food Item introduced in the ''Hamlet'' DLC. It can be cooked in the Crock Pot by adding either a Radish/Asparagus, an Ice, and 1.5 additional vegetables (total vegetable value of the recipe = 2.5 including Radish/Asparagus). It takes 10 seconds to cook and 15 Days to spoil. Because it requires 4 ingredients to make, there cannot be fillers.
+
+When consumed, it restores 3 , 25  and 33 .
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Spicy Vegetable Stinger is replaced by '''Vegetable Stinger'''. It requires either a Toma Root or Asparagus, an Ice, and 1.5 additional vegetables. Its color is a little lighter. It is Winona's favorite food, making it restore an additional 15 points of hunger for a total of 40 hunger for her.
+
+  Prerequisites 
+
+* Requires: link=Asparagus or link=Radish or link=Toma Root
+* Requires: link=Ice
+* Requires: link=Vegetables
+* Excludes: link=Meats
+* Excludes: link=Eggs
+* Excludes: link=Inedible
+
+  Recipe 
+
+
+
+
+
+ Examples 
+
+
+
+
+
+
+
+  Tips 
+
+* If one does not have a reliable source of honey, this can be a reliable means for recovering sanity. However, the ingredients required can provide more hunger when cooked individually, so it's a trade-off one should consider when planning their diet. 
+* In ''Don't Starve Together'', if you have an Onion and a Toma Root, you should consider making Salsa Fresca instead of this dish, as it requires 0.5 less vegetable value, while having the same benefits.   
+
+  Trivia 
+
+* During the Pig Fiesta event in ''Hamlet'', Spicy Vegetable Stinger takes on a more festive appearance.
+* Vegetable Stinger was introduced to ''Don't Starve Together'' in the Warly Character Update.
+
+
+
+__NOTOC__
+vi:Nước Ép Rau Củ Cay
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects

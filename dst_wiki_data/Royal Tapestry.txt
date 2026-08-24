@@ -1,0 +1,38 @@
+# Royal Tapestry
+
+}}
+
+The '''Royal Tapestry''' is a Structure exclusive to ''Don't Starve Together''. It is obtained by upgrading a DIY Royalty Kit with 20 Kelp Fronds, 10 Pig Skins and 15 Beefalo Wools.
+
+A normal Merm passing close to the Royal Tapestry will sit on it. The player has to feed the Merm with a total of 50  to obtain a King of the Merms.
+
+ DIY Royalty Kit 
+ 
+|ingredient1 = Boards
+|multiplier1 = 5
+|ingredient2 = Rope
+|multiplier2 = 5 ()
+|spawnCode = "mermthrone_construction"}}
+
+The '''DIY Royalty Kit''' is a Structure exclusive to Wurt in ''Don't Starve Together''. It requires 5 Boards and 5 Ropes to craft. It can be placed on Marsh Turf. The structure can be upgraded to a Royal Tapestry.
+
+
+ Trivia
+* Wendy's quote for a completed unoccupied tapestry is a reference to the Aesop Fable "[https://en.wikipedia.org/wiki/The_Frogs_Who_Desired_a_King The Frogs Who Desired A King]".
+*Characters have quotes for a Merm sitting on the Royal Tapestry:
+
+
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Merm_Become_King.jpg|A Merm's sitting on a Royal Tapestry.
+DIY Royalty Kit Burnt.png|Burnt DIY Royalty Kit.
+Royal Tapestry Burnt.png|Burnt Royal Tapestry.
+</gallery>
+
+
+__NOTOC__
+Category:Structures Tab
+Category:Character-Specific
+Category:Survivor Items Filter
+vi:Royal Tapestry

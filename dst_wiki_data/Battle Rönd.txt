@@ -1,0 +1,28 @@
+# Battle Rönd
+
+|filter =  
+|craftingInfo = (only craftable by )
+|damage = 51
+|protection = 85%
+|durability = 420 hp (on protection)<br>494true hp (on protection)<br>140 uses (on attack)
+|perk = Can also be used as a weapon.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "wathgrithr_shield"
+}}
+
+The '''Battle Rönd''' is a Weapon and wearable hand slot Armor exclusive to ''Don't Starve Together''. It can only be crafted by Wigfrid after unlocking the Battle Rönd Skill and needs 4 Gold Nuggets and 3 Beefalo Wool to craft.
+
+It has a durability of 420 and absorbs 85% of all physical Damage. It will lose 3 durability each time when used on attack, dealing 51 Damage.
+
+The Battle Rönd can be used to block attacks from an angle of 178°, giving Wigfrid 100% protection for 1 second on activation. It needs 10 seconds to be able to block again. On equip this cooldown lasts 2 seconds.
+<hr>
+  Skill Upgrades 
+
+When Battle Rönd Enhancement I is unlocked, the duration of the Battle Rönd's ability to block attacks is increased to 2.5 seconds.
+
+When Battle Rönd Enhancement II is unlocked, when blocking an attack with the Battle Rönd, the next attack within 5 seconds will deal +15-30 damage based on the damage blocked.
+
+  Trivia 
+
+* The Battle Rönd was introduced in the ''Skill Spotlight: Wigfrid & Willow'' update.

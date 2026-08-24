@@ -1,0 +1,30 @@
+# Napsack
+
+|tier = 11
+|stack = 20
+|damage = 0
+|spawnCode = "sleepbomb"}}
+
+The '''Napsack''' is a Weapons Filter Item exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. To prototype it, players need its Rare Blueprint, which is dropped by the Misery Toadstool. Four Napsacks can be crafted using a Shroom Skin and a Poisoned Canary.
+
+Napsacks can be thrown, similar to Water Balloons, to create a sleep cloud, causing all nearby Mobs to go to sleep for a maximum of 20 seconds.
+
+  Tips 
+* Napsacks can be used to duplicate Shroom Skin by using a Deconstruction Staff, since four Napsacks are made each batch. Since Green Gems are renewable through Tumbleweeds, Dragonfly and Ruins regeneration, this can be used to mass-produce Shroom Skins from at least one skin.
+
+ Trivia
+* "Napsack" is a portmanteau of the words "nap" and "knapsack".
+* The Napsack was added in an unnamed Bonus Update after the completion of ''A New Reign''.
+* A "Knapsack" (or "Napsack") is a sack-like strapped carry-on, similar to a backpack.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+wilson_napsack.png|Wilson holding a Napsack.
+napsack_throwing_new.gif|Wilson tossing a Napsack, causing the targets to fall asleep.
+</gallery>
+
+
+Vi:Napsack
+Category:Weapons Filter
+Category:A New Reign
+Category:Equipable Items

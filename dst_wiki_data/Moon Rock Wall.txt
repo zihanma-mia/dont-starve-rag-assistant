@@ -1,0 +1,29 @@
+# Moon Rock Wall
+
+|tier = 2
+|spawnCode = "wall_moonrock_item"
+|stack = 20}}
+
+
+The '''Moon Rock Wall''' is a type of wall exclusive to ''Don't Starve Together''. With 600 maximum, Moon Rock Walls' health is between those of Stone and Thulecite walls.
+
+Unlike most other walls, they are built from unrefined Moon Rocks, costing 1 per segment. As hammering or smashing a segment at 50% health will only drop 1 moon rock, it's not possible to rebuild walls without cost in the raw material, as it is for Stone and Thulecite walls. It is also more economical to repair/build up these walls with Moon Rocks (40 HP per rock, 120 for 3 rocks), instead of wall pieces (100 HP per item).
+
+Moon Rock Walls provide 2 perks, affecting how players can hammer, and attack them.
+
+It takes 25 hits to tear down each segment with a Hammer, compared to 3 hits for all other walls. With a brand new hammer, only 3 pieces of Moon Rock Wall can be deconstructed before it breaks. Because of this, they can serve as a wall for other players as well as mobs. When attacked by a player, the wall takes only 75% of the player's damage output. Damage taken from mobs is unaffected.
+
+
+ Trivia
+thumb|Old Moonrock Wall icon.
+*In the ''A Little Fixer Upper'' update, the textures for Moon Rocks and all related items were updated.
+
+ Gallery
+<gallery captionalign="center">
+Moonrockwall.PNG|The 5 tiers of a Moon Rock Wall.
+Moon Rock Walls.png|Old Moon Rock items beside some Moon Rock Walls.
+Wallmoonrock.png|Moon Rock Walls' old texture.
+</gallery>
+
+
+vi:Moon Rock Wall

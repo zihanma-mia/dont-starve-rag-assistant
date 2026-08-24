@@ -1,0 +1,44 @@
+# Veggie Burger
+
+'''Veggie Burger''' is a Meat Food Item exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates. It is cooked in the Crock Pot by combining 1 Leafy Meat, 1 Onion and Vegetables with a value of at least 1.0. It takes 40 seconds to cook and 6 Days to Spoil.
+
+When consumed, it restores 30 , 37.5  and 33 .
+
+Despite being a "Veggie Burger", it is actually considered as a meat item, thus, it is passable as food for Wigfrid. However, Wurt will still refuse to eat it.
+
+  Prerequisites 
+
+* Requires: link=Leafy Meat
+* Requires: link=Onions
+* Requires: link=Vegetables
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+  Tips 
+
+* If one has a Lureplant farm and a reliable way of obtaining Onions, Veggie Burgers can be a solid balanced food option. However, Beefy Greens might be preferable for health and hunger while Jelly Salad provides more sanity.
+
+  Trivia 
+
+* The Veggie Burger was introduced in the ''Troubled Waters'' update.
+
+
+
+vi:Bánh Mì Kẹp Rau
+Category:Return of Them
+Category:Crock Pot Recipes
+Category:Meats
+Category:Food
+Category:Flammable Objects
+Category:Healing
+Category:Perishables
+Category:Sanity Boost
+__NOTOC__

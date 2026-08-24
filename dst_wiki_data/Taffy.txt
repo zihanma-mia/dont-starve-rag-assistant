@@ -1,0 +1,70 @@
+# Taffy
+
+()
+|hungerRestored = 25<br>40 ()
+|sanityRestored = 15
+|cooktime       = 40 sec
+|priority       = 10
+|spawnCode      = "taffy"
+}}
+
+'''Taffy''' is a Food Item cooked in the Crock Pot by adding 3.0 units of Sweetener. It takes 40 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 25  and 15  at the cost of 3 .
+
+Adding any Meats will result in Honey Nuggets, unless 3 Honeycombs are used, which will then result in Meatballs. Adding 1 Pumpkin may result in Pumpkin Cookies.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together,'' Taffy's food type is labelled under "Goodies", thus Wigfrid can eat it. It is also Wanda's Favorite Food and will restore an extra 15  and not incur a Health penalty when consumed.
+
+  Prerequisites 
+
+* Requires: link=Sweetener
+* Excludes: link=Meats
+
+  Recipe 
+
+
+
+ Examples 
+
+ A recipe for taffy that extenuates as much hunger value as possible.
+}}
+
+
+
+
+
+
+  Usage 
+
+
+
+
+  Tips 
+
+* For players who have a reliable source of Honey, Taffy can be a viable method for boosting Sanity, as the Health penalty from it can be negated by eating a Honey. With 4 Honey and 1 Twig, the player can restore a total of 0 , 34 , and 15  in this way.
+
+  Trivia 
+
+* Taffy was added in the ''Insanity!'' update.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Insanity!.jpg|Taffy as seen in the poster for the ''Insanity!'' update.
+</gallery>
+
+
+
+__NOTOC__
+ru:Ириска
+fr:Bonbon
+vi:Taffy
+Category:Crock Pot Recipes
+Category:Food
+Category:Flammable Objects
+Category:Perishables
+Category:Sanity Boost
+Category:Health Loss

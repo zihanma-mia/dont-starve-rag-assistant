@@ -1,0 +1,79 @@
+# Snakeskin Jacket
+
+<br>×2 ×2 ×2 
+|stack = Does not stack
+|tab = Dress
+|tier = 1
+|durability = 8 Days
+|waterResistance = 90% resistance
+|freezingResistance = 60
+|perk=Protects from Rain and Lightning.<br>Delays freezing in Winter.<br>Protects from Jellyfish electrocution.
+|droppedBy =  
+|spawnCode="armor_snakeskin"
+|description = Stay dry and leathery.}}
+
+The '''Snakeskin Jacket''' is a craftable Dress Item introduced in the ''Shipwrecked''. It is the DLC's version of the Rain Coat. It requires 2 Snakeskins, 2 Vines, and 2 Bone Shards to craft and a Science Machine to prototype. The Sewing Kit repairs 62.5% of its durability.
+
+When worn during Rain, it protects against Wetness gain by 90%. Additionally, it insulates the player against Lightning strikes and the electric shocks of Jellyfish. It is also a ''tier 1'' warm clothing, increasing the time a character can be without a fire during the Winter before Freezing. It has an insulation factor of 60, the same as the Rabbit Earmuffs.
+
+ Hamlet
+The Snakeskin Jacket is also included in the ''Hamlet'' DLC, however, it has a very different appearance as Snakeskin is obtained from Vipers. It is especially useful by offering protection against Lightning strikes produced by Thunderbirds. 
+
+ Trivia
+* Based on character examination quotes, the Snakeskin Jacket seems to have the same consistency of a leather jacket, explaining its mild insulation and high wetness protection.
+* The jacket appears to be sleeveless, as the characters appear to have their arms in the back, and the item itself has no sleeves.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Snakeskin Jacket Wilson.png|Wilson wearing a Snakeskin Jacket.
+Snakeskin Jacket Willow.png|Willow wearing a Snakeskin Jacket.
+Snakeskin Jacket Wolfgang.png|Wolfgang wearing a Snakeskin Jacket.
+Snakeskin Jacket Wendy.png|Wendy wearing a Snakeskin Jacket.
+Snakeskin Jacket WX-78.png|WX-78 wearing a Snakeskin Jacket.
+Snakeskin Jacket Wickerbottom.png|Wickerbottom wearing a Snakeskin Jacket.
+Snakeskin Jacket Woodie.png|Woodie wearing a Snakeskin Jacket.
+Snakeskin Jacket Wes.png|Wes wearing a Snakeskin Jacket.
+Snakeskin Jacket Maxwell.png|Maxwell wearing a Snakeskin Jacket.
+Snakeskin Jacket Wagstaff.png|Wagstaff wearing a Snakeskin Jacket.
+Snakeskin Jacket Wigfrid.png|Wigfrid wearing a Snakeskin Jacket.
+Snakeskin Jacket Webber.png|Webber wearing a Snakeskin Jacket.
+Snakeskin Jacket Walani.png|Walani wearing a Snakeskin Jacket.
+Snakeskin Jacket Warly.png|Warly wearing a Snakeskin Jacket.
+Snakeskin Jacket Wilbur.png|Wilbur wearing a Snakeskin Jacket.
+Snakeskin Jacket Woodlegs.png|Woodlegs wearing a Snakeskin Jacket.
+Snakeskin Jacket Wilba.png|Wilba wearing a Snakeskin Jacket.
+Snakeskin Jacket Wormwood.png|Wormwood wearing a Snakeskin Jacket.
+Snakeskin Jacket Wheeler.png|Wheeler wearing a Snakeskin Jacket.
+</gallery>
+
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Snakeskin Jacket Hamlet Wilson.png|Wilson wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Willow.png|Willow wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Wolfgang.png|Wolfgang wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Wendy.png|Wendy wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet WX-78.png|WX-78 wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Wickerbottom.png|Wickerbottom wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Woodie.png|Woodie wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Wes.png|Wes wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Maxwell.png|Maxwell wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Wagstaff.png|Wagstaff wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Wigfrid.png|Wigfrid wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Webber.png|Webber wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Walani.png|Walani wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Warly.png|Warly wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Wilbur.png|Wilbur wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Woodlegs.png|Woodlegs wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Wilba.png|Wilba wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Wormwood.png|Wormwood wearing the Hamlet version of the Snakeskin Jacket.
+Snakeskin Jacket Hamlet Wheeler.png|Wheeler wearing the Hamlet version of the Snakeskin Jacket.
+</gallery>
+
+
+
+vi:Áo Khoác Da Rắn
+Category:Shipwrecked
+Category:Equipable Items
+Category:Limited use
+Category:Dress Tab
+Category:Water Resistant
+Category:Shock Resistant

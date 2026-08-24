@@ -1,0 +1,23 @@
+# Wild Plains Turf
+
+)
+|burnTime = 90/45 sec
+|stack = 20
+|spawnCode = "turf_plains"}}
+
+
+'''Wild Plains Turf''' is a Turf Item exclusive to the ''Hamlet'' DLC. It can be obtained by digging up Wild Plains tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as Fuel.
+
+When placed on the Surface World covering a large enough area, Redbirds, Crows and Kingfishers are the only Birds that will spawn and land on these turfs. In the ''Shipwrecked'' DLC, Puddles will spawn on this turf.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Wild Plains Turf Texture.png|Wild Plains Turf texture.
+</gallery>
+
+
+vi:Wild Plains Turf
+Category:Fuel
+Category:Non-Renewable
+Category:Flammable Objects
+Category:Naturally Spawning Objects

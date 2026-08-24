@@ -1,0 +1,18 @@
+# Tree Tapping Kit
+
+alt=Using Tree Tapping Kit|thumb|Using Tree Tapping Kit
+The Tree Tapping Kit is an item added in The Gorge. Used to extract sap from sugarwood tree.
+
+It can be purchased from Pipton in Memorial Park for 3 Old Coins (for Wes, two). The set contains 3 buckets for collecting sap.
+
+You need to hang the bucket on one of the sugarwood tree in Memorial Park. Refills in 2 minutes.If the sap is not collected in time, it will deteriorate, and the tree will be struck by the plague and will no longer produce sap.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Tapped Sugarwood Trees.png|Some tapped Sugarwood Trees.
+Tapped Sugarwood Tree infested.png|An infested Sugarwood Tree producing Ruined Sap.
+Sugarwood Tree Tapped.png|A Sugarwood Tree that has been tapped with a Tree Tapping Kit.
+Sugarwood Tree Tapped Full.png|A tapped Sugarwood Tree that is ready to be harvested.
+Sugarwood Tree Infested.png|A tapped Sugarwood Tree that has become infested.
+Sugarwood Tree Wounded.png|An infested Sugarwood Tree.
+</gallery>

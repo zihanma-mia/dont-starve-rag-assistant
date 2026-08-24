@@ -1,0 +1,29 @@
+# Jungle Tree
+
+|resources =    
+|renew = Yes
+|spawns =  
+|biome = Jungle
+|spawnCode = "jungletree"
+}}
+
+'''Jungle Trees''' are a type of Tree found only in the Jungle biome in the ''Shipwrecked'' DLC. They are by far the largest trees. When chopped down they yield Logs and Jungle Tree Seeds. Chopping any size Jungle Tree has a 50% chance of trying to spawn Snakes. While there is a chance to get no snakes, a maximum of 1 to 3 Snakes can be spawned depending on the size of the Tree. After Day 3 Poison Snakes can be encountered this way. If the medium-sized and fully grown Jungle Trees didn't try to spawn Snakes (even if no Snakes were actually spawned), they will spawn a Food item. This food item for medium-sized Jungle Trees is always an Egg, while fully grown Jungle Trees drop either Eggs or Bananas with equal likelihood. Like most trees, the player may use a Shovel to dig up the stump to obtain an extra Log.
+
+ }} Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Jungle Tree Stump.png|A Jungle Tree stump.
+Jungle Tree Burnt.png|A burnt Jungle Tree.
+Jungle Tree Sapling.png|A Jungle Tree sapling.
+</gallery>
+
+
+
+ru: Дерево джунглей
+Category:Plants
+Category:Trees
+Category:Flammable Objects
+Category:Resources
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Naturally Spawning Objects

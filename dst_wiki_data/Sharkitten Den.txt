@@ -1,0 +1,25 @@
+# Sharkitten Den
+
+The '''Sharkitten Den''' is a naturally occuring Structure in the ''Shipwrecked'' DLC, that spawns at most 4 Sharkittens in the same time every 5 days during Monsoon Season. It cannot be destroyed and appears as a large Sandy Pile any other time of the year.
+
+If a Sharkitten is attacked while near the Den, it will retreat to it. Sharkittens also retreat to the Den at dusk. In addition, if the Tiger Shark is alive, it will fall from the sky and appear to defend its kittens. The Tiger Shark will be hostile towards anything getting close to the Den.
+
+ Bugs
+* Sharkittens may continue to spawn from the Den even if Monsoon Season has already ended.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Sharkitten den.jpg|A closed Sharkitten Den in the moonlight.
+Sandypilescreenshot.png|Walani next to an inactive Sharkitten Den.
+SharKittens GatheringDM.png|A Sharkitten Den with multiple Sharkittens surrounding it.
+Sharkitten den dormant.png|The inactive state of a Sharkitten Den.
+File:Sharkitten Wrong Season.png|A bugged Sharkitten Den spawning Sharkittens during Hurricane Season.
+</gallery>
+
+
+Category:Structures
+Category:Mob Spawning Entities
+Category:Non-Flammable
+Category:Indestructible Object
+Category:Naturally Spawning Objects
+Category:Mob Housing

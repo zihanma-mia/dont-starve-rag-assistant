@@ -1,0 +1,30 @@
+# Compost
+
+|droppedBy= 
+|hpRestored = 8 over 8 sec ()
+|compost = +24
+|growthFormula = 0
+|manure = 0
+|perk = Fertilize Farm
+|stack = 20
+|dst = 1
+|spawnCode = "compost"
+}}
+
+'''Compost''' is an item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is produced by a Composting Bin.
+
+  Usage 
+
+Compost can be used on Farm Soil Turf to add Nutrients to it (+24 Compost).
+
+Wormwood can use Compost to restore 1 /sec over 8 seconds for a total of 8 .
+
+  Trivia 
+
+* Compost was added in the ''Reap What You Sow'' update.
+
+
+vi:Compost
+ru:Компост
+Category:Return of Them
+Category:Fertilizer

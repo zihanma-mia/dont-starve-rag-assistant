@@ -1,0 +1,147 @@
+# Boulder
+
+'''Boulders''' are large rocks commonly found in Savannas and Rockylands, although they may appear anywhere in the world. Their main purpose is to provide Rocks when mined. Additionally, Boulders may also provide Flint, Gold Nuggets, and Nitre. Boulders do not respawn; however, Rocks, Flint, Gold Nuggets, and Nitre are renewable resources because they can be found after Earthquakes while underground.
+
+ Mining
+Most kinds of Boulders can be mined using the Pickaxe, Opulent Pickaxe, or Pick/Axe. To do this, click the tool on the Boulder or equip it from the inventory by right-clicking. Once the character has begun to swing the tool at the Boulder, either the LMB or Spacebar must be held or continuously clicked to continue mining.
+
+It takes 6 strikes to mine a Boulder with a Pickaxe and Opulent Pickaxe, and 5 with the Pick/Axe. It depletes a normal Pickaxe's durability by 18%, Opulent Pickaxe's by 4.5%, and Pick/Axe's by 4%.
+
+Boulder (Rock)
+    
+|resources = &times;3 &times;1.6 &times;1.25
+|spawnCode = "rock1"
+|renew = No (Yes 24px|link=Don't Starve Together )
+|biome = Savanna, Rockyland}}
+
+'''Boulders''' are large rocks commonly found in Savannas and Rockylands, although they may appear anywhere in the world. Their main purpose is to provide Rocks when mined, which can be used to build a number of objects/structures. A single Boulder will drop 3 Rocks, 1 Flint plus a 60% chance to get 1 extra and 1 Nitre plus a 25% to get 1 extra.
+
+
+
+Boulder (Gold Vein)
+    
+|resources = &times;3 &times;1.6 &times;1.25
+|spawnCode = "rock2"
+|renew = No
+|biome = Forest, Rockyland}}'''Boulders''' also called Gold Vein are large rocks commonly found in Forests and Rockylands, although they may appear anywhere in the world. They will drop 3 Rocks, 1 Flint plus a 60% chance to get 1 extra and 1 Gold Nugget plus a 25% to get 1 extra.
+
+
+
+
+
+Boulder (Flintless)
+    
+|resources = &times;4.6
+|spawnCode = "rock_flintless"
+|renew = No
+|biome = Desert}}Flintless '''Boulder''' are commonly found in the Desert.
+
+
+
+They will drop 4 Rocks plus a 60% chance to get 1 extra.
+
+
+
+ Charcoal Boulder
+    
+|resources = &times;2-5 &times;0.5
+|spawnCode = "rock_charcoal"
+|renew = Yes
+|biome = Volcano}}
+
+The '''Charcoal Boulder''' is introduced in the ''Shipwrecked'' DLC. It can be found on the Volcano. Charcoal Boulders are renewable, after they are destroyed, a new one has a chance to spawn at the same location during Dry Season.
+
+They provide 2 Charcoals plus a 50% chance to get one extra plus two 25% chance to get one extra and 1 Flint with a 50% chance when mined.
+
+
+
+ Obsidian Boulder
+   
+|resources = &times;2-5
+|spawnCode = "rock_obsidian"
+|renew = Yes
+|biome = Volcano}}
+
+The '''Obsidian Boulder''' is introduced in the ''Shipwrecked'' DLC. It cannot be mined with a Pickaxe, but only be destroyed with Explosives or Weather Pain. It takes 6 Slurtle Slime (dropped in individual stacks), a single Gunpowder, a single Coconade/Obsidian Coconade, a single Dragoon Egg summoned by the Volcano Staff or the Joy of Volcanology to break an Obsidian Boulder. Obsidian Boulders provide Obsidian when destroyed. Obsidian Boulders are renewable; a new one has a chance to spawn at the same location during Dry Season.
+
+They are guaranteed to provide 2 Obsidian and have a 50% chance to give one extra, plus two additional 25% chances for another one or two more.
+
+
+
+ Crumbling Carved Stone
+    
+|resources =   
+|spawnCode = "pig_ruins_artichoke"
+|renew = No
+|biome = Deep Rainforest}}
+
+In the ''Hamlet'' DLC, a new boulder type is introduced in the form of an ancient carving of an artichoke. It can be found uncommonly in and around the Deep Rainforest and can be mined to produce Rocks, Flint and Gold Dust.
+
+  Basalt Eruptions 
+Basalt Eruptions that are spawned by Large Iron Hulk can be mined to produce Rocks and Flint.
+
+ Boulder (Meteor)
+    
+|resources = &times;1 &times;1 &times;2.9
+|spawnCode = "rock_moon"
+|renew = Yes
+|biome = Rockyland}}
+
+The '''Meteor Boulder''' has a rare chance to drop during a Meteor Shower, providing Rocks, Flint and Moon Rocks.
+
+They provide 1 Rocks, 1 Flint and 2 Moon Rock plus a 60% to get one extra and a 30% chance to get one extra.
+
+
+
+ Suspicious Boulder
+    
+|resources =  &times;1 &times;1 &times;3.3
+|spawnCode = "rock_moon_shell"
+|renew = No
+|biome = Rockyland}}During a meteor shower, a special Smooth Meteor Boulder will have a chance of falling which is differentiated from regular Meteor Boulders by its round shape. Only one of this kind of boulder can be found, as it can be mined to produce the Celestial Orb.
+
+It drops the Celestial Orb, 1 Rocks, 1 Flint and 3 Moon Rock plus a 30% chance to get one extra when mined.
+
+
+
+ Trivia
+* Meteor Boulders are considered to be part of ''A New Reign'', even though they were introduced before the official start of the beta branch.
+* In the ''A Little Fixer Upper'' update, the textures for Moon Rocks, Meteor Boulders and all related items were updated.
+* Icons for Gold Vein Boulders were added to the base game in version 345820.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+boulder 2 stages.png|Boulder mining stages (variation 1).
+boulder 1 stages.png|Boulder mining stages (variation 2).
+Boulder3.png|Boulder mining stages (variation 3).
+Boulders variation.jpg|Three smooth Boulders, two of which are darker gray.
+Tallbird town.png|A Set Piece featuring numerous Boulders, along with Tallbirds and Tallbird Nests.
+Rocky Map.png|Rockyland biome on a Map which has many Boulders.
+Boulder map icons.png|Two different Boulder Map icons: smooth and flintless.
+Mounds.png|Gold-veined, smooth, and flintless Boulders surrounded by Hound Mounds in a Set Piece from the ''Reign of Giants'' DLC.
+Mining Moon Rocks.png|A Meteor Boulder next to some Moon Rocks.
+rock05-0.png|Meteor Boulder mining stage 1.
+rock05-1.png|Meteor Boulder mining stage 2.
+rock05-2.png|Meteor Boulder mining stage 3.
+Moon Rock Meteor.png|The old texture of the Meteor Boulder.
+Moonrock_boulder1.png|The old texture of the Meteor Boulder at mining stage 1.
+Moonrock_boulder2.png|The old texture of the Meteor Boulder at mining stage 2.
+Map Icon Moonrock Boulder Outdated.png|The old Map Icon for Meteor Boulders.
+Rock charcoal stages.png|Charcoal Rock stage variations.
+It's not a rock.png|Flintless Boulder as seen in the poster for the ''It's not a rock!'' update.
+
+Boulder emoji from official Klei Discord server.png|Unused Boulder emoji from official Klei Discord server
+Boulder(Meteor) old version.png|Old version of Boulder(Meteor)
+Old Variation of Boulder texture.png|Old Variation of Boulder texture
+</gallery>
+
+
+ru:Валун
+vi:Boulder
+fr:Rocher
+zh:巨礫
+Category:Mineable Objects
+Category:Naturally Spawning Objects
+Category:Resources
+Category:Non-Renewable
+Category:A New Reign

@@ -1,0 +1,75 @@
+# Swinesbury Mineral Exchange
+
+The '''Swinesbury Mineral Exchange''' is a naturally spawning Pig Shop Structure exclusive to the ''Hamlet'' DLC. It is found in Swinesbury Pig City and sells a variety of Minerals to the player. It also allows the exchange of Oincs.
+
+If the player obtains the Key to the City, the Swinesbury Mineral Exchange also becomes craftable in the City Planning Tab using four Cut Stone, two Gold Nuggets and four Pig Skins.
+
+32px Interior
+Upon entering the Swinesbury Mineral Exchange, the player will find a variety of Items that are sold in exchange for Oincs. A Banker Pig clerk works at the desk.
+
+The following items can be found on displays in the center of the bank which will be restocked by the clerk:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="50%" | Name
+! width="25%" | 
+|-
+|
+|Centapiece Oinc
+|'''100'''
+|-
+|
+|Tenpiece Oinc
+|'''10'''
+|-
+|
+|Gold Nugget
+|'''10'''
+|}
+
+Additionally, the following items can be bought from shelves which will not be restocked by the clerk:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="30%" | Name
+! width="20%" | 
+! width="25%" | Amount
+|-
+|
+|Charcoal
+|'''1'''
+|'''2'''
+|-
+|
+|Flint
+|'''1'''
+|'''2'''
+|-
+|
+|Nitre
+|'''1'''
+|'''2'''
+|-
+|
+|Rocks
+|'''1'''
+|'''6'''
+|}
+
+ Trivia
+* Swinesbury Mineral Exchange was added in the ''Aporkalypse'' update.
+*By placing a single Oinc at both sides of the bottom right stanchion, it is possible to easily kill the bank teller and steal everything except the items at the bottom right display cabinet. Be sure to buy all three before performing your bank heist!
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Swinesbury Mineral Exchange interior.png|The interior of Swinesbury Mineral Exchange.
+</gallery>
+
+
+vi:Sàn Giao Dịch Khoáng Sản
+Category:City Planning Tab
+Category:Interiors
+Category:Mob Spawning Entities
+Category:Naturally Spawning Objects
+Category:Mob Housing
+Category:Flammable Objects

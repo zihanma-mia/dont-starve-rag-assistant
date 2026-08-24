@@ -1,0 +1,71 @@
+# Ancient Gateway
+
+(after fixed)
+}}
+<tabber>
+|-|Off=
+
+|-|Charging=
+
+|-|On=
+
+|-|Destabilizing=
+
+|-|Cooldown=
+
+</tabber>
+The '''Ancient Gateway''' is an Indestructible Structure exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It is located in the middle of the Atrium Biome.
+
+Its only use is to have an Ancient Key be placed in its socket, making the Atrium's Nightmare Cycle be locked at the peak state. It can be removed again, unlocking the Cycle from its peak. If a fully-constructed Odd Skeleton is revived near an activated Ancient Gateway, the fight against the Ancient Fuelweaver will begin. The Ancient Fuelweaver can deactivate the Atrium's Nightmare Cycle by removing the Ancient Key (if no players are in battle). If the Ancient Fuelweaver is killed it will trigger an explosion that will activate after three minutes, renewing the Ruins. Twenty days later, the Gateway will accept the Ancient Key to be placed again.
+
+After the Ancient Fuelweaver is killed, a beckoning hand will spawn, prompting the player to give it 5 Dreadstone. When given the Dreadstone, Charlie will appear and fix the Ancient Gateway, activating the Shadow Rift Cycle.
+
+In a lore sense, the Ancient Gateway acts as a portal to what are known as Gate Realms. These Gate Realms were the settings for special limited-time Events.
+
+  The Forge 
+
+
+In ''The Forge'' event, the players spawn in a plume of flames via the '''Molten Gateway''' into the Forge Gate Realm. Players must win against the minions of Battlemaster Pugna in order to activate the Gateway with the Ancient Key and leave this Gate Realm. The Molten Gateway is technically a separate structure sharing the same name as the one located in the Atrium. It currently has no other function, but the game files reveal that it also has an active state, which might be used in later versions of the event.
+
+  The Gorge 
+
+
+In ''The Gorge'' event, the players spawn in a gush of water via the '''Mossy Gateway''' into the Gorge Gate Realm. Chronologically, this event takes place directly after The Forge, meaning that entering the Molten Gateway took the characters straight to this dimension. Players must cook food to satisfy the Gnaw and gain three of the Gnaw's Favors, which are used to charge the Ancient Key and thus open the Mossy Gateway. The Mossy Gateway is technically a separate structure sharing the same name as the one located in the Atrium.
+
+  Trivia 
+
+* The Ancient Gateway was introduced in the ''Heart of the Ruins'' update.
+* When first released, the Ancient Gateway had black and yellow caution tape all over it, to signalize it was still a work in progress feature. During this time, various Items were able to be placed in, such as the Iridescent Gem. Picking it back out always produced an Ancient Key. When examining an Ancient Gateway with a key inserted, the player character said: "The lights reveal ancient text: Come Back Next Update."
+* The Gateway is featured in the ''What Lies Beyond?'' video clip, for a brief moment revealing a silhouette of Winona before her official reveal.
+* The Ancient Gateway located in the Ruins area of the Constant is also called the Atrium Gate.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+20170325171350_1.jpg|The Gateway exploding.
+20170325171747_1.jpg|After the explosions.
+Gateway explosion.jpg|The Gateway after the Ancient Fuelweaver dies.
+Hidden_Fuelweaver_and_Gateway_Trailer.jpg|A hidden image of the Ancient Gateway alongside the Ancient Fuelweaver in the ''A New Reign'' trailer.
+Ancient Gateway Video.jpg|The Ancient Gateway, as seen in the ''What Lies Beyond?'' video clip.
+Ancient Gateway Forge Cinematic.jpg|The Ancient Gateway, as seen in ''The Forge'' cinematic.
+Charlie Forge Cinematic 1.jpg|Charlie at the Ancient Gateway, as seen in ''The Forge'' cinematic.
+Atrium Gate WIP.png|The work in progress visual of the Ancient Gateway.
+Ancient_Gateway_Textures_Old.png|The Ancient Gateway's textures as found in the game files when it was first released.
+Portal Gorge Cinematic.jpg|The Mossy Gateway, as seen in ''The Gorge'' cinematic.
+Battlemaster Pugna Concept Art.jpg|Concept art of the Forge version of the Gateway from ''Rhymes with Play'' # 167.
+Gorge Concept Art 1.png|Concept art of the Gorge version of the Gateway from ''Rhymes with Play'' # 201.
+Gorge Concept Art 2.png|Concept art of the Gorge version of the Gateway from ''Rhymes with Play'' # 201.
+DST Atrium Promo Image.jpg|The Ancient Gateway in a promotional image from ''Rhymes with Play'' #208.
+Art Stream 41 Ancient Gateway.png|The Ancient Gateway as seen in a drawing from Art Stream # 41.
+</gallery>
+
+
+
+fr:Ancienne passerelle
+vi: Cổng Cổ Xưa
+Category:A New Reign
+Category:Structures
+Category:Indestructible Object
+Category:Lore
+Category:Naturally Spawning Objects
+__NOTOC__

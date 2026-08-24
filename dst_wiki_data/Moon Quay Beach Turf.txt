@@ -1,0 +1,17 @@
+# Moon Quay Beach Turf
+
+|tier = 11
+|burnTime = 90/45 sec
+|droppedBy = Moon Quay turf ()
+|numtogive = 4
+|stack = 20
+|spawnCode = "turf_monkey_ground"}}
+
+'''Moon Quay Beach Turf''' is a naturally generated and crafted Turf item exclusive to ''Don't Starve Together'' introduced in ''The Curse of Moon Quay'' update. It can be found on Moon Quay or crafted in the Decorations Filter.
+
+A Blueprint for learning the recipe can be obtained from the Queen of Moon Quay.
+
+
+
+Category:Decorations Filter
+vi:Moon Quay Beach Turf

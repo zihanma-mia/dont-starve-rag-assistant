@@ -1,0 +1,48 @@
+# Beefalo Bell
+
+|tier = 1
+|perk = Bonds player to a beefalo
+|stack = Does not stack
+|spawnCode = "beef_bell"}}
+
+
+The '''Beefalo Bell''' is a craftable item exclusive to ''Don't Starve Together'', It is found in the Tools Filter, requiring three Gold Nuggets and one Flint, and requires the Science Machine to prototype. It is used to bond with a Beefalo by hovering the bell over it, then clicking the left mouse button. Players can name the Beefalo by either typing it in or choosing one of various names by clicking the Random button: the default name given is "[Player]'s Beefalo".
+
+Bonded Beefalo will follow the player unless the player aggravates them, even when untamed. A player may only be bonded with one Beefalo at a time. The player can break the bond by right-clicking the bell.
+
+When a player goes offline with a Beefalo Bell, the bonded Beefalo disappears with the player. It also allows players to take Beefalo into the Caves and through Worm Holes.
+
+Possible Generated Beefalo Names
+The following names can be generated and assigned to a beefalo by clicking the "Random" button on the naming interface:
+* Annabeef
+* Beefy
+* Beefssie
+* Betsbeef
+* Beefa
+* Daisbeef
+* Dixbeef
+* Gertbeef
+* Beefgus
+* Beefinand
+* Wellington
+* Bradbeef
+* Beefany
+* Harry
+* Hoofrey
+* Beeftholomew
+* Guineveal
+* Patty O'Beef
+* Beeferella
+
+  Tips 
+* The Bell can be kept at base or a secure location, so the bonded Beefalo can go back by themselves once dismounted.
+* The Beefalo Bell is a handy tool to have around when taming a Beefalo, as having to feed it to make it a follower can be expensive.
+* You can use this to hunt Beefalo by using it on a beefalo and luring it away from the herd. 
+
+  Trivia 
+* The Beefalo Bell was introduced in the ''Year of the Beefalo'' update, as part of the event.
+* The Beefalo Bell resembles a real life instrument called a Cowbell.
+* The name "Wellington" is likely a play on words of the dish, Beef Wellington.
+
+
+Category:Tools Filter

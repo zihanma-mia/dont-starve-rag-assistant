@@ -1,0 +1,31 @@
+# Ancient Tab
+
+right|thumb|Tab Icon
+
+The '''Ancient Tab''' allows the players to craft objects using the Ancient Pseudoscience Station, whether broken or repaired. Items under this tab cannot be "prototyped" and then made on the go in the future; in order to craft an item under this tab, the player must be near an Ancient Pseudoscience Station, no matter how many times the item has been crafted. This tab can also be accessed in ''Shipwrecked'' with the Brain of Thought.
+
+ Craftable Items and Structures 
+
+The following items and structures can be crafted in the Ancient Tab:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pl:Starożytne
+ko:고대 탭
+Category:Crafting Tabs
+__NOTOC__

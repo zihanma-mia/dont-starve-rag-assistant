@@ -1,0 +1,37 @@
+# Burrowing Horn
+
+__TOC__
+ Burrowing Horn 
+
+|tier_text = 
+|durability = 3 uses
+|perk = Summons a Portable Den
+|stack = Does not stack
+|dst = 1
+|spawnCode = "rabbitkinghorn"
+|scrapbook = Calls forth a Portable Den.
+}}
+
+The '''Burrowing Horn''' is a craftable item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can only be crafted when standing close to the Benevolent Rabbit King and requires 4 Carrots and 1 Cut Reeds to craft.
+
+When playing the Burrowing Horn, a Portable Den will appear. It can also be used to tend Farm Plants within a 12m radius. A Burrowing Horn can be used 3 times before it breaks.
+
+ Portable Den  
+
+
+The '''Portable Den''' is an object exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be summoned by using a Burrowing Horn.
+
+The Portable Den is a spawnable shard-wide storage with 12 slots and works similar to the shared storage of Shadow Chester, the Magician's Top Hat, and the Magician's Chest. It can be spawned from any point of the map as long as there is ground the Den can spawn on. Each shard (surface and Caves) has its own storage. Irreplaceable items like the Eye Bone cannot be put inside the Portable Den.
+
+The Portable Den remains for 2.5 min and will pause its timer when it is in use.
+
+  Trivia 
+
+* The Burrowing Horn and Portable Den were added in the ''Depths of Duplicity'' update.
+
+
+
+
+Category:From Beyond
+Category:Equipable Items
+Category:Limited use

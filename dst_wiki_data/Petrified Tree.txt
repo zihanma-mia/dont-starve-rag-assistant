@@ -1,0 +1,72 @@
+# Petrified Tree
+
+|resources =   
+|renew = Yes
+|biome = Forest<br />Grassland
+|spawnCode = "rock_petrified_tree(_short/tall/old)"}}
+
+'''Petrified Trees''' are a variant of Trees found in ''Don't Starve Together''. They yield Rocks, Flint, or Nitre when mined with a Pickaxe, and therefore are alternatives to Boulders to obtain these resources.
+
+Petrification process happens to all stages of Evergreens, and each Petrified Tree will yield resources based on its size. A default world can start with them in the place of boulders or some of the evergreens in the world will get petrified after a random amount of time. In ''Don't Starve Together'' the first petrification takes place between the 44th and 65th day, the following ones take place every 21 to 32 days.
+
+When petrification starts, the Characters will note a noise coming from the trees nearby (provided they are close enough to the area about to be petrified), and shortly after, all the trees in the area will become petrified.
+
+After petrification, trees can no longer be chopped down with an Axe, but can be mined with a Pickaxe instead. Petrified Trees do not grow, so they will stay in the same stage of growth when they had been transformed.
+
+The following table displays the drops from all sizes of Petrified Evergreens.
+
+{| class="wikitable" width="100%"
+|-
+!Short
+!Normal
+!Tall
+!Old
+|-
+| align="center" |121x121px
+| align="center" |138x138px
+| align="center" |156x156px
+| align="center" |134x134px
+|-
+|
+*&times;1.35<br />(1 + 35% to get 1 extra)
+*&times;0.25<br />(25% to get 1)
+*&times;0.25<br />(25% to get 1)
+|
+*&times;1.75<br />(1 + 75% to get 1 extra)
+*&times;0.25<br />(25% to get 1)
+*&times;0.40<br />(40% to get 1)
+|
+*&times;2.35<br />(2 + 35% to get 1 extra)
+*&times;0.75<br />(75% to get 1)
+*&times;0.65<br />(65% to get 1)
+|
+*&times;1.00<br />(25% to get 0, 50% to get 1, 25% to get 2)
+*&times;0.75<br />(75% to get 1)
+*&times;0.25<br />(25% to get 1)
+|-
+| align="center" |DebugSpawn "rock_petrified_tree_short"
+| align="center" |DebugSpawn "rock_petrified_tree"
+| align="center" |DebugSpawn "rock_petrified_tree_tall"
+| align="center" |DebugSpawn "rock_petrified_tree_old"
+|}
+
+  Trivia
+* Petrified Trees are considered to be part of ''A New Reign'', even though they were introduced before the official start of the beta branch.
+* In real life, petrification of trees occurs when a tree gets submerged in mineral-rich water. As the tree rots away, most of the minerals are left behind still in a tree shape. The original wood doesn't become stone, rather, it is replaced.
+* Trees make a faint rock crunching sound as they petrify.
+* If the player(s) aren't careful, wood may become very scarce or even go extinct due to this mechanic.
+** However, due to the Regrowth mechanic, trees will be able to come back from being extinct. Still, it will take at least 50 days for trees to come back, thus making it ideal that the player(s) keep a few pinecones around for emergencies.
+
+  Gallery 
+<gallery captionalign="center">
+Petrified Stages of Growth.png|Stages of Growth.
+Ds1.png|A group of Petrified Evergreens.
+Nonpetrifiednormal.jpeg|A Totally Normal Tree surrounded by Petrified Evergreens.
+</gallery>
+
+
+Vi:Petrified Tree
+Category:Trees
+Category:Non-Flammable
+Category:A New Reign
+Category:Structures

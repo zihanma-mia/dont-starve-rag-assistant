@@ -1,0 +1,217 @@
+# Crafting
+
+120px|right|thumb|Craft Menu Icon in DST
+
+'''Crafting''' is an in-game mechanic that allows players to craft or make Items and Structures. This is done by selecting an item or structure to be crafted in one of the 19 Crafting Tabs (including DLCs, and Character-Specific tabs). Provided the player has sufficient materials in their inventory and, if necessary, has unlocked the item recipe, they will receive 1 or more of the crafted item. Below are the crafting tables for the different game modes available. The availability of crafting recipes are further affected by game version, the player's world (Game Mode), special Events, etc.
+
+ Unlocking 
+
+ Prototype 
+
+Some items or structures must be "prototyped" at a particular Prototyper or through other means like Blueprints. Unlocking for the first time will grant the player 15 Sanity. Once the item has been unlocked, it can be crafted anywhere, anytime (so long as the required materials are available). Tier 1 items can be unlocked at either a Science Machine or Alchemy Engine. Tier 2 items can only be unlocked at an Alchemy Engine (same with magic items at the Prestihatitator and Shadow Manipulator.
+
+Standing near the Prototyper allows prototyping new recipes. The following is a list of all the Prototypers:
+
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="70" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" captionposition="below" navigation="true">
+
+Science Machine.png|link=Science Machine|Science Machine<br/>Tier1
+Alchemy Engine.png|link=Alchemy Engine|Alchemy Engine<br/>Tier2
+Prestihatitator.png|Prestihatitator<br/>Tier1|link=Prestihatitator
+Shadow Manipulator.png|Shadow Manipulator<br/>Tier2|link=Shadow Manipulator
+Sea Lab.png|link=Sea Lab|Sea Lab<br/>Tier2
+Piratihatitator.png|Piratihatitator<br/>Tier1|link=Piratihatitator
+Hogus Porkusator.png|Hogus Porkusator<br/>Tier1|link=Hogus Porkusator
+Bookcase.png|link=Bookcase|Bookcase<br/>Tier2
+Think Tank.png|link=Think Tank|Think Tank
+Tackle Receptacle.png|link=Tackle Receptacle|Tackle Receptacle
+Terra Firma Tamper.png|link=Terra Firma Tamper|Terra Firma Tamper
+
+</gallery></div>
+
+ Blueprint 
+
+
+ Webber's Switcherdoodle 
+
+
+ Crafting Station 
+Crafting Station is similar to Prototyper, except that they do not unlock the recipe for the player after they make it, so the player must return to Crafting Station if they want to make the item again. In the ''Hamlet'' DLC, the interior areas of Slanty Shanty can be considered to be a hidden Crafting Station. The Key to the City can be carried in the inventory, making it movable unlike other Crafting Stations.
+
+The following is a list of all the Crafting Station:
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="70" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" captionposition="below" navigation="true">
+Broken Pseudoscience Station Build.png|link=Ancient Pseudoscience Station|Broken Ancient Pseudoscience Station<br/>Tier1
+AncientAltar.png|link=Ancient Pseudoscience Station|Ancient Pseudoscience Station<br/>Tier2
+Obsidian Workbench Build.png|link=Obsidian Workbench|Obsidian Workbench
+Key_to_the_City.png|link=Key to the City|Key to the City
+Cartographer's Desk.png|link=Cartographer's Desk|Cartographer's Desk
+Potter's Wheel.png|link=Potter's Wheel|Potter's Wheel
+Rock_Den.png|link=Rock Den|Rock Den
+Celestial_Orb.png|link=Celestial Orb|Celestial Orb<br/>Tier1
+Celestial_Altar_Map_Icon.png|link=Lunar_Altars|Celestial Altar<br/>Tier2
+Celestial_Tribute_Map_Icon.png|link=Lunar_Altars|Celestial Tribute<br/>Tier2
+Celestial_Sanctum_Map_Icon.png|link=Lunar_Altars|Celestial Sanctum<br/>Tier2
+Codex Umbra.png|link=Codex Umbra|Codex Umbra
+Portable Grinding Mill.png|link=Portable Grinding Mill|Portable Grinding Mill
+Masonry Oven.png|link=Winter's Feast#Masonry Oven|Masonry Oven<br>
+Mad Scientist Lab.png|link=Hallowed Nights|Mad Scientist Lab<br>
+Gobbler Shrine.png|link=Year of the Gobbler#Gobbler Shrine|Gobbler Shrine<br>
+Varg Shrine.png|link=Year of the Varg#Varg Shrine|Varg Shrine<br>
+Pig Shrine.png|link=Year of the Pig King#Pig Shrine|Pig Shrine<br>
+Carrat Shrine.png|link=Year of the Carrat#Carrat Shrine|Carrat Shrine<br>
+Beefalo Shrine.png|link=Year of the Beefalo#Beefalo Shrine|Beefalo Shrine<br>
+Catcoon Shrine.png|link=Year of the Catcoon#Catcoon Shrine|Catcoon Shrine
+</gallery></div>
+
+  Crafting Tab 
+There are 19 '''Crafting Tabs''' in ''Don't Starve'' and its DLCs for different Items and Structures that can be crafted.
+
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+
+Icon Tools.png|Tools|link=Tools Tab
+Icon Light.png|Light|link=Light Tab
+Icon Survival.png|Survival|link=Survival Tab
+Icon Food.png|Food|link=Food Tab
+Icon Science.png|Science|link=Science Tab
+Icon Fight.png|Fight|link=Fight Tab
+Icon Structures.png|Structures|link=Structures Tab
+Icon Refine.png|Refine|link=Refine Tab
+Icon Magic.png|Magic|link=Magic Tab
+Icon Dress.png|Dress|link=Dress Tab
+Icon Ancient.png|Ancient|link=Ancient Tab
+Icon Books.png|Books|link=Books Tab
+Icon Tinkering.png|Tinkering|link=Tinkering Tab
+Icon Nautical.png|Nautical<br />20px 20px|link=Nautical Tab
+Icon Volcanic.png|Volcanic<br />20px|link=Volcanic Tab
+Icon Treasure Hunting.png|Treasure Hunting<br />20px|link=Treasure Hunting Tab
+Icon Renovate.png|Renovate<br />20px|link=Renovate Tab
+Icon City Planning.png|City Planning<br />20px|link=City Planning Tab
+Icon Green Thumb.png|Green Thumb<br />20px|link=Green Thumb Tab
+
+</gallery></div>
+
+  Crafting Filter 
+In ''Don't Starve Together'', the Crafting menu has been redesigned to accommodate more items, with filters replacing categories.
+
+'''Crafting Filters''' are a ''Don't Starve Together feature'' in the Crafting Menu that organize craftable items based on filters rather than the tabs used in the single player games. Unlike tabs, the same item can appear in multiple filters.
+
+Some filters are similar to the original ''Don't Starve'' crafting tabs while others are new and can help players find items based on criteria like season.
+
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Survivor Items Filter.png|link=Survivor Items Filter|Survivor Items
+Tools Filter.png|link=Tools Filter|Tools
+Light Sources Filter.png|link=Light Sources Filter|Light Sources
+Prototypers & Stations Filter.png|link=Prototypers & Stations Filter|Prototypers & Stations
+Refined Materials Filter.png|link=Refined Materials Filter|Refined Materials
+Weapons Filter.png|link=Weapons Filter|Weapons
+Armour Filter.png|link=Armour Filter|Armour
+Clothing Filter.png|link=Clothing Filter|Clothing
+Healing Filter.png|link=Healing Filter|Healing
+Shadow Magic Filter.png|link=Shadow Magic Filter|Shadow Magic
+Decorations Filter.png|link=Decorations Filter|Decorations
+Structures Filter.png|link=Structures Filter|Structures
+Storage Solutions Filter.png|link=Storage Solutions Filter|Storage Solutions
+Cooking Filter.png|link=Cooking Filter|Cooking
+Food & Gardening Filter.png|link=Food & Gardening Filter|Food & Gardening
+Fishing Filter.png|link=Fishing Filter|Fishing
+Seafaring Filter.png|link=Seafaring Filter|Seafaring
+Beefalo Riding Filter.png|link=Beefalo Riding Filter|Beefalo Riding
+Winter Items Filter.png|link=Winter Items Filter|Winter Items
+Summer Items Filter.png|link=Summer Items Filter|Summer Items
+Rain Gear Filter.png|link=Rain Gear Filter|Rain Gear
+Everything Filter.png|link=Craftable_Items|Everything
+Special Event Filter.png|link=Special Event Filter|Special Event
+Ancient Pseudoscience Filter.png|link=Ancient Pseudoscience Filter|Ancient Pseudoscience
+Cartography Filter.png|link=Cartography Filter|Cartography
+Celestial Filter.png|link=Celestial Filter|Celestial
+Brightsmithy Filter.png|Brightsmithy
+Shadowcrafting Filter.png|Shadowcrafting
+Bottle Exchange Filter.png|link=Bottle Exchange Filter|Bottle Exchange
+Seasonings Filter.png|link=Seasonings Filter|Seasonings
+Critters Filter.png|link=Critters Filter|Critters
+Sculptures Filter.png|link=Sculptures Filter|Sculptures
+Winter's Feast Cooking Filter.png|link=Winter's Feast Cooking Filter|Winter's Feast Cooking
+Mad Science Filter.png|link=Mad Science Filter|Mad Science
+Offerings Filter.png|link=Offerings Filter|Offerings
+Trinket Trove Filter.png|link=Trinket Trove Filter|Trinket Trove
+Cawnival Creation Filter.png|link=Cawnival Creation Filter|Cawnival Creation
+</gallery></div>
+Unimplemented Filters
+Unimplemented Filters - Filter that are unused in the game and founded in game files
+<div style="clear:both; font-weight: bold">
+25x25px See also: Unimplemented Features<gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Mod player Filter.png|Mod player Filter
+Wormwood2 Filter.png|Wormwood Filter
+Wormwood3 Filter.png|Wormwood Filter
+Wormwood4 Filter.png|Wormwood Filter
+Werebeaver Filter.png|Werebeaver Filter
+Weregoose Filter.png|Weregoose Filter
+Weremoose Filter.png|Weremoose Filter
+Wagstaff Filter.png|Wagstaff Filter
+</gallery></div>
+
+  Quick-Craft Tabs 
+In ''Don't Starve Together'', the crafting sidebar UI has been redesigned into Quick-Craft Tabs which allow the player to quickly craft items and structures. The player can use up to 9 pages of quick-craft tabs, with each page holding up to 9 recipes maximum. Keybinds can be set to quickly page left and right between pages. Moreover, mouse-wheeling over a particular tab changes the skin of that item or structure.
+
+'''Quick-Craft Tabs''' are a ''Don't Starve Together feature'', replacing the old Crafting tabs.
+
+<gallery>
+Quick-craft_Tabs_1.jpg|Quick-craft tabs, page 1
+Quick-craft_Tabs_2.jpg|Quick-craft tabs, page 9
+</gallery>
+
+ Craftable Items and Structures 
+<tabber>
+Don't Starve=
+
+|-|
+Reign of Giants=
+
+|-|
+Shipwrecked=
+
+|-|
+Hamlet=
+
+|-|
+Don't Starve Together=
+
+|-|
+</tabber>
+
+
+  Tips 
+*Whenever an item is unlocked, the player's Sanity will be restored by 15 points. This is only when prototyping the item and not during subsequent construction of that item. Therefore, a very simple tactic for healing sanity is to hold off on prototyping new items until needing the sanity.
+
+  Trivia 
+* Prior to the ''Hungry for your Hunger'' update, the Shadow Manipulator functioned as a "level 3" crafting station. It could research all the same items as the Alchemy Engine and Science Machine before the science and magic crafting trees were separated.
+* In the early beta of ''Don't Starve'', the game used a 'Research points' system instead of prototyping.
+** Before that, Gold Nuggets were used to directly buy recipes.
+* In the ''Shipwrecked'' DLC, the Sea Lab serves the same function as the Alchemy Engine, but can only be placed on the Ocean allowing the player to prototype new recipes at sea.
+* The new crafting system and filters were introduced in the March 2022 QoL update. Before then '''Don't Starve Together''' used the same crafting system as the single-player game.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Tabs.png|Crafting Tab
+RWP QoL concept art new crafting tab1.png|Crafting Tab concept art for QoL Update in March 2022 from ''Rhymes With Play'' 
+RWP QoL concept art new crafting tab2.png|Crafting Tab concept art for QoL Update in March 2022 from ''Rhymes With Play'' 
+RWP QoL concept art new crafting tab3.png|Crafting Tab concept art for QoL Update in March 2022 from ''Rhymes With Play'' 
+RWP QoL concept art new crafting tab4.png|Crafting Tab concept art for QoL Update in March 2022 from ''Rhymes With Play'' 
+RWP QoL concept art new crafting tab5.png|Crafting Tab concept art for QoL Update in March 2022 from ''Rhymes With Play'' 
+RWP QoL concept art new crafting tab6.png|Crafting Tab concept art for QoL Update in March 2022 from ''Rhymes With Play'' 
+RWP QoL concept art new crafting tab7.png|Crafting Tab concept art for QoL Update in March 2022 from ''Rhymes With Play'' 
+RWP QoL concept art new crafting tab8.png|Crafting Tab concept art for QoL Update in March 2022 from ''Rhymes With Play'' 
+New_crafting_options_-_Settings.jpg|New crafting options in "Options" for QoL Update in March 2022
+New_crafting_options_-_Advanced.jpg|New crafting options in "Advanced" for QoL Update in March 2022
+New_crafting_options_-_Controls.jpg|New crafting options in "Controls" for QoL Update in March 2022
+Old crafting menu upscroll.gif|Old crafting menu animation of upscroll
+Old crafting menu downscroll.gif|Old crafting menu animation of downscroll
+Old crafting menu out.gif|Old crafting menu animation out the window
+Old crafting menu in.gif|Old crafting menu animation in the window
+Old crafting menu new item.gif|Old crafting menu animation of getting new item
+Official game screenshots from early builds of the game Shop.png|Shop from official game screenshots from early builds of the game
+</gallery>
+
+
+fr:Artisanat
+vi:Chế Tạo
+Category:Crafting

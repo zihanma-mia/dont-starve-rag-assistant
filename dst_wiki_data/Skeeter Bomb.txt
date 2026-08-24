@@ -1,0 +1,30 @@
+# Skeeter Bomb
+
+|filter = 
+|craftingInfo = (only craftable by )
+|damage = 59.5
+|attackRange  = 10
+|perk = Spawns Mosquitos on explosion.
+|stack = 20
+|dst = 1
+|spawnCode = "mosquitobomb"
+|scrapbook = Packed so tight with wriggling friends that the explosive release of bugs inflicts damage to targets nearby.
+}}
+
+The '''Skeeter Bomb''' is a character-specific item exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Wurt with 1 Mosquito Sack and 4 Mosquitos after mastering the Itchcraft I skill. 
+
+  Usage 
+
+Skeeter Bombs can be thrown to deal 59.5 AoE damage, which also can hurt the player when standing next to the explosion. An exploding Skeeter Bomb also spawns 4 Mosquitos that are passive to players and followers. The Mosquitos will follow the player and attack any hostile or neutral mob in range.
+
+After mastering the Itchcraft II skill, Skeeter Bombs thrown by Wurt will spawn 6 Mosquitos instead of 4. 
+
+  Trivia 
+
+* The Skeeter Bomb was added in the ''Skill Spotlight: Wurt & Winona'' update.
+
+
+
+Category:From Beyond
+Category:Weapons
+Category:Limited use

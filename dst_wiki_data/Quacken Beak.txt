@@ -1,0 +1,23 @@
+# Quacken Beak
+
+|spawnCode = "quackenbeak"}}
+
+The '''Quacken Beak''' is an Item exclusive to the ''Shipwrecked'' DLC. It can be obtained by defeating the Quacken. In fact, despite being apparently taken from the Quacken's body, the Quacken Beak is rewarded inside the Chest of the Depths, which the Quacken drops when defeated. It can be used to craft the Quackering Ram and the Quacken Drill.
+
+ Usage
+
+
+
+ Trivia
+* The Quacken Beak was added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Quacken beak-0.png|Wigfrid standing next to a Quacken Beak.
+File:Scale for Quacken Beak.jpg|Quacken Beak between Warly and Alchemy Engine for scale.
+</gallery>
+
+
+vi:Quacken Beak
+Category:Mob Dropped Items
+Category:Boss Dropped Items

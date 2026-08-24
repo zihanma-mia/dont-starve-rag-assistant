@@ -1,0 +1,37 @@
+# Cracked Pillar
+
+()<br>
+()
+|spawnCode = "daywalker_pillar"
+}}
+<tabber>
+|-|Normal=
+
+|-|Exposed=
+
+</tabber>
+The '''Cracked Pillars''' are naturally spawning objects exclusive to ''Don't Starve Together'', introduced in the Wilson Rework Update. They appear in the Caves along with the Nightmare Werepig, starting on day 2, with chains that lock it in place. 
+
+The Cracked Pillars possess a layer of Marble that can be mined to expose the Dreadstone that prevents the Nightmare Werepig from moving.
+
+Hitting an exposed Cracked Pillar with a Pick/Axe, Brightshade Smasher, or alternatively using Woodie's werebeaver form after learning The Werebeaver III skill will cause it to shake for a short period of time, which will loosen its chain. Making all Cracked Pillars shake at the same time causes the Nightmare Werepig to break free. 
+
+The Nightmare Werepig can destroy the Cracked Pillars with its ground slam attack, causing three to four Dreadstone to fall out of each Pillar.
+
+After defeating the Nightmare Werepig, the Cracked Pillars will respawn after 20 days along with the Nightmare Werepig.
+
+  Gallery 
+
+<gallery>
+Cracked Pillar Fall.gif|Cracked Pillar Fall
+Cracked Pillar Map Icon.png|Cracked Pillar Map Icon
+Cracked Pillar Old.png|Old Cracked Pillar Texture
+Cracked Pillar Fall Old.gif|Old Cracked Pillar Fall
+Cracked Pillar Shake Old.gif|Old Cracked Pillar Shake
+</gallery>
+
+
+
+Category:Articles to be expanded
+Category:Naturally Spawning Objects
+vi:Cracked Pillar

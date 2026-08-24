@@ -1,0 +1,57 @@
+# Water Beefalo
+
+&times;4 (33%)<br> (periodic)'''
+|attackPeriod = 4
+|attackRange  = 3
+|walkSpeed    = 1.5
+|runSpeed     = 7.5
+|specialAbility = Becomes hostile on land periodically, during which time it spawns a new Water Beefalo.
+|spawnCode = "ox"
+|name = Water Beefalo}}
+
+'''Water Beefalo''', also known as '''Ox''', are the ''Shipwrecked'' version of Beefalo. They have the same characteristics as Beefalo, with the only differences being that the Water Beefalo do not drop Beefalo Wool if killed, they run faster than regular Beefalo, and they drop Horns instead of Beefalo Horns. They are native to the Mangrove biome and are usually found with a small herd. While they spend most of their time in water, they can also walk on land.
+
+Similar to Beefalo, Water Beefalo will periodically drop Manure. When one of them is attacked, the entire herd will rush to their defense. They will huddle together at Dusk and sleep through the Night. Water Beefalo also go through a mating season. During this time, the Water Beefalo will remain neutral on water but be hostile on land.
+
+ Fighting Strategy 
+
+
+ Baby Water Beefalo 
+
+&times;3(baby)<br>
+'''&times;4(toddler)<br>
+'''&times;3(teen)<br>
+''' (periodic)|walkSpeed=2|runSpeed=9|dlc=}}
+
+It takes 3-5 ingame days for a baby beefalo to move to next phase of its growth. Killing one raises Naughtiness by 6 points.
+
+Baby Water Beefalos Have a red rear at all times and they will always try to run away from the player,                   The red rear is also present on toddler an teen Water Beefalos
+
+ Tips
+* Leading the Sealnado to a large herd of Water Beefalo and fighting on the water is an effective tactic. The vortex AoE does not affect the Beefalo and they can withstand up to 7 melee strikes, allowing plenty of time for them to deal significant damage. Unfortunately, the Tiger Shark’s AoE dive attacks can lead to many Beefalo dying and massive spawns of Crocodogs and Sea Hounds so this tactic is less effective.
+*An entire herd of Water Beefalo can easily be killed by attacking with a Boat Cannon while they huddle together during the Night. It should be noted that any meat dropped will be cooked and Horns will be burnt to ash. Using a Volcano Staff instead will not burn them if used in the water.
+* Water Beefalo run faster than regular Beefalo and can reliably hit the player even while poisoned, so caution is advised when trying to kite them. It is especially dangerous to kite them with melee weapons while on a boat even with speed boosts from Coffee and an Iron Wind.
+*Water Beefalo cannot enter the shallow waters outside their Mangrove Biome. By staying out of reach and attacking with ranged weapons, players can reliably farm them from a boat. It is wise to also have Bottlenose Ballphin allies to help with the resulting Crocodogs and Sea Hounds that are likely to spawn due to all the dropped meat.
+
+ Trivia
+* Water Beefalo cannot be shaved with a Razor, meaning there is no Water Beefalo Wool or similar to obtain. This feature might have been planned at some time during development, as in the game files textures for the "shaved" Water Beefalo can be found.
+* The previous name for the Water Beefalo was Ox, they were renamed in the ''Hang Ten'' update.
+* The ''Home Sea Home'' update poster has a Baby Water Beefalo. In game, however, this was not added until the ''Don't Starve Mega Update'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Waterbeef.png|Webber beside some Water Beefalo.
+Onland.png|A Water Beefalo on land.
+Mangrove Water Beefalo Wolfgang Fishing Screenshot.jpg|Wolfgang fishing next to some Water Beefalo.
+DS Shipwrecked Home Sea Home Update.png|Water Beefalo as seen in the poster for the ''Home Sea Home'' update.
+File:Shipwrecked Concept Art 9.jpg|Concept art from 2016 of a Water Beefalo.
+</gallery>
+
+
+__NOTOC__
+Category:Neutral Creatures
+Category:Surface Creatures
+Category:Hostile Creatures
+Category:Ocean
+Category:Aquatic Mobs
+Category:Mob Spawning Entities

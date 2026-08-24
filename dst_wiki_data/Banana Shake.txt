@@ -1,0 +1,39 @@
+# Banana Shake
+
+(20%)
+|stack = 40
+|spawnCode = "bananajuice"
+}}
+
+'''Banana Shake''' is a Crock Pot recipe exclusive to ''Don't Starve Together'' introduced in the ''The Curse of Moon Quay'' update. It is made from 2 Banana, and 2 filler which can include Twigs.
+
+Using Ice as filler may result in Frozen Banana Daiquiri. Using 1 Twig and 1 Ice will result in Banana Pop.
+
+Banana Shakes provide the same amount of Food as the two Bananas required as ingredients, so it is primarily valuable as a Sanity dish with a decent perish time. This is particularly the case when visiting the Ruins, an environment where Bananas are fairly abundant and sanity is drained quickly.
+
+  Prerequisites 
+
+Requires: link=Bananax2
+
+Excludes: link=Meatslink=Fisheslink=Monster Foods
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+__NOTOC__
+vi:Banana Shake
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+Category:Mob Dropped Items

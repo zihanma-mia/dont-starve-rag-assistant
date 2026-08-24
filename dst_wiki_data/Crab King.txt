@@ -1,0 +1,389 @@
+# Crab King
+
+×7, ×4-6, ×3-5, ×2-3, ×3-7,  2x,  x8,  for , <br> for , <br>(,  if  is socketed)<br> 
+|spawnCode = "crabking"
+}}
+
+The '''Crab King''' is a Boss Mob exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+It can be found in the Swell Ocean inside a circle of Sea Stacks in its Inert form. Players must socket 9 Gems to turn him into his aggressive form and start the boss fight. His position can be indicated by the Astral Detector if the Inactive Celestial Tribute has not yet dropped.
+
+Upon death, the Crab King drops all the socketed gems, 7 pieces of Meat, 4 Soprano Shell Bells with a 50% chance and a 25% to get one extra, 3 Alto Shell Bells with a 50% and 25% chance to get one extra, 2 Baritone Shell Bells with a 50% chance to get one extra, 2 Messages in a Bottle pointing to treasures, 3 Barnacles plus 4 extra with a 25% chance for each, and a Blueprint for the Strident Trident. If the Pearl's Pearl was socketed, a Cracked Pearl is dropped instead of the Pearl's Pearl, and an Inactive Celestial Tribute in the form of an Underwater Salvageable appears as well.
+
+If the player leaves combat, the Crab King will return to his inert state, dropping all the gems socketed and summoning new Sea Stacks around him. He reappears 20 days after being killed.
+
+ Behavior
+
+After socketing 11 Gems, Crab King begins the fight by summoning Imposing Claws that seek players and damage them on the boat. Crab King summons Cannon Towers around the that shoot Cannonballs towards the players, damaging them and the boat. The Cannon Towers may be erected on boats and can be destroyed for the given phase.
+
+When Crab King's health falls by 2000, he begins to create waves around him, pushing the boats and floating objects away. After that, Crab King freezes the water to create a temporary platform of ice and a wall of ice around him, summoning 6-8 Crab Guards (And 1 Crab Knight when his health falls below 50%) and healing himself. Healing can be interrupted by damaging Crab King.
+
+The Crab King fight cycles through these phases indefinitely.
+
+He cannot be put to sleep. His resistance to freezing increases with the number of Blue Gems.
+
+ Gem Effects
+
+The Crab King's fighting abilities depend on the number of gems of each color socketed into him. Iridescent Gems count as 1 of each color and the Pearl's Pearl counts as 3 of each color.
+
+Below are the tables showing the effects for each Gem type and count.
+
+<tabber>
+Red Gems=
+{|class="wikitable" style="text-align:center"
+|-
+! Gem count
+! Cannon Tower damage
+! Cannon Tower cause leak
+|-
+! &times;0
+| 20 
+|rowspan="5"| No
+|-
+! &times;1
+| 25
+|-
+! &times;2
+| 30
+|-
+! &times;3
+| 35
+|-
+! &times;4
+| 40
+|-
+! &times;5
+| 45 
+|rowspan="3"| Small Leak
+|-
+! &times;6
+| 50
+|-
+! &times;7
+| 55
+|-
+! &times;8 
+| 60 
+|rowspan="4"| Big Leak 
+|-
+! &times;9
+| 65
+|-
+! &times;10
+| 70
+|-
+! &times;11
+| 100
+|}
+|-|Blue Gems=
+{| class="wikitable" style="text-align:center"
+|-
+!Gem count
+!Freeze resistance (Ice Staff hits required to freeze)
+!Ice Barrier health
+!Time between the break of the ice barrier and the breakup of the ice floes
+|-
+!&times;0
+|3
+| rowspan="5" |100
+|25
+|-
+!&times;1
+|4||23
+|-
+!&times;2
+|5||21
+|-
+!&times;3
+|6||19
+|-
+!&times;4
+|7
+|17
+|-
+!&times;5
+|8
+| rowspan="3" |300
+|15
+|-
+!&times;6
+|9||13
+|-
+!&times;7
+|10||11
+|-
+!&times;8
+|11
+| rowspan="3" |500
+|9
+|-
+!&times;9
+|12
+|7
+|-
+!&times;10
+|13||5
+|-
+!&times;11
+|14
+|900
+|3
+|}
+|-|Purple Gems=
+{| class="wikitable" style="text-align:center"
+|-
+!Gem count
+!Number of Crab Guards
+!Crab Guard health
+!Crab Guard sleep resistance
+!Crab Knight sleep resistance
+|-
+!&times;0
+| rowspan="2" |3
+|200
+| rowspan="5" |2
+| rowspan="5" |12
+|-
+!&times;1
+|220
+|-
+!&times;2
+| rowspan="2" |4
+|240
+|-
+!&times;3
+|260
+|-
+!&times;4
+| rowspan="2" |5
+|280
+|-
+!&times;5
+|350
+| rowspan="3" |12
+| rowspan="3" |22
+|-
+!&times;6
+| rowspan="2" |6
+|380
+|-
+!&times;7
+|410
+|-
+!&times;8
+| rowspan="2" |7
+|520
+| rowspan="4" |22
+| rowspan="4" |32
+|-
+!&times;9
+|560
+|-
+!&times;10
+| rowspan="2" |8
+|600
+|-
+!&times;11
+|840
+|}
+|-|Yellow Gems=
+{| class="wikitable" style="text-align:center"
+|-
+!Gem count
+!Number of Cannon Towers
+!Cannon Tower health
+!Cannon Tower damage when collision with Boats
+|-
+!&times;0
+|4
+| rowspan="5" |300
+| rowspan="5" |300 &times; Boat speed
+|-
+!&times;1
+|5
+|-
+!&times;2
+|6
+|-
+!&times;3
+|7
+|-
+!&times;4
+|8
+|-
+!&times;5
+|9
+| rowspan="3" |600
+| rowspan="3" |240 &times; Boat speed
+|-
+!&times;6
+|10
+|-
+!&times;7
+|11
+|-
+!&times;8
+|12
+| rowspan="3" |900
+| rowspan="3" |180 &times; Boat speed
+|-
+!&times;9
+|13
+|-
+!&times;10
+|14
+|-
+!&times;11
+|15
+|1200
+|100 times of speed
+|}
+|-|Orange Gems=
+{| class="wikitable" style="text-align:center"
+|-
+!Gem count
+!Healing per rock
+!Attacked while healing
+|-
+!&times;0
+| rowspan="2" |50
+| rowspan="5" |Interrupting Healing Action
+|-
+!&times;1
+|-
+!&times;2
+| rowspan="2" |125
+|-
+!&times;3
+|-
+!&times;4
+| rowspan="2" |200
+|-
+!&times;5
+| rowspan="3" |Healing Action retrogress 13 frames
+|-
+!&times;6
+| rowspan="2" |275
+|-
+!&times;7
+|-
+!&times;8
+| rowspan="2" |350
+| rowspan="4" |Healing Action retrogress 8 frames
+|-
+!&times;9
+|-
+!&times;10
+| rowspan="2" |425
+|-
+!&times;11
+|}
+|-|Green Gems=
+{| class="wikitable" style="text-align:center"
+|-
+!Gem count
+!Number of Imposing Claws
+!Imposing Claws health
+!Imposing Claws damage
+|-
+!&times;0
+| rowspan="2" |5
+| rowspan="5" |200
+| rowspan="2" |40
+|-
+!&times;1
+|-
+!&times;2
+| rowspan="2" |6
+| rowspan="2" |50
+|-
+!&times;3
+|-
+!&times;4
+| rowspan="2" |7
+| rowspan="2" |60
+|-
+!&times;5
+| rowspan="3" |400
+|-
+!&times;6
+| rowspan="2" |8
+| rowspan="2" |70
+|-
+!&times;7
+|-
+!&times;8
+| rowspan="2" |9
+| rowspan="3" |600
+| rowspan="2" |80
+|-
+!&times;9
+|-
+!&times;10
+| rowspan="2" |10
+| rowspan="2" |90
+|-
+!&times;11
+|1000
+|}
+</tabber>
+
+ Fight
+
+
+Imposing Claw
+&times;1
+|spawnFrom = 
+|spawnCode = "crabking_claw"
+}}
+
+'''Imposing Claws''' are summoned by the '''Crab King''' at the beginning of combat an
+
+Imposing Claws move slowly in the water towards the players, looking to damage them as they get in range. As they get in range, they swing at the player dealing damage.
+
+ Cannon Tower 
+x2-4, x0-1, x0-1, x0-1|spawnCode=''crabking_cannontower''}}
+
+Trivia 
+*The Crab King was introduced in the ''She Sells Sea Shells'' update.
+* Barnacles were added to the Crab King's loot table in the ''Troubled Waters'' update.
+* It's possible to insert more than 1 Pearl's Pearl using console commands. With these, it's possible to get the Crab King to have 527,000 health and an insane amount of other changes.
+*There is an unused animation of the Crab King dying as opposed to falling into the water when defeated.
+*The Crab King was once Pearl’s love interest, as the Pearl she gives the player is intended for him. The Shell Bells dropped by the Crab King also prove this relation further, as Pearl also awards Shell Bells to the players. When many characters examine the Pearl, they comment on Pearl not giving up on her love interest and when giving the Cracked Pearl back to Pearl herself, she appears to take it as being rejected by the Crab King.
+
+ Tips
+*Crab King's wave push ability can be negated by planting 4 or more Anchors on a boat, making the boat move away significantly slower. It allows for easier access for Crab King and slows down the battle, because the Crab King will not spawn Crab Guards and Crab Knights until all the boats are at least 2 tiles away from him. However, player will receive significant Wetness from stopping the boat this way due to all the waves crashing onto it. Additionally, Crab King will deal significant damage to the boat itself and create several leaks. 
+**A perfect way of exploiting this mechanic is using ranged weapons, summons or traps such as Winona's Catapults, Maxwell's Shadow Duelists or classic Bee Mines. 
+***Maxwell with mid game upgrades for his shadow duelists can kill Crab King without allowing him to spawn towers or guards, making him the easiest boss in the game, which requires only minimal sanity restoration and some boat patches.
+*Planting several boats around the Crab King will divert some attacks from Cannon Towers, preventing some early boat damage.
+
+ Bugs
+*The Crab Guards and Crab Knights are immune to Maxwell's Shadow Prison ability.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+She Sell Sea Shell Trailer Crab King Inert.jpg|Crab King in the She Sells Sea Shells Trailer
+She Sell Sea Shell Trailer Crab King.jpg|Crab King in the She Sells Sea Shells Trailer
+File:Crab King Map Icon.png|Map Icon
+Unused bg menu krab king.png|Unused menu background with the Crab King
+</gallery>
+
+ Animations
+<gallery>
+Crab King Reappear.gif|reappear
+Crab King Disappear.gif|disappear
+Crab King Frozen.gif|frozen
+Crab King die.gif|die
+Crab King unused die.gif|unused death animation
+
+</gallery>
+
+Category:Mobs
+Category:Boss Monsters
+Category:Don't Starve Together
+Category:Return of Them
+Category:Ocean
+
+zh:帝王蟹
+vi:Crab King
+ru:Король крабов

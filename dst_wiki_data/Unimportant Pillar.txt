@@ -1,0 +1,42 @@
+# Unimportant Pillar
+
+|renew = Cannot be destroyed
+|biome = * Unimportant Pillar:<br>Ancient Pig Ruins
+* Unimportant Rock Pillar:<br>Cave Cleft
+|spawnCode = "deco_ruins_beam_room"<br>"deco_ruins_beam_room_blue"<br>"deco_cave_beam_room"
+}}
+<tabber>
+|-|Ruins=
+
+|-|Ruins Blue=
+
+|-|Cave Cleft=
+
+</tabber>
+'''Unimportant (Rock) Pillars''' are naturally spawning objects found in some rooms of Ancient Pig Ruins or Cave Cleft in the ''Hamlet'' DLC. While mining them with a Pickaxe, each hit will cause a brief Earthquake, similar to those naturally occurring in the Caves. After six hits, the Unimportant Pillar will be destroyed, causing an extended earthquake and leaving a useless pile of rock marking where it used to be.
+
+During the earthquake, Items and Mobs (such as Moleworms) may fall from the ceiling. The end of the earthquake can cause nearby Suspicious Cracks to break, possibly revealing a hidden room.
+
+  Tips 
+
+* The player is recommended to prepare a Light Source before mining Unimportant Pillars as there is a chance for hostile Mobs like Scorpions and Rabid Beetles to fall from the ceiling.
+*Armor is also recommended, as falling rocks will damage the player. 
+*  There is no effect to knocking down all of the pillars in a room, despite the quakes and falling debris. Ultimately, the name "Unimportant Pillar" proves accurate.
+*The chance to open Suspicious Cracks happens when the earthquake is finished, so the player mine an Unimportant Pillar in one room and quickly move to another while the shaking is still going on and open the cracks in the second room. This is a good way to check if there are rooms behind cracks without using resources like gunpowder or magnifying glasses.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Destroyed Unimportant Pillar.png|Destroyed Unimportant Pillar.
+Unimportant Pillar Blue Destroyed.png|Destroyed blue Unimportant Pillar.
+Unimportant Rock Pillar Destroyed.png|Destroyed Unimportant Rock Pillar.
+UnimportantROCKpillarWILLOW.png|Willow with two Unimportant Rock Pillars inside a cave cleft and some Light Flowers.
+UnimportantROCKpillarWickerbottom.png|Wickerbottom inside a Pig Ruin's room with 5 Unimportant Pillars.
+Wheeler next to an Unimportant Rock Pillar.png|Wheeler next to an Unimportant Rock Pillar in a Cave Cleft
+</gallery>
+
+vi:Cột Vô Nghĩa
+Category:Non-Renewable
+Category:Mineable Objects
+Category:Naturally Spawning Objects
+Category:Non-Flammable

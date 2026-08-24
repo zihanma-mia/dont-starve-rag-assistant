@@ -1,0 +1,26 @@
+# Horizon Expandinator
+
+&times;2, &times;1 ()
+|dst = 1
+|scrapbook = Expands the survivor's vision range. Convenient during the day, uncomfortable at night.
+|spawnCode = "scrap_monoclehat"
+}}
+
+The '''Horizon Expandinator''' is an Head Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be obtained by defeating the Scrappy Werepig at a Junk Yard. Wearing the Horizon Expandinator allows the player to zoom out more.
+
+The Horizon Expandinator can be deconstructed with a Deconstruction Staff for 2 Scrap and 1 Electrical Doodad.
+
+  Trivia 
+
+*The Horizon Expandinator was introduced in the ''Scrappy Scavengers'' update.
+*The Horizon Expandinator doesn't change the range on which the map is updated around the player, even if the change is visible on the outer range.
+
+  Gallery 
+
+<gallery>
+Horizon Expandinator All Sides.png|Horizon Expandinator from all sides.
+</gallery>
+
+
+
+Category:From Beyond

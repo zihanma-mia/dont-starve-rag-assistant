@@ -1,0 +1,306 @@
+# Emotes
+
+'''Emotes''' are a type of Curio in ''Don't Starve Together'' that allows the player to have their character perform an action by typing the corresponding command into the chat. Several commands can be used by default, such as: /happy, /angry, /no, /bonesaw, /dance, /facepalm, /joy, /kiss, /pose, /rude, /cry, /wave, /sit, /squat, /toast, /pet, and /bigpet. Some of these commands (such as dance, sit, and squat) are looped and will continue playing until the characters move or are hit.
+
+Domesticated Beefalo also have their own set of emotes when mounted by a character; likewise, Woby has her own emotes when mounted by Walter. The mounts will mimic whatever emote the player types in the chat. However, mounts don't have pose or wave emotes, so they will simply stand still when the player uses those commands.
+
+Default Emotes
+Some default Emotes have alternate commands, listed in the table below in parentheses underneath the main command.
+{| class="article-table" style="width:100%;"
+! style="text-align:center;" | Commands
+! style="text-align:center;" | View In-Game
+|-
+| style="text-align:center;" | /happy
+|
+*Wilson performing the "/happy" emote
+*Beefalo mounted by Wilson performing the "/happy" emote
+|-
+| style="text-align:center;" | /angry<br />(/anger, /grimace, /grimaces, /frustrate, /frustrated, /frustration)
+|
+*Wilson performing the "/angry" emote
+*Beefalo mounted by Wilson performing the "/angry" emote
+|-
+| style="text-align:center;" | /no<br />(/annoyed, /annoy, /shakehead, /shake, /confuse, /confused)
+|
+*Wilson performing the "/no" emote
+*Beefalo mounted by Wilson performing the "/no" emote
+|-
+| style="text-align:center;" | /bonesaw<br />(/ready, /goingnowhere, /playtime, /threeminutes)
+|
+*Wilson performing the "/bonesaw" emote
+*Beefalo mounted by Wilson performing the "/bonesaw" emote
+|-
+| style="text-align:center;" | /dance
+|
+*Wilson performing the "/dance" emote
+*Beefalo mounted by Wilson performing the "/dance" emote
+|-
+| style="text-align:center;" | /facepalm<br />(/doh, /slapintheface)
+|
+*Wilson performing the "/facepalm" emote
+*Beefalo mounted by Wilson performing the "/facepalm" emote
+|-
+| style="text-align:center;" | /joy<br />(/click, /heelclick, /heels, /celebrate, /celebration)
+|
+*Wilson performing the "/joy" emote
+*Beefalo mounted by Wilson performing the "/joy" emote
+|-
+| style="text-align:center;" | /kiss<br />(/blowkiss, /smooch, /mwa, /mwah)
+|
+*Wilson performing the "/kiss" emote
+*Beefalo mounted by Wilson performing the "/kiss" emote
+|-
+| style="text-align:center;" | /pose<br />(/strut, /strikepose)
+|
+*Wilson performing the "/pose" emote
+*Beefalo mounted by Wilson performing the "/pose" emote
+|-
+| style="text-align:center;" | /rude<br />(/goaway, /threaten)
+|
+*Wilson performing the "/rude" emote
+*Beefalo mounted by Wilson performing the "/rude" emote
+|-
+| style="text-align:center;" | /cry<br />(/sad, /cries)
+|
+*Wilson performing the "/cry" emote
+*Beefalo mounted by Wilson performing the "/cry" emote
+|-
+| style="text-align:center;" | /wave<br />(/waves, /hi, /bye, /goodbye)
+|
+*Wilson performing the "/wave" emote
+*Beefalo mounted by Wilson performing the "/wave" emote
+|-
+| style="text-align:center;" | /sit
+|
+*Wilson performing the "/sit" emote
+*Wilson performing the alternate "/sit" emote
+*Beefalo mounted by Wilson performing the "/sit" emote
+*Beefalo mounted by Wilson performing the alternate "/sit" emote
+|-
+| style="text-align:center;" | /squat
+|
+*Wilson performing the "/squat" emote
+*Wilson performing the alternate "/squat" emote
+*Beefalo mounted by Wilson performing the "/squat" emote
+*Beefalo mounted by Wilson performing the alternate "/squat" emote
+|-
+| style="text-align:center;" | /toast
+|
+*Wilson performing the "/toast" emote
+*Beefalo mounted by Wilson performing the "/toast" emote
+|-
+| style="text-align:center;" | /pet<nowiki>*</nowiki>
+|
+*Beefalo mounted by Wilson performing the "/pet" emote
+|-
+| style="text-align:center;" | /bigpet<nowiki>*</nowiki>
+|
+*Beefalo mounted by Wilson performing the "/bigpet" emote
+|}
+
+<nowiki>*</nowiki>These emotes will only work when mounted on a beefalo or Woby.
+
+Unlockable Emotes
+There are Emotes that are either weaved with Spools, unlocked by completing Skin ensembles, or dropped through Chests (either purchased through the Shop or earned by leveling up), the in-game drops, or the daily skin reward when opening the game. They cannot be traded or sold on the Steam market. Emotes can be previewed in the Curio Cabinet.
+
+ The Forge Emotes
+
+These emotes were originally only available during The Forge event, but were later made weavable.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Cheer_Emote_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Cheer Emote'''<br>''Type /cheer to do a big cheer!''<br>See ingame<br>See Beefalo
+Chicken_Dance_Emote_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Chicken Dance Emote'''<br>''Type /chicken to do a chicken dance!''<br>See ingame<br>See Beefalo
+Flex_Emote_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Flex Emote'''<br>''Type /flex to flex your muscle!''<br>See ingame<br>See Beefalo
+Impatient_Emote_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Impatient Emote'''<br>''Type /impatient to tap your foot impatiently.''<br>See ingame<br>See Beefalo
+Laugh_Emote_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Laugh Emote'''<br>''Type /laugh to laugh.''<br>See ingame<br>See Beefalo
+Robot Dance_Emote_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Robot Dance Emote'''<br>''Type /robot to do the robot!''<br>See ingame<br>See Beefalo
+Shrug_Emote_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shrug Emote'''<br>''Type /shrug to shrug. Meh.''<br>See ingame<br>See Beefalo
+Slow_Clap_Emote_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Slow Clap Emote'''<br>''Type /slowclap to express your disapproval.''<br>See ingame<br>See Beefalo
+Step_Dance_Emote_Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Step Dance Emote'''<br>''Type /step to perform a step dance.''<br>See ingame<br>See Beefalo
+</gallery>
+
+Valentine's Day Emotes
+
+This emote is unlockable by playing ''Don't Starve Together'' on Valentine's Day. It is also available in the Klei rewards store for 1,200 Klei points.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Swoon_Emote_Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Swoon Emote'''<br>''A deep /swoon is not for the faint of heart.''<br>See ingame<br>See Beefalo
+</gallery>
+
+Ensemble Reward Emotes
+Yawn, Sleepy, Carol, and Fistshake are Reward emotes, and can be unlocked by completing an ensemble of clothing.
+{| class="article-table" style="width:100%;"
+! style="text-align:center;" | Ensemble
+! style="text-align:center;" | Description
+! style="text-align:center;" | Required Items
+! style="text-align:center;" | Reward
+|-
+| style="text-align:center;" | Blue Sleepytime Ensemble
+| style="text-align:center;" | You look cozy from top to bottom. Sweet dreams, sleepy survivor!
+|
+ /  <br /> Jammie Shirt<br />
+ /  <br /> Jammie Pants<br />
+ /  <br /> Patchwork Quilt
+| <gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Sleepy_Emote_Icon.png|'''<span style="color:#E8971E;">Reward</span><br>Sleepy Emote'''<br>''Type /sleepy to rub your groggy eyes.''<br>(Alternate command: /eyerub)<br>See ingame<br>See Beefalo
+</gallery>
+|-
+| style="text-align:center;" | Yawny Jammies Ensemble
+| style="text-align:center;" | You are so ready for a nap. You've never been more ready for anything in your entire life.
+|
+ /  <br /> Jammie Shirt<br />
+ /  <br /> Jammie Pants<br />
+ /  <br /> Patchwork Quilt
+| <gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Yawn Emote_Icon.png|'''<span style="color:#E8971E;">Reward</span><br>Yawn Emote'''<br>''Type /yawn to let everyone know you're ready for an adorable nap!''<br>See ingame<br>See Beefalo
+</gallery>
+|-
+| style="text-align:center;" | Forge Set Ensemble
+| style="text-align:center;" | Why, you!
+|
+One complete The Gladiator set
+| <gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fist Shake Emote Icon.png|'''<span style="color:#E8971E;">Reward</span><br>Fist Shake Emote'''<br>''Type /fistshake to show your frustration.''<br>See ingame<br>See Beefalo
+</gallery>
+|-
+| style="text-align:center;" | Snowfallen Ensemble
+| style="text-align:center;" | The spirit of Winter's Feast will keep you warm when you go a-caroling tonight!
+|
+One complete The Snowfallen set
+| <gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Carol Emote Icon.png|'''<span style="color:#E8971E;">Reward</span><br>Carol Emote'''<br>''Type /carol to sing a Winter's Feast carol.''<br>See ingame<br>See Beefalo
+</gallery>
+|}
+
+ Trivia
+thumb|right|Wilson performing the 'Dab' emote
+* The emote /bonesaw and its alternate commands (/ready, /goingnowhere, /playtime, /threeminutes) are a reference to the 2002 ''Spider-Man'' film. The commands originate from quotes by the character Bonesaw McGraw: "Bonesaw is ready!" and "Hey freak show! You're going nowhere. I got you for three minutes. Three minutes of playtime."
+*When Maxwell's shadow puppets are idling, they do the same emotes as Maxwell.
+* There is an unused 'Dab' emote in the animation files used for one of Klei's [https://twitter.com/klei/status/806637129065381888 tweets] that can be activated, like all other player animations, using commands in the Console. The command is: <code>ThePlayer.AnimState:PlayAnimation("emote_dab_pre")or "emote_dab_loop" or "emote_dab_pst"</code>
+* The Sleepy Emote's old description was "''You are getting very sleepy...''"
+* The /toast emote was added during the Winter's Feast event of 2019.
+* The Yawny Jammies Ensemble used to be called the Purple Jammies Ensemble.
+*The /rude emote resembles the [https://en.wikipedia.org/wiki/Bras_d%27honneur Bras d'honneur], a rude gesture most common in Romance-speaking parts of the world.
+* The animations performed by the Crabby Hermit can also be activated via console, using the following commands:
+** <code>ThePlayer.AnimState:PlayAnimation("idle_tango_loop")</code>
+** <code>ThePlayer.AnimState:PlayAnimation("look")</code>
+** <code>ThePlayer.AnimState:PlayAnimation("idle_clack_loop")</code>
+** <code>ThePlayer.AnimState:PlayAnimation("idle_tap_loop")</code>
+* The /pet and /bigpet emotes were added during the Year of the Beefalo event.
+* In addition to dab, there are a bunch of other unused emotions that can be used by the command
+**<code>ThePlayer.AnimState:PlayAnimation("emote_annoyed_facepalm")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("emote_annoyed_palmdown")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("emote_happycheer")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("emote_sad")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("emote_waving")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("emote_angry")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("emote_strikepose")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("wilson")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("ref_idle")</code>
+* Animations that the character cannot control independently can be played by the command
+**<code>ThePlayer.AnimState:PlayAnimation("emote_feet")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("emote_hands")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("emote_hat")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("emote_pants")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_walter_storytelling")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_walter_storytelling_2")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_inaction_sanity_down")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_inaction")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_walter_storytelling_pst")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_loop_ui")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_hot_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_hot_pst")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_groggy")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_groggy01_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("gift_open_pre")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("gift_open_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("gift_open_pst")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("gift_pre")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("giift_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("gift_pst")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("frozen")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("refuseeat")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("spooked")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_wardrobe1_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("wendy_commune_pst")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("teleport")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime1")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime2")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime3")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime4")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime5")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime6")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime7")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime8")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime9")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime10")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime11")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime12")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("mime13")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_walter")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_winona")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_willow")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_wortox")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_woodie")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_wes")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_wendy")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_wormwood")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_wurt")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_wathgrithr")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("idle_warly")</code>
+* Various tool and action animations can be played independently by the command
+**<code>ThePlayer.AnimState:PlayAnimation("aim_cannon_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("book")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("channel_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("chop_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("cointoss")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("dart")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("eat")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("flute")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("give")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("hide")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("hit")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("horn")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("jump")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("multithrust")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("punch")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("parry_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("pickup")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("pickaxe_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("pocketwatch_cast")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("pocketwatch_portal")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("pocketwatch_warp")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("powerup")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("powerdown")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("run_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("shock")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("shoot_cannon")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("shovel_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("sing")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("sink")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("sleep_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("slingshot")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("staff")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("strum")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("throw")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("till_loop")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("unsaddle")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("upgrade")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("wakeup")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("water")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("whistle")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("wortox_portal_jumpin")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("wortox_portal_jumpout")</code>
+**<code>ThePlayer.AnimState:PlayAnimation("wrap_loop")</code>
+*The book used in the independent action animation appears to be entirely unique.
+
+
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+DST Update Against the Grain.png|Sitting emote as seen in the poster for the ''Against the Grain'' update.
+</gallery>
+
+  Animations 
+<br />
+vi:Emotes
+Category:Don't Starve Together
+Category:Curios

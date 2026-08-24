@@ -1,0 +1,308 @@
+# From Beyond
+
+'''''From Beyond''''' is a free ''Don't Starve Together'' expansion. It is currently being distributed as an "Update Chain", meant to add game-changing features in the same vein as ''Return of Them''. Similar to its predecessor, ''From Beyond'' started as a beta.
+
+{| class="article-table" 
+|+ From Beyond Updates
+!Update
+!Beta Release Date
+!Release Date
+|-
+|Taking Root
+|March 27, 2023
+|April 27, 2023.<ref>[https://forums.kleientertainment.com/forums/topic/147420-dont-starve-together-from-beyond-taking-root-10-years-of-dont-starve/ Don't Starve Together: From Beyond - Taking Root & 10 Years of Don't Starve!] Posted on August 9, 2019.</ref>
+|-
+|Terrors Below
+|June 1, 2023
+|June 15, 2023
+|-
+|Host of Horrors
+|September 28, 2023
+|October 19, 2023
+|-
+|Scrappy Scavengers
+|March 7, 2024
+|March 27, 2024
+|-
+|Staying Afloat
+|June 6, 2024
+|June 27, 2024
+|-
+|Forgone
+|?
+|July 31, 2025
+|}
+
+
+Taking Root
+
+As the power struggle between the moon and shadows escalates, the pressure is mounting for our Survivors. Loyalties will be forged and tested as new rifts start to slowly expand...
+
+Features
+World
+*Lunar Rift in Forest World
+**Ryftstal
+
+ Mechanics
+*Rifts Cycle
+*Planar Damage and Planar Defense
+*Planar Entity Protection
+
+Mobs
+* Grazer
+*Brightshade Gestalt
+*Deadly Brightshade
+
+Structures 
+*Brightsmithy
+*Punching Bag
+*Bright Boxer
+*Shadow Boxer
+
+ Items
+*Brightsmithy Kit
+* Brightshade Sword
+*Brightshade Staff
+*Brightshade Shoevel
+*Brightshade Smasher
+*Brightshade Helm
+*Brightshade Bomb
+*Brightshade Husk
+*Pure Brilliance
+
+
+Tweaks/Changes to existing content
+*Wilson get new "Lunar Innovator" skill on his skill tree.
+*Phase 3 Celestial Champion drops an additional Enlightened Shard upon death. 
+**Renamed "Enlightened Crown Shard" to Enlightened Shard.
+**After Celestial Champion dies, Grainy Transmission will ask player for an Enlightened Shard to start the Lunar Rift Cycle.
+*Dreadstone Armor and Dreadstone Helm now have 5 Planar Defence.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Don't Starve Together- From Beyond - Taking Root Update -Update Trailer-
+Taking_Root_Teaser.png|A teaser image for the ''Taking Root'' update.
+</gallery>
+
+Terrors Below
+
+Something sinister is seeping to the surface, and new horrors have taken up residence in the dark. Will our Survivors be able to band together to push back the encroaching darkness, or are the cracks in their resolve already starting to show?
+
+ Features 
+
+World 
+*Shadow Rift in Cave World
+**Miasma
+**Dreadstone Outcrop
+**Acid Rain
+***Nitre Formation
+
+Mechanics
+*Scrapbook
+
+Mobs
+*Fused Shadeling 
+**Dread Mite
+*Ink Blight
+**Jitters
+**Rasp
+**Shriek
+*Resting Horror
+*Beckoning Hand
+*Charlie
+
+ Structures 
+*Shadowcraft Plinth
+
+Items
+*Shadowcraft Plinth Kit
+*Void Cowl
+*Void Robe
+*Umbralla
+*Shadow Reaper
+*Dark Tatters
+* Scrapbook Page
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+File:Terrors Below Old Menu.jpeg|Terror Below Old menu animation
+File:Terrors Below logo on Steam.jpeg|Terrors Below logo on Steam
+File:Terrors Below Menu.png|Terror Below menu animation
+File:Don't Starve Together- From Beyond - Terrors Below Update -Update Trailer-
+File:Terrors Below Preview.jpg|Terrors Below Poster
+File:Terrors Below Update Motd Box.png|Terrors Below Poster
+</gallery>
+
+Host of Horrors
+
+
+ Features 
+
+World
+*Abandoned Junk
+*Suspicious Dirt Pile (with tooth)
+*Koalefant Carcass
+
+Mobs
+*Bright-Eyed Frog
+
+Boss Monsters
+*Armored Bearger
+*Crystal Deerclops
+*Possessed Varg
+
+Mechanics
+*Lunar Hail
+*More categories to the Scrapbook
+
+Structures
+*Ice Crystaleyezer
+*Sawhorse
+*Wooden Chair
+*Wooden Stool
+*Round Wooden Table
+*Square Wooden Table
+
+Items
+*Research Notes
+*Scrap
+*W.A.R.B.I.S. Head Gear
+*W.A.R.B.I.S. Armor
+*Auto-Mat-O-Chanic
+*Spark Ark
+*Polar Bearger Bin
+*Ice Crystaleyezer Kit
+*Howlitzer
+*Art?
+*Table Lamp
+*Table Vase
+*Empty Frame
+*Pleasant Portrait
+*Gramophone
+*Records
+
+ Scrappy Scavengers 
+
+Features
+ Items 
+
+*Brambleshade Armor
+*Embalming Spritz
+*Elastispacer
+*Horizon Expandinator
+*Lunar Funcap
+*Scrappy Chapauldron
+*Scrap Wall
+*Slimy Salve
+*Stuffed Night Cap
+
+ Structures 
+
+*Tall Chest
+*Tall Scaled Chest
+
+ Objects 
+
+* Junk Pile
+* Teetering Junk Pile
+* Junky Fence
+* Pig/Merm Skeleton
+
+ Mobs 
+
+* Scrappy Werepig
+* W.O.B.O.T.
+
+Staying Afloat
+
+
+While Wurt and Winona hammer away on their own visions for the future, it seems the Constant's sea has seen some changes of its own. Be prepared to rock the boat in the name of progress!
+
+ Features 
+
+ Mobs 
+
+*Crab Guard
+*Crab Knight
+*Marotter
+
+ Structures & Objects 
+
+*Archaic Boat
+*Cannon Tower
+*Crab King Bumper
+*Frostjaw Figure
+*Gloomthorn
+*Gourmet Salt Lick
+*Marotter Den
+*Sproutrock
+
+Items
+
+*Archaic Boat Kit
+*Cooked Nightberry
+*Crab King Bumper Kit
+*Geode Fruit
+*Gloomthorn Sapling
+*Kelp Patch
+*Nightberry
+*Sproutrock Sapling
+*Surprising Seed
+
+ Depths of Duplicity 
+
+Deep in the caves, some things will protect you, while others will bring harm. Your survival hinges on knowing which is which. Choose wisely.
+
+ Mobs 
+
+* Benevolent Rabbit King
+* Fortuitous Rabbit
+* Great Depths Worm
+* Icker
+* Lurking Nightmare
+* Mimicreep
+* Ornery Chest
+* Possessed Shadow Atrium
+* Rictus
+* Royal Rabbit Enforcer
+* Wrathful Rabbit King
+
+ Structures & Objects 
+
+* Icker Preserve
+* Portable Den
+* Stone Chair
+* Stone Stool
+* Stone Round Table
+* Stone Square Table
+
+ Items 
+
+* Beefalo Gloom Bell
+* Burrowing Horn
+* Coat of Carrots
+* Gloomerang
+* Icker Jar
+* Icker Preserve Kit
+* Moon Glass Saw Blade
+* Nightmare Saddle
+* Spelunker's Bridge Kit
+* Rabbit King Cudgel
+* Shadow Maul
+* Warren Wreath
+
+Version History 
+
+
+ Trivia 
+* The name ''From Beyond'' may be a reference to H.P. Lovecraft's short story of the same name.
+
+References
+
+
+
+Category:Don't Starve Together
+Category:From Beyond
+Category:Content
+vi:From Beyond
+zh:来自域外

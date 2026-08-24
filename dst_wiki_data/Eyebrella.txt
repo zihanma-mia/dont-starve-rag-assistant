@@ -1,0 +1,82 @@
+# Eyebrella
+
+|tier = 2
+|perk = Delays overheating in Summer.<br>Protects from rain and lightning.
+|description=An eye on the sky keeps you dry.}}
+
+The '''Eyebrella''' is a Dress Item from the ''Reign of Giants'' DLC that equips to the head slot. It requires 1 Deerclops Eyeball, 15 Twigs, and 4 Bone Shards to craft and an Alchemy Engine to prototype. A Sewing Kit repairs 55.5% of its durability. 
+
+It provides 240 points of protection from Overheating and absolute protection from Rain and Lightning. 
+
+The Eyebrella is considered to be an incredibly valuable dress item for both Spring and Summer, having the highest protective stats in game for the effects of both seasons. With careful use, the Eyebrella can be kept in good condition throughout Spring with only a single use of a Sewing Kit.
+
+The Eyebrella is the only item aside from the Rain Coat to provide 100% protection from wetness, which means that a player can protect against the frequent Rain of spring while keeping both the hands and chest slot free.
+
+While playing as WX-78, the Eyebrella will completely negate all rain damage with only one equipment slot required. It is worth noting, however, that the player will be unable to utilize a SYSTEM OVERLOAD while the item is equipped due to the protection from lightning. It is also wise for WX-78 to use the Eyebrella during Summer, as it will provide maximum overheating protection in the head slot without adding wetness and causing damage as some other dress items will.
+
+  Downloadable Content 
+In the ''Hamlet'' DLC, the Eyebrella crafting recipe is unavailable, however, a Blueprint for it can be bought with 300 Oincs from The Tinkerer's Tower. The Deerclops Eyeball is available at 'The Sty' Oddities Emporium.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Beastly Eyebrella Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Beastly Eyebrella'''<br>''You can't shake the feeling that a terrifying creature has its eye on you.''<br>See ingame
+Victorian Eyebrella Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Victorian Eyebrella'''<br>''You feel the most comforting sensation that something's watching over you.''<br>See ingame
+Glass Eyebrella Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Glass Eyebrella'''<br>''Somewhere in the Constant there's a Deerclops missing her contact lens.''<br>See ingame
+</gallery>
+ Tips
+
+* Players can use the Hostile Flare to fight Deerclops more than once per Winter season, with the goal to acquire more than one Deerclops Eyeball.
+
+  Trivia 
+* The Eyebrella once temporarily replaced the Deerclops Eyeball.
+* The Eyebrella was originally a handheld umbrella before becoming a hat.
+* The word "Eyebrella" is a portmanteau of the words "Eye" and "Umbrella"
+
+  Gallery 
+<gallery widths="350" hideaddbutton="true" position="left" type="slideshow">
+Eyebrella Wilson.png|Wilson wearing an Eyebrella.
+Eyebrella Willow.png|Willow wearing an Eyebrella.
+Eyebrella Wolfgang.png|Wolfgang wearing an Eyebrella.
+Eyebrella Wendy.png|Wendy wearing an Eyebrella.
+Eyebrella WX-78.png|WX-78 wearing an Eyebrella.
+Eyebrella Wickerbottom.png|Wickerbottom wearing an Eyebrella.
+Eyebrella Woodie.png|Woodie wearing an Eyebrella.
+Eyebrella Wes.png|Wes wearing an Eyebrella.
+Eyebrella Maxwell.png|Maxwell wearing an Eyebrella.
+Eyebrella Wagstaff.png|Wagstaff wearing an Eyebrella.
+Eyebrella Wigfrid.png|Wigfrid wearing an Eyebrella.
+Eyebrella Webber.png|Webber wearing an Eyebrella.
+Eyebrella Walani.png|Walani wearing an Eyebrella.
+Eyebrella Warly.png|Warly wearing an Eyebrella.
+Eyebrella Wilbur.png|Wilbur wearing an Eyebrella.
+Eyebrella Woodlegs.png|Woodlegs wearing an Eyebrella.
+Eyebrella Wilba.png|Wilba wearing an Eyebrella.
+Eyebrella Wormwood.png|Wormwood wearing an Eyebrella.
+Eyebrella Wheeler.png|Wheeler wearing an Eyebrella.
+Eyebrella Winona.png|Winona wearing an Eyebrella.
+Eyebrella Wortox.png|Wortox wearing an Eyebrella.
+Eyebrella Wurt.png|Wurt wearing an Eyebrella.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+Wilson with eyebrella.png|Wilson holding the original version of the Eyebrella.
+Original Eyebrella.png|The icon for the old version of the Eyebrella.
+Original Eyebrella Texture.png|Texture for the old version of the Eyebrella.\
+Eyebrella in Terraria.png|Eyebrella in Terraria
+</gallery>
+
+
+es:Ojombrilla
+fr:Œilbrelle
+Category:Cooling
+Category:Dress Tab
+Category:Equipable Items
+Category:Items
+Category:Reign of Giants
+Category:Science
+Category:Water Resistant
+Category:Limited use
+Category:Hats
+Category:Non-Flammable
+Category:Shock Resistant

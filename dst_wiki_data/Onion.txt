@@ -1,0 +1,39 @@
+# Onion
+
+__notoc__
+
+
+
+The '''Onion''' is a vegetable food item in ''Don't Starve Together''. Onions can be farmed with a small chance to appear from normal Seeds or directly planted using Onion Seeds. Feeding an Onion to a bird in a Birdcage will produce 1 Onion Seed, as of the "Reap What You Sow" update.
+
+When eaten raw, Onion restores 9.375 Hunger at the cost of 10 Sanity. They take 15 days to spoil. 
+
+It can be used as an ingredient in several Crock Pot recipes and is required for Salsa Fresca, Bone Bouillon, Grim Galette and Moqueca. 
+ Roasted Onion 
+A '''Roasted Onion''' is obtained by cooking an Onion over a fire. It restores 1 more Health and deducts 5 less Sanity than the raw version and takes 10 days to spoil. Besides this, it shares the same uses as raw Onions.
+
+  Usage 
+
+
+
+
+ Recipes 
+
+
+
+
+
+
+  The Gorge 
+Onions are featured in ''The Gorge'' event in ''Don't Starve Together''. They grow from Pointy Seeds, which can be bought from Sammy for one Old Coin. An Onion can be made into a Roast Onion by being cooked at the Campfire next to the Swamp Pig Elder. Onions can be used in a variety of Cooking Recipes exclusive to The Gorge.
+
+  Trivia 
+* The Onion was originally exclusive to ''The Gorge'' event, but it was later introduced into the main game along with the Warly Character Update.
+
+vi:Onion
+ru:Лук
+event
+Category:Perishables
+Category:Healing
+Category:Sanity Loss
+Category:Vegetables

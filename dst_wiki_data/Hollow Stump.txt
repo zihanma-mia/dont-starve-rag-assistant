@@ -1,0 +1,71 @@
+# Hollow Stump
+
+|spawnCode = "catcoonden"
+|resources = &times;2 &times;2<br>+ random item (see below)
+|renew = No (Yes )
+|tool = 
+}}
+
+The '''Hollow Stump''' is a naturally-spawning object from the ''Reign of Giants'' DLC, found only in a Deciduous Forest Biome. It is a large stump with a hole, with yarn hanging from its branches and a ball of yarn on the side. It is the home of a Catcoon.
+
+The Hollow Stump can be destroyed with a Hammer to yield 2 Twigs, 2 Logs, and a chance of another random item, detailed below in the chart.
+
+A Hollow Stump initially starts with 9 Catcoon lives. The life counter decreases every time a Catcoon from the stump is killed, and the Hollow Stump regenerates one Catcoon life every 120 seconds. If a Hollow Stump runs out of lives completely, the stump will go into an "empty" state. It will never spawn another Catcoon and will serve no purpose other than to be hammered down for its resources. Despite appearing to be mostly destroyed, a Hollow Stump in this state will drop the same number of items as a functional one.
+
+Spawned Catcoons wander within 30 metres of their Hollow Stump.
+
+ Drops 
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" |Chance
+! scope="col" |Item
+|-
+|30%
+|
+|-
+|20%
+|
+|-
+|5%
+|
+|-
+|2%
+|
+|}
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', the Hollow Stump has 20 inventory slots. Catcoons will store any item they pick up from the ground into the stump. Players can search the Hollow Stump to retrieve those items, but doing so will aggro the Catcoon.
+
+The Hollow Stump will only drop 2 Twigs and 2 Log when destroyed.
+
+An empty Hollow Stump will regenerate after 15-20 days, becoming an inhabited Hollow Stump.
+
+Hammered/Burnt Hollow Stump attempt to regrow in 7.5 days in spring, 15 days in autumn. The regrown Hollow Stump requires an empty space with 3 metres radius, within 20 metres of the destroyed Hollow Stump, at least 20 metres away from any wall or structure.
+
+  Trivia 
+
+* Catcoons spawning a total of 9 times, as well as the cat having 9 unique "gifts", is a reference to the myth that cats have 9 lives.
+* Despite Catcoons being hostile towards Wortox, he still calls it "A home for friends".
+
+  Bugs 
+
+* Sometimes Catcoons will attempt to enter a hammered Hollow Stump, resulting in them repeatedly hissing indefinitely.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Catcoon icon deciduous forest.png|Hollow Stump icon on a Map.
+Art Stream 19 Catcoon.png|A Hollow Stump as seen in a drawing from Art Stream #19.
+</gallery>
+
+
+__NOTOC__
+Category:Reign of Giants
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Naturally Spawning Objects
+Category:Structures
+Category:Non-Renewable
+Category:Flammable Objects

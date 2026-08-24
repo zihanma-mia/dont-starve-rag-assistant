@@ -1,0 +1,38 @@
+# Flup
+
+,  (25%)'''
+|spawnCode = "flup"
+|specialAbility = Retreats underground when not attacking}}
+
+
+A '''Flup''' is a hostile Mob found in the ''Shipwrecked'' DLC. It lives in the Tidal Marsh Biome. Flup can be seen as the ''Shipwrecked'' counterpart of the Tentacles. A Flup will hide in the mud and wait for a creature or the player to come along before jumping out and striking. If one looks closely, they can see the eye of a Flup sticking out from the ground, or bubbles indicating their presence. Flups will attack by lashing their tongue out.
+
+Flups can easily catch unsuspecting new players off guard and likely kill them if they are not prepared for a random attack.
+
+ Fighting Strategy 
+
+
+ Trivia 
+* Flups may be based on real-life mudskippers, amphibious fish that live in tropical regions and can also live on land. Their appearance also resembles anglerfish, fish that have a protrusion on their head. Their third eye appears to be quite similar to a Periscope, which is commonly used on submarines to search for threats while submerged.
+* The concept of the Flup is actually older than Maxwell's current design, as seen in a concept art drawing.
+* The old Flup model was found in the ''Don't Starve Newhome'' files.
+* Flups have invisible spawners in Tidal Marshes they're supposed to spawn from every 2 to 4 days, but these spawners didn't work before the Don't Starve Mega Update. They used to check if the spawner is on Tidal Marsh Turf, then check if the spawner is in the ocean, so the check always fails since it isn't possible.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+
+Flup1.png|The Flup in all of its glory.
+FlupEye.png|A Flup being a creep.
+Don't Starve Concept Art 3.jpg|Flup concept art
+Sleeping flup.png|A sleeping Flup.
+Frozen flup.png|A frozen Flup.
+Attacking flup.png|An attacking Flup.
+Old flup model.png|Old flup model
+Mob concept art.jpg|Flup concept art
+</gallery>
+
+
+ru:Флап
+Category:Hostile Creatures
+Category:Monsters
+Category:Surface Creatures

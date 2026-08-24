@@ -1,0 +1,7 @@
+# Molten Darts
+
+'''Molten Darts''' is an item added to ''The Forge'' in ''Don't Starve Together''.
+
+This item fires fire projectiles that deal 25 damage to the target. Of these, when shooting, it is impossible to miss the enemy.
+
+Molten Dart's main ability is Molten Bolt: Launches a fiery projectile that deals 50 damage and causes Crocomanders to come out of their shield.

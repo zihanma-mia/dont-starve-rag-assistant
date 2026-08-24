@@ -1,0 +1,15 @@
+# Ocean Fog
+
+The '''Fog''' is a natural world entity found at the edges of the map in the ''Shipwrecked'' DLC. Entering the Fog will teleport the player to the opposite side of the map, and will cause the player to lose 15 .
+
+When the player approaches the Fog, the character will make a comment to indicate the proximity. Once the character enters the fog, control of the character will be lost, and the screen will fade out. Immediately after the screen will fade in to show the teleported character moving out of the fog. The control of the character will be regained when they completely exit the Fog.
+
+A less dense version of the fog can also be found randomly on the Ocean during the first 2 segments of the day, and near Wrecks. These are just visual effects and have no functionality.
+
+  Tips 
+* Due to the loss of control when entering Fog, Waves cannot be avoided, so caution is advised.
+** Players are advised to utilize an Umbrella or waterproof clothing (such as the Snakeskin Hat or Snakeskin Jacket) to reduce wetness from Waves.
+** If one becomes very wet, quickly find land/shelter and place down a fire source to reduce the Wetness sanity drain (or additional damage, in the case of WX-78).
+
+  Bugs 
+* In a Hamlet-compatible world, Ocean Fog disappears after creating any interiors.

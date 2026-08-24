@@ -1,0 +1,20 @@
+# Geode Fruit
+
+28.4%<br>28.4%<br>21.3%<br>7.1%<br>7.1%<br>7.1%
+|droppedBy = 
+|spawnCode = "ancientfruit_gem"
+|scrapbook = Even the heart of stone can be cracked by a little warmth... or perhaps a lot.
+}}
+
+The '''Geode Fruit''' is an Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. Geode Fruits grow periodically on Sproutrocks, where 3 of them can be picked from at once. 
+
+  Usage 
+
+Geode Fruits can be placed near a Campfire, Fire Pit, Scaled Furnace, or any other heat source. When they heat up to 60°, the fruits will break, dropping a random Gem.
+
+  Trivia 
+
+* Geode Fruits were added in the ''Staying Afloat'' update.
+
+
+Category:From Beyond

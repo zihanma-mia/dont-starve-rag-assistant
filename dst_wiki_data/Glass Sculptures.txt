@@ -1,0 +1,106 @@
+# Glass Sculptures
+
+'''Glass Sculptures''' are carryable Structures exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. In order to acquire Glass Sculptures, the players need to fight the Antlion during Summer. Glass Sculptures can be broken with a Hammer quite easily, and will also break if the Antlion spawns in a new Sand Castle or Sand Spike underneath the Sculpture. Similar to Suspicious Marble and Chess Pieces, they cannot be put in the Inventory and go directly into the chest slot if picked up, causing the player to become very slow.
+__NOTOC__
+
+Glass Spike
+<br />
+
+
+
+'''Glass Spikes''' come in three different sizes. To obtain a Glass Spike, players need to melt the Antlion's Sand Spikes using a Torch, a Fire Staff, or a Lighter.
+
+
+
+Glass Castle
+
+
+
+To obtain a '''Glass Castle''', players need to use a Torch, a Fire Staff, or a Lighter to melt the Sand Castles that are used by the Antlion to trap them.
+
+
+
+ Tips
+* An easy way to carry Glass Sculptures is to ride a Beefalo, since Beefalo are not affected by the players' speed.
+
+ Trivia
+* Glass Sculptures were introduced in the ''Heart of the Ruins'' update.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Glass Spike Short Wilson.png|Wilson carrying a short Glass Spike.
+Glass Spike Short Willow.png|Willow carrying a short Glass Spike.
+Glass Spike Short Wolfgang.png|Wolfgang carrying a short Glass Spike.
+Glass Spike Short Wendy.png|Wendy carrying a short Glass Spike.
+Glass Spike Short WX-78.png|WX-78 carrying a short Glass Spike.
+Glass Spike Short Wickerbottom.png|Wickerbottom carrying a short Glass Spike.
+Glass Spike Short Woodie.png|Woodie carrying a short Glass Spike.
+Glass Spike Short Wes.png|Wes carrying a short Glass Spike.
+Glass Spike Short Maxwell.png|Maxwell carrying a short Glass Spike.
+Glass Spike Short Wigfrid.png|Wigfrid carrying a short Glass Spike.
+Glass Spike Short Webber.png|Webber carrying a short Glass Spike.
+Glass Spike Short Winona.png|Winona carrying a short Glass Spike.
+Glass Spike Short Warly.png|Warly carrying a short Glass Spike.
+Glass Spike Short Wortox.png|Wortox carrying a short Glass Spike.
+Glass Spike Short Wormwood.png|Wormwood carrying a short Glass Spike.
+Glass Spike Short Wurt.png|Wurt carrying a short Glass Spike.
+</gallery>
+
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Glass Spike Medium Wilson.png|Wilson carrying a medium Glass Spike.
+Glass Spike Medium Willow.png|Willow carrying a medium Glass Spike.
+Glass Spike Medium Wolfgang.png|Wolfgang carrying a medium Glass Spike.
+Glass Spike Medium Wendy.png|Wendy carrying a medium Glass Spike.
+Glass Spike Medium WX-78.png|WX-78 carrying a medium Glass Spike.
+Glass Spike Medium Wickerbottom.png|Wickerbottom carrying a medium Glass Spike.
+Glass Spike Medium Woodie.png|Woodie carrying a medium Glass Spike.
+Glass Spike Medium Wes.png|Wes carrying a medium Glass Spike.
+Glass Spike Medium Maxwell.png|Maxwell carrying a medium Glass Spike.
+Glass Spike Medium Wigfrid.png|Wigfrid carrying a medium Glass Spike.
+Glass Spike Medium Webber.png|Webber carrying a medium Glass Spike.
+Glass Spike Medium Winona.png|Winona carrying a medium Glass Spike.
+Glass Spike Medium Warly.png|Warly carrying a medium Glass Spike.
+Glass Spike Medium Wortox.png|Wortox carrying a medium Glass Spike.
+Glass Spike Medium Wormwood.png|Wormwood carrying a medium Glass Spike.
+Glass Spike Medium Wurt.png|Wurt carrying a medium Glass Spike.
+</gallery>
+
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Glass Spike Tall Wilson.png|Wilson carrying a tall Glass Spike.
+Glass Spike Tall Willow.png|Willow carrying a tall Glass Spike.
+Glass Spike Tall Wolfgang.png|Wolfgang carrying a tall Glass Spike.
+Glass Spike Tall Wendy.png|Wendy carrying a tall Glass Spike.
+Glass Spike Tall WX-78.png|WX-78 carrying a tall Glass Spike.
+Glass Spike Tall Wickerbottom.png|Wickerbottom carrying a tall Glass Spike.
+Glass Spike Tall Woodie.png|Woodie carrying a tall Glass Spike.
+Glass Spike Tall Wes.png|Wes carrying a tall Glass Spike.
+Glass Spike Tall Maxwell.png|Maxwell carrying a tall Glass Spike.
+Glass Spike Tall Wigfrid.png|Wigfrid carrying a tall Glass Spike.
+Glass Spike Tall Webber.png|Webber carrying a tall Glass Spike.
+Glass Spike Tall Winona.png|Winona carrying a tall Glass Spike.
+Glass Spike Tall Warly.png|Warly carrying a tall Glass Spike.
+Glass Spike Tall Wortox.png|Wortox carrying a tall Glass Spike.
+Glass Spike Tall Wormwood.png|Wormwood carrying a tall Glass Spike.
+Glass Spike Tall Wurt.png|Wurt carrying a tall Glass Spike.
+</gallery>
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Glass Castle Wilson.png|Wilson carrying a Glass Castle.
+Glass Castle Willow.png|Willow carrying a Glass Castle.
+Glass Castle Wolfgang.png|Wolfgang carrying a Glass Castle.
+Glass Castle Wendy.png|Wendy carrying a Glass Castle.
+Glass Castle WX-78.png|WX-78 carrying a Glass Castle.
+Glass Castle Wickerbottom.png|Wickerbottom carrying a Glass Castle.
+Glass Castle Woodie.png|Woodie carrying a Glass Castle.
+Glass Castle Wes.png|Wes carrying a Glass Castle.
+Glass Castle Maxwell.png|Maxwell carrying a Glass Castle.
+Glass Castle Wigfrid.png|Wigfrid carrying a Glass Castle.
+Glass Castle Webber.png|Webber carrying a Glass Castle.
+Glass Castle Winona.png|Winona carrying a Glass Castle.
+Glass Castle Warly.png|Warly carrying a Glass Castle.
+Glass Castle Wortox.png|Wortox carrying a Glass Castle.
+Glass Castle Wormwood.png|Wormwood carrying a Glass Castle.
+Glass Castle Wurt.png|Wurt carrying a Glass Castle.
+</gallery>
+vi:Glass Sculptures
+Category:A New Reign
+Category:Structures

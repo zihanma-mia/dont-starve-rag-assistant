@@ -1,0 +1,14 @@
+# Serving
+
+Silver Plate 
+
+
+The '''Silver Plate''' is an item added in The Gorge event. You can put a dish on a plate, then its cost will increase. All dishes can be put except for dishes labeled "Soup". Used later in the game to red mark and gnaw's favor.
+
+ Silver Bowl 
+
+
+The '''Silver Bowl''' is an item added in the The Gorge event. Usage is similar to a plate, but only dishes labeled "Soup" can be used.
+
+Category:Events
+vi:Serving

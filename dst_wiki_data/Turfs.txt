@@ -1,0 +1,522 @@
+# Turfs
+
+thumb|360px|All turfs in order of priority. Turfs with higher priority will partly cover other turfs.
+
+'''Turfs''' are floor and ground-tile items. They can be dug up with a Pitchfork and used for decoration or fuel. Turfs can fuel all structures except the Night Light. Turfs cannot be used to fertilize plants.
+
+200px|thumb|right
+
+Turfs generally don't affect Mobs except:
+* Some birds only land on certain turfs and certain seasons.
+* BFB cannot land on Deep rainforest and Gas rainforest turfs because they have a canopy. It cannot land on all kinds of turfs in the Pig City, either.
+* Spider nests create a special turf called Sticky Webbing, which slows the player and some Mobs down.
+
+Roads and Trails are not turfs and cannot be moved. If the player digs up a Runic Turf, it will be destroyed. Cobblestones gives the player 30% faster movement. Scaled Flooring reduces heat.
+
+32px Downloadable Content
+
+In the ''Shipwrecked'' DLC, Puddles cannot spawn on craftable turfs but they can still flood them. Coffee Plant and Elephant Cactus can only be planted on ashy, magma, or volcanic turfs, but they can grow on any turf after they have been planted.
+
+In the ''Hamlet'' DLC, Nettle can be planted on any turf, but they can only grow on Dense or Deep Rainforest turfs. The player cannot use a Pitchfork to dig up Deep Rainforest and Gas Rainforest turfs. Pitchfork will lose all of its durability if the player try to dig up Gas Rainforest turfs. Stone Road Turf gives the player 30% faster movement. Stone Road Turf, Flat Stone Turf and Lawn Turf prevents BFB from landing.
+
+  Don't Starve Together 
+Dock Kit is a special turf exclusive in the ''Don't Starve Together'', it can only be placed on Coastal Ocean tile, and can not be dug up with a Pitchfork, instead its removal requires explosion damage like Gunpowder. When Dock Kit is placed on a Ocean tile, that tile will become walkable land.
+
+Turf List
+{| class="article-table sortable" style="text-align:center;"
+|-
+! style="text-align:center;" |Turf
+! style="text-align:center;" |Name
+! style="text-align:center;" |DLC
+! style="text-align:center;" |Found at
+! style="text-align:center;" |Craft
+! style="text-align:center;" |Tier
+|-
+|
+| Forest Turf
+|
+|Forest
+|&times;1 &times;1 
+| 
+|-
+|
+|Grass Turf
+|
+|Grasslands
+|&times;1 &times;1 
+| 
+|-
+|
+|Marsh Turf
+|
+|Marsh
+|&times;1 &times;2 
+|32px|link=Wurt  
+|-
+|
+|Rocky Turf
+|
+|Rockyland<br>Pinacle 
+|&times;1 &times;1 
+| 
+|-
+|
+|Savanna Turf
+|
+|Savanna
+|&times;1 &times;1 
+| 
+|-
+|
+|Mud Turf
+|
+| Sunken Forest
+|&times;1 &times;1 
+| 
+|-
+|
+|Slimy Turf
+|
+| Sunken Forest
+|&times;1 &times;1 
+| 
+|-
+|
+| Fungal Turf
+|
+|Mushtree Forest
+|&times;1 //&times;1 
+| 
+|-
+|
+|Cave Rock Turf
+|
+|Rocky Plains & <br>Stalagmite Terrain
+|&times;3 
+| 
+|-
+|
+|Guano Turf
+|
+|Rocky Plains & <br> Stalagmite Terrain
+|&times;2 
+| 
+|-
+|
+| Wooden Flooring
+|
+|Pig King
+|×1
+|
+|-
+|
+|Cobblestones
+|
+|Mosaic
+|&times;1 &times;1 <br> ×1  ×1  <br> &times;1 &times;2 
+|
+|-
+|
+|Carpeted Flooring
+|
+|Set Pieces
+|×1 ×1
+|
+|-
+|
+|Checkerboard Flooring
+|
+|Set Pieces
+|×1
+|
+|-
+|
+|Deciduous Turf
+| 
+|Deciduous Forest
+|&times;1 &times;1 
+| 
+|-
+|
+|Sandy Turf
+| 
+|Desert
+|&times;1 &times;1 
+| 
+|-
+|
+| Jungle Turf
+|
+|Jungle
+|
+|
+|-
+|
+|Magma Turf
+|
+|Magma Field
+|
+|
+|-
+|
+|Tidal Marsh Turf
+|
+|Tidal Marsh
+|
+|
+|-
+|
+| Meadow Turf
+|
+|Meadow
+|
+|
+|-
+|
+|Ashy Turf
+|
+|Volcano
+|
+|
+|-
+|
+|Volcano Turf
+|
+|Volcano
+|
+|
+|-
+|
+|Snakeskin Rug
+|
+|
+|×2 ×1 
+|
+|-
+|
+|Painted Sand Turf
+|
+|Painted
+|
+|
+|-
+|
+|Cultivated Turf
+|
+|Cultivated
+|×2 ×1 
+|
+|-
+|
+|Lawn Turf
+|
+|Pig City
+|×2 ×1 
+|
+|-
+|
+|Flat Stone Turf
+|
+|Pig City
+|×1 
+|32px|link=Key to the City 
+|-
+|
+|Stone Road Turf
+|
+|Pig City
+|×2 ×1 
+|32px|link=Key to the City 
+|-
+|
+|Mossy Turf
+|
+|Suburbs
+|
+|
+|-
+|
+|Rainforest Turf
+|
+|Rainforest
+|
+|
+|-
+|
+|Wild Plains Turf
+|
+|Wild Plains
+|
+|
+|-
+|
+|Beard Hair Rug
+| 
+|
+|×1 ×1  <br> ×2 ×2 
+|
+|-
+|
+|Dense Turf
+|
+|
+|×1 ×2 ×1 
+|
+|-
+|
+| Scaled Flooring
+|
+|
+|×1 ×1 
+|
+|-
+|
+|Rocky Beach Turf
+|
+|Rocky Beach Turf
+|&times;1 &times;1 
+| 
+|-
+|
+|Shell Beach Turf
+|
+|Hermit Island
+|×1 x1 
+| 
+|-
+|
+|Moon Crater Turf
+|
+|Lunar Forest
+|&times;1 &times;2 
+|   
+|-
+|
+|Mutated Fungal Turf
+|
+|Lunar Grotto
+|&times;1 &times;2 
+|   
+|-
+|
+|Ancient Stonework
+|
+|Ancient Archive
+|&times;1x1<code></code>
+| 
+|-
+|48x48px
+|Ancient Flooring
+|
+|Ruins
+|x232x32pxx1
+|42x42px32x32px31x31px
+|-
+|48x48px
+|Ancient Tilework
+|
+|Ruins
+|x232x32pxx1
+|42x42px32x32px31x31px
+|-
+|48x48px
+|Ancient Brickwork
+|
+|Ruins
+|x232x32pxx1
+|42x42px32x32px31x31px
+|-
+|48x48px
+|Imitation Ancient Flooring
+|
+|
+|x2
+|42x42px32x32px31x31px
+|-
+|48x48px
+|Imitation Ancient Tilework
+|
+|
+|x2
+|42x42px32x32px31x31px
+|-
+|48x48px
+|Imitation Ancient Brickwork
+|
+|
+|x2
+|42x42px32x32px31x31px
+|-
+|48x48px
+|Grey Mosaic Flooring
+|31x31px
+|Stage
+|x1 31x31px
+|
+|-
+|48x48px
+|Red Mosaic Flooring
+|31x31px
+|Stage
+|x1 31x31px
+|
+|-
+|48x48px
+|Blue Mosaic Flooring
+|31x31px
+|
+|x1 31x31px
+|
+|-
+|48x48px
+|Lush Carpet
+|31x31px
+|Stage
+|×1 ×1 31x31px
+|
+|-
+|
+|Moon Quay Beach Turf
+|
+|Moon Quay
+|&times;1 &times;1 
+| 
+|-
+|
+|Dock Kit
+|
+|Moon Quay
+|&times;4 &times;1 &times;2 &times;1 
+| 
+|-
+|
+|Brick Flooring
+|
+|
+|&times;1 &times;2 
+| 
+|-
+|
+|Gold Flooring
+|
+|
+|&times;1 &times;1 
+| 
+|}
+
+Priority
+thumb|One Marsh Turf surrounded by eight Sandy Turfs. The Sandy Turf is dominant, so the Marsh Turf is smaller.thumb|One Sandy Turf surrounded by eight Marsh Turfs. Again, the Sandy Turf is dominant and larger, despite there being only one.
+
+Turfs with higher priority or "dominance" will partly cover other turfs. For example, a Carpeted Flooring turf will always partly cover a Checkerboard Flooring turf when they are next to each other. Turf priority is purely aesthetic.
+
+The following list starts with the highest priority turf, going to the lowest priority turf.
+
+''Don't Starve''
+thumb|center|397x397px|Turfs in ''Don't Starve''.
+
+none|thumb|704x704px|Another example of turfs layout, assorted and labeled (minor problems such as with the green fungus turf, but shouldn't bother much)
+
+# Beard Hair Rug24px|link=Hamlet
+# Carpeted Flooring
+# Snakeskin Rug 24px|link=Shipwrecked
+# Checkering Flooring
+# Wooden Flooring
+# Toxic Turf (Gas Rainforest Turf)
+# Stone Road Turf 24px|link=Hamlet
+# Lawn Turf 24px|link=Hamlet
+# Flat Stone Turf 24px|link=Hamlet
+# Mossy Turf 24px|link=Hamlet
+# Cultivated Turf 24px|link=Hamlet
+# Dense Rainforest Turf (Deep Rainforest Turf) 24px|link=Hamlet
+# Rainforest Turf 24px|link=Hamlet
+# Wild Plains Turf 24px|link=Hamlet
+# Painted Sand Turf 24px|link=Hamlet
+# Dense Turf 24px|link=Hamlet
+# Mud Turf
+# Cave Rock Turf
+# Slimy Turf
+# Fungal Turf (Green)
+# Fungal Turf (Red)
+# Fungal Turf (Blue)
+# Guano Turf
+# Meadow Turf 24px|link=Shipwrecked
+# Tidal Marsh Turf 24px|link=Shipwrecked
+# Magma Turf 24px|link=Shipwrecked
+# Jungle Turf 24px|link=Shipwrecked
+# Ashy Turf 24px|link=Shipwrecked
+# Volcano Turf 24px|link=Shipwrecked
+# Sandy Turf 24px|link=Reign of Giants
+# Deciduous Turf 24px|link=Reign of Giants
+# Barren (no Turf)
+# Grass Turf
+# Forest Turf
+# Savanna Turf
+# Rocky Turf
+# Marsh Turf
+# Cobblestones
+# Beach (no Turf in a 24px|link=Shipwrecked world)
+# Battleground Turf 24px|link=Hamlet
+</div>
+
+''Don't Starve Together'' 
+
+#Beard Hair Rug
+#Carpeted Flooring
+#Lush Carpet
+#Blue Mosaic Flooring
+#Red Mosaic Flooring
+#Grey Mosaic Flooring
+#Checkered Flooring
+#Gold Flooring
+#Wooden Flooring
+#Scaled Flooring
+#Dock Kit
+#Moon Crater Turf
+#Ancient Brickwork
+#Imitation Ancient Brickwork
+#Ancient Tilework
+#Imitation Ancient Tilework
+#Ancient Flooring
+#Imitation Ancient Flooring
+#Ancient Stonework
+#Mud Turf
+#Cave Rock Turf
+#Slimy Turf
+#Mutated Fungal Turf
+#Fungal Turf (Green)
+#Fungal Turf (Red)
+#Fungal Turf (Blue)
+#Guano Turf
+#Sandy Turf
+#Deciduous Turf
+#Barren (no Turf)
+#Grass Turf
+#Forest Turf
+#Savanna Turf
+#Rocky Turf
+#Marsh Turf
+#Shell Beach Turf
+#Moon Quay Beach Turf
+#Rocky Beach Turf
+#Brick Flooring
+#Cobblestones
+</div>
+
+ Trivia 
+* Turf used to be dug up with a Shovel.
+*In the ''Hamlet'' DLC, Deep Rainforest Turf and Gas Rainforest Turf can be obtained using the Console. Their spawn codes are <code>"turf_deeprainforest"</code> and <code>"turf_gasjungle"</code> respectively.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Turf!.jpg|Turfs as seen in the poster for the ''Turf!'' update.
+The first, test version of the turf connection.png|The first, test version of the turf connection
+</gallery>
+
+
+
+es:Suelo
+ru:Дёрн
+Category:Items
+Category:Fuel
+Category:Flammable Objects
+vi:Đất

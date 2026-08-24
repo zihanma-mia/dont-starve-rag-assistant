@@ -1,0 +1,161 @@
+# Circuits
+
+'''Circuits''' are WX-78-exclusive items craftable in the Survivor Items Filter in ''Don't Starve Together''. See this page for the targets that need to be scanned with a Bio Scanalyzer to unlock the blueprints.
+
+NOTE: due to the recent WX-38 rework, a lot of info is outdated, changes were made to circuits, new ones were added, and WX-38's skill tree upgrades the circuits, for example, the hardy circuits now give extra defense with WX-38's skill tree. 
+
+ Hardy Circuit 
+}}
+
+The '''Hardy Circuit''' can be crafted after scanning a Spider. Plugging in a Hardy Circuit uses a single slot and increases maximum health by 50.
+
+  Usage 
+
+
+
+ Super-Hardy Circuit 
+}}
+
+The '''Super-Hardy Circuit''' is an upgraded version of the Hardy Circuit. The Super-Hardy Circuit can be crafted after scanning a Nurse Spider. Plugging in a Super-Hardy Circuit uses two slots and increases maximum health by 150.
+
+
+ Processing Circuit 
+}}
+
+The '''Processing Circuit''' can be crafted after scanning a Butterfly or a Moon Moth. Plugging in a Processing Circuit uses a single slot and increases maximum sanity by 40.
+
+  Usage 
+
+
+
+ Super-Processing Circuit 
+}}
+
+The '''Super-Processing Circuit''' is an upgraded version of the Processing Circuit, and can be crafted after scanning a Shadow Creature. Plugging in a Super-Processing circuit uses two slots and increases maximum sanity by 100.
+
+  Usage 
+
+
+
+ Beanbooster Circuit 
+ 
+|perk = Grants 100 maximum sanity.
+Regenerates 2 sanity per minute and 5 health every 30 seconds.
+|stack = Does not stack
+|spawnCode = "wx78module_bee"}}
+
+The '''Beanbooster Circuit''' is an upgrade Circuit that can only be crafted by WX-78. It requires 8 Bio Data, 1 Royal Jelly and 1 Super-Processing Circuit to craft. The Bee Queen must be scanned by a Bio Scanalyzer before WX-78 can craft it. Plugging in a Beanbooster Circuit uses three slots.
+
+While it is powered, 5  are regenerated every 30 seconds, 2  are regenerated every minute and WX-78's maximum sanity is increased by 100.
+
+
+ Chorusbox Circuit 
+ per minute.<br>Tends to nearby crops.
+|spawnCode = "wx78module_music"
+|description = Every machine needs a tune-up now and then.
+|durability = 4 uses
+|filter =  }}
+
+The '''Chorusbox Circuit''' can be crafted after scanning Crab King or the Crabby Hermit. Plugging in a Chorusbox Circuit uses three slots and plays a faint melody, giving a sanity aura of +5 per minute and tending to nearby Farm Plants.
+
+  Sounds 
+
+{| class="fandom-table wikitable"
+| Chorusbox Melody
+| File:DST_WX78_RagtimeMachine_V3.mp3
+|}
+
+
+ Gastrogain Circuit 
+}}
+
+The '''Gastrogain Circuit''' can be crafted after scanning a Hound. Plugging in a Gastrogain Circuit uses one slot and increases maximum hunger by 40.
+
+  Usage 
+
+
+
+ Super-Gastrogain Circuit 
+}}
+
+The '''Super-Gastrogain Circuit''' is an upgraded version of the Gastrogain Circuit, and can be crafted after scanning a Slurper or Bearger. Plugging in a Super-Gastrogain Circuit uses two slots and increases maximum hunger by 100, also slowing hunger drain by 20%.
+
+
+ Acceleration Circuit 
+}}
+
+The '''Acceleration Circuit''' can be crafted after scanning a Rabbit. Plugging in an Acceleration Circuit uses all six slots and increases movement speed by 25%.
+
+  Usage 
+
+
+
+ Super-Acceleration Circuit 
+}}
+
+The '''Super-Acceleration Circuit''' is an upgraded version of the Acceleration Circuit, and can be crafted after scanning a Clockwork Rook, Damaged Rook, or the Ancient Guardian. Plugging in a Super-Acceleration Circuit uses two slots and increases movement speed by 25%. Plugging in a second Super-Acceleration Circuit will provide an additional 15% movement speed while a third will provide an additional 10% movement speed, totaling for a possible increase in 50% movement speed. 
+
+
+ Thermal Circuit 
+ }}
+
+The '''Thermal Circuit''' can be crafted after scanning Dragonfly or a Red Hound. Plugging in a Thermal Circuit uses three slots.
+
+The effects of the Thermal Circuit include increasing the player's minimum body temperature by 20 degrees, providing a heating effect to players around them by 25 degrees, increasing inventory spoil rate by 25%, and increasing the rate drying off wetness by 10%.
+
+The default minimum temperature is -20, meaning just one Thermal Circuit prevents WX from going below 0 degrees, making them safe from ambient freezing.
+
+
+ Refrigerant Circuit 
+ }}
+
+The '''Refrigerant Circuit''' can be crafted after scanning Deerclops or a Blue Hound. Plugging in a Refrigerant Circuit uses three slots.
+
+The effects of the Refrigerant Circuit include reducing the player's maximum body temperature by 20 degrees, providing a cool down effect to players around them by 25 degrees and reducing inventory spoil rate by 25%.
+
+Upon reaching 95 Wetness the moisture solidifies resulting in 2 Ice spawning and resetting wetness back to 0. This can improve WX-78's odds of survival after drowning in the ocean.
+
+The default maximum temperature is 90, meaning just one Refrigerant Circuit prevents WX from going above 70 degrees, making them safe from ambient overheating.
+
+
+ Electrification Circuit 
+}}
+
+The '''Electrification Circuit''' is an item that can only be crafted by WX-78, exclusive to ''Don't Starve Together''. It can be crafted after scanning a Volt Goat. Plugging in an Electrification Circuit uses two slots.
+
+With an Electrification Circuit equipped, WX-78 will do damage to an attacker when WX-78 is hit, subject to a cooldown of 0.3 seconds. The damage has a base value of 20, but is electric, dealing more damage if the target does not have immunity to electricity (1.5×, or 30 damage, to dry mobs; 2.5×, or 50 damage, to wet mobs). This counterattack will also charge an attacking Volt Goat.
+
+Additionally, WX-78 gains immunity to electricity with this circuit equipped.
+
+
+ Optoelectronic Circuit 
+ }}
+
+The '''Optoelectronic Circuit''' can be crafted after scanning a Moleworm. Plugging in an Optoelectronic Circuit uses four slots and lets the user see in the dark. It automatically activates at night and when entering a cave.
+
+
+ Illumination Circuit 
+ }}
+
+The '''Illumination Circuit''' can be crafted after scanning a Depths Worm, a Bulbous Lightbug, or a Skittersquid. Plugging in an Illumination Circuit uses three slots.
+
+The Illumination Circuit provides a small light radius around WX-78 while equipped.
+
+
+  Trivia 
+
+* Circuits were introduced in the WX-78 Character Update as part of the character overhaul for ''Don't Starve Together''.
+* The Chorusbox Melody is based on ''Ragtime'', the song that plays on the Gramaphone in the Epilogue of Adventure Mode. This is alluded to in Maxwell's quote for the Chorusbox Circuit. 
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+RWP WX-78 Circuit concept arts1.png|Circuit concept arts from ''Rhymes With Play WX-78's Refresh''
+RWP WX-78 Circuit concept arts2.png|Circuit concept arts from ''Rhymes With Play WX-78's Refresh''
+RWP WX-78 Circuit concept arts3.png|Circuit concept arts from ''Rhymes With Play WX-78's Refresh''
+RWP WX-78 Circuit concept arts4.png|Circuit concept arts from ''Rhymes With Play WX-78's Refresh''
+</gallery>
+
+
+Category:Character-Specific
+Category:Survivor Items Filter

@@ -1,0 +1,100 @@
+# Night Armor
+
+|ingredient1 = Nightmare Fuel
+|multiplier1 = 5
+|ingredient2 = Papyrus
+|multiplier2 = 3
+|durability =750 hp<br>525 hp <br>552.6true hp
+|protection = 95%
+|stack=Does not stack
+|perk = Decreases sanity by 10% of total damage taken.
+|sanityRestored = -10/min<br>-3.3/min (middle-aged)<br>0/min ()(elderly)
+|description = Protects your body, but not your mind.
+|droppedBy =  ()<br>''',''' ''',''' 
+|soldBy =  ( &times;20) 
+|spawnCode = "armor_sanity"
+}}
+
+The '''Night Armor''' is a wearable Magic Armor, often paired up with a Dark Sword. It requires 5 Nightmare Fuel and 3 Papyrus to craft and a Shadow Manipulator to prototype. It is one of Maxwell's starting items in the single player game.
+
+It has 750 durability and absorbs 95% of physical damage. The Night Armor drains Sanity by 10/min while worn and decreases Sanity by 10% of total damage taken (not only absorbed by the armor). The sanity loss on hit is not reduced by damage reduction such as Wigfrid's passive damage reduction.
+
+Example: If a player wearing Night Armor is hit by a Spider Queen (80 ), then
+*80 &times; 0.95 = 76 damage is taken by Night Armor.
+*80 &minus; 76 = 4 damage is taken by the player's .
+*The player's  will be decreased by 80 &times; 0.1 = 8.
+
+  Downloadable Content 
+
+In the ''Hamlet'' DLC, Night Armors can be bought for 20 Oincs at The Flying Pig Arcane Shop in the Pig City. Night Armors can be used to craft a Vortex Cloak.
+
+  Usage 
+
+
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Corrupted Cloak Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Corrupted Cloak'''<br>''Black suits you.''<br>See ingame
+Shadowy Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Shadowy Armor'''<br>''The darkness will protect you.''<br>See ingame
+</gallery>
+
+  Tips 
+
+* It is useful to also equip a head-slot item which can boost sanity, such as the Tam o' Shanter, helping to offset the sanity drain while still having very high physical protection.
+*The Night Armor is especially useful on Wanda in her old form, nullifying the sanity drain, and allowing her to benefit from the bonus damage on shadow weapons, while staying more safe.
+*In  only, the sanity drain does not effect Maxwell as well as the dark sword following the "Encore" update.
+
+  Trivia 
+
+* The Night Armor was added in the ''Insanity!'' update.
+* When paired with the Shelmet or the Thulecite Crown, the player is able to absorb 99.5% of incoming damage (doesn't apply to ), enough to survive a Gunpowder explosion, losing 1  and 20 .
+* Wickerbottom states the armor transfers the damage into another dimension.
+* The Night Armor makes a "warping" noise when the player moves while wearing it.
+
+  Gallery 
+
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Night Armor Wilson.png|Wilson wearing Night Armor.
+Night Armor Willow.png|Willow wearing Night Armor.
+Night Armor Wolfgang.png|Wolfgang wearing Night Armor.
+Night Armor Wendy.png|Wendy wearing Night Armor.
+Night Armor WX-78.png|WX-78 wearing Night Armor.
+Night Armor Wickerbottom.png|Wickerbottom wearing Night Armor.
+Night Armor Woodie.png|Woodie wearing Night Armor.
+Night Armor Wes.png|Wes wearing Night Armor.
+Night Armor Maxwell.png|Maxwell wearing Night Armor.
+Night Armor Wagstaff.png|Wagstaff wearing Night Armor.
+Night Armor Wigfrid.png|Wigfrid wearing Night Armor.
+Night Armor Webber.png|Webber wearing Night Armor.
+Night Armor Walani.png|Walani wearing Night Armor.
+Night Armor Wilbur.png|Wilbur wearing Night Armor.
+Night Armor Warly.png|Warly wearing Night Armor.
+Night Armor Woodlegs.png|Woodlegs wearing Night Armor.
+Night Armor Wilba.png|Wilba wearing Night Armor.
+Night Armor Wormwood.png|Wormwood wearing Night Armor.
+Night Armor Wheeler.png|Wheeler wearing Night Armor.
+Night Armor Winona.png|Winona wearing Night Armor.
+Night Armor Wortox.png|Wortox wearing Night Armor.
+Night Armor Wurt.png|Wurt wearing Night Armor.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+Insanity!.jpg|Night Armor as seen in the poster for the ''Insanity!'' update.
+</gallery>
+
+
+__NOTOC__
+fr:Armure d'ombre
+vi:Giáp Bóng Tối
+ru:Броня ночи
+Category:Equipable Items
+Category:Armor
+Category:Magic Tab
+Category:Armour Filter
+Category:Shadow Magic Filter
+Category:Sanity Loss
+Category:Limited use
+Category:Non-Flammable
+Category:Mob Dropped Items
+Category:Boss Dropped Items

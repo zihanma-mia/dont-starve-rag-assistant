@@ -1,0 +1,40 @@
+# Lurking Nightmare
+
+&times;2-4 <br>Rift open: &times;2-3, &times;1-2
+|spawnFrom =  
+|spawnCode = "ruinsnightmare"
+}}
+The '''Lurking Nightmare''' is a Shadow Creature exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates.
+
+There is a 14% chance for a Lurking Nightmare to spawn from a Nightmare Light or Nightmare Fissure during the Nightmare Phase (31.5% chance when a Shadow Rift is open), regardless of the player's Sanity.
+
+When killed, they drop 2-4 Nightmare Fuel (1-2 Nightmare Fuel and 2-3 Pure Horror, during an active Shadow Rift).
+
+  Behavior 
+
+The Lurking Nightmare attacks by biting the player for 50 damage. This bite will lead forwards, if an Shadow Rift is active, caused by the Rift variant only.
+
+If hit by a player, it will perform an side-attack in which it splits itself into 2 shadow horns on either side of the player and closes in rapdily, dealing damage unless dodged.
+
+When an Shadow Rift is active, the Lurking Nightmare receives Planar Entity Protection and deals additional 20 Planar Damage. It's attack allows to knock back the character, even when riding a Beefalo.
+
+  Strategy 
+It is generally recommended to always avoid Lurking Nightmare's at all costs. While the normal variant may be doable during an confrontation, it's loot does not satisfy over its troublesome fight. It has +112.5% more health compared from an Terrorbeak, This makes it even more dangerous when facing the Rift variant as it is more tougher to handle with.
+
+One simple way of fighting a Lurking Nightmare is baiting it's attack out and landing an hit, then dodge the incoming side-attack. 
+
+An advanced way of fighting a Lurking Nightmare is attacking it while it is already attacking you, and quickly dodge before it gets the chance to hit you. then run off for 1.5 seconds and repeat. this is the amount of time before it will try to attack you again. because it is unable to teleport away during an attack animation it is the most fastest and safest way of attacking. Do note, this requires a stable and very low ping latency towards the running game server and one source of increased speedboosts. if this is not possible from one of two mentioned, then you should not engage fighting in the first place.
+
+  Trivia 
+
+* The Lurking Nightmare was added in the ''Depths of Duplicity'' update.
+
+
+
+Category:Mobs
+Category:Cave Creatures
+Category:Hostile Creatures
+Category:Shadow Creatures
+Category:Shadow Aligned
+Category:From Beyond
+Category:Sanity Loss

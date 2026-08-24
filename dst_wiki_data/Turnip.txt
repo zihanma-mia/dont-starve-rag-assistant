@@ -1,0 +1,7 @@
+# Turnip
+
+The '''Turnip''' is a Food Item exclusive to ''The Gorge'' event in ''Don't Starve Together''. It is a Vegetable that grows from Round Seeds, which can be bought from Sammy for one Old Coin. A Turnip can be made into a '''Roast Turnip''' by being cooked at the Campfire next to the Swamp Pig Elder. Turnips can be used in a variety of Cooking Recipes exclusive to The Gorge.
+
+vi:Turnip
+Category:Events
+Category:Perishables

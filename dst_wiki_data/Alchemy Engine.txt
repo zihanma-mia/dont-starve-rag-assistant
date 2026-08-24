@@ -1,0 +1,56 @@
+# Alchemy Engine
+
+|craftingInfo = '''×4 ×2 ×2''' 
+|tab = Science
+|filter =  
+|tier = 1
+|perk = Unlock additional crafting recipes
+|spawnCode = "researchlab2"
+}}
+
+The '''Alchemy Engine''' is the tier 2 Science station. It requires a Science Machine to prototype for all characters except Wickerbottom, and costs 4 Boards, 2 Cut Stones, and 6 Gold Nuggets to craft. Prototyping an Item using the Alchemy Engine will increase Sanity by 15.
+
+
+
+  Downloadable Content 
+
+In the ''Reign of Giants'', ''Shipwrecked'', and ''Hamlet'' DLCs, as well as ''Don't Starve Together'', the 6 Gold Nuggets in the crafting recipe are replaced by 2 Electrical Doodads.
+
+In the ''Shipwrecked'' DLC, the Alchemy Engine can be flooded.
+
+  Tips 
+
+* An easy way to gather the crafting materials for an Alchemy Engine is to hammer down Pig Houses for Boards and Cut Stones, and to mine Gold Vein Boulders for Gold.
+*The Alchemy Engine is able to unlock Tier 1 items without the need for a nearby Science Machine, so it may be beneficial to break down the Science Machine for resources after building it.
+* Since Wickerbottom has Tier 2 items unlocked with the Science Machine, this machine is only necessary for crafting her book On Tentacles.
+
+  Trivia 
+
+* In the early Beta version of ''Don't Starve'', the game used a "Research Points" system, instead of prototyping. Crafting this station cost 200 Research Points.
+* As of the ''Hungry For Your Hunger'' update, Tier 3 recipes crafted using the Shadow Manipulator have been moved to the Alchemy Engine, due to the separation of Science and Magic.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Researchlab 2.gif|The Alchemy Engine's animation when the player is nearby.
+Alchemy engine animation when used.gif|Animation of the Alchemy Engine when prototyping a recipe.
+Alchemy_Engine_Open_Gift_Animation.gif|Animation of the Alchemy Engine when opening a gift.
+Alchemy Engine Burnt.png|A burnt Alchemy Engine from the ''Reign of Giants'' DLC.
+Valentines 2018 2.png|Alchemy Engine as seen on the 2018 Valentine Cards.
+Dont Starve research machines gif by Kelly.gif|Dont Starve research machines gif by Kelly <ref>[https://web.archive.org/web/20150423101038/http://kellygraham.ca:80/ Web archive of Kelly Graham's blog].</ref>
+</gallery>
+
+
+es:Motor de alquimia
+fr:Moteur d'alchimie
+pl:Silnik alchemiczny
+Category:Prototypers
+Category:Craftable Structures
+Category:Science
+Category:Science Tab
+Category:Prototypers & Stations Filter
+Category:Structures
+Category:Flammable Objects
+Category:Non-Flammable
+Category:Sanity Boost
+__NOTOC__

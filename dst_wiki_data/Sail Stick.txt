@@ -1,0 +1,21 @@
+# Sail Stick
+
+The '''Sail Stick''' is a craftable Item introduced in the ''Shipwrecked'' DLC. It is found in the Volcanic Tab. It requires 2 Obsidian, 3 Nightmare Fuel and 1 Magic Seal to craft. Like all items in the Volcanic Tab, it cannot be prototyped and the player must always be wearing a Brain of Thought or must be near an Obsidian Workbench to craft it again. Equipping the Sail Stick will redirect Strong Winds so they blow in the same direction the player is traveling. While equipped, Sail Stick will slowly lose durability. The Sail Stick does nothing when no Strong Winds are blowing.
+  Tips 
+* The Sail Stick can be equipped after blowing the Howling Conch for half a day of boosted sailing speed, but a Walking Cane still provides a greater speed boost when sailing with the wind.
+
+
+  Gallery
+<gallery>
+Sailstaff-weld.png|Wilson holding the Sail Stick
+Sailstaff-drop.png|The Sail Stick, dropped
+</gallery>
+
+
+
+fr:Bâton de navigation
+ru:Посох морехода
+Category:Non-Flammable
+Category:Volcanic Tab
+Category:Weather
+Category:Limited use

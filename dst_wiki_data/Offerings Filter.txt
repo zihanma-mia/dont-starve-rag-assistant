@@ -1,0 +1,114 @@
+# Offerings Filter
+
+thumb|96px|Filter Icon
+'''Offerings''' is a Filter in the crafting menu for ''Don't Starve Together''.  A variety of different items can be obtained from the Offerings Filter when standing next to an activated Lunar New Year Shrine. These items cannot be prototyped; in order to craft an item under this filter, the player must always be near a shrine.
+
+
+ Craftable Items and Structures 
+
+The following items are introduced in all New Year events and can be crafted at all Lunar New Year Shrines:
+
+
+
+
+
+
+
+
+  Year of the Gobbler 
+
+The following items can be crafted only at the Gobbler Shrine:
+
+
+
+  Year of the Varg 
+
+The following items can be crafted only at the Varg Shrine:
+
+
+
+
+
+
+
+  Year of the Pig King 
+
+The following items can be crafted only at the Pig Shrine:
+
+
+
+
+
+
+  Year of the Carrat 
+
+The following items can be crafted only at the Carrat Shrine:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Year of the Beefalo 
+
+The following items can be crafted only at the Beefalo Shrine:
+
+
+
+
+
+
+
+
+
+
+
+  Year of the Catcoon 
+
+The following items can be crafted only at the Catcoon Shrine:
+
+
+
+
+
+
+
+
+
+
+  Year of the Bunnyman 
+
+The following items can be crafted only at the Bunnyman Shrine:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Icon Offerings.png|Old Offerings Tab Icon.
+</gallery>

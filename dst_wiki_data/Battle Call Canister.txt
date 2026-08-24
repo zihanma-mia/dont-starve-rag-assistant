@@ -1,0 +1,25 @@
+# Battle Call Canister
+
+|filter = 
+|perk = Has 8 slots for Battle Songs.<br>
+Can be carried in the inventory.
+|stack = Does not stack
+|dst = 1
+|scrapbook = A carriable container with 8 slots that can hold Battle Songs and Battle Stingers.
+|spawnCode = "battlesong_container"
+}}
+
+The '''Battle Call Canister''' is an Item exclusive to ''Don't Starve Together''. It can only be crafted by Wigfrid after unlocking the Battle Call Canister Skill and needs 2 Boards, 3 Gold Nuggets, 2 Azure Feathers and 2 Beeswax to craft.
+
+The Battle Call Canister can contain up to 8 Battle Songs and Battle Stingers items. It can be carried in the inventory similar to the Tackle Box and Polar Bearger Bin and can be opened directly from there when standing still.
+
+  Trivia 
+
+* The Battle Call Canister was introduced in the ''Skill Spotlight: Wigfrid & Willow'' update.
+* Before the ''Scrappy Scavengers'' update, the Battle Call Canister was dropped on the floor when opening it from the inventory.
+
+  Gallery 
+
+<gallery>
+Battle Call Canister Open Animation.gif|Animation of the Battle Call Canister opening.
+</gallery>

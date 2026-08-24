@@ -1,0 +1,124 @@
+# Recipe Card
+
+()<br><br> ()<br>Crock Pot Set Piece
+|spawnCode = "cookingrecipecard_(prefab name)"}}
+The '''Recipe Card''' is an Item that allows you to learn about recipes in ''Don't Starve Together''. By using it the character reads the four ingredients listed on the recipe (as Wes is not talking, recipe cards can basically not be used with him). It can be found naturally spawning in the world near Skeletons, as well as by digging up Graves, opening Tumbleweeds and in Sunken Chests. The recipe card merely lists its recipe when examined, it does not automatically add it to your Cookbook.
+
+ All Recipes 
+
+{|class="wikitable mw-collapsible" style="text-align:center;"
+! Icon
+! Name
+! Card Recipe
+|-
+|
+|Butter Muffin
+|
+|-
+|
+|Froggle Bunwich
+|
+|-
+|
+|Taffy
+|
+|-
+|
+|Pumpkin Cookies
+|
+|-
+|
+|Stuffed Eggplant
+|
+|-
+|
+|Fishsticks
+|
+|-
+|
+|Honey Nuggets
+|
+|-
+|
+|Honey Ham
+|
+|-
+|
+|Dragonpie
+|
+|-
+|
+|Kabobs
+|
+|-
+|
+|Bunny Stew
+|
+|-
+|
+|Turkey Dinner
+|
+|-
+|
+|Fish Tacos
+|
+|-
+|
+|Powdercake
+|
+|-
+|
+|Trail Mix
+|
+|-
+|
+|Spicy Chili
+|
+|-
+|
+|Guacamole
+|
+|-
+|
+|Asparagus Soup
+|
+|-
+|
+|Banana Pop
+|
+|-
+|
+|Stuffed Pepper Poppers
+|
+|-
+|
+|California Roll
+|
+|-
+|
+|Barnacle Nigiri
+|
+|-
+|
+|Stuffed Fish Heads
+|
+|-
+|
+|Beefy Greens
+|
+|-
+|
+|Soothing Tea
+|
+|}
+
+  Tips 
+
+* Most of the recipes on the cards are not optimal, they just show a case and encourage the player to find a better solution for themselves.
+
+ Trivia 
+* Basicaly all the character quotes on the recipe card collected in the Scrapbook are about how they are unable to read the recipe for various reasons, although ironically they (except Wes) have actually no problem reading the item when used.
+
+
+
+vi:Recipe Card

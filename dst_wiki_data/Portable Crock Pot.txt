@@ -1,0 +1,222 @@
+# Portable Crock Pot
+
+|filter =  
+|tier = 0
+|perk = Acts as a portable Crock Pot.<br>Makes unique food.<br>Cooks 25% faster. 
+|stack = Does not stack
+|spawnCode = "portablecookpot_item"}}
+
+The '''Portable Crock Pot''' is a character-specific Item that Warly begins the game with. It acts as a Crock Pot that can be moved and replaced. It must be placed on the ground to cook anything.
+
+While cooking, the Portable Crock Pot gives just enough light to ward off Charlie, but the sanity drain is equivalent of staying in total darkness, therefore, this is not recommended. It can also make exclusive recipes.
+__NOTOC__
+  Don't Starve Together 
+In ''Don't Starve Together'' (DST), the Portable Crock Pot can be crafted and used only by Warly. It is found in the Cooking Filter, and requires two Gold Nuggets, six Charcoal and six Twigs to craft. Along with Fresh Fruit Crepes and Monster Tartare, there are additional recipes exclusive to DST that can only be made with the Portable Crock Pot. Additionally, the Portable Crock Pot cooks 25% faster.
+
+  Portable Crock Pot exclusive recipes 
+Below is a table of the exclusive recipes:
+
+{| class="wikitable"
+|-
+! colspan="5" |Visual Reminder
+|-
+| Vegetables
+| Meats
+| Fruits
+| Fishes
+| Eggs
+|-
+| Sweeteners
+| Monster Foods
+| Dairy (20px|link=Reign of Giants)
+| Bugs (20px|link=Hamlet)
+| Inedible
+|}
+
+{| class="wikitable sortable" style="text-align:center; font-weight: bold;"
+|- align="center"
+! rowspan="2" scope="col" class="unsortable" width="0px" |Food
+! rowspan="2" scope="col" width="150px" |Dish
+! rowspan="2" scope="col" width="0px" | DLC
+! rowspan="2" scope="col" width="0px" |28px|Hunger
+! rowspan="2" scope="col" width="0px" |28px|Sanity
+! rowspan="2" scope="col" width="0px" |28px|Health
+! rowspan="2" scope="col" width="0px" |28px|Perish time (days)
+! rowspan="2" scope="col" width="0px" |28px|Cook time (sec)
+! rowspan="2" scope="col" width="0px" |24px|Priority
+! colspan="2" |Recipe
+! rowspan="2" | Special Effects
+|-
+! class="unsortable" |Ingredients
+! class="unsortable" |Notes
+|-
+|48px|link=Asparagazpacho|| align="left" |'''Asparagaz&shy;pacho'''||24px|link=Don't Starve Together
+
+| style="background: #ffcc3328" | 25
+| style="background: #e87b0f28" | 10
+| style="background: #ae151528" | 3
+||15d||10s||30
+| 32px|link=Ice&times;2
+|
+|Decreases perceived temperature by 40 degrees for 5 minutes.
+|-
+|48px|link=Bone Bouillon|| align="left" |'''Bone Bouillon'''||24px|link=Don't Starve Together
+
+| style="background: #ffcc3328" | 150
+| style="background: #e87b0f28" | 5
+| style="background: #ae151528" | 32
+|| 10d||40s||30
+|32px|link=Bone Shards&times;2 32px|link=Onion&times;1
+|No 32px|link=Twigs
+|N/A
+|-
+|48px|link=Fish Cordon Bleu|| align="left" |'''Fish Cordon Bleu'''||24px|link=Don't Starve Together
+
+| style="background: #ffcc3328" | 37.5
+| style="background: #e87b0f28" | -10
+| style="background: #ae151528" | 20
+||8d||40s||30
+|32px|link=Frog Legs&times;2 32px|link=Fishes&times;1.0
+|No 32px|link=Twigs
+|Provides wetness immunity for 5 minutes.
+|-
+|48px|link=Fresh Fruit Crepes|| align="left" |'''Fresh Fruit Crepes'''||24px|link=Don't Starve Together
+24px|link=Shipwrecked
+
+| style="background: #ffcc3328" | 150
+| style="background: #e87b0f28" | 15
+| style="background: #ae151528" | 60
+||10d|| 40s||30
+|32px|link=Fruit&times;1.532px|link=Butter&times;1 32px|link=Honey&times;1
+|
+|N/A
+|-
+|48px|link=Glow Berry Mousse|| align="left" |'''Glow Berry Mousse'''||24px|link=Don't Starve Together
+
+| style="background: #ffcc3328" | 37.5
+| style="background: #e87b0f28" | 10
+| style="background: #ae151528" | 3
+||8d||20s||30
+|<br />32px|link=Fruit&times;1.0
+|No 32px|link=Meats32px|link=Twigs
+|Makes the player glow for 2 days.
+|-
+|48px|link=Grim Galette|| align="left" |'''Grim Galette'''||24px|link=Don't Starve Together
+
+| style="background: #ffcc3328" | 25
+| style="background: #e87b0f28" | 5
+| style="background: #ae151528" | 1
+||10d||40s||30
+|32px|link=Nightmare Fuel&times;2  
+|
+|Swaps  and  values
+|-
+|48px|link=Hot Dragon Chili Salad|| align="left" |'''Hot Dragon Chili Salad'''||24px|link=Don't Starve Together
+
+| style="background: #ffcc3328" | 25
+| style="background: #e87b0f28" | 10
+| style="background: #ae151528" | -3
+|15d||15s||30||32px|link=Dragon Fruit&times;1 
+|No 32px|link=Meats32px|link=Twigs32px|link=Eggs
+|Increases perceived temperature by 40 degrees for 5 minutes.
+|-
+| rowspan="2" |48px|link=Monster Tartare|| rowspan="2" align="left" |'''Monster Tartare'''||24px|link=Shipwrecked
+| style="background: #ffcc3328" | 37.5
+| style="background: #e87b0f28" | 10
+| style="background: #ae151528" | 3
+| rowspan="2" |10d||40s|| rowspan="2" |30||32px|link=Monster Foods&times;232px|link=Eggs&times;1 32px|link=Vegetables&times;0.5
+| rowspan="2" |No 32px|link=Twigs
+| rowspan="2" |N/A
+|-
+|24px|link=Don't Starve Together
+| style="background: #ffcc3328" | 62.5
+| style="background: #e87b0f28" | -20
+| style="background: #ae151528" | -20
+|10s
+|32px|link=Monster Foods×2.0
+|-
+|48px|link=Moqueca|| align="left" |'''Moqueca'''||24px|link=Don't Starve Together
+
+| style="background: #ffcc3328" | 112.5
+| style="background: #e87b0f28" | 33
+| style="background: #ae151528" | 60
+||8d||40s|| 30
+|32px|link=Onion&times;1 32px|link=Toma Root&times;1 32px|link=Fishes&times;0.25
+|No 32px|link=Twigs
+|N/A
+|- class="sw"
+|
+| align="left" |Mussel Bouillabaise
+|
+| style="background: #ffcc3328" | 37.5
+| style="background: #e87b0f28" | 15
+| style="background: #ae151528" | 20
+||10d|| 40s||30
+|32px|link=Mussel&times;2 32px|link=Vegetables&times;2.0
+|
+|N/A
+|-
+|48px|link=Puffed Potato Soufflé|| align="left" |'''Puffed Potato Soufflé'''||24px|link=Don't Starve Together
+
+| style="background: #ffcc3328" | 37.5
+| style="background: #e87b0f28" | 15
+| style="background: #ae151528" | 20
+||10d ||40s||30
+|32px|link=Potato&times;2 32px|link=Eggs&times;1
+|No 32px|link=Meats32px|link=Twigs
+| N/A
+|-
+|48px|link=Sweet Potato Souffle|| align="left" |'''Sweet Potato Souffle'''||24px|link=Shipwrecked
+
+| style="background: #ffcc3328" | 37.5
+| style="background: #e87b0f28" | 15
+| style="background: #ae151528" | 20
+||10d||40s||30
+|32px|link=Sweet Potato&times;2 32px|link=Eggs&times;2.0
+|
+|N/A
+|-
+|48px|link=Volt Goat Chaud-Froid|| align="left" |'''Volt Goat Chaud-Froid'''||24px|link=Don't Starve Together
+
+| style="background: #ffcc3328" | 37.5
+| style="background: #e87b0f28" | 10
+| style="background: #ae151528" | 3
+||10d|| 40s|| 30
+|32px|link=Volt Goat Horn&times;1 32px|link=Sweetener&times;2
+|No 32px|link=Meats
+|Applies electrical damage to player attacks for 5 minutes.
+|}
+
+ Trivia
+
+*The Portable Crockpot was exclusive to the ''Shipwrecked'' DLC, until it was introduced to ''Don't Starve Together'' in the Warly Character Update.
+
+ Bugs
+
+*In ''Shipwrecked'', if the player places a Portable Crock Pot inside a Cargo Boat or Chester, exits the game and then relogs, a second Portable Crock Pot will appear in the player's inventory as the game considers the original one to be missing.
+**The same bug will occur when the player enters a Cave without the Portable Crock Pot in the inventory. Relogging is not necessary for this to occur.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Portable_Crock_Pot_Build.png|A deployed Portable Crock Pot.
+Warly Crockpot.png|Warly standing next to a Portable Crock Pot.
+Seee.png|A Butter Muffin made on a Portable Crock Pot.
+cookingwarly.gif|A Portable Crock Pot in action.
+Place Portablecrockpot.png|Place option when hovering the Crock Pot over valid ground.
+portablecrockpot inventory.png|The Portable Crock Pot as seen in the inventory.
+Warly thedarkness andhisCrockPot.png|Faint light from a cooking Portable Crock Pot warding off Charlie.
+Warly Dishes.jpg|Warly cooking his unique dishes on multiple Crock Pots.
+Portable_Crock_Pot_Burnt.png|Unused animation for a burnt Portable Crock Pot. In the game, the structure immediately collapses.
+shipwrecked poster.png|Portable Crock Pot as seen in a PS4 ''Shipwrecked'' promotional poster.
+Art Stream 78 Warly.png|A Portable Crock Pot as seen in a drawing from Art Stream # 78.
+</gallery>
+
+
+Category:Containers
+Category:Character-Specific
+Category:Food Tab
+Category:Survivor Items Filter
+Category:Cooking Filter
+
+vi:Nồi Hầm Di Động
+zh:便携烹饪锅

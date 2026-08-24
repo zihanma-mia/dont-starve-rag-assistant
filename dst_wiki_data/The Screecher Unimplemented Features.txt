@@ -1,0 +1,188 @@
+# The Screecher Unimplemented Features
+
+25x25px See also: The Screecher
+
+Sapling
+A reskins of the regular saplings that goes unused.<gallery captionalign="center" hideaddbutton="true">
+The Screecher Sapling.png
+The Screecher Sapling Burnt.png|burnt
+The Screecher Sapling Dropped.png|dropped
+The Screecher Sapling Empty.png|empty
+The Screecher Sapling Dug.gif|dug
+The Screecher Sapling Grow.gif|grow
+The Screecher Sapling Picked.gif|picked
+</gallery>
+Berry Bush
+A replacement of the normal bush that went unused.<gallery captionalign="center" hideaddbutton="true">
+The Screecher Bursh Berries.png|
+The Screecher Bursh Berries More.png|more berries
+The Screecher Bursh Berries Moust.png|more berries
+The Screecher Bursh Berries Burnt.png|burnt
+The Screecher Bursh Berries Dead.png|dead
+The Screecher Bursh Berries Empty.png|empty
+The Screecher Bursh Berries Dropped.png|dropped
+The Screecher Bursh Berries Picked.gif|picked
+The Screecher Bursh Berries More Picked.gif|picked
+The Screecher Bursh Berries Moust Picked.gif|picked
+The Screecher Bursh Berries Empty Dug.gif|dug
+The Screecher Bursh Berries Shake.gif|picked
+The Screecher Bursh Berries Empty Shake.gif|picked
+</gallery>
+Grave
+Different gravestones replacements.<gallery captionalign="center" hideaddbutton="true">
+The Screecher Grave1.png|
+The Screecher Grave2.png|
+The Screecher Grave3.png|
+The Screecher Grave4.png|
+
+The Screecher Grave Dirt.png|grave dirt
+The Screecher Grave Dug.png|grave dug
+
+</gallery>
+Marsh Bursh
+What seems to be a reskin of the Spiky Bush.<gallery captionalign="center" hideaddbutton="true">
+The Screecher Marsh Bursh.png|
+The Screecher Marsh Bursh Burnt.png|burnt
+The Screecher Marsh Bursh Dropped.png|dropped
+The Screecher Marsh Bursh Picked.png|picked
+The Screecher Marsh Bursh Dug.gif|dug
+The Screecher Marsh Bursh Grow.gif|grow
+The Screecher Marsh Bursh Idle.gif|idle
+The Screecher Marsh Bursh Picking.gif|picking
+</gallery>
+Ponds
+Ponds alongside a marsh plant that go unused.<gallery captionalign="center" hideaddbutton="true">
+The Screecher Pond1.gif|pond from
+The Screecher Pond2.gif|pond cave
+The Screecher Pond3.gif|pond mos
+The Screecher Marsh Plant.png|marsh plant
+</gallery>
+Rock
+Differnet shapes of white rocks that are not found anywhere in the mod.<gallery captionalign="center" hideaddbutton="true">
+The Screecher Rock.png|rock
+</gallery>
+
+Shambler
+An unknown unused shadow creature that seemingly shapeshifts into a shadow person.<gallery captionalign="center" hideaddbutton="true">
+The Screecher Shambler1.gif|
+The Screecher Shambler2.gif|
+The Screecher Shambler3.gif|
+The Screecher Shambler4.gif|
+The Screecher Shambler5.gif|
+The Screecher Shambler6.gif|
+The Screecher Shambler7.gif|
+The Screecher Shambler8.gif|
+The Screecher Shambler9.gif|
+The Screecher Shambler10.gif|
+The Screecher Shambler11.gif|
+The Screecher Shambler12.gif|
+The Screecher Shambler13.gif|
+The Screecher Shambler14.gif|
+The Screecher Shambler15.gif|
+The Screecher Shambler16.gif|
+The Screecher Shambler17.gif|
+The Screecher Shambler18.gif|
+The Screecher Shambler19.gif|
+The Screecher Shambler20.gif|
+The Screecher Shambler21.gif|
+The Screecher Shambler22.gif|
+The Screecher Shambler23.gif|
+</gallery>
+Child
+An unused texture sheet of a child explorer.<gallery captionalign="center" hideaddbutton="true">
+Child.png
+Child model.png|model
+Child run down.gif|run down
+Child run side.gif|run side
+Child run up.gif|run up
+Child run scared down.gif|run down
+Child run scared side.gif|run side
+Child run up.gif|run up
+Child run scared pre down.gif|run pre down
+Child run scared pre side.gif|run pre side
+
+Child run hands down.gif|hands run down
+Child run hands side.gif|hands run side
+Child run hands up.gif|hands run up
+Child run hands scared down.gif|hands run down
+Child run hands scared side.gif|hands run side
+Child run hands scared up.gif|hands run up
+
+Child siting campfire.gif|siting campfire
+Child hands siting campfire.gif|hands siting campfire
+
+Child scared.gif|scared 
+Child hands scared.gif|hands scared
+Child scared pst.gif|scared pst
+Child hands scared pst.gif|hands scared pst
+</gallery>
+{| class="article-table mw-collapsible mw-collapsed" align="center" border="0" cellpadding="10" cellspacing="20" style="width: 375px;"
+! colspan="4" |Kid sounds
+|-
+|Kid transform 1
+|File:Kid transform 1.wav
+|-
+|Kid transform 2
+|File:Kid transform 2.wav
+|-
+|Kid transform 3
+|File:Kid transform 3.wav
+|-
+|Kid transform 4
+|File:Kid transform 4.wav
+|-
+|Kid transform 5
+|File:Kid transform 5.wav
+|-
+|Kid transform 6 
+|File:Kid transform 6.wav
+|-
+|Kid transform 7
+|File:Kid transform 7.wav
+|-
+|Kid transform 8
+|File:Kid transform 8.wav
+|-
+|Kid transform 9
+|File:Kid transform 9.wav
+|}
+Demon Child
+An unknown Demon Child entity that seems to have a disappear/explosion animation.<gallery captionalign="center" hideaddbutton="true">
+Demon child.jpg
+The Screecher Childe Demon.gif|Unused animation exploding head. Do note that it is missing its face found within its sprite sheet.
+Childe Demon.gif|Unused animation exploding head
+</gallery>
+Campleader
+<gallery captionalign="center" hideaddbutton="true">
+Campleader.png
+Campleader down.png|down
+Campleader up.png|side
+Campleader idle.gif|idle
+Campleader idle nolight.gif|idle nolight
+Campleader interact.gif|interact
+Campleader interact pst.gif|interact pst
+Campleader run up.gif|run up
+Campleader search.gif|search
+Campleader search pst.gif|search pst
+Campleader search pst nolight.gif|search pst nolight
+Campleader walk.gif|walk
+</gallery>
+Face eat screen
+An overlay texture that's a scribble of the Screecher feeding.<gallery captionalign="center" hideaddbutton="true">
+Face eat screen.png
+</gallery>
+ Camper1 Unused animations 
+These are unimplemented camper1 animations. In the game, he can be found swinging on a chair.
+<gallery captionalign="center" hideaddbutton="true">
+Camper1 down.png|down
+Camper1 side.png|side
+Camper1 up.png|up
+Camper1 fire walk.gif|fire walk
+Camper1 fire burnt.gif|fire burnt
+</gallery>
+ Camper2 Unused animations 
+These are unimplemented camper2 animations. In the game, she can be seen running away, and after eaten by the screecher
+<gallery captionalign="center" hideaddbutton="true">
+Camper2 down.png|down
+Camper2 up.png|up
+</gallery>

@@ -1,0 +1,50 @@
+# Gnarwail
+
+&times;4 '''
+|spawnCode = "gnarwail"
+}}
+
+The '''Gnarwail''' is a neutral Mob exclusive to ''Don't Starve Together'', introduced in ''Return of Them''.
+
+Every time a fish school emerges in the Ocean (only Rough or Swell) near player, there is a 7.5% chance that Gnarwail will spawn. When killed, the Gnarwail drops four Raw Fish and one Gnarwail Horn if its horn is not destroyed.
+
+ Behavior
+
+|spawnCode = "gnarwail_attack_horn"
+}}
+Gnarwails are neutral toward players. They are sometimes seen noding.
+
+They regularly chase other Ocean Fishes and eat their meat.
+
+When attacked, they will drill Boats with their Horn, damaging them and creating a leak. When drilling, the Horn can be attacked and destroyed without killing the Gnarwail, dropping one Gnarwail Horn. If a Gnarwail doesn't have a horn, it will attack by jumping into their targets, creating Waves in the ocean. They attack anything that isn't located on a boat with their jump attack only.
+
+Gnarwails can be befriended by giving them Meats. They follow for 25  per day for up to 2.5 days. Follower Gnarwails will regularly toss Items floating in the Ocean towards the player.
+
+When not hunting ocean fish, Gnarwails attack Monsters that come too close, including Cookie Cutters, Malbatrosses, Skittersquids, and Rockjaws with their jump attack.
+
+During night, they sleep unless provoked or already in combat.
+
+Gnarwails will despawn if the player travels far away enough such that they are unloaded from the player's vicinity. 
+
+ Trivia
+* Gnarwails were introduced in the ''Hook, Line, and Inker'' update.
+* When a Gnarwail does its jump attack, an E-Guitar can be heard.
+* Even though they are neutral animals, they are considered hostile mobs in the game files and attacked by Malbatrosses.
+* Its name may be a pun on Narwal and Gnarly, given it's rock guitar aesthetic, in addition to wail, as in the wail of a guitar.
+* As stated by Wickerbottom, the Gnarwail is a variation of ''Monodon monoceros'', which is the common narwhal in real life.
+* Like the Whales in ''Shipwrecked'', Gnarwails drop Raw Fish, despite themselves being marine mammals.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Gnarwail Running.png|A Gnarwail diving in the Ocean.
+DST Hook, Line, and Inker Promo.png|A Gnarwail surprising Wilson in promotional art for the ''Hook, Line, and Inker'' update.
+DST QOL Update Promo Image.png|A Gnarwail featured in a promotional image for the ''Don't Starve Together'' QOL update.
+Art Stream 96 Gnarwail.png|The Gnarwail as seen in a drawing from Art Stream # 96.
+</gallery>
+
+
+vi:Gnarwail
+zh:一角鲸
+Category:Return of Them
+Category:Periodic Threat
+Category:Ocean

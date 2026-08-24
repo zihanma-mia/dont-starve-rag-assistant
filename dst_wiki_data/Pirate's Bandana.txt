@@ -1,0 +1,13 @@
+# Pirate's Bandana
+
+|spawnCode = "monkey_smallhat"
+|stack = Does not stack}}
+
+The '''Pirate's Bandana''' is a Hat Item exclusive to ''Don't Starve Together'' introduced in ''The Curse of Moon Quay'' update.
+
+It is dropped by killing a Powder Monkey if it's wearing one. The Bandana allows the player to more quickly do various boat-related actions. This includes raising and lowering the Mast and raising the Anchor twice as fast as usual. While worn it also uses only half the durability of an Oar when rowing.
+
+Powder Monkeys have a 30% chance to spawn with a Bandana equipped. Pirate's Bandanas are not flammable.
+
+
+vi:Pirate's Bandana

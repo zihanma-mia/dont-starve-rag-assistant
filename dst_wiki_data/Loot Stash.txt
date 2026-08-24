@@ -1,0 +1,70 @@
+# Loot Stash
+
+|spawnCode = "klaus_sack"
+|resources = 24px|link=Bundled Supplies&times;4/24px|link=Gift Wrap&times;6(During Winter's Feast Event)  ()<br> ()
+|renew = Yes
+}}
+
+The '''Loot Stash''' is a naturally-spawning object exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It can usually be found in the Deciduous Forest or in the Mosaic Biome. A Loot Stash will spawn 1-3 days after the beginning of every Winter or spawn on day 1 during the ''Winter's Feast'' event. 
+
+The spawn location of the Loot Stash changes with each passing Winter, it will despawn 1-3 days after the beginning of Spring and will respawn at the start of the next winter. Attempting to open the Loot Stash with a Deer Antler will drop Bone Shards and summon Klaus. Using the Stag Antler on the Loot Stash will properly unlock it, causing it to drop 4 Bundled Supplies (6 during Winter's Feast event).
+
+32px Content
+Below is a table of the possible loot contained in the Bundled Supplies. During the Winter's Feast event, players receive 6 gifts instead when the Loot Stash is unlocked.
+{| class="article-table" style="text-align:center"
+|-
+|Bundle 1
+|&times;1 &times;1 &times;1-2
+|-
+|Bundle 2
+|50% &times;1 &times;1-3
+|-
+|Bundle 3
+|10% &times;1 &times;1-3
+|-
+|Bundle 4
+|1 of (,  ,   ,   , )<br>
+2 different items of (, , , , , , , ,)<br>
+ 50% for (,  ,  ,  , , , , , ).
+|-
+|Bundle 5<br/>(Winter's Feast only)
+|&times;2<br>4x  or 4x 
+|-
+|Bundle 6<br/>(Winter's Feast only)
+|1 of (, , , )<br/>
+1 Fancy Festive Bauble<br/>
+1 Festive Light<br/>
+1 Basic Festive Bauble or 1 Fancy Festive Bauble or 1 Festive Light
+|}
+
+  Tips 
+
+*The loot content is decided upon creation of the Loot Stash, meaning that if the player is fast enough, they can re-roll the contents of the stash by rolling back the world. 
+*Due to long nights, it's rewarding to catch Fireflies during the search of the loot stash, as walking around the deciduous biome will reveal the stash on the map even if the player doesn't directly see it.
+
+ Trivia 
+* The Loot Stash was introduced in the ''Winter's Feast'' update, alongside the event of the same name.
+* The Loot Stash's chain's are golden during the Winter's Feast event.
+* The following Bosses have exclusive drops unobtainable through the Loot Stash: Misery Toadstool (rare Blueprint for the Napsack), Ancient Guardian (Guardian's Horn), Ancient Fuelweaver (Shadow Thurible, Bone Helm, & Bone Armor), and the Celestial Champion (Enlightened Crown).
+
+  Bugs 
+
+* The Loot Stash will despawn after the end of the Winter's Feast event.
+** If it despawns in the winter, it will not spawn again until the next winter.
+
+ Gallery 
+<gallery captionalign="center">
+Loot Stash found in Forest Biome.png|Loot Stash found in Mosaic Biome.
+</gallery>
+
+
+fr:Réserve de cadeaux
+Category:Don't Starve Together
+Category:A New Reign
+Category:Mob Spawning Entities
+Category:Naturally Spawning Objects
+Category:Non-Flammable
+Category:Winter
+Category:Events
+Category:Buildings
+vi:Loot Stash

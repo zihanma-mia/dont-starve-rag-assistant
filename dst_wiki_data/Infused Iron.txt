@@ -1,0 +1,24 @@
+# Infused Iron
+
+|spawnCode = "infused_iron"
+|spoil= 2 days (turns into )}}
+
+'''Infused Iron''' is a resource introduced in the ''Hamlet'' DLC. It is exclusively obtained from the Large Iron Hulk and used solely to craft the Living Artifact. Infused Iron spoils and will turn into regular Iron Ore after two days..
+
+ Usage
+
+
+  Tips 
+* Like Food items, Infused Iron spoils faster on the ground. Putting it in a valid refrigerating container (like an Insulated pack or a Sea Sack) halves its spoiling rate.
+
+  Trivia 
+* Infused Iron is one of three items that spoil into an item other than Rot, Spoiled Fish, or Rotten Eggs, the others being Tea and Infused Moon Shards from DST.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+InfusedIron.png|Wickerbottom with a stale Infused Iron in her inventory.
+</gallery>
+
+
+__NOTOC__
+vi:Infused Iron

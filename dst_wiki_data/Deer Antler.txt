@@ -1,0 +1,26 @@
+# Deer Antler
+
+|stack = Does not stack.
+|perk = Summon  when used on .
+|drops =  (when used)
+|spawnCode = "deer_antler"}}
+
+A '''Deer Antler''' is an Item exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It is dropped by the antler-type No-Eyed Deer after charging at objects such as Trees. Trying to use a Deer Antler to unlock the Loot Stash will destroy the antler, drop a Bone Shard and cause Klaus to spawn. There are three visual variants of the Deer Antler, that all function in the same way. The antler serves no other purpose than being used on the stash.
+
+  Tips
+* With a way to ward off Klaus that spawns after the shard is used on the Stash (Telelocator Staff, Using Mobs as bait, etc.) the player can insert all of their easy-to-find antlers to turn into Bone Shards, as another Klaus will not spawn if the Antler has already been used on the sack.
+
+  Trivia
+* Deer Antlers were introduced in the ''Winter's Feast'' update, alongside the Event of the same name.
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Deer Antler B.png|A visual variant of the Deer Antler.
+Deer Antler C.png|A visual variant of the Deer Antler.
+Deer Antler A.png|A visual variant of the Deer Antler.
+</gallery>
+
+
+fr:Bois de cerf
+vi:Nhung Hươu
+Category:A New Reign

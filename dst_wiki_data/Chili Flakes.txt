@@ -1,0 +1,32 @@
+# Chili Flakes
+
+}}
+
+'''Chili Flakes''' are an Item exclusive to ''Don't Starve Together''. They can only be crafted by Warly in the Seasonings Tab using three Peppers at the Portable Grinding Mill.
+
+Chili Flakes can be added to Crock Pot dishes in a Portable Seasoning Station. Seasoned dishes gain the adjective ''Spicy'' before their names. After eating a seasoned dish, the player deals 20% more damage for half a day, or 4 minutes, and their temperature increases by 15° for 15 seconds.
+
+Eating multiple dishes seasoned with Chili Flakes does not stack the effect, but does reset the effect duration.
+
+ Example 
+
+
+ Trivia 
+
+* Characters have quotes when the buff starts.
+
+
+* Characters have quotes for when the buff ends.
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Chili Flakes (Overlay).png|Overlay for dishes seasoned with Chili Flakes.
+Spicy Meatballs Ground.png|Dishes seasoned with Chili Flakes appear with a plate on the ground.
+</gallery>
+
+
+vi:Chili Flakes
+pt:Flocos de Pimenta (Chili Flakes)
+Category:Seasonings Tab
+Category:Character-Specific

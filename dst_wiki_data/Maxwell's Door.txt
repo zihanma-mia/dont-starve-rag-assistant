@@ -1,0 +1,35 @@
+# Maxwell's Door
+
+'''Maxwell's Door''' is a portal that transfers a player from Survival Mode to Adventure Mode. It's surrounded by Evergreens, Fireflies, and Evil Flowers. When the player goes near it, the machine will become active, appearing as Maxwell's face. It resembles the machine which brought Wilson to Maxwell's dimension in the first place, as seen in the animated short ''Forbidden Knowledge''. It can be found with the help of a Divining Rod.
+
+thumb|left|Warning message after the activation of Maxwell's Door.
+Upon activating it, a warning message will appear informing the player about Adventure Mode and asking them if they want to proceed or not. If they do, the player will be grabbed by a Shadow Hand and then appear in the first chapter of Adventure Mode with no inventory (except special items such as Lucy, Willow's Lighter, or Abigail's Flower) or recipes, so players are required to begin anew in Adventure Mode. Health, Hunger, and Sanity levels will be restored, however. If the player dies in Adventure Mode, they will wake up in front of the Maxwell's Door in Sandbox Mode with their original Inventory, Health, Hunger, and Sanity level as if they never activated the Door.
+
+Maxwell's Door does not spawn in ''Shipwrecked'' nor ''Hamlet'' worlds. It's also absent in ''Don't Starve Together''.
+
+ Trivia
+* Maxwell's Door was added to the game with the ''Doorway to Adventure'' update.
+* Getting close to the Door, a faint version of the "Ragtime" song can be heard (referring to the epilogue of Adventure Mode, with the Gramaphone).
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+MaxwellsDoor.jpg|An open Maxwell's Door found with the help of a Divining Rod.
+Maxwell's Door map.png|Maxwell's Door on the Map, surrounded by Evergreens.
+Maxwell's Door old.jpg|An older design of the area around Maxwell's Door.
+Doorway to Adventure.jpg|Maxwell's Door featured on the poster for ''Doorway to Adventure''.
+Maxwell's Door at night.PNG|Maxwell's Door at dusk.
+Maxwell'sdoorhands.jpg|Wolfgang getting grabbed by Shadow Hands at the beginning of Adventure Mode.
+Wendy Next to the Door.png|Wendy next to an open Maxwell's Door.
+</gallery>
+
+__NOTOC__
+
+vi:Maxwell's Door
+pl:Drzwi Maxwella
+Category:Adventure Mode
+Category:Lore
+Category:Indestructible Object
+Category:Non-Flammable
+Category:Structures
+Category:Portal
+Category:Naturally Spawning Objects

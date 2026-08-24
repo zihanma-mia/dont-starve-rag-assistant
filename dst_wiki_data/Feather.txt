@@ -1,0 +1,112 @@
+# Feather
+
+(0.33% &times;3)<br>
+ ( 1%) <br>
+ ( 4% ) <br>
+----
+:50%, 20%<br>
+33% <br>
+50% 
+----
+:50%<br>
+50% 
+----
+:50%<br>
+50% <br>
+ 50% 
+|spawnCode = "feather_crow"<br>"feather_robin"<br>"feather_robin_winter"
+}}
+<tabber>
+|-|Jet Feather=
+
+|-|Crimson Feather=
+
+|-|Azure Feather=
+
+</tabber>
+'''Feathers''' are Items obtained by killing Birds. There are three feather types; '''Jet Feather''', '''Crimson Feather''', and '''Azure Feather'''. They can be obtained by killing birds by weapons or by "Murdering" them in the inventory after capturing them alive. Each bird has a 50% chance to drop its feather, excluding Pengulls, which have only a 20% chance of dropping theirs.
+
+  Downloadable Content 
+
+In all DLCs, Feathers can be used as fuel, providing about 15 seconds of fire in a Fire Pit.
+
+In the ''Reign of Giants'' DLC and ''Don't Starve Together'', all 3 feather types can be found by destroying Tumbleweeds or as a "gift" from a Catcoon. Tumbleweeds have a mere 0.33% chance of dropping up to 3 Feathers. The DLC also introduces Buzzards, which have a 33% chance of dropping a Jet Feather when killed.
+
+In the ''Shipwrecked'' DLC, all 3 feather types can be found by digging Sandy Piles with a 1% chance. The DLC also replaces the birds from the base game with different ones of the same color, red Parrots, black Toucans, Cormorants, and white Seagulls. The DLC also introduces Parrot Pirate, which drops a Crimson Feather when killed. Eyeshots can be used to capture birds alive.
+
+ Thunder Feather 
+
+
+|spawnCode = "feather_thunder"}}
+
+In the ''Hamlet'' DLC, the '''Thunder Feather''' is obtained by killing Thunderbirds. It is used to craft the Thunderhat. All three normal feather types also have a 4% chance of dropping from Smashing Pots.
+
+ Saffron Feather 
+
+ (9%)<br /> (&times;1-2 in Caves, &times;5-6 on Surface)
+|spawnCode = "feather_canary"}}
+
+''A New Reign'' added a new type of feather to ''Don't Starve Together'', the '''Saffron Feather''', which is dropped by killing Canaries (5% chance) and used to craft Electric Darts. Another way to obtain Saffron Feathers is to bring Canaries to the Caves. The Canaries will be poisoned after spending some time in a Birdcage in the Caves. After they are poisoned, they will drop 5-6 Saffron Feathers if they are set free in the overworld, or 1-2 Saffron Feathers if they are made to explode in the Caves.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Trivia 
+
+* Before the ''Strange New Powers'' update, Crimson Feathers were called Redbird Feathers, Jet Feathers were called Crow Feathers, and Azure Feathers were called Snowbird Feathers. This has been changed thanks to the addition of Pengulls since they also drop Jet Feathers.
+* Saffron Feathers were introduced in the ''Warts and All'' update.
+
+
+pl:Piórka
+de:Feder
+vi:Lông Chim
+Category:Resources
+Category:Mob Dropped Items
+Category:Flammable Objects
+Category:Fuel
+Category:A New Reign

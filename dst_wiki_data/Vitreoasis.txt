@@ -1,0 +1,40 @@
+# Vitreoasis
+
+|spawnCode="grotto_pool_big"
+|biome = Lunar Grotto
+|tool = 
+}}
+
+The '''Vitreoasis''' is a naturally spawning object exclusive to ''Don't Starve Together''. It is common (and exclusively found) in Lunar Grotto biome.
+
+The pool contains 3 Moon Glass structures, and each one can be mined for 2 Moon Shards, with a 50% chance of getting an extra one.
+
+At each Full Moon, each mined Moon Glass have a 10% chance to reappear.
+
+
+Small Vitreoasis
+
+|spawnCode="grotto_pool_small"
+|biome = Lunar Grotto
+|tool = 
+|Box title=Small Vitreoasis}}
+
+The '''Small Vitreoasis''' is a naturally spawning object exclusive to ''Don't Starve Together''. It is common (and exclusively found) in Lunar Grotto biome.
+
+It is a smaller version of the Vitreoasis, only containing 1 Moon Glass structure.
+
+
+ Trivia 
+* The Vitreoasis and Small Vitreoasis were introduced in the ''Forgotten Knowledge'' update.
+*Appears to be portmanteau of words "vitreous" and "oasis".
+* "Vitre" is a French word used for objects made of or possessing qualities of "glass".
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Dst lunar grotto ingame.PNG|Vitreoases in-game.
+Dst lunar grotto ingame expand.PNG|A view of them zoomed out in-game.
+</gallery>
+
+
+Category:Caves
+Category:Return of Them

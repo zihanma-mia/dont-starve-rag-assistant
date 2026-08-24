@@ -1,0 +1,24 @@
+# Portable Grinding Mill
+
+|tier = 0
+|perk = Portable.<br>Grants access to the Seasonings Filter.
+|stack = Does not stack
+|spawnCode = "portableblender_item"}}
+
+The '''Portable Grinding Mill''' is an item exclusive to and can be crafted by Warly in ''Don't Starve Together''. It can be held in a player's inventory and can be placed like the Portable Crock Pot. When it is placed, it'll act as a crafting station and unlock a Seasonings Filter.
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Portable_Grinding_Mill_Build.png|A deployed Portable Grinding Mill.
+Portable_Grinding_Mill_Burnt.png|Unused animation for a burnt Portable Grinding Mill. In the game, the structure immediately collapses.
+RWP 248 Warly's Cookware.png|Earlier concepts for Warly's cookware from ''Rhymes With Play'' #248.
+</gallery>
+
+
+ru:Переносная мельница pt:Moedor Portátil (Portable Grinding Mill)
+Category:Character-Specific
+Category:Food Tab
+Category:Survivor Items Filter
+Category:Cooking Filter
+Category:Crafting Stations

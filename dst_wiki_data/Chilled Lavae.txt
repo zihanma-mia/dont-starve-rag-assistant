@@ -1,0 +1,22 @@
+# Chilled Lavae
+
+(when frozen)
+|spawnCode = "lavae_cocoon"
+|stack = Does not stack}}
+
+
+'''Chilled Lavae''' is an Item exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It is obtained by freezing and killing an Extra-Adorable Lavae and can be used to adopt a Broodling at the Rock Den.
+
+
+  Usage 
+
+
+  Trivia 
+* The Chilled Lavae was introduced in the ''Cute Fuzzy Animals'' update.
+
+
+
+
+pl:Ostudzona lawarwa (DST)
+vi:Chilled Lavae
+Category:A New Reign

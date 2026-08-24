@@ -1,0 +1,20 @@
+# House Expansion Permit
+
+&times;50)
+|perk = Allows the construction of an additional room in the Slanty Shanty.
+|spawnCode = "construction_permit"}}
+
+The '''House Expansion Permit''' is a craftable Item exclusive to the ''Hamlet'' DLC. It is found in the Renovate Tab and requires 50 Oincs to obtain. It can also be bought at the Swinesbury City Hall for 50 Oincs.
+
+By using the House Expansion Permit on a locked Door in the Slanty Shanty, one is able to construct an adjacent empty room. Locked Doors in other rooms will automatically connect to the new room as well if they are facing in the right direction. The House Expansion Permit is consumed in the process. Constructed rooms can be removed from the Slanty Shanty again by using a Demolition Permit.
+
+  Trivia 
+* The House Expansion Permit can also be crafted using 5 Tenpiece Oincs or 1 Centapiece Oinc. If using Centapiece Oinc, one will be returned 5 Tenpiece Oincs.
+
+  Bugs 
+
+* If you are holding a stack of permits in your hand, and use them to open a door in your Slanty Shanty, all of the permits will be used. Therefore, you should select each one separately as you need to use them, if you have a stack of them.
+
+vi:House Expansion Permit
+Category:Renovate Tab
+Category:Limited use

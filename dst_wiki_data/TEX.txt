@@ -1,0 +1,41 @@
+# TEX
+
+'''TEX''' is a file format for compressing textures in ''Don't Starve'' and ''Don't Starve Together''. It is a derivative of the DXT (S3 Texture Compression) file format. Sometimes unimplemented items and character portraits can be found by opening TEX files from the game files.
+
+Most images or icons in this wikia are directly converted from TEX files.
+
+ TEX location 
+TEX files in ''Don't Starve'' are usually located under <code>\Don't Starve\data</code>.
+
+Here is a list of useful TEX locations:
+*<code>\Don't Starve\data\bigportraits</code>
+*<code>\Don't Starve\data\images</code>
+*<code>\Don't Starve\data\inventoryimages</code>
+*<code>\Don't Starve\data\minimap</code>
+*<code>\Don't Starve\data\portraits</code>
+
+When doing actions involving core game files, one should be careful and make a backup.
+
+ TEX Decompression 
+To read a TEX file, it is required to decompress it into any visible image format (usually PNG).
+
+Here is the tool provided by Matt, [http://forums.kleientertainment.com/files/file/73-matts-tools/ TEXTool].
+
+ Gallery
+<gallery captionalign="center" navigation="true">
+Deerclops build .Tex file.png|Deerclops' tex file
+Spider queen .tex .png|Spider Queen tex file
+Hound build .tex.png|Hound Tex file
+Splumonkey raw files.png|Splumonkey Tex file
+WormRaw.png|Depths Worm Tex file
+Krampus_build_.Tex_file.png|Krampus Tex file
+Water Beefalo TEX.png|Water Beefalo Tex file
+Yaarctopus_TEX_File.png|Yaarctopus Tex file
+Deseased Sapling tex.png|Diseased Sapling Tex file
+Child.png|Unused Screecher files for the Child|link= Screecher
+Demon child.jpg|Unused Screecher files for the demon child
+Campleader.png|Unused Screecher files for the Camp Leader
+Wx-78.png|WX-78 Tex files
+Slip Texture.png|Unused files for the Slipstor
+</gallery>
+Category:Programming

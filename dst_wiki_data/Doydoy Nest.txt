@@ -1,0 +1,35 @@
+# Doydoy Nest
+
+|spawns = 
+|spawnCode = "doydoynest"
+|ingredient1 = Twigs
+|multiplier1 = 8
+|ingredient2 = Doydoy Feather
+|multiplier2 = 2
+|ingredient3 = Manure
+|multiplier3 = 4
+|tab = Survival
+|tier = 2
+|description = Just doy it.
+|perk = Hatches Doydoy Eggs.}}
+
+A '''Doydoy Nest''' is a craftable Survival Tab Structure introduced in the ''Shipwrecked'' DLC. It requires 8 Twigs, 2 Doydoy Feathers and 4 Manure to craft, and an Alchemy Engine to prototype. A Doydoy Nest crafted by the player will be empty, only a Nest spawned by two Doydoys mating will contain a Doydoy Egg upon creation.
+
+A Doydoy Egg inside the Nest will hatch into a Baby Doydoy after 2 Days. Upon hatching, the Nest will disappear. The Egg can be harvested from the Nest at any time. Unlike Tallbirds, Doydoys do not chase the player if the Egg is taken. Empty Doydoy Nests are ignored by Doydoys, and no new Egg will spawn in them automatically. However, players can place a Doydoy Egg in an empty Nest which will then hatch.
+
+Two Doydoy Eggs and four Doydoy Feathers are required to restore Doydoy population from complete extinction, allowing players to craft two Doydoy Nests and place a Doydoy Egg in each.
+
+  Trivia 
+* The crafting description ("Just doy it.") may be a pun on Nike's slogan "Just Do It".
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Doydoy nest screenshot.png|A Doydoy Nest placed on the Beach.
+</gallery>
+
+
+
+Category:Structures
+Category:Survival Tab
+Category:Flammable Objects
+Category:Mob Spawning Entities

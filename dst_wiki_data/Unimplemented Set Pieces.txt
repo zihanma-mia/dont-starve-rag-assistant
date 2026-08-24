@@ -1,0 +1,20 @@
+# Unimplemented Set Pieces
+
+Cave Base 
+This base offers a Tent, a Firepit, a Crock Pot, a Drying Rack, a Chest, 3 Spider Glands, 2 Silks, a Skeleton, a Spear and a Science Machine.
+
+The Chest contains some items of the following: 5-12 Slurtle Slime, 3-8 Broken Shells, 4-9 Light Bulbs, 5% chance a Snurtle Shell Armor with 33%-80% durability, 5% chance a Shelmet with 33%-80% durability, 5% chance a Bat Bat with 33%-80% durability, 3-10 Logs, 3-10 Twigs, 3-10 Flint, 2-6 Healing Salve, 3-10 Guano, 3-10 Rocks, 2-6 Gold Nuggets, 3-10 Silk, 25% chance a Blue Gem, 25% chance a Red Gem and a Fur Roll.
+
+The Ice Box contains 4 items of the following: 5-9 Berries, 3-6 Carrot, 4-9 Light Bulbs, a Batilisk Wing, 2-4 Meat, 2-5 Morsel, 2-5 Monster Meat.
+Mush Base 
+This base offers a Chest, a Skeleton, 5 Light Flowers, a Fur Roll, an Ice Box, a Science Machine, a Pickaxe and a Lantern.
+
+The Chest contains some items of the following: 5-12 Slurtle Slime, 3-8 Broken Shells, 4-9 Light Bulbs, 5% chance a Snurtle Shell Armor with 33%-80% durability, 5% chance a Shelmet with 33%-80% durability, 5% chance a Bat Bat with 33%-80% durability, 3-10 Logs, 3-10 Twigs, 3-10 Flint, 2-6 Healing Salves, 3-10 Guano, 3-10 Rocks, 2-6 Gold Nuggets, 3-10 Silk, 25% chance a Blue Gem, 25% chance a Red Gem and a Fur Roll.
+
+The Ice Box contains 4 items of the following: 5-9 Berries, 3-6 Carrot, 4-9 Light Bulbs, a Batilisk Wing, 2-4 Meat, 2-5 Morsel, 2-5 Monster Meat.
+Sink Base 
+This base offers a Chest, a Skeleton, an Ice Box, a Science Machine, 2 Improved Farms, a Tent, a Pond, 3 Evergreens, a Grass, 2 Saplings, a Pitchfork and a Straw Hat.
+
+The Chest contains some items of the following: 5-12 Slurtle Slime, 3-8 Broken Shells, 4-9 Light Bulbs, 5% chance a Snurtle Shell Armor with 33%-80% durability, 5% chance a Shelmet with 33%-80% durability, 5% chance a Bat Bat with 33%-80% durability, 3-10 Logs, 3-10 Twigs, 3-10 Flint, 2-6 Healing Salves, 3-10 Guano, 3-10 Rocks, 2-6 Gold Nuggets, 3-10 Silk, 25% chance a Blue Gem, 25% chance a Red Gem and a Fur Roll.
+
+The Ice Box contains 4 items of the following: 5-9 Berries, 3-6 Carrot, 4-9 Light Bulbs, a Batilisk Wing, 2-4 Meat, 2-5 Morsel, 2-5 Monster Meat.

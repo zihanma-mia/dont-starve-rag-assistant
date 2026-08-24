@@ -1,0 +1,27 @@
+# Fig-Stuffed Trunk
+
+'''Fig-Stuffed Trunk''' is a Meat Food Item exclusive to ''Don't Starve Together'', introduced in the ''Waterlogged'' update. It is cooked in the Crock Pot by combining 1 Fig and 1 Koalefant Trunk. Fillers can be Twigs. It takes 40 seconds to cook and 15 Days to Spoil.
+
+When consumed, it restores 60 , 150 , and 15 .
+
+  Prerequisites 
+
+* Requires: link=Figs
+* Requires: link=Koalefant Trunk
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+vi: Fig-Stuffed Trunk
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

@@ -1,0 +1,25 @@
+# Milky Whites
+
+&times;1
+|droppedBy = &times;3-5
+|spawnCode = "milkywhites"
+}}
+
+'''Milky Whites''' is a Dairy Food Item exclusive to ''Don't Starve Together'', introduced in the ''An Eye for An Eye'' update. It is dropped by the Eye of Terror. It can be used as a filler in most Crock Pot recipes.
+
+__NOTOC__
+  Usage 
+Milky Whites can be used as a somewhat cheap universal filler, as most recipes do not disallow Dairy foods. It can also be used as a replacement for Electric Milk, as there aren't any recipes that exclusively require it. Additionally, it is required to summon the Friendly Peeper Critter at the Rock Den. 
+ 
+
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+RWP aEFaE Milky Whites concept art.png|Milky Whites concept art from ''Rhymes With Play'' #An Eye for An Eye
+</gallery>
+
+
+vi:Milky Whites
+Category:Dairy
+Category:Perishables
+Category:Boss Dropped Items

@@ -1,0 +1,29 @@
+# Seaweed Plant
+
+'''Seaweed''' is a Plant introduced in the ''Shipwrecked'' DLC. They can be found in the Shallow Ocean and in Coral Reefs. They can be harvested by the player to acquire Seaweed and will then regrow slowly in 3-5 days (Rain will reduce this time). Seaweed Plants may sometimes spawn in a large group all in one place, like a real life kelp forest.
+
+__NOTOC__
+ Seaweed Stalk 
+)
+|stack = 40
+|spawnCode = "seaweed_stalk"}}
+
+To obtain a '''Seaweed Stalk''', the player has to attach a Trawl Net to their Boat and row across a Seaweed Plant. It can then be used to plant a new Seaweed Plant in the Shallow Ocean.
+
+  Tips 
+* Seaweed Plants are often located near islands and can be used to locate them, which is useful for trying to find land when your boat is sinking.
+
+ Trivia 
+* The ability to gather Seaweed Stalks and plant them elsewhere was added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+* While Seaweed Plants can grow naturally in Coral Reefs, they cannot be planted there by the player.
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Picked Seaweed Plant.png|A picked Seaweed Plant.
+Kelp forest.jpg|A kelp forest.
+Kelp forest map cropped.jpg|A kelp forest as seen on the Map.
+</gallery>
+
+
+Category:Plants
+Category:Naturally Spawning Objects

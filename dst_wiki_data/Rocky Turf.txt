@@ -1,0 +1,42 @@
+# Rocky Turf
+
+|numtogive = 4
+|filter = 
+|tier = 26
+|droppedBy = Rockyland tiles ()<br>Pinacle tiles () 
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_rocky"}}
+
+'''Rocky Turf''' is one of the Turf items, acquired by digging Rockyland tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or it can be used as fuel. It can also be used to craft Cobblestones, which are placeable Roads.
+
+Berry Bushes, Saplings, Grass Tufts, Spiky Bushes, Pine Cones, and Birchnuts cannot be planted on Rocky Turf. Eyeplants cannot spawn on this Turf, so it is great for planting Lureplant farms while not spending any more resources than those used to craft the Pitchfork.
+
+When placed on the Surface World and the area is large enough, Crows are the only Birds that will spawn and land on these turfs.
+
+In ''Shipwrecked'', floods can start on this turf.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Rocky Turf can be crafted and prototyped with 1 Rocks and 1 Flint at Terra Firma Tamper in the Decorations Filter.
+
+ Usage
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Rocky Turf Texture.png|Rocky Turf texture.
+Rocky Stand.jpg|Wolfgang standing on some placed Rocky Turf.
+Rocky map.png|Rocky Turf as seen on the map.
+</gallery>
+
+
+es:Suelo rocoso
+pl:Darń Kamienna
+Category:Items
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects

@@ -1,0 +1,30 @@
+# Regular Jungle Tree
+
+&times;2
+|tool = 
+|renew = No
+|biome = Jungle
+|spawnCode = "livingjungletree"
+}}
+
+The '''Regular Jungle Tree''' is a variant of Tree found in Jungle Biomes in the ''Shipwrecked'' DLC. Much like the Totally Normal Tree, it drops 2 Living Logs when cut, and the stump may be dug up with a Shovel to obtain another Living Log. Because it drops no seeds, it cannot be replanted. It is usually found along with some Evil Flowers encircling the tree.
+
+  Bugs 
+
+* A burned Regular Jungle Tree's stump reverts into the charred variant of the full tree, however, it cannot be chopped down.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Regular jungle tree screenshot.png|A Regular Jungle Tree found in the Jungle.
+Regular Jungle Tree Stump.png|The stump of a Regular Jungle Tree.
+Burned Regular Jungle Tree.PNG|A bugged Regular Jungle Tree's stump after having been burned.
+</gallery>
+
+
+es:Árbol de Jungla Regular
+Category:Flammable Objects
+Category:Non-Renewable
+Category:Trees
+Category:Plants
+Category:Resources

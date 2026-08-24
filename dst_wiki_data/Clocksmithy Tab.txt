@@ -1,0 +1,25 @@
+# Clocksmithy Tab
+
+thumb|Tab Icon.
+
+
+The '''Clocksmithy Tab''' was a ''Don't Starve Together'' exclusive tab that was only available to Wanda.
+
+As of the March 2022 QoL update, the Clocksmiy Tab has been removed from ''Don't Starve Together'' and its contents can be reached from the Character Items section of the crafting menu when playing as Wanda.
+
+ Craftable Items 
+The following items could be crafted in the Clocksmithy Tab:
+
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Clockmaker's Tools.png|Clockmaker's Tools|link=Clockmaker's Tools
+Time Pieces.png|Time Pieces|link=Time Pieces
+Ageless Watch.png|Ageless Watch|link=Ageless Watch
+Second Chance Watch.png|Second Chance Watch|link=Second Chance Watch
+Backstep Watch.png|Backstep Watch|link=Backstep Watch
+Backtrek Watch.png|Backtrek Watch|link=Backtrek Watch
+Rift Watch.png|Rift Watch|link=Backtrek Watch#Rift Watch
+Alarming Clock.png|Alarming Clock|link=Alarming Clock
+</gallery></div>
+
+Category:Character-Specific
+vi:Clocksmithy Tab

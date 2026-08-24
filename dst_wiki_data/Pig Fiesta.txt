@@ -1,0 +1,45 @@
+# Pig Fiesta
+
+The '''Pig Fiesta''' is an ingame event exclusive to the ''Hamlet'' DLC. It occurs in both Pig Cities after the Aporkalypse has been averted. The event lasts a few in-game days.
+
+ Changes 
+*All Town Houses, Pig Shops, Lamp Posts and Watch Towers will be decorated in red and gold.
+*Pigs will occasionally dance and throw Firecrackers on the ground and will stay up all night. They will also celebrate the player and gift them basic resources, similar to playing as Wilba.
+*Shops have new decorative display cases.
+*Crock Pot food which are from The Sterling Trough Deli and exclusive to the ''Hamlet'' DLC will be re-skinned, though the food maintains the same values.
+*Pigg and Pigglet's General Store will sell Firecrackers during the event for 1 Oinc each. They appear 4 times as often.
+
+  Trivia 
+* Pig Fiesta was added in the January 24, 2019 update to correspond with the Year of the Pig.
+
+  Bugs 
+* Pig Fiesta lasts forever when the second or above Aporkalypse stops automatically and the player is still in the other worlds.
+* Sometimes, dying and resurrection using a Meat Effigy during the Pig Fiesta would make it last forever.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Fiesta 01.PNG|Decorated buildings, pigs dancing, and fireworks exploding during fiesta.
+Dragonpie (Pig Fiesta).png|Dragonpie
+Honey Ham (Pig Fiesta).png|Honey Ham
+Meatballs (Pig Fiesta).png|Meatballs
+Pierogi (Pig Fiesta).png|Pierogi
+Turkey Dinner (Pig Fiesta).png|Turkey Dinner
+Waffles (Pig Fiesta).png|Waffles
+Froggle Bunwich (Pig Fiesta).png|Froggle Bunwich
+Honey Nuggets (Pig Fiesta).png|Honey Nuggets
+Stuffed Eggplant (Pig Fiesta).png|Stuffed Eggplant
+Pumpkin Cookies (Pig Fiesta).png|Pumpkin Cookies
+Ratatouille (Pig Fiesta).png|Ratatouille
+Monster Lasagna (Pig Fiesta).png|Monster Lasagna
+Tea (Pig Fiesta).png|Tea
+Iced Tea (Pig Fiesta).png|Iced Tea
+Gummy Cake (Pig Fiesta).png|Gummy Cake
+Feijoada (Pig Fiesta).png|Feijoada
+Snake Bone Soup (Pig Fiesta).png|Snake Bone Soup
+Hard Shell Tacos (Pig Fiesta).png|Hard Shell Tacos
+Nettle Rolls (Pig Fiesta).png|Nettle Rolls
+Steamed Ham Sandwich (Pig Fiesta).png|Steamed Ham Sandwich
+</gallery>
+
+
+vi:Lễ Hội Heo

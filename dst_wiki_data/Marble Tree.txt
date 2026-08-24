@@ -1,0 +1,26 @@
+# Marble Tree
+
+The '''Marble Tree''' is a naturally-spawning Structure that often appears in Adventure Mode, in a Chess Biome, or around the Wooden Thing. It usually spawns on Checkerboard Flooring, surrounded by Evil Flowers.
+
+It can be mined with a Pickaxe, Opulent Pickaxe or Pick/Axe for 1-3 pieces of Marble. Marble Trees are not flammable.
+
+ Trivia
+* The trees with a round ball on top resemble the [http://i.imgur.com/7Skp6n3.jpg truffula] trees from ''The Lorax'' by Dr. Seuss.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Examinemarbletree.png|Wilson examining the Marble Tree.
+World 3 Marble Trees.png|Three randomly spawning Marble Trees in Adventure Mode.
+Different_types_of_marble_trees.png|Three types of Marble Trees.
+</gallery>
+
+
+es:Árbol de mármol/DS
+pl:Marmurowe drzewo
+ru:Мраморное_дерево
+Category:Mineable Objects
+Category:Naturally Spawning Objects
+Category:Resources
+Category:Non-Renewable
+Category:Structures
+Category:Non-Flammable

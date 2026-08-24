@@ -1,0 +1,76 @@
+# Battle Helm
+
+)
+|tab = Fight
+|filter =  
+|tier = 0
+|durability = 750 hp<br>525 hp <br>656.2 true hp
+|protection = 80%
+|waterResistance = 20%
+|stack = Does not stack
+|spawnCode = "wathgrithrhat"
+}}
+
+The '''Battle Helm''' is a wearable armor item for the head slot in the ''Reign of Giants'' DLC and ''Don't Starve Together'' and is exclusive to Wigfrid. Wigfrid starts the game with it in her inventory and is the only character able to craft it. It requires 2 Gold Nuggets and 2 Rocks to craft.
+
+It absorbs 80% of incoming damage and provides a 20% bonus to water resistance.
+
+Due to its stats and cheap recipe, the Battle Helm is a great alternative to the Football Helmet and will secure the head armor slot for a long time for Wigfrid players.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Golden Helm Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Golden Helm'''<br>''A golden helm fit for a golden warrior.''<br>See ingame
+Winged Helm Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Winged Helm'''<br>''A battle helm for a warrior whose head is comfortable in the clouds.''<br>See ingame
+</gallery>
+
+ Tips 
+
+*In ''Don't Starve Together'', Wigfrid is allowed to give other players the Battle Helm and Battle Spear, making her a great asset to the team. However, she is the only one allowed to craft it.
+
+ Trivia 
+
+* In single player, attempting to spawn this item in with a console command or crafting it with a modded crafting recipe when not playing as Wigfrid will result in the item instantly disappearing from the inventory.
+* Willow's quote, "It's got a name scratched on the inside... "W", uh..." is a reference to the fact that every character 's name starts with a W, even including Maxwell, which is in fact his stage name from better days; his real name is William Carter.
+*Initially, Moonlight Diaden skin featured a star instead of Alter's symbol. It was changed presumably due to associations with the Star of David. <ref>[https://forums.kleientertainment.com/forums/topic/148464-wigfrids-new-helm-skin-looks-a-bit-too-close-to-the-star-of-david/#comment-1641617 Tin Can on forums]: A friend of mine [who is Jewish] pointed out that the star in Wigfrid's new helm skin [which is visible in her portrait] looks a bit too close to the Star of David and it made them uncomfortable. I suggest changing the shape of the star to be something more like these. both the portrait and skin for reference. note that the resemblance is more apparent in her portrait. </ref>
+
+ Gallery
+
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Battle Helm Wilson.png|Wilson wearing a Battle Helm.
+Battle Helm Willow.png|Willow wearing a Battle Helm.
+Battle Helm Wolfgang.png|Wolfgang wearing a Battle Helm.
+Battle Helm Wendy.png|Wendy wearing a Battle Helm.
+Battle Helm WX-78.png|WX-78 wearing a Battle Helm.
+Battle Helm Wickerbottom.png|Wickerbottom wearing a Battle Helm.
+Battle Helm Woodie.png|Woodie wearing a Battle Helm.
+Battle Helm Wes.png|Wes wearing a Battle Helm.
+Battle Helm Maxwell.png|Maxwell wearing a Battle Helm.
+Battle Helm Wigfrid.png|Wigfrid wearing a Battle Helm.
+Battle Helm Webber.png|Webber wearing a Battle Helm.
+Battle Helm Winona.png|Winona wearing a Battle Helm.
+Battle Helm Warly.png|Warly wearing a Battle Helm.
+Battle Helm Wortox.png|Wortox wearing a Battle Helm.
+Battle Helm Wormwood.png|Wormwood wearing a Battle Helm.
+Battle Helm Wurt.png|Wurt wearing a Battle Helm.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+Battle_Helm_Teaser.jpg|The Battle Helm, as seen in the Summer teaser trailer for ''Reign of Giants''.
+Old Moonlight Diaden.png|Old Moonlight Diaden
+Symbol substitution concept for Moonlight Diaden.png|Symbol substitution concept for Moonlight Diaden
+</gallery> 
+
+
+es:Casco de batalla
+Category:Fight Tab
+Category:Armour Filter
+Category:Survivor Items Filter
+Category:Armor
+Category:Character-Specific
+Category:Craftable Items
+Category:Equipable Items
+Category:Hats
+Category:Water Resistant
+Category:Limited use
+Category:Non-Flammable

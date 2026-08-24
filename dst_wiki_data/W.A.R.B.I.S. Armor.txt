@@ -1,0 +1,35 @@
+# W.A.R.B.I.S. Armor
+
+|durability = 730 hp<br>858.8 true hp
+|protection = 85%
+|planar protection = +5
+|perk = Increases player's walking speed over time while analyzing an enemy.
+|stack = Does not stack.
+|scrapbook = "Well, A Rather Beautifully Intelligent System." Uses a complicated assortment of cogs and circuitry for computing.<br><br>Once a target has been selected, as long as it stays in range, the W.A.R.B.I.S. begins calculating optimal performance to fight the target.<br><br>The armor improves the wearer's speed as it analyzes the target, ending at a 30% speed boost.<br><br>When combined with the W.A.R.B.I.S. headgear, the two will sync up for a few moments sharing target information.
+|dst = 1
+|spawnCode = "armorwagpunk"
+}}
+
+The '''W.A.R.B.I.S. Armor''' is a craftable Armor exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It requires 8 Scrap, 3 Electrical Doodads, and 1 Enlightened Shard to craft after learning the rare Blueprint that has a chance to drop from hammering Abandoned Junk.
+
+The W.A.R.B.I.S. Armor has a Durability of 730 (over twice as durable as a Football Helmet), absorbs 85% of all physical damage and flat 5 Planar Damage.
+
+Wearing and fighting with it will analyze a single target and increase the walking speed of the wearer over time up to a maximum of +30% speed after a period of 20 seconds. This bonus will be reset after attacking a different target or walking too far away from the current target. An overlay called Dramatically Update Diagramm (D.U.D.) over the target will show the analysis process.
+
+The W.A.R.B.I.S. Armor can be combined with the W.A.R.B.I.S. Head Gear to get an additional damage boost. The Head Gear will get synced with the current stage of the Armor within a few seconds, shown through waves at the top of the diagram, so the damage boost can be obtained without an additional analysis. When taking off the Armor, the current state of the analysis will remain.
+
+When the W.A.R.B.I.S. Armor's durability reaches 0%, it will not break, but instead can no longer be equipped until repaired. Using an Auto-Mat-O-Chanic will restore its durability to 100%.
+
+  Tips 
+
+* Due to requiring an Enlightened Shard, if the first Enlightened Crown is not deconstructed, a player would have to re-fight the Celestial Champion again to obtain this armor. The same also applies to the Head Gear.
+
+  Trivia 
+
+* W.A.R.B.I.S. Armor was introduced in the ''Host of Horrors'' update.
+
+
+Category:Don't Starve Together
+Category:Armor
+Category:Armour Filter
+Category:From Beyond

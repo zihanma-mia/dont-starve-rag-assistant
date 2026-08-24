@@ -1,0 +1,39 @@
+# Slurtle Slime
+
+, and 22px|link=Boat Lantern .<br/>Explosive.
+|droppedBy = , , (x3), (10%)
+|stack = 40
+|spawnCode = "slurtleslime"
+}}
+
+'''Slurtle Slime''' is a Mob-dropped item. It is produced by Slurtles and Snurtles after eating certain Minerals, and also dropped when they are killed. It is very explosive and can trigger Earthquakes when ignited. It deals 50 damage per charge (It can be exploded in stacks) and is a very good alternative to Gunpowder as it can be easily farmed by feeding Slurtles minerals, though it deals less damage on exploding. Additionally, it can be used to refuel a Lantern or a Miner Hat by 9.5%.
+
+ Usage
+ 
+
+ Downloadable Content 
+
+In the ''Shipwrecked'' DLC, Slurtle Slime can be used to destroy Obsidian Boulders, as well as refuel a Bottle Lantern or a Boat Lantern; in a linked ''Don't Starve'' or ''Reign of Giants'' world.
+
+In the ''Hamlet'' DLC, Slurtle Slime can be used to destroy Suspicious Cracks in the Ancient Pig Ruins; in a linked ''Don't Starve'' or ''Reign of Giants'' world.
+
+ Trivia 
+
+*This item may be explosive because Slurtles and Snurtles consume Nitre, an ingredient for explosives like Gunpowder.
+* When the player becomes insane, Slurtle Slime will appear to be grayish blue.
+
+  Gallery 
+
+<gallery>
+Blue slime.png|Slurtle slime appears to be a light gray while the player is on very low sanity.
+Efficient Slurtle Farm.png|An efficient Slurtle Slime farm. The important part is having a chest full of rocks, flint, nitre or gold.
+</gallery>
+
+
+Category:Resources
+Category:Fuel
+Category:Flammable Objects
+Category:Limited use
+Category:Earthshakers
+Category:Area of Effect
+__NOTOC__

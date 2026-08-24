@@ -1,0 +1,42 @@
+# Lesser Glow Berry
+
+|foodValue = 32px|link=Fruit × 0.5
+|spawnCode = "wormlight_lesser"}}
+
+A '''Lesser Glow Berry''' is a Fruit Food Item found in ''Don't Starve Together''. It is obtained by picking a Mysterious Plant in the Caves. It takes 4 days for a Lesser Glow Berry to regrow. It restores 3  and 12.5  at the cost of 10 . The Lesser Glow Berry can be considered to be a weaker variant of the Glow Berry.
+
+When used as fuel for Moggles, it will only restore 6.25% durability. A Lesser Glow Berry will also cause any creature that consumes it, including Bunnymen, Pigs, Splumonkeys, Gobblers, and Critters, to glow. The intensity of the glowing light decreases over time and will extinguish 60 seconds after consumption. If dropped on the ground, it will glow, similar to a Light Bulb. It emits enough light to prevent an attack from Charlie.
+
+Warly can use two Lesser Glow Berries to make Glow Berry Mousse in the Portable Crock Pot.
+__NOTOC__
+  Usage 
+
+
+  Tips 
+* A Rabbit is the only eater of Glow Berries and Lesser Glow Berries which can be put in the player's inventory. Since the glow remains after being put in inventory, a rabbit in inventory allows even Wigfrid players to utilize these berries.
+
+ Trivia 
+* Character quotes for the Lesser Glow Berry are found in the game files of ''Don't Starve'', implying that it may have been a planned feature for the original game.
+* The spawn code for the Mysterious Plant is <code>"wormlight_plant"</code>.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+
+Lesser Glow BerryItem.png|A Lesser Glow Berry in the character's inventory.
+PlantGlowBerry.png|The Mysterious Plant from which the player can pick the Lesser Glow Berry.
+File:Glow Berry eaten.png|Wolfgang emitting light after eating a lesser glow berry
+
+</gallery>
+
+
+pl:Mniejsza świetlista jagoda (DST)
+vi:Quả Phát Sáng Nhỏ
+Category:Sanity Loss
+Category:Food
+Category:Perishables
+Category:Items
+Category:Healing
+Category:Light Sources
+Category:Naturally Spawning Objects
+Category:Flammable Objects
+Category:Fruits

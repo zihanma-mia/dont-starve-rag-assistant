@@ -1,0 +1,61 @@
+# Hanging Lamps Tab
+
+thumb|104x104px|Tab Icon.
+The '''Hanging Lamps Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab. All Hanging Lights emit light.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Hanging Lamps Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Chandelier || 32px|link=Oinc×8 || ''"Soft and bold."'' || swinging_light_chandalier_candles
+|-
+|colspan="4"| 
+|-
+| 32px<br>Rope Light || 32px|link=Oinc×1 || ''"Light with a rustic feel."'' ||  swinging_light_rope_1
+|-
+|colspan="4"| 
+|-
+| 32px<br>Blown Glass Bulb || 32px|link=Oinc×10 || ''"Delicate yet substantial."'' || swinging_light_floral_bulb
+|-
+|colspan="4"| 
+|-
+| 32px<br>Cherry Lamp Shade || 32px|link=Oinc×12 || ''"A sweet cheerful design."'' || swinging_light_pendant_cherries
+|-
+|colspan="4"| 
+|-
+| 32px<br>Metal Shade Lamp || 32px|link=Oinc×6 || ''"A sturdy metal design."'' || swinging_light_basic_metal
+|-
+|colspan="4"| 
+|-
+| 32px<br>Wired Bulb || 32px|link=Oinc×5 || ''"At least it's wired."'' || swinging_light_basic_bulb
+|-
+|colspan="4"| 
+|-
+| 32px<br>Dual Rope Light || 32px|link=Oinc×1 || ''"Twice the bleakness."'' || swinging_light_rope_2
+|-
+|colspan="4"| 
+|-
+| 32px<br>Hanging Blooming Lamp || 32px|link=Oinc×12 || ''"Floral themed illumination."'' || swinging_light_floral_scallop
+|-
+|colspan="4"| 
+|-
+| 32px<br>Hanging Floral Lamp || 32px|link=Oinc×12 || ''"Brighting[sic] your ceiling."'' || swinging_light_floral_bloomer
+|-
+|colspan="4"| 
+|-
+| 32px<br>Tophat Light || 32px|link=Oinc×12 || ''"Add some sophistication."'' || swinging_light_tophat
+|-
+|colspan="4"| 
+|-
+| 32px<br>Derby Light || 32px|link=Oinc×12 || ''"Render the hat unusable."'' || swinging_light_derby
+|-
+|colspan="4"| 
+|}
+
+Category:Crafting Tabs

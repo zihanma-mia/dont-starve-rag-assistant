@@ -1,0 +1,12 @@
+# Petrified Egg
+
+|resources =    
+|renew = No
+|biome = BFB's Nest
+|spawnCode = "roc_nest_egg1", "...2", "...3", "...4"}}
+
+A '''Petrified Egg''' is an object exclusive to the ''Hamlet'' DLC. It can be found in the heart of the BFB's Nest. It can be mined, taking three hits with a Pickaxe to get a total of three items. Each of them might either be Rocks, Red Gems, Blue Gems or Purple Gems.
+
+
+
+vi:Petrified Egg

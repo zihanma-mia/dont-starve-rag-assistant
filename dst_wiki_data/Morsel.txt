@@ -1,0 +1,49 @@
+# Morsel
+
+&times; 0.5
+|droppedBy =  (10%)  (33%)<br>(<br><br>) (50%)<br>(91%)<br>       <br> (&times;3)<br> (&times;4)
+|stacklimit1 = 40
+|stacklimit2 = 40
+|spawnCode1 = "smallmeat"
+|spawnCode2 = "cookedsmallmeat"
+|filter = 
+|ingredient1 = Meat
+|multiplier1 = 1 ( only)|skill=}}
+
+A '''Morsel''' is a Meat Food item that is dropped by Rabbits, Redbirds, Crows, Snowbirds, Smallbirds, Baby Beefalo (as baby and toddler), Splumonkeys, Moleworms, Buzzards, Prime Apes, and Pengulls when they are killed. A Morsel can be used in several Crock Pot recipes as a meat filler, and can be dried on a Drying Rack for 1 day to produce a Small Jerky. Like other  meats, a Morsel can be eaten by a Pig to have them follow the player, or can be given to the Pig King in exchange for a Gold Nugget. It has a meat value of 0.5.
+
+Cooked Morsel
+
+A '''Cooked Morsel''' is a Morsel, Rabbit, or captured Bird that has been cooked over a Campfire, Fire Pit or Star. It can also be used in various Crock Pot recipes. Mobs that ordinarily drop Morsels that die from being set on fire will drop a Cooked Morsel instead. Like other Meats, a Cooked Morsel can be given to a Pig to have them follow the player, or to the Pig King in exchange for a Gold Nugget.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'' Morsel can be crafted by Wilson if he have learned the Transmute Icky I skill.
+
+  The Gorge 
+ 
+}}
+In ''The Gorge'' Event for ''Don't Starve Together'', Morsels are called '''Meat Scraps''', and the cooked counterpart is called '''Cooked Meat Scraps'''. They are obtained from murdering caught Rabbits and Pigeons in the inventory. Meat Scraps and Cooked Meat Scraps have the same sets of examination quotes as Morsels and Cooked Morsels, respectively, in the normal game.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+
+fr:Morceau
+vi:Thịt Nhỏ
+Category:Items
+Category:Mob Dropped Items
+Category:Sanity Loss
+Category:Meats
+Category:Food
+Category:Healing
+Category:Perishables
+__NOTOC__

@@ -1,0 +1,26 @@
+# Moongleam
+
+}}
+
+
+A '''Moongleam''' is an item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. They will randomly form and float around inside Moonstorms in a similar manner to Spores and can similarly be caught with a Bug Net. 
+
+Moongleams will crackle every 5-15 seconds with electricity, dealing 10 damage to players, mobs and structures with health such as walls in 4 metres around them. Astroggles in the radius, whether equipped, in inventory or on the floor, are recharged by 10% with each crackle.
+
+When there are more than 10 Moongleams on the floor within a radius of 20 metres, they will be deleted within 30 seconds.
+
+It takes 15 Moongleams in total to complete the Lunar Siphonator and summon the Celestial Champion. Five Moongleams are needed to build the first stage of the Lunar Siphonator, and an additional ten are required to complete the second stage.
+
+Moongleams can be used to force the Unnatural Portal to generate items.
+
+
+  Usage 
+
+
+
+
+  Trivia 
+* The Moongleam was introduced in the ''Eye of the Storm'' update.
+* The Moongleams deal electrical damage, which can charge the Volt Goat, but their damage is not affected by wetness.
+
+vi:Moongleam

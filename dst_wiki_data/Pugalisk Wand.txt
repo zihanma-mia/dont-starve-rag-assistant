@@ -1,0 +1,17 @@
+# Pugalisk Wand
+
+The '''Pugalisk Wand ''' is an item exclusive to the ''Hamlet '' DLC. It can be crafted in the Magic Tab using a Pugalisk Skull, Bone Shards, and 2 Nightmare Fuel. When used, the Pugalisk Wand generates hypnotic rays that freeze all Mobs hit by it, similar to one of the Pugalisk's attacks. The range and direction of the four projectiles can be directed using the mouse. The freezing effect of Pugalisk Wand is 5 times that of an Ice Staff.
+
+Unlike most held items, the Pugalisk Wand has no durability and instead rots after four minutes in a way similar to the Ham Bat. There is no difference in its effectiveness depending on its duration remaining, and it can be used an infinite number of times for the duration. Once it rots fully, it will return one Bone Shards.
+
+  Tips 
+* One can bundle it in a bundling wrap to make it stop rotting.
+
+  Trivia 
+* Pugalisk Wand was added in the ''Aporkalypse'' update.
+
+
+
+vi:Pugalisk Wand
+Category:Magic Tab
+Category:Equipable Items

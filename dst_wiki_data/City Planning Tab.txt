@@ -1,0 +1,47 @@
+# City Planning Tab
+
+<br>
+thumb|Tab Icon
+
+
+The '''City Planning Tab''' is a crafting category exclusive to ''Hamlet'' DLC. Recipes in this tab cannot be prototyped, instead they can only be crafted while standing near the Key to the City or holding it in the Inventory. It is also only accessible when the player is out of interiors. Items and Structures crafted in this tab can be used to build a Pig City. This tab can also be accessed with the Brain of Thought.
+
+ Craftable Items and Structures 
+
+The following Items and Structures can be crafted in the City Planning Tab:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+vi:Thẻ Quy Hoạch
+ko:도시 계획 탭

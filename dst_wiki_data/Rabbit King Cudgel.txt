@@ -1,0 +1,35 @@
+# Rabbit King Cudgel
+
+(middle-aged)<br>0/min (elderly)
+|damage = <br>(against )
+|durability = 125 uses
+|droppedBy = 
+|perk = *Deals more damage to Bunnyman and Royal Rabbit Enforcer.
+*Scares away Bunnyman.
+|stack = Does not stack
+|spawnCode = "rabbitkingspear"
+|scrapbook = It wards off Bunnymen, but trades your own mind for power against them in more ways than one.
+}}
+
+The '''Rabbit King Cudgel''' is a weapon item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be obtained by killing the Wrathful Rabbit King. 
+
+  Usage 
+
+The Rabbit King Cudgel can be equipped as a weapon to fight mobs. It has a durability of 125 uses and deals 51 damage. It deals 71.4 damage to Bunnymen and Royal Rabbit Enforcers, but at the cost of 5  on each hit.
+
+While the Rabbit King Cudgel is equipped, most characters will lose 10 /min. and Bunnymen will run away from the characters, even if they have meat items in their inventory or if playing as a monster character like Webber or Wurt. 
+
+When Maxwell equips the Rabbit King Cudgel, his Shadow Duelist will receive the tier 2 buff.
+
+  Trivia 
+
+* The Rabbit King Cudgel was added in the ''Depths of Duplicity'' update.
+** At the beginning of the beta, it was called ''Rabbit King Crook''.
+
+
+
+Category:From Beyond
+Category:Sanity Loss
+Category:Limited use
+Category:Weapons
+Category:Mob Dropped Items

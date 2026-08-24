@@ -1,0 +1,57 @@
+# Moon Stone
+
+|renew = Cannot be destroyed
+|biome=Forest
+|perk=Turns a Star Caller's Staff into a Moon Caller's Staff.<br>Spawns Hounds and Werepigs.
+|spawnCode="moonbase"
+}}
+
+The '''Moon Stone''' is a naturally spawning object in ''Don't Starve Together'', introduced in ''A New Reign''. It can usually be found in its own Set Piece in a dense Evergreen forest surrounded by several Suspicious Moonrocks, Moon Rubble, and Fireflies. It can be damaged, but not completely destroyed, and is not flammable.
+
+After the Moon Stone has been repaired with a Moon Rock, it can be used to turn a Star Caller's Staff into a Moon Caller's Staff. At Full Moon, a beam of light shoots out from the Staff and begins the transformation. Hounds and Werepigs that are within 30 units of the Moon Stone will attack the Moon Stone, interrupting it if they land six attacks on the platform. Additional Hounds and Werepigs will spawn, and they will also attack the Moon Stone, damaging it. When the process ends, either by the Moon Stone becoming fully damaged, successfully transforming the Staff or a player removing the staff mid-transformation, all remaining monsters will turn into Suspicious Moonrocks. A successful transformation will take 50 seconds (2 day segments, with a 10 second initial delay) to complete, making it possible to transform several to no staves, depending on the night's length.
+
+ Moon Rubble
+
+|renew = No
+|biome=Forest
+|spawnCode="moonrock_pieces"
+|name = Moon Rubble}}
+
+'''Moon Rubble''' appears scattered around the Moon Stone set piece and is formed out of petrified Flowers, Birds, Spiders and Rabbits, all in different states of crumbling. It can be mined with a Pickaxe, destroying it immediately and yielding nothing.
+
+
+  Tips 
+
+* A Moon Stone with a Moon Caller's Staff (either transformed or later given by a player) will emit light and drain heat around itself, therefore acting as a permanent stationary Polar Light. This does not consume the staff's durability, making the Moon Stone a good location for a summer base.
+* The transformation can be carried out without combat if access to the stone is blocked with walls thick enough to withstand the onslaught, and/or densely place-able objects (e.g. Mushroom Lights or End Tables), carry-able obstacles (Antlion's cave-in boulders, Suspicious Marbles, or Sculptures), or a combination of cheap structures (eg. a Sign) and Walls.
+** With a high number of mobs walking into the obstacles, one or more may eventually be pushed through.
+** Walls, statues, etc., only block mobs while a player is watching.  This event will not complete on its own, no matter what fortifications are built.
+* Removing the Star Caller's Staff before the transformation completes allows farming Moon Rocks without consuming the staff.  Since the moon event draws in (and then petrifies) any nearby pig or hound, players may increase yield by trapping Vargs or building a high number of pig houses near the Moon Stone.
+
+  Trivia 
+
+thumb|180x180px
+*The Moon Stone event triggers its own music, hearable by all players involved.
+* Moon Stone and Moon Rubble were added in ''A Little Fixer Upper'' update.
+* The Moon stone actually accepts any of the staves with a gem, but only the star- and moon-caller's staves have any effect.
+* If a Hat is placed upon a Pig and it becomes a Werepig, the Hat will disappear once the Moon Stone event is triggered
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+MoonStoneSetPiece.png|The Moon Stone set piece.
+Moon Stone Icon.png|The Map icon of the Moon Stone.
+Activated Moon Stone.png|An activated Moon Stone during a Full Moon.
+</gallery>
+
+
+__NOTOC__
+vi:Moon Stone
+Category:A New Reign
+Category:Non-Flammable
+Category:Indestructible Object
+Category:Mob Spawning Entities
+Category:Non-Renewable
+Category:Mineable Objects
+Category:Naturally Spawning Objects

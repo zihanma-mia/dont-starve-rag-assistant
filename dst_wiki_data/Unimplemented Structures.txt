@@ -1,0 +1,566 @@
+# Unimplemented Structures
+
+Broken Bits and Pieces
+'''Broken Bits and Pieces''' are objects having similiar textures with Relics, which is can be found in the Ruins. They can be spawned into the game using the spawn code <code>"rubble"</code>. When mined, they drop Rocks and Cut Stone, with a small chance of dropping additional Frazzled Wires, Gears, Gems, Nightmare Fuel or Thulecite.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" captionsize="medium" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Untitled5.png
+</gallery>
+
+
+32px Friend-o-matic
+
+
+
+The '''Friend-o-matic''' is a structure exclusive to ''Don't Starve Together'' that can be spawned via console and has artwork in the files. Its spawn code is <code>"migration_portal"</code>. It functions like a Cave Entrance and allows players to move between servers shard.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Friend-o-matic.png
+Jury-Rigged Portal Activate.gif|activate
+Jury-Rigged Portal Closing.gif|closing
+Jury-Rigged Portal Closing2.gif|closing
+Jury-Rigged Portal Idle.gif|idle
+Jury-Rigged Portal Idle2.gif|idle
+Jury-Rigged Portal Idle Closed.gif|idle
+Jury-Rigged Portal Idle2 Closed.gif|idle
+Jury-Rigged Portal Opening.gif|opening
+Jury-Rigged Portal Opening2.gif|opening
+</gallery>
+
+ Iceberg
+
+
+In ''Don't Starve Together'' characters have quotes for an '''Iceberg''' and '''Melted Iceberg'''. According to the quotes, these could be icebergs in the Ocean that act as obstacles for boats.
+
+Lava Pit
+
+A '''Lava Pit''' is a naturally spawning object in the Caves looking identical to Nightmare Lights, except for being colorless. It used to be accessible using the spawn code <code>"lavapit"</code>, but has since been removed from the game. When destroyed with a Hammer, the Lava Pit would emit light and start to slowly rebuild itself. Once it had rebuilt itself completely, it would no longer act as a light source.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Lava_Pit.png
+Lava Pit Hammered.png
+Lava_Pit2 closed.png|closed
+Lava_Pit2 opened.png|opened
+Lava_Pit2 close.gif|close
+Lava_Pit2 close2.gif|close
+</gallery>
+
+Maxwell's Mosquito Trap
+
+'''Maxwell's Mosquito Trap''' is an unimplemented item that acts in the same way as the Bee Mine, but spawns Mosquitoes instead of Bees and cannot be picked up. It is activated when the player or another mob steps on it, causing the spawned Mosquitoes to attack them. Like Maxwell's Tooth Trap, it was meant to only emerge in Adventure Mode. Its spawn code is <code>"beemine_maxwell"</code>.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Maxwell's Mosquito Trap.png
+Mines.png
+Maxwell's Mosquito Trap Item.png
+</gallery>
+
+Skull Chest
+
+The '''Skull Chest''' is a structure that can be spawned via console and has artwork in the files. It is functionally identical to the Chest, except Krampus cannot steal from it. It also appears in the mod called Lost Fragment, a mod made by the developers which was part of the William Carter Puzzles. Its spawn code is <code>"skullchest"</code>.
+<gallery columns="dynamic" position="center" captionalign="center" widths="70" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Skull Chest.png
+Skull Chest opened.png|opened
+Skull Chest close.gif|close
+Skull Chest hit.gif|hit
+Skull Chest open.gif|open
+Skull Chest place.gif|place
+</gallery>
+
+Sunk Boat
+
+The '''Sunk Boat''' is a structure that can be spawned via console and has artwork in the files. Its spawn code is <code>"sunkboat"</code>, however, it will be invisible. A similar object, the Sunken Boat, was added to the game to promote the ''Shipwrecked'' DLC.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Sunk Boat.png
+</gallery>
+
+32px Target Dummy
+The '''Target Dummy''' is a structure in ''Don't Starve Together'' that can be spawned via console using the spawn code <code>"dummytarget"</code> and has artwork in the files. It is an immortal mob that shows the damage dealt by the player when hit. It shares its artwork with the Meat Effigy.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true">
+Dummy3.png
+</gallery>
+
+32px Cooking Spit
+The '''Cooking Spit''' is an unimplemented Structure in the ''Hamlet'' DLC files. <gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+File:Cooking Spit.png
+File:Cooking Spit Full.png|full
+File:Cooking Spit Burnt.png|burnt
+File:Cooking Spit Loop.gif|cooking loop
+File:Cooking Spit Hit.gif|hit
+File:Cooking Spit Place.gif|place
+</gallery>
+
+32px Quake Pillar
+The '''Quake Pillar''' is an unimplemented Structure in the ''Hamlet'' DLC. It might have been an early Basalt Eruption.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+File:Quake Pillar.png
+Quake Pillar get out.gif|get out
+Quake Pillar get in.gif|get in
+</gallery>
+
+32px Whirlpool
+The '''Whirlpool''' is an unimplemented hazard in the ''Hamlet'' DLC.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Whirlpool enter.gif|enter
+Whirlpool fidle.gif|fidle
+Whirlpool Loop.gif|idle
+Whirlpool leave.gif|leave
+Whirlpool open loop.gif|open loop
+Whirlpool open pre.gif|open pre
+Whirlpool open pst.gif|open pst
+</gallery>
+
+ 32px Grotto Pillar 
+The '''Grotto Pillar''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Grotto pillar.png
+Grotto pillar full.png|full
+</gallery>
+
+ 32px Grotto Bug House 
+The '''Bug House''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Bug House.png
+</gallery>
+
+ 32px Grotto Grub Nest 
+The '''Grub Nest''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Grotto Grub Nest.png
+Grotto Grub Nest full.png|full
+</gallery>
+
+ 32px Boat Propelomatic 
+The '''Boat Propelomatic''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Boat Propelomatic.png
+Boat Propelomatic Burnt.png|burnt
+Boat Propelomatic Hit.gif|hit
+Boat Propelomatic On.gif|on
+Boat Propelomatic On Pre.gif| on pre
+Boat Propelomatic Cooldown.gif|cooldown
+Boat Propelomatic Cooldown Pre.gif|cooldown pre
+Boat Propelomatic Cooldown Pst.gif|cooldown pst
+Boat Propelomatic Place.gif|place
+</gallery>
+
+ 32px Boat Pointer 
+The '''Boat Pointer''' was found in the ''Don't Starve: Newhome'' beta files. This Boat Pointer is unlike the smaller version used in the game that is located at the base of the mast.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Boat Pointer.png|boat pointer
+Boat Pointer place.gif|boat pointer place
+Small Boat Pointer.png|small boat pointer
+Small Boat Pointer place.gif|small boat pointer place
+</gallery>
+
+ 32px Boat Plug 
+The '''Boat Plug''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Boat Plug.png|boat plug
+Boat Plug place.gif|boat plug place
+</gallery>
+
+ 32px Driftwood Boat 
+The '''Driftwood Boat''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+ 32px Boat Containoar 
+The '''Boat Containoar''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Boat containoar.png
+Boat containoar burnt.png|burnt
+Boat containoar place.gif|place
+Boat containoar hit.gif|place
+</gallery>
+
+ 32px Sea Cocoon 
+The '''Sea Cocoon''' was found in the ''Don't Starve: Newhome'' beta files.
+
+
+ 32px Boat Barrel 
+The '''Boat Barrel''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Boat barrel.png|Boat barrel
+Boat barrel on water.png|Boat barrel on water
+Boat barrel on water2.png
+Boat barrel texture.png|Boat barrel texture
+</gallery>
+
+ 32px Tornado 
+The '''Tornado''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Tornado weather.png|
+Tornado weather idle.gif|idle
+Tornado weather pre.gif|idle pre
+Tornado weather pst.gif|idle pst
+</gallery>
+
+ 32px Castle 
+The '''Castle''' is an unused version of the Palace in the ''Hamlet'' DLC. Royal Guards would be able to buy spears from this store, including Wigfrid's Battle Spear, but this remained in the background of the game code.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Unused Castle.png
+</gallery>
+
+ Map Table 
+The '''Map Table''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery>
+Map Table.png
+Map Table hit.gif|hit
+Map Table broken.png|broke
+Map Table repair.gif|repair
+</gallery>
+
+ Pyre Nest 
+The '''Pyre Nest''' was found in the ''Don't Starve: Newhome'' beta files. Apparently this is a Brrrd nest.
+<gallery>
+Pyre Nest.png|with egg
+Pyre Nest stage4.png|stage 4
+Pyre Nest stage3.png|stage 3
+Pyre Nest stage2.png|stage 2
+Pyre Nest stage1.png|stage 1
+</gallery>
+
+ Lamp Post and Lamp Post 2 
+The '''Lamp post''' and '''Lamp post 2''' was found in the ''Don't Starve: Newhome'' beta files. They are early concept for the Mushroom Lights.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Lamp post.png
+Lamp post burnt.png|burnt
+Lamp post colour change.gif|colour change
+Lamp post hit.gif|hit
+Lamp post idle.gif|idle
+Lamp post place.gif|place
+
+Lamp post2.png
+Lamp post2 burnt.png|burnt
+Lamp post2 colour change.gif|colour change
+Lamp post2 hit.gif|hit
+Lamp post2 idle.gif|idle
+Lamp post2 place.gif|place
+
+RWP108_Mushroom_Lights_Concept_Art.png|On concept arts
+</gallery>
+
+ Researchlab Green 
+The '''Researchlab Green''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Researchlab Green.png
+Researchlab Green burnt.png|burnt
+Researchlab Green hit.gif|hit
+Researchlab Green place.gif|place
+Researchlab Green proximity loop.gif|proximity loop
+Researchlab Green use.gif|use
+</gallery>
+
+Tumbleweed Ice
+The '''Tumbleweed Ice''' was found in the ''Don't Starve: Newhome'' beta files.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Tumbleweed ice.jpg
+Tumbleweed ice texture.png|tecture
+Tumbleweed ice walk.gif|walk
+Tumbleweed ice jump.gif|jump
+</gallery>
+
+Tumbleweed Icy
+The '''Tumbleweed Icy''' was found in the ''Don't Starve: Newhome'' beta files.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Tumbleweed icy.png
+Tumbleweed icy idle.gif|idle
+Tumbleweed icy hit.gif|hit
+Tumbleweed icy break.gif|break
+Tumbleweed icy move loop down.gif|move loop down
+Tumbleweed icy move loop side.gif|move loop side
+Tumbleweed icy move loop up.gif|move loop up
+Tumbleweed icy move pre down.gif|move pre down
+Tumbleweed icy move pre side.gif|move pre side
+Tumbleweed icy move pre up.gif|move pre up
+Tumbleweed icy move pst down.gif|move pst down
+Tumbleweed icy move pst side.gif|move pst side
+Tumbleweed icy move pst up.gif|move pst up
+</gallery>
+
+ Mega Chest 
+The '''Mega Chest''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Mega Chest.png
+Mega Chest opened.png|opened
+Mega Chest close.gif|close
+Mega Chest hit.gif|hit
+Mega Chest open.gif|open
+Mega Chest place.gif|place
+Mega Chest burnt.png|burnt
+</gallery>
+ Hutch Pigeon 
+The '''Hutch Pigeon''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Hutch Pigeon.png
+Hutch Pigeon hit.gif|hit
+Hutch Pigeon place.gif|place
+Hutch Pigeon burnt.png|burnt
+</gallery>
+32pxWinona's Catapult Damaged 3 
+The '''Winona's Catapult Damaged 3''' was found in the ''Don't Starve: Newhome'' beta files. Possibly it is a third stage of Winona's Catapult breakdown.
+
+ Door 
+The '''Door''' is a structure with artwork in the files. Artworks for Moon Rock doors were added in the files of ''Don't Starve Together''. [https://dontstarve.fandom.com/wiki/Unimplemented_Features#Door_Item Doors in the form of item] were also found in the files
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Door 1.png
+Door 2.png
+Door Texture.png
+Doormoonrock.png
+</gallery>
+ '''Keys''' and '''Locks''' 
+'''Keys''' and '''Locks''' are unused textures in the game files of ''Don't Starve Together''.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Key Textures.png
+Lock Textures.png
+</gallery>
+ Destroyed Pig Houses 
+There are textures for unbuilt and destroyed Pig Houses in the game files. The destroyed Pig Houses were eventually implemented in The Gorge event for ''Don't Starve Together'' and destroyed Town House for ''Hamlet'' DLC.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Pig House Unbuilt.png
+Pig House Rubble.png
+</gallery>
+ Tesla Tree 
+The '''Tesla Tree''' is an object that would have been included in the ''Reign of Giants'' DLC. The developers said that they wanted to make a "Tesla Biome" in which the Volt Goat was supposed to appear. This biome was supposed to be a key part of a larger system, but this idea was removed. However, the developers really liked the Volt Goat, so it was left in the expansion.<ref>https://forums.kleientertainment.com/forums/topic/32242-tesla-tree/?do=findComment&comment=423973</ref>
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Tesla tree.png
+Tesla Tree Short.png
+Tesla tree chop.gif|chop
+Tesla tree fallleft.gif|fall left
+Tesla tree fallright.gif|fall right
+Tesla tree sway.gif|sway
+</gallery>
+
+Barbeque
+The ''Barbeque'' is a structure found in the beta files of ''Don't Starve'' with the name "bbq.zip"
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+bbq.png
+bbq idle.gif
+</gallery>
+
+ Scarecrow 
+The '''Scarecrow''' is an item/structure with artwork in the files. It was created at the same time as Farms.<ref>[https://forums.kleientertainment.com/ipb4/index.php?app=forums&module=forums&controller=topic&id=15927&tab=comments#comment-148757 Kevin on the forums]: "In most games, a lot of assets that get made never actually make it into the final game. We're actually pretty good about using most things in Don't Starve, although some things live in limbo for quite some time before they go live.It's actually kind of nice to have some stuff in reserve. If an update is looking a bit thin, or people are away on vacation, we're able to get at least *something* into the game on time.Take slurtle for example. He was made... er... sometime last summer, I think. But he's only going to make it into the game in the next update. There's still some scarecrow art in there that was originally made at the same time as the farm plots. Haven't found a good use for that yet, but I wouldn't be surprised if we work it in eventually!" Posted on April 23, 2013.</ref> A similar structure, the Friendly Scarecrow, was added to ''Don't Starve Together'' in ''A New Reign''.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Scarecrow structure.png
+Scarecrow.png
+</gallery>
+
+ Home Sign 
+The '''Home Sign''' is a structure found in the beta files of ''Don't Starve''. The Sign uses all quotes of Home Sign.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Home Sign.png
+Home Sign Structure.png
+Home Sign hit.gif|hit
+Home Sign breaks.gif|breaks
+Home Sign broken.png|broken
+Don't Starve Old Concept Art.png|Home Sign in one of the concept arts
+</gallery>
+
+Powder Barrel
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Powder barrel.png
+</gallery>
+
+32px Roc Eggs Shells 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Roc Eggs Shells1.png
+Roc Eggs Shells1 brokened.png|broken
+Roc Eggs Shells1 hit.gif|hit
+
+Roc Eggs Shells2.png
+Roc Eggs Shells2 brokened.png|broken
+Roc Eggs Shells2 hit.gif|hit
+
+Roc Eggs Shells3.png
+Roc Eggs Shells3 brokened.png|broken
+Roc Eggs Shells3 hit.gif|hit
+
+Roc Eggs Shells4.png
+Roc Eggs Shells4 brokened.png|broken
+Roc Eggs Shells4 hit.gif|hit
+</gallery>
+
+
+ Hydroponics 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Hydroponics.png
+</gallery>
+
+ 32px Unused Ruinsentrance 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Unused Ruinsentrance1.png
+Unused Ruinsentrance2.png
+Unused Ruinsentrance3.png
+</gallery>
+
+ 32px Ant Chests 
+An unused version of Honey Chests.
+
+ Original Ant Chest 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Ant Chest closed.png|closed
+Ant Chest close.gif|close
+Ant Chest open.gif|open
+Ant Chest hit.gif|hit
+Ui honeychest old.png|Ui
+</gallery>
+
+ Nectar Ant Chest 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Ant Chest Nectar closed.png|closed
+Ant Chest Nectar close.gif|close
+Ant Chest Nectar open.gif|open
+Ant Chest Nectar hit.gif|hit
+Ui honeychest old.png|Ui
+</gallery>
+
+ Pollen Ant Chest 
+Most likely spawned filled with Pollen.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Ant Chest Pollen closed.png|closed
+Ant Chest Pollen close.gif|close
+Ant Chest Pollen open.gif|open
+Ant Chest Pollen hit.gif|hit
+Ui honeychest old.png|Ui
+</gallery>
+
+ Ant Honey Cache 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Ant Honey Cache.png
+</gallery>
+ 32px Town Houses 
+There are 3 types of pig houses in the game, but in the files they are numbered as types 1, 5 and 6. The remaining 3 types of houses are not used
+Houses 2
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Unused Town Houses2.png|Town Houses
+Unused Town Houses2 Lit.png|Town Houses lit
+Unused Town Houses2 Snow.png|Town Houses with snow
+Unused Town Houses2 Snow Lit.png|Town Houses lit with snow
+</gallery>
+Houses 3
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Unused Town Houses3.png|Town Houses
+Unused Town Houses3 Lit.png|Town Houses lit
+Unused Town Houses3 Snow.png|Town Houses with snow
+Unused Town Houses3 Snow Lit.png|Town Houses lit with snow
+</gallery>
+Houses 4
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Unused Town Houses4.png|Town Houses
+Unused Town Houses4 Lit.png|Town Houses lit
+Unused Town Houses4 Snow.png|Town Houses with snow
+Unused Town Houses4 Snow Lit.png|Town Houses lit with snow
+</gallery>
+
+ 32px Teeth Mine 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Teeth mine.png
+Teeth inactive.png
+Teeth mine explode.gif|explode
+Teeth mine hit.gif|hit
+Teeth mine idle.gif|idle
+Teeth mine reset.gif|reset
+Shipwrecked Concept Art 2.jpg
+</gallery>
+
+ 32px Marble Pawn 
+The '''Marble Pawn''' was found in the ''Don't Starve: Newhome'' beta files. Possibly an old version or a mobile version of pawn marble statues
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Marble Pawn.png|Used design (for reference)
+Unused Marble Pawn.png|Unused design
+Unused Marble Pawn jiggle or fixed.png|jiggle or fixed
+Unused Marble Pawn low.png|low
+Unused Marble Pawn med.png|med
+Unused Marble Pawn transform.gif|transform
+</gallery>
+
+32px Low Destroyed Marble Sculptures Rook
+The '''Low Destoryed Marble Sculptures Rook''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Low Destoryed Marble Sculptures Rook.png
+Low Destoryed Marble Sculptures Rook nose.png
+</gallery>
+
+
+32px Low Destroyed Marble Sculptures Knight
+The '''Low Destoryed Marble Sculptures Knight''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Low Destoryed Marble Sculptures Knight.png
+</gallery>
+
+
+32px Low Destroyed Marble Sculptures Bishop
+The '''Low Destoryed Marble Sculptures Bishop''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Low Destoryed Marble Sculptures Bishop.png
+Low Destoryed Marble Sculptures Bishop head.png
+</gallery>
+
+ Rock cave ceiling 
+The '''Rock cave ceiling''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Rock cave ceiling1.png
+Rock cave ceiling2.png
+Rock cave ceiling3.png
+</gallery>
+
+32px  Seafarer kit 
+The '''Seafarer kit''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Seafarer kit.png
+Seafarer kit unwrap.gif|unwrap
+</gallery>
+ 32px Items and Structures in Renovate Tab 
+
+
+<div style="display:inline">
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px|link=Special:FilePath/Round_Wall.png<br>Round Window ||×8 || ''"Have a look around."'' || window_round
+|-
+|colspan="4"| 
+|-
+| 32px|link=Special:FilePath/Hook_Shelf.png<br>Hook Shelf ||×6 || ''"Get hooked."'' || shelves_hooks
+|-
+|colspan="4"| 
+|-
+| 32px|link=Special:FilePath/Metal_Shelf.png<br>Metal Shelf ||×6 || ''"Don't mettle with it."'' || shelves_metal
+|-
+|colspan="4"| 
+|-
+| 32px<br>"Character" Tree || ×2 ×1 || ''"It's the thought that counts."'' || deco_plantholder_winterfeasttreeofsadness
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|-
+| 32px<br>Festive Tree || ×50 || ''"Pure majesty." '' || deco_plantholder_winterfeasttree
+|-
+|colspan="4"| 
+|-
+|colspan="4"|128px
+|}
+ Concept art of unused items 
+ Chairs 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+chair-1.png
+Chair-2.png
+Chair-4.png
+Chair-5.png
+Chair-6.png
+Chair-8.png
+Chair-10.png
+Chair-12.png
+Chair-13.png
+Chair-15.png
+Chair-16.png
+</gallery>
+</div>
+ Trivia 
+*The Tesla Tree was probably named after Tesla coils, high voltage transformers which in turn were named after their inventor Nikola Tesla.

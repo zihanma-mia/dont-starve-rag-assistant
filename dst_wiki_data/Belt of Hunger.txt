@@ -1,0 +1,60 @@
+# Belt of Hunger
+
+|tier = 3
+|durability = 
+|stack = Does not stack
+|sanityRestored = +2/min
+|spawnCode = "armorslurper"
+|perk = Reduces hunger loss by 40%.<br>Restores sanity over time.
+|soldBy =  ( &times;20) 
+|description = Keep that belly full.|wearsOut=8 days}}
+
+The '''Belt of Hunger''' is a wearable Magic item. It requires 6 Slurper Pelts, 2 Rope, and 2 Nightmare Fuel to craft and a Shadow Manipulator to prototype. The Sewing Kit repairs 63% of its durability.
+
+While worn, it restores Sanity by 2/min and reduces Hunger loss by 40%.
+
+Using the belt with characters that lose Hunger at a normal rate (75/day) will make them lose only 45 points per day. Wolfgang's normal form will lose 67.5 while his mighty form will lose 135/day, and Wes will lose 56.25/day.
+__NOTOC__
+  Downloadable Content 
+In the ''Hamlet'' DLC, Belt of Hungers can be bought for 20 Oincs at The Flying Pig Arcane Shop in the Pig City, making it renewable.
+
+  Tips 
+* Because Slurpers do not respawn without resetting the Ruins, it's recommended to use the Sewing Kit on the Belt of Hunger to repair it rather than letting it degrade and crafting a new one.
+* This item is excellent for Wolfgang, as it completely nullifies his hunger problems.
+* This item can also prove useful for Wormwood, as it more than cancels out the increased hunger drain from being fully bloomed.
+
+  Gallery 
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Belt of Hunger Wilson.png|Wilson wearing a Belt of Hunger.
+Belt of Hunger Willow.png|Willow wearing a Belt of Hunger.
+Belt of Hunger Wolfgang.png|Wolfgang wearing a Belt of Hunger.
+Belt of Hunger Wendy.png|Wendy wearing a Belt of Hunger.
+Belt of Hunger WX-78.png|WX-78 wearing a Belt of Hunger.
+Belt of Hunger Wickerbottom.png|Wickerbottom wearing a Belt of Hunger.
+Belt of Hunger Woodie.png|Woodie wearing a Belt of Hunger.
+Belt of Hunger Wes.png|Wes wearing a Belt of Hunger.
+Belt of Hunger Maxwell.png|Maxwell wearing a Belt of Hunger.
+Belt of Hunger Wagstaff.png|Wagstaff wearing a Belt of Hunger.
+Belt of Hunger Wigfrid.png|Wigfrid wearing a Belt of Hunger.
+Belt of Hunger Webber.png|Webber wearing a Belt of Hunger.
+Belt of Hunger Walani.png|Walani wearing a Belt of Hunger.
+Belt of Hunger Warly.png|Warly wearing a Belt of Hunger.
+Belt of Hunger Wilbur.png|Wilbur wearing a Belt of Hunger.
+Belt of Hunger Woodlegs.png|Woodlegs wearing a Belt of Hunger.
+Belt of Hunger Wilba.png|Wilba wearing a Belt of Hunger.
+Belt of Hunger Wormwood.png|Wormwood wearing a Belt of Hunger.
+Belt of Hunger Wheeler.png|Wheeler wearing a Belt of Hunger.
+Belt of Hunger Winona.png|Winona wearing a Belt of Hunger.
+Belt of Hunger Wortox.png|Wortox wearing a Belt of Hunger.
+Belt of Hunger Wurt.png|Wurt wearing a Belt of Hunger.
+</gallery>
+
+
+vi:Thắt Lưng Tuyệt Thực
+Category:Equipable Items
+Category:Craftable Items
+Category:Magic Tab
+Category:Shadow Magic Filter
+Category:Sanity Boost
+Category:Non-Renewable
+Category:Limited use

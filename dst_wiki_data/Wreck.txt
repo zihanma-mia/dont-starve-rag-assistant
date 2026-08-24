@@ -1,0 +1,87 @@
+# Wreck
+
+|resources = <br/>  '''()'''
+|biome = Ocean
+|renew = No
+|spawns = 
+|spawnCode = "wreck"}}
+
+A '''Wreck''' is a naturally occurring structure found in the ''Shipwrecked'' DLC. It can occasionally be encountered in the Ocean biome, on dark-colored "ship graveyard" tiles, and in the Coral Reef biome. It appears a broken down part of a sunken ship. It is covered with Limpets and can be harvested every 3 days to yield 1-3 Limpets. It can be hammered down to obtain 1 Boards, but doing so may summon a Pirate Ghost.
+__NOTOC__
+  Names 
+Some Wrecks have names, randomly chosen from the following list:
+
+{|
+|Nautilus||Mont-Blanc||African Queen
+|-
+|Mackay-Bennett||Caine||Resolution
+|-
+|Mary Celeste||Orca||Golden Hind
+|-
+|Beagle||Pharaoh||Pelican
+|-
+|Monitor||Nellie||Hispaniola
+|-
+|Santa Maria||Piper Maru||Mississinewa
+|-
+|Bluenose||Minnow||Pequod
+|-
+|Adriatic||Syracusia||Edmund Fitzgerald
+|-
+|Nomadic||Baron of Renfrew||Batavia
+|-
+|Mauretania||Ariel||Blackadder
+|-
+|Endeavour||Anita Marie
+|}
+
+  Trivia 
+* [https://en.wikipedia.org/wiki/Nautilus_(Verne) Nautilus] may be a reference to the fictional submarine featured in [https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Sea ''Twenty Thousand Leagues Under the Se''a], a novel by [https://en.wikipedia.org/wiki/Jules_Verne Jules Verne].
+* [https://en.wikipedia.org/wiki/CS_Mackay-Bennett Mackay-Bennett] may be a reference to the first ship that was contracted to recover bodies from [https://en.wikipedia.org/wiki/RMS_Titanic Titanic] disaster.
+* [https://en.wikipedia.org/wiki/Mary_Celeste Mary Celeste] may be a reference to a cargo ship, crew of which have disappeared under mysterious circumstances.
+* [https://en.wikipedia.org/wiki/HMS_Beagle Beagle] may be a reference to the ship that took [https://en.wikipedia.org/wiki/Charles_Darwin Charles Darwin] on his voyage around the world.
+* [https://en.wikipedia.org/wiki/USS_Monitor Monitor] may be a reference to an American Civil War era ship that plays a central role in [https://en.wikipedia.org/wiki/Battle_of_Hampton_Roads Battle of Hampton Roads].
+* [https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_(ship) Santa Maria] is a reference to the ship that took [https://en.wikipedia.org/wiki/Christopher_Columbus Christopher Columbus] on his first voyage.
+* [https://en.wikipedia.org/wiki/Bluenose Bluenose] may be a reference to Canadian ship, featured on Canadian currency.
+* [https://en.wikipedia.org/wiki/RMS_Adriatic_(1906) Adriatic] may be a reference to the first ship to have an indoor swimming pool on board.
+* [https://en.wikipedia.org/wiki/SS_Nomadic_(1911) Nomadic] may be a reference to the only surviving [https://en.wikipedia.org/wiki/Ship%27s_tender tender] to Titanic.
+* [https://en.wikipedia.org/wiki/RMS_Mauretania_(1906) Mauretania] may be a reference to the ship which held the record for fastest transatlantic crossing for 20 years from 1909.
+* [https://en.wikipedia.org/wiki/HMS_Endeavour Endeavour] is a reference to the ship commanded by [https://en.wikipedia.org/wiki/James_Cook James Cook] on his first voyage of discovery.
+* [https://en.wikipedia.org/wiki/SS_Mont-Blanc Mont-Blanc] may be a reference to the ship carrying the explosives which resulted in [https://en.wikipedia.org/wiki/Halifax_Explosion Halifax Explosion].
+* Caine may be a reference to the ship featured in [https://en.wikipedia.org/wiki/The_Caine_Mutiny ''The Caine Mutiny''], a Pulitzer Prize-winning novel by [https://en.wikipedia.org/wiki/Herman_Wouk Herman Wouk].
+* Orca may be a reference to the boat used to hunt down the shark in [https://en.wikipedia.org/wiki/Jaws_(film) ''Jaws''].
+* Nellie may be a reference to the boat featured in [https://en.wikipedia.org/wiki/Heart_of_Darkness ''Heart of Darkness''], a novel by [https://en.wikipedia.org/wiki/Joseph_Conrad Joseph Conrad].
+* [https://en.wikipedia.org/wiki/Piper_Maru Piper Maru] may be a reference to the ship featured in the eponymous episode of TV series [https://en.wikipedia.org/wiki/The_X-Files ''The X-Files''].
+* [https://en.wikipedia.org/wiki/S._S._Minnow Minnow] may be a reference to a boat featured in TV sitcom [https://en.wikipedia.org/wiki/Gilligan%27s_Island ''Gilligan's Island''].
+* [https://en.wikipedia.org/wiki/Syracusia Syracusia] may be a reference to an ancient large transport ship, designed by [https://en.wikipedia.org/wiki/Archimedes Archimedes].
+* [https://en.wikipedia.org/wiki/Baron_of_Renfrew_(ship) Baron of Renfrew] may be a reference to one of the largest wooden ships ever built.
+* [https://en.wikipedia.org/wiki/Ariel_(clipper) Ariel] may be a reference to a ship that narrowly lost the [https://en.wikipedia.org/wiki/Great_Tea_Race_of_1866 Great Tea Race of 1866].
+* [https://en.wikipedia.org/wiki/African_Queen_(boat) African Queen] may be a reference to the historic boat used in the movie with the same name.
+* [https://en.wikipedia.org/wiki/HMS_Resolution_(1771) Resolution] may be a reference to the ship used by James Cook on his explorations.
+* Pelican and [https://en.wikipedia.org/wiki/Golden_Hind Golden Hind] are references to the ship which sailed around the world between 1577 and 1580. The name of the ship was changed mid-voyage.
+* Hispaniola is a reference to the ship featured in [https://en.wikipedia.org/wiki/Treasure_Island ''Treasure Island''], a novel by [https://en.wikipedia.org/wiki/Robert_Louis_Stevenson Robert Louis Stevenson].
+* [https://en.wikipedia.org/wiki/USS_Mississinewa_%28AO-59%29 Mississinewa] may be a reference to a ship sunk in World War II.
+* [https://en.wikipedia.org/wiki/Pequod_(Moby-Dick) Pequod] may be a reference to the whaling ship featured in [https://en.wikipedia.org/wiki/Moby-Dick ''Moby-Dick''], a novel by [https://en.wikipedia.org/wiki/Herman_Melville Herman Melville].
+* [https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald Edmund Fitzgerald] is a reference to the largest ship ever sunk in North America's [https://en.wikipedia.org/wiki/Great_Lakes Great Lakes]. The sinking has been memorialized in the song ''[https://www.youtube.com/watch?v=PH0K6ojmGZA "The Wreck of the Edmund Fitzgerald"]'', by Gordon Lightfoot.
+* [https://en.wikipedia.org/wiki/Batavia_(ship) Batavia] may be a reference to a ship that was shipwrecked on her first voyage.
+* [https://en.wikipedia.org/wiki/Blackadder_(clipper) Blackadder] may be a reference to a ship that was shipwrecked in 1905.
+* If sailing next to a Wreck, it's possible to hear eerie sounds, such as creaks and echoes.
+
+  Bugs 
+* After leaving the Volcano, Limpets may be shown on a Wreck even though it cannot already be picked yet.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Wreckscreenshot.png|Walani next to a Wreck in a Ship Graveyard.
+WRECK GLITCH.png|A visually glitched Wreck.
+SW Update Release the Quacken.png|Wreck as seen in the poster for the ''Release the Quacken'' update.
+File:Bottlenose delphins.jpg|A Wreck on the left, as seen in the Shipwrecked trailer.
+</gallery>
+
+
+Category:Naturally Spawning Objects
+Category:Structures
+Category:Ocean
+Category:Non-Renewable
+Category:Flammable Objects
+Category:Mob Spawning Entities

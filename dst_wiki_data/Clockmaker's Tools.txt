@@ -1,0 +1,30 @@
+# Clockmaker's Tools
+
+|ingredient1 = Gold Nugget
+|multiplier1 = 1
+|ingredient2 = Flint
+|multiplier2 = 1
+|ingredient3 = Twigs
+|multiplier3 = 3
+|durability = Infinite
+|stack = Does not stack
+|spawnCode = "pocketwatch_dismantler"
+|perk = Take Wanda's pocket watches apart.
+|description = Tinker with timepieces.}}
+
+The '''Clockmaker's Tools''' are a Character-specific Item craftable only by Wanda in the Tools Filter and Survivor Items Filter. They require 1 Gold Nugget, 1 Flint and 3 Twigs to craft.
+
+They can be used to take pocket watches that are not on cooldown apart, returning 100% of their crafting materials. However in the case of the Alarming Clock, no Nightmare Fuel will be returned.  can also be used to craft Time Pieces, which are the essential ingredients of all pocket watches.
+
+
+  Usage 
+
+
+  Gallery 
+<gallery captionalign="center" spacing="small" widths="192" hideaddbutton="true">
+RWP263_Wanda%27s_Tool_Concept_Art.png|Concept art of the Clockmaker's Tools from ''Rhymes With Play'' #282.
+</gallery>
+
+
+vi:Clockmaker's Tools
+Category:Tools Filter

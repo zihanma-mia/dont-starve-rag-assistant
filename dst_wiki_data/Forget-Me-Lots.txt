@@ -1,0 +1,16 @@
+# Forget-Me-Lots
+
+|stack = 40
+|spawnCode = "forgetmelots"
+}}
+
+'''Forget-Me-Lots''' are a Vegetable Food exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''.
+
+They can be harvested from a Forget-Me-Lots Plant. They are used to prepare Soothing Tea.  They spoil very quickly, but can be stored in an Ice Box, Insulated Pack, or Bundling Wrap.  They cannot be stored in a Salt Box.
+
+  Recipe 
+
+
+ Trivia 
+* The Forget-Me-Lots was introduced in the ''Reap What You Sow'' update.
+* The Forget-Me-Lots’ name is probably based on [https://en.wikipedia.org/wiki/Myosotis Forget-Me-Not], however it’s appearance is probably based on [https://en.m.wikipedia.org/wiki/Centaurea_cyanus Cornflowers]

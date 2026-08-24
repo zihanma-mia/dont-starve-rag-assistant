@@ -1,0 +1,56 @@
+# Melonsicle
+
+The '''Melonsicle''' is a Fruit Food Item introduced in the ''Reign of Giants'' DLC. It is inexplicably cooked in the Crock Pot by combining 1 Raw Watermelon, 1 Ice, and 1 Twig. It takes 10 seconds to cook and 3 Days to Spoil.
+
+When consumed, it restores 3 , 12.5  and 20 . In addition, Melonsicles decrease the player's perceived temperature by 1 degree per second for 10 seconds when consumed.
+
+No Meats, Vegetables, or Eggs should be added.
+
+  Shipwrecked 
+
+Melonsicles are also included in the ''Shipwrecked'' DLC, as Watermelons are available through Farming and Ice can be obtained by using an Ice Maker 3000 or by Refining Hail. They can be used to deal with Overheating during the Dry Season.
+
+  Prerequisites 
+
+* Requires: link=Watermelon link=Ice link=Twigs
+* Excludes: link=Meats
+* Excludes: link=Vegetables
+* Excludes: link=Eggs
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+  Usage 
+
+
+
+  Tips 
+
+* Melonsicles restore 20  when consumed. This, paired with the fact that the ingredients can be kept fresh forever (Melons left unharvested and Ice stored in Ice Boxes), makes it one of the best Sanity restoring Food items in the game.
+
+  Trivia 
+
+* Despite being covered in Ice, Melonsicles will continue to spoil inside Ice Boxes.
+
+
+
+__NOTOC__
+vi:Melonsicle
+fr:Glaçon de pastèque
+Category:Cooling
+Category:Items
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Fruits
+Category:Perishables
+Category:Crock Pot Recipes
+Category:Vegetables

@@ -1,0 +1,161 @@
+# Death
+
+thumb|Wilson dying.
+'''Death''' is one of the key elements in the game, and one of two ways the player can gain Experience and unlock new Characters, with the other being traveling to the next world via Wooden Thing. Upon death, the player drops all their carried inventory, even if resurrected afterwards, but only permanent death will provide Experience. All deaths, permanent or otherwise, are recorded in the Morgue.
+
+ Invulnerability 
+
+* Wolfgang is immune to all damage when changing forms with his special power. This can be used to the player's advantage to survive attacks that would've otherwise killed them (e.g. Bigfoot's stomp). This does not apply to damage resulting from eating certain Food though, and equipped pieces of Armor will still lose Durability.
+* Activation of the in-game portals listed will make characters invincible during transition: Wooden Thing, Worm Hole, Sinkhole, Maxwell's Door, Seaworthy, or Skyworthy.
+* Characters who are still in the reviving animation.
+* Wilba who is still in state of turning into Werepig or back. 30px|link=Hamlet
+* Wheeler who is still dodging. 30px|link=Hamlet 
+* The Living Artifact provides you with invulnerability for 180 seconds when used, due to the 100% damage reduction and resistance to all negative effects. 30px|link=Hamlet 
+
+ Causes of Death 
+# Starving to death. 
+# Being killed by a Mob directly, such as a Hound, Pig, Tentacle, etc. 
+# Being killed by Charlie in pitch black darkness (labeled as Darkness with any character except for Maxwell, which will label it as Charlie).
+# Burning to death from Fire.
+# Freezing to death.
+# Resurrection sickness from building too many Meat Effigies, reducing maximum health to 0.
+# Being killed by a returning Boomerang (this will be displayed as the boomerang thrower being the cause of death).
+# Picking a Spiky Bush with extremely low health.
+# Eating damaging Food items such as Monster Meat, Raw Red Mushrooms, Raw Durian, or Monster Lasagna with low health
+#* Eating too much raw food as Wagstaff.
+#* Eating sweet Crock Pot foods like Taffy and Powdercake with 3 or less health left.
+#* Eating Rot and/or Rotten Eggs continuously or with 1 health left.
+#* Eating a Grim Galette while wearing a Nightmare Amulet. ()
+# Standing too close to Gunpowder when it explodes.
+# Being hit by falling Rocks and other debris from Earthquakes in Caves.
+# Playing as WX-78 and staying in the Rain for too long.
+# Playing as Woodie as a Werebeaver and letting the Log Meter reach 0.
+# Playing as Wes and popping 23 Balloons close to the character.
+# Playing as Maxwell and summoning 5 Shadow Puppets without healing in-between.
+
+ Downloadable Content 
+In all DLCs, if the player dies and resurrects, there will be a Skeleton found at the spot where the death has occurred, except when the cause of death is drowning in SW. These DLCs introduce additional causes of death:
+
+# Playing as WX-78 and being wet for too long.
+# Overheating.
+# Being struck by Lightning at low health.
+# Picking a Cactus with extremely low health. 30px|link=Reign of Giants
+# Not moving after using the Old Bell while unarmored or lightly armored. 30px|link=Reign of Giants
+# Drowning due to not having a Life Jacket equipped when a boat breaks while sailing on it. 30px|link=Shipwrecked
+# Poisoning. 30px|link=Shipwrecked 30px|link=Hamlet
+# Getting hit by a falling Coconut when chopping down a Palm Tree. 30px|link=Shipwrecked 30px|link=Hamlet
+# Getting hit by a Dragoon Egg. 30px|link=Shipwrecked 30px|link=Hamlet
+# Not getting distance from a lit Coconade or Obsidian Coconade while at low health and/or using low durability armor. 30px|link=Shipwrecked 30px|link=Hamlet
+# Being in Gas Rainforest Biome without wearing a Gas Mask or Particulate Purifier.30px|link=Hamlet
+# Being near Noxious Cloud created by using the Bug B'Gone without wearing a Gas Mask or Particulate Purifier. 30px|link=Hamlet
+# Shot with Blow Darts by Striking Carving or Striking Statue. 30px|link=Hamlet
+# Triggering Nasty Spear Trap. 30px|link=Hamlet
+
+ Resurrection 
+There are currently four ways that allow the player resurrect themselves upon death – Life Giving Amulet, Meat Effigy, Touch Stone, and a Magic Flower. Woodie's Were-Beaver form will also automatically resurrect him when his Log Meter reaches 0. When an item is used to revive, it is destroyed and cannot be used again. Resurrection incurs the following penalties:
+
+* 24px|link=Health is set to 50
+* 24px|link=Hunger is set to 2/3 of maximum
+* 24px|link=Sanity is set to 1/2 of maximum
+* Empty inventory (items can be found at the death point)
+
+If not resurrected, the character and the generated world are permanently lost.
+
+ Don't Starve Together
+In ''Don't Starve Together'', resurrection mechanics have changed. Players are no longer revived automatically if a reviving item is present in the world or in their inventory. Instead, they are turned into Ghost Characters (only in Survival or Endless Mode), which can revive themselves using the Florid Postern (only in Endless Mode), a Life Giving Amulet, a Meat Effigy, a Second Chance Watch, or a Touch Stone. Players can also be revived by another player using a Telltale Heart. Additionally, Wigfrid can resurrect up to two players with her [https://dontstarve.fandom.com/wiki/Battle_Songs#Warrior's_Reprise Warrior's Reprise] battle song.
+
+Resurrection via the Florid Postern (only in Endless mode) or with a Telltale Heart incurs a maximum-health penalty. To remove the maximum-health penalty, the player must use a Booster Shot for every death they received during the game.
+
+''Don't Starve Together'' introduces a death by picking a Rose at extremely low health, similar to the Spiky Bush and Cactus of the original and ''Reign of Giants,'' and death by another player (when pvp is enabled).
+
+When a player dies, a death announcement will appear on the top of the screen. The message will change depending on the character gender, cause of death and player name. For example:
+* "[Player Name] was killed by [Cause of Death]. [He/She/They] became a spooky ghost!"
+*By changing whether you become a ghost or pick another survivor (in the World Generation settings) can be used as a way to farm endless resources. For example, you can pick Maxwell, who starts with his Codex Umbra and 6 Nightmare Fuel, and drop his items on the ground. Then either find a way to die normally or wait for darkness. Once dead choose any survivor and you will have the Nightmare Fuel. Can be repeated. Works with almost every survivor (excluding Warly and his portable crock pot and Wes and his Speed balloons.)
+
+ Sounds 
+{| class="mw-collapsible mw-collapsed fandom-table"
+|+Death cry SFX
+!Character
+!Sound
+|-
+|Wilson
+|left|frameless
+|-
+|Willow
+|left|frameless
+|-
+|Wolfgang
+|left|frameless
+|-
+|Wendy
+|left|frameless
+|-
+|WX-78
+|left|frameless
+|-
+|Wickerbottom
+|left|frameless
+|-
+|Woodie
+|left|frameless
+|-
+|Maxwell
+|left|frameless
+|-
+|Wagstaff
+|left|frameless
+|-
+|Wigfrid
+|left|frameless
+|-
+|Webber
+|left|frameless
+|-
+|Warly
+|left|frameless
+|-
+|Wortox
+|left|frameless
+|-
+|Winona
+|left|frameless
+|-
+|Wormwood
+|left|frameless
+|-
+|Walter
+|left|frameless
+|-
+|Wanda
+|left|frameless
+|-
+|Wheeler
+|left|frameless
+|-
+|Wilbur
+|left|frameless
+|-
+|Wilba
+|left|frameless
+|-
+|Woodlegs
+|left|frameless
+|}
+
+ Trivia 
+thumb|250px|The "You are Dead" screen from older versions of 
+''Don't Starve''.
+thumb|231x231px|The new Death Screen after the ''All's Well That Maxwell'' update.
+* Death cries were changed in ''The End of The Beginning'' update. Now all characters have their own death cry, except Wes, who does not make any noise at all. Before the update, all Characters had the same death cry.
+* Upon death in Adventure Mode, all items from before the transition from Sandbox to Adventure Mode will be kept, and no alteration will have been made to the world.
+* Before the ''All's Well That Maxwell'' update, the game had a different death screen.
+* In ''Don't Starve Together'', WX-78, so far, is the only character to use the pronoun "They" in the death announcement.
+** This is due to the fact that they are non-binary.
+
+ Bugs
+* If the player leaves the game (or the game crashes) while the death animation plays, the character will still be alive upon return to that save file, this only works if the player has a Touch Stone Activated or a Meat Effigy, this is because when the death animation plays, the game instantly deletes the save file. However, the death will still appear in the Morgue.
+
+
+
+es:Muerte
+fr: Mort

@@ -1,0 +1,71 @@
+# Wishing Well
+
+and cures Poison in return for items.
+|renew = Cannot be destroyed
+|spawnCode = "deco_ruins_fountain"}}
+
+The '''Wishing Well''' is a naturally-spawning structure exclusive to the ''Hamlet'' DLC that can be found in some rooms of the Ancient Pig Ruins.
+
+Players can give treasures to the Wishing Well, in exchange for a chance for getting healed and curing Poison. The amount of health healed is equal to 125% of its percentage chance for successfully triggering the healing. For example, a Gold Nugget has an 80% chance to trigger healing, and will heal 100  when the effect occurs.
+
+Acceptable Treasures
+{| class="wikitable" style="text-align:center; width:40%" border="0" cellspacing="1" cellpadding="1"   " width: 300px;
+|-
+! scope="col" style="text-align:center;" | Item
+! scope="col" style="text-align:center;" | Chance
+! scope="col" style="text-align:center;" |  restored if working
+! scope="col" style="text-align:center;" | Average  restored / item
+|-
+|  || '''4%''' || '''5''' || '''0.2'''
+|-
+|  || '''20%''' || '''25''' || '''5'''
+|-
+|  || '''40%''' || '''50''' || '''20'''
+|-
+|  || '''80%''' || '''100''' || '''80'''
+|-
+|  || '''100%''' || '''500''' || '''500'''
+|}
+
+End's Well
+
+
+The '''End's Well''' can be found in a room of the Ancient Pig Ruins containing the Aporkalypse Calendar on the 5th island. While in its room, a deep, ambient humming sound can be heard. It appears to contain a whirlpool of Nightmare Fuel.
+
+The End's Well accepts a larger variety of items than a regular Wishing Well does<ref>Items that have 'tradable' component</ref>. When a non-gem item is given to the End's Well, either a Crawling Nightmare or a Nightmarebeak will appear and begin to attack the player. But if a non-purple gem is given to the End's Well, it has a chance to throw out one Purple Gem. The chance for Purple Gems is based on the item given, shown on the table.
+{| class="fandom-table"
+!Item
+! Loots
+|-
+|
+| '''(30%),'''  '''(20%),''' '''&times;1  (50%)'''
+|-
+|
+|'''&times;1  (50%),''' '''&times;3  (50%)'''
+|-
+|Other Tradable Items
+| '''(60%),'''  '''(40%)'''
+|}<br />
+ Tips
+*Rather than throwing in Tenpiece Oincs, it's much more efficient to throw in Gold if not in emergency, since Gold can be purchased with Tenpiece Oincs at Swinesbury Mineral Exchange.
+* Players can turn basic items into Purple Gems at the End's Well by giving them to the well, killing the Shadow Creatures that spawn, and then giving the Nightmare Fuel received back to the Well.
+
+ Bugs
+*Dubloons cannot be thrown.
+
+ Trivia
+*The End's Well may be a reference to ''All's Well That Ends Well'', a play by William Shakespeare. ("All's Well That Ends Well" was also the reference for the ''All's Well That's Maxwell'' Update.)
+
+ Gallery
+<gallery hideaddbutton="true">
+WishWellWickerbottom.png|Wickerbottom at the Wishing Well.
+EndsWellWickerbottom.png|Wickerbottom giving Nightmare Fuel to the End's Well.
+</gallery>
+
+ References 
+
+
+
+vi:Giếng Ước Nguyện
+Category:Indestructible Object
+Category:Naturally Spawning Objects

@@ -1,0 +1,60 @@
+# Rabbit Hutch
+
+|spawns = 
+|ingredient1 = Boards
+|multiplier1 = 4
+|ingredient2 = Carrot
+|multiplier2 = 10
+|ingredient3 = Bunny Puff
+|multiplier3 = 4
+|spawnCode = "rabbithouse"
+}}
+
+'''Rabbit Hutches''' are craftable Structures. They also spawn naturally in the Caves. It is possible for the houses to spawn individually, in small randomly spaced groups, or in a large circle around a patch of grass and a Pitchfork.
+
+Rabbit Hutches require 4 Boards, 10 Carrots, and 4 Bunny Puffs to craft and an Alchemy Engine to prototype. 
+Natural Occurrence
+Bunnymen live in various settlements. in the Slimy Biome, Green Mushtree Forest, and Mud Biome.  A few random Rabbit Hutches can be found scattered in the Slimy Biome, but the significant settlements are:
+Rabbit City
+9 hutches in a grid with 16 Carrots, 11 Grass Tufts, and a Pitchfork in the middle with a large Cave Light.  
+
+A city can optionally appear in the Slimy Biome.  These typically have a scattering of hutches and up to 2 Rabbit Towns nearby if they are not interrupted by map generation.
+Rabbit Town
+8 hutches in a circle with 8 Carrots, 6 Grass Tuft, and a Pitchfork in the middle with a large Cave Light.  
+
+One usually appears on a Slimy Room near a cave entrance, if it is not interrupted by map generation. One usually appears on a Green Mushtree Room near a cave entrance, if it is not interrupted by map generation. One usually appears in the Green Mushtree Forest.
+
+There may be optionally another 3 more Rabbit Towns, with 2 near the Rabbit City.
+ Rabbit Hermit
+1 hutch, 8 Carrots, 1 Grass Tuft and a Pitchfork.  Exactly two of these lone homesteads appear in random places in the Mud Biome. Each has a small Cave Light.
+__NOTOC__
+  Behavior 
+They will spawn one Bunnyman, which will respawn from the hutch after 1 day if killed. The Bunnyman will exit at Dusk and return at dawn. The characteristics of a Rabbit Hutch are similar to that of a Pig House,
+
+Farming
+Refer to Bunnyman.
+
+ Tips 
+*If the player decides to build Rabbit Hutches, it is recommended to place them a decent distance away from the camp so that if the player is carrying meat items, a wandering Bunnyman will be too far to notice to become aggressive.
+* Both Spiders and Bunnymen come out during dusk, so a few Hutches placed together with a Spider Den creates a Spider farm. Since Bunnymen are vegetarians, they will not eat the Monster Meat dropped by the Spiders, unlike Pigs. The player can just walk by in the morning, or every few days, to collect the loot. Walling in the area is ideal to ensure the two parties do not wander off from each other, and it prevents other monsters from coming into the area and stealing the loot.
+*Rabbit Hutches can be placed next to open Sinkholes to completely deal with the Batilisks that spawn from them.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Pigrabbitmerm.jpg|A Rabbit Hutch next to a Rundown House and a Pig House.
+Burnt Rabbit Hutch.png|Burnt Rabbit Hutch.
+</gallery>
+
+
+
+ru:Хижина зайца
+fr:Maison de lapin
+Category:Naturally Spawning Objects
+Category:Science
+Category:Structures
+Category:Structures Tab
+Category:Craftable Structures
+Category:Mob Spawning Entities
+Category:Mob Housing
+Category:Non-Flammable
+Category:Flammable Objects

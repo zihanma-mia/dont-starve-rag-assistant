@@ -1,0 +1,38 @@
+# Telelocator Focus
+
+|tier = 3
+|perk = Used to control the randomness of the Telelocator Staff.
+|spawnCode = "telebase"<br>"gemsocket"
+}}
+
+The '''Telelocator Focus''' is a craftable Structure found in the Magic Tab and used to control the randomness of the Telelocator Staff. It requires a Shadow Manipulator to prototype, and costs 4 Nightmare Fuel, 4 Living Logs, and 8 Gold Nuggets to craft.
+
+The Telelocator Focus has three Gem Stands for the placement of three Purple Gems in order to activate it. When the Telelocator Staff is used on the player or mob, they will immediately be transported to the center of the nearest activated Telelocator Focus. The three Purple Gems will be consumed and must be replaced before the Telelocator Focus can be used again. The Gems can also be removed from the stands to deactivate the Telelocator Focus.
+
+  Tips 
+* Enemies that are transported can be set on fire from the lightning strike and will quickly spread the fire anywhere they go. Creating walls around the Telelocator Focus will prevent this from happening, but placing a Lightning Rod near the Telelocator Focus will make this a non-issue altogether. 
+* A good location to place the Telelocator Focus is in the middle of a Tooth Trap field.
+* Deerclops will likely destroy the Telelocator Focus after being teleported.
+* If the player is standing in the center of a Telelocator Focus and uses the Telelocator Staff on themselves, they will be teleported to the second-nearest Telelocator Focus instead.
+* In the ''Hamlet'' DLC, a Telelocator Staff and Telelocator Focus are useful for gathering the Iron Hulk's parts in one place, at the cost of gems and living logs. Putting them on the fourth island ensures that the parts will always respawn close together when the Hulk is killed.
+
+  Trivia 
+* The Telelocator Focus was officially introduced in the ''Hungry for your Hunger'' update. It was previously implemented into the game without the sockets and with unlimited uses.
+* The Telelocator Focus used to be a Gemology Tab item.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Telelocator Focus ready.png|An activated Telelocator Focus.
+Give Prompt.png|The "Give" prompt that appears when placing a Purple Gem in one of the stands.
+Teleangle.png|A Telelocator Focus spawned before it was officially introduced, with no Gem Stands and unlimited use.
+Telebase.png|The Telelocator Focal Point on the ground.
+</gallery>
+
+
+vi:Tâm Dịch Chuyển
+Category:Structures
+Category:Magic Tab
+Category:Shadow Magic Filter
+Category:Craftable Structures
+Category:Fire Starter
+Category:Non-Flammable

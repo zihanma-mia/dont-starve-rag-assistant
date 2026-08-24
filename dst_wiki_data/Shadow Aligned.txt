@@ -1,0 +1,59 @@
+# Shadow Aligned
+
+64px|thumb
+This is a category that includes '''Shadow Aligned''' Creatures from ''Don't Starve Together''.
+
+Shadow aligned creatures:
+
+* Deal reduced damage to entities wearing:
+** Dreadstone Armor (with extra bonus if wearing the full set)
+** Dreadstone Helm
+** Void Robe (with extra bonus if wearing the full set)
+** Void Cowl
+* Deal reduced damage to:
+** Shadow aligned Wilson, Wolfgang, Woodie (Notably not Wormwood)
+* Receive double reflection damage when hitting entities wearing Brightshade Armor.
+* Receive extra damage from:
+** Howlitzer
+** Brightshade Sword
+** Brightshade Staff
+** Brightshade Smasher
+** Brightshade Shoevel 
+** Lunar aligned Wilson, Wolfgang, Woodie, Wormwood
+
+Below is a list of shadow aligned creatures:<gallery columns="8" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Navbox Terrorbeak.png|Terrorbeak
+Navbox Crawling Horror.png|Crawling Horror
+Lurking Nightmare.png|Lurking Nightmare
+Navbox Parasitic Shadeling.png|Parasitic Shadeling
+Navbox Shadow Knight.png|Shadow Knight Level 1
+Navbox Shadow Knight2.png|Shadow Knight Level 2
+Navbox Shadow Knight3.png|Shadow Knight Level 3
+Navbox Shadow Bishop.png|Shadow Bishop Level 1
+Navbox Shadow Bishop2.png|Shadow Bishop Level 2
+Navbox Shadow Bishop3.png|Shadow Bishop Level 3
+Navbox Shadow Rook.png|Shadow Rook Level 1
+Navbox Shadow Rook2.png|Shadow Rook Level 2
+Navbox Shadow Rook3.png|Shadow Rook Level 3
+Navbox Shadow Tentacle.png|Shadow Tentacle
+Navbox Dread Mite.png|Dread Mite
+Navbox Fused Shadeling.png|Fused Shadeling
+Navbox Resting Horror.png|Resting Horror
+Navbox Shriek.png|Shriek
+Navbox Rasp.png|Rasp
+Navbox Jitters.png|Jitters
+Rictus.png|Rictus
+Navbox Damaged Clockwork Bishop.png|Damaged Bishop
+Navbox Damaged Clockwork Rook.png|Damaged Rook
+Navbox Damaged Clockwork Knight.png|Damaged Knight
+Navbox Reanimated Skeleton Caves.png|Reanimated Skeleton Caves
+Navbox Reanimated Skeleton Forest.png|Reanimated Skeleton Forest
+Navbox Reanimated Skeleton Atrium.png|Ancient Fuelweaver
+Navbox Ancient Guardian Phase2.png|Ancient Guardian
+Navbox Nightmare Werepig.png|Nightmare Werepig
+Navbox Shadow Chester.png|Shadow Chester
+Icker.png|Icker
+Ornery Chest.png|Ornery Chest
+Shadow Boxer Build.png|Shadow Boxer
+</gallery>
+vi:Shadow Aligned

@@ -1,0 +1,72 @@
+# Banana
+
+)
+|sanity1 = 0<br>10 ()
+|sanity2 = 0<br>10 ()
+|spoil1 = 10 Days
+|spoil2 = 6 Days
+|stacklimit1 = 40
+|stacklimit2 = 40
+|foodValue = 32px|link=Fruit × 1
+|droppedBy =  (50%)<br> (x1 when unpicked)  (x2)<br>(  ()<br> ()  )<br>( ) 
+|soldBy =  ( &times;1) 
+|spawnCode1 = "cave_banana"
+|spawnCode2 = "cave_banana_cooked"
+}}
+
+'''Bananas''' (or '''Cave Bananas''' in the base game) are Food Items found on Cave Banana Trees. These trees grow Underground and will regrow after 4 days once picked. Splumonkeys will pick Bananas from Cave Banana Trees on sight, which has no effect on the 4-day regrowth period of Bananas. Splumonkeys also are more likely to follow and steal from a player if the player is carrying any number of Bananas.
+__NOTOC__
+Cooked Banana
+
+'''Cooked Bananas''' are the product of Cooking a Banana over a Campfire, Fire Pit, or Star. Like most fruits and vegetables, cooking increases the Health bonus slightly while decreasing the spoil time.
+
+
+
+  Shipwrecked 
+
+In the ''Shipwrecked'' DLC, Bananas take on a more yellow appearance. They are dropped by Jungle Trees when the trees are cut down therefore are easier and safer to obtain than their underground counterparts. They also have a chance to be dropped by the Slot Machine when three carrots are rolled. Bananas can be used to cook Banana Pop; can be added to the Crock Pot as Fruit fillers and are worth 1 fruit value. They are required to craft Silly Monkey Balls and Prime Ape Huts.
+
+Additionally, Bananas are eaten by Prime Apes and can be fed to them to befriend them. Wilbur gains 10  when eating Bananas.
+
+  Don't Starve Together 
+
+Banana Bushes can be found on and obtained at the Moon Quay. These plants act similarly to cave banana trees and yield bananas. They can be given to the Queen of Moon Quay in exchange for various rewards and other boons.
+
+Banana is Wonkey's Favorite Food, and thus consuming it as them will restore extra 15 .
+
+Cooked Banana is Wormwood's favorite food and thus consuming it as him will also restore extra 15 .
+
+  Usage 
+
+
+
+
+
+
+ Crockpot Recipes 
+
+
+
+
+
+  Trivia 
+
+* The Cave Banana is one of the few items in the game with examination quotes for Wilbur.
+* The raw image for the Banana shows multiple bananas in one bunch, but the Cooked image shows only three, which seem to be poorly prepared. This could hint to poor cooking/preparation due to abnormal food.
+* Wickerbottom's quote mentions that all of the bananas are genetically identical. This is probably a reference to the concern from botanists over the increase in cloned banana trees which could theoretically make them infertile. This could also be the reason Cave Banana Trees cannot be grown by the player.
+* The Cave Banana name is possibly a play on one of the most common banana cultivars, [https://en.wikipedia.org/wiki/Cavendish_bananas Cavendish Bananas].
+*Since this is one of the few items that can be examined by Wilbur and they are available in Don't Starve Together, this makes Bananas, Banana Pop and the Cave Banana Trees the items with the highest amount of player examinations
+* By comparing the quotes of other characters, it can be observed that only Maxwell feels disgusted by bananas(including roasted ones).
+
+
+vi:Chuối Hang
+ru:Пещерный банан
+Category:Items
+Category:Perishables
+Category:Healing
+Category:Fruits
+Category:Mob Dropped Items
+Category:Don't Starve Together
+Category:Shipwrecked
+Category:Sanity Boost
+Category:Caves

@@ -1,0 +1,26 @@
+# Banana Bush
+
+|resources =  
+|renew = Yes
+|biome = Moon Quay
+|burnTime = 360/180 sec
+|stack = 10
+|droppedBy = 
+|perk = Can be replanted
+|spawnCode = "bananabush"<br>"dug_bananabush"
+}}
+
+'''Banana Bushes''' are Plants exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update. They can be found growing on Moon Quay and are dropped in their item form from the Unnatural Portal. 
+
+A Banana Bush will grow 1 Banana at a time after several growing stages. Similar to Berry Bushes it can be replanted when dug up with a Shovel but will need to be Fertilized before it will start growing new fruit. The bush will need to be re-fertilized periodically after multiple harvests. 
+
+Unlike many other naturally occurring plants, Banana Bushes will continue to provide fruit during Winter.
+
+  Gallery 
+
+<gallery>
+RWP_Banana_Bush_Concept_Art.png|Concept art of the Banana Bush shown in Rhymes With Play stream.
+</gallery>
+
+
+vi:Banana_Bush

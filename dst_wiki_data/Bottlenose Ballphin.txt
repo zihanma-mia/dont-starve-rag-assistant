@@ -1,0 +1,141 @@
+# Bottlenose Ballphin
+
+&times;2, ,<br> 50%'''
+|damage = 25
+|health = 200
+|attackPeriod = 6
+|walkSpeed = 5
+|runSpeed = 8
+|spawnFrom = Ocean<br>
+|sanitybonus = +25/min (when allied)
+|specialAbility = Can be befriended with Fishes.<br>Has a chance to resurrect a drowning player when allied.}}
+
+'''Bottlenose Ballphins''' are Mobs found in the ''Shipwrecked'' DLC. They only spawn in the Ocean, and can usually be found swimming next to their Ballphin Palace. When killed, a Ballphin drops two Fish Morsels, a Dorsal Fin, and has a 50% chance to drop an additional Empty Bottle.
+
+Bottlenose Ballphins are considered innocent creatures, and killing one will add 2 (3 if its previous leader is the player) points of Naughtiness, which can summon Krampus (although this cannot occur while riding on a Boat).
+
+ Behavior 
+Bottlenose Ballphins generally stay in a single area near a Ballphin Palace during the Day. However, if a Player character ventures near, they will follow them for a relatively short distance, and perform back-flips.
+
+At Dusk, Bottlenose Ballphins will return to a nearby Ballphin Palace. If there aren't any Palaces available, they will continue to wander around as they do during the Day, albeit with a shorter range. At Night, any Bottlenose Ballphins that are not inside a Ballphin Palace will go to sleep.
+
+Bottlenose Ballphins will attack as a herd when angered, similar to Pengulls. Additionally, they will attack any hostile creatures or monsters, such as Stink Rays, Crocodogs and Sea Hounds. Therefore, as Webber is considered a Monster, Bottlenose Ballphins will attack him on sight.
+
+Bottlenose Ballphins will eat any Food item floating on the Ocean, except Vegetables. Bottlenose Ballphins can also be befriended with Fish, except Jellyfish-related Food items, to follow and work for the Player up to 3 days.
+
+Friendly Bottlenose Ballphins will help the player mine coral during the Day. Friendly Ballphins can also be directed to attack anything the Player targets, including other Bottlenose Ballphins. Like Pigs, befriended Bottlenose Ballphins will increase the Player's Sanity by 25 per minute while in range.
+
+While Pigs are afraid of the darkness, Bottlenose Ballphins are instead afraid of Lightning. Any Lightning strike will send every nearby Ballphin into a panic for a short time, either swimming back and forth while screaming, or crowding the nearest source of light if there are any available. This can make it challenging for the Player to keep hired Ballphins pacified during the heavy lightning storms of Hurricane Season.
+
+Similar to a Life Jacket, befriended Bottlenose Ballphins have an 80% chance of saving the player from drowning, resurrecting them to the nearest island with ingredients to make a Log Raft. There is also a very small (1%) chance that 1-4 Bottlenose Ballphins will spawn to assist the player every time a Crocodog hits player's boat.
+
+ Ballphin Names
+Bottlenose Ballphins will have random names assigned to them, similar to Pigs, Bunnymen, and Wildbores.
+
+'''''Possible Ballphin names:'' ''' 
+
+* Babel
+* Bait
+* Brian
+* Chips
+* Chum
+* Earl
+
+* Fin
+* Fishi
+* Flotsam
+* Gilly
+* Jaws
+* Jetsam
+
+* Marius
+* Miah
+* Miso
+* Neptune
+* Phlipper
+* Poseidon
+
+* Seabreeze
+* Seadog
+* Seasalt
+* Sharky
+* Sushi
+* Tuna
+
+* Wanda
+* Wasabi
+
+
+
+  Quotes 
+
+'''When finding food'''
+* Eee?
+* Ee, ee?
+* Eee eee ee?
+'''Allied'''
+* EEEE!
+* EEE, EE?
+* EE!! EE!!
+* EE EEE EE
+'''Around light at night'''
+* "EEEK! EEEK!"
+* "EEK EEK EEK!"
+
+'''In complete darkness'''
+* "EEEEEEEEH!!"
+* "EEEEEEEEE!!"
+'''Day ending, going home'''
+* Nee! NEe!
+* NEEEEE!!
+* NEE! NEE!
+'''Helping mine Coral'''
+* "KEEEEEE!"
+* "KEE! KEE!"
+* "KEEE!"
+
+
+ Fighting Strategy 
+
+
+ Tips
+* If the player knows the locations of Ballphins and hears an impending Crocodog attack, it is prudent to sail towards them for protection.
+* Abigail can easily kill an entire pod of Ballphins.
+* Unlike Pigs and Wildbores, allied Ballphins will not move away if approached. This makes them quite useful for sanity restoration, especially if the player has befriended multiple Ballphins.
+
+ Trivia
+* The player's ability to befriend Ballphins as well as their names, quotes, and the Ballphin Palace were added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+* Before the ''Home Sea Home'' update, Ballphins had less Health (100) and Damage (10).
+* The Bottlenose Ballphin's ability to drop Empty Bottles is a pun on its name.
+* The name Bottlenose Ballphin is a reference to the real world animal, the Bottlenose Dolphin.
+
+  Bugs
+* It is possible for the Bottlenose Ballphins to spawn on land. In this case they won't be able to get to the Ocean, and they will be stuck on land.
+* It is also possible to push a Bottlenose Ballphin onto land by colliding one's boat into it while it is directly next to the shore.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Ballphin Palace Coral Reef.png|Several Bottlenose Ballphins next to a Ballphin Palace.
+Sleeping Bottlenose Ballphin.png|A sleeping Bottlenose Ballphin.
+Frozen Bottlenose Ballphin.png|A frozen Bottlenose Ballphin.
+Sleeping Ballphin.jpeg|A group of sleeping Bottlenose Ballphins at night.
+Dead Bottlenose Ballphin.png|A dead Bottlenose Ballphin.
+Bottlenose Ballphin Trailer.jpg|Three Bottlenose Ballphins, as seen in the ''Shipwrecked'' trailer.
+Glitched Ballphin.png|An example of a Bottlenose Ballphin pushed or spawned on land.
+DS Shipwrecked Home Sea Home Update.png|Bottlenose Ballphin as seen in the poster for the ''Home Sea Home'' update.
+File:Bottlenose delphins.jpg|As seen on Swimming Horror Trailer
+Ballphin3.PNG|Bottlenose Ballphin concept art
+</gallery>
+
+
+__NOTOC__
+fr:Dauphin
+vi:Bottlenose Ballphin
+Category:Mobs
+Category:Surface Creatures
+Category:Ocean
+Category:Neutral Creatures
+Category:Aquatic Mobs
+Category:Followers
+Category:Talkers
+Category:Innocents

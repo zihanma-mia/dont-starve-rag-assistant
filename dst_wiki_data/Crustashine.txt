@@ -1,0 +1,23 @@
+# Crustashine
+
+25% 25% 50%
+|inventoryImage = Crustashine (Item).png
+|stack = Does not stack
+|tool = 
+|spoil = 5 game days
+|spawnCode = "lightcrab"
+}}
+
+
+'''Crustashines''' are passive Mobs exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update. They are found roaming on Moon Quay and spawn from the Unnatural Portal. They provide a small amount of light while in their mob state. Similar to Rabbits they will run away from the player when approached but can be caught with a Trap, resulting in it being added to the player's inventory. In this state, the Crustashine will starve after five in-game days, but can be fed with any kind of food.
+
+Crustashines spawn from the Unnatural Portal with a 3.8% chance every 15 seconds. The native ones can also be found on the leaves and ropes of the Monkey Bars. When Crustashines are placed inside Hutch they will emit light. They will also work inside of Mushroom Lights. 
+
+  Gallery 
+<gallery>
+File:Crustashine on the Monkey Bar.png|Crustashine on the Monkey Bar
+</gallery>
+
+
+
+vi:Crustashine

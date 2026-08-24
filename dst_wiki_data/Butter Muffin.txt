@@ -1,0 +1,57 @@
+# Butter Muffin
+
+)
+|sanityRestored = 5
+|cooktime = 40 sec
+|priority = 1
+|spawnCode = "butterflymuffin"
+}}
+
+A '''Butter Muffin''' is a Vegetable Food item cooked in the Crock Pot by combining 1 Butterfly Wings and 1 Vegetable. It takes 40 seconds to cook.
+
+When consumed, it restores 20 , 37.5  and 5 , and takes 15 Days to Spoil.
+
+Adding any Meats will result in Meatballs and possibly other recipes while adding a Mandrake will result in Mandrake Soup. Adding 1 Dragon Fruit may result in Dragonpie. 
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', the Butterfly Wings can be replaced with Moon Moth Wings.
+
+It is WX-78's favorite food and can be consumed for 15 more .
+
+  Prerequisites 
+
+* Requires: link=Butterfly Wings / link=Moon Moth Wings 
+* Requires: link=Vegetables
+* Excludes: link=Meat
+* Excludes: link=Mandrake
+
+  Recipe 
+
+ with  (only in )
+}}
+
+ Examples 
+
+ A recipe for Butter Muffin that extenuates hunger value
+}}
+
+
+
+
+
+
+  Usage 
+
+
+
+
+de:Buttermuffin
+fr:Muffin au beurre
+Category:Food
+Category:Crock Pot Recipes
+Category:Flammable Objects
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+__NOTOC__

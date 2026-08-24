@@ -1,0 +1,60 @@
+# Green Cap
+
+&times; 0.5
+|droppedBy = ''','''  ()<br> <br> 
+|soldBy =  ( &times;2) 
+|spawnCode1 = "green_cap"
+|spawnCode2 = "green_cap_cooked"
+|burnTime1 = none
+|burnTime2 = 15/7.5 sec
+}}
+
+'''Green Caps''' are Vegetable Food Items that can be harvested on Green Mushrooms or Green Mushtrees. A raw Green Cap will take away a hefty 50  when eaten, while also restoring 12.5 . It has no effect on health. Green Caps can also be used as Crock Pot filler with a 0.5 vegetable value.
+
+ Cooked Green Cap 
+
+A '''Cooked Green Cap''' is a Vegetable Food Item made by Cooking a Green Cap on a fire (Campfire, Fire Pit, Dwarf Star, etc.). Unlike its raw counterpart, the Cooked Green Cap will instead restore 15  and take away 1  when eaten, not affecting hunger at all.
+
+  Downloadable Content 
+
+In the ''Shipwrecked'' DLC, Green Caps can be obtained by using the Slot Machine.
+
+In ''Hamlet'' Green Caps can be bought for 2 Oincs at the Curly Tails Mud Spa in the Pig City.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', the Toadstool has a chance to drop Green Cap upon death. Green Caps are required to craft Dusky Lures and the Green Funcap. A Mushroom Planter can be used to grow Green Mushrooms by planting a Green Cap or Green Mushroom Spores in it.
+
+  Usage 
+
+
+
+
+  Crafting Recipes 
+
+
+
+
+
+ Crock Pot Recipes
+
+
+
+  Tips 
+
+* Raw Green Caps can be eaten to decrease Sanity (to hunt Shadow Creatures or Beardlings, for example).
+* Having an equal positive effect to the Raw Blue Cap's negative, the Cooked Green Cap may be eaten in conjunction with a Raw Blue Cap for a resulting +19 , +12.5 , and 0 .
+
+  Trivia 
+
+* Some real-life mushrooms, such as psilocybin mushrooms, have psycoactive properties and can cause visual and auditory hallucinations similar to those seen with low Sanity.
+
+
+__NOTOC__
+Category:Vegetables
+Category:Perishables
+Category:Sanity Loss
+Category:Health Loss
+Category:Sanity Boost
+Category:Mob Dropped Items
+Category:Boss Dropped Items

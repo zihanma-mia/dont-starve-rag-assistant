@@ -1,0 +1,26 @@
+# Spotty Shrub
+
+|renew = No
+|spawnCode = "quagmire_spotspice_shrub"
+}}
+
+'''Spotty Shrubs''' are Plants exclusive to The Gorge event in ''Don't Starve Together''. They are only found in the Sugarwood Memorial Park area which can only be accessed after buying an Iron Key from Sammy. Spotty Shrubs can be harvested to obtain Spotty Sprigs which are required to grind Spot Spice.
+
+
+  Trivia 
+thumb
+* '''The Spice of Strife''' Accomplishment is given for harvesting all 15 Spotty Shrubs in the park and grind the obtained Spotty Sprigs into Spot Spice in a single The Gorge match.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Sugarwood Memorial Park.png|The Sugarwood Memorial Park area containing Sugarwood Trees and Spotty Shrubs.
+Spotty Shrub Park.png|A Spotty Shrub growing in the park.
+Spotty Shrub Picked.png|A Spotty Shrub that has been picked.
+</gallery>
+
+
+vi:Spotty Shrub
+ru:Пятнистый кустарник
+Category:Events
+Category:Naturally Spawning Objects
+Category:Plants

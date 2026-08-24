@@ -1,0 +1,32 @@
+# Woodlegs' Keys
+
+'''Woodlegs' Keys''' are items found in the ''Shipwrecked'' DLC. They are used to free Woodlegs from his cage at the Volcano and can each be obtained in different ways.
+__TOC__
+Bone Key
+
+|spawnCode = "woodlegs_key1"}}
+
+The '''Bone Key''' is obtained by fishing a Watery Grave. The chances of receiving it increase with each Watery Grave fished.
+
+
+Golden Key
+ (10%)
+|spawnCode = "woodlegs_key2"}}
+
+The '''Golden Key''' has a 10% chance to be a reward from trading with the Yaarctopus, if it has not already been obtained.
+
+
+Iron Key
+ (first time only)
+|spawnCode = "woodlegs_key3"}}
+
+The '''Iron Key''' is dropped by the Quacken, if it is not already present in the world.
+
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+ShipwreckedPAX.png|Bone Key as seen in promotional poster for the ''Shipwrecked''.
+</gallery>
+
+
+Category:Non-Flammable

@@ -1,0 +1,43 @@
+# Small Jerky
+
+&times; 0.5
+}}
+
+'''Small Jerky''' is created by using a Drying Rack to dry an uncooked Morsel, Fish, Eel, Drumstick or Frog Legs for 1 day, or a Batilisk Wing for 2 days. The Small Jerky has an extremely low rate of spoilage (taking 20 days) and restores 12.5 Hunger, 8 Health and 10 Sanity when eaten. This makes it an excellent item for keeping sanity high, particularly in winter, if one has a stock of rabbits or other constant supply of meat.
+
+Jerky can also be used in the Crock Pot in place of meat or morsels with no negative side effects. Thus, 2 Meat and 2 Morsels turned into 2 pieces of Jerky and 2 pieces of Small Jerky can be used to make Meaty Stew.
+
+Unharvested Small Jerky will not start to spoil as long it's left on the Drying Rack, making it possible to keep it fresh for an indefinite amount of time.
+
+This food can be useful for recovering from the effects of Woodie's Werebeaver transformation, though it is significantly weaker than Jerky, thus requiring a lot more Small Jerky for such a recovery.
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' and ''Shipwrecked'' DLCs, Small Jerky will begin to spoil immediately upon creation on a Drying Rack, regardless of whether it is harvested or not.
+
+  Usage
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Tips 
+
+*As Small Jerky is not technically cooked, Wagstaff will still suffer a 3  penalty from consuming it, bringing the total healing down to 5 . This makes Small Jerky inefficient for healing Wagstaff, at least compared to other meals such as Fishsticks or Honey Ham.
+
+
+ru:Вяленый кусочек мяса
+pl:Mały susz
+Category:Meats
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Non-Flammable

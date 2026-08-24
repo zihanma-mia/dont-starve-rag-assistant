@@ -1,0 +1,89 @@
+# Stalagmite
+
+tall)
+|renew = No
+|spawnCode = "stalagmite_full"<br>"stalagmite_med"<br>"stalagmite_low"<br>"stalagmite_tall_full"<br>"stalagmite_tall_med"<br>"stalagmite_tall_low"}}
+
+A '''Stalagmite''' is the Underground equivalent of a Boulder. It can be mined using either a Pickaxe, Opulent Pickaxe, or Pick/Axe. Stalagmites drop various minerals when mined.
+
+
+Both regular and Tall Stalagmites can be found in 3 different states: full, medium, and low. Each type (and state) has a different loot table.
+
+{| class="wikitable" width="100%"
+|-
+!Stalagmite
+!Tall Stalagmite
+|-
+| align="center" |'''Full'''
+| align="center" |'''Full'''
+|-
+| align="center" |150px
+| align="center" |center|150px
+|-
+|
+*&times;3
+*&times;1.6 (1 + 60% to get 1 extra)
+*&times;1.25 (1 + 25% to get 1 extra)
+*&times;0.05
+*&times;0.05
+*&times;0.1 (24px|link=Don't Starve Together)
+|
+*&times;2
+*&times;1.6 (1 + 60% to get 1 extra)
+*&times;1.25 (1 + 25% to get 1 extra)
+*&times;0.05
+*&times;0.05
+*&times;0.1 (24px|link=Don't Starve Together)
+|-
+| align="center" |'''Medium'''
+| align="center" |'''Medium'''
+|-
+| align="center" |150px
+| align="center" |center|150px
+|-
+|
+*&times;2
+*&times;1.6 (1 + 60% to get 1 extra)
+*&times;0.5
+*&times;0.1 (24px|link=Don't Starve Together)
+|
+*&times;2
+*&times;1.6 (1 + 60% to get 1 extra)
+*&times;0.15
+*&times;0.1 (24px|link=Don't Starve Together)
+|-
+| align="center" |'''Low'''
+| align="center" |'''Low'''
+|-
+| align="center" |150px
+| align="center" |center|150px
+|-
+|
+*&times;1
+*&times;1.3 (1 + 30% to get 1 extra)
+*&times;0.25
+*&times;0.1 (24px|link=Don't Starve Together)
+|
+*&times;1
+*&times;1.3 (1 + 30% to get 1 extra)
+*&times;0.15
+*&times;0.1 (24px|link=Don't Starve Together)
+|}
+
+  Trivia 
+* Even though a Stalagmite will appear to be reduced to a lower state as it is mined, it will retain the loot table of its starting state.
+* The fact that tall stalagmites can drop Logs suggests they may be Petrified Trees.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Stalagmites map.png|Stalagmite icons on the Map.
+Stalagmite Bug.jpg|A bugged Stalagmite in a Cave.
+</gallery>
+
+
+Category:Mineable Objects
+Category:Naturally Spawning Objects
+Category:Resources
+Category:Non-Renewable
+Category:Non-Flammable
+Category:Caves

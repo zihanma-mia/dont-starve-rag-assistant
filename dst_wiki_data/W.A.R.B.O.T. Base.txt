@@ -1,0 +1,20 @@
+# W.A.R.B.O.T. Base
+
+<tabber>
+|-|Structure=
+
+|-|Kit=
+
+</tabber>
+
+|filter=|tier=|stack=Does not stack}}
+
+The '''W.A.R.B.O.T. Base Kit''' is unlocked after players defeat the Celestial Scion for the first time. It can be used to build the '''W.A.R.B.O.T. Base''' in the center of Hermit Island and then players can use 3 W.A.R.B.O.T. Parts to upgrade it into W.A.R.B.O.T..
+
+Once it is fully upgraded, any unhammered Terramite and Warbler from the last Celestial Scion fight that blocks the Phasmo-Encapsulator placement will get destroyed, dropping their loots on the ground.
+
+vi:W.A.R.B.O.T. BaseCategory:Craftable Items
+Category:Craftable Structures
+Category:DST-Specific Pages
+Category:Rift Content
+Category:Post-Scion Content

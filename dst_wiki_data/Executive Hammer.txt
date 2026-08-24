@@ -1,0 +1,19 @@
+# Executive Hammer
+
+|durability = Infinite
+|droppedBy =  ()
+|stack = Does not stack
+|spawnCode = "city_hammer"
+}}
+
+The '''Executive Hammer''' is an Item exclusive to the ''Hamlet'' DLC. It can be acquired by opening the respective Royal Gallery Exhibit with a Royal Gallery Key in the Pig Queen Palace.
+
+The Executive Hammer can be used to permanently destroy Town Houses, Pig Shops, Watch Towers, Lawn Decorations, Intricate Topiaries and Hedges as opposed to reducing them to a repairable pile of rubble with the Hammer. Destroying a Town House, Pig Shop or Watch Tower will drop half the resources required to build the object in the City Planning Tab, however any nearby Royal Guards will become hostile to the player.
+
+Like the normal Hammer, the Executive Hammer can also be used to "whack" Moleworms, which will stun them.
+vi:Executive Hammer
+Category:Unstealable Object
+Category:Indestructible Object
+Category:Melee Weapons
+Category:Weapons
+Category:Equipable Items

@@ -1,0 +1,29 @@
+# Walrus Tusk
+
+50%
+|soldBy =  ( &times;50) 
+|stack = 10
+|spawnCode = "walrus_tusk"|renewable?=yes}}
+
+
+The '''Walrus Tusk''' is an Item sometimes dropped by MacTusk. Walrus Tusks can be used to craft the Walking Cane and Brush at an Alchemy Engine.
+
+  Hamlet
+Walrus Tusks are also included in the ''Hamlet'' DLC, however, they can only be bought for 50 Oincs each at 'The Sty' Oddities Emporium in the Pig City.
+
+ Usage
+
+
+
+
+
+
+ Trivia
+* Before the ''The End is Nigh'' update, the Walrus Tusk had no use.
+
+
+vi:Ngà Hải Mã
+Category:Winter
+Category:Items
+Category:Resources
+Category:Non-Flammable

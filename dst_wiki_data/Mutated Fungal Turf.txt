@@ -1,0 +1,22 @@
+# Mutated Fungal Turf
+
+)|filter=}}
+
+
+'''Mutated Fungal Turf''' is a Turf Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be found in the Lunar Grotto biome. It can be crafted with 1 Moon Rock and 2 Moon Shrooms, however doing so requires that the player be near the Celestial Altar.
+
+Eyeplants cannot spawn on this turf; plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Pine Cones, and Birchnuts can be planted on mutated fungal turf.
+
+ Trivia 
+* The Mutated Fungal Turf was introduced in the ''Forgotten Knowledge'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Mutated Fungal Turf Texture.png|Mutated Fungal Turf texture.
+</gallery>
+
+
+Category:Turf Items
+Category:Return of Them
+Category:Celestial Tier 2
+Category:Celestial Tab

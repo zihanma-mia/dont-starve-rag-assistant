@@ -1,0 +1,31 @@
+# Research Notes
+
+|stack = Does not stack
+|scrapbook = "Day 56 - Lunar Mutations Study"<br><br>
+"It seems as though these strange entities that emerged from the rifts are in search of living hosts... or perhaps once living.
+"NOTE: The following creatures warrant immediate study as I suspect they may be the most viable as hosts:"
+* Frog
+* Pengull
+* Varg
+* Koalefant
+* Deerclops
+"Other possible Rift entity host candidates:"
+* Grass Gekko
+* Hound
+* Bearger
+* Mosling
+|spawnCode = "wagstaff_mutations_note"
+}}
+
+The '''Research Notes''' are an Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. They will spawn in the Abandoned Junk Set Piece. When a player picks them up, a Scrapbook will be unlocked titled "Day 56 - Lunar Mutations Study" a number of Mobs that are vulnerable to lunar possession.
+
+Though the Research Notes can be used as fuel for Campfires, they are not flammable.
+
+  Trivia 
+
+* The Research Notes were introduced in the ''Host of Horrors'' update.
+
+
+Category:Don't Starve Together
+Category:Fuel
+Category:From Beyond

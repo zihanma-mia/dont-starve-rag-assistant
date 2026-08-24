@@ -1,0 +1,26 @@
+# Rudder Kit
+
+|tier = 20
+|spawnCode = "boat_rotator_kit"
+|stack = Does not stack
+|description = Row, row, rotate your boat.}}
+
+The '''Rudder Kit''' is a craftable Item in the seafaring filter exclusive to ''Don't Starve Together'' introduced in ''The Curse of Moon Quay'' update. It creates a Rudder when placed on a Boat.
+
+
+Structure
+
+
+The '''Rudder''' is a structure exclusive to Don't Starve Together. It can be placed on a Boat.
+It can be used to rotate a Boat around its axis, both port and starboard.
+Unlike the Steering Wheel, the Rudder does not affect the trajectory of the Boat, as it does not turn the Mast.
+
+
+ Gallery
+<gallery>
+RWP Rudder Concept Art.png|Concept art of the Rudder shown in Rhymes With Play stream.
+RWP Rudder Concept Art 2.png|Concept art of the Rudder shown in Rhymes With Play stream.
+</gallery>
+
+
+vi:Rudder Kit

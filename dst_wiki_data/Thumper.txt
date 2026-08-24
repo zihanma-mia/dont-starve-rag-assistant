@@ -1,0 +1,25 @@
+# Thumper
+
+The '''Thumper''' is a Character-specific Structure craftable only by Wagstaff. It is found in the Tinkering Tab, and requires 1 Gears, six Flint, and two Hammers to craft.
+
+The Thumper can be used to destroy nearby Structures, boulders, Trees and uproots plants by creating a shockwave when activated. If the Thumper hits a player or Mob, it will do 30  in damage.
+
+Thumper's destruction radius is 9 units around itself (2.25 tiles) and damage radius is 5 units (1.25 tiles). In the base game, only a limited number of Thumper can be built per world, as Gears are a non-renewable resource. In DLCs gears are renewable through multiple ways.
+
+  Tips 
+* The Thumper is an effective way to indirectly kill neutral mobs, such as Beefalo, Royal Guards, or even Moslings.
+* The Thumper's prominent use is to farm trees by planting a bunch of them near the Thumper, waiting for them to grow, and then activating it to harvest all the trees at once. Notably, Palm Trees cannot be renewably farmed using the Thumper, as the Thumper will halve the Coconuts dropped, rendering them unplantable.
+* It can be used by characters other than Wagstaff by placing it as him and switching characters.
+
+  Trivia 
+* Its design and movement are inspired by the drinking bird.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+RWP 236 Thumper Concept Art.jpg|Concept art for the Thumper from ''Rhymes with Play'' #236.
+</gallery>
+
+
+vi:Thumper
+Category:Tinkering Tab
+Category:Character-Specific

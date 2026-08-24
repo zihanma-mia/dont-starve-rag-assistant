@@ -1,0 +1,114 @@
+# Life Giving Amulet
+
+|ingredient1 = Gold Nugget
+|multiplier1 = 3
+|ingredient2 = Nightmare Fuel
+|multiplier2 = 2
+|ingredient3 = Red Gem
+|multiplier3 = 1
+|droppedBy = , <br>( <br>Ocean () )<br>( )
+|soldBy =  ( &times;50) 
+|perk = Converts Hunger to Health.<br>Resurrects the player on death and puts nearby mobs to sleep.
+|sanityRestored = +2/min
+|stack = Does not stack
+|name = Life Giving Amulet
+|durability = 20 uses (Healing)<br>1 use (Resurrecting)
+|spawnCode = "amulet"
+|description = Protects you from death.}}
+
+The '''Life Giving Amulet''' is a craftable item found in the Magic tab. It requires 3 Gold Nuggets, 2 Nightmare Fuel, and 1 Red Gem to craft and a Prestihatitator to prototype. It can also be found when a Grave is dug up, it can randomly drop from a Slot Machine or be dropped by a Ancient Pseudoscience Station when it is damaged with a Hammer, Gunpowder etc.
+
+If the player dies while having a Life Giving Amulet equipped in the torso slot, they will be resurrected at the beginning of the next day, with an immediate time skip through the night. After resurrection, nearby mobs are put to sleep and the amulet is destroyed.
+
+Resurrection Effects:
+*24px|link=Health is set to 50
+*24px|link=Hunger is set to 2/3 of maximum
+*24px|link=Sanity is set to 1/2 of maximum
+*Empty inventory (items can be found at place of death)
+
+When hurt, the Life Giving Amulet will recover 5  at the cost of 5  every 30 seconds when it is worn until fully healed. This reduces the durability of the item by 5% every time the trade-off happens, so it is possible for the amulet to break without reviving the player. Equipped amulets also restore +2  per minute with no effect on durability.
+__NOTOC__
+ 32px Downloadable Content 
+In the ''Don't Starve: Shipwrecked'' DLC, Life Giving Amulets also function as a Life Jacket and save the player from drowning in the Ocean when their Boat sinks.
+
+In ''Don't Starve: Hamlet'', Life Giving Amulets can be bought for 50 Oincs at The Flying Pig Arcane Shop in the Pig City.
+
+ Don't Starve Together
+In ''Don't Starve Together'', the Life Giving Amulet doesn't resurrect its wearer automatically anymore. Ghost Characters instead have to haunt a dropped amulet to use it. Unlike Telltale Hearts, using the amulet does not result in max health penalty.
+
+Unlike in the singleplayer version of the game, a dropped amulet will sink to the bottom of the Ocean to prevent resurrecting over the water.
+
+ Usage
+
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Clairvoyant Life Amulet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Clairvoyant Life Amulet'''<br>''This Life Giving Amulet was crafted in Battlemaster Pugna's Forge.''<br>See ingame
+Clement Life Amulet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Clement Life Amulet'''<br>''All hearts can be mended with time and care.''<br>See ingame
+</gallery>
+
+ Tips
+* All bosses and some enemies, such as the Ancient Guardian and Clockwork Bishops, are immune to the sleep effect, so the player may get attacked and die again. It is better to flee from these fights when the player is not in a favorable position.
+* Should the player die, resurrection will occur regardless of how much durability is left, as long as it's above zero. So there is no reason to not use the Amulet to heal wounds until it reaches 5% durability.
+* This item is especially useful when playing as Maxwell. Because of his low maximum Health, Meat Effigies are not recommended, leaving only the Amulet as a way of resurrecting the player when Touch Stones are not available. The amulet also is useful for healing after using the Codex Umbra.
+* In ''Don't Starve Together'' it is not a good idea to store Life Giving Amulets in a Backpack because they cannot be used to resurrect unless they're laying on the ground.
+
+ Trivia
+* The Life Giving Amulet was added in ''The Birds and the Bees & Dogs That Want to Kill You'' update.
+* The Life Giving Amulet used to be called just "Amulet" before other amulets, such as the Nightmare Amulet, were added. It lost its old texture when it became the Life Giving Amulet, which was similar to the one used for the now defunct Gemology crafting tab.
+** Before the ''Strange New Powers'' update, these amulets could be stacked.  As a result of this change, any stacks of amulets previously stored in chests were turned into just one amulet.
+** Before the ''Strange New Powers'' update, they required twice the amount of materials to craft.
+* In ''Don't Starve Together'', Klaus uses the older version of the Life Giving Amulet to revive himself.
+* The Life Giving Amulet shares the same in-game model with the Construction Amulet, but its gem is red instead of green.
+* Ironically, though this amulet resurrects the dead, it can still be found in graves.
+*This item could be a reference to the Amulet of Life Saving from ''NetHack''.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Wilserrect.gif|Wilson resurrecting while a nearby Redbird is put to sleep.
+Amulet.png|The old version of the Life Giving Amulet
+Wilson Amulet.png|Wilson wearing the old version of the Life Giving Amulet
+The Birds and the Bees & Dogs That Want to Kill You.jpg|Life Giving Amulet as seen in the poster for ''The Birds and the Bees & Dogs That Want to Kill You'' update.
+</gallery>
+<gallery type="slideshow" position="left" widths="350" hideaddbutton="true">
+Life Giving Amulet Wilson.png|Wilson wearing a Life Giving Amulet.
+Life Giving Amulet Willow.png|Willow wearing a Life Giving Amulet.
+Life Giving Amulet Wolfgang.png|Wolfgang wearing a Life Giving Amulet.
+Life Giving Amulet Wendy.png|Wendy wearing a Life Giving Amulet.
+Life Giving Amulet WX-78.png|WX-78 wearing a Life Giving Amulet.
+Life Giving Amulet Wickerbottom.png|Wickerbottom wearing a Life Giving Amulet.
+Life Giving Amulet Woodie.png|Woodie wearing a Life Giving Amulet.
+Life Giving Amulet Wes.png|Wes wearing a Life Giving Amulet.
+Life Giving Amulet Maxwell.png|Maxwell (character) wearing a Life Giving Amulet.
+Life Giving Amulet Wagstaff.png|Wagstaff wearing a Life Giving Amulet.
+Life Giving Amulet Wigfrid.png|Wigfrid wearing a Life Giving Amulet.
+Life Giving Amulet Webber.png|Webber wearing a Life Giving Amulet.
+Life Giving Amulet Walani.png|Walani wearing a Life Giving Amulet.
+Life Giving Amulet Warly.png|Warly wearing a Life Giving Amulet.
+Life Giving Amulet Wilbur.png|Wilbur wearing a Life Giving Amulet.
+Life Giving Amulet Woodlegs.png|Woodlegs wearing a Life Giving Amulet.
+Life Giving Amulet Wilba.png|Wilba wearing a Life Giving Amulet.
+Life Giving Amulet Wormwood.png|Wormwood wearing a Life Giving Amulet.
+Life Giving Amulet Wheeler.png|Wheeler wearing a Life Giving Amulet.
+Life Giving Amulet Winona.png|Winona wearing a Life Giving Amulet.
+Life Giving Amulet Wortox.png|Wortox wearing a Life Giving Amulet.
+Life Giving Amulet Wurt.png|Wurt wearing a Life Giving Amulet.
+</gallery>
+
+
+vi:Life Giving Amulet
+zh:生命護符
+Category:Items
+Category:Equipable Items
+Category:Sanity Boost
+Category:Healing
+Category:Resurrection
+Category:Magic Tab
+Category:Healing Filter
+Category:Shadow Magic Filter
+Category:Magic Tier 1
+Category:Don't Starve Together
+Category:Limited use
+Category:Non-Flammable

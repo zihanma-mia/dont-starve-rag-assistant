@@ -1,0 +1,59 @@
+# Bulbous Lightbug
+
+&times;1 <br>
+ ()
+|ingredient1 = Light Bulb
+|multiplier1 = 1
+|ingredient2 = Health Decrease
+|multiplier2 = 15
+|craftingInfo = (only craftable by )
+|filter = 
+|specialAbility = Emits light, follows players.
+|spawnFrom =  in Lunar Grotto.
+|skill = 
+|dst = 1
+|spawnCode = "lightflier"
+}}
+
+The '''Bulbous Lightbug''' is a passive Mob exclusive to ''Don't Starve Together''. It spawns from a special variant of Light Flowers found in the Lunar Grotto biome.
+
+Bulbous Lightbugs emit light with a small radius. They follow players that have other Bulbous Lightbugs in their inventory. Up to 3 Bulbous Lightbugs can follow the same player. They stop following if they are attacked or if the player drops all the Bulbous Lightbugs in their Inventory.
+
+If a Bulbous Lightbug dies or is too far away from its spawn point, the corresponding Light Flower takes 12 days to respawn another one.
+__NOTOC__
+
+
+Bulbous Lightbug Item
+
+The Bulbous Lightbug can be caught with a Bug Net. It starves in 2 days unless fed with Vegetables or Light Bulbs.
+
+Dropping a captured Lightbug will free it.
+
+  Tips 
+
+* Bulbous Lightbugs can be brought to the surface via the Inventory. Once released, they will hover around a specific area indefinitely, providing an infinite light source as long as they are not killed.
+*Bulbous Lightbugs can make excellent pets: they provide infinite light as stated, can be kept in the inventory, circle around the player, and don't need to be fed, unlike the Mothling.
+
+  Trivia 
+
+* The Bulbous Lightbug was introduced in the ''Forgotten Knowledge'' update.
+
+  Bugs 
+
+* The player can combine stacks of Bulbous Lightbugs outside of their inventory, as if the free Bulbous Lightbug were a dropped item on the ground.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Lightbug circling.PNG|3 Bulbous Lightbugs circling Wilson.
+</gallery>
+
+
+Category:Don't Starve Together
+Category:Return of Them
+Category:Animals
+Category:Cave Creatures
+Category:Followers
+Category:Items
+Category:Light Sources
+Category:Passive Creatures

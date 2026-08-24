@@ -1,0 +1,34 @@
+# Columns Tab
+
+thumb|104x104px|Tab Icon.
+The '''Columns Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab. 
+Columns can be built directly in other column to destroy the existing column. All columns except the Planed Wood Column emit light.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Columns Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Planed Wood Column || 32px|link=Oinc×1 || ''"Holds up nicely."'' || deco_wood
+|-
+|colspan="4"| 
+|-
+| 32px<br>Millinery Column || 32px|link=Oinc×1 || ''"Moderately refined."'' || deco_millinery
+|-
+|colspan="4"| 
+|-
+| 32px<br>Round Column || 32px|link=Oinc×1 || ''"Round the bend."'' || deco_round
+|-
+|colspan="4"| 
+|-
+| 32px<br>Lit Marble Column || 32px|link=Oinc×5 || ''"Lighten up the place."'' || deco_marble
+|-
+|colspan="4"| 
+|}
+
+Category:Game Tabs

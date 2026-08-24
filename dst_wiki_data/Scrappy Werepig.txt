@@ -1,0 +1,106 @@
+# Scrappy Werepig
+
+<div class="navbuttons">
+
+
+</div>
+
+&times;4, &times;1, &times;1<br>&times;1 (if armored before defeat)<hr>
+Additionally, if Lunar Rifts are activated:<br>&times;1 (///)
+|spawnFrom = 
+|spawnCode = "daywalker2"
+}}
+<tabber>
+Buried=
+
+|-|Neutral=
+
+|-|Hostile=
+
+</tabber>
+The '''Scrappy Werepig''' is a neutral Boss Monster exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. After defeating its nightmare form, the Werepig will appear in 10 days inside of the Teetering Junk Piles in the Junk Yard. Rummaging these three times will free the Scrappy Werepig.
+
+The Scrappy Werepig has 20% protection from the armor it is wearing.
+
+  Behavior 
+
+After it is freed, the Scrappy Werepig is neutral and will wander around the Junk Yard. But as soon as it gets attacked (even from another Creature), or the player rummages in the tiny junk piles around the set piece 4 times, it will immediately become aggressive and start fighting. It will run to the Teetering Junk Pile and rummage through it until it finds a weapon. It will launch 3 attacks before the weapon breaks, and will run back to the Teetering Junk Pile to get a new weapon. When the player is running out of the Junk Yard, the Scrappy Werepig will start throwing balls of junk, which deal 30 damage.
+
+  Quotes 
+
+
+'''Stuck in Teetering Junk Pile'''
+* "ME STUCK!"
+* "TOO HEAVY!"
+* "MUST GET FREE!"
+* "SO ITCHY."
+
+'''Stuck and a Player is nearby'''
+* "HEY YOU!"
+* "HELP ME!"
+* "MUST GET FREE!"
+* "STOP STARING!"
+* "SO ITCHY."
+* "COME CLOSER."
+* "ME WON'T DESTROY YOU... PROMISE."
+
+'''Being freed by a Player'''
+* "YES!"
+* "KEEP GOING!"
+* "HURRY! HURRY!"
+
+'''Warning a Player rummaging Junk after freed'''
+* "ALL MINE."
+* "DON'T TOUCH."
+* "LAST WARNING."
+* "GET LOST!"
+* "NOT FOR YOU!"
+* "GET OUT!"
+
+'''Attacking a character'''
+* "ME DESTROY YOU!"
+* "THIEF!"
+* "RAAAAAAAAGGHH!"
+* "YOU MUST DIE!"
+* "IS ALL MINE!"
+
+'''Found a Weapon after rummaging'''
+* "ME LIKE."
+* "GOOD STUFF."
+* "MINE."
+* "YES!"
+* "MORE!"
+* "NICE."
+* "NEED MORE POWER."
+* "OOH."
+* "MMM."
+
+'''Found useless Junk after rummaging'''
+* "TRASH!"
+* "BLEGH!"
+* "WORTHLESS."
+* "USELESS!"
+* "RAAAAAAGGHH! ALL GARBAGE!"
+
+
+  Tips 
+
+* When one of the Scrappy Werepig's weapons break, you should attack the Werepig when he's looking for another weapon to get easy damage.
+* Try to not hit the Werepig too many times when he has the Laser Cannon, since it deals some whopping 240 damage, easily breaking a fourth or even a third part of some armors, instead, get a few hits and run away, so the damage is not that punishing (the cannon only deals 60 damage in long distances).
+* In post-game, you should use Brightshade or Void kits against the Scrappy Werepig, to deal extra planar damage and pierce through his armor.
+* Stational bosses can be really good to deal damage to the Werepig, leaving the Werepig really weak, tremendously reducing the risk of dying and the time the fight takes.
+* If you are trying to get the W.A.R.B.I.S kit, the Scrappy Werepig is a really good way to get them, since he is guaranteed to drop 1 blueprint of the W.A.R.B.I.S. Head Gear or the W.A.R.B.I.S. Armor
+
+  Trivia 
+
+* The Scrappy Werepig was introduced in the ''Scrappy Scavengers'' update.
+* The Scrappy Werepig spawn time is not countered in days, rather in real time, so if one tries to force spawn him by skipping days via mods or the console, it will not spawn the Werepig.
+*The laser cannon that the Scrappy Werepig uses in his fight can only appear if the Celestial Champion has been defeated
+*Some character quotes insinuate that the Werepig has a really bad smell.
+*The Scrappy Werepig can be used to farm junk piles, this is because the Scrappy Chapauldron he drops blocks the damage of the Junk Piles he throws in the fight, easily giving you free loot
+
+
+Category:From Beyond
+Category:Boss Monsters
+Category:Monsters
+Category:Talkers

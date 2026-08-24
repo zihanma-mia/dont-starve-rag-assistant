@@ -1,0 +1,54 @@
+# Rainbow Jellyfish
+
+|spawnCode = "rainbowjellyfish_planted"
+|spawnFrom = Ocean}}
+
+|stack = Does not stack
+|spoil = 1.5 Days
+|droppedBy =  ( )
+|spawnCode = "rainbowjellyfish"}}
+
+'''Rainbow Jellyfish''' are passive Mobs found in the ''Shipwrecked'' DLC. Similar to regular Jellyfish, they float around in the Ocean, sometimes in groups. They will not attack the player or flee if they are approached. They will not shock the player on contact as regular Jellyfish do. Once killed, their carcass will float in the water until picked up.
+
+Rainbow Jellyfish can also be caught alive using a Net or a Trawl Net. As inventory items, they can be murdered by right-clicking them to produce Dead Rainbow Jellyfish. A Rainbow Jellyfish placed on the ground will immediately turn into a Dead Rainbow Jellyfish. They will have a short animation where they twitch twice before settling.
+
+Rainbow Jellyfish can be cooked to make Cooked Rainbow Jellyfish. They can be eaten to glow rainbow colours in order to keep Charlie away, lasting for about 3 segments. The glow becomes weaker as time passes, until fading completely.
+
+Rainbow Jellyfish take 2 blasts from the Ice Staff to be frozen and 1 Sleep Dart to be put to sleep.
+
+They are considered innocent creatures, and killing one adds 1 point to the player's naughtiness level, which can cause Krampus to appear.
+
+ Migration
+During New Moon nights, Rainbow Jellyfish migrations take place. They will spawn in large groups at the Volcano and migrate towards the middle of the Map. After the migration takes place, Rainbow Jellyfish will return to the Volcano.<ref>Verified via the code found in components\rainbowjellymigration.lua.</ref>
+
+ Usage 
+
+
+
+
+ Trivia
+* Rainbow Jellyfish were added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+
+  Bugs 
+* If a Rainbow Jellyfish is captured and released to enclosed water, it will despawn with untimely manners, such as leaving off screen or world-hopping with Seaworthy or Skyworthy.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Rainbow Jellyfish Migration Volcano.png|A Rainbow Jellyfish migration taking place at night.
+webberglow.gif|Webber glowing rainbow colors after eating a Dead Rainbow Jellyfish.
+Shipwrecked Concept Art 6.jpg|Rainbow Jellyfish concept art.
+DS Shipwrecked Home Sea Home Update.png|Rainbow Jellyfish as seen in the poster for the ''Home Sea Home'' update.
+</gallery>
+
+References
+<references/>
+
+
+__NOTOC__
+fr:Méduse arc-en-ciel
+ru:Радужная медуза
+Category:Light Sources
+Category:Passive Creatures
+Category:Aquatic Mobs
+Category:Surface Creatures
+Category:Ocean

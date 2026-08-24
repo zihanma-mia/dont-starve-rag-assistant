@@ -1,0 +1,104 @@
+# Ancient Guardian
+
+<br>4.6 
+|walkSpeed = 5
+|runSpeed = 17
+|specialAbility = Breaks through obstacles.
+|drops =  &times;8, ,<br> (),  for   
+|spawnCode = "minotaur"
+}}
+
+The '''Ancient Guardian''' or the '''Minotaur''' is a Boss Monster found within the Labyrinth region of the Ruins. It looks and acts similarly to a Clockwork Rook, but appears as a living creature covered in fur.
+
+The Ancient Guardian drops 8 Meat, a Guardian's Horn and a Large Ornate Chest will spawn where it was killed. This chest will contain various loot.
+
+''' Don't Starve'''
+
+In ''Don't Starve'', the Ancient Guardian has 2500 health and also drops a Seed of Ruin, which can be used on any surface Sinkhole in order to fully reset the Caves and Ruins. This makes the Ancient Guardian respawnable and various ancient items such as Gems and Thulecite renewable.
+
+''' Don't Starve Together'''
+
+In ''Don't Starve Together'', the Ancient Guardian has 10000 health and will respawn when the Ancient Fuelweaver is killed, making Guardian's Horns renewable. The Large Ornate Chest that it drops upon death contains the Ancient Key used for the Ancient Gateway.
+
+  Behavior 
+
+The Ancient Guardian will charge towards the player but will be stunned for 1.5-6 seconds if it hits one of the pillars, allowing the player to attack; the longer time that Ancient Guardian charged, the longer the Ancient Guardian will be stunned when it hit an obstacle. When the Ancient Guardian charges into a pillar, it will cause a mini earthquake. The earthquake drops materials like Flint, Rocks and Nitre over 2.5 seconds within 5 tiles of the Ancient Guardian, as well as dropping up to 4 Pillar Fragments, within 6 tiles; the Pillar Fragments can stun the Ancient Guardian if it charges into them.
+
+Once its health goes below 60% (1500 hp in , 6000 in ), it will enter its second phase where it gains a new attack where it jumps and slams the ground into the player's position, similar to the Hippopotamoose from the ''Hamlet'' DLC. If the player manages to dodge the slam, the Ancient Guardian will be stunned for 3.6 seconds, but if the player fails the dodge, it will continue to attack as normal. During this phase, it has a 1-5% chance of bleeding when attacked, which then spawn up to 5 Shadow Tentacles within 1 tile. The Ancient Guardian has higher chance of this occuring when it has lower health. The shadow tentacles deal 60 damage per hit, are invincible, and despawn after 30 seconds.
+
+  Don't Starve Together 
+
+During its second phase at 6000 hp and below, the Ancient Guardian is considered to be Shadow Aligned, resulting in it dealing 10% less damage to shadow aligned characters and 10% more damage being dealt to it from lunar aligned characters.
+
+ Fighting 
+
+
+
+  Tips 
+
+ Don't Starve
+
+* Rock Lobsters can be utilized against the Ancient Guardian, and are very effective due to their damage reduction. 5 large Rock Lobsters will be able to deal with the Ancient Guardian, taking turns tanking damage and dealing damage.
+* Using 12 Gunpowder, 1 Blow Dart and 1 Ice Staff is another strategy to defeat the Guardian. Freezing the Guardian gives the player time to place the Gunpowder nearby. After the Gunpowder is ignited and explodes, the Guardian will be on Fire. When the fire goes out, a Blow Dart can be used to finish it off. If the Guardian is killed while still on fire, its loot will become Ashes and Cooked Meat.
+* It is possible to [https://www.youtube.com/watch?v=rm8i9KR2_OQ Trap] the Guardian between two Campfires and attack with impunity (this won't work in DST as the Guardian will destroy Campfires). The same effect can be achieved by hiding behind a pillar close to the edge of the map. It is also possible to trap the Ancient Guardian using Graves but that will depend on world generation.
+* 5 Log Suits, 3 Football Helmets, and a Ham Bat can be utilized to attack the Guardian head on. To save inventory space, the armor can be crafted right before the fight, allowing the player to only carry 4 stacks of materials instead of 8 pieces of armor.
+
+ Don't Starve Together
+
+*After killing the Ancient Guardian, ensure that all shadow tentacles have despawned before plundering the Large Ornate Chest it drops, or risk being hit/killed while looting it.
+*Light sources should be considered prior to starting the fight. 
+**While the arena contains many Light Flowers, these will flicker on and off, plunging the player into darkness mid-fight at least once. In the darkness, the Ancient Guardian becomes much more dangerous as it is able to charge or leap from the darkness and surprise the player with a sudden and powerful strike.
+**As usual Miner Hats, and Lanterns can be used, though these may be dangerous to use as they require fuel and provide a meager light radius, and must be refueled periodically and equipped in favor of weapons or armor. 
+**If either of these sources are used, it is recommended to play far more cautiously until the Light Flowers in the arena turn back on.
+**A Star Caller's Staff is the easiest way to keep the area illuminated, but can be costly to obtain. Or you can use Willow's Fireballs that are obtained in the Skilltree as an alternative to a Star Caller's Staff.
+*Be prepared to encounter many Earthquakes mid-fight, and in Summer, possibly an attack from Antlion. If the screenshake effect is too intense for the player to handle during the fight, it may be turned off in the settings menu prior.
+*2-4 Log Suits, and 2-3 Football Helmets/an Eye Mask with enough food is sufficient for the fight, though more/less may be needed depending on player skill.
+**Lots of healing items such as raw Blue Caps, Pierogis, or Healing Salves is strongly recommended.
+**If the player feels it is necessary (i.e. first time ever fighting Ancient Guardian), Thulecite weapons and armor may be crafted to use against the Ancient Guardian to make the fight go more smoothly, though this will be very costly.
+**With enough skill and patience, even 2-3 Spears are sufficient for the fight, though a Ham Bat or 1-2 Thulecite Clubs is much more safe and will take substantially less time.
+
+  Trivia 
+
+* The Ancient Guardian was released in ''The Stuff of Nightmares'' update.
+** The ''Six Feet Under'' update added its ability to do a close-range attack
+* The fact that the Ancient Guardian spawns in a labyrinth, and is named "Minotaur" in the game files, is likely a reference to the story of ''Theseus and the Minotaur'' from Greek mythology.
+* The Ancient Guardian is a product of prolonged exposure to Nightmare Fuel, as referenced by Maxwell in his examination quote: "My my, the fuel has changed you."
+** This also indicates Maxwell knew the Ancient Guardian from before its transformation. While examining the Guardian's Horn, he mourns his death and calls him a friend.
+* The Ancient Guardian does the second highest damage per hit, and has the swiftest running speed of any mob in the game. The highest amount of damage is done by Biiigfoot.
+* An Ice Staff will freeze the Ancient Guardian after only two hits. No other boss can be frozen so quickly; by comparison, the Rook takes the same amount of hits to be frozen.
+* The Ancient Guardian is one of the only bosses who don’t have an insanity aura (others include the Moose/Goose, Toadstool, Bee Queen, Klaus, Tiger Shark, and the Quacken).
+* The DST version of the Ancient Guardian received his fight overhaul and second phase in the March 2022 QoL update.
+
+  Bugs 
+
+* It is unlikely, but possible, that when the Guardian is trapped between the Abyss and a non-destructible obstacle (Campfires, Pillars, etc.), it may end up walking onto the Abyss, making it impossible to retrieve its loot without using the console. If killed while at the extreme boundary of the Abyss, there is a small chance for the loot to drop in an unreachable position.
+* In the Nintendo Swith version of Don't Starve, under any circumstances reaching phase 2 will cause the game to crash, thus making him unkillable by normal means. The only way to obtain the loot is to one-shot the guardian with gunpowder and in the same frame the gunpowder blows up, save and close the game. But even so, the horn will be burned, thus making it unobtainable in the Nintendo Switch Version.
+
+ Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Guardian attack.png|The Guardian's short range attack.
+Guardian Charge.png|The Guardian charging at the player.
+Guardian Sleep.png|A Guardian put to sleep.
+Ekran Resmi 2013-11-16 13.25.26.png|Frozen Ancient Guardian.
+Dead Ancient Guardian.png|A dead Guardian.
+Guardian in Set Piece.png|A sleeping Ancient Guardian as found in his Set Piece in the Ruins.
+Art Stream 51 Ancient Guardian.png|The Ancient Guardian as seen in a drawing from Art Stream # 51.
+Clockwork Rook.png|A Clockwork Rook, which looks very similar to the Ancient Guardian.
+Ancient History.jpg|In "Ancient History" achievement
+
+RWP QoL concept animation for Elder Guardion1.gif|Concept animation for Elder Guardian for QoL Update in March 2022 from Rhymes With Play
+RWP QoL concept animation for Elder Guardion2.gif|Concept animation for Elder Guardian for QoL Update in March 2022 from Rhymes With Play
+RWP QoL concept animation for Elder Guardion3.gif|Concept animation for Elder Guardian for QoL Update in March 2022 from Rhymes With Play
+RWP QoL concept animation for Elder Guardion4.gif|Concept animation for Elder Guardian for QoL Update in March 2022 from Rhymes With Play
+</gallery>
+
+
+fr:Gardien Ancien
+vi:Quản Thần Cổ Đại
+Category:Monsters
+Category:Boss Monsters
+Category:Hostile Creatures
+Category:Ruins Creatures
+Category:Non-Renewable
+Category:Object Destroyers

@@ -1,0 +1,20 @@
+# Heavy Fog
+
+The ''Hamlet'' DLC introduces the Fog as a prominent mechanic in Humid Season, acting as a short event lasting from 1-3 minutes that occurs outdoors. It is indicated by a thick fog that covers the whole screen, reducing the visible area to a small radius around the player.
+
+Players experience ''fatigue'' (which is similar to ''Grogginess'' from DST), in which they are weighed down by any wearable items equipped in the Head or Body slot, causing a significant reduction in movement speed of 40% to 60%. This is indicated by the character stating "This [item] is slowing me down" and seeming hunched forward as they move. Removing any items in the head/body slots will allow the player to move normally. Three exceptions exist to this, which both exist to negate the fatigue caused by fog: The Pith Hat or Cowl worn on the head, allowing the use of the body slot; and the Weevole Mantle worn on the body will prevent fatigue, however, it will not allow use of head slot items. (Wagstaff 's Spectoggles and items crafted from Spectoggles crafted in the tinkering tab also prevent ''fatigue'')
+
+Players will also experience a high increase in Wetness as the event progresses, due to the high "humidity" of the air. Wetness in the Fog increases 40% slower than in Rain. This cannot be reduced by any means unless Purple Grouper or Tropical Bouillabaisse is eaten, one runs for shelter into interiors, or is near a working Oscillating Fan. Tools such as Umbrellas or waterproof clothing are useless in this instance.
+
+Once the Fog clears, heavy rain will occur for another 1-3 minutes, causing increased wetness ''unless'' the player is drying off inside the aforementioned shelters. After this, weather will return to being clear, and players may resume their activities with ease or dry off to reduce their wetness.
+
+  Tips 
+* In the ''Hamlet'' DLC, outdoor exploration is dangerous during Fog due to the limited view. If a player wishes to explore, they are advised to carry the most basic minimums they require to explore, and to not equip any equipment to increase the player's mobility. However this can be averted if the player uses a Pith Hat or Weevole Mantle.
+** Webber players should be cautious when removing their Shamlet Mask (to reduce fatigue) near Royal Guards or neutral enemies such as Pogs, as they can start to attack the player once it is taken off.
+* Players are advised to utilize an Umbrella or waterproof clothing (such as the Snakeskin Hat or Snakeskin Jacket) to reduce wetness from post-fog Rain.
+** If one becomes very wet, quickly find land/shelter and place down a fire source to reduce the Wetness sanity drain (or additional damage, in the case of WX-78)
+
+
+vi:Sương Mù/Hamlet
+zh:雾/豬鎮
+Category:Gameplay

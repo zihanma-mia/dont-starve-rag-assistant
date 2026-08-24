@@ -1,0 +1,48 @@
+# Seashell Suit
+
+|spawnCode="armorseashell"
+|description=Pretty poison prevention.
+|protection=75%}}
+
+The '''Seashell Suit''' is an Armor Item in the ''Shipwrecked'' DLC, made with 10 Seashells, two Seaweed and one Rope. It requires a Science Machine to prototype, will absorb 75% of damage taken, and prevent the player from getting Poisoned by physical attacks.
+
+The Seashell Suit protects against Poison from Poison Snakes, Poison Mosquitoes, Spider Warriors and Yellow Crocodogs.
+
+Note that this item does ''not'' protect against clouds of poison gas, such as those from Stink Rays and Poison Holes.
+
+ Tips
+* It can be especially helpful to wear the Seashell Suit when chopping Jungle Trees as Poison Snakes may appear.
+* Keeping a Seashell Suit in the inventory during Monsoon Season can be really handy, since it is a cheap way to protect the character from Poison Mosquitoes. It is also more efficient than carrying an Anti Venom and armor at the same time, saving one inventory slot.
+* It is recommended to carry a Seashell Suit or Horned Helmet when gambling at the Slot Machine, since there is a chance to get Poison Snakes or Poison Mosquitoes after a spin.
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Seashell Suit Wilson.png|Wilson wearing a Seashell Suit.
+Seashell Suit Willow.png|Willow wearing a Seashell Suit.
+Seashell Suit Wolfgang.png|Wolfgang wearing a Seashell Suit.
+Seashell Suit Wendy.png|Wendy wearing a Seashell Suit.
+Seashell Suit WX-78.png|WX-78 wearing a Seashell Suit.
+Seashell Suit Wickerbottom.png|Wickerbottom wearing a Seashell Suit.
+Seashell Suit Woodie.png|Woodie wearing a Seashell Suit.
+Seashell Suit Wes.png|Wes wearing a Seashell Suit.
+Seashell Suit Maxwell.png|Maxwell wearing a Seashell Suit.
+Seashell Suit Wagstaff.png|Wagstaff wearing a Seashell Suit.
+Seashell Suit Wigfrid.png|Wigfrid wearing a Seashell Suit.
+Seashell Suit Webber.png|Webber wearing a Seashell Suit.
+Seashell Suit Walani.png|Walani wearing a Seashell Suit.
+Seashell Suit Warly.png|Warly wearing a Seashell Suit.
+Seashell Suit Wilbur.png|Wilbur wearing a Seashell Suit.
+Seashell Suit Woodlegs.png|Woodlegs wearing a Seashell Suit.
+Seashell Suit Wilba.png|Wilba wearing a Seashell Suit.
+Seashell Suit Wormwood.png|Wormwood wearing a Seashell Suit.
+Seashell Suit Wheeler.png|Wheeler wearing a Seashell Suit.
+</gallery>
+
+
+__NOTOC__
+Category:Fight Tab
+Category:Items
+Category:Equipable Items
+Category:Armor
+Category:Non-Flammable
+Category:Limited use

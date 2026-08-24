@@ -1,0 +1,5 @@
+# Steadfast Stone Armor
+
+Steadfast Stone Armor is an item added to The Forge in Don't Starve Together.
+
+It is armor for the body cell. Blocks damage by 95%. Reduces movement speed by 15% and grants immunity to knockback.

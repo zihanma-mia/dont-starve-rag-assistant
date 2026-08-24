@@ -1,0 +1,36 @@
+# Wax Paper
+
+15 sec <br> 30 sec }}
+
+'''Wax Paper''' is a craftable Item found in the Refine Tab. It requires 1 Beeswax and 1 Papyrus to craft, and a Science Machine to prototype. It can be used to craft Bundling Wrap. When unwrapping Bundled Supplies, the Wax Paper is returned.
+
+Since Honeycomb is not renewable in the single-player ''Don't Starve'', only a limited number of Wax Paper can be crafted.
+
+  Don't Starve Together 
+
+|tier = 2
+|stack = 40
+|description = For wrapping things.
+|spawnCode = "waxpaper"
+|burnTime = 30/15 sec}}
+In ''Don't Starve Together'' (DST), Wax Paper is prototyped at the Alchemy Engine. Beeswax is a renewable item as honeycombs are renewable from the Gigantic Beehive, making Wax Paper renewable as well. Additionally, after defeating Klaus, the player should receive the Stag Antler to open the Loot Stash and retrieve 4 wrapped bundles, which each return 1 Wax Paper when unwrapped.
+
+  Usage 
+
+
+  Trivia 
+* Wax Paper was introduced to ''Don't Starve Together'' in the ''Herd Mentality'' update during ''A New Reign''. It was later added to ''Don't Starve'' in the ''Quality of Life'' update.
+* Wax Paper in DST was moved to the Alchemy Engine in the March 2022 QoL update.
+
+
+es:Papel encerado
+fr:Papier de cire
+ja:Wax Paper
+pl:Papier woskowany (DST)
+ru:Восковая бумага
+vi:Giấy Sáp
+zh:蜡纸
+Category:Non-Renewable
+Category:Refine Tab
+Category:Refined Materials Filter
+Category:Fuel

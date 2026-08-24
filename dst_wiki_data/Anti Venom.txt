@@ -1,0 +1,37 @@
+# Anti Venom
+
+( &times;5) 
+|perk = Cures poison.
+|description = Cures that not-so-fresh poison.}}
+
+'''Anti Venom''' is a Survival Tab item exclusive to the ''Shipwrecked'' DLC. It requires a Science Machine to prototype, and can be crafted using 1 Venom Gland, 3 Seaweed, and 2 Coral. It is used to remove the effects of Poison.
+
+Each Anti Venom is single use only. Anti Venom provides no benefits when quaffed if the player is not already poisoned. One can protect themselves from poison by wearing a Seashell Suit, a Particulate Purifier or a Horned Helmet, depending on the source of the Poison. WX-78 is immune to poison, therefore Anti Venom has no benefits to them.
+
+Anti Venom can be also found in X Marks the Spot treasure chests.
+
+  Hamlet 
+Anti Venom is also present in the ''Hamlet'' DLC, however, it cannot be crafted as some of its materials are unavailable. Instead, it can be bought for 5 Oincs at the Curly Tails Mud Spa in the Pig City.
+
+  Trivia 
+* Anti Venom shares its animation with Snake Oil and Poison Balm.
+** The animation is also similar to the /joy emote in ''Don't Starve Together''.
+
+  Bugs 
+* Anti Venom does not provide protection against Poison, despite it intends for one to be immune to poison for 1 day in game files.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Quaff Animation.png|Wilson clicking his heels after consuming Anti Venom.
+</gallery>
+
+
+de:Gegengift
+es:Antídoto
+vi:Thuốc Trị Độc
+ru:Антидот
+Category:Items
+Category:Craftable Items
+Category:Limited use
+Category:Non-Flammable
+Category:Survival Tab

@@ -1,0 +1,58 @@
+# Monster Tartare
+
+<br>37.5 
+|sanityRestored = -20 <br>10 
+|hpRestored     = -20 <br>3 
+|cooktime       = 10 sec <br>40 sec 
+|priority = 30
+|spoil          = 10 Days
+|stack          = 40
+|spawnCode      = "monstertartare"
+}}
+
+'''Monster Tartare''' is a Warly-specific Monster Food Item cooked in the Portable Crock Pot.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Monster Tartare is made with 2 Monster Meats and 2 edible fillers.  It restores 62.5  like Meatballs, but takes away -20  and -20  like Monster Lasagna (Webber suffers no penalty and Wormwood only the sanity).  It takes 10 seconds to cook.
+
+Feeding this dish to Woby instantly transforms her into big Woby, potentially saving one monster meat.
+
+ Prerequisites 
+* Requires: <big>2×</big>link=Monster Meat
+
+ 32px Recipe 
+
+
+Examples
+
+
+  Shipwrecked 
+In ''Don't Starve: Shipwrecked'', Monster Tartare is made with any 2 Monster Foods, 1 Vegetables, and 1 Eggs.  It restores 37.5  10  and 3  and takes 40 seconds to cook.
+
+ Prerequisites 
+* Requires: link=Monster Foods
+* Requires: link=Eggs(single-player only)
+* Requires: link=Vegetables(single-player only)
+
+ 32px Recipe 
+
+
+Examples
+
+
+
+ Trivia 
+* Monster Tartare was introduced to ''Don't Starve Together'' in the Warly Character Update.
+* Steak Tartare is raw or lightly seared minced meat served with raw onions and a raw egg yolk.
+
+
+
+fr:Tartare monstrueux
+Category:Food
+Category:Perishables
+Category:Healing
+Category:Sanity Boost
+Category:Flammable Objects
+Category:Character-Specific
+Category:Portable Crock Pot Recipes
+Category:Monster Foods

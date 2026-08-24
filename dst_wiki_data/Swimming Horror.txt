@@ -1,0 +1,31 @@
+# Swimming Horror
+
+&times;1-2
+|attackPeriod   = 2.5
+|attackRange    = 3
+|runSpeed       = 3
+|sanityaura     = -100
+|dlc            = SW
+|specialAbility = Teleports when attacked
+|spawnCode      = "swimminghorror"
+}}
+The '''Swimming Horror''' is a Shadow Creature introduced in the ''Shipwrecked'' DLC. It will spawn in the Shallow Ocean. When a player sails past a Swimming Horror, it will swim towards them and try to attack them. It will not give up chase unless the player leaves the Shallows or returns to land.
+
+  Hamlet 
+
+In the ''Hamlet'' DLC, Swimming Horrors can also be found in the Lily Pond Biome.
+
+  Trivia 
+
+* The Swimming Horror's appearance closely resembles the general appearance for the Loch Ness Monster, a Scottish cryptid.
+* Although Shadow Creatures cannot be examined, there are unused examination quotes for the Swimming Horror in the game files.
+
+
+  Gallery 
+
+<gallery>
+Swimming_Horror_Trailer.jpg|A Swimming Horror about to attack Wilson, as seen in the ''Shipwrecked'' trailer.
+SW Update Hang Ten.png|Swimming Horror and Mr. Skittish as seen in the poster for the ''Hang Ten'' update.
+</gallery>
+
+Category:Shadow Creatures

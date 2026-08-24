@@ -1,0 +1,29 @@
+# Tentacle Spike
+
+(50%) <br> (50%) <br>  (5%)
+|spawnCode = "tentaclespike"}}
+
+The '''Tentacle Spike''' is a Melee Weapon. It is a purple tentacle with spikes protruding from one end, similar to a spiked mace. It has a 50% chance to drop from Tentacles, which are found in Marshes and Caves, or Big Tentacles, which are found only in Caves. If a Big Tentacle has already dropped one, no other Big Tentacles can drop them for the rest of the Day.
+
+The Tentacle Spike does 51 damage per hit for players with the normal damage multiplier. It is a highly useful melee weapon for most instances, having the fourth highest damage of all weapons, being relatively easy to obtain, and having no drawbacks.
+
+ Downloadable Content 
+In the ''Shipwrecked'' DLC, the Quacken boss spawns a variant of tentacles. Quacken Tentacles have 5% chance to drop a Tentacle Spike when killed.
+
+ Trivia
+* The Tentacle Spike used to have a value of 1-10 Research Points depending on its durability.
+* Before the ''Hamlet'' DLC, the Tentacle Spike used to sink, and the only way to retrieve it was by using a Trawl Net.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Wilson TentacleSpike.jpg|Wilson wielding the Tentacle Spike.
+Bandicam 2015-06-14 08-36-45-682.jpg|Some Tentacle Spikes dropped from a group of Tentacles.
+Tentacle Spike in Terraria.png|Tentacle Spike in Terraria
+</gallery>
+
+
+Category:Equipable Items
+Category:Weapons
+Category:Melee Weapons
+Category:Limited use
+Category:Non-Flammable

@@ -1,0 +1,163 @@
+# Slot Machine
+
+The '''Slot Machine''' is a naturally occurring Structure in ''Shipwrecked'' worlds. It can usually be found on a small island with a Mangrove Biome connected to its own Set Piece, on four Wooden Flooring tiles with two Skeletons and two Dubloons lying around.
+
+Players can spend a Dubloon to get a random outcome. After the Dubloon is spent, the slots will spin for a moment, then stop in one of the 3 possible configurations. All possibilities, good or bad, spawn a number of Items or Mobs. One rare result will simply refund the used Dubloon. In addition to the Dubloon spent, each spin costs 5 to 40 . 
+
+The Slot Machine cannot be destroyed, however it will not function while being flooded.
+
+ Outcomes 
+
+{| class="wikitable" style="width:100%;"
+| colspan="2" |<br>'''(33.3% chance)''' or '''(50% chance)'''
+Mobs will be spawned.
+|-
+|''' &times;5'''
+|''' &times;3'''
+|-
+|''' &times;3'''
+|''' &times;2'''
+|-
+|''' &times;2'''
+|''' &times;2'''
+|}
+
+{| class="wikitable" style="width:100%;"
+| colspan="2" |<br>'''(50% chance)''' or '''(33.3% chance)'''
+A selection of basic items will be thrown out.
+|-
+| ''''''
+| ''' &times;2,  &times;3'''
+|-
+| ''', , '''
+| ''' &times;5'''
+|-
+| ''' &times;3'''
+| ''' &times;3'''
+|-
+| ''',  &times;2,  &times;2'''
+| ''' &times;3'''
+|-
+| ''', , '''
+| ''' &times;5'''
+|-
+| ''' &times;5'''
+| ''' &times;5'''
+|-
+| ''' &times;3, '''
+| ''' &times;3, '''
+|-
+| ''',  &times;3, '''
+| ''' &times;5, '''
+|-
+| ''' &times;5, , , '''
+| ''',  &times;3,  &times;3'''
+|-
+| ''' &times;5'''
+| ''', , '''
+|-
+| ''' &times;3'''
+| ''' &times;3'''
+|-
+| ''' &times;3'''
+| ''' &times;5'''
+|-
+| ''',  &times;3'''
+|}
+
+{| class="wikitable" style="width:100%;"
+| colspan="2"|  '''(16.6% chance)'''
+A selection of valuable items will be thrown out.
+|-
+| ''' &times;5'''
+| ''' &times;10'''
+|-
+| ''', ,  &times;5'''
+| ''', , '''
+|-
+| ''', , '''
+| ''', , '''
+|-
+| ''', , , '''
+| ''' &times;3, ,  &times;3'''
+|-
+| ''',  &times;3'''
+| ''' &times;3,  &times;3'''
+|-
+| ''' &times;3'''
+| ''',  &times;3'''
+|-
+| ''',  &times;3'''
+| ''',  &times;3'''
+|-
+| ''',  &times;3'''
+| ''', '''
+|-
+| ''' &times;5'''
+| ''' &times;3,  &times;3'''
+|-
+| ''' &times;3,  &times;3'''
+| ''' &times;3,  &times;3'''
+|-
+| ''', ,  &times;3'''
+| ''' &times;3,  &times;3'''
+|-
+| ''' &times;5'''
+| ''',  &times;3'''
+|-
+| ''', , '''
+| ''',  &times;3'''
+|-
+| ''',,'''
+| ''' &times;3, , '''
+|-
+| ''', ,  &times;4'''
+| ''' &times;5'''
+|-
+| '''&times;2, ,  &times;2, '''
+| ''',  &times;3,  &times;3'''
+|-
+| ''', , '''
+| ''',  &times;5,  &times;3'''
+|-
+| ''',  &times;3, ''' (5&times; as likely)
+| ''',  &times;3,  &times;3'''
+|}
+
+  Hamlet 
+
+In the ''Hamlet'' DLC, an Oinc, Tenpiece Oinc, and Centapiece Oinc can be used as a substitute for a Dubloon to spend into the Slot Machine in a ''Shipwrecked'' world with ''Hamlet'' compatibility. They have a 50% chance to , a 33.3% chance to , and the chance for  remains the same as a Dubloon. Though the Tenpiece Oinc and the Centapiece Oinc are much more valuable than an Oinc, they will still be treated as an Oinc by the Slot Machine.
+
+  Tips
+* Webber will not be attacked by the Spiders spawned by Three Skulls outcome.
+* With the possibility of rare loot as an outcome on the Slot Machine, anything from the Slot Machine can be considered renewable in the ''Shipwrecked'' DLC, at the expense of sanity. Dubloons are dropped randomly by Parrot Pirates, up to once per day from a Booty Bag, or given by the Yaarctopus in exchange for fish or trinkets, which can be farmed indefinitely.
+* During Monsoon Season, the Slot Machine may get flooded by a pool of water, making it unusable until the water disappears. This can be avoided by placing Sandbags around it.
+* It is recommended to be armored while gambling at the Slot Machine. Seashell Suit or Horned Helmet are particularly good for this, since there is a chance to get Poison Snakes or Mosquitoes. An alternative is carrying an Anti Venom along with an armor of the player's choice.
+* Because there is a chance to get Prime Apes as well, it can be handy to have an item that can stop them and keep them in check, such as an Ice Staff, a Sleep Dart or a Pan Flute to prevent them from stealing any items nearby.
+* Elephant Cacti planted next to the Slot Machine will kill any mobs that spawn. Wearing Cactus Armor while gambling will protect the player from AoE damage.
+* Farming Oincs in a ''Hamlet'' world is much easier than farming Dubloons. Therefore, one can have more coins to spend on the Slot Machine.
+*Using slot Machine can be an efficient way to get insane and farm Nightmare Fuel. 
+*Using a fully charged Obsidian Spear to kill Shadow Creatures can be a good decision, however, it should not be used to kill Shadow Creatures spawned by the Slot Machine because they are ignitable.
+
+  Trivia
+* The insanity effect of the Slot Machine suggests that repeat players may gain a sort of problematic addiction to gambling.
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+SlotMachine.png|A Slot Machine.
+Slot machine 3 gold.jpg|The player rolling 3 Gold Nuggets outcome and receiving a Luxury Axe and 3 Gold Nuggets.
+Slot machine carots.jpg|The player rolling 3 Carrots outcome and receiving two Limpets, a Dead Dogfish, two Tropical Fish and a dead Jellyfish.
+</gallery>
+
+
+__NOTOC__
+
+es:Máquina tragaperras
+fr:Bandit manchot
+vi:Máy Giật Xèng
+Category:Structures
+Category:Indestructible Object
+Category:Non-Flammable
+Category:Sanity Loss
+Category:Mob Spawning Entities
+Category:Naturally Spawning Objects
+Category:Shipwrecked

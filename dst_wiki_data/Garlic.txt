@@ -1,0 +1,52 @@
+# Garlic
+
+&times;1.0
+|health1 = 0
+|health2 = 1
+|hunger1 = 9.375
+|hunger2 = 9.375
+|sanity1 = -10
+|sanity2 = -5
+|stacklimit1 = 40
+|stacklimit2 = 40}}
+&times;1 &times;0-2<hr>
+'''Giant:''' &times;2.75 &times;2.25 ()<hr>
+'''Rotten:''' &times;1 (5%)<hr>
+'''Rotten giant:''' &times;3 &times;1 &times;2 ()
+|code = "farm_plant_garlic"
+}}
+<tabber>
+|-|Garlic=
+
+|-|Roasted Garlic=
+
+</tabber>
+'''Garlic''' is a Vegetable Food Item exclusive to ''Don't Starve Together''. It can be grown from Seed Pods and made into '''Roasted Garlic''' by being cooked at a Fire source. It can also be used by Warly to produce Garlic Powder with the Portable Grinding Mill. Feeding a Garlic to a bird in a Birdcage will produce 1 Garlic Seed.
+__NOTOC__
+
+  The Gorge 
+
+Garlic is featured in ''The Gorge'' event of ''Don't Starve Together''. It grows from Seed Pods, which can be bought from Pipton for one Old Coin. A Garlic can be made into Roast Garlic by being cooked at the Campfire next to the Swamp Pig Elder. Garlic can be used in a variety of Cooking Recipes exclusive to ''The Gorge''.
+
+  Usage 
+
+
+
+
+
+
+  Recipes 
+
+
+
+  Trivia 
+
+* Garlic was originally exclusive to ''The Gorge'' event, but it was later introduced into the main game along with the Warly Character Update.
+* Maxwell, Webber, and Walter's quotes refer to how garlic is used in folklore to ward away supernatural creatures, especially vampires. This is also the reason that Wortox hisses when he examines garlic.
+
+
+Category:Perishables
+Category:Events
+Category:Vegetables
+Category:Sanity Loss
+Category:Healing

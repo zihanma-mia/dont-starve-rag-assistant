@@ -1,0 +1,11 @@
+# Mosaic Flooring
+
+|tier = 2
+|description = Elegantly broken rock. In blue."<br>"Elegantly broken rock. In red."<br>"Elegantly broken rock. In grey.}}
+
+'''Mosaic Flooring''' is a turf type exclusive to ''Don't Starve Together''. It was added in ''A Little Drama'' Update alongside with lush carpet and Ruins turfs. It can be found near the Stage Set Piece or crafted using a single piece of Marble for four turf. It comes in three different colours.
+
+
+
+Category:Turf Items
+vi:Mosaic Flooring

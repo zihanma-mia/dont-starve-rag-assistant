@@ -1,0 +1,28 @@
+# Circuit Extractor
+
+|ingredient1 = twigs
+|multiplier1 = 2
+|ingredient2 = rocks
+|multiplier2 = 2
+|durabillity = Infinite
+|stack = Does not stack
+|perk = Allows WX-78 to remove circuits from their body.
+|spawnCode = "wx78_moduleremover"
+|description = Success comes from those who really a-ply themselves.}}
+
+The '''Circuit Extractor''' is an item that can only be crafted and used by WX-78, exclusive to ''Don't Starve Together''. The Circuit Extractor can be used to remove Circuits from WX-78's active modules. Using the Circuit Extractor will take off circuits starting from the top and remove the respective amount of charge that was used to operate the circuit
+
+
+ Gallery
+<gallery captionalign="center" spacing="small" hideaddbutton="true">
+RWP WX-78 Circuit Extractor concept arts1.png|Circuit Extractor concept arts from ''Rhymes With Play WX-78's Refresh''
+RWP WX-78 using Circuit Extractor concept animation1.gif|Using Circuit Extractor concept animation from ''Rhymes With Play WX-78's Refresh''
+RWP WX-78 using Circuit Extractor concept animation2.gif|Using Circuit Extractor concept animation from ''Rhymes With Play WX-78's Refresh''
+</gallery>
+
+
+Category:Character-Specific
+Category:Don't Starve Together
+Category:Tools Filter
+vi:Circuit Extractor
+ru:Схемы

@@ -1,0 +1,36 @@
+# Celestial Revenant
+
+|specialAbility=Shields itself from 80% of damage taken <br>Summons Gestalts|drops=× 3-5, × 2-5,x 2-5,  ×2}}
+
+The '''Celestial Revenant''' is an exclusive boss monster that appears in the Hostle Takeover update. 
+
+ Behavior 
+
+ Strategy 
+
+ Methods 
+
+ General Tips 
+
+ Bugs 
+
+ Trivia 
+
+*
+*
+*
+*
+
+ Gallery 
+<gallery>
+File:CR HT Lunar Quest Concept Art.png|On Lunar Quest Concept Art from Hostile Takeover update stream from ''Rhymes with Play''.
+File:Hostle Takeover Celestial Revenant Test Animation.gif|Idle
+File:Hostle Takeover Celestial Revenant Test Animation 2.gif|Revive
+File:CR HT Celestial Revenant Concept Art 2.png|Celestial Revenant Concept Art from Hostile Takeover update stream from ''Rhymes with Play''.
+</gallery>
+Category:Boss Monsters
+Category:Mobs
+Category:Don't Starve Together
+Category:Light Sources
+Category:Lore
+Category:Monsters

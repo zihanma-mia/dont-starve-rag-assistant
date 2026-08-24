@@ -1,0 +1,32 @@
+# Pig Head
+
+)
+|renew = No
+|tool = 24px|link=Hammer 24px|link=Deconstruction Staff
+|spawnCode = "pighead"
+}}
+
+'''Pig Heads''' are decorative structures usually found around Touch Stones, Rundown Houses, and Merm villages. They are the severed heads of Pigs on sticks, similar to Merm Heads, the latter being often found in Pig Villages.
+
+Destroying a Pig Head with a Hammer drops 2 Pig Skin and 2 Twigs. This is a good way to get Pig Skin early in the game. Deconstructing a Pig Head with a Deconstruction Staff drops 4 Pig Skin and 4 Twigs, although it can not be constructed.
+
+  Downloadable Content 
+In all DLC<nowiki/>s as well as ''Don't Starve Together'', during a Full Moon, the Pig Head's eyes will open and become pure white, similar to a Catcoon or Buzzard's eyes. Destroying a Pig Head during this time yields Nightmare Fuel, while deconstructing it yields 2. A burnt Pig Head will still drop 2 Pig Skin and 2 Twigs when destroyed by a Hammer.
+
+ Trivia
+thumb|The Pig Head during a Full Moon.
+* Pig Heads were added in the ''Doorway to Adventure'' update.
+* Pig Heads can be found around the Merm camps, and Merm Heads can be found around the Pig Villages. This suggests that there is a war between Pigs and Merms, or at least hostility.
+* The way the Pig Heads glow during a Full Moon looks similar to the way they were shown to glow when using a Touch Stone in one of the update trailers.
+*Wilson's and Wendy's quotes are both direct references to the novel ''Lord of the Flies'' by William Golding.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Doorway to Adventure.jpg|Pig Head as seen in the poster for the ''Doorway to Adventure'' update.
+</gallery>
+
+
+ru:Голова свина
+Category:Structures
+Category:Non-Renewable
+Category:Flammable Objects

@@ -1,0 +1,39 @@
+# Steamed Ham Sandwich
+
+The '''Steamed Ham Sandwich''' is a Crock Pot Food Item exclusive to the ''Hamlet'' DLC.
+
+It requires 1 Foliage, 1 Meat or Cooked Meat, plus a Vegetable value of 1.0 or higher. It takes 40 seconds to cook and 6 days to spoil. When consumed, it restores 40 , 37.5  and 15 .
+
+Using Twigs as filler will yield Kabobs 50 percent of the time. Mandrake Soup has higher Priority, and will be the result if a Mandrake is used as filler. Similarly, Spicy Chili will be the result if any more Meat is added, and Asparagus Soup will be given if Asparagus is used as filler.
+__NOTOC__
+ Prerequisites 
+* Requires: link=Foliage
+* Requires: link=Meat or link=Cooked Meat
+* Requires: link=Vegetables
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+  Trivia 
+right
+* During the Pig Fiesta event, Steamed Ham Sandwich takes on a more festive appearance.
+* The Steamed Ham Sandwich is a reference to a scene from an episode of ''The Simpsons'' titled "22 Short Films about Springfield", where the character Principal Skinner buys hamburgers and calls them steamed hams. The scene has become a popular meme and many of the characters' examination lines reference it.
+*Since Foliage is non-renewable in ''Hamlet'', only a limited number of Steamed Ham Sandwiches can be made without a connected ''Reign of Giants'' world.
+
+
+ru:Ветчина на пару
+vi:Sandwich Hấp
+Category:Crock Pot Recipes
+Category:Perishables
+Category:Healing
+Category:Sanity Boost

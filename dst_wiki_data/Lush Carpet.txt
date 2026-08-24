@@ -1,0 +1,23 @@
+# Lush Carpet
+
+|tier = 2
+|description = Super Super soft.}}
+
+'''Lush Carpet''' is a naturally generated type of flooring exclusive to ''Don't Starve Together''. It was added in ''A Little Drama'' update and can be found on the Stage Set Piece or on a one tile large Briar Wolf Set Piece.
+
+It is an alternative for the regular Carpeted Flooring and has a dark purple texture. It can be crafted with one board and one beefalo wool and requires an Alchemy Engine to prototype.
+
+  Trivia 
+* The Last update where a new turf type was added, which is the Ancient Stonework, was ''Turn of the Tides'', released in June 2019. Since then, ''Don't Starve Together'' hadn't received a new turf type. After almost 3 years, however, 10 new turf types were introduced, including the lush carpet.
+* Shade of Lush Carpet is the opposite of the regular one. (The latter is bright purple, while its lush variant is dark.)
+* Lush carpet shares the same crafting recipe with regular carpeted flooring.
+
+  Gallery 
+<gallery>
+RWP ALD Lush Carpet concept art1.png|Lush Carpet concept art from Rhymes With Play stream.
+</gallery>
+
+
+
+Category:Turf Items
+vi:Lush Carpet

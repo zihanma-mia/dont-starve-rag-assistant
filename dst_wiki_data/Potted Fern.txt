@@ -1,0 +1,31 @@
+# Potted Fern
+
+|tier = 2
+|spawnCode = "pottedfern"
+}}
+
+The '''Potted Fern''' is a craftable structure. It requires 2 Foliage and 1 Broken Shell to craft, and an Alchemy Engine to prototype.
+
+Potted Ferns are purely for decoration and serve no other purpose. There are 10 different varieties of Potted Ferns.
+
+  Trivia 
+
+* Potted Ferns were added in ''A Moderately Friendly Update''.
+* Before the ''Don't Starve Mega Update'' in April 2023 only a limited number of Potted Ferns could be made in vanilla ''Don't Starve'', as there was a limited amount of Ferns which could be picked in a single world. With the new introduced Seed of Ruin Ferns are renewable through Caves regeneration.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Potted Fern - All 10b.png|10 Potted Ferns in an RoG (SW connected) world.
+Potted Ferns.jpg
+</gallery>
+
+
+fr:Fougère en pot
+Category:Science
+Category:Craftable Structures
+Category:Structures Tab
+Category:Decorations Filter
+Category:Structures
+Category:Flammable Objects
+__NOTOC__

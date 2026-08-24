@@ -1,0 +1,19 @@
+# Strongman Tab
+
+thumb|Tab Icon.
+
+
+The '''Strongman Tab''' was a ''Don't Starve Together'' exclusive tab that was only available to Wolfgang.
+
+As of the March 2022 QoL update, the Strongman  Tab has been removed from ''Don't Starve Together''.
+
+ Craftable Items 
+The following items could be crafted in the Strongman Tab:
+
+<div style="clear:both; font-weight: bold"><gallery columns="6" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Mighty Gym.png|Mighty Gym|link=Mighty Gym
+Dumbbell.png|Dumbbell|link=Dumbbell
+Golden Dumbbell.png|Golden Dumbbell|link=Golden Dumbbell
+Gembell.png|Gembell|link=Gembell
+</gallery></div>
+vi:Strongman Tab

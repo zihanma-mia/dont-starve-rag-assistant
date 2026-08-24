@@ -1,0 +1,22 @@
+# Glommer's Wings
+
+'''Glommer's Wings''' are a nonperishable Item dropped by Glommer and used to craft the Old Bell. It is renewable as the player can obtain one each Full Moon by killing Glommer.
+
+The Wings can also be used as fuel for fires or the Ice Flingomatic.
+
+Because Glommer's Wings can be burned to ash, killing Glommer with fire is ill-advised.
+
+ Usage
+
+
+ Trivia 
+* In ''Don't Starve Together'', since the Old Bell was removed, Glommer's Wings can only be used as fuel for fire.
+
+
+vi:Glommer's Wings
+fr:Ailes de glommer
+Category:Items
+Category:Mob Dropped Items
+Category:Reign of Giants
+Category:Fuel
+Category:Flammable Objects

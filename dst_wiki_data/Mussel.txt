@@ -1,0 +1,27 @@
+# Mussel
+
+)<br>Ocean ()
+}}
+
+'''Mussels''' are a Fish Food Item introduced in the ''Shipwrecked'' DLC. They can be harvested from Mussel Beds that are found in the Shallow Ocean using a Mussel Stick or a Trawl Net. Mussels can be used as an ingredient in Crock Pot recipes. Warly needs them to cook Mussel Bouillabaise in his Portable Crock Pot. Additionally, Mussels can also be used to craft a new Mussel Bed that can be planted in the Ocean by the player.
+
+ Cooked Mussel 
+The Cooked Mussel is a fish food item made by cooking a Mussel on a Campfire, Fire Pit, Star, Chiminea, or Obsidian Fire Pit. They do not deduct Sanity, unlike their raw counterpart, restore a tiny bit of health, and take longer to spoil. They can also be used as an ingredient in several Crock Pot recipes, in which they will give 0.5 Fish Value.
+
+ Usage
+
+
+
+
+
+
+
+__NOTOC__
+fr:Moule
+Category:Items
+Category:Perishables
+Category:Non-Flammable
+Category:Ocean
+Category:Healing
+Category:Sanity Loss
+Category:Fishes

@@ -1,0 +1,284 @@
+# Fishes
+
+There are 2 basic '''Fish''' Food Items in ''Don't Starve''; Fish and Eel (There are 16 additional types in the ''Shipwrecked'' DLC and 13 additional types in ''Don't Starve Together''). Fish can be obtained by Fishing in Ponds on either the Surface World or the Caves, and as a drop from Merms / Merm Heads. Eels, however, can only be fished from Ponds found in the Ruins. Both types of Fish are a subtype of Meat, and as such, can be used as Meat fillers in the Crock Pot and be eaten by Wigfrid. In ''Don't Starve Together'' Ocean Fishes can be fished from the Ocean with the Sea Fishing Rod.
+
+Mobs such as Pigs, Spiders or Hounds will eat any form of dropped Fish on the ground. Additionally, Bunnymen will be aggressive towards a player if they have any item on this list.
+
+  Usage 
+* There are 4 Crock Pot recipes that require Fish meat. Three of the recipes, Fish Tacos, Fishsticks<nowiki/>, and California Rolls Will accept both Fish or Eel, while Unagi only accepts Eel. (There are 12 additional recipes in the ''Shipwrecked'' DLC.)
+* Many of the Fish can be dried on a Drying Rack, resulting in Jerky, a much longer-lasting food item with different Hunger, Sanity, and Health bonuses. Most of the Fish can also be used in Crock Pot recipes.
+* Many Fish have both a Meat Value and a Fish Value when used in a Crock Pot, giving a wide variety of potential recipes.
+* In the ''Shipwrecked'' DLC, any type of Fish (and many Fish Crock Pot recipes) can be given to the Yaarctopus in exchange for Octopus Chests (except shark fin).
+{| style="text-align:center; font-weight: bold" class="wikitable sortable" align="center" width="100%"
+! scope="col" colspan="2" |Living
+! scope="col" colspan="2" |Dead
+! scope="col" colspan="2" |Cooked
+! scope="col" colspan="2" |Dried
+! scope="col" | DLC
+! scope="col" |Fish Value
+! scope="col" |Crock Pot
+|-
+|N/A||N/A||48px|link=Fish||Fish||48px|link=Cooked Fish||Cooked Fish||48px|link=Small Jerky||Small Jerky||||1.0||Yes
+|-
+|||Freshwater Fish||||Fish Morsel||||Cooked Fish Morsel||48px|link=Small Jerky||Small Jerky||||0.5||Yes
+|-
+|||Live Eel ||48px|link=Eel||Eel||48px|link=Eel||Cooked Eel||48px|link=Small Jerky||Small Jerky||||1.0||Yes
+|-
+|48px|link=Crabbit|| Crabbit |||| Fish Morsel||48px|link=Cooked Fish Morsel||Cooked Fish Morsel||N/A||N/A||||0.5||Yes
+|-
+|N/A||N/A||48px|link=Dogfish||Dead Dogfish||48px|link=Fish Steak||Fish Steak||48px|link=Jerky||Jerky||||1.0||Yes
+|-
+|N/A||N/A||48px|link=Swordfish||Dead Swordfish ||48px|link=Fish Steak||Fish Steak||48px|link=Jerky||Jerky||||N/A||No
+|-
+|N/A||N/A||48px|link=Fish Morsel||Fish Morsel ||48px|link=Cooked Fish Morsel||Cooked Fish Morsel||48px|link=Small Jerky||Small Jerky||||0.5||Yes
+|-
+|48px|link=Jellyfish||Jellyfish||48px|link=Jellyfish||Dead Jellyfish||48px|link=Cooked Jellyfish||Cooked Jellyfish||48px|link=Dried Jellyfish||Dried Jellyfish||||1.0||Yes
+|-
+|48px|link=Limpets||Limpets||N/A||N/A||48px|link=Cooked Limpets||Cooked Limpets||N/A||N/A||||0.5||Yes
+|-
+|48px|link=Mussel||Mussel||N/A||N/A||48px|link=Cooked Mussel||Cooked Mussel||N/A||N/A||||0.5||Yes
+|-
+|N/A||N/A||48px|link=Neon Quattro||Neon Quattro||48px|link=Neon Quattro||Cooked Neon Quattro||N/A||N/A||||1.0||Yes
+|-
+|N/A||N/A||48px|link=Pierrot Fish||Pierrot Fish||48px|link=Pierrot Fish||Cooked Pierrot Fish||N/A||N/A||||1.0||Yes
+|-
+|N/A||N/A||48px|link=Purple Grouper||Purple Grouper||48px|link=Purple Grouper||Cooked Purple Grouper||N/A||N/A||||1.0||Yes
+|-
+|48px|link=Rainbow Jellyfish||Rainbow Jellyfish||48px|link=Dead Rainbow Jellyfish||Dead Rainbow Jellyfish||48px|link=Dead Rainbow Jellyfish||Cooked Rainbow Jellyfish||48px|link=Dried Jellyfish||Dried Jellyfish||||N/A||No
+|-
+|N/A||N/A||48px|link=Raw Fish||Raw Fish||48px|link=Fish Steak||Fish Steak||48px|link=Jerky||Jerky||||1.0||Yes
+|-
+|48px|link=Roe||Roe||N/A||N/A||48px|link=Roe||Cooked Roe||N/A||N/A||||1.0||Yes
+|-
+|N/A||N/A||48px|link=Shark Fin||Shark Fin||N/A||N/A||N/A||N/A||||1.0||Yes
+|-
+|N/A||N/A||48px|link=Tropical Fish||Tropical Fish||48px|link=Cooked Fish Morsel||Cooked Fish Morsel||48px|link=Small Jerky||Small Jerky||||1.0 / 0.5 Cooked||Yes
+|-
+|48px|link=Wobster||Wobster||48px|link=Dead Wobster||Dead Wobster||48px|link=Cooked Wobster||Cooked Wobster||N/A||N/A||||2.0||Yes (Only living)
+|-
+|
+|Wobster
+|
+|Dead Wobster
+|
+|Cooked Wobster
+|N/A
+|N/A
+|
+|1.0
+|Yes (Only living)
+|-
+| || Runty Guppy ||  || Fish Morsel ||  || Cooked Fish Morsel || N/A || N/A ||  || 0.5 || Yes
+|-
+| || Needlenosed Squirt ||  || Fish Morsel ||  || Cooked Fish Morsel || N/A || N/A ||  || 0.5 || Yes
+|-
+| || Bitty Baitfish ||  || Fish Morsel ||  || Cooked Fish Morsel || N/A || N/A || || 0.5 || Yes
+|-
+| || Smolt Fry ||  || Fish Morsel ||  || Cooked Fish Morsel || N/A || N/A || || 0.5 || Yes
+|-
+| || Scorching Sunfish ||  || Cooked Fish Morsel ||  || Cooked Fish Morsel || N/A || N/A || || 0.5 || Yes
+|-
+| 
+| Spittlefish
+| 
+| Fish Morsel
+| 
+| Cooked Fish Morsel
+| N/A
+| N/A
+|
+| 0.5
+| Yes
+|-
+| 
+| Fallounder
+| 
+| Leafy Meat
+| 
+| Cooked Leafy Meat
+| N/A
+| N/A
+|
+| 0.5 or 0
+| Yes
+|-
+| 
+| Bloomfin Tuna
+| 
+| Leafy Meat
+| 
+| Cooked Leafy Meat
+| N/A
+| N/A
+|
+| 0.5 or 0
+| Yes
+|-
+| || Mudfish ||  || Fish Meat ||  || Fish Steak || N/A || N/A || || 1.0 || Yes
+|-
+| || Deep Bass ||  || Fish Meat ||  || Fish Steak || N/A || N/A || || 1.0 || Yes
+|-
+| || Dandy Lionfish ||  || Fish Meat ||  || Fish Steak || N/A || N/A || || 1.0 || Yes
+|-
+| || Black Catfish ||  || Fish Meat ||  || Fish Steak || N/A || N/A || || 1.0 || Yes
+|-
+| || Ice Bream ||  || Fish Meat ||  || Fish Steak || N/A || N/A || || 1.0 || Yes
+|-
+|N/A || N/A ||  || Barnacles ||  || Cooked Barnacles || N/A || N/A || || 0.25 || Yes
+|-
+|||Dappled Koi||||Fish Meat||||Fish Steak|| N/A || N/A |||| 1.0 || Yes
+|-
+|||Golden Koi||||Fish Meat||||Fish Steak|| N/A || N/A |||| 1.0 || Yes
+|-
+| 
+| Sweetish Fish
+| 
+| Fish Meat
+| 
+| Fish Steak
+| N/A
+| N/A
+|
+| 1
+| Yes
+|}
+
+
+ Crock Pot Recipes 
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col"| Food
+! rowspan="2" scope="col"| Name
+! rowspan="2" scope="col"| DLC
+! rowspan="2" scope="col"| 28px|Health
+! rowspan="2" scope="col"| 28px|Hunger
+! rowspan="2" scope="col"| 28px|Sanity
+! rowspan="2" scope="col"| 28px|Perish time (days)
+! rowspan="2" scope="col"| 28px|Cook time (sec)
+! rowspan="2" scope="col"| 24px|Priority
+! colspan="2" | Recipe
+|-
+!Requirements
+!Filler<br />Restrictions
+|-
+| 
+| Barnacle Linguine
+| 
+| +30
+| +75
+| +20
+| 6d
+| 40s
+| 25
+| &times;2 + &times;2.0
+|
+|-
+| 
+| Barnacle Nigiri
+| 
+| +40
+| +37.5
+| +5
+| 10d
+| 10s
+| 30
+|  +  + 
+|
+|-
+| 
+| Barnacle Pita
+| 
+| +20
+| +37.5
+| +5
+| 15d
+| 40s
+| 25
+|  + &times;0.5
+|
+|-
+|48px|link=Bisque||Bisque ||24px|link=Shipwrecked|| +60|| +18.75|| +5||10d||20||30||32px|link=Limpets×3 32px|link=Ice
+|
+|-
+|48px|link=California Roll||California Roll || 24px|link=Shipwrecked|| +20|| +37.5|| +10||10d||10||20
+|32px|link=Seaweed ()×2 32px|link=Fishes×1
+|
+|-
+|48px|link=Caviar||Caviar || 24px|link=Shipwrecked|| +3|| +12.5|| +33||10d||40||20
+|32px|link=Roe×1 or 32px|link=Roe×3<br />32px|link=Vegetables×1
+|
+|-
+|48px|link=Ceviche||Ceviche || 24px|link=Shipwrecked|| +20|| +25|| +5||10d||10||20
+|32px|link=Fishes×2 32px|link=Ice
+|
+|-
+|48px|link=Fish Cordon Bleu||Fish Cordon Bleu||24px|link=Don't Starve Together|| +20|| +37.5|| -10||8d||40||30
+|32px|link=Frog Legs&times;2 32px|link=Fishes&times;1.0
+|No 32px|link=Twigs<br />Cooked in 
+|-
+|48px|link=Moqueca||Moqueca||24px|link=Don't Starve Together|| +60|| +122.5|| +33||8d||40||30
+|32px|link=Fishesx0.25 32px|link=Onionx1 32px|link=Toma Rootx1 32px|link=Fillerx1
+|No 32px|link=Inedibles<br />Cooked in 
+|-
+|48px|link=Fish Tacos||Fish Tacos|||| +20|| +37.5|| +5||6d||10||10
+|32px|link=Fishes×0.25 32px|link=Corn×1
+|
+|-
+|48px|link=Fishsticks||Fishsticks|||| +40|| +37.5|| +5||10d||40||10
+|32px|link=Fishes×0.25 32px|link=Twigs×1
+|maximum<br />32px|link=Twigs×1
+|-
+|48px|link=Jelly-O Pop||Jelly-O Pop || 24px|link=Shipwrecked|| +20|| +12.5||0||3d||10||20
+|32px|link=Jellyfish 32px|link=Ice 32px|link=Twigs
+|
+|-
+|48px|link=Lobster Bisque||Lobster Bisque || 24px|link=Shipwrecked24px|link=Shipwrecked|| +60|| +25|| +10||10d||10||30
+|32px|link=Wobster/32px|link=Wobster 32px|link=Ice
+|
+|-
+|48px|link=Lobster Dinner||Lobster Dinner || 24px|link=Shipwrecked24px|link=Shipwrecked|| +60|| +25|| +50||10d||10||30
+|32px|link=Wobster/32px|link=Wobster 32px|link=Butter
+|no 32px|link=Meats 32px|link=Ice
+|-
+|48px|link=Mussel Bouillabaise||Mussel Bouillabaise || 24px|link=Shipwrecked|| +20|| +37.5|| +15||10d||20||30
+|32px|link=Mussel×2 32px|link=Vegetablesx2.0
+|Cooked in 
+|-
+|48px|link=Seafood Gumbo||Seafood Gumbo || 24px|link=Shipwrecked|| +40|| +37.5|| +20||10d||20||10
+|32px|link=Fishes×2.25
+|
+|-
+|48px|link=Shark Fin Soup||Shark Fin Soup || 24px|link=Shipwrecked|| +40|| +12.5|| -10||10d||10||20
+|32px|link=Shark Fin
+|
+|-
+| 
+| Stuffed Fish Heads
+| 
+| +20
+| +75
+| 0
+| 3d
+| 40s
+| 25
+|  + &times;1.0
+|
+|-
+|48px|link=Surf 'n' Turf||Surf 'n' Turf || 24px|link=Shipwrecked|| +60|| +37.5|| +33||10d||10||30
+|32px|link=Meats×2.5 32px|link=Fishes×1.5
+|no 32px|link=Ice
+|-
+|48px|link=Tropical Bouillabaisse||Tropical Bouillabaisse||  24px|link=Shipwrecked|| +20|| +37.5|| +15||10d||40||35
+|32px|link=Purple Grouper×1 32px|link=Pierrot Fish×1<br />32px|link=Neon Quattro×1 32px|link=Vegetables×1
+|
+|-
+|48px|link=Unagi||Unagi|||| +20|| +18.75|| +5||10d||10||20
+|32px|link=Eel×1 32px|link=Lichen×1
+|
+|}
+
+
+vi:Phẩm Cá
+Category:Meats
+Category:Perishables
+Category:Non-Flammable

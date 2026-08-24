@@ -1,0 +1,45 @@
+# Clever Disguise
+
+|tier = 0
+|perk = 
+|spoil = 15 days
+|spawnCode = "mermhat"
+|stack = Does not stack
+|description = Merm-ify your friends.}}
+
+The '''Clever Disguise''' is a character-specific Hat Item exclusive to Wurt in ''Don't Starve Together''. It is crafted in the Clothing Filter and Survivor Items Filter using one Freshwater Fish, one Cut Reeds, and two Twigs.
+
+Wearing the Clever Disguise allows a player to be considered a Merm by other Merms, King of the Merms and Bunnymen (allowing Webber and Wortox to not be attacked on sight by Bunnymen).  
+
+It's possible (but dangerous) for Wurt to give this disguise to a pig.  If Wurt then loses the pig's aggro (by running away), she can then safely feed that pig monster meat (to turn it into a Werepig and kill it for Ham Bat crafting ingredients).
+
+  Trivia 
+* The Clever Disguise was introduced to ''Don't Starve Together'' in the Wurt Character Update.
+*Much like it's counterpart the Shamlet Mask, the design of the Clever Disguise appears to be based on Groucho glasses.
+
+  Gallery 
+<gallery type="slideshow" widths="350" position="center" hideaddbutton="true">
+Clever Disguise Wilson.png|Wilson wearing a Clever Disguise.
+Clever Disguise Willow.png|Willow wearing a Clever Disguise.
+Clever Disguise Wolfgang.png|Wolfgang wearing a Clever Disguise.
+Clever Disguise Wendy.png|Wendy wearing a Clever Disguise.
+Clever Disguise WX-78.png|WX-78 wearing a Clever Disguise.
+Clever Disguise Wickerbottom.png|Wickerbottom wearing a Clever Disguise.
+Clever Disguise Woodie.png|Woodie wearing a Clever Disguise.
+Clever Disguise Wes.png|Wes wearing a Clever Disguise.
+Clever Disguise Maxwell.png|Maxwell wearing a Clever Disguise.
+Clever Disguise Wigfrid.png|Wigfrid wearing a Clever Disguise.
+Clever Disguise Webber.png|Webber wearing a Clever Disguise.
+Clever Disguise Winona.png|Winona wearing a Clever Disguise.
+Clever Disguise Warly.png|Warly wearing a Clever Disguise.
+Clever Disguise Wortox.png|Wortox wearing a Clever Disguise.
+Clever Disguise Wormwood.png|Wormwood wearing a Clever Disguise.
+Clever Disguise Wurt.png|Wurt wearing a Clever Disguise.
+</gallery>
+
+
+Category:Dress Tab
+Category:Survivor Items Filter
+Category:Character-Specific
+Category:Hats
+Category:Equipable Items

@@ -1,0 +1,44 @@
+# Shark Tooth Crown
+
+The '''Shark Tooth Crown''' is a craftable Dress item introduced in the ''Shipwrecked'' DLC. It requires a Science Machine to prototype and 5 Hound's Tooth and 1 Gold Nugget to craft. While worn on a Boat, Shark Tooth Crowns restore 6.6 Sanity per minute. It is not flammable and lasts 9 Days. A Sewing Kit repairs 55% of its durability.
+
+ Trivia
+* The Shark Tooth Crown was introduced in the ''Release the Quacken'' update.
+
+ Bugs 
+* Sometimes, the Shark Tooth Crown will not restore any sanity while on a Boat. This can be fixed by reloading the world.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Shark Tooth Crown Wilson.png|Wilson wearing a Shark Tooth Crown.
+Shark Tooth Crown Willow.png|Willow wearing a Shark Tooth Crown.
+Shark Tooth Crown Wolfgang.png|Wolfgang wearing a Shark Tooth Crown.
+Shark Tooth Crown Wendy.png|Wendy wearing a Shark Tooth Crown.
+Shark Tooth Crown WX-78.png|WX-78 wearing a Shark Tooth Crown.
+Shark Tooth Crown Wickerbottom.png|Wickerbottom wearing a Shark Tooth Crown.
+Shark Tooth Crown Woodie.png|Woodie wearing a Shark Tooth Crown.
+Shark Tooth Crown Wes.png|Wes wearing a Shark Tooth Crown.
+Shark Tooth Crown Maxwell.png|Maxwell wearing a Shark Tooth Crown.
+Shark Tooth Crown Wagstaff.png|Wagstaff wearing a Shark Tooth Crown.
+Shark Tooth Crown Wigfrid.png|Wigfrid wearing a Shark Tooth Crown.
+Shark Tooth Crown Webber.png|Webber wearing a Shark Tooth Crown.
+Shark Tooth Crown Walani.png|Walani wearing a Shark Tooth Crown.
+Shark Tooth Crown Warly.png|Warly wearing a Shark Tooth Crown.
+Shark Tooth Crown Wilbur.png|Wilbur wearing a Shark Tooth Crown.
+Shark Tooth Crown Woodlegs.png|Woodlegs wearing a Shark Tooth Crown.
+Shark Tooth Crown Wilba.png|Wilba wearing a Shark Tooth Crown.
+Shark Tooth Crown Wormwood.png|Wormwood wearing a Shark Tooth Crown.
+Shark Tooth Crown Wheeler.png|Wheeler wearing a Shark Tooth Crown.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+Shark Tooth Crown item.png|A Shark Tooth Crown on the ground.
+</gallery>
+
+
+fr:Couronne de dents de requin
+Category:Dress Tab
+Category:Equipable Items
+Category:Limited use
+Category:Sanity Boost
+Category:Hats
+Category:Non-Flammable

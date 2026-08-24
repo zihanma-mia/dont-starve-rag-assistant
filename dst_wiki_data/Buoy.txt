@@ -1,0 +1,23 @@
+# Buoy
+
+A '''Buoy''' is a Structure introduced in the ''Shipwrecked'' DLC that can be crafted from the Nautical tab. It requires an Empty Bottle, 4 Bamboo and 2 Bioluminescence to craft and a Science Machine to prototype. It can be placed on the Ocean in order to mark a location or to provide light. When placed, it provides as much light as a Torch, and does not require refueling.
+
+Buoys have visible Map icons. When they are destroyed by being Hammered or by being hit by a Dragoon Egg during a Volcano eruption, they will drop an Empty Bottle, 2 Bamboo, and 1 Bioluminescence.
+
+ Trivia
+* Buoys were introduced in the ''Wilbur Vs. The Volcano'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Buoy daytime screenshot.png|A Buoy at Day.
+Buoy dusk screenshot.png|A Buoy at Dusk.
+Buoy night screenshot.png|A Buoy at Night.
+</gallery>
+
+
+Category:Structures
+Category:Craftable Structures
+Category:Light Sources
+Category:Nautical Tab
+Category:Non-Flammable
+Category:Non-Renewable

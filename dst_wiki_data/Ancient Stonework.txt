@@ -1,0 +1,24 @@
+# Ancient Stonework
+
+)|filter=|tier=11|description=Ancient stonework from an unsealed archive.|ingredient1=Moon Rock|ingredient2=Thulecite Fragments|multiplier1=1|multiplier2=1}}
+
+
+'''Ancient Stonework''' is a Turf Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be found in the Ancient Archive biome by picking it up using a Pitchfork.  It can also be crafted after obtaining the blueprint from the yellow distilled knowledge.
+
+<br />
+
+   Tips 
+
+* For players who wish to dig Ancient Stonework without making the archive look barren, digging under the Archive Orchestrina, the Sealed Portal, Walls, and Pillars are good places to dig up these turfs.
+
+ Trivia 
+* The Ancient Stonework was introduced in the ''Forgotten Knowledge'' update.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Ancient Stonework Texture.png|Ancient Stonework texture.
+</gallery>
+
+
+Category:Return of Them
+Category:Turf Items

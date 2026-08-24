@@ -1,0 +1,62 @@
+# Garden Hoe
+
+|tier = 1
+|perk = Till Farm Soil.
+|durability = 25 uses
+|damage = 
+|stack = Does not stack
+|dst = 1
+|spawnCode = farm_hoe
+}}
+
+The '''Garden Hoe''' is an Item exclusive to ''Don't Starve Together'' and introduced in ''Return of Them''. It is crafted at a Science Machine with two Twigs and two Flint.
+
+The Garden Hoe is used to move or destroy Farm Soil when used on a Farm Soil Turf. It has 25 uses.
+
+ Skins 
+
+Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Garden Hoe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Garden Hoe'''<br>''Convey an incredibly convincing impression of a garden hoe.''<br>See ingame
+Homespun Garden Hoe Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Homespun Garden Hoe'''<br>''It seems to have been left neglected for some time.''<br>See ingame
+</gallery>
+
+
+Splendid Garden Hoe
+ 
+|tier = 2
+|perk = Till Farm Soil.
+|durability = 100 uses
+|damage = 
+|stack = Does not stack
+|dst = 1
+|spawnCode = golden_farm_hoe
+}}
+
+The '''Splendid Garden Hoe''' has the same functionality as a garden hoe, but is four times more durable. It is crafted at an Alchemy Engine with four Twigs and 2 Gold Nuggets.
+
+ Skins 
+
+Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Pantomimed Splendid Garden Hoe Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pantomimed Splendid Garden Hoe'''<br>''Convey an incredibly convincing impression of an expensive garden hoe.''<br>See ingame
+</gallery>
+
+
+
+ Tips
+* When playing as Wortox, one has to be careful to not waste Souls during farming (i.e. tilling soil) by accidentally Soul Hopping by right clicking a non-tillable spot (as both tilling and Soul Hopping are usually executed by right clicking the mouse)
+
+ Trivia
+
+* The Garden Hoe and the Splendid Garden Hoe were introduced in the ''Reap What You Sow'' update.
+* On release the Splendid Garden Hoe was originally named the ''Luxury Hoe''.
+
+
+Category:Farming
+Category:Tools Filter
+Category:Food & Gardening Filter
+vi:Garden Hoe
+ja:Garden Hoe
+Category:Equipable Items
+__NOTOC__

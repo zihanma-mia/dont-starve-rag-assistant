@@ -1,0 +1,58 @@
+# Deerclops Eyeball
+
+)
+|droppedBy =  ( )
+|spawnCode = "deerclops_eyeball"
+|soldBy =  ( &times;50) }}
+
+'''Deerclops Eyeball''' is a food item dropped by the Deerclops. It is similar to a Guardian Horn. Both are dropped by a boss, unable to spoil, and restore health and hunger but decrease sanity. 
+
+As a meat item, Pigs, Spiders, or Pengulls will eat it if left on the ground, and Bunnymen will attack the player on sight if they are carrying it. The eyeball does not spoil and cannot be Cooked.
+
+  Usage  
+
+A Deerclops Eyeball can be used as a crafting material; it is required to make the Houndius Shootius. It can also be used as emergency food, granting 60 , 75 , and draining 15 .
+
+  Downloadable Content  
+
+In all DLCs, as well as ''Don't Starve Together'', the Deerclops Eyeball can now stack up to 10 in the player's Inventory.
+
+  Hamlet 
+
+In the ''Hamlet'' DLC, Deerclops Eyeballs can be bought for 50 Oincs at 'The Sty' Oddities Emporium.
+
+  Don't Starve Together  
+
+In ''Don't Starve Together'', the Deerclops Eyeball can additionally be obtained from the Loot Stash. It can also be put in an Ice Crystaleyezer to activate its functions.
+
+  Crafting Recipes 
+
+
+
+
+  Tips
+
+* The Eyebrella is typically crafted with the first Deerclops Eyeball.  It completely protects against rain and lightning, making Spring much more survivable.  It is also one of the most effective ways to delay Overheating in Summer.  If used very sparingly, an Eyebrella may last most of a year.  It can last indefinitely if repaired in a timely manner with a Sewing Kit (restores 55.5% durability).
+* The Hostile Flare can be used to summon Deerclops more than once per Winter, so that additional eyeballs can be gained that year.
+
+  Trivia 
+
+* The Deerclops Eyeball was added in ''A Winter's Tale'' update.
+*The Deerclops Eyeball shares the same stats with the Guardians Horn.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Deerclops Eyeball in Terrarie.png|Deerclops Eyeball as it appears in Terraria
+</gallery>
+
+
+
+vi:Cầu Mắt Deeclops
+Category:Food
+Category:Healing
+Category:Meats
+Category:Winter
+Category:Sanity Loss
+Category:Mob Dropped Items
+Category:Boss Dropped Items

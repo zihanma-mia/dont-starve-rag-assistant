@@ -1,0 +1,27 @@
+# Winona's Spotlight
+
+}}
+
+'''Winona's Spotlight''' is a character-exclusive Structure craftable only by Winona in ''Don't Starve Together''. It is found in the Engineering Tab and requires one Trusty Tape, two Gold Nuggets, and 1 Firefly to craft. It requires being near a Winona's Generator or a Winona's G.E.M.erator to work.
+
+When in a certain radius (shown by a circle around it when placing it), the Spotlight will follow the player closest to it with a light source. If there are multiple Spotlights however, they will prioritize having different targets from each other.
+
+ Trivia
+* Winona's Spotlight, alongside her other gadgets and the Engineering Tab, was introduced in her Character Update as part of the character overhaul for ''Don't Starve Together''.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Spotlight Ingame.png|A Spotlight that is not powered by a Generator.
+Spotlight Burned.png|A burned Spotlight.
+Winona Character Update Promo.gif|Winona's Spotlight featured in a promotional animation for her Character Update.
+Art Stream 59 Winona.png|Winona's Spotlight as seen in a drawing from Art Stream # 59.
+RWP 228 Winona's Spotlight.png|Earlier concepts for Winona's Spotlight from ''Rhymes With Play'' #228.
+RWP 228 Winona's Spotlight 2.png|Concept art for Winona's Spotlight from ''Rhymes With Play'' #228.
+RWP 228 Winona's Gadgets.png|Concept art for Winona's Spotlight and Catapult from ''Rhymes With Play'' #228.
+</gallery>
+
+
+Category:Character-Specific
+Category:Engineering Tab
+Category:Light Sources Filter
+vi:Đèn Pha của Winona

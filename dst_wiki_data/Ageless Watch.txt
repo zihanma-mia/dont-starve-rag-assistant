@@ -1,0 +1,28 @@
+# Ageless Watch
+
+|tier = 0
+|perk = Reduce the age of Wanda.
+|stack = Does not stack
+|spawnCode = "pocketwatch_heal"}}
+
+The '''Ageless Watch''' can be used to reduce the age of Wanda; every use will lower her age by 8. It has a cooldown of 2 minutes and requires 1 Time Pieces, 2 Marble and 1 Red Gem to craft.
+
+Multiple Ageless Watches have their own different cooldowns and can be used in quick succession to restore her age.
+
+
+  Tips 
+* When Wanda gets hit, her age will not change instantly, but gradually increase to ultimately match the damage received, so she can use the Ageless Watch to cut off the age increasing debuff and reduce the age she would have gained as a result.
+
+  Gallery 
+<gallery captionalign="center" spacing="small" widths="192" hideaddbutton="true">
+RWP263 Watch Concept Art 3.png|Concept art
+RWP263 Watch Concept Art 2.png|Concept art
+
+RWP282 Wanda Aging concept animation and return back ages animation.gif|Wanda Aging concept animation and return back ages animation from "Rhymes With Play" #282.
+</gallery>
+
+
+Category:Character-Specific
+Category:Healing Filter
+vi:Ageless Watch
+zh:不老表

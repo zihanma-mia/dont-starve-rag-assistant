@@ -1,0 +1,59 @@
+# Stinger
+
+83.3%<br> 1% (&times;3) <br> 30% <br>,  x1 
+|stack = 40
+|spawnCode = "stinger"
+}}
+
+A '''Stinger''' is an Item commonly dropped by a Bee or Killer Bee when killed. It is  mainly an ingredient in Sleep Darts.
+
+Stingers can be obtained by either killing Bees or Killer Bees with Weapons, or with the help of other Mobs, or by catching Bees or Killer Bees with a Bug Net then murdering them in the inventory. If the player or any mob attacks a Bee (including catching them with the Bug Net) remaining members of the same Bee Hive (or Bee Box) will emerge as Killer Bees and all members of the hive in the vicinity will target the attacker.
+
+As Stingers are a very common drop from Bees and Killer Bees, they can easily become clutter in vanilla ''Don't Starve'' and ''Reign of Giants,'' especially given that it is almost only used for Sleep Darts, with Jet Feathers being tricky to obtain from Crows in the early game and Cut Reeds are dangerous to obtain due to Tentacles lurking in the Marsh. '''Stingers''' have further uses in ''Don't Starve Together'' and the DLCs ''Shipwrecked'' & ''Hamlet'' (see below).
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' DLC, Stingers have a chance to be obtained by harvesting Tumbleweeds.
+
+In the ''Shipwrecked'' DLC, Stingers can be used to craft Boat Repair Kits.
+
+In the ''Hamlet'' DLC, Stingers have a chance to be dropped by Scorpions. They can be used by Wormwood to craft Bramble Traps.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Stingers can be used to craft Booster Shots, Boat Patches, and Dock Kits.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Category:Items
+Category:Mob Dropped Items
+Category:Non-Flammable
+Category:Boss Dropped Items
+__NOTOC__

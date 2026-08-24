@@ -1,0 +1,37 @@
+# Watch Tower
+
+|tab = City Planning
+|perk = Spawns Royal Guards
+|tier = 8
+|ingredient1 = Cut Stone
+|multiplier1 = 3
+|ingredient2 = Halberd
+|multiplier2 = 1
+|ingredient3 = Pig Skin
+|multiplier3 = 4
+|description = Protect the citizens.
+|ds = 1
+|spawnCode = "pig_guard_tower"
+}}
+
+'''Watch Towers''' are a structure exclusive to the ''Hamlet'' DLC that can be found in the Pig City and Pig City Outskirts biome. When damaged with a Hammer and reduced to rubble, a Royal Guard will spawn to protect the tower. Watch towers will be repaired by Worker pigs if they have been damaged. Watch Towers can be built by the player if they are holding a Key to the City. They cannot be set on fire. Royal Guard respawns after 3 days if killed.
+
+  Tips 
+
+*If one wants Royal Guards around in a vanilla ''Don't Starve'' or ''Reign Of Giants'' world, at least one Halberd should be brought through the Skyworthy alongside the Key to the City. Further Halberds can be obtained by spawning and killing Royal Guards or buying them from The Boar's Tusk Weapon Shop.
+
+  Gallery 
+
+<gallery>
+Watch Tower Destroyed.png|Watch Tower destroyed.
+Watch Tower In Repair.png|Watch Tower in repair.
+Watch Tower Palace Destroyed.png|Palace Watch Tower destroyed.
+Watch Tower Palace In Repair.png|Palace Watch Tower in repair.
+</gallery>
+
+
+vi:Tháp Canh Gác
+Category:Structures
+Category:Hamlet
+Category:Mob Housing
+Category:Non-Flammable

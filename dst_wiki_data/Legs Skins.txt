@@ -1,0 +1,345 @@
+# Legs Skins
+
+*The '''<span style="color:#68457C;">Inspired - Spiffy</span> Merchant Pants''' skin was introduced in the ''An Eye for An Eye'' update in 2021, as a crossover collaboration with Re-Logic's ''Terraria''.
+
+= Original =
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Scribble Black Jeans Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Jeans'''<br>''Hard-wearing cotton dungarees, in an 'scribble black' color.''<br>See ingame
+
+Bird Tail Blue Jeans Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Jeans'''<br>''Hard-wearing cotton dungarees, in an 'bird tail blue' color.''<br>See ingame
+
+Unsuitably Blue Jeans Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Jeans'''<br>''Hard-wearing cotton dungarees, in an 'unsuitably blue' color.''<br>See ingame
+
+Cumulus Gray Jeans Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Jeans'''<br>''Hard-wearing cotton dungarees, in an 'cumulus gray' color.''<br>See ingame
+
+Scribble Black Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pants'''<br>''Wearing these 'scribble black' colored pants won't help you survive... But you'll look great!''<br>See ingame
+
+Schematic Blue Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pants'''<br>''Wearing these 'schematic blue' colored pants won't help you survive... But you'll look great!''<br>See ingame
+
+Werebeaver Brown Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pants'''<br>''Wearing these 'werebeaver brown' colored pants won't help you survive... But you'll look great!''<br>See ingame
+
+Stormcloud Gray Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pants'''<br>''Wearing these 'stormcloud gray' colored pants won't help you survive... But you'll look great!''<br>See ingame
+
+Forest Guardian Green Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pants'''<br>''Wearing these 'forest guardian green' colored pants won't help you survive... But you'll look great!''<br>See ingame
+
+No-Tan-Lines Tan Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pants'''<br>''Wearing these 'no-tan-lines tan' colored pants won't help you survive... But you'll look great!''<br>See ingame
+
+Anagnorisis Yellow Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pants'''<br>''Wearing these 'anagnorisis yellow' colored pants won't help you survive... But you'll look great!''<br>See ingame
+
+Disilluminated Black Pinstripe Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pinstripe Pants'''<br>''<nowiki>'</nowiki>Disilluminated black' colored stripy trousers.''<br>See ingame
+
+Crow Blue Pinstripe Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pinstripe Pants'''<br>''<nowiki>'</nowiki>Crow blue' colored stripy trousers.''<br>See ingame
+
+Insufficient Chocolate Brown Pinstripe Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pinstripe Pants'''<br>''<nowiki>'</nowiki>Insufficient chocolate brown' colored stripy trousers.''<br>See ingame
+
+Plethora Of Purple Pinstripe Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pinstripe Pants'''<br>''<nowiki>'</nowiki>Plethora of purple' colored stripy trousers.''<br>See ingame
+
+Wormgut Red Pinstripe Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Pinstripe Pants'''<br>''<nowiki>'</nowiki>Wormgut red' colored stripy trousers.''<br>See ingame
+
+Scribble Black Shorts Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Shorts'''<br>''Don't sell yourself short in these 'scribble black' colored shorts.''<br>See ingame
+
+Cobaltous Oxide Blue Shorts Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Shorts'''<br>''Don't sell yourself short in these 'cobaltous oxide blue' colored shorts.''<br>See ingame
+
+Forest Guardian Green Shorts Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Shorts'''<br>''Don't sell yourself short in these 'forest guardian green' colored shorts.''<br>See ingame
+
+Firehound Red Shorts Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Shorts'''<br>''Don't sell yourself short in these 'firehound red' colored shorts.''<br>See ingame
+
+Flat Fish Tan Shorts Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Shorts'''<br>''Don't sell yourself short in these 'flat fish tan' colored shorts.''<br>See ingame
+
+Scribble Black Skirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Skirt'''<br>''Wearing this 'scribble black' colored skirt won't help you survive... But you'll look great!''<br>See ingame
+
+Bird Tail Blue Skirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Skirt'''<br>''Wearing this 'bird tail blue' colored skirt won't help you survive... But you'll look great!''<br>See ingame
+
+Werebeaver Brown Skirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Skirt'''<br>''Wearing this 'werebeaver brown' colored skirt won't help you survive... But you'll look great!''<br>See ingame
+
+Stormcloud Gray Skirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Skirt'''<br>''Wearing this 'stormcloud gray' colored skirt won't help you survive... But you'll look great!''<br>See ingame
+
+Lief Green Skirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Skirt'''<br>''Wearing this 'lief green' colored skirt won't help you survive... But you'll look great!''<br>See ingame
+
+Pigman Pink Skirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Skirt'''<br>''Wearing this 'pigman pink' colored skirt won't help you survive... But you'll look great!''<br>See ingame
+
+No-Tan-Lines Tan Skirt Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Skirt'''<br>''Wearing this 'no-tan-lines tan' colored skirt won't help you survive... But you'll look great!''<br>See ingame
+
+Begs The Question Blue Swing Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Swing Pants'''<br>''<nowiki>'</nowiki>Begs the question blue' colored dancing pants.''<br>See ingame
+
+Umbrage Brown Swing Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Swing Pants'''<br>''<nowiki>'</nowiki>Umbrage brown' colored dancing pants.''<br>See ingame
+
+Wibbly Wobbly Pinky Winky Pink Swing Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Swing Pants'''<br>''<nowiki>'</nowiki>Wibbly wobbly pinky winky pink' colored dancing pants.''<br>See ingame
+
+Higgsbury Red Swing Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Swing Pants'''<br>''<nowiki>'</nowiki>Higgsbury red' colored dancing pants.''<br>See ingame
+
+Flat Fish Tan Swing Pants Icon.png|'''<span style="color:#97B2B9;">Common</span><br>Swing Pants'''<br>''<nowiki>'</nowiki>Flat fish tan' colored dancing pants.''<br>See ingame
+
+Abyssal Flippers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Abyssal Flippers'''<br>''Just keep swimming!''<br>See ingame
+
+Breezy Greaves Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Breezy Greaves'''<br>''These greaves are sure to cause your enemies some grief!''<br>See ingame
+
+Catcoon Blue Buttoned Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Buttoned Skirt'''<br>''This 'catcoon blue' colored skirt is fastened with four shank buttons.''<br>See ingame
+
+Subaqueous Megafauna Green Buttoned Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Buttoned Skirt'''<br>''This 'subaqueous megafauna green' colored skirt is fastened with four shank buttons.''<br>See ingame
+
+Snail Mucus Purple Buttoned Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Buttoned Skirt'''<br>''This 'snail mucus purple' colored skirt is fastened with four shank buttons.''<br>See ingame
+
+Rook Red Buttoned Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Buttoned Skirt'''<br>''This 'rook red' colored skirt is fastened with four shank buttons.''<br>See ingame
+
+Houndbone White Buttoned Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Buttoned Skirt'''<br>''This 'houndbone white' colored skirt is fastened with four shank buttons.''<br>See ingame
+
+Rubber Glove Blue Checkered Trousers Icon.png|'''<span style="color:#415078;">Classy</span><br>Checkered Trousers'''<br>''These 'rubber glove blue' colored pants are perfect for playing checkers, or checking items off your to-do list.''<br>See ingame
+
+Rainy Gray Checkered Trousers Icon.png|'''<span style="color:#415078;">Classy</span><br>Checkered Trousers'''<br>''These 'rainy gray' colored pants are perfect for playing checkers, or checking items off your to-do list.''<br>See ingame
+
+Willful Green Checkered Trousers Icon.png|'''<span style="color:#415078;">Classy</span><br>Checkered Trousers'''<br>''These 'willful green' colored pants are perfect for playing checkers, or checking items off your to-do list.''<br>See ingame
+
+Lumberjack Orange Checkered Trousers Icon.png|'''<span style="color:#415078;">Classy</span><br>Checkered Trousers'''<br>''These 'lumberjack orange' colored pants are perfect for playing checkers, or checking items off your to-do list.''<br>See ingame
+
+Dry Grass Tan Checkered Trousers Icon.png|'''<span style="color:#415078;">Classy</span><br>Checkered Trousers'''<br>''These 'dry grass tan' colored pants are perfect for playing checkers, or checking items off your to-do list.''<br>See ingame
+
+Forest Fawn Haunches Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Forest Fawn Haunches'''<br>''Who needs pants when you have fur?''<br>See ingame
+
+Hollow Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Hollow Legs'''<br>''Creepy legs for a creeping fungal growth.''<br>See ingame
+
+Insufficient Chocolate Brown Knee Pants Icon.png|'''<span style="color:#415078;">Classy</span><br>Knee Pants'''<br>''Enjoy a knickerbocker glory in these 'insufficient chocolate brown' colored knickerbockers.''<br>See ingame
+
+Colloidal Silver Gray Knee Pants Icon.png|'''<span style="color:#415078;">Classy</span><br>Knee Pants'''<br>''Enjoy a knickerbocker glory in these 'colloidal silver gray' colored knickerbockers.''<br>See ingame
+
+Forest Guardian Green Knee Pants Icon.png|'''<span style="color:#415078;">Classy</span><br>Knee Pants'''<br>''Enjoy a knickerbocker glory in these 'forest guardian green' colored knickerbockers.''<br>See ingame
+
+Dry Grass Tan Knee Pants Icon.png|'''<span style="color:#415078;">Classy</span><br>Knee Pants'''<br>''Enjoy a knickerbocker glory in these 'dry grass tan' colored knickerbockers.''<br>See ingame
+
+Knickerbockers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Knickerbockers'''<br>''You'll need shorts when you're hot on the case.''<br>See ingame
+
+Minotaur Hooves Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Minotaur Hooves'''<br>''This minotaur look is a-maze-ing!''<br>See ingame
+
+Oasis Bound Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Oasis Bound Legs'''<br>''Look right at home scampering through the hot and arid deserts of the Constant.''<br>See ingame
+
+Rubber Glove Blue Plaid Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Plaid Skirt'''<br>''This 'rubber glove blue' colored skirt isn't a proper kilt, but you feel vaguely Scottish anyway.''<br>See ingame
+
+Science Experiment Green Plaid Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Plaid Skirt'''<br>''This 'science experiment green' colored skirt isn't a proper kilt, but you feel vaguely Scottish anyway.''<br>See ingame
+
+Peripeteia Purple Plaid Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Plaid Skirt'''<br>''This 'peripeteia purple' colored skirt isn't a proper kilt, but you feel vaguely Scottish anyway.''<br>See ingame
+
+Red Gem Red Plaid Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Plaid Skirt'''<br>''This 'red gem red' colored skirt isn't a proper kilt, but you feel vaguely Scottish anyway.''<br>See ingame
+
+Butter Yellow Plaid Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Plaid Skirt'''<br>''This 'butter yellow' colored skirt isn't a proper kilt, but you feel vaguely Scottish anyway.''<br>See ingame
+
+Intellectual Blue Pleated Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Pleated Skirt'''<br>''A 'intellectual blue' colored skirt that's fun to twirl around in.''<br>See ingame
+
+Wooden Nickel Brown Pleated Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Pleated Skirt'''<br>''A 'wooden nickel brown' colored skirt that's fun to twirl around in.''<br>See ingame
+
+Jungle Green Pleated Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Pleated Skirt'''<br>''A 'jungle green' colored skirt that's fun to twirl around in.''<br>See ingame
+
+Wormgut Red Pleated Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Pleated Skirt'''<br>''A 'wormgut red' colored skirt that's fun to twirl around in.''<br>See ingame
+
+Flat Fish Tan Pleated Skirt Icon.png|'''<span style="color:#415078;">Classy</span><br>Pleated Skirt'''<br>''A 'flat fish tan' colored skirt that's fun to twirl around in.''<br>See ingame
+
+Tinkersmith's Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Tinkersmith's Boots'''<br>''Who says work shoes can't be comfortable and stylish at the same time?''<br>See ingame
+
+Trawler's Waders Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Trawler's Waders'''<br>''Keep your ankles dry at sea with these cuffed waders!''<br>See ingame
+
+Ambulation Apparatus Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Ambulation Apparatus'''<br>''You can't stop the march of progress.''<br>See ingame
+
+Farmspider Knee Pants Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Farmspider Knee Pants'''<br>''Made in the most practical color for young boys who like jumping in mud puddles.''<br>See ingame
+
+Hockey Pants Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Hockey Pants'''<br>''Ready for going out on the rink!''<br>See ingame
+
+Forest Guardian Green Jammie Pants Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Jammie Pants'''<br>''No striped pajama squid were harmed in the making of these 'forest guardian green' colored naptime pants.''<br>See ingame
+
+High pH Blue Jammie Pants Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Jammie Pants'''<br>''No striped pajama squid were harmed in the making of these 'high pH blue' colored naptime pants.''<br>See ingame
+
+Redbird Red Jammie Pants Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Jammie Pants'''<br>''No striped pajama squid were harmed in the making of these 'redbird red' colored naptime pants.''<br>See ingame
+
+Snail Mucus Purple Jammie Pants Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Jammie Pants'''<br>''No striped pajama squid were harmed in the making of these 'snail mucus purple' colored naptime pants.''<br>See ingame
+
+Bumbling Honey Orange Jammie Pants Icon.png|'''<span style="color:#68457C;">Spiffy</span><br>Jammie Pants'''<br>''No striped pajama squid were harmed in the making of these 'bumbling honey orange' colored naptime pants.''<br>See ingame
+
+Merchant Pants Icon.png|'''<span style="color:#68457C;">Inspired - Spiffy</span><br>Merchant Pants'''<br>''These slacks really say "Buy some torches!"''<br>See ingame
+
+Red Striped Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Red Striped Trousers'''<br>''Originally, barbers provided medical services like blood-letting; a fun little factoid that has nothing to do with these pants or their coloration.''<br>See ingame
+
+Strongman Leggings Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Strongman Leggings'''<br>''Form-fitted for flexing those leg muscles!''<br>See ingame
+
+Troutsers Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Troutsers'''<br>''Walk like a fish in these pants.''
+</gallery>
+</center>
+ Guest of Honor Pants 
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Fancy Finned Feet Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Fancy Finned Feet'''<br>''Shine up your dancing scales.''<br>See ingame
+Uniform Pants Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Uniform Pants'''<br>''These pants are freshly pressed to impress.''<br>See ingame
+Puffed Pantaloons Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Puffed Pantaloons'''<br>''Poofy pants have been the secret ingredient for many a fancy outfit.''<br>
+Haughty Hoofwear Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Haughty Hoofwear'''<br>''Dance and prance the night away.''<br>
+Leafy Loafers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Leafy Loafers'''<br>''Don't get caught without fancy footwear at your next forest formal.''<br>
+</gallery>
+</center>
+
+ The Survivor Pants 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Grimy Goblin Hoofsies Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Grimy Goblin Hoofsies'''<br>''Live in the wilderness long enough and you'll have a few tails to tell, too.''<br>See ingame
+</gallery>
+
+ The Triumphant Pants 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Shadow Stalks Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Shadow Stalks'''<br>''Sickly stalks, spreading their poison with every step.''<br>See ingame
+Jagged Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Jagged Legs'''<br>''Sharks have legs now. That's... fine.''<br>See ingame
+Jet Black Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Jet Black Boots'''<br>''The finest quality shoes for walking down a dark path.''<br>See ingame
+File:Cloven Shadow Hooves.png|'''<span style="color:#415078;">Woven - Classy</span><br>Cloven Shadow Hooves'''<br>''Impish feet that used to roam now call the shadow throne their home.''<br>See ingame
+File:Shadow Shorts.png|'''<span style="color:#415078;">Woven - Classy</span><br>Shadow Shorts'''<br>''Someone traded in their goodie-two-shoes for these shady sneakers and shorts.''<br>See ingame
+File:Shadow Trousers.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Shadow Trousers'''<br>''A pair of tasteful black pants.''<br>See ingame
+</gallery>
+
+ The Gladiator Pants 
+* These skins were introduced during the official The Forge event in 2017.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Forging Leggings Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Forging Leggings'''<br>''A pair of fur-trimmed leggings and a broad leather belt.''<br>See ingame
+Fighter's Pteruges Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Fighter's Pteruges'''<br>''A decorative leather skirt for a fiery fighter.''<br>See ingame
+Berserker's Belt Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Berserker's Belt'''<br>''Berserkers have no need of pants!''<br>See ingame
+Cast Iron Legs Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Cast Iron Legs'''<br>''This backplate was cast in the fires of The Forge.''<br>See ingame
+Brawler's Leggings Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Brawler's Leggings'''<br>''A pair of battle leggings with a studded leather belt.''<br>See ingame
+Alchemist's Robe Bottom Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Alchemist's Robe Bottom'''<br>''The preferred armor of the deadly alchemist.''<br>See ingame
+Battlemaster's Legguards Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Battlemaster's Legguards'''<br>''They'll never see your powerful kicks coming.''<br>See ingame
+Smelter's Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Smelter's Trousers'''<br>''Breathable trousers to withstand the sweltering heat of The Forge.''<br>See ingame
+</gallery>
+The Roseate Pants 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Sugar Rose Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Sugar Rose Legs'''<br>''A handful of rose petals hides away in each pocket, awaiting a dramatic moment to be tossed in the air.''<br>See ingame
+Hedgerose Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Hedgerose Legs'''<br>''The dark roots of the hedgerose reach deep into the fecund earth.''<br>See ingame
+Axolotl Flippers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Axolotl Flippers'''<br>''Rosy axolotl toesies.''<br>See ingame
+</gallery>
+
+ The Snowfallen Pants 
+* These skins were introduced during the official Winter's Feast event in 2017.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Hoarfrost Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Hoarfrost Trousers'''<br>''These worn slacks have seen many a chilly winter.''<br>See ingame
+Aged Frost Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Aged Frost Trousers'''<br>''An old, traditional pair of trousers in a 'monastral blue' hue.''<br>See ingame
+Sub-Zero Legs Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Sub-Zero Legs'''<br>''Built to resist even the bitterest cold.''<br>See ingame
+Ice Mogul Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Ice Mogul Trousers'''<br>''Walk around like you own the place (you do).''<br>See ingame
+Snowspider Slacks Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Snowspider Slacks'''<br>''A wintry pair of plaid trousers.''<br>See ingame
+Winter Soiree Pants Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Winter Soiree Pants'''<br>''These fancy pants are ready for some winter festivities.''<br>See ingame
+Reindeer Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Reindeer Legs'''<br>''If you follow mysterious hoofprints in the snow, you might find something other than a reindeer.''<br>See ingame
+Snowroot Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Snowroot Boots'''<br>''Leaf your footprints in the freshly-fallen snow.''<br>See ingame
+Winter Rabbit Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Winter Rabbit Legs'''<br>''These fluffy bunny legs are hoping to hop someplace warm.''<br>See ingame
+Snow Pants and Boots.png|'''<span style="color:#415078;">Woven - Classy</span><br>Snow Pants and Boots'''<br>''Practical snow pants and boots to keep young adventurers warm and dry.''<br>See ingame
+</gallery>
+
+ The Verdant Pants 
+* These skins were introduced during the official Year of the Varg event in 2018.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Botanist's Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Botanist's Trousers'''<br>''The color helps one blend in, to better observe the local flora and fauna.''<br>See ingame
+Orchardist's Pants Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Orchardist's Pants'''<br>''These old trousers are as traditional as they are uncomfortable.''<br>See ingame
+Dryad's Leggings Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Dryad's Leggings'''<br>''These leggings are as breezy as the trees in spring!''<br>See ingame
+Grove Sentinel Leggings Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Grove Sentinel Leggings'''<br>''Too many snags on piercing thorns and grabbing branches have left this kilt in tatters.''<br>See ingame
+Gardening Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Gardening Trousers'''<br>''These old trousers have seen many an hour of hard labor.''<br>See ingame
+Wood Imp Haunches Icon.png|'''<span style="color:#415078;">Classy</span><br>Wood Imp Haunches'''<br>''Don't be alarmed by the cloven hooves.''<br>See ingame
+Tree Spirit Legs Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Tree Spirit Legs'''<br>''These legs have a real spring in their step.''<br>
+Leafy Seadragon Tail Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Leafy Seadragon Tail'''<br>''Many an ill-fated swimmer has mistaken the seadragon's tail for a lovely bit of underwater foliage.''<br>
+Adventuring Trousers Icon.png|'''<span style="color:#415078;">Classy</span><br>Adventuring Trousers'''<br>''The best part is they'll hide both mud stains and grass stains!''<br>See ingame
+Naturalist Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Naturalist Trousers'''<br>''These pants have withstood dirt and prickly plantlife time and time again.''<br>
+</gallery>
+
+ The Victorian Pants 
+* These skins were introduced during the official The Gorge event in 2018.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Pugilist's Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Pugilist's Trousers'''<br>''Just pull them on and jump in the ring!''<br>See ingame
+Diving Suit Bottom Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Diving Suit Bottom'''<br>''The bottom of this diving suit is just for show. It doesn't keep out water anymore.''<br>See ingame
+Trader's Leggings Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Trader's Leggings'''<br>''Comes with shin guards to ward off rabid beavers. (Note: Useless against all other animals)''<br>See ingame
+Aristocrat's Fine Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Aristocrat's Fine Trousers'''<br>''Buckle up for a night on the town.''<br>See ingame
+Tragedienne Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Tragedienne Trousers'''<br>''These pants allow freedom of movement and complete mobility for an incredible performance.''<br>See ingame
+Blacksmith's Pants Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Blacksmith's Pants'''<br>''If the smithy floor is covered in hay, you never know when you might step on a nail.''<br>See ingame
+Naval Uniform Pants Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Naval Uniform Pants'''<br>''Never a stain on them, even after long hours cooking in a rocky galley.''<br>See ingame
+Grotesque Limbs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Grotesque Limbs'''<br>''The stonework is so lifelike, you could almost swear you saw them move...''<br>See ingame
+Cabriole Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Cabriole Legs'''<br>''Expert craftsmanship has breathed life into this pair of wooden legs.''<br>See ingame
+Cloven Kid Hooves Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Cloven Kid Hooves'''<br>''A pair of sharp little hooves for indignant stamping.''<br>See ingame
+Paperboy Trousers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Paperboy Trousers'''<br>''You'll need a sturdy pair of shoes if you want to keep up with the news.''<br>See ingame
+</gallery>
+
+ Hallowed Nights Pants 
+* These skins were introduced during the official Hallowed Nights event in 2019 and 2020.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Torn Wolfman Trousers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Torn Wolfman Trousers'''<br>''The perfect pants for a hairy situation.''<br>See ingame
+Bewitching Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Bewitching Boots'''<br>''They do pinch the toes a bit.''<br>See ingame
+Bohemian Bellbottoms Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Bohemian Bellbottoms'''<br>''These swishy pants will make you want to cut a rug instead of a tree!''<br>See ingame
+Vampiric Breeches Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Vampiric Breeches'''<br>''Why did these ever go out of style?''<br>See ingame
+Stitched Trousers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Stitched Trousers'''<br>''Winona was never the type to throw out a perfectly good pair of pants.''<br>See ingame
+Candy-Striped Pants Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Candy-Striped Pants'''<br>''The striped belt adds a little flavor.''<br>See ingame
+Draconic Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Draconic Legs'''<br>''Another creature who thinks pants are overrated.''<br>See ingame
+Twisted Vines Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Twisted Vines'''<br>''Some strange magic has caused these vines to twist into rather leg-like shapes.''<br>See ingame
+Spooky Striped Pants Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Spooky Striped Pants'''<br>''A frightfully fine pair of striped trousers.''<br>See ingame
+</gallery>
+ The Magmatic Pants 
+* These skins were introduced during the official The Forge event in 2018.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Obsidian's Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Obsidian's Legs'''<br>''Rock out with these rock hard boots.''<br>See ingame
+Pyrestarter's Socks Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Pyrestarter's Socks'''<br>''Made for dancing on firey graves.''<br>See ingame
+Inferno's Anklets Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Inferno's Anklets'''<br>''Wolfgang strong. Wolfgang need no foot protection.''<br>See ingame
+Hot Rod's Pants Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Hot Rod's Pants'''<br>''These boots are on fire.''<br>See ingame
+Fissure's Shoes Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Fissure's Shoes'''<br>''Stomp out the fires in your enemies' belly.''<br>See ingame
+Surtr's Leggings Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Surtr's Leggings'''<br>''Fly fleet footed to the end of the world.''<br>See ingame
+Welder's Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Welder's Boots'''<br>''Protection for when the sparks fly in the arena.''<br>See ingame
+</gallery>
+ The Contender Pants 
+* This skin was introduced during the official Year of the Pig King event in 2019.
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Fixer's Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Fixer's Boots'''<br>''Don these boots to add some kicks to your kicks.''<br>See ingame
+</gallery>
+
+ The Merrymaker Pants 
+* These skins were introduced during the official Winter's Feast event in 2019, 2021 and 2023.
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Figgy Plaiding Trousers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Figgy Plaiding Trousers'''<br>''Made with a little extra stretch for dancing and feasting.''<br>See ingame
+Woodcarved Legs Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Woodcarved Legs'''<br>''Wooden winter legs for a festive automaton.''<br>See ingame
+Evergreen Skirt Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Evergreen Skirt'''<br>''A warm plaid skirt in a seasonally appropriate pine green.''<br>See ingame
+Winter Warden Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Winter Warden Boots'''<br>''As his boots crunch through the unsullied snow, he leaves behind the only evidence of his passing; a trail of steady, methodical footprints.''<br>See ingame
+Jolly Elf Tights Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Jolly Elf Tights'''<br>''No jolly elf outfit is complete without them.''<br>See ingame
+Homebody House Slippers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Homebody House Slippers'''<br>''Cozy slippers for someone with no interest in festivities and frivolity.''<br>See ingame
+Caroler's Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Caroler's Boots'''<br>''Few things are more satisfying that the sound of fresh snow crunching beneath your feet.''<br>See ingame
+Poinsettia Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Poinsettia Legs'''<br>''Leafy boots to warm your roots.''<br>See ingame
+Sugarplum Slippers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Sugarplum Slippers'''<br>''A pair of dance slippers for your tippy toes.''<br>See ingame
+Tree Trimming Trousers Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Tree Trimming Trousers'''<br>''Decorate your Winter's Feast tree in style.''
+Toymaker's Clogs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Toymaker's Clogs'''<br>''A cozy pair of clogs to keep your feet warm through long nights in the workshop.''<br>See ingame
+</gallery>
+</center>
+
+ The Swashbuckler Pants 
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Shipwright's Trousers Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Shipwright's Trousers'''<br>''It's great to have some ship carpentry experience under your belt. Pants aren't bad either.''<br>See ingame
+Mariner's Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Mariner's Boots'''<br>''Fancy boots tipped with ill-gotten gold.''<br>See ingame
+Captain's Buckled Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Captain's Buckled Boots'''<br>''Nothing helps one get their sea legs like a fine pair of pirate boots.''<br>See ingame
+Helmswoman's Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Helmswoman's Boots'''<br>''These sturdy boots won't be taking on water anytime soon.''<br>See ingame
+Pirate Pantaloons Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Pirate Pantaloons'''<br>''These pants have been weathered by many days at sea.''<br>See ingame
+Sea-Frayed Pants Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Sea-Frayed Pants'''<br>''These trousers have seen more than their fair share of seafaring skirmishes.''<br>See ingame
+Deck Swabster Tail Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Deck Swabster Tail'''<br>''Most pirates have colorful tales, this one has a colorful tail.''<br>See ingame
+</gallery>
+ The Moonbound Pants 
+<center>
+<gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Star Strider Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Star Strider Boots'''<br>''Strut your science-y stuff across the stars.''<br>See ingame
+Lunar Trek-o-tronics Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Lunar Trek-o-tronics'''<br>''Engineered for easy traversal of the lunar landscape.''<br>See ingame
+Mutated Spider Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Mutated Spider Legs'''<br>''A thick layer of fluff to insulate you against the cold lunar landscape.''<br>See ingame
+Gold-Capped Leggings Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Gold-Capped Leggings'''<br>''These gilded lunar leggings are sure to make you stand out.''
+Lune Root Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Lune Root Legs'''<br>''You were never really the down-to-earth type, anyway.''<br>See ingame
+Lunar Scout Boots Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Lunar Scout Boots'''<br>''Boots to keep you sure-footed, even in zero-gravity.''<br>See ingame
+File:Moon Warrior Boots.png| '''<span style="color:#68457C;">Woven - Spiffy</span><br>Moon Warrior Boots'''<br>''These boots have been polished to a brilliant gleam.''<br>See ingame
+File:Moonglass Heels.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Moonglass Heels'''<br>''They'll have you looking dangerously sharp.''<br>See ingame
+File:Lightweight Leg Coverings.png|'''<span style="color:#415078;">Woven - Classy</span><br>Lightweight Leg Coverings'''<br>''Complete with crystalline knee guards.''<br>See ingame
+</gallery>
+</center>
+
+ The Masquerader Pants 
+<center><gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Attractive Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Attractive Boots'''<br>''These boots will send heads spinning like electrons around a nucleus!''<br>
+Fine Huntsman Boots Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Fine Huntsman Boots'''<br>''The wearer of these boots is on the hunt for the punch bowl.''<br>See ingame
+Fancy Pants Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Fancy Pants'''<br>''These purple pants were made to dance.''<br>See ingame
+Dark Leg Wraps Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Dark Leg Wraps'''<br>''Wrapped up, like the wearer's stage career.''<br>
+Extravagant Pants Icon.png|'''<span style="color:#68457C;">Woven - Spiffy</span><br>Extravagant Pants'''<br>''These cream and pistachio striped pants are a feast for the eyes.''<br>See ingame
+Ragnarok Reveler Leggings Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Ragnarok Reveler Leggings'''<br>''Official dance pants.''<br>
+Clawed Feet Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Clawed Feet'''<br>''This guest is particularly light on their feet.''<br>
+Evening Star Booties Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Evening Star Booties'''<br>''Cut a rug like it’s the fabric of the space-time continuum.''<br>
+</gallery></center>
+
+ Ancient Collection 
+<center><gallery widths="96" captionalign="center" position="center" hideaddbutton="true">
+Lunar Mushtree Legs Icon.png|'''<span style="color:#415078;">Woven - Classy</span><br>Lunar Mushtree Legs'''<br>''After setting foot on this strange new world, they're ready to lay down roots.''<br>
+</gallery>
+</center>

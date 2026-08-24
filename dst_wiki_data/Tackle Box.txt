@@ -1,0 +1,54 @@
+# Tackle Box
+
+|tier_text =  lvl. 3
+|stack = Does not stack
+|perk = 6 storage slots for Lures and Floats.
+|drops = &times;2 &times;1 ()
+|dst = 1
+|spawnCode = "tacklecontainer"
+}}
+
+The '''Tackle Box''' is an Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is obtained by exchanging 3 Empty Bottles with the Crabby Hermit at level 3 of friendship.
+
+The Tackle Box can contain up to 6 stacks of Floats or Lures (this includes Twigs, Berries, Seeds, Rot, Bent Spork, Hardened Rubber Bung). It can be carried in the inventory and opened directly from there when standing still.
+
+It can be deconstructed using a Deconstruction Staff for 2 Cookie Cutter Shell and 1 Rope.
+
+
+Spectackler Box
+
+|tier_text =  lvl. 9
+|stack = Does not stack
+|perk = 15 storage slots for Lures and Floats.
+|drops = &times;3 &times;2 ()
+|dst = 1
+|spawnCode = "supertacklecontainer"
+}}
+
+The '''Spectackler Box''' is an Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is obtained by exchanging 6 Empty Bottles with the Crabby Hermit at level 9 of friendship.
+
+The Spectackler Box can contain up to 15 stacks of Floats or Lures (this includes Twigs, Berries, Seeds, Rot, Bent Spork, Hardened Rubber Bung). It can be carried in the inventory and opened directly from there when standing still.
+
+It can be deconstructed using a Deconstruction Staff for 3 Cookie Cutter Shell and 2 Rope.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Shellacked Spectackler Box Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Shellacked Spectackler Box'''<br>''An excellent shellection.''<br>See ingame
+</gallery>
+
+  Trivia 
+
+* The Tackle Box and the Spectackler Box were introduced in the ''She Sells Sea Shells'' update.
+* Before the ''Scrappy Scavengers'' update, the Tackle Box and Spectackler Box were dropped on the floor when opening them from the inventory.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+File:RWP 278 Hermit Home Concept Art.png|Tackle Box concept art from ''Rhymes With Play'' #278.
+</gallery>
+
+
+__NOTOC__
+vi:Tackle Box

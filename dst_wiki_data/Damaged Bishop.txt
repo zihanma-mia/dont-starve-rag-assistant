@@ -1,0 +1,106 @@
+# Damaged Bishop
+
+(60%) (50%) (Damaged)
+|spawnFrom = 
+|spawnCode = "bishop_nightmare"
+}}
+
+The '''Damaged Bishop''' is a battered version of the regular Clockwork Bishop which occurs naturally in the Ruins, but also has a chance of spawning from Broken Clockworks when they are destroyed. It has the same base stats as the standard bishop and drops 1 Purple Gem, with a chance of also dropping Nightmare Fuel and/or Thulecite Fragments.
+
+The player can spawn an allied Damaged Bishop (or any other chess piece) by using 3 Gears to repair a pile of Broken Clockworks. They fight most mobs within the caves, and can even fight other damaged clockworks - although famously this doesn't always work. These can be very powerful allies while in the Ruins, however if a player already has Rock Lobsters with them, it may be more worthwhile simply hammering the Broken Clockworks.
+
+Damaged Bishops may be hostile towards other followers such as Hutch, while remaining friendly towards the player. Popular methods of killing these Damaged Clockwork Bishops is to run around wildly with speed buffing items (such as the Walking Cane or Magiluminescence), and get the Damaged Rooks to accidentally damage the Bishops (seeing as Rooks do 200 damage to non-player mobs).
+
+  Hunting 
+
+The Bishop is a moderately strong ranged mob, usually very accurate, so it is recommended to be armored and armed for a battle with one. It is possible to dodge the Bishop's lighting bolts if the player is quick enough. Suddenly running to one side just as the Bishop is about to attack will usually leave the player unharmed by the lighting bolt, although the bolt does have a small area effect.
+
+Some players opt to tank the damage, by wearing armor and repeatedly hitting the Damaged Clockwork Bishop until death; and while this is easier than kiting it, damage will be taken, so healing items are recommended.
+
+Below is the number of hits it takes with each weapon to kill Damaged Clockwork Bishops when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+! sab="480" |
+! sab="481" |
+! sab="483" |
+! sab="483" |
+! sab="482" | 
+
+ 
+
+ 
+! sab="484" |
+! sab="487" |
+! sab="488" |
+! sab="489" |
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''71'''
+| sab="506" |'''23'''
+| sab="509" |'''18'''
+| sab="512" |'''12'''
+| sab="515" |'''10'''
+| sab="518" |'''9'''
+| sab="521" |'''8'''
+| sab="524" |'''6-11'''
+| sab="524" |'''5 or 7'''
+| sab="524" |'''6'''
+| sab="527" |'''5'''
+| sab="530" |'''3'''
+| sab="533" |'''2'''
+| sab="536" |'''1'''
+|-
+!
+No. of hits for<br />
+|'''213'''
+|'''69'''
+|'''54'''
+|'''36'''
+|'''30'''
+|'''27'''
+|'''24'''
+|'''18-33'''
+|'''15 or 21'''
+|'''18'''
+|'''15'''
+|'''9'''
+|'''6'''
+|'''-'''
+|}
+
+  Trivia 
+
+* The Damaged Bishop was added in ''The Stuff Of Nightmares'' update.
+* It's the only clockwork that doesn't drop gears.
+
+  Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Bishop Knight Guardian.jpg|Damaged Bishop found guarding a broken Ancient Pseudoscience Station in the Ruins.
+Friendly Bishop.jpg|A friendly Damaged Bishop freshly spawned from Broken Clockworks using Gears.
+Friendly Clockworks.jpg|A friendly Damaged Bishop following the player, along with other friendly Damaged Knights.
+Friendly Attack.jpg|Friendly Damaged Bishop attacking a Tentapillar for the player.
+A Moderately Friendly Update.jpg|Damaged Bishop, along with a Damaged Knight and Damaged Rook, in ''A Moderately Friendly Update'' artwork.
+</gallery>
+
+
+Category:Monsters
+Category:Clockwork Monsters
+Category:Hostile Creatures
+Category:Followers
+Category:Ruins Creatures
+vi:Damaged Bishop

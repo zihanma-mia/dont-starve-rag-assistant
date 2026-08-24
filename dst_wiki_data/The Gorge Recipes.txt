@@ -1,0 +1,671 @@
+# The Gorge Recipes
+
+The Gorge event offers a total of seventy cooking recipes, each fulfilling different cravings and cooked in different cooking stations. The cravings are Snack, Bread, Vegetable, Soup, Fish, Meat, Cheese, Pasta, and Dessert. The available stations are Cookpot, Oven (Small Casserole Dish), Grill, Large Cookpot, Large Oven (Large Casserole Dish), and Large Grill. The smaller stations can be bought from Mumsy using Old Coins, while the large stations are bought from Pipton in the Sugarwood Memorial Park area. Cooked meals need to be offered at the Altar of Gnaw.
+
+ Recipes 
+Each recipe satisfies certain cravings more than others. These cravings will be marked in ''italic'' text, and are the only ones that give the reward listed. Other cravings will provide reduced rewards.
+
+All Cravings
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | #
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | Satisfies<br>Craving
+! rowspan="2" scope="col" | Cooking<br>Station
+! rowspan="2" scope="col" | Offering<br>Rewards
+! rowspan="2" scope="col" | Silver Offering Rewards
+! rowspan="2" scope="col" | Recipe
+|-
+|1||48px||Loaf of Bread||''Snack'',<br>Bread||40px|link=Small Casserole Dish<br>Small Casserole Dish||6&times;32px||1&times;32px<br>2&times;32px||32px&times;3
+|-
+|2||48px||Potato Chips||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||6&times;32px||1&times;32px<br>2&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|3||48px||Vegetable Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||8&times;32px||1&times;32px<br>4&times;32px||32px&times;2<br>(Any different vegetables)<br>32px&times;1<br>(Any vegetable)
+|-
+|4||48px||Jelly Sandwich||''Snack'',<br>Bread||40px|link=Small Grill<br>Grill||8&times;32px||1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|5||48px||Fish Stew||''Fish'',<br>Soup||40px|link=Cookpot<br>Cookpot||8&times;32px||1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;2<br>(Any Vegetable or 32px)
+|-
+|6||48px||Turnip Cake||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||8&times;32px||1&times;32px<br>4&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px )
+|-
+|7||48px||Potato Pancakes||''Snack'',<br>Vegetable||40px|link=Small Grill<br>Grill||8&times;32px||1&times;32px<br>4&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|8||48px||Potato Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|9||48px||Fishball Skewers||''Snack'',<br>Fish||40px|link=Small Grill<br>Grill||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(Any vegetable or 32px)
+|-
+|10||48px||Meatballs||''Snack'',<br>Meat||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;2<br>(32px, any vegetable)
+|-
+|11||48px||Meat Skewers||''Snack'',<br>Meat||40px|link=Small Grill<br>Grill||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1
+|-
+|12||48px||Stone Soup||''Snack'',<br>Soup||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>Any vegetable&times;1<br>32px&times;1<br>(32px, a different vegetable)
+|-
+|13||48px||Croquette||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(Any vegetable)
+|-
+|14||48px||Roast Vegetables||Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish<br>40px|link=Small Grill<br>Grill||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>(Any different vegetables)<br>32px&times;1<br>(Any vegetable)
+|-
+|15||48px||Meatloaf||Meat||40px|link=Small Casserole Dish<br>Small Casserole Dish||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;2
+(Except
+32x32px, 32x32px)
+|
+|-
+|16||48px||Carrot Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px)
+|-
+|17||48px||Fish Pie||Fish||40px|link=Small Casserole Dish<br>Small Casserole Dish||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,32px,32px,32px)
+|-
+|18||48px||Fish and Chips||Fish||40px|link=Small Casserole Dish<br>Small Casserole Dish||12&times;32px||2&times;32px<br>3&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|19||48px||Meat Pie||Meat||40px|link=Small Casserole Dish<br>Small Casserole Dish||12&times;32px||2&times;32px<br>3&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, any vegetable)
+|-
+|20||48px||Sliders||''Snack'',<br>Bread,<br>Meat||40px|link=Small Grill<br>Grill||12&times;32px||2&times;32px<br>3&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px, any vegetable ''except'' 32px,32px,32px) 
+|-
+|21||48px||Fist Full of Jam||''Dessert'',<br>Snack||40px|link=Cookpot<br>Cookpot||1&times;32px||1&times;32px<br>2&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|22||48px||Jelly Roll||Dessert||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>2&times;32px||1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;2
+|-
+|23||48px||Carrot Cake||Dessert||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>6&times;32px||2&times;32px<br>3&times;32px||32px&times;1<br>32px&times;2
+|-
+|24||48px||Garlic Mashed Potatoes||''Snack'',<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>6&times;32px||1&times;32px<br>3&times;32px||32px&times;1<br>32px&times;2
+|-
+|25||48px||Garlic Bread||''Snack'',<br>Bread||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>6&times;32px||1&times;32px<br>3&times;32px||32px&times;2<br>32px&times;1
+|-
+|26||48px||Tomato Soup||''Soup'',<br>''Snack'',<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>6&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px)
+|-
+|27||48px||Sausage||''Snack'',<br>Meat||40px|link=Small Grill<br>Grill||1&times;32px<br>8&times;32px||1&times;32px<br>6&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, any Vegetable)
+|-
+|28||48px||Candied Fish||''Snack'',<br>Fish||40px|link=Small Casserole Dish<br>Small Casserole Dish||2&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|29||48px||Stuffed Mushroom||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||2&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|30||48px||Ratatouille||Vegetable||40px|link=Large Casserole Dish<br>Large Casserole Dish||2&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;1<br>32px&times;3<br>(32px,32px,32px,32px,32px, no duplicates)
+|-
+|31||48px||Bruschetta||''Snack'',<br>''Vegetable'',<br>Bread||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, 32px, 32px)<br>32px&times;1<br>(32px, 32px)
+|-
+|32||48px||Meat Stew||''Soup''<br>,Meat||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;2<br>32px&times;1<br>(32px,any vegetable)<br>32px&times;1<br>(32px,32px, any vegetable)
+|-
+|33||48px||Hamburger||''Meat'',<br>Bread||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)<br>32px&times;1<br>(32px,32px, any vegetable)
+|-
+|34||48px||Fish Burger||''Fish'',<br>Bread||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px, any vegetable)<br>32px&times;1<br>(32px,32px,32px any vegetable)
+|-
+|35||48px||Mushroom Burger||''Bread'',<br>Vegetable||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)<br>32px&times;1<br>(32px,32px,32px)
+|-
+|36||48px||Fish Steak||Fish||40px|link=Large Grill<br>Large Grill||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|37||48px||Curry||''Meat'',<br>Soup||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;2<br>32px&times;1<br>(Any vegetable)
+|-
+|38||48px||Spaghetti and Meatball||''Pasta'',<br>Meat||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,32px)
+|-
+|39||48px||Lasagna||''Pasta'',<br>Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,32px)
+|-
+|40||48px||Poached Fish||Fish||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(Any vegetable)
+|-
+|41||48px||Shepherds Pie||Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px)<br>32px&times;1<br>(32px, 32px)
+|-
+|42||48px||Candy||Dessert||40px|link=Cookpot<br>Cookpot||1&times;32px<br>2&times;32px||1&times;32px<br>6&times;32px||32px&times;3
+|-
+|43||48px||Bread Pudding||Dessert||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;2<br>32px&times;1
+|-
+|44||48px||Waffles||Dessert||40px|link=Small Grill<br>Grill||1&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;2<br>32px&times;1
+|-
+|45||48px||Berry Tart||Dessert||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|46||48px||Macaroni and Cheese||''Pasta'',<br>Cheese||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|47||48px||Bagel and Fish||''Bread'',<br>Fish,<br>Snack||40px|link=Large Grill<br>Large Grill||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|48||48px||Grilled Cheese||''Snack'',<br>Bread,<br>Cheese||40px|link=Small Grill<br>Grill||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|49||48px||Cream of Mushroom||''Snack'',<br>''Soup'',<br>Cheese,<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|50||48px||Pierogies||''Cheese'',<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>1&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|51||48px||Manicotti||''Cheese'',<br>Pasta||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,) 
+|-
+|52||48px||Cheeseburger||''Cheese'',<br>Bread,<br>Meat||40px|link=Large Grill<br>Large Grill
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px, any Vegetable)
+|-
+|53||48px||Creamy Fettuccine||Pasta||40px|link=Large Cookpot<br>Large Cookpot
+|1&times;32px<br>1&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;2<br>32px&times;1
+|-
+|54||48px||Onion Soup||''Soup'',<br>Snack,<br>Vegetable||40px|link=Large Cookpot<br>Large Cookpot
+|1&times;32px<br>1&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;2
+|-
+|55||48px||Breaded Cutlet||Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>1&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;2<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|56||48px||Creamy Fish||Fish||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>1&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px)
+|-
+|57||48px||Pizza||''Meat'',<br>Cheese||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>5&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|58||48px||Pot Roast||Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>(32px,any vegetable)<br>32px&times;1<br>(any vegetable)<br>32px&times;1<br>(32px,32px)
+|-
+|59||48px||Crab Cake||Snack||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>5&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)<br>32px&times;1<br>(32px,32px,32px)
+|-
+|60||48px||Steak Frites||Meat||40px|link=Large Grill<br>Large Grill
+|2&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>2&times;32px
+|32px&times;1<br>32px&times;1
+32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|61||48px||Shooter Sandwich||''Meat'',<br>Bread||40px|link=Large Grill<br>Large Grill
+|2&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>2&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px)<br>32px&times;1<br>(32px,32px) 
+|-
+|62||48px||Bacon Wrapped Meat||Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>4&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)<br>32px&times;1<br>(32px,32px,32px) 
+|-
+|63||48px||Crab Roll||Bread||40px|link=Large Grill<br>Large Grill
+|2&times;32px<br>1&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>7&times;32px
+|32px&times;1<br>32px&times;1<br>32x32px&times;1<br>32x32px&times;1<br>(any vegetable) 
+|-
+|64||48px||Meat Wellington||Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>1&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>7&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, 32px,32px)<br>32px&times;1<br>(32px, 32px,32px)<br>(no duplicate of previous ingredient) 
+|-
+|65||48px||Crab Ravioli||''Cheese'',<br>Pasta||40px|link=Large Cookpot<br>Large Cookpot
+|2&times;32px<br>1&times;32px<br>6&times;32px
+|1&times;32px<br>2&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px)
+|-
+|66||48px||Caramel Cube||Dessert||40px|link=Cookpot<br>Cookpot
+|1&times;32px<br>2&times;32px
+|1&times;32px<br>7&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|67||48px||Scone||''Dessert'',<br>Bread||40px|link=Large Grill<br>Large Grill
+|1&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>4&times;32px
+|32px&times;2<br>32px&times;1<br>32px&times;1
+|-
+|68||48px||Trifle||Dessert||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|32px&times;2<br>32px&times;1<br>32px&times;1
+|-
+|69||48px||Cheesecake||''Dessert'',<br>Cheese||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>1&times;32px<br>2&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;2<br>32px&times;1
+|-
+|70||48px||Syrup||None||40px<br>Syrup Pot||None||None||32px&times;3
+|}
+Snack
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | #
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | Satisfies<br>Craving
+! rowspan="2" scope="col" | Cooking<br>Station
+! rowspan="2" scope="col" | Offering<br>Rewards
+! rowspan="2" scope="col" | Silver Offering Rewards
+! rowspan="2" scope="col" | Recipe
+|-
+|1||48px||Loaf of Bread||''Snack'',<br>Bread||40px|link=Small Casserole Dish<br>Small Casserole Dish||6&times;32px||1&times;32px<br>2&times;32px||32px&times;3
+|-
+|2||48px||Potato Chips||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||6&times;32px||1&times;32px<br>2&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|3||48px||Vegetable Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||8&times;32px||1&times;32px<br>4&times;32px||32px&times;2<br>(Any different vegetables)<br>32px&times;1<br>(Any vegetable)
+|-
+|4||48px||Jelly Sandwich||''Snack'',<br>Bread||40px|link=Small Grill<br>Grill||8&times;32px||1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|6||48px||Turnip Cake||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||8&times;32px||1&times;32px<br>4&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px )
+|-
+|7||48px||Potato Pancakes||''Snack'',<br>Vegetable||40px|link=Small Grill<br>Grill||8&times;32px||1&times;32px<br>4&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|8||48px||Potato Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|9||48px||Fishball Skewers||''Snack'',<br>Fish||40px|link=Small Grill<br>Grill||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(Any vegetable or 32px)
+|-
+|10||48px||Meatballs||''Snack'',<br>Meat||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;2<br>(32px, any vegetable)
+|-
+|11||48px||Meat Skewers||''Snack'',<br>Meat||40px|link=Small Grill<br>Grill||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1
+|-
+|12||48px||Stone Soup||''Snack'',<br>Soup||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>Any vegetable&times;1<br>32px&times;1<br>(32px, a different vegetable)
+|-
+|13||48px||Croquette||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(Any vegetable)
+|-
+|16||48px||Carrot Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px)
+|-
+|20||48px||Sliders||''Snack'',<br>Bread,<br>Meat||40px|link=Small Grill<br>Grill||12&times;32px||2&times;32px<br>3&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px, any vegetable ''except'' 32px,32px) 
+|-
+|21||48px||Fist Full of Jam||''Dessert'',<br>Snack||40px|link=Cookpot<br>Cookpot||1&times;32px||1&times;32px<br>2&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|24||48px||Garlic Mashed Potatoes||''Snack'',<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>6&times;32px||1&times;32px<br>3&times;32px||32px&times;1<br>32px&times;2
+|-
+|25||48px||Garlic Bread||''Snack'',<br>Bread||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>6&times;32px||1&times;32px<br>3&times;32px||32px&times;2<br>32px&times;1
+|-
+|26||48px||Tomato Soup||''Soup'',<br>''Snack'',<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>6&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px)
+|-
+|27||48px||Sausage||''Snack'',<br>Meat||40px|link=Small Grill<br>Grill||1&times;32px<br>8&times;32px||1&times;32px<br>6&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, any Vegetable)
+|-
+|28||48px||Candied Fish||''Snack'',<br>Fish||40px|link=Small Casserole Dish<br>Small Casserole Dish||2&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|29||48px||Stuffed Mushroom||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||2&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|31||48px||Bruschetta||''Snack'',<br>''Vegetable'',<br>Bread||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, 32px, 32px)<br>32px&times;1<br>(32px, 32px)
+|-
+|47||48px||Bagel and Fish||''Bread'',<br>Fish,<br>Snack||40px|link=Large Grill<br>Large Grill||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|48||48px||Grilled Cheese||''Snack'',<br>Bread,<br>Cheese||40px|link=Small Grill<br>Grill||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|49||48px||Cream of Mushroom||''Snack'',<br>''Soup'',<br>Cheese,<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|54||48px||Onion Soup||''Soup'',<br>Snack,<br>Vegetable||40px|link=Large Cookpot<br>Large Cookpot
+|1&times;32px<br>1&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;2
+|-
+|59||48px||Crab Cake||Snack||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>5&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)<br>32px&times;1<br>(32px,32px,32px)
+|}
+Vegetable
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | #
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | Satisfies<br>Craving
+! rowspan="2" scope="col" | Cooking<br>Station
+! rowspan="2" scope="col" | Offering<br>Rewards
+! rowspan="2" scope="col" | Silver Offering Rewards
+! rowspan="2" scope="col" | Recipe
+|-
+|2||48px||Potato Chips||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||6&times;32px||1&times;32px<br>2&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|3||48px||Vegetable Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||8&times;32px||1&times;32px<br>4&times;32px||32px&times;2<br>(Any different vegetables)<br>32px&times;1<br>(Any vegetable)
+|-
+|6||48px||Turnip Cake||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||8&times;32px||1&times;32px<br>4&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px )
+|-
+|7||48px||Potato Pancakes||''Snack'',<br>Vegetable||40px|link=Small Grill<br>Grill||8&times;32px||1&times;32px<br>4&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|8||48px||Potato Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|13||48px||Croquette||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(Any vegetable except 32px)
+|-
+|14||48px||Roast Vegetables||Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish<br>40px|link=Small Grill<br>Grill||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>(Any different vegetables except 32px)<br>32px&times;1<br>(Any vegetable except 32px)
+|-
+|16||48px||Carrot Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px)
+|-
+|24||48px||Garlic Mashed Potatoes||''Snack'',<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>6&times;32px||1&times;32px<br>3&times;32px||32px&times;1<br>32px&times;2
+|-
+|26||48px||Tomato Soup||''Soup'',<br>''Snack'',<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>6&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px)
+|-
+|29||48px||Stuffed Mushroom||''Snack'',<br>Vegetable||40px|link=Small Casserole Dish<br>Small Casserole Dish||2&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|30||48px||Ratatouille||Vegetable||40px|link=Large Casserole Dish<br>Large Casserole Dish||2&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;1<br>32px&times;3<br>(32px,32px,32px,32px,32px, no duplicates)
+|-
+|31||48px||Bruschetta||''Snack'',<br>''Vegetable'',<br>Bread||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, 32px, 32px)<br>32px&times;1<br>(32px, 32px)
+|-
+|35||48px||Mushroom Burger||''Bread'',<br>Vegetable||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)<br>32px&times;1<br>(32px,32px,32px)
+|-
+|49||48px||Cream of Mushroom||''Snack'',<br>''Soup'',<br>Cheese,<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|50||48px||Pierogies||''Cheese'',<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>1&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|54||48px||Onion Soup||''Soup'',<br>Snack,<br>Vegetable||40px|link=Large Cookpot<br>Large Cookpot
+|1&times;32px<br>1&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;2
+|}
+Bread
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | #
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | Satisfies<br>Craving
+! rowspan="2" scope="col" | Cooking<br>Station
+! rowspan="2" scope="col" | Offering<br>Rewards
+! rowspan="2" scope="col" | Silver Offering Rewards
+! rowspan="2" scope="col" | Recipe
+|-
+|1||48px||Loaf of Bread||''Snack'',<br>Bread||40px|link=Small Casserole Dish<br>Small Casserole Dish||6&times;32px||1&times;32px<br>2&times;32px||32px&times;3
+|-
+|4||48px||Jelly Sandwich||''Snack'',<br>Bread||40px|link=Small Grill<br>Grill||8&times;32px||1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|20||48px||Sliders||''Snack'',<br>Bread,<br>Meat||40px|link=Small Grill<br>Grill||12&times;32px||2&times;32px<br>3&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px, any vegetable ''except'' 32px,32px) 
+|-
+|25||48px||Garlic Bread||''Snack'',<br>Bread||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>6&times;32px||1&times;32px<br>3&times;32px||32px&times;2<br>32px&times;1
+|-
+|31||48px||Bruschetta||''Snack'',<br>''Vegetable'',<br>Bread||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, 32px, 32px)<br>32px&times;1<br>(32px, 32px)
+|-
+|33||48px||Hamburger||''Meat'',<br>Bread||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)<br>32px&times;1<br>(32px,32px, any vegetable)
+|-
+|34||48px||Fish Burger||''Fish'',<br>Bread||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px, any vegetable)<br>32px&times;1<br>(32px,32px,32px any vegetable)
+|-
+|35||48px||Mushroom Burger||''Bread'',<br>Vegetable||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)<br>32px&times;1<br>(32px,32px,32px)
+|-
+|47||48px||Bagel and Fish||''Bread'',<br>Fish,<br>Snack||40px|link=Large Grill<br>Large Grill||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|48||48px||Grilled Cheese||''Snack'',<br>Bread,<br>Cheese||40px|link=Small Grill<br>Grill||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|52||48px||Cheeseburger||''Cheese'',<br>Bread,<br>Meat||40px|link=Large Grill<br>Large Grill
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px, any Vegetable)
+|-
+|61||48px||Shooter Sandwich||''Meat'',<br>Bread||40px|link=Large Grill<br>Large Grill
+|2&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>2&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px)<br>32px&times;1<br>(32px,32px) 
+|-
+|63||48px||Crab Roll||Bread||40px|link=Large Grill<br>Large Grill
+|2&times;32px<br>1&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>7&times;32px
+|32px&times;1<br>32px&times;1<br>32x32px&times;1<br>32x32px&times;1<br>(any vegetable) 
+|-
+|67||48px||Scone||''Dessert'',<br>Bread||40px|link=Large Grill<br>Large Grill
+|1&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>4&times;32px
+|32px&times;2<br>32px&times;1<br>32px&times;1
+|}
+Fish
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | #
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | Satisfies<br>Craving
+! rowspan="2" scope="col" | Cooking<br>Station
+! rowspan="2" scope="col" | Offering<br>Rewards
+! rowspan="2" scope="col" | Silver Offering Rewards
+! rowspan="2" scope="col" | Recipe
+|-
+|5||48px||Fish Stew||''Fish'',<br>Soup||40px|link=Cookpot<br>Cookpot||8&times;32px||1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;2<br>(Any Vegetable or 32px)
+|-
+|9||48px||Fishball Skewers||''Snack'',<br>Fish||40px|link=Small Grill<br>Grill||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px or any vegetable except  32px)
+|-
+|17||48px||Fish Pie||Fish||40px|link=Small Casserole Dish<br>Small Casserole Dish||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,32px,32px)
+|-
+|18||48px||Fish and Chips||Fish||40px|link=Small Casserole Dish<br>Small Casserole Dish||12&times;32px||2&times;32px<br>3&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|28||48px||Candied Fish||''Snack'',<br>Fish||40px|link=Small Casserole Dish<br>Small Casserole Dish||2&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|34||48px||Fish Burger||''Fish'',<br>Bread||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;2<br>32px&times;2
+|-
+|36||48px||Fish Steak||Fish||40px|link=Large Grill<br>Large Grill||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|40||48px||Poached Fish||Fish||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(Any vegetable)
+|-
+|47||48px||Bagel and Fish||''Bread'',<br>Fish,<br>Snack||40px|link=Large Grill<br>Large Grill||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|56||48px||Creamy Fish||Fish||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>1&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px)
+|}
+Soup
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | #
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | Satisfies<br>Craving
+! rowspan="2" scope="col" | Cooking<br>Station
+! rowspan="2" scope="col" | Offering<br>Rewards
+! rowspan="2" scope="col" | Silver Offering Rewards
+! rowspan="2" scope="col" | Recipe
+|-
+|3||48px||Vegetable Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||8&times;32px||1&times;32px<br>4&times;32px||32px&times;2<br>(Any different vegetables)<br>32px&times;1<br>(Any vegetable)
+|-
+|5||48px||Fish Stew||''Fish'',<br>Soup||40px|link=Cookpot<br>Cookpot||8&times;32px||1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;2<br>(Any Vegetable or 32px)
+|-
+|8||48px||Potato Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|12||48px||Stone Soup||''Snack'',<br>Soup||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>Any vegetable&times;1<br>32px&times;1<br>(32px, a different vegetable)
+|-
+|16||48px||Carrot Soup||''Snack'',<br>Soup,<br>Vegetable||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px)
+|-
+|26||48px||Tomato Soup||''Soup'',<br>''Snack'',<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>6&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px,32px)
+|-
+|32||48px||Meat Stew||''Soup''<br>,Meat||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;2<br>32px&times;1<br>(32px,any vegetable except 32px)<br>32px&times;1<br>(32px,32px, any vegetable except 32px)
+|-
+|37||48px||Curry||''Meat'',<br>Soup||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;2<br>32px&times;1<br>(Any vegetable)
+|-
+|49||48px||Cream of Mushroom||''Snack'',<br>''Soup'',<br>Cheese,<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|54||48px||Onion Soup||''Soup'',<br>Snack,<br>Vegetable||40px|link=Large Cookpot<br>Large Cookpot
+|1&times;32px<br>1&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;2
+|}
+Meat
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | #
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | Satisfies<br>Craving
+! rowspan="2" scope="col" | Cooking<br>Station
+! rowspan="2" scope="col" | Offering<br>Rewards
+! rowspan="2" scope="col" | Silver Offering Rewards
+! rowspan="2" scope="col" | Recipe
+|-
+|10||48px||Meatballs||''Snack'',<br>Meat||40px|link=Cookpot<br>Cookpot||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;2<br>(32px, any vegetable)
+|-
+|11||48px||Meat Skewers||''Snack'',<br>Meat||40px|link=Small Grill<br>Grill||10&times;32px||1&times;32px<br>7&times;32px||32px&times;2<br>32px&times;1
+|-
+|15||48px||Meatloaf||Meat||40px|link=Small Casserole Dish<br>Small Casserole Dish||10&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;2 (can't be berries)
+|-
+|19||48px||Meat Pie||Meat||40px|link=Small Casserole Dish<br>Small Casserole Dish||12&times;32px||2&times;32px<br>3&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, any vegetable)
+|-
+|20||48px||Sliders||''Snack'',<br>Bread,<br>Meat||40px|link=Small Grill<br>Grill||12&times;32px||2&times;32px<br>3&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px, any vegetable ''except'' 32px,32px) 
+|-
+|27||48px||Sausage||''Snack'',<br>Meat||40px|link=Small Grill<br>Grill||1&times;32px<br>8&times;32px||1&times;32px<br>6&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, any Vegetable)
+|-
+|32||48px||Meat Stew||''Soup''<br>,Meat||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;2<br>32px&times;1<br>(32px,any vegetable)<br>32px&times;1<br>(32px,32px, any vegetable)
+|-
+|33||48px||Hamburger||''Meat'',<br>Bread||40px|link=Large Grill<br>Large Grill||2&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)<br>32px&times;1<br>(32px,32px, any vegetable)
+|-
+|37||48px||Curry||''Meat'',<br>Soup||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;2<br>32px&times;1<br>(Any vegetable except 32px)
+|-
+|38||48px||Spaghetti and Meatball||''Pasta'',<br>Meat||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,32px)
+|-
+|39||48px||Lasagna||''Pasta'',<br>Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,32px)
+|-
+|41||48px||Shepherds Pie||Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px)<br>32px&times;1<br>(32px, 32px) 
+|-
+|52||48px||Cheeseburger||''Cheese'',<br>Bread,<br>Meat||40px|link=Large Grill<br>Large Grill
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px, any Vegetable)
+|-
+|55||48px||Breaded Cutlet||Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>1&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;2<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|57||48px||Pizza||''Meat'',<br>Cheese||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>5&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|58||48px||Pot Roast||Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>(32px,any vegetable)<br>32px&times;1<br>(any vegetable)<br>32px&times;1<br>(32px,32px)
+|-
+|60||48px||Steak Frites||Meat||40px|link=Large Grill<br>Large Grill
+|2&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>2&times;32px
+|32px&times;1<br>32px&times;1
+32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|61||48px||Shooter Sandwich||''Meat'',<br>Bread||40px|link=Large Grill<br>Large Grill
+|2&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>2&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px)<br>32px&times;1<br>(32px,32px) 
+|-
+|62||48px||Bacon Wrapped Meat||Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>4&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)<br>32px&times;1<br>(32px,32px,32px) 
+|-
+|64||48px||Meat Wellington||Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>1&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>1&times;32px<br>7&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px, 32px,32px)<br>32px&times;1<br>(32px, 32px,32px)<br>(no duplicate of previous ingredient) 
+|}
+Pasta
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | #
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | Satisfies<br>Craving
+! rowspan="2" scope="col" | Cooking<br>Station
+! rowspan="2" scope="col" | Offering<br>Rewards
+! rowspan="2" scope="col" | Silver Offering Rewards
+! rowspan="2" scope="col" | Recipe
+|-
+|38||48px||Spaghetti and Meatball||''Pasta'',<br>Meat||40px|link=Large Cookpot<br>Large Cookpot||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,32px)
+|-
+|39||48px||Lasagna||''Pasta'',<br>Meat||40px|link=Large Casserole Dish<br>Large Casserole Dish||2&times;32px<br>8&times;32px||1&times;32px<br>1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,32px)
+|-
+|46||48px||Macaroni and Cheese||''Pasta'',<br>Cheese||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|51||48px||Manicotti||''Cheese'',<br>Pasta||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,) 
+|-
+|53||48px||Creamy Fettuccine||Pasta||40px|link=Large Cookpot<br>Large Cookpot
+|1&times;32px<br>1&times;32px<br>8&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;2<br>32px&times;1
+|-
+|65||48px||Crab Ravioli||''Cheese'',<br>Pasta||40px|link=Large Cookpot<br>Large Cookpot
+|2&times;32px<br>1&times;32px<br>6&times;32px
+|1&times;32px<br>2&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px)
+|}
+Cheese
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | #
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | Satisfies<br>Craving
+! rowspan="2" scope="col" | Cooking<br>Station
+! rowspan="2" scope="col" | Offering<br>Rewards
+! rowspan="2" scope="col" | Silver Offering Rewards
+! rowspan="2" scope="col" | Recipe
+|-
+|46||48px||Macaroni and Cheese||''Pasta'',<br>Cheese||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|48||48px||Grilled Cheese||''Snack'',<br>Bread,<br>Cheese||40px|link=Small Grill<br>Grill||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|49||48px||Cream of Mushroom||''Snack'',<br>''Soup'',<br>Cheese,<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>8&times;32px||1&times;32px<br>7&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|50||48px||Pierogies||''Cheese'',<br>Vegetable||40px|link=Cookpot<br>Cookpot||1&times;32px<br>1&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|51||48px||Manicotti||''Cheese'',<br>Pasta||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px,) 
+|-
+|52||48px||Cheeseburger||''Cheese'',<br>Bread,<br>Meat||40px|link=Large Grill<br>Large Grill
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px, any Vegetable)
+|-
+|57||48px||Pizza||''Meat'',<br>Cheese||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|2&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>5&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|65||48px||Crab Ravioli||''Cheese'',<br>Pasta||40px|link=Large Cookpot<br>Large Cookpot
+|2&times;32px<br>1&times;32px<br>6&times;32px
+|1&times;32px<br>2&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px,32px)
+|-
+|69||48px||Cheesecake||''Dessert'',<br>Cheese||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>1&times;32px<br>2&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;2<br>32px&times;1
+|}
+Dessert
+{| class="wikitable sortable" style="text-align:center; font-weight:bold; width:100%"
+|- align="center"
+! rowspan="2" scope="col" | #
+! rowspan="2" scope="col" | Food
+! rowspan="2" scope="col" | Name
+! rowspan="2" scope="col" | Satisfies<br>Craving
+! rowspan="2" scope="col" | Cooking<br>Station
+! rowspan="2" scope="col" | Offering<br>Rewards
+! rowspan="2" scope="col" | Silver Offering Rewards
+! rowspan="2" scope="col" | Recipe
+|-
+|21||48px||Fist Full of Jam||''Dessert'',<br>Snack||40px|link=Cookpot<br>Cookpot||1&times;32px||1&times;32px<br>2&times;32px||32px&times;2<br>32px&times;1<br>(32px,32px)
+|-
+|22||48px||Jelly Roll||Dessert||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>2&times;32px||1&times;32px<br>4&times;32px||32px&times;1<br>32px&times;2
+|-
+|23||48px||Carrot Cake||Dessert||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>6&times;32px||2&times;32px<br>3&times;32px||32px&times;1<br>32px&times;2
+|-
+|42||48px||Candy||Dessert||40px|link=Cookpot<br>Cookpot||1&times;32px<br>2&times;32px||1&times;32px<br>6&times;32px||32px&times;3
+|-
+|43||48px||Bread Pudding||Dessert||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;2<br>32px&times;1
+|-
+|44||48px||Waffles||Dessert||40px|link=Small Grill<br>Grill||1&times;32px<br>4&times;32px||1&times;32px<br>1&times;32px<br>2&times;32px||32px&times;2<br>32px&times;1
+|-
+|45||48px||Berry Tart||Dessert||40px|link=Small Casserole Dish<br>Small Casserole Dish||1&times;32px<br>6&times;32px||1&times;32px<br>1&times;32px<br>5&times;32px||32px&times;1<br>32px&times;1<br>32px&times;1
+|-
+|66||48px||Caramel Cube||Dessert||40px|link=Cookpot<br>Cookpot
+|1&times;32px<br>2&times;32px
+|1&times;32px<br>7&times;32px
+|32px&times;1<br>32px&times;1<br>32px&times;1<br>(32px,32px)
+|-
+|67||48px||Scone||''Dessert'',<br>Bread||40px|link=Large Grill<br>Large Grill
+|1&times;32px<br>4&times;32px
+|1&times;32px<br>1&times;32px<br>4&times;32px
+|32px&times;2<br>32px&times;1<br>32px&times;1
+|-
+|68||48px||Trifle||Dessert||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>6&times;32px
+|1&times;32px<br>1&times;32px<br>6&times;32px
+|32px&times;2<br>32px&times;1<br>32px&times;1
+|-
+|69||48px||Cheesecake||''Dessert'',<br>Cheese||40px|link=Large Casserole Dish<br>Large Casserole Dish
+|1&times;32px<br>1&times;32px<br>2&times;32px
+|1&times;32px<br>1&times;32px<br>3&times;32px
+|32px&times;1<br>32px&times;2<br>32px&times;1
+|}
+
+ Trivia 
+* In a promotional video for The Gorge, the characters Wilson, Wendy, and Wickerbottom are seen snackrificing Pot Roast to the Gnaw.
+* Syrup is the only recipe that requires a Syrup Pot to be made and cannot be offered directly to the Gnaw.
+* Meals can be salted with Salt harvested from Salt Racks. Salted meals can increase the food's freshness as well as the Hangry Meter.
+* The Stone Soup recipe is based on a folk story.
+
+vi:The Gorge Recipes
+Category:Events

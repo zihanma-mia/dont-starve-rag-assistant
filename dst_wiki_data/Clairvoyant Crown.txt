@@ -1,0 +1,5 @@
+# Clairvoyant Crown
+
+The Clairvoyant Crown is an item added to The Forge in Don't Starve Together.
+
+It is put on the cell of the head. Increases magic damage by 25%, reduces the cooldown speed of all abilities by 10%, and increases the character's movement speed by 10%.

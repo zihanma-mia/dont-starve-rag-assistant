@@ -1,0 +1,117 @@
+# Glommer
+
+&times;3 &times;1 &times;2<hr> (Periodically)
+|spawnFrom = 
+|spawnCode = "glommer"
+}}
+
+'''Glommer''' is a passive Mob from the ''Reign of Giants'' DLC.
+
+Glommer is found during every Full Moon at Glommer's Statue, along with a Glommer's Flower. Glommer will follow the player when Glommer's Flower is picked up, similar to Chester and his Eye Bone. If Glommer's Flower is dropped on the ground or put inside a stationary container, Glommer will remain in the area near the flower. If Glommer's Flower is placed inside Chester, Glommer will follow Chester. When day-time comes and if the flower is still attached to Glommer's Statue, Glommer will fly away up into the air (similar to a Mosling). If the flower is destroyed (or used as ingredient), Glommer will be wandering without aim.
+
+When tamed, Glommer provides a Sanity aura of +6.25/min, (only while standing extremely close, similar to befriended Pigs) making it useful in countering the nighttime sanity drain of -5/min. It will also drop Glommer's Goop once every 2–4 days.
+
+Killing Glommer raises the player's Naughtiness by 50 (which is the naughtiness cap), therefore Glommer is the only creature in RoG that will cause Krampus to immediately spawn when killed by the player. (This aspect is replicated in the ''Shipwrecked'' DLC, when killing a Doydoy with only 1-2 left in the world, or the Sealnado when in Seal form.)
+
+If killed, Glommer will drop 3 Monster Meat, 1 Glommer's Wings, and 2 Glommer's Goop, and will re-spawn the next full moon. It falls asleep after being hit by 3 Sleep Darts.
+
+Like other followers, Glommer can be targeted by the player while performing a force attack. Below is the number of hits it takes, with a default damage modifier, to kill Glommer. The Weather Pain is not included due to the random nature of its projectile.
+
+Glommer will not be attacked by any variety of Spider or Bee.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="477" | 
+
+! sab="475" |
+! sab="477" |
+! sab="478" | 
+
+  
+
+ 
+! sab="479" | 
+
+ 
+
+ 
+! sab="480" | 
+! sab="477" |
+! sab="477" |
+! sab="481" | 
+
+ 
+
+
+! sab="482" |
+
+
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''Immune'''
+| sab="503" |'''24'''
+| sab="506" |'''8'''
+| sab="509" |'''6'''
+| sab="512" |'''4'''
+| sab="515" |'''3'''
+| sab="512" |'''2-4'''
+| sab="515" |'''2 or 3'''
+| sab="518" |'''2'''
+| sab="521" |'''1'''
+|}
+
+ Tips 
+* Glommer can be killed indirectly by luring it near a Catcoon (e.g. to collect its drops for the Old Bell). This avoids summoning Krampus.
+* A player carrying a Glommer's Flower can bring a Glommer down into the caves. This will provide a renewable source of fuel and Sanity regeneration. Glommer will not follow the player into the caves in ''Don't Starve Together'', however.
+* Standing directly next to Glommer during the night can negate the nighttime sanity loss.
+* It is possible to get the Glommer Flower with Woodie by planting a Lureplant near Glommer's Statue on a full moon, then killing the Lureplant after it has eaten the flower. Woodie can then pick up the dropped flower after returning to his normal form. Alternatively, the player can use a longer night, leave the wereform alone for a long period to turn back quickly, and get the flower before the moon end.
+* Due to the inexistence of the old bell in DST, it may be better to avoid killing glommer, unless the player wishes to summon Krampus. Instead, it is recommended to set Glommer near or at one's base. It will passively produce Glommer's Goop (which can act as a fuel, fertilizer, or food in a pinch). Glommer also restores sanity to any player near him.
+* If Mysterious Energy is activated, Glommer is able to respawn at its statue every night. Killing Glommer every day provides players with a steady stream of Krampii, and produces Glommer goop at a faster rate than Glommer's passive production rate.
+*Luring Glommer near Farm Plots in ''Don’t Starve Together'' can grant an easy supply of fertilizer every 2-4 days.
+*Glommer can still appear indefinitely even if the statue has been damaged with a Pickaxe to get the Old Bell recipe.
+*Be aware that the Glommer's statue spawns in the catcoon's habitat, that prey on glommer.
+
+ Trivia 
+* Glommer makes a sort of "zeitzer", or buzzing, sound.
+* Wigfrid's umlauts affect the "o" in "Glommer," making it "Glömmer," which means "forgets" in Swedish.
+* Wickerbottom's quote describes Glommer as an insect (Insecta), probably due to its eight legs. There are many features that don't fit into the real-life classification, however.
+
+  Bugs 
+* When Glommer gets killed right before exiting the Caves, while its flower stays underground, it will be revived despite the fact that its flower turns perishable. Furthermore, during the next full moon, another Glommer will spawn, enabling the player to have multiple at once.
+* Sometimes Glommer and Chester cannot be killed even with force attack, except using blow darts.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Glommer_Idle_Animation.gif|Animation of Glommer, when it is idle.
+Glommer_Bored_Animation.gif|Animation of Glommer, when it is bored.
+Glommer_Sleeping_Animation.gif|Animation of Glommer sleeping.
+Glommer_Pooping_Animation.gif|Animation of Glommer pooping Glommer Goop.
+Glommer_Dying_Animation.gif|Animation of Glommer dying.
+Glommer's Statue Full Moon.png|Glommer next to the Glommer Statue during a full moon.
+Glommer Frozen.png|Glommer frozen, but not encased in ice.
+Glommer Dead.png|Dead Glommer.
+Glommer Minimap.png|Glommer as seen on the Map.
+Glommer_Idle.gif|Glommer bouncing up and down when idle.
+Glommer Trailer.png|Glommer as it appears in the trailer for RoG.
+Art Stream 66 Glommer.png|Glommer as seen in a drawing from Art Stream # 66.
+Valentines2017 2.png|Glommer with Glomglom on the 2017 Valentine's Day Cards.
+Glommer Plush.png|A Glommer plush.
+Glommer emoji from official Klei Discord server.png|Glommer emoji from official Klei Discord server.
+Glommer in Terraria.gif|Glommer in Terraria
+</gallery>
+
+
+ru:Гломмер
+vi:Glommer
+__NOTOC__
+Category:Animals
+Category:Flying Creatures
+Category:Followers
+Category:Mobs
+Category:Passive Creatures
+Category:Reign of Giants
+Category:Sanity Boost
+Category:Surface Creatures
+Category:Innocents
+Category:Diurnals

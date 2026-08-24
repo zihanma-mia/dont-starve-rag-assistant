@@ -1,0 +1,43 @@
+# Fountain of Knowledge
+
+|spawnCode = "archive_lockbox_dispencer"
+}}
+
+
+The '''Fountain of Knowledge''' is a naturally spawning object exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is commonly found in the Ancient Archive biome.
+
+It is initially out of order until activated by the Archive Switch. Once activated, they can be interacted with to produce a Distilled Knowledge.
+
+
+Distilled Knowledge
+
+
+'''Distilled Knowledge''' is an item provided by the Fountain of Knowledge. It can be unlocked after solving the Archive Orchestrina puzzle to grant to all present players one Blueprint.
+
+The blueprint contained in the Distilled Knowledge depends on the color of the Fountain of Knowledge it came from.
+{| class="article-table" cellspacing="1" cellpadding="1" border="" style="text-align:center"
+! scope="col" style="text-align:center" |Color
+! scope="col" style="text-align:center" |Blueprint
+|-
+| Yellow  || Terra Firma Tamper  thumbAncient Stonework Blueprint 
+|-
+| Blue  || Astral Detector  
+|-
+| Red  || Collected Dust  
+|}
+
+  Tips 
+The three dispensers can be spawned via Console with the following commands:
+
+* Terra Firma Tamper: <pre>c_spawn("archive_lockbox_dispencer").AnimState:AddOverrideBuild("archive_knowledge_dispensary_a")</pre>
+* Astral Detector: <pre>c_spawn("archive_lockbox_dispencer").AnimState:AddOverrideBuild("archive_knowledge_dispensary_b")</pre>
+* Collected Dust: <pre>c_spawn("archive_lockbox_dispencer").AnimState:AddOverrideBuild("archive_knowledge_dispensary_c")</pre>
+
+ Trivia 
+* The Fountain of Knowledge was introduced in the ''Forgotten Knowledge'' update.
+* Judging by the appearance of the yellow Fountain and Maxwell's quote, spare parts of Fountains were incorporated into Maxwell's Clockworks. This is most clearly seen in the Clockwork Bishop, which has a headpiece resembling the top half of the yellow Fountain's bulb.
+* As seen in its examination quote, Wormwood is the only character that knows what to do to open Distilled Knowledge when first encountering it.
+
+
+Category:Return of Them
+Category:Structures

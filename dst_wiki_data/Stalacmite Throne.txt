@@ -1,0 +1,17 @@
+# Stalacmite Throne
+
+|resources =      
+|renew = No
+|spawnCode = "antqueen_throne"
+|image = Stalacmite Throne.png
+|spawnFrom = |biome = Mant Hill}}
+'''Stalacmite Throne''' is an object exclusive to the ''Hamlet'' DLC. It is found after killing Queen Womant. It can be mined for 8 Rocks, 2~6 Flints, 0~4 Nitres, 0~2 Gold Dust, 0~4 Gold Nuggets and 0~2 Blue Gems.
+
+  Bugs 
+* Items dropped by Queen Womant can be stuck in Stalacmite Throne and cannot be obtained until Stalacmite Throne is destroyed.
+* Gold Dust may be deleted if stuck in the Stalacmite Throne.
+
+
+vi:Ngai Thạch Nhũ
+Category:Hamlet
+Category:Non-Renewable

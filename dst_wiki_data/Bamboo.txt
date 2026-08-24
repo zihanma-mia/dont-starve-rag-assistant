@@ -1,0 +1,38 @@
+# Bamboo
+
+()   
+|soldBy =  ( &times;3) 
+|spawnCode = "bamboo"}}
+
+'''Bamboo''' is a renewable resource that can be gathered by hacking down a Bamboo Patch with a Machete in the ''Shipwrecked'' DLC. It can also be obtained by hammering a Wildbore House or a Wildbore Head.
+
+It is used in many Nautical recipes and can also be refined into Cloth.
+
+ Hamlet
+Bamboo is also included in the ''Hamlet'' DLC where it can be bought for 3 Oincs at 'The Sty' Oddities Emporium in the Pig City. There is also a small chance(around 7%) for Bamboo to be obtained from hammering the 'A Smashing Pot. Using a Shears on a Bamboo Patch will result in 2 Bamboo instead of the usual one. 
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+de:Bambus
+es:Bambú
+pl:Bambus (DSS)
+vi:Tre
+Category:Resources
+Category:Fuel
+Category:Flammable Objects
+Category:Mob Dropped Items

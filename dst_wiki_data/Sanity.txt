@@ -1,0 +1,427 @@
+# Sanity
+
+thumb
+
+
+
+
+thumb|294x294px|The sound effect that play once the threshold of insanity is crossed.
+'''Sanity''' is the Character's "mental health" in ''Don't Starve''. The  Sanity icon, represented as a picture of a brain, is located near the character's  Health and  Hunger. Characters can gain and lose sanity in various ways. A small animated arrow appears over the  icon, indicating an increase or decrease in Sanity. The size of the arrow signifies the rate of gain or loss.
+
+As sanity decreases, the player's vision becomes shaky, over-saturated, and bright, whispers are heard, and Shadow Creatures start to appear. These creatures become "physical" and aggressive and will attack the player when their sanity is below 15%. When sanity is low, the player's character covers their ears and closes their eyes while rocking back and forth, as if experiencing a bad headache.
+
+Being alone in the wilderness will take its toll. Generally speaking, being in close proximity to Monsters, Darkness, Rain, eating bad or raw Food, or using various magic items decreases sanity; while wearing certain clothing, eating Jerky and Crock Pot food, being near friendly Pigs, and sleeping increases sanity. See the Sanity Tables below for a complete list.
+
+ Insanity Effects 
+thumb|399px|The screen when at 0 sanity with distortion off.
+
+ ≤ 80%
+* Mr. Skitts will appear.
+
+ ≤ 75%
+* Night Hands appear at night.
+* The screen starts shaking.
+* Color desaturation begins.
+
+ ≤ 60%
+* Eyes appear in the darkness.
+* The screen starts getting distorted.
+* Lighting is desaturated in the Surface World and Caves. Lighting brightens in the Ruins.
+* Willow begins lighting fires. (24px|link=Don't Starve)
+
+ ≤ 50% 
+*Crawling Horrors are visible.
+*Shadow Watchers appears.
+*Insanity ambiance becomes audible.
+*When inactive, survivors begin shaking with their head in their hands.
+
+ ≤ 45% 
+*Whispering can be heard.
+
+ ≤ 40% 
+*Rabbits transform into Beardlings.
+*Bunnymen transform into Beardlords.
+
+ ≤ 15% for effects to appear and ≥ 17.5% to disappear
+*The screen is surrounded by red tendrils.
+*Obelisks will swap from being raised to lowered and vice versa
+*Present Crawling Horrors and Terrorbeaks will attack.
+*Up to one Crawling Horror spawns at a time.
+*The "night to day" transition jingle becomes warped.
+
+ ≤ 10%
+*Terrorbeaks spawn.
+* Up to two Crawling Horrors or Terrorbeaks spawn at a time.
+*The screen becomes even more distorted.
+
+Instant Sanity Table
+{| class="wikitable sortable" style="font-weight: bold; color: black"
+! Action
+!Sanity
+|- style="background: var(--bg-green)"
+|• Eating  ()
+| style="text-align:center;" | +150
+|- style="background: var(--bg-green)"
+|• Resurrecting a Ghost Player (24px|link=Don't Starve Together)
+| style="text-align:center;" | +80
+|- style="background: var(--bg-green)"
+|• Sleeping in a  <br />
+• Eating    <br />
+• Eating  as 
+| style="text-align:center;" | +50
+|- style="background: var(--bg-green)"
+|• Sleeping on a 32px|link=Straw Roll 32px|link=Fur Roll<br />
+• Killing a 30px|link=Shadow Creature#Terrorbeak|Terrorbeak<br />
+• Eating         
+| style="text-align:center;" | +33
+|- style="background: var(--bg-green)"
+|• Repairing a <br />
+• Eating  
+| style="text-align:center;" | +20
+|- style="background: var(--bg-green)"
+|• Killing a 32px|link=Shadow Creature#Crawling Horror|Crawling Horror<br />
+• Eating                <br />
+• Prototyping a new item using 28px|link=Science Machine 32px|link=Alchemy Engine 32px|link=Prestihatitator 32px|link=Shadow Manipulator 32px|link=Piratihatitator 32px|link=Hogus Porkusator<br />
+• Learning a recipe from 32px|link=Blueprint
+
+• Summoning  as Wendy (24px|link=Don't Starve Together)
+| style="text-align:center;" | +15
+|- style="background: var(--bg-green)"
+|• Eating          <br />
+• Eating ()<br />
+• Shaving a Beard<br />
+• Eating   as <br />
+• Planting               as 32px|link=Wormwood<br />
+• Getting hit by  
+| style="text-align:center;" | +10
+|- style="background: var(--bg-green)"
+|• Eating 32px|link=Watermelon
+| style="text-align:center;" | +7.5
+|- style="background: var(--bg-green)"
+|• Eating most Crock Pot Dishes except for those shown elsewhere in this table and 32px|link=Wet Goop<br />
+• Eating 32px|link=Watermelon 32px|link=Cactus Flower 32px|link=Lotus Flower 32px|link=Tuber 32px|link=Tribute Roast <br />
+• Picking 32px|link=Flower 32px|link=Seashell 32px|link=Flower 32px|link=Flowerwhen playing as any other character that isn’t Wormwood<br />
+| style="text-align:center;" | +5
+|- style="background: var(--bg-green)"
+|• Riding a wave on a 32px|link=Surfboard
+• Throwing 32px|link=Rawling<br />
+• Eating 32px|link=Fish Heads on a Stick
+| style="text-align:center;" | +1
+|- style="background: var(--bg-red)"
+|• Using a 32px|link=Ice Staff 32px|link=Fire Staff
+| style="text-align:center;" | -1
+|- style="background: var(--bg-red)"
+|• Attacking wearing 32px|link=Enlightened Crown while Sanity is above 85% 
+| style="text-align:center;" | -1
+|- style="background: var(--bg-red)"
+|• Sneezing
+| style="text-align:center;" | -3
+|- style="background: var(--bg-red)"
+|• Eating 32px|link=Dark Petals 32px|link=Durian 32px|link=Extra Smelly Durian 32px|link=Monster Jerky 32px|link=Lichen 32px|link=Cactus Flesh 32px|link=Coffee Beans 32px|link=Coffee    32px|link=Onion 32px|link=Garlic   <br />
+• Picking 32px|link=Evil Flowers<br />
+• Using 32px|link=Pile o' Balloons<br />
+• Using 32px|link=Slot Machine<br />
+• Picking 32px|link=Flower 32px|link=Flower as 32px|link=Wormwood<br />
+• Digging up Tree stumps or       as 32px|link=Wormwood<br />
+• Eating 32px|link=Soul as 32px|link=Wortox
+
+• Adding fuel to 32px|link=Vortex Cloak
+| style="text-align:center;" | -5
+|- style="background: var(--bg-red)"
+|• Eating Spoiled Food<br />
+• Eating      32px|link=Batilisk Wing 32px|link=Glow Berry 32px|link=Dragoon Heart 32px|link=Shark Fin Soup 32px|link=Limpets      
+     <br />
+• Digging up a 32px|link=Grave<br />
+• Digging through a 40px|link=Dung Pile with bare hands<br />
+• Crafting 32px|link=Phobic Experiment 32px|link=Phobic Experiment 32px|link=Sanguine Experiment 32px|link=Sanguine Experiment 32px|link=Psychosis Experiment 32px|link=Psychosis Experiment 32px|link=Sulfuric Experiment 32px|link=Sulfuric Experiment
+
+• Bats from opening a Chest or chopping a tree during Hallowed Nights (24px|link=Don't Starve Together) <br />
+• Being hit by  thrown by  
+| style="text-align:center;" | -10
+|- style="background: var(--bg-red)"
+|•Eating 32px|link=Monster Meat 32px|link=Blue Mushroom 32px|link=Deerclops Eyeball 32px|link=Guardian's Horn 32px|link=Phlegm 32px|link=Shark Fin  32px|link=Eye of the Tiger Shark 32px|link=Pepper<br />
+• Going through a 64px|link=Worm Hole 64px|link=Electric Isosceles<br /> 
+• Using 32px|link=The Lazy Explorer<br />
+• Entering map boundaries in ''Shipwrecked''<br />
+• Being carried by 
+
+• Unsummoning  as Wendy ()
+| style="text-align:center;" | -15
+|- style="background: var(--bg-red)"
+|• Eating 32px|link=Monster Lasagna32px|link=Monster Tartare<br />
+• Being attacked by Charlie<br />
+• Using 32px|link=Star Caller's Staff 32px|link= Deconstruction Staff 32px|link=Moon Caller's Staff<br />
+• Crafting 32px|link=Arboretum Experiment<br />
+• Picking up more than 20 32px|link=Soul as 32px|link=Wortox
+| style="text-align:center;" | -20
+|- style="background: var(--bg-red)"
+|• Reading 32px|link=Books#Applied Horticulture 32px|link=Books#Sleepytime Stories 32px|link=Books#The End is Nigh<br />
+• Getting hit by lightning as 32px|link=WX-78
+| style="text-align:center;" | -33
+|- style="background: var(--bg-red)"
+|• Eating 32px|link=Green Mushroom 32px|link=Glommer's Goop<br />
+• Reading 32px|link=Books#Birds of the World 32px|link=Books#On Tentacles<br />
+• Using  <br />
+• Spawning 32px|link=Abigail in singleplayer ''Don't Starve'' as Wendy
+| style="text-align:center;" | -50
+|- style="background: var(--bg-red)"
+|• Blowing from 
+| style="text-align:center;" | - between 25-50
+|- style="background: var(--bg-red)"
+|• Using a 32px|link=Codex Umbra
+| style="text-align:center;" | -55 Max Sanity
+|- style="background: var(--bg-yellow)"
+|• Resurrection via 32px|link=Life Giving Amulet|Life Giving Amulet 32px|link=Meat Effigy 32px|link=Touch Stone
+| style="text-align:center;" |Set to 1/2<br />of maximum
+|- style="background: var(--bg-yellow)"
+|• Absorbing damage via 32px|link=Vortex Cloak
+| style="text-align:center;" |Damage absorbed ÷ 3.4
+|- style="background: var(--bg-yellow)"
+|• Eating 32px|link=Grim Galette
+| style="text-align:center;" |Set to Current health + 5
+|}
+
+ Temporal Sanity Table
+{| class="wikitable sortable" style="width:100%; font-weight: bold; color: black"
+! width="300" |Name
+!Sanity (/min)
+! Notes
+|- style="background: var(--bg-green)"
+|• Sanity aura of 32px|link=Celestial Champion
+| style="text-align:center;" |≤+400
+|
+|- style="background: var(--bg-green)"
+|• Sanity aura of 
+| style="text-align:center;" |≤+100
+|
+|- style="background: var(--bg-green)"
+|• Sleeping in  <br />
+| style="text-align:center;" |60
+|Drains 60 & 20/min respectively
+|- style="background: var(--bg-green)"
+|• Sanity aura of 32px|link=Hutch  
+| style="text-align:center;" |≤+40
+|Must be very close to benefit from aura.
+|- style="background: var(--bg-green)"
+|• Sanity aura of a 
+| style="text-align:center;" | +36
+|Decreases hunger (roughly 0.5 per second) in exchange for sanity.
+|- style="background: var(--bg-green)"
+|• Sanity aura of a 32px|link=Dwarf Star
+| style="text-align:center;" |≤+25
+|
+|- style="background: var(--bg-green)"
+|• Sanity aura of a 
+| style="text-align:center;" | +25
+|Sisturn must contain petals in all four slots.
+|- style="background: var(--bg-green)"
+|• Sanity aura of a friendly    , nearby , and <br />
+• Sanity aura of a glowing 
+| style="text-align:center;" |≤+25
+|Must be very close to benefit from aura.
+|- style="background: var(--bg-green)"
+|• Playing as 32px|link=Maxwell (character)
+| style="text-align:center;" | +20,<br />+6.75 in 24px|link=Don't Starve Together
+|
+|- style="background: var(--bg-green)"
+|• Being near a fire as 32px|link=Willow (24px|link=Don't Starve Together)
+| style="text-align:center;" |≤+11
+per fire
+|Amount depends on strength of fire.
+|- style="background: var(--bg-green)"
+|• Wearing 32px|link=Enlightened Crown
+| style="text-align:center;" | +10
+|
+|- style="background: var(--bg-green)"
+|• Being near a fire as 32px|link=Willow
+| style="text-align:center;" |≤+10
+|Amount depends on strength of fire.
+|- style="background: var(--bg-green)"
+|• Wearing 32px|link=Lucky Beast Head 32px|link=Lucky Beast Body 32px|link=Lucky Beast Tail and using /dance emote
+| style="text-align:center;" | +6.67
+|Can increase up to +20/min if there are other players nearby (wearing a costume piece and dancing). 
+|- style="background: var(--bg-green)"
+|• Wearing 32px|link=Tam o' Shanter<br />• Wearing 32px|link=Shark Tooth Crown while on Boats
+| style="text-align:center;" | +6.67
+|
+|- style="background: var(--bg-green)"
+|• Sanity aura of  or Pudgy Beefalo
+| style="text-align:center;" | +6.25
+|Must be very close to benefit from aura.
+|- style="background: var(--bg-green)"
+|• Being inside 
+| style="text-align:center;" | +6.25
+|
+|- style="background: var(--bg-green)"
+|• Wearing 32px|link=Hibearnation Vest 32px|link=Royal Crown
+| style="text-align:center;" | +4.44
+|
+|- style="background: var(--bg-green)"
+|• Wearing 32px|link=Top Hat 32px|link=Cat Cap 32px|link=Floral Shirt 32px|link=Dapper Vest 32px|link=Thulecite Suit 32px|link=Scalemail 32px|link=Fashion Goggles 32px|link=Desert Goggles
+| style="text-align:center;" | +3.33
+|
+|- style="background: var(--bg-green)"
+|• Wearing                   or holding 
+| style="text-align:center;" | +2
+|
+|- style="background: var(--bg-green)"
+|• Wearing  
+| style="text-align:center;" | +1.33
+|
+|- style="background: var(--bg-green)"
+|• Day on Lunar Island
+| style="text-align:center;" | +0.625
+|
+|- style="background: var(--bg-red)"
+|• Wearing 
+| style="text-align:center;" | -1.33
+|
+|- style="background: var(--bg-red)"
+|• Wearing 32px|link=Spiderhat 32px|link=One-man Band 32px|link=Fashion Melon
+| style="text-align:center;" | -2
+|For One-Man Band this is the default insanity aura without followers.
+|- style="background: var(--bg-red)"
+|• Insanity aura of 32px|link=Night Light
+| style="text-align:center;" | -3
+|Only when active, except for 32px|link=Willow
+|- style="background: var(--bg-red)"
+|• Rain
+| style="text-align:center;" |≤-3.3
+|Sanity loss depends on "precipitation rate".
+|- style="background: var(--bg-red)"
+|• Wetness
+| style="text-align:center;" |≤-3.3
+|Sanity loss is not linear, e.g. at 50 Wetness the sanity loss is -1.67 instead of -3.33
+|- style="background: var(--bg-red)"
+|• Wearing 32px|link=Nightmare Amulet
+| style="text-align:center;" | -3.3
+|
+|- style="background: var(--bg-red)"
+|• Being on land as 32px|link=Woodlegs
+| style="text-align:center;" | -4.8
+|
+|- style="background: var(--bg-red)"
+|• Dusk, Night and Caves
+| style="text-align:center;" | -5
+|
+|- style="background: var(--bg-red)"
+|• Wearing soaked items.
+| style="text-align:center;" | -6<br />per item
+|
+|- style="background: var(--bg-red)"
+|• Being Poisoned
+| style="text-align:center;" | -6
+|
+|- style="background: var(--bg-red)"
+|• Insanity aura of 32px|link=Houndius_Shootius
+| style="text-align:center;" | -6.25
+|
+|- style="background: var(--bg-red)"
+|• Wearing 32px|link=Silver Necklace to forestall a Werepig transformation
+| style="text-align:center;" | -6.6
+|
+|- style="background: var(--bg-red)"
+|• Insanity aura of 32px|link=Scorpion
+| style="text-align:center;" |≤-10
+|
+|- style="background: var(--bg-red)"
+|• Wearing 32px|link=Gas Mask  32px|link=Night Armor<br />
+• Total darkness on Lunar Island
+| style="text-align:center;" | -10
+|
+|- style="background: var(--bg-red)"
+|• Being attached by 
+| style="text-align:center;" | -12.5
+|
+|- style="background: var(--bg-red)"
+|• Wearing 32px|link=Bone Helm or holding 
+| style="text-align:center;" | -20
+|
+|- style="background: var(--bg-red)"
+|• Insanity aura of 32px|link=Evil Flowers 36px|link=Spider 32px|link=Slurper 32px|link=Depths Worm 32px|link=Dangling Depth Dweller 32px|link=Snaptooth 36px|link=Viper 32px|link=Snake 32px|link=Snake<br />
+• Insanity aura of 40px|link=Spider Warrior 32px|link=Cave Spider 36px|link=Spitter(24px|link=Reign of Giants)
+| style="text-align:center;" |≤-25
+|
+|- style="background: var(--bg-red)"
+|• Insanity aura of 32px|link=Slot Machine
+| style="text-align:center;" |≤-40
+|Increases by approximately -4/min per 10 coins collected 
+|- style="background: var(--bg-red)"
+|• Wearing 32px|link=One-man Band and having  or 
+befriended
+| style="text-align:center;" | -2<br />(-25 per follower)
+|
+|- style="background: var(--bg-red)"
+|• Insanity aura of    40px|link=Spider Warrior 28px|link=Beardling 32px|link=Beardlord 20px|link=Tentacle 18px|link=Big Tentacle 20px|link=Ghost 54px|link=Night Hand 18px|link=Thulecite Club 32px|link=Crocodog 32px|link=Crocodog 32px|link=Crocodog 28px|link=Sea Hound 40px|link=Spider Warrior 28px|link=Crabbit 36px|link=Pirate Ghost 40px|link=Spider Monkey 32px|link=Snaptooth 24px|link=Ancient Spirit 32px|link=Antlion 32px|link=Woven Shadow 32px|link=Woven Shadow 32px|link=Clay Hound 32px|link=Cave Spider 36px|link=Spitter 
+| style="text-align:center;" |≤-40
+|
+|- style="background: var(--bg-red)"
+|• Total darkness
+| style="text-align:center;" | -50
+|
+|- style="background: var(--bg-red)"
+|• Freezing as 32px|link=Willow 24px|link=Don't Starve Together
+| style="text-align:center;" | -100
+|
+|- style="background: var(--bg-red)"
+|• Insanity aura of 20px|link=Treeguard 36px|link=Shadow Creature#Crawling Horror|Crawling Horror 25px|link=Shadow Creature#Terrorbeak|Terrorbeak 32px|link=Werepig 25px|link=Palm Treeguard 40px|link=Shadow Creature 32px|link=Shadow Pieces 32px|link=Shadow Pieces 32px|link=Shadow Pieces<br />
+• Insanity aura of 32px|link=Klaus 32px|link=Klaus 
+ 40px|link=Pugalisk 32px|link=Ancient Herald 40px|link=Iron Hulk#Large Iron Hulk
+| style="text-align:center;" |≤-100
+|
+|- style="background: var(--bg-red)"
+|• Insanity aura of      40px|link=Reanimated_Skeleton 40px|link=Reanimated_Skeleton 40px|link=Reanimated_Skeleton 32px|link=Klaus 32px|link=Ancient Herald 40px|link=Iron Hulk#Large Iron Hulk
+| style="text-align:center;" |≤-400
+|
+|- style="background: var(--bg-red)"
+|• Insanity aura of  
+| style="text-align:center;" |≤-800
+|
+|- style="background: var(--bg-red)"
+|• Insanity aura of 
+| style="text-align:center;" |≤-900
+|Shadow Creatures spawned from Nightmare Lights are not present during the "warning" phase of the Nightmare Cycle.
+|}
+
+Character Specifics
+thumb|right|Wilson looking around from paranoia.
+Sanity maximums:
+:150-300 Max Sanity - WX-78  (depending on how many Processing Circuits/Super-Processing Circuits are installed)
+:100-300 Max Sanity - WX-78 (depending on upgrades)
+:250 Max Sanity - Wickerbottom
+:200 Max Sanity - Wilson, Wendy, Wolfgang, Woodie, Maxwell, Walani , Warly , Wormwood , Wheeler , Winona , Walter , Wanda 
+:150-200 Max Sanity - Wurt  (depending on King of the Merms)
+:150 Max Sanity - Wes, Wagstaff, Wilbur , Wortox 
+:120 Max Sanity - Willow, Wigfrid , Woodlegs 
+:100 Max Sanity - Webber , Wilba 
+:75 Max Sanity - Wes 
+
+Characters with the potential to stay sane longer: 
+:Wendy - 0.75x Sanity is lost while in darkness or near monsters.
+:Willow - Gains Sanity while near a fire.
+:Wolfgang - 1.1x Sanity is lost while in darkness or near monsters.
+:Maxwell - Sanity is restored at a rate of 20 (6.75 in ) in points per minute.
+:Wigfrid  - Gains Sanity after killing Mobs.
+:Walani  - Due to her drying off quicker, the combined Sanity loss from wetness would be reduced over time. She also does not have a sanity drain from Wetness itself, although she does have a sanity drain from Wet Items.
+:Warly  - Gains more Sanity from Crock Pot meals.
+:Wilba  - 1.5x Sanity is lost while in darkness, but no loss of sanity in darkness in Werepig form.
+:Wormwood  - Gains Sanity when planting most Plants.  He doesn't have a sanity drain from Wetness itself and Wet Items.
+:Wurt  -  Doesn't have a sanity drain from Wetness itself and Wet Items. Gains Sanity when holding Fish.
+:Wanda  - Takes half the sanity drain from staff items when middle-aged, and a quarter the sanity drain when old-aged. Loses only a third the usual sanity drain from equippable Shadow Items (the Dark Sword and Night Armor) when middle-aged, and no sanity drain when old-aged.
+
+ Trivia
+*Sanity was added in the ''Insanity!'' update.
+*Distortion can be turned off in the Options menu, removing the blurry effect on the edges of the screen that occurs from Sanity loss. This can also boost performance on slow systems.
+*In the ''Hamlet'' DLC, when being in any interior, there is no loss of sanity in Darkness.
+*The sound effect that plays once full insanity is reached is a distorted version of the Dawn theme.
+
+ Gallery
+<gallery captionalign="center" spacing="small" hideaddbutton="true">
+Sanity Badge.gif|All stages of the Sanity meter.
+Sanity Meter Stages.png|The Sanity meter in different stages.
+Hunger Health Sanity Pins.jpg|A pin of the Sanity symbol from Klei's online store.
+</gallery>
+
+
+es:Cordura
+Category:Gameplay

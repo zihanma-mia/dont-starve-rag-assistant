@@ -1,0 +1,42 @@
+# Pinacle
+
+|occasional = 
+|rare = 
+}}
+
+The '''Pinacle Biome''' is a biome exclusive to the ''Hamlet'' DLC. This biome is located on a separate island, with its own plants, structures, and most noticeably the BFB's Nest. The player gains access to the island after being caught and transported to it by the BFB. The player will always spawn in the BFB's Nest after being transported. The journey will make the character lose a bit of sanity, just like a Wormhole would do.
+
+Players can find Rocks, Flint, and Twigs, along with Weathered shrubs, trees, and branches. This is the only biome in which the Regal Scepter is located. A single Sinkhole spawns somewhere in this biome, providing an exit from the island. Rarely, a Tallfort setpiece will be found here as well.
+
+Mining the sinkhole leads to a cave system similar to the Ancient Pig Ruins and Mant Hill, consisting of a series of connected rooms. These rooms can have Mushtrees, Light Flowers, Ferns, Unimportant Pillars, and Stalagmites in them. In one of the rooms there will be a Stone Plug in the middle of the back wall. Mining this rock will trigger a single Earthquake, which will create a passage out of the caves. This passage will lead to one Cave Cleft on any of the other 4 islands, regardless of whether or not it had been explored. The passage can then be entered from the Cave Cleft to take the player back to the BFB's Island again.
+
+It is covered in Rocky Turf which can be dug up with a Pitchfork. Crows are birds that land in this biome.
+__NOTOC__
+BFB's Nest
+
+|renew = Cannot be destroyed
+|biome = Pinacle
+|spawnCode = "roc_nest"
+|Box title = BFB's Nest}}The heart of '''BFB's Nest''' consists of 4 Petrified Eggs and a Stone Egg (which will hatch into a Ro Bin). It is surrounded by a Weathered House, Rusty Lamp, Weathered Trunk, some Weathered Trees, branches, sticks and shrubs. The Petrified Eggs can be mined for 3 items, which will either be Rocks, Red Gems, Blue Gems, or Purple Gems.
+
+
+  Tips
+* Players should not be concerned if they arrive without a Pickaxe. Every resource needed to make one is available on the island, likely to make sure that players are not trapped on it because they cannot mine the Sinkhole.
+* The Cave Cleft that connects to the cave is randomly selected when the Stone Plug is mined, not during world generation. This might prove extremely useful, if the player got to the BFB island in the early days using a Bird Whistle and immediately land on the Palace Island with the regal scepter to give to the Pig Queen
+* It isn't a bad idea to telelocate the Iron Hulk here, as all of his pieces will land in extremely close proximity, allowing for easy farming of Gears, Iron, and Living Artifacts.
+
+  Trivia 
+* Sometimes there are Tallbirds on this island.
+* "Pinacle" is either a misspelling of the word "pinnacle" or a reference to an obsolete form of the word.<ref>https://en.wiktionary.org/wiki/pinacle#Old_French</ref>
+* It was previously possible to find 2 Regal Scepters simultaneously on the same island, but this was later fixed.<ref>https://forums.kleientertainment.com/forums/topic/104255-game-update-319878/</ref>
+
+  Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Roc Robin Nest.png|Willow discovering the BFB's nest in the Pinacle biome.
+</gallery>
+
+References
+<references />
+
+vi:Đỉnh Núi
+Category:Hamlet

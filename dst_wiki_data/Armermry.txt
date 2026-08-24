@@ -1,0 +1,49 @@
+# Armermry
+
+Armermry 
+)
+|filter = 
+|skill = 
+|perk = Gives Loyal Merm Guards the opportunity to craft Swamp Brawler Helmets.
+|dst = 1
+|spawnCode = "merm_armory"
+|scrapbook = While stocked with Cut Grass and Logs, Guard Merm will grab a Swamp Brawler Helmet from it, reducing its stores.<br>Swamp Brawler Helmets are a cheap way for a merm to get 50% protection from damage for a short while.
+}}
+
+The '''Armermry''' is a character-specific structure exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Wurt with 2 Boards, 5 Logs, and 5 Cut Grass after mastering the Hardheaded I skill. The Armermry can only be build on Marsh Turf.
+
+  Usage 
+
+When Loyal Merm Guards without an equipped head-item are near an Armermry, they will craft a Swamp Brawler Helmet and equip it. Every crafted helmet will use 1 Log and 1 Cut Grass from the Armermry. After 5 crafted helmets, the door of the Armermry will stay open and the Armermry will need to be refilled with Logs and Cut Grass in order to deliver more helmets. Only Wurt and characters wearing a Clever Disguise can refill the Armermry.
+
+
+ Superior Armermry 
+)
+|filter = 
+|skill = 
+|perk = Gives Loyal Merm Guards the opportunity to craft Swamp Warrior Helmets.
+|dst = 1
+|spawnCode = "merm_armory_upgraded"
+|scrapbook = While stocked with Cut Grass and Logs, Guard Merm will grab a Swamp Warrior Helmet from it, reducing its stores.<br>Swamp Warrior Helmets are a better design over their Brawler cousin, providing 70% resistance from damage for a longer period of time.
+}}
+
+The '''Superior Armermry''' is a character-specific structure exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Wurt with 4 Boards, 1 Tentacle Spots, 5 Logs, and 5 Cut Grass after mastering the Hardheaded II skill. The Superior Armermry can only be build on Marsh Turf.
+
+  Usage 
+
+When Loyal Merm Guards without an equipped head-item are near an Superior Armermry, they will craft a Swamp Warrior Helmet and equip it. Every crafted helmet will use 1 Log and 1 Cut Grass from the Superior Armermry. After 5 crafted helmets, the door of the Superior Armermry will stay open and the Superior Armermry will need to be refilled with Logs and Cut Grass in order to deliver more helmets. Only Wurt and characters wearing a Clever Disguise can refill the Superior Armermry.
+
+
+  Trivia 
+
+* The Armermry and Superior Armermry were added in the ''Skill Spotlight: Wurt & Winona'' update.
+
+  Gallery 
+
+<gallery>
+Armermry Burnt.png|A burnt Armermry.
+</gallery>
+
+
+Category:Character-Specific
+Category:Flammable Objects

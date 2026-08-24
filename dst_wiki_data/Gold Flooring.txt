@@ -1,0 +1,28 @@
+# Gold Flooring
+
+()
+|filter = 
+|numtogive = 4
+|stack = 20
+|burnTime = 15/7.5 sec
+|dst = 1
+|scrapbook = Can be placed on dirt ground to change the type of ground.
+|spawnCode = "turf_cotl_gold"
+}}
+
+'''Gold Flooring''' is a craftable Turf Item exclusive to ''Don't Starve Together'', introduced in the Cult of the Lamb Crossover update. Its rare Blueprint can be obtained by contributing a Red Crown to the Antlion. It is crafted with Rocks and a Gold Nugget, producing 4 turf items.
+
+  Trivia 
+
+* The Gold Flooring was added in the ''Cult of the Lamb Crossover'' update.
+
+
+
+vi:Gold Flooring
+Category:Turf Items
+Category:Don't Starve Together
+Category:Cult of the Lamb Crossover
+Category:Decorations Filter
+Category:Flammable Objects
+Category:Fuel
+Category:Blueprint Exclusive

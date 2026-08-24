@@ -1,0 +1,28 @@
+# Volcano Turf
+
+)
+|stack = 20
+|burnTime = 90/45 sec
+|spawnCode="turf_volcano"}}
+
+'''Volcano Turf''' is one of the Turf items that appears in the ''Shipwrecked'' DLC, acquired by digging Volcano tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as fuel.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Bamboo Roots, Viney Bush Roots, Coconuts, and Jungle Tree Seeds cannot be planted on these Turfs.  Elephant Cacti and Coffee Plants can be planted on these turfs. Flooding can happen on this turf, but this is not seen unless transported due to floods not spawning in the volcano.
+
+Lureplants can be planted on this Turf, but Eyeplants cannot spawn, so it is great for Lureplant farms while not spending any more resources than those used to craft the Pitchfork.
+
+When placed on the Surface World and the area is large enough, Toucans are the only Birds that will spawn and land on these turfs. During Hurricane Season, there are no birds that spawn and land on these turfs.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+ground_lava_rock.png|Volcano Turf texture.
+Volcano Turf Stand.png|Wilson standing on Volcano Turf.
+Volcano Turf Map.png|Volcano Turf as seen on the Map.
+</gallery>
+
+
+es:Suelo Volcánico
+Category:Fuel
+Category:Flammable Objects
+Category:Naturally Spawning Objects
+Category:Non-Renewable

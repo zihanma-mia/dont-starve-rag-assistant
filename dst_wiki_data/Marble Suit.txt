@@ -1,0 +1,85 @@
+# Marble Suit
+
+|ingredient1 = Marble
+|multiplier1 = 6
+|ingredient2 = Rope
+|multiplier2 = 2
+|perk = Reduces speed by 30%.
+|durability = 1050 hp<br>
+735 hp 
+<br>773 true hp
+|stack = Does not stack
+|spawnCode = "armormarble"
+|droppedBy =  ()<br>( )
+|description = It's heavy, but it will protect you.|protection=95%}}
+
+The '''Marble Suit''' is a wearable Armor, crafted in the Fight Tab. It requires 6 marble and 2 Ropes to craft and an Alchemy Engine to prototype.
+
+It has 1050 (735 ) durability and absorbs 95% of physical damage, and will also reduce the player's speed by 30% when equipped. Not considering its durability, the marble armor effectively adds 2850 hp to the average survivor.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Marble Plate Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Marble Plate Armor'''<br>''This armor is the fastest way there is to get chiseled abs.''<br>See ingame
+Marble Splint Mail Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Marble Splint Mail'''<br>''This splint mail is crafted of many marble slabs chained together.''<br>See ingame
+Marble Victory Armor Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Marble Victory Armor'''<br>''This armor may be heavy, but it makes your warrior's spirit soar.''<br>See ingame
+</gallery>
+
+  Tips
+* Because of this armor's speed penalty, it is better suited for tanking damage rather than kiting an opponent. This makes it best on Mighty Wolfgang who, thanks to his damage bonus, can not only kill enemies quickly, reducing the damage the armor takes, but also fully negate the movement speed penalty when Mighty.
+* This armor's high damage absorption makes it a good tanking armor on characters with low max health, such as Maxwell, allowing them to heal less often when tanking a boss. This is especially true in Don't Starve Together where armor absorption does not stack.
+* Due to the speed penalty, it isn't practical to wear this armor all the time. Players can switch to it when they want to tank in combat. Alternatively, a Walking Cane can be equipped along with the Marble Suit, negating most of the speed penalty. However, Walking Cane is not a decent weapon for most encounters. Experienced players can mostly overcome this problem by switching to a weapon before they attack, and switching back to Walking Cane before they dodge. Or alternatively, you can take off the suit when trying to avoid an attack and put it back on after you avoid an attack, but this is a fairly risky move which can require practice.
+* In Don't Starve Together, the decreased durability can leave players deterred from the chestplate. If the player desires to save on Marble while still regularly using this powerful chestplate, wearing armor that takes up the head slot is the best course of action. Football Helmets have damage resistance of 80%. By wearing the two pieces of armor, the Marble Suit will only absorb 51.6% of all incoming damage (and 54.3% of all damage absorbed by armor).  Doing so, the relatively small 735 durability is effectively increased to 1,353 - almost double.
+* In Don't Starve Together, Wolfgang is unaffected by the speed penalty of this item while in his Mighty form. This makes it an ideal armor due to its high damage reduction with virtually no drawback.
+* In Don't Starve Together, similarly, characters are unaffected by the speed penalty of this item while riding a Beefalo, though the rider does not take damage from most enemies in general while mounted, Mactusks and Bishops being notable outliers.
+
+  Trivia 
+* The Marble Suit was added in the ''The End Is Nigh'' update.
+* As of the ''It's Not A Rock!'' update, the Marble Suit is renewable, since Marble can be obtained from Earthquakes in Caves. It can also be mined from Marble Shrubs grown from Marble Beans in ''Don't Starve Together''.
+* A character wearing a Marble Suit makes a small clanking noise when walking.
+*In the May 28, 2020 patch for ''Don't Starve Together'', the cost of the Marble Suit was cut in half to 6 marble and 2 rope. But the durability was also decreased from 1050 to 735.
+
+  Gallery 
+<gallery type="slideshow" position="left" widths="350" hideaddbutton="true">
+Marble Suit Wilson.png|Wilson wearing a Marble Suit.
+Marble Suit Willow.png|Willow wearing a Marble Suit.
+Marble Suit Wolfgang.png|Wolfgang wearing a Marble Suit.
+Marble Suit Wendy.png|Wendy wearing a Marble Suit.
+Marble Suit WX-78.png|WX-78 wearing a Marble Suit.
+Marble Suit Wickerbottom.png|Wickerbottom wearing a Marble Suit.
+Marble Suit Woodie.png|Woodie wearing a Marble Suit.
+Marble Suit Wes.png|Wes wearing a Marble Suit.
+Marble Suit Maxwell.png|Maxwell wearing a Marble Suit.
+Marble Suit Wagstaff.png|Wagstaff wearing a Marble Suit.
+Marble Suit Wigfrid.png|Wigfrid wearing a Marble Suit.
+Marble Suit Webber.png|Webber wearing a Marble Suit.
+Marble Suit Walani.png|Walani wearing a Marble Suit.
+Marble Suit Warly.png|Warly wearing a Marble Suit.
+Marble Suit Wilbur.png|Wilbur wearing a Marble Suit.
+Marble Suit Woodlegs.png|Woodlegs wearing a Marble Suit.
+Marble Suit Wilba.png|Wilba wearing a Marble Suit.
+Marble Suit Wormwood.png|Wormwood wearing a Marble Suit.
+Marble Suit Wheeler.png|Wheeler wearing a Marble Suit.
+Marble Suit Winona.png|Winona wearing a Marble Suit.
+Marble Suit Wortox.png|Wortox wearing a Marble Suit.
+Marble Suit Wurt.png|Wurt wearing a Marble Suit.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+The End is Nigh.jpg|Marble Suit as seen in the poster for the ''The End is Nigh'' update.
+</gallery>
+
+
+es:Armadura de mármol
+ja:Marble Suit
+ru:Мраморная броня
+zh:大理石護甲
+vi:Giáp Cẩm Thạch
+Category:Science
+Category:Equipable Items
+Category:Armor
+Category:Fight Tab
+Category:Armour Filter
+Category:Limited use
+Category:Non-Flammable
+Category:Speed Loss

@@ -1,0 +1,76 @@
+# Beekeeper Hat
+
+|ingredient1 = Silk
+|multiplier1 = 8
+|ingredient2 = Rope
+|multiplier2 = 1
+|durability = 750 HP<br>1050 HP <br>1312.5 true hp
+|waterResistance = 20%
+|perk = 
+|droppedBy =  
+|stack = Does not stack
+|spawnCode = "beehat"
+|description = Protection against angry bees.|protection=80% of damage taken from all types of Bees.}}
+
+The '''Beekeeper Hat''' is a wearable Armor item, crafted in the Dress Tab. It requires 8 Silk and 1 Rope to craft and an Alchemy Engine to prototype.
+
+The Beekeeper Hat has 750 durability and absorbs 80% of damage taken from Bees and Killer Bees. It is useful when a player is harvesting Honey from a Bee Box or destroying Beehives.
+
+  Downloadable Content 
+In all DLCs, the Beekeeper Hat provides 20% Wetness resistance during Rain. In the ''Shipwrecked'' DLC, it can be obtained from the Slot Machine.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', the Beekeeper Hat additionally reduces damage taken from Grumble Bees and the Bee Queen by the same amount, making it very useful when farming Royal Jelly. It also has 40% more durability (1050).
+
+The Beekeeper Hat also additionally reduces the stagger from getting hit by bee enemies, which can be useful in avoiding getting stun-locked by a large horde of Grumble Bees during the Bee Queen fight. With any other armor piece, the player may take many hits if they happen to get overwhelmed, which will not happen with the Beekeeper Hat equipped.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Bee Bonnet Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Bee Bonnet'''<br>''A tasteful veil keeps the bees from getting in.''<br>See ingame
+Mourning Veil Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Mourning Veil'''<br>''For the fashionably morose.''<br>See ingame
+</gallery>
+
+  Trivia 
+* The Beekeeper Hat was added in the ''October 2, 2012'' update.
+
+  Gallery 
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Beekeeper Hat Wilson.png|Wilson wearing a Beekeeper Hat.
+Beekeeper Hat Willow.png|Willow wearing a Beekeeper Hat.
+Beekeeper Hat Wolfgang.png|Wolfgang wearing a Beekeeper Hat.
+Beekeeper Hat Wendy.png|Wendy wearing a Beekeeper Hat.
+Beekeeper Hat WX-78.png|WX-78 wearing a Beekeeper Hat.
+Beekeeper Hat Wickerbottom.png|Wickerbottom wearing a Beekeeper Hat.
+Beekeeper Hat Woodie.png|Woodie wearing a Beekeeper Hat.
+Beekeeper Hat Wes.png|Wes wearing a Beekeeper Hat.
+Beekeeper Hat Maxwell.png|Maxwell wearing a Beekeeper Hat.
+Beekeeper Hat Wagstaff.png|Wagstaff wearing a Beekeeper Hat.
+Beekeeper Hat Wigfrid.png|Wigfrid wearing a Beekeeper Hat.
+Beekeeper Hat Webber.png|Webber wearing a Beekeeper Hat.
+Beekeeper Hat Walani.png|Walani wearing a Beekeeper Hat.
+Beekeeper Hat Warly.png|Warly wearing a Beekeeper Hat.
+Beekeeper Hat Wilbur.png|Wilbur wearing a Beekeeper Hat.
+Beekeeper Hat Woodlegs.png|Woodlegs wearing a Beekeeper Hat.
+Beekeeper Hat Wilba.png|Wilba wearing a Beekeeper Hat.
+Beekeeper Hat Wormwood.png|Wormwood wearing a Beekeeper Hat.
+Beekeeper Hat Wheeler.png|Wheeler wearing a Beekeeper Hat.
+Beekeeper Hat Winona.png|Winona wearing a Beekeeper Hat.
+Beekeeper Hat Wortox.png|Wortox wearing a Beekeeper Hat.
+Beekeeper Hat Wurt.png|Wurt wearing a Beekeeper Hat.
+Beekeeper Hat Walter.png|Walter wearing a Beekeeper Hat.
+</gallery>
+
+__NOTOC__
+
+fr:Chapeau d'apiculteur
+Category:Science
+Category:Equipable Items
+Category:Armor
+Category:Hats
+Category:Dress Tab
+Category:Armour Filter
+Category:Limited use
+Category:Non-Flammable
+Category:Water Resistant

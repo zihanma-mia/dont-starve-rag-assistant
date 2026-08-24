@@ -1,0 +1,77 @@
+# Fireflies
+
+<br>,  
+|spawnCode = "fireflies"
+|specialAbility = Emits light.
+|renew = No <br> Yes 
+|drops =  ()
+}}
+ ()
+|spawnCode = "fireflies"
+|spoil = Never spoils
+|perk = Can be released to emit light.
+}}
+
+'''Fireflies''' are passive light-producing Mobs that appear at night in Forest and Grassland Biomes and all the time in Caves, mainly in Mushtree Forests. They are used to make the Miner Hat and Pumpkin Lantern. Fireflies can also be used to refuel Miner Hats and Lanterns by 39%.
+
+Fireflies can be captured with a Bug Net by pressing the "Do Action" button (Spacebar by default) when nearby. Under certain situations (PC) it may not be possible to catch the fireflies with the "Do Action" button whilst you are near them and they are not emiting light. Therefore use a torch or setup a campfire nearby, change to the bug net to click on them using the mouse to walk up and catch them.
+
+Standing in Firefly light resets the timer in which Charlie will attack during the night, though the light from Fireflies will disappear until the player leaves their vicinity. If the player does not have a source of fire, that player may walk into and out of a group Fireflies for survival during the night. This can still be dangerous, as Sanity will drop significantly.
+
+Releasing Fireflies near a Fire Pit or other key locations in one's base camp might come in handy, as glowing light will indicate their positions in total darkness of the night.
+
+Fireflies on the ground will take up space, so the player is unable to build in that spot unless they are caught.
+
+Fireflies are renewable by using the Seed of Ruin.
+
+ 32px Downloadable Content 
+In the ''Reign of Giants'' DLC, Fireflies are found abundantly in Deciduous Forest Biomes, making it one of their natural habitats.
+
+In the ''Shipwrecked'' DLC, Fireflies are found in Jungle Biomes and do not appear during Hurricane Season. Fireflies are also used to craft the Boat Lantern. There is a small chance that fireflies can be obtained from a slot machine, thus making fireflies renewable.
+
+In the ''Hamlet'' DLC, Fireflies can be found in Rainforest and Deep Rainforest Biomes. Fireflies will appear at dusk if the player is under the canopies of Deep Rainforest and Gas Rainforest.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', there are two instances where fireflies are renewable:
+* Three fireflies respawn every Summer upon the Oasis Lake filling up.
+* If there are less than 10 fireflies under the canopy of a Great Tree Trunk, there is a 70% chance one firefly will spawn per day for each canopy that meets this condition.
+
+Winona uses Fireflies to craft her Spotlights.
+
+  Usage 
+
+
+
+
+
+
+  Trivia 
+* Before mid-June 2014, Fireflies were included in the drop table for Tumbleweed.<ref>http://forums.kleientertainment.com/topic/37389-patch-notes-rev-103865-june-12-2014/</ref>
+* Fireflies can be spotted during a Full Moon.
+
+  Bugs 
+* Fireflies can be caught during the daytime, they only become invisible but remain present at the same place. The player can wield a Net, then press the action button when close enough to their location. Unless there is a closer object that can be interacted with, Fireflies will be caught even if they are not visible. This has been fixed in ''Shipwrecked'' and ''Shipwrecked'' compatible worlds.
+
+  Gallery 
+<gallery captionalign="center" widths="183" hideaddbutton="true">
+Firefly night snow.png|Fireflies at night while it is snowing.
+Fireflies-0.png|Lower-left: 1 Firefly. Upper-left: 40 Fireflies dropped individually. Right: 40 Fireflies dropped by breaking a Chest.
+Dontstarve-day34.png|Fireflies placed around a base camp to indicate features.
+Fireflies inside a Mini Glacier.png|Fireflies inside a Mini Glacier.
+</gallery>
+
+ References 
+
+
+
+__NOTOC__
+fr:Lucioles
+Category:Light Sources
+Category:Non-Renewable
+Category:Cave Creatures
+Category:Naturally Spawning Objects
+Category:Fuel
+Category:Surface Creatures
+Category:Passive Creatures
+Category:Nocturnals
+Category:Non-Flammable

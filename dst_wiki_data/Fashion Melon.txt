@@ -1,0 +1,67 @@
+# Fashion Melon
+
+|hpRestored = - 6-10/min (only with )
+|sanityRestored = -2/min
+|description = Refreshing, but sticky.}}
+
+The '''Fashion Melon''' is a wearable Dress Item in the ''Reign of Giants'' DLC. It requires 1 Watermelon and 3 Twigs to craft and a Science Machine to prototype.
+
+It grants 120 points of protection from Overheating, provides a cooling effect of 55°, and will drain the player's Sanity by 2 points per minute. Despite providing some protection from Rain, the Fashion Melon will gradually increase the player's Wetness up to a maximum of 33. The Fashion Melon does not have a durability, but instead rots after 3 days, similar to the Ham Bat, Garland, and Ice Cube.
+
+Wearing it retains your current wetness level if at 33 or above, regardless of world temperature. Although nearby sources of heat (Fire, Magma, etc) will still decrease Wetness.
+
+Wearing the Fashion Melon while playing with WX-78 will cause the player to take damage periodically.
+ Tips
+*Wurt can make the most effective use of the Fashion Melon during the Summer, as she is only affected by Wetness' temperature effects, her sanity increase from holding live Fish outweights the Fashion Melon's decrease, and she can get to 100 Wetness by jumping off a Boat's plank twice with no downsides (then using Fashion Melon to retain said Wetness). The hat can thus be an alternative for those who didn't catch/kept an [https://dontstarve.fandom.com/wiki/Ocean_Fishes#Ice_Bream Ice Bream] from Winter, as Watermelons are Spring/Summer crops.
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fashion Pumpkin Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fashion Pumpkin'''<br>''Fashionable accessory for those forced to wander this world on Halloween Night.''<br>See ingame
+</gallery>
+
+  Bugs 
+* Due to the way the game is coded, the Fashion Melon also prevents freezing during Winter. This won't happen in ''Don't Starve Together''.
+
+  Trivia 
+* The Fashion Melon was first revealed in the ''A Feet Of Strength'' trailer for the ''Reign Of Giants'' March 12, 2014 beta.
+
+  Gallery 
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Fashion Melon Wilson.png|Wilson wearing a Fashion Melon.
+Fashion Melon Willow.png|Willow wearing a Fashion Melon.
+Fashion Melon Wolfgang.png|Wolfgang wearing a Fashion Melon.
+Fashion Melon Wendy.png|Wendy wearing a Fashion Melon.
+Fashion Melon WX-78.png|WX-78 wearing a Fashion Melon.
+Fashion Melon Wickerbottom.png|Wickerbottom wearing a Fashion Melon.
+Fashion Melon Woodie.png|Woodie wearing a Fashion Melon.
+Fashion Melon Wes.png|Wes wearing a Fashion Melon.
+Fashion Melon Maxwell.png|Maxwell wearing a Fashion Melon.
+Fashion Melon Wagstaff.png|Wagstaff wearing a Fashion Melon.
+Fashion Melon Wigfrid.png|Wigfrid wearing a Fashion Melon.
+Fashion Melon Webber.png|Webber wearing a Fashion Melon.
+Fashion Melon Walani.png|Walani wearing a Fashion Melon.
+Fashion Melon Warly.png|Warly wearing a Fashion Melon.
+Fashion Melon Wilbur.png|Wilbur wearing a Fashion Melon.
+Fashion Melon Woodlegs.png|Woodlegs wearing a Fashion Melon.
+Fashion Melon Wilba.png|Wilba wearing a Fashion Melon.
+Fashion Melon Wormwood.png|Wormwood wearing a Fashion Melon.
+Fashion Melon Wheeler.png|Wheeler wearing a Fashion Melon.
+Fashion Melon Winona.png|Winona wearing a Fashion Melon.
+Fashion Melon Wortox.png|Wortox wearing a Fashion Melon.
+Fashion Melon Wurt.png|Wurt wearing a Fashion Melon.
+</gallery>
+
+
+Category:Equipable Items
+Category:Cooling
+Category:Reign of Giants
+Category:Hats
+Category:Dress Tab
+Category:Items
+Category:Sanity Loss
+Category:Perishables
+Category:Water Resistant
+Category:Limited use
+Category:Non-Flammable
+Category:Shipwrecked

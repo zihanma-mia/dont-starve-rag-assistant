@@ -1,0 +1,73 @@
+# Dark Sword
+
+|ingredient1    = Nightmare Fuel
+|multiplier1    = 5
+|ingredient2    = Living Log
+|multiplier2    = 1
+|stack          = Does not stack
+|damage         = 
+|durability     = 100 uses
+|perk           = 
+|sanityRestored = -20/min<br>-6.6/min (middle-aged)<br>0/min ()(elderly)
+|spawnCode      = "nightsword"
+|droppedBy = ( )<br>(   )
+|soldBy =  ( &times;50) }}
+
+The '''Dark Sword''' is a Magical Melee Weapon. It requires a Shadow Manipulator to prototype and costs 5 Nightmare Fuel and 1 Living Log to craft. The Dark Sword does 68 damage per hit and has 100 uses. It also drains Sanity by 20 /minute while equipped. It is one of Maxwell's starting items in the singleplayer game.
+
+The Dark Sword is one of the strongest Melee Weapons in the game, in terms of reliable, player-dealt damage. Due to their perks, the Dark Sword proves the most useful when wielded by Wolfgang, Maxwell, Wigfrid and Wanda.
+
+  Downloadable Content 
+
+In the ''Hamlet'' DLC, Dark Swords can be bought for 50 Oincs at The Flying Pig Arcane Shop in the Pig City.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', as the Dark Sword is a shadow weapon, Wanda can deal 81.6 damage with it when she is in her middle-aged stage, and 119 damage, when she is in her elderly stage. She also loses only 6.6  when wearing the sword in her middle-aged stage, and no sanity when she is in her elderly stage.
+
+ Skins 
+
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Corrupted Blade Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Corrupted Blade'''<br>''Show them no mercy.''<br>See ingame
+File:Cursed Sabre Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Cursed Sabre'''<br>''Your enemies are usually slain before the curse can take effect. A pity, really''<br>See ingame
+Lightsbane Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>[https://terraria.fandom.com/wiki/Light%27s_Bane Lightsbane]'''<br>''A sword born of darkest pitch with blades of blackest shade.''<br>See ingame
+Twisted Dagger Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Twisted Dagger'''<br>''Try not to listen to its whispers...''<br>See ingame
+File:The Lamb's Blade Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>The Lamb's Blade'''<br>''This blade will shear through anything that opposes you.''<br>See ingame
+</gallery>
+
+  Tips 
+
+* Saving Maxwell's Dark Sword for stronger mobs later in the game, or for emergency situations, and until the player obtains a Shadow Manipulator and enough of the Weapon's ingredients is advised.
+* As Wanda, Dark Swords are best used when she is old, as she gains a 1.75x attack damage buff to Shadow Weapons. She also does not suffer from the Sanity drain.
+* It is smart to use the Dark Sword on the Lunar Island to keep your Enlightenment low.
+
+  Trivia 
+* The Dark Sword was added in the ''Insanity!'' update.
+* The design of the Dark Sword appears to be a combination of Nightmare Fuel's visual elements and the shape of a [https://en.wikipedia.org/wiki/Scimitar scimitar], a sword stereotypically used by Ottomans and relative Middle Eastern populace, originating in the 9th century (along with its usage seen in some parts of North India).
+* Maxwell’s quote for the dark sword appears to a reference to the famous line from the poem ''[https://en.wikipedia.org/wiki/Jabberwocky The Jabberwocky]'' by Lewis Carroll.
+* In the singleplayer game, Wilson's quote for the Dark Sword is "I dreamed it myself!", Willow's is "It's like my dreams can hurt real things!", and WX-78's is "I CAN HACK THIS WORLD".
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Wilson Dark Sword.png|Wilson wielding a Dark Sword.
+Wilson with Sword.png|The Dark Sword when left on the ground.
+Insanity!.jpg|Dark Sword as seen in the poster for the ''Insanity!'' update.
+</gallery>
+
+
+vi:Gươm Đen
+Category:Equipable Items
+Category:Weapons
+Category:Melee Weapons
+Category:Magic Tab
+Category:Weapons Filter
+Category:Shadow Magic Filter
+Category:Sanity Loss
+Category:Limited use
+Category:Non-Flammable
+Category:Mob Dropped Items
+Category:Boss Dropped Items
+__NOTOC__

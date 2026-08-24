@@ -1,0 +1,53 @@
+# Booty Bag
+
+, , Found in Ocean
+}}
+
+The '''Booty Bag''' is a type of Backpack introduced in the ''Shipwrecked'' DLC. It can be found floating in the Ocean in a random location, by digging up an X Marks the Spot, or as a reward for defeating the Quacken.
+In addition to providing 8 slots of storage, the Booty Bag generates a Dubloon up to once per day while being continuously worn.
+
+Dubloons fall from the Booty Bag into the environment instead of being generated inside the Booty Bag. Dubloons will drop only after it has been equipped continuously for a day, and removing the Booty Bag even temporarily resets this wait time.
+
+Players should be cautious around open flames or lightning when the Booty Bag is on the ground, as like the Backpack, it's a flammable item. As with the Backpack, any flammable items inside of it will be burnt to ashes upon it being burnt, dropping the rest on the spot.
+
+  Tips 
+
+* This item is particularly good for Woodlegs. since his Lucky Hat requires 10 Dubloons.
+
+  Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Booty Bag Wilson.png|Wilson wearing a Booty Bag.
+Booty Bag Willow.png|Willow wearing a Booty Bag.
+Booty Bag Wolfgang.png|Wolfgang wearing a Booty Bag.
+Booty Bag Wendy.png|Wendy wearing a Booty Bag.
+Booty Bag WX-78.png|WX-78 wearing a Booty Bag.
+Booty Bag Wickerbottom.png|Wickerbottom wearing a Booty Bag.
+Booty Bag Woodie.png|Woodie wearing a Booty Bag.
+Booty Bag Wes.png|Wes wearing a Booty Bag.
+Booty Bag Maxwell.png|Maxwell wearing a Booty Bag.
+Booty Bag Wagstaff.png|Wagstaff wearing a Booty Bag.
+Booty Bag Wigfrid.png|Wigfrid wearing a Booty Bag.
+Booty Bag Webber.png|Webber wearing a Booty Bag.
+Booty Bag Walani.png|Walani wearing a Booty Bag.
+Booty Bag Warly.png|Warly wearing a Booty Bag.
+Booty Bag Wilbur.png|Wilbur wearing a Booty Bag.
+Booty Bag Woodlegs.png|Woodlegs wearing a Booty Bag.
+Booty Bag Wilba.png|Wilba wearing a Booty Bag.
+Booty Bag Wormwood.png|Wormwood wearing a Booty Bag.
+Booty Bag Wheeler.png|Wheeler wearing a Booty Bag.
+</gallery>
+
+<gallery captionalign="center">
+Comp.jpg|Comparison between a normal Chest and a Booty Bag.
+Show.jpg|An equipped Booty Bag has 8 inventory slots.
+BootyBagTreasure.png|Booty Bag drop with an X Marks the Spot Treasure.
+</gallery>
+
+
+
+Category:Equipable Items
+Category:Containers
+Category:Non-Flammable
+Category:Boss Dropped Items
+Category:Naturally Spawning Objects
+Category:Backpacks

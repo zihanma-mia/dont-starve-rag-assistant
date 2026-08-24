@@ -1,0 +1,50 @@
+# Cookie Cutter Cap
+
+|ingredient1 = Cookie Cutter Shell
+|multiplier1 = 4
+|perk = 
+|ingredient2 = Rope
+|multiplier2 = 1
+|durability = 525hp <br>725true hp
+|stack = Does not stack
+|waterResistance = 35%
+|description = One must always be sharply dressed.|protection=70%}}
+
+The '''Cookie Cutter Cap''' is wearable Armor exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is crafted in the Fight tab. It requires 4 Cookie Cutter Shell and one Rope.
+
+It has a Durability of 525 and absorbs 70% of physical damage, as well as granting 35% resistance to Wetness, the highest of any protective headgear. Not considering its durability, the Cookie Cutter Cap effectively adds 350 hp to the average survivor.
+
+The Cookie Cutter Cap can be given to a Pig or Bunnyman to wear, which will provide them with the damage absorption effect.
+
+
+  Trivia 
+* The Cookie Cutter Cap was introduced in the ''Salty Dog'' update.
+
+
+ Gallery
+<gallery widths="350" hideaddbutton="true" type="slideshow" position="left">
+Cookie Cutter Cap Wilson.png|Wilson wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Willow.png|Willow wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Wolfgang.png|Wolfgang wearing the Cookie Cutter Cap.
+Cookie Cutter Cap Wendy.png|Wendy wearing a Cookie Cutter Cap.
+Cookie Cutter Cap WX-78.png|WX-78 wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Wickerbottom.png|Wickerbottom wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Woodie.png|Woodie wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Wes.png|Wes wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Maxwell.png|Maxwell wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Wigfrid.png|Wigfrid wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Webber.png|Webber wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Winona.png|Winona wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Warly.png|Warly wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Wortox.png|Wortox wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Wormwood.png|Wormwood wearing a Cookie Cutter Cap.
+Cookie Cutter Cap Wurt.png|Wurt wearing a Cookie Cutter Cap.
+</gallery>
+
+
+vi:Cookie Cutter Cap
+Category:Return of Them
+Category:Armour Filter
+Category:Hats
+Category:Equipable Items
+Category:Armor

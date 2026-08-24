@@ -1,0 +1,29 @@
+# Scales
+
+)
+|soldBy =  ( &times;30) 
+|stack = 10
+|spawnCode = "dragon_scales"
+}}
+
+'''Scales''' are a rare item in ''Reign of Giants''. They are dropped by the Summer Giant, Dragonfly. Scales are used to craft fire-resistant items: the Scalemail, which grants wearer immunity to fire damage, and the fire-proof container, the Scaled Chest.
+
+ Hamlet
+Scales are also included in the ''Hamlet'' DLC, however, the Dragonfly is not present. Instead, Scales can be bought for 30 Oincs at 'The Sty' Oddities Emporium in the Pig City.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Scales can be used to craft Scaled Flooring and the Scaled Furnace. The flooring limits the rate that fire spreads to objects placed on it, while the furnace is an infinite light and heat source similar to Magma.
+
+  Usage 
+
+
+
+
+
+fr:Écailles
+vi:Vảy
+Category:Items
+Category:Reign of Giants
+Category:Boss Dropped Items
+Category:Resources
+Category:Non-Flammable

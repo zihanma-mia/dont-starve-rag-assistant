@@ -1,0 +1,26 @@
+# Collected Dust
+
+|tier = 11
+|foodValue = Decoration &times;2
+|stack = 40
+|spawnCode = "refined_dust"}}
+
+The '''Collected Dust''' is a Food Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be crafted with 1 Salt Crystals, 2 Rocks and 1 Nitre. To craft it, a player must unlock the Blueprint from a red Fountain of Knowledge's Distilled Knowledge. Additionally, each Ancient Kiln found in the Ancient Archive will spawn with a single Collected Dust.
+
+It is used to cook Amberosia and craft the Thulecite Bugnet.
+
+ Usage
+
+
+
+ Trivia 
+* The Collected Dust was introduced in the ''Forgotten Knowledge'' update.
+* Wendy's quote is likely a reference to the famous quote from the bible, referencing death and rebirth.
+* Wortox' quote is a reference to [https://en.wikipedia.org/wiki/Peter_Pan Disney's Peter Pan]'s famous quote "All it takes is faith, trust and a little bit of pixie dust."
+* Woodie's quote references Maple Sugar, a common Canadian treat.
+
+
+Category:Return of Them
+Category:Refined Materials Filter
+vi:Collected Dust
+zh:尘土块

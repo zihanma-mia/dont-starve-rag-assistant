@@ -1,0 +1,45 @@
+# Captain Hat
+
+|soldBy =  ( &times;20) 
+}}
+
+The '''Captain Hat''' is a craftable Hat Item in the ''Shipwrecked'' DLC. It is found in the Nautical Tab, requires a Science Machine to prototype, and a Straw Hat, Bone Shards and Seaweed to craft. It lasts 2 days, and a Sewing Kit will restore it to full Durability.
+
+When worn, it causes Boats to lose their durability at half rate while sailing. It has no effect on the durability lost when the Boat hits Waves or is attacked. It also has no effect when the player character is not driving a boat. In addition to being crafted, it can also be found in Steamer Trunks, Blue Whales and X Marks the Spot treasure chests.
+
+Due to being a relative cheap item to craft, it may be practical to use it instead of entirely relying on Boat Repair Kits or crafting new Boats, especially in long expeditions where the player is away from or lacks the time to gather necessary supplies.
+
+ Hamlet
+The Captain Hat is also included in the ''Hamlet'' DLC, however, it cannot be crafted as some of its materials are unavailable. Instead, it can be bought for 20 Oincs at the The Sow's Ear Hat Shop in the Pig City.
+
+ Gallery
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Captain Hat Wilson.png|Wilson wearing a Captain Hat.
+Captain Hat Willow.png|Willow wearing a Captain Hat.
+Captain Hat Wolfgang.png|Wolfgang wearing a Captain Hat.
+Captain Hat Wendy.png|Wendy wearing a Captain Hat.
+Captain Hat WX-78.png|WX-78 wearing a Captain Hat.
+Captain Hat Wickerbottom.png|Wickerbottom wearing a Captain Hat.
+Captain Hat Woodie.png|Woodie wearing a Captain Hat.
+Captain Hat Wes.png|Wes wearing a Captain Hat.
+Captain Hat Maxwell.png|Maxwell wearing a Captain Hat.
+Captain Hat Wagstaff.png|Wagstaff wearing a Captain Hat.
+Captain Hat Wigfrid.png|Wigfrid wearing a Captain Hat.
+Captain Hat Webber.png|Webber wearing a Captain Hat.
+Captain Hat Walani.png|Walani wearing a Captain Hat.
+Captain Hat Warly.png|Warly wearing a Captain Hat.
+Captain Hat Wilbur.png|Wilbur wearing a Captain Hat.
+Captain Hat Woodlegs.png|Woodlegs wearing a Captain Hat.
+Captain Hat Wilba.png|Wilba wearing a Captain Hat.
+Captain Hat Wormwood.png|Wormwood wearing a Captain Hat.
+Captain Hat Wheeler.png|Wheeler wearing a Captain Hat.
+</gallery>
+
+
+es:Sombrero de capitán
+vi:Mũ Thuyền Trưởng
+Category:Shipwrecked
+Category:Craftable Items
+Category:Hats
+Category:Nautical Tab
+Category:Mob Dropped Items

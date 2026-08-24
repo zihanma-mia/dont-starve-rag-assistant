@@ -1,0 +1,14 @@
+# Smelter
+
+The '''Smelter''' is a craftable Structure exclusive to the ''Hamlet'' DLC. It is found in the Science Tab, requires 6 Cut Stones, 4 Boards, and 1 Red Gem to craft, and an Alchemy Engine to prototype. Upon interacting with the Smelter, a UI will appear that is similar to that of the Crock Pot. It will only accept Iron Ore or items made from Iron Ore, and once 4 Ore is placed inside, it will create a bar of Alloy. Items made from iron can be smelted in the Smelter.
+
+In the ''Shipwrecked'' DLC, the Smelter can be flooded.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Smelter Burnt.png|A burnt Smelter.
+</gallery>
+
+
+vi:Smelter
+Category:Science Tab

@@ -1,0 +1,17 @@
+# Coral Larva
+
+()
+|stack = 10
+|spawnCode = "corallarve"}}
+
+The '''Coral Larva''' is an Item introduced in the ''Shipwrecked'' DLC. It can be obtained by Hammering Coral Reefs and can be used to craft a Coral Nubbin.
+
+ Usage
+
+
+ Trivia
+* The Coral Larva was added to the ''Shipwrecked'' DLC more than a year after its official completion in the ''Home Sea Home'' update, after being tested in a beta branch for several months.
+
+vi:Coral Larva
+Category:Non-Renewable
+Category:Non-Flammable

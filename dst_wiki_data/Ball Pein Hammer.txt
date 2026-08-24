@@ -1,0 +1,22 @@
+# Ball Pein Hammer
+
+|durability = 10 uses
+|perk=Can chisel ancient statues for gold and relics.
+|stack = Does not stack
+|ds = 1
+|spawnCode= "ballpein_hammer"
+}}
+
+The '''Ball Pein Hammer''' is a craftable Item exclusive to the ''Hamlet'' DLC. It is found in the Treasure Hunting Tab, requires a Science Machine to prototype, and 2 Iron Ores and 1 Twig to craft.
+
+It can be used on Ruined Sculptures and Ancient Statues to get Lost Relics or Gold Nuggets and Gems respectively. Statues can be found either in the ruins or on the surface. If statues containing relics or gold are mined before a Ball Pein Hammer is used on them, the relic/gold will be destroyed.
+
+  Usage 
+
+
+
+
+vi:Ball Pein Hammer
+Category:Treasure Hunting Tab
+Category:Melee Weapons
+Category:Equipable Items

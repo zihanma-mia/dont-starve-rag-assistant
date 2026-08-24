@@ -1,0 +1,44 @@
+# Fish Tacos
+
+'''Fish Tacos''' is a Meat Food item made in the Crock Pot by combining 1 Corn and 1 Fishes. It takes 10 seconds to cook and 6 Days to Spoil.
+
+When consumed, it restores 20 , 37.5  and 5 .
+
+Adding exactly 1 Twig may result in Fishsticks, while adding 2 Twigs will result in Fish Tacos. Adding a Mandrake may result in Mandrake Soup.
+
+
+  Prerequisites 
+
+*Requires: link=Corn
+*Requires: link=Fishes
+
+  Recipe 
+
+
+
+ Examples 
+ A recipe for getting the most hunger value.}}
+
+
+
+
+  Tips 
+
+* Fish Tacos restores the same amount of Hunger as Fishsticks, but only half as much Health. This dish is guaranteed not to gain any hunger over its components, and is more expensive than Fishsticks with only half the health value. It might be preferable to completely avoid this dish.
+
+  Trivia 
+
+* Since Corn is required specifically, one can assume that Fish Tacos have corn tortillas.
+
+
+
+__NOTOC__
+pl:Rybne takos
+fr:Tacos au poisson
+pt:Tacos de Peixe (Fish Tacos)
+Category:Crock Pot Recipes
+Category:Food
+Category:Healing
+Category:Sanity Boost
+Category:Flammable Objects
+Category:Perishables

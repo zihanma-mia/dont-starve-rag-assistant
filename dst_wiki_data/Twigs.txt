@@ -1,0 +1,235 @@
+# Twigs
+
+)
+|hungerRestored = 9.375
+|affectsOnly = 
+|droppedBy =   &times;2 &times;2 ()<br>&times;2  ()<br>( 60%  (40%&times;3) )<br>( &times;2 &times;2 () )<br>( (15% ) )<br>(   () )
+|soldBy =  (&times;1) 
+|burnTime = 30/15 sec
+|foodValue =  &times; 1
+|stack = 40
+|spawnCode = "twigs"
+|filter = 
+|ingredient1 = Log
+|multiplier1 = 1 ( only)
+|skill = }}
+
+'''Twigs''' are one of the first Items acquired at the start of a new default game and are needed to craft many tools and other useful items, making them one of the most important crafting materials in ''Don't Starve''.
+
+Twigs should be one of the first items a player gathers at the start of a new game, along with Flint and Cut Grass.
+
+Twigs can be collected from Saplings, Spiky Bushes, Cave Banana Trees, and Spiky Trees. Spiky and Cave Banana Trees can be chopped down using any Axe and will drop one Twigs. Saplings and Spiky Bushes can be picked for 1 twigs and will regrow after 4 days. Twigs can sometimes be found as loot from Skeletons.
+
+Twigs are not edible, but they can be used as filler in many Crock Pot recipes and are required for making Fishsticks, Powdercake, and Kabobs. They can also be fed to Beefalo to restore 40  and 10 .
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' DLC, Twigs can now be harvested from Tumbleweeds, making them 100% renewable even if all the Saplings and Spiky Bushes end up burning. They can also be used in several new recipes, like the Battle Spear and Eyebrella.
+
+In the ''Shipwrecked'' DLC, Twigs can also be obtained from cutting down Mangrove Trees.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', digging up a planted Pine Cone, Birchnut or Twiggy Tree Cone will yield Twigs. Twigs can also be crafted by Wilson if the Transmutation Skill is selected. When cut down, Twiggy Trees drop varying amounts of Twigs depending on their size, unless they are in their dead lifecycle state. They will also periodically drop Twigs on their own. Additionally, they are also dropped by Grass Gators and can be attached to a Sea Fishing Rod as a Float. They are much less effective for healing Beefalo, restoring only 2  and 9.375 .
+
+  Crafting Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Crock Pot Recipes 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+de:Zweige
+es:Ramitas
+fr:Brindilles
+pl:Patyki
+ru:Ветки
+zh:樹枝
+pt:Gravetos (Twigs)
+Category:Items
+Category:Resources
+Category:Fuel
+Category:Flammable Objects
+Category:Mob Dropped Items
+Category:Beefalo Foods
+Category:Non-Survivor Foods
+__NOTOC__

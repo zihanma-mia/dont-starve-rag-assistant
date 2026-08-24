@@ -1,0 +1,29 @@
+# Friendly Fruit Fly Fruit
+
+|perk = Spawn 
+|stack = Does not stack
+|burnTime = 90/45 sec, if follower is dead.
+|spoil = 6 days, if follower is dead.
+|spawnCode = "fruitflyfruit"
+}}
+
+The '''Friendly Fruit Fly Fruit''' is an item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is dropped by the Lord of the Fruit Flies. Only one can exist on the surface world and one in the caves at a time, and it cannot be carried from the surface into the caves or vice versa.
+
+The Friendly Fruit Fly Fruit spawns one Friendly Fruit Fly. The Friendly Fruit Fly follows the Friendly Fruit Fly Fruit. If the Friendly Fruit Fly is killed, the Friendly Fruit Fly Fruit starts to spoil in 6 days, and the next Lord of the Fruit Flies killed will drop a new Friendly Fruit Fly Fruit.
+
+
+Friendly Fruit Fly
+
+
+The '''Friendly Fruit Fly''' is spawned by the Friendly Fruit Fly Fruit and follows it. It visits nearby Farm Plants to make them happy, one at a time while within a screen (~20 tiles) of a character.  It does nothing when unloaded, so crops abandoned by the player will receive no benefit from its tending capabilities.
+
+
+ Tips
+* Paired with the heavy Rains of Spring, the Friendly Fruit Fly can make Farm Plants produce Giant Vegetables with little to no input from the player.
+
+ Trivia 
+* The Friendly Fruit Fly Fruit and the Friendly Fruit Fly were introduced in the ''Reap What You Sow'' update.
+
+
+Category:Followers
+Category:Boss Dropped Items

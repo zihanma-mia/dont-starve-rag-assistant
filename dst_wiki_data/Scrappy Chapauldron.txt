@@ -1,0 +1,27 @@
+# Scrappy Chapauldron
+
+|stack = Does not stack
+|spawnCode = "scraphat"
+}}
+
+The '''Scrappy Chapauldron''' is an head slot Armor exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be obtained by defeating the Scrappy Werepig at the Junk Yard.
+
+The Scrappy Chapauldron has a Durability of 262.5 and absorbs 85% of incoming damage and provides a 20% bonus to water resistance. It also absorbs 100% of the damage from the falling junk the Scrappy Werepig throws at the Character. 
+
+  Trivia 
+
+*The Scrappy Chapauldron was introduced in the ''Scrappy Scavengers'' update.
+
+  Gallery 
+
+<gallery>
+Scrappy Chapauldron All Sides.png|Scrappy Chapauldron from all sides.
+</gallery>
+
+
+
+Category:From Beyond
+Category:Armor
+Category:Hats
+Category:Equipable Items
+Category:Water Resistant

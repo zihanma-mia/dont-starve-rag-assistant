@@ -1,0 +1,30 @@
+# Tackle Receptacle
+
+|tier = 1
+|perk = Grants access to the Fishing Tab.
+|spawnCode = "tacklestation"
+}}
+
+The '''Tackle Receptacle''' is a craftable Structure exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It requires 1 Driftwood Piece, 1 Bone Shards, and 1 Electrical Doodad to craft.
+
+Like other Prototypers, When standing close to a Tackle Receptacle, the players are able to prototype recipes for all Spoon and Spinnerbait Lures and all Floats.
+
+  Trivia 
+
+* The Tackle Receptacle was introduced in the ''Hook, Line, and Inker'' update.
+* Before ''She Sells Sea Shells'' it required 4 Driftwood Pieces, 1 Spoiled Fish, and 1 Electrical Doodad to craft.
+* When hammered or burned, the Tackle Receptacle drops everything needed to make a new one, making it technically portable.
+* Before the March 2022 QoL update, players had to stand next to the Tackle Receptacle every time they had to craft. Also, Adverts had to be inserted into the Tackle Receptacle in order to craft that Advert's recipe.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Tackle Receptacle Burnt.png|A burnt Tackle Receptacle.
+</gallery>
+
+
+vi:Tackle Receptacle
+Category:Prototypers & Stations Filter
+Category:Fishing Filter
+Category:Return of Them
+Category:Prototypers

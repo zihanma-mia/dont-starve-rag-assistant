@@ -1,0 +1,35 @@
+# Fertilizzzer
+
+)
+|filter = 
+|skill = 
+|compost = +12
+|growthFormula = +12
+|manure = +12
+|burnTime = 
+|stack = 20
+|dst = 1
+|spawnCode = "mosquitofertilizer"
+}}
+
+The '''Fertilizzzer''' is an item exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Wurt with 1 Mosquito Sack, 1 Nitre, and 1 Manure after learning the Itchcraft I Skill. 
+
+  Usage 
+
+The Fertilizzzer can be used on Farm Soil Turf to add 12 of each Nutrient to it.
+
+Wormwood can fertilize himself with Fertilizzzer to heal 3 + 6 (over 6 sec) , and trigger his blooming.
+
+  Trivia 
+
+* The Fertilizzzer was added in the ''Skill Spotlight: Wurt & Winona'' update.
+
+
+
+
+Category:From Beyond
+Category:Character-Specific
+Category:Fertilizer
+Category:Limited use
+Category:Fuel
+Category:Flammable Objects

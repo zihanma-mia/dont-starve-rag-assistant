@@ -1,0 +1,28 @@
+# Bright-Eyed Frog
+
+(50%)
+|specialAbility = Knocks out items from the player's inventory when attacking.<br>
+Causing Grogginess on attack.
+|spawnCode = "lunarfrog"
+}}
+
+'''Bright-Eyed Frogs''' are hostile Creatures exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. They spawn during Frog Rain if Lunar Rifts have been activated. Unlike normal Frogs, Bright-Eyed Frogs do not belong to any Pond and do not sleep during the night.
+
+A Bright-Eyed Frog behaves similar to a Frog, but will knock 2-4 Items out of its target's inventory instead of only one when it attacks. Its targets will also recieve Grogginess when hit.
+
+On death, Bright-Eyed Frogs have a 50% chance to drop Frog Legs. This means that they do not need to be hunted down for anything, as Frogs only have 100 Health, knock less items from their target's inventory, and drop guaranteed Frog Legs on death.
+
+ Trivia
+*The Bright-Eyed Frog was introduced in the ''Host of Horrors'' update.
+*Before the Hallowed Nights 2023 update, Bright-Eyed Frogs would sleep during all nights except Full Moon nights.
+
+
+Category:Mobs
+Category:Animals
+Category:Don't Starve Together
+Category:Surface Creatures
+Category:Hostile Creatures
+Category:From Beyond
+Category:Lunar Aligned
+Category:Non-Flammable
+Category:Diurnals

@@ -1,0 +1,33 @@
+# Lucky Beast
+
+|tier = 14
+|durability = 1 day
+|perk=Restores sanity over time when worn and dancing.
+|stack= Does not stack
+|spawnCode="dragonheadhat"<br>"dragonbodyhat"<br>"dragontailhat"}}
+<tabber>
+|-|Head=
+
+|-|Body=
+
+|-|Tail=
+
+</tabber>
+Lucky Beast Head, Body and Tail are items exclusive to New Year events in ''Don't Starve Together''. The three costume pieces of the '''Lucky Beast''' are hats and can be obtained in exchange for 8 Lucky Gold Nuggets each at a Shrine.
+
+While they are worn as hats, the "/dance" emote will be replaced with a different dancing animation. If the player simultaneously wears a costume piece and dances, a Sanity bonus of +6.7  per minute will be applied to the character. This bonus is multiplied by the number of different costume pieces that players dance with on the server (+13.3 /min for 2 pieces, +20 /min for 3 pieces).
+
+Durability only decreases when the character is dancing while wearing a costume. Durability lasts for a day, and a Sewing Kit will repair 100% of its durability.
+
+  Trivia 
+
+* The Lucky Beast was introduced during the Year of the Gobbler event.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+LuckyBeastCostume.png|A complete Lucky Beast Costume lying on the ground.
+</gallery>
+Category:Hats
+Category:Equipable Items
+vi:Lucky Beast

@@ -1,0 +1,24 @@
+# Poisonous Hole
+
+|resources = 32px|link=Venom Gland (50%), 32px|link=Rot (50%),
+|renew = No
+|biome = Tidal Marsh
+|spawnCode = "poisonhole"}}
+
+'''Poisonous Holes''' are naturally occurring objects present in Tidal Marsh biomes in the ''Shipwrecked'' DLC.
+
+Approximately every 3.5 seconds, the Poisonous Hole will release a toxic cloud of gas, which will Poison the player or any Mob standing too close when this happens. The player can protect themselves from being poisoned by Poison Holes by wearing a Particulate Purifier. WX-78 does not require a Particulate Purifier for protection, since they are immune to Poison.
+
+When a Poisonous Hole is dug up with a Shovel, it will be destroyed in the process and has a 50% chance to drop either a Venom Gland or Rot. Once a Poisonous Hole has been dug up, it will not return.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+TidalMarsh.png|Poisonous Holes as they appear in the Tidal Marsh.
+PoisonedToucan.png|Mobs being too close to a Poisonous Hole will be poisoned immediately.
+</gallery>
+
+
+Category:Non-Flammable
+Category:Diggable Objects
+Category:Venomous
+Category:Non-Renewable

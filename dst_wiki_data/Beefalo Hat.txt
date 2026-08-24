@@ -1,0 +1,91 @@
+# Beefalo Hat
+
+|ingredient1 = Beefalo Wool
+|multiplier1 = 8
+|ingredient2 = Beefalo Horn
+|multiplier2 = 1
+|stack = Does not stack
+|durability = 10 days
+|perk = Delays Freezing.<br>Lowers Beefalo aggression during mating season.
+|soldBy =  ( &times;10) 
+|waterResistance = 20% resistance
+|freezingResistance = 240
+|spawnCode = "beefalohat"
+}}
+
+The '''Beefalo Hat''' is a Hat Item found in the Dress Tab. It requires 8 Beefalo Wool and a Beefalo Horn to craft, and a Science Machine to prototype. The Sewing Kit repairs 50% of its durability.
+
+It is a ''tier 3'' warm clothing, increasing the time a character can be without a heat source during the Winter before freezing. It has an insulation factor of 240.
+
+Wearing a Beefalo Hat will also cause Beefalo to regard the player with neutral behavior during mating season. If the parent of a Baby Beefalo is killed, and the player is wearing a Beefalo Hat, the baby may start to follow the player provided the player does not already have a follower.
+__NOTOC__
+ Downloadable Content 
+
+In DLCs, the Beefalo Hat provides 20% water resistance during Rain.
+
+In the ''Hamlet'' DLC, Beefalo Hats can be bought for 10 Oincs at The Sow's Ear Hat Shop in the Pig City.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Fantasmical Fur Hat Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Fantasmical Fur Hat'''<br>''Look the part of a horned creature of legend.''<br>See ingame
+Klaus Cap Icon.png|'''<span style="color:#92B45F;">Loyal</span><br>Klaus Cap'''<br>''A frightfully festive cap.''<br>See ingame
+Pig King Hat Icon.png|'''<span style="color:#6cc17e;">Timeless</span> /<br><span style="color:#92B45F;">Loyal</span><br>Pig King Hat'''<br>''The lingering Pig King smell is actually quite pleasant.''<br>See ingame
+</gallery>
+
+ Tips
+
+* When the player is roaming around Beefalos or shaving them at night during mating season, it's advised to wear this hat to keep from being attacked.
+* Players should take off the Hat when next to a fire (or replace it with a sanity-boosting hat) as the item's durability will go down if kept on, and the fire alone is enough to keep the character warm.
+
+ Trivia
+
+* This item used to increase the player's Sanity per minute by a slight amount of points. 
+* The previous crafting description ("And you thought they smelled bad on the outside") was a reference to ''Star Wars Episode V: The Empire Strikes Back'', when Han Solo cuts open a Tauntaun to keep Luke Skywalker warm, he says, "And I thought they smelled bad on the outside!".
+* Despite having two horns on it, the hat only takes one Beefalo Horn to craft.
+
+ Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Beefalohat.png|Disguised Wilson among Beefalo in heat.
+Beefalo Hat Pig.png|A Pig wearing a Beefalo Hat is also safe from getting attacked.
+Spoiled Rotten.jpg|Beefalo Hat as seen in the poster for the ''Spoiled Rotten'' update.
+</gallery>
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Beefalo Hat Wilson.png|Wilson wearing a Beefalo Hat.
+Beefalo Hat Willow.png|Willow wearing a Beefalo Hat.
+Beefalo Hat Wolfgang.png|Wolfgang wearing a Beefalo Hat.
+Beefalo Hat Wendy.png|Wendy wearing a Beefalo Hat.
+Beefalo Hat WX-78.png|WX-78 wearing a Beefalo Hat.
+Beefalo Hat Wickerbottom.png|Wickerbottom wearing a Beefalo Hat.
+Beefalo Hat Woodie.png|Woodie wearing a Beefalo Hat.
+Beefalo Hat Wes.png|Wes wearing a Beefalo Hat.
+Beefalo Hat Maxwell.png|Maxwell wearing a Beefalo Hat.
+Beefalo Hat Wagstaff.png|Wagstaff wearing a Beefalo Hat.
+Beefalo Hat Wigfrid.png|Wigfrid wearing a Beefalo Hat.
+Beefalo Hat Webber.png|Webber wearing a Beefalo Hat.
+Beefalo Hat Walani.png|Walani wearing a Beefalo Hat.
+Beefalo Hat Warly.png|Warly wearing a Beefalo Hat.
+Beefalo Hat Wilbur.png|Wilbur wearing a Beefalo Hat.
+Beefalo Hat Woodlegs.png|Woodlegs wearing a Beefalo Hat.
+Beefalo Hat Wilba.png|Wilba wearing a Beefalo Hat.
+Beefalo Hat Wormwood.png|Wormwood wearing a Beefalo Hat.
+Beefalo Hat Wheeler.png|Wheeler wearing a Beefalo Hat.
+Beefalo Hat Winona.png|Winona wearing a Beefalo Hat.
+Beefalo Hat Wortox.png|Wortox wearing a Beefalo Hat.
+Beefalo Hat Wurt.png|Wurt wearing a Beefalo Hat.
+</gallery>
+
+
+ru:Шляпа бифало
+vi:Mũ Sừng Bò
+Category:Science
+Category:Equipable Items
+Category:Hats
+Category:Dress Tab
+Category:Warmth
+Category:Craftable Items
+Category:Water Resistant
+Category:Limited use
+Category:Non-Flammable

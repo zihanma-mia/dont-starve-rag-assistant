@@ -1,0 +1,28 @@
+# Beefalo Gloom Bell
+
+|tier_text = 
+|perk = Bind a Beefalo to the bell.<br>Revives the dead bound Beefalo.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "shadow_beef_bell"
+|scrapbook = Bind a Beefalo to the bell. A bound Beefalo will follow the holder, even into the caves and offline.<br>You can also sacrifice this bell to revive a bound Beefalo.
+}}
+
+The '''Beefalo Gloom Bell''' is a craftable Item exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can only be crafted at a Shadowcraft Plinth, requiring 1 Possessed Shadow Atrium, 5 Pure Horror, 4 Dreadstone, and 2 Dark Tatters.
+
+  Usage 
+
+The Beefalo Gloom Bell works like the Beefalo Bell, but can be used on the dead body of a bound Beefalo to revive it. Doing so will reduce 50% of the character's maximum health and 100 .
+
+After reviving a Beefalo, the Bell has a cooldown of 15 days. When the Beefalo dies while the cooldown is still active, its body will disappear immediately without a chance of reviving.
+
+Manure left by a bound Beefalo will disappear after 5 seconds.
+
+  Trivia 
+
+* The Beefalo Gloom Bell was added in the ''Depths of Duplicity'' update.
+
+
+
+Category:From Beyond
+Category:Sanity Loss

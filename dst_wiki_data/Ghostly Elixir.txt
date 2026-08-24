@@ -1,0 +1,96 @@
+# Ghostly Elixir
+
+'''Ghostly Elixirs''' are 6 character-exclusive Items craftable by Wendy in the Survivor Items Filter, only in ''Don't Starve Together''. Each of them can be used on Abigail to temporarily improve her abilities. The effects stop when Abigail is killed. Ghostly Elixirs can be applied via right clicking on each potion. An icon on the border of Abigail's health badge indicates when the buff is active. Abigail can only have one effect at a time. Each subsequent Ghostly Elixir will erase the effect of the previous one.
+
+Revenant Restorative
+
+|tier = 0
+|perk = Triples Abigail's health regeneration rate.
+|stack = 20
+|spawnCode = "ghostlyelixir_slowregen"}}
+
+The '''Revenant Restorative''' triples Abigail's health regeneration rate (from 1 to 3 20px|text-bottom|Abigail's health per second) for 1 day, for a total of 960 health.
+It requires 1 Spider Gland and 1 Mourning Glory to craft.
+Spectral Cure-All
+
+|tier = 0
+|perk = Massively increases health regeneration.
+|stack = 20
+|spawnCode = "ghostlyelixir_fastregen"}}
+
+The '''Spectral Cure-All''' regenerates Abigail's health at a rate of 20 20px|text-bottom|Abigail's health per second over 30 seconds, for a total of 600 health.
+It requires 1 Telltale Heart and 3 Mourning Glory to craft.
+Unyielding Draught
+
+|tier = 0
+|perk = Extends Abigail shield.
+|stack = 20
+|spawnCode = "ghostlyelixir_shield"}}
+
+The '''Unyielding Draught''' doubles the duration of Abigail's protective shield from 0.5 to 1 second for 1 day. (The shield absorbs all damage after the initial attack).
+It requires 1 Log and 1 Mourning Glory to craft.
+Distilled Vengeance
+
+|tier = 0
+|perk = Extends Abigail shield.<br>Causes damage to attacking Mobs.
+|stack = 20
+|spawnCode = "ghostlyelixir_retaliation"}}
+
+The '''Distilled Vengeance''' doubles the duration of Abigail's protective shield from 0.5 to 1 second for 1 day. (The shield absorbs all damage after the initial attack). In addition to absorbing damage, all Mobs attacking a shield take 20 damage.
+It requires 1 Living Log and 3 Mourning Glory to craft.
+Nightshade Nostrum
+
+|tier = 0
+|perk = Increases Abigail's damage output.
+|stack = 20
+|spawnCode = "ghostlyelixir_attack"}}
+
+The '''Nightshade Nostrum''' makes Abigail deal nighttime damage during the daytime and dusk for 1 day.
+It requires 1 Stinger and 3 Mourning Glory to craft.
+Vigor Mortis
+
+|tier = 0
+|perk = Greatly increases Abigail's speed.
+|stack = 20
+|spawnCode = "ghostlyelixir_speed"}}
+
+The '''Vigor Mortis''' increases Abigail's movement speed by 75% (8.75 in Player Speed) for 1 day.
+It requires 1 Honey and 1 Mourning Glory to craft. Ghost players can haunt this to receive the same buff for 3 seconds.
+
+ Ghastly Experience 
+The '''Ghastyl Experience''' sets abigail to stage 3 instantaneously.
+It requires 1 Forget-Me-Lots and 3 Mourning Glory to craft.
+
+
+  Tips 
+
+* Revenant Restorative is a great passive healing item that can be used for any fight which won't kill abigail in a short amount of time
+* Spectral Cure-All is a much more intensive healing item useful for emergencies or enduring fights.
+* Unyielding Draught allows abigail to absorb high damage in quick succession. 
+* Distilled Vengance is most used for farming frogs during a frog rain, as the increased shield duration and 20 reflect damage improves abigail's survivability
+* Nightshade Nostrum is very useful when fighting against herd-like mobs such as spiders or grumble Bees, decreasing the time required killing them.
+* Vigor Mortis is best used when commanding abigail to attack, scare or haunt mobs at a faster reaction.
+
+  Trivia 
+* Ghostly Elixirs were introduced in the Wendy Character Update as part of the character overhaul for ''Don't Starve Together''.
+*Vigor Mortis is a word play on the phenomenon known as [https://en.wikipedia.org/wiki/Rigor_mortis Rigor Mortis], which causes the body to stiffen up once something dies. 
+*Nightshade Nostrum used to be called Choleric Tonic in the beta version of Wendys Character Update
+
+  Gallery 
+<gallery>
+File:Revenant Restorative Buff Badge.png|Revenant Restorative Buff Badge
+File:Spectral Cure-All Buff Badge.png|Spectral Cure-All Buff Badge
+File:Unyielding Draught Buff Badge.png|Unyielding Draught Buff Badge
+File:Distilled Vengeance Buff Badge.png|Distilled Vengance Buff Badge
+File:Nightshade Nostrum Buff Badge.png|Nightshade Nostrum Buff Badge
+File:Vigor Mortis Buff Badge.png|Vigor Mortis Buff Badge
+File:Ghostly Elixirs.jpg|All craftable Ghostly Elixirs 
+</gallery>
+vi:Ghostly Elixir
+Category:Character-Specific
+Category:Always Available
+Category:Tab Icons
+Category:Non-Flammable
+Category:Healing
+Category:Survivor Items Filter
+Category:Wendy

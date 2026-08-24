@@ -1,0 +1,45 @@
+# Viney Bush
+
+( )
+|resources =  <br>
+ (Snake Den)
+|spawns =   (Snake Den)
+|tool =    
+|renew = No
+|biome = Jungle
+|spawnCode = "bush_vine"<br>"snakeden"<br>"dug_bush_vine"
+}}
+
+'''Viney Bushes''' are plants found in the Jungle biome in the ''Shipwrecked'' DLC. A Viney Bush can be harvested with a Machete to obtain a Vine. Harvested Viney Bushes regrow in 4 days. They are not affected by Winter cold. 
+
+Some Viney Bushes contain Snake Dens. When these are approached, or attempted to be hacked with a Machete, Snakes will spawn and attack the offender. Additionally, the Snakes will leave the den at Dusk, roam around all night and go back to their den at dawn. Snake infested Viney Bushes will make hissing sounds and periodically shake, allowing them to be distinguished from normal Viney Bushes. Each Snake den contains up to 3 Snakes. If one or more of the Snakes are killed, a new one will spawn every 90 seconds to replace them.
+
+Viney Bushes can be dug up with a Shovel and replanted elsewhere. Viney Bushes planted by players will not spawn snakes. Planted Viney Bushes require Fertilizers to grow. Using a Shears on a Viney Bush will result in 2 Vine instead of the usual one.
+
+  Tips 
+
+* A Spider Den next to a Snake Den will result in nightly battles between the two. Monster Meat will be eaten if not picked up quickly, but Spider Glands, Silk and Snakeskin will be left on the ground. Wearing a Spiderhat while collecting will prevent spiders from attacking.
+
+  Bugs 
+
+* If the bush is chopped down while the snakes are outside, the bush will look fully grown when the snakes return to it.
+* If a Snake Den Viney Bush withers during Dry Season, the bush will look fully grown when the snakes spawn.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Viney bush.jpg|A Viney Bush.
+Viney Bush Withered.png|A withered Viney Bush that requires fertilizer.
+Buggedbush.png|A glitched Viney Bush (notice the Machete Wilson is holding).
+</gallery>
+
+
+
+Vi:Viney Bush
+Category:Flammable Objects
+Category:Naturally Spawning Objects
+Category:Diggable Objects
+Category:Fuel
+Category:Non-Renewable
+Category:Mob Spawning Entities
+Category:Mob Housing

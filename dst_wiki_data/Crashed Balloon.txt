@@ -1,0 +1,41 @@
+# Crashed Balloon
+
+|resources =      
+|renew = No
+}}
+
+The '''Crashed Balloon''' is a set of naturally spawning objects in the ''Hamlet'' DLC. They mark the player's spawn point and are meant to infer the player has crashed their hot air balloon on their starting island.
+
+There are six different pieces: A '''Deflated Balloon''', a '''Wicker Basket''', two '''Mongrammed Luggages''', '''Useless Flags''', and a '''Bag of Sand'''. The debris can be destroyed with a Hammer to yield Cloth, Boards, a Hardened Rubber Bung, a Razor, a Rope, and Sand, respectively.
+__NOTOC__
+  Examination Quotes 
+
+
+
+
+
+
+ Tips
+* The Wicker Basket has its own icon on the player's Map.
+* The piece of Cloth can be used to craft a Pith Hat for Humid Season or a Gas Mask to explore the Gas Rainforest.
+
+ Trivia
+* The Deflated Balloon and Wicker Basket share their textures with the Deflated Balloon and Wicker Basket found in ''Hamlet''-compatible worlds.
+* The Crashed Balloon is functionally similar to the Debris from the ''Shipwrecked'' DLC.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Hamlet Spawn.png|The whole balloon wreck starting area found in ''Hamlet'' (if not playing as Wormwood).
+Hot Air Balloon.png|The Deflated Balloon.
+Wicker Basket.png|The Wicker Basket.
+Monogrammed Luggage A.png|Monogrammed Luggage A.
+Monogrammed Luggage B.png|Monogrammed Luggage B.
+Useless Flags.png|Useless Flags.
+Bag of Sand.png|Bag of Sand.
+</gallery>
+
+
+vi:Crashed Balloon
+Category:Flammable Objects
+Category:Non-Renewable
+Category:Naturally Spawning Objects

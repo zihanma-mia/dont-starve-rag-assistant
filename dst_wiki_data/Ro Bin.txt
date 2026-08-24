@@ -1,0 +1,33 @@
+# Ro Bin
+
+|spawnCode = "ro_bin"}}
+
+'''Ro Bin''' is a passive Mob exclusive to the ''Hamlet'' DLC that acts as a mobile Chest with 9 slots, similar to Chester. Unlike other storage mobs, Ro Bin does not have special transformations.
+
+ Behavior
+Ro Bin will hatch from the Stone Egg once it's grown enough. It will follow the player around as long as they are holding the Ro Bin Gizzard Stone.
+
+ Trivia
+* Ro Bin seems to be a BFB hatchling, having similar feet, tail, and feather colors, as well as having the ability to carry things by eating them.
+* Ro Bin was added in the Closed Beta of ''Hamlet''. It was not fully implemented, but it could be accessed through exploits.
+* The name "Ro Bin" is a portmanteau of the words "Robin" and "Bin", hence its ability.
+* The process of hatching a Ro Bin is similar to that of hatching a Tallbird Egg.
+* Ro Bin will skip when he walks on dry land.
+* Ro Bin has the same health regeneration as Chester, Packim Baggims, and Hutch.
+* If killed, Ro Bin will respawn every 1 days next to the Ro Bin Gizzard Stone.
+* There's a glitch where 2 Ro Bins can spawn from a single egg. The second Ro Bin will constantly run in a random direction.
+* When the player hops on a boat to sail on water, Ro bin will follow with a different animation in which it will fly, by lifting itself up while flapping its ears-like little wings.
+
+ Gallery
+<gallery widths="250" hideaddbutton="true" captionalign="center">
+Ro Bin ingame.png|Ro Bin front, side and back.
+Ro Bin 05.PNG|Ro Bin with mouth open.
+</gallery>
+
+
+vi:Ro Bin
+Category:Containers
+Category:Passive Creatures
+Category:Followers
+Category:Birds
+Category:Diurnals

@@ -1,0 +1,12 @@
+# Amulet
+
+Amulets are a type of magic item that provide the player with passive effects.
+
+
+
+
+
+
+
+
+Category:Equipable Items

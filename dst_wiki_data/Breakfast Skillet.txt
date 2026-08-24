@@ -1,0 +1,40 @@
+# Breakfast Skillet
+
+'''Breakfast Skillet''' is a Meat Food Item added in ''Don't Starve Together''. It can be cooked in a Crock Pot with 1 or more Eggs and 1 or more Vegetables. The priority of this dish in the crock pot is 1. It takes 20 seconds to cook.
+
+When consumed, it restores 20 , 37.5  and 5 , and takes 20 Days to Spoil.
+
+Adding any kind of Meat will result in Pierogi. If a Twig is used as a filler, using any Meat item as the other filler will create Kabobs. Using a Tallbird Egg instead of a normal egg will instead create Tall Scotch Eggs.
+
+  Prerequisites 
+
+* Requires: link=Eggs
+* Requires: link=Vegetables
+* Excludes: link=Meatslink=Dairy
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+  Tips 
+
+* Replacing any of the two filler ingredients with any kind of Meat will instead create Pierogi, a meal that provides the same amount of  and , while restoring 20 more . Replacing the egg with a Tallbird Egg will create Tall Scotch Eggs, which heal over three times as much  and four times as much . Given the abundance of Monster Meat, even in Winter, and the relative ease of collecting Tallbird Eggs, there is very little point in cooking Breakfast Skillets outside of fringe situations where Eggs and Vegetables are readily available, but one wishes to preserve their Meat supply.
+
+  Trivia 
+
+* Multiple characters' examination quotes suggest that the Breakfast Skillet is a vegetarian dish. However, despite the recipe specifically excluding any Meats, and the internal name for the Breakfast Skillet being "veggieomlet," it is still considered to be a Meat dish, likely due to Eggs technically being considered Meat items. As such, Wigfrid can eat it, despite her examination quote expressing disgust at the "non-meats," Wurt will refuse to eat it, and Bunnymen will be hostile to anyone with one in their inventory.
+
+
+vi:Breakfast Skillet
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

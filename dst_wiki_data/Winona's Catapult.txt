@@ -1,0 +1,90 @@
+# Winona's Catapult
+
+)
+|filter = 
+|skill = <br>(for crafting as an item)
+|tier_text = Always available (for crafting as an structure)
+|damage = 42.5 (1.25 AoE radius)
+|health = 400
+|attackPeriod = 2.5
+|attackRange = 6 to 15 
+|stack = Does not stack
+|perk = AOE damage.
+|dst = 1
+|spawnCode = "winona_catapult"
+}}
+
+'''Winona's Catapult''' is a character-exclusive structure/item craftable only by Winona in ''Don't Starve Together''. It is found in the Weapons Filter, Structures Filter and Survivor Items Filter and requires one Trusty Tape, three Twigs, and 15 Rocks to craft. If Winona has mastered the Portability skill, she can craft the Catapult as an item and dismantling already build Catapults. With this skill she can also craft a Handy Remote to control the Catapults.
+
+  Usage 
+
+In order to work, a Catapult has to be in the range of a powered Generator or G.E.M.erator.
+
+The Catapult will act much like a Houndius Shootius. It will automatically attack Mobs targeting the Character or any Mob that the player attempts to attack, except for Shadow Creatures. It cannot deal damage to Glommer, Chester, Friendly Fruit Fly, and Houndius Shootius. It also do not deal any damage to friendly followers and walls.
+
+Winona's Catapult can be attacked by Mobs and has 400 HP. It deals 42.5 AoE damage with a single shot. The Catapult also repairs itself by 8.3 HP every 10 seconds. Redeploying a Catapult will fully restore its health.
+
+If a Catapult stops attacking for too long, it will switch to sleep mode. Non-Winona characters can reactivate a Catapult by interacting with it. Winona with the Portability skill can use her Handy Remote to activate and deactivate all Catapults in a certain range.
+
+  Skill Upgrades 
+
+Catapults can receive different upgrades depending on the skills Winona has mastered:
+
+{| class="article-table align1center"
+!Skill
+!Effect
+|-
+|<span class="blackimage"></span><br>Portability
+|With this skill, Winona can dismantle all her Catapults to an item and also craft them as an item. She can also craft the Handy Remote to turn the Catapults on and off and to let them perform several attacks.
+|-
+|<span class="blackimage"></span><br>Energy-Saver
+|Catapults placed by a Winona with this skill will no longer use energy from generators while they are in sleep mode.
+|-
+|<span class="blackimage"></span><br>Rapid-Fire I
+|Catapults placed by a Winona with this skill have an increased firing rate of 5%.
+|-
+|<span class="blackimage"></span><br>Rapid-Fire II
+|Catapults placed by a Winona with this skill have an increased firing rate of 10%.
+|-
+|<span class="blackimage"></span><br>Rapid-Fire III
+|Catapults placed by a Winona with this skill have an increased firing rate of 20%.
+|-
+|<span class="blackimage"></span><br>Explosive Volley I
+|Catapults placed by a Winona with this skill will deal damage to a 25% larger area.
+|-
+|<span class="blackimage"></span><br>Explosive Volley II
+|Catapults placed by a Winona with this skill will deal damage to a 50% larger area.
+|-
+|<span class="blackimage"></span><br>Explosive Volley III
+|Catapults placed by a Winona with this skill will deal damage to a 100% larger area.
+|-
+|<span class="blackimage"></span><br>Pure Horror Generator
+|Catapults placed by a Winona with this skill and fueled with Pure Horror deal 30 physical damage and 17 planar damage. They also deal +10% damage to Lunar Aligned creatures.
+|-
+|<span class="blackimage"></span><br>Brilliance G.E.M.erator
+|Catapults placed by a Winona with this skill and fueled with Pure Brilliance deal 30 physical damage and 17 planar damage. They also deal +10% damage to Shadow Aligned creatures.
+|}
+
+ Trivia
+
+* Winona's Catapult, alongside her other gadgets and the Engineering Tab, was introduced in her Character Update as part of the character overhaul for ''Don't Starve Together''.
+** With the ''Skill Spotlight: Wurt & Winona'' update, build Catapults can be dismantled into an item and also be crafted as an item, making them portable (only, if Winona has mastered the Portability skill). Also, some catapult-related skills were added.
+* A single Winona's Catapult, provided it can attack uninterrupted, will deal 1020 damage per minute (without skills).
+
+ Gallery
+
+<gallery>
+Catapult Ingame.png|A Catapult that is not powered.
+Catapult Burned.png|A burned Catapult.
+Art Stream 59 Winona.png|Winona's Catapult as seen in a drawing from Art Stream # 59.
+File:RWP 228 poster .png|In post for ''Rhymes With Play'' #228
+Unused broken catapult.jpg|Unused broken catapult
+RWP 228 Winona's Gadgets.png|Concept art for Winona's Spotlight and Catapult from ''Rhymes With Play'' #228.
+</gallery>
+
+
+vi:Máy Ném Đá của Winona
+Category:Character-Specific
+Category:Area of Effect
+Category:Items
+Category:Craftable Items

@@ -1,0 +1,25 @@
+# Poison Dartfrog
+
+(100%)<br> (50%)
+|spawnCode = "frog_poison"|spawnFrom =  }}
+
+
+The '''Poison Dartfrog''' is a hostile Mob exclusive to the ''Hamlet'' DLC. It spawns from the Lily Pond biome and has the same attack pattern as regular Frogs. It also has the same ability to knock items out of the player's inventory. However, contrary to what its name might suggest, its attack does not poison the player.
+
+It can be attacked directly, or caught using a Trap. Upon death, it drops Poison Dartfrog Legs, which can be eaten - though it's poisonous - or used to craft a Venom Gland.
+
+Poison Dartfrogs will eat raw Bean Bugs left on the ground. They won‘t attack Hippopotamooses or Spiders on sight.
+
+ Trivia
+* Although referred to as a Poison Dartfrog, its appearance is based on the red-eyed treefrog.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Poison Dartfrog Sleeping.png|A poison dartfrog asleep
+Poison Dartfrog Dead.png|A dead poison dartfrog.
+</gallery>
+
+
+vi:Poison Dartfrog
+Category:Hostile Creatures
+Category:Innocents

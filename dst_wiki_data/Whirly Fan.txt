@@ -1,0 +1,35 @@
+# Whirly Fan
+
+|tier = 0
+|damage = 
+|durability = 1 minute 30 seconds
+|overheatingResistance = 60
+|perk = Prevents overheating in summer
+|stack = Does not stack
+|dst = 1
+|spawnCode = "minifan"
+}}
+
+The '''Whirly Fan''' is a craftable Item exclusive ''Don't Starve Together.'' It requires 3 Twigs and 1 Petals to craft. It grants low protection from Overheating while it is spinning. It will spin only while the player is running, causing the Whirly Fan to spin and cool down the player.
+
+The Whirly Fan has a durability of 1 minute and 30 seconds, and the durability will only go down while it is spinning.
+
+However, it should be noted that the durability will decrease by 1% when being equipped after the first time. This may be a bug.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Standing still.png|Wilson holding a Whirly Fan standing still.
+In motion.png|Wilson running with a Whirly Fan.
+Whirly Fan.gif|The Whirly Fan in use.
+</gallery>
+
+
+fr:Eolienne
+Category:Don't Starve Together
+Category:Equipable Items
+Category:Summer
+Category:Limited use
+Category:Cooling
+Category:Survival Tab
+Category:Melee Weapons

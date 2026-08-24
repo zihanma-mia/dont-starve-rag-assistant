@@ -1,0 +1,51 @@
+# Moon Caller's Staff
+
+The '''Moon Caller's Staff''' is a ''Don't Starve Together'' exclusive Item, introduced in ''A New Reign''. It acts similarly to the Star Caller's Staff, with the difference of having 50 uses and creating a Polar Light that lasts 2 Days and cools the players down, as opposed to warming them like the Dwarf Star. If a Deconstruction Staff is used to break this staff at any durability level, it will drop 4 Nightmare Fuel, 2 Living Logs and an Iridescent Gem.
+
+The Moon Caller's Staff cannot be crafted. Instead, one must place a Star Caller's Staff on a Moon Stone before or during a Full Moon, after which it will immediately start turning into a Moon Caller's Staff. Two complete time segments (60 seconds) are needed for the transformation to be completed. Throughout this transformation, multiple Werepigs and Hounds will spawn which will automatically target the Moon Stone and attempt to destroy it and stop the transformation progress. Using a nearly depleted Star Caller's Staff will still create a Moon Caller's Staff at full Durability. Creating a Moon Caller's staff in this way, and subsequently using a Deconstruction Staff on it, is the only way to obtain a third Iridescent Gem to place in the Archive Switch besides using Wilson's alchemy.
+
+A Moon Caller's Staff left in a Moon Stone will constantly generate chilling Polar Light with no added wear on the staff. Haunting a Moon Caller's Staff has a chance to activate it.
+
+ Polar Light 
+
+}}
+
+The Polar Light appears by using the Moon Caller's Staff. It provides light and Cold in a large radius during 2 days.
+Haunting a Polar Light will extinguish it.
+
+
+
+  Tips 
+* A single Moon Caller's Staff can keep players cool through about 6 Summers at the cost of sanity. This, along with the fact that it's portable, makes the Moon Caller's Staff a great asset to players during summer.
+* It's worth to not completely use up Moon and Star Caller's staves, as the former can be deconstructed for the Iridescent gem, and the latter can be turned into the Moon Caller's staff, providing extremely long and reliable source of light for the player at a low cost. 
+* Care should be taken around the Polar Light, as it can easily cause freezing, even in Summer.
+* The Moon Caller’s Staff may be preferable to a Star Caller’s Staff as it will not set things on fire.
+
+  Trivia 
+* The gem at the end of the staff appears to be an opal, having a white hue with a colorful tint. This is also indicated by the staff's spawn code.
+* The Moon Caller's Staff was added in the ''A Little Fixer Upper'' update.
+* According to Willow, Winona, Wortox, and Wormwood, the Moon Caller's Staff itself radiates cold.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+DST Update Fixxer-Upper.png|Moon Caller's Staff as seen in the poster for the ''A Little Fixer Upper'' update.
+Dropped Mooncaller's Staff.jpg|A Moon Caller's Staff dropped on the ground.
+Mooncaller's Staff In-game.jpg|Willow holding a Moon Caller's Staff.
+Mooncaller's Staff in-use.jpg|Willow summoning a Polar Star with the Moon Caller's Staff.
+polarstar.jpg|Willow next to a Polar Star.
+Maxwell Polar Star Dusk.jpg|Maxwell standing next to a Polar Star at Dusk.
+Maxwell Polar Star Night.jpg|Maxwell standing next to a Polar Star at Night.
+Polar Light Animation.gif|Polar Light
+</gallery>
+
+__NOTOC__
+es:Cetro invocador de luna
+vi:Gậy Gọi Trăng
+zh:唤月法杖
+Category:Staves
+Category:A New Reign
+Category:Equipable Items
+Category:Sanity Loss
+Category:Cooling
+Category:Limited use
+Category:Light Sources

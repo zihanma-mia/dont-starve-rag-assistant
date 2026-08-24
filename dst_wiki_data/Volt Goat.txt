@@ -1,0 +1,150 @@
+# Volt Goat
+
+|spawnCode = "lightninggoat"
+|specialAbility = Becomes charged by lightning.<br>Deals electrical damage. (charged)<br>Stuns opponents with electricity. (charged)
+|drops = x3 (x2 )  25%<br>x1 (charged)
+}}
+<tabber>
+|-|Normal=
+
+|-|Charged=
+
+</tabber>
+The '''Volt Goat''' is an animal found in the ''Reign of Giants'' DLC and is indigenous to the Desert Biome. It's essentially a living Lightning Rod; any Lightning that strikes in the vicinity will seek out and charge the Volt Goat, causing it to radiate electricity and glow for 3 Days. Unlike most other creatures found in groups, attacking one Volt Goat will not cause the rest of the herd to become hostile to the attacker.
+
+Normally a neutral creature, a charged Volt Goat becomes highly aggressive. While charged, any melee attacks made on a Volt Goat will cause an electric shock to its attacker. This shock deals 25 damage and stuns the victim. Any attacks made by a charged Volt Goat to a Player will also cause an electric shock, but without extra damage. The effects of the electric shock cannot be reduced by use of Armor (but can be reduced by Wigfrid's natural damage absorption), however it can be prevented by wearing insulated clothing. Therefore to fight the charged goat, it's advisable to wear any piece of insulated clothing. An Eyebrella, Rain Coat, and Rain Hat are examples of insulated items available. A charged Volt Goat deals electrical damage to Mobs. That means it gains a 1.5x multiplier to a dry target and 2.5x multiplier to wet target. A charged Volt Goat also emits light.
+
+Upon death, a Volt Goat will drop 3 Meat and has a 25% chance to also drop a Volt Goat Horn. If killed while it is charged, it will also drop Electric Milk. Volt Goats are considered innocent creatures and killing one increases the player Naughtiness level by 4.
+
+Similar to Beefalo and Rock Lobsters, Volt Goats roam in herds and reproduce every 1.5 to 2 days as long as at least one remains. Due to this, a player can relocate a herd by killing off all but one, and pushing it 2-3 tiles and waiting a few seconds for the spawner location to move. If the player doesn't do this, it will cause the goat to constantly run to where the last spawner was until it reaches it. It's recommended to have them a fair distance away from any other mobs, walls, or general locations frequently visited during Spring. One can also bring a single goat from the herd far away and wall it off without moving the spawnpoint to make sure the whole herd doesn't die inside of potential farms. The herd maximum size is 6 goats.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'', Volt Goats are instead found in the Oasis Desert, they only drop 2 meat when killed, have 700 health (double their health in RoG), and will flee from the player similar to a Koalefant. This makes it difficult to engage in battle without cornering it or using ranged weapons.
+
+When tracking Suspicious Dirt Piles in the Oasis Desert during a Spring Rain, there is a chance to find a Charged Volt Goat (with a lightning strike signalling its appearance). This makes them renewable, even after all Volt Goats in the world are killed.
+
+  Fighting Strategy 
+
+Below is the number of hits it takes with each weapon to kill Volt Goats when playing with characters with a default damage modifier in single-player. The Weather Pain is not included due to the random nature of its projectile.
+
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |
+! sab="476" |
+! sab="477" | 
+
+  
+
+ 
+! sab="478" | 
+
+ 
+
+
+! sab="479" |
+! sab="480" |
+! sab="481" |
+! sab="483" |
+! sab="483" |
+! sab="482" | 
+
+ 
+
+
+! sab="483" |
+! sab="484" |
+! sab="485" |
+! sab="486" |
+! sab="487" |
+! sab="488" |
+|- sab="499"
+! sab="500" |No. of hits for<br />
+| sab="503" |'''83'''
+| sab="506" |'''26'''
+| sab="509" |'''21'''
+| sab="512" |'''13'''
+| sab="515" |'''12'''
+| sab="518" |'''11'''
+| sab="521" |'''9'''
+| sab="524" |'''6-11'''
+| sab="524" |'''5 or 9'''
+| sab="524" |'''7'''
+| colspan="3" sab="527" |'''6'''
+| sab="536" |'''4'''
+| sab="539" |'''2'''
+| sab="542" |'''1'''
+|}
+
+A Volt Goat takes 2 blasts from the Ice Staff to be frozen and 4 Sleep Darts to be put to sleep.
+
+  Tips 
+
+*Wearing a Rain Hat, Rain Coat or Eyebrella will insulate the player against the electricity of a charged Volt Goat.
+*Using a Morning Star or an Electric Dart on an uncharged Volt Goat will charge it, so using it is ill-advised unless the player is after Electric Milk.
+*Setting up Honey production close to Volt Goats will allow for more efficient production of Ice Cream and Volt Goat Chaud-Froid in ''Don't Starve Together''.
+*Attacking a charged Volt Goat or being attacked by a charged Volt Goat won't overcharge WX-78.
+*Chasing a Volt Goat large distances will not make it change the herd location. It must be moved slowly in order for that to happen. Teleporting them via the Telelocator Staff won't work either.
+**After moving a herd into an enclosure, using the Staff on only one Volt Goat makes all the other ones able to be killed so that they will not destroy the walls when charged, and they will eventually respawn.
+* It's recommended to build Lightning Rods close to the Volt Goat pens, as otherwise they will get charged by lightnings and potentially destroy the fences.
+
+  Trivia 
+
+*Volt Goats were originally planned to be exclusive to their own biome filled with Tesla Trees, but this idea was later scrapped.
+*Wickerbottom refers to it as a subspecies of ''Capra aegagrus''. In real life, ''Capra aegagrus'' is the scientific name of the Wild Goat.
+**The Domestic Goat is also a subspecies of ''Capra aegagrus''.
+*The death animation of the Volt Goat is reminiscent to how Fainting Goats pass out when startled.
+*The moment they're struck by lightning, it can be seen that Volt Goats have bones in their ears and beards. Even their horns seem to have smaller bones inside them.
+* If the player is killed by an electric shock from attacking a charged Volt Goat, the Morgue will show the cause of death as "Shenanigans".
+* When a Volt Goat is struck by lightning, the electrical arcs in between their horns are known as a Jacob's ladder.
+
+  Bugs 
+
+* While trying to unfreeze itself after being frozen, a Volt Goat will sometimes move around in an odd manner while maintaining its frozen position.
+*Sometimes an attacked Volt Goat will lose interest in their attacker.
+*It is possible for a Volt Goat to be struck by lightning during his death animation and get charged. Apart from that, the Volt Goat will still disappear, and will not drop Electric Milk.
+
+<div class="mobile-hidden">
+  Animations 
+
+<gallery>
+Volt_Goat_Idle_Animation.gif|Animation of an idle Volt Goat.
+Volt_Goat_Walking_Animation.gif|Animation of a Volt Goat walking.
+Volt_Goat_Taunting_Animation.gif|Animation of a Volt Goat taunting.
+Volt_Goat_Attacking_Animation.gif|Animation of a Volt Goat attacking.
+Volt_Goat_Sleep_Animation.gif|Animation of a Volt Goat sleeping.
+Volt_Goat_Death_Animation.gif|Animation of a Volt Goat dying.
+Volt_Goat_Bleating.gif|Animation of a bleating Volt Goat.
+</gallery>
+</div>
+
+  Gallery 
+
+<gallery captionalign="center">
+Volt_Goat_All_Sides.png|Volt Goat from all sides.
+Volt_Goat_Charged_All_Sides.png|Charged Volt Goat from all sides.
+Volt Goat Charged.png|Charged Volt Goat glowing.
+Volt Goat Sleeping.PNG|A Volt Goat sleeping during a full moon.
+Volt Goat Attack.png|A normal Volt Goat attacking Wolfgang.
+Volt Goat Lightning Attack.png|Wolfgang getting shocked by a Volt Goat charged with a Morning Star.
+Volt Goat Frozen.png|A frozen Volt Goat.
+Volt Goat Charging.png|A Volt Goat getting charged by lightning.
+Volt Goat Skeleton.png|The Volt Goat's skeleton, shown the instant it gets hit by lightning.
+Volt Goat Dead.png|A normal Volt Goat recently killed.
+Dead Charged Volt Goat.png|A dead charged Volt Goat.
+Voltgoat farming.jpg|Volt Goat farming.
+Volt_Goat_Trailer.jpg|A Volt Goat, as seen in the ''Reign of Giants'' trailer.
+Art Stream 102 Volt Goat.png|Volt Goats as seen in a drawing from Art Stream # 102.
+</gallery>
+
+
+__NOTOC__
+ru:Вольт козаfr:Chèvre électrique
+Category:Animals
+Category:Hostile Creatures
+Category:Light Sources
+Category:Neutral Creatures
+Category:Surface Creatures
+Category:Diurnals
+Category:Innocents

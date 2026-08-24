@@ -1,0 +1,695 @@
+# Unimplemented Items
+
+Big Fishing Rod
+ 
+The '''Big Fishing Rod''' is an item that, judging by character quotes, is intended to allow players to catch bigger fish, or to catch more fish compared to the regular Fishing Rod. If implemented, it would be found in the Survival Tab and require two Silk and two Twigs to craft with a Science Machine. In the character's examination strings, it is referred to as <code>"bigfishingrod"</code>.
+
+
+
+Fat
+'''Fat''' is a Food category which only contains Butter. It does not exist within the game, but is listed as a value in the cooking.lua files. In the ''Shipwrecked'' DLC, Coconuts were also added to this category.
+
+
+
+Player Skulls
+'''Player Skulls''' are items with artwork in the files. The majority of the playable Characters have skulls, as well as some of the Unimplemented Characters. Skulls will not be implemented, as they are only in the game files due to being part of the unlock system in the unreleased game. However, Webber's Skull was added in the ''Reign of Giants'' DLC. The skulls of Warly, Walter, Maxwell, Wigfrid, Winona, Wormwood, and Wurt were added to ''Don't Starve Together''. On September 9, 2021, the skull of Wanda was added. On July 1, 2022, the skull of Wonkey was added.<gallery columns="dynamic" position="center" captionalign="center" widths="70" spacing="small" hideaddbutton="true" bordersize="none">
+Wilson's Skull.png
+Willow's Skull.png
+Wolfgang's Skull.png
+Wendy's Skull.png
+WX78's Skull.png
+Wickerbottom's Skull.png
+Woodieskull.png
+Wes Skull.png
+Wilton's Skull.png
+Winnie's Skull.png
+Wortox's Skull.png
+Wallace's Skull.png
+Monkeyman.png
+Waverly's Skull.png
+</gallery>
+<gallery columns="dynamic" position="center" captionalign="center" widths="70" spacing="small" hideaddbutton="true" bordersize="none">
+Maxwell Skull.png
+Warly skull.png
+Walter skull.png
+Winona Skull.png
+Wormwood skull.png
+Wigfrid Skull.png
+Wurt Skull.png
+Wanda Skull.png
+Wonkey Skull.png
+</gallery>
+
+ Bag 
+The '''Bag''' is an item with artwork in the files. It was probably replaced by the Backpack.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Bag.png
+BagTexture2.png
+</gallery>
+
+ '''Bucket''' 
+The '''Bucket''' is an item with artwork in the files. A picture shows that Buckets were meant to be worn on the player's head. The texture was eventually used for the Bucket-o-poop.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Bucket.png
+Hat bucket.png
+</gallery>
+
+ '''Clothes''' 
+'''Clothes''' is an item with artwork in the files. A similar item, Cloth, was added in the ''Shipwrecked'' DLC.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Clothes.png
+ClothesHD.png
+</gallery>
+
+ Flour 
+'''Flour''' is an item with artwork in the files. It was eventually implemented in The Gorge event for ''Don't Starve Together'', but uses a different texture.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Flour Unimplemented.png
+</gallery>
+
+ Phonograph Parts 
+'''Phonograph Parts''' are items found in the game files. They can be spawned in via the console, but cannot be picked up or examined. Their spawn codes are <code>"phonograph_gears"</code>, <code>"phonograph_crank"</code>, <code>"phonograph_cane"</code> and <code>"phonograph_box"</code>.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Phonograph gears.png
+File:Phonograph crank.png
+File:Phonograph cane.png
+File:Phonograph box.png
+</gallery>
+
+ Stopwatch 
+The '''Stopwatch''' is an item with artwork in the files. It looks similar to the Compass.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Stopwatch build.png
+File:Stopwatch.png
+</gallery>
+
+ Truffles 
+'''Truffles''' are an item with artwork in the files. In the original concept, things would be bought from Pigs with Truffles.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Truffle.png
+</gallery>
+
+ Dug Up Reeds 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Dug Up Reeds.png
+</gallery>
+
+ Dug Up Cactus 
+There are inventory icons for dug up Cacti in the game files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Dug Cactus.png
+</gallery>
+
+ 32pxDirt Turf
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Dirt Turf.png
+</gallery>
+
+ 32pxBeach Turf 
+The ''Shipwrecked'' DLC includes icons for several unused or unknown items, including '''Beach Turf'''.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Beach Turf.png
+</gallery>
+
+ 32pxCrocodog's Tooth 
+The ''Shipwrecked'' DLC includes icons for several unused or unknown items, including a '''Shark Tooth'''.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Shark Tooth.png
+</gallery>
+
+ 32pxDead Snake 
+The ''Shipwrecked'' DLC includes icons for several unused or unknown items, including '''Dead Snake'''.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Dead Snake.png
+</gallery>
+
+ 32pxEureka! Hat 
+The ''Shipwrecked'' DLC includes strings for an item called the '''Eureka! Hat'''. Its crafting description is "''For when inspiration strikes.''".
+
+ 32pxDead Viper 
+The ''Hamlet'' DLC includes icons for several unimplemented items, including a '''Dead Viper'''.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Dead Viper.png
+</gallery>
+
+ 32pxPeagawk Hat 
+ 
+The ''Hamlet'' DLC includes icons for several unimplemented items, including a '''Peagawk Hat'''
+
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Peagawk Hat.png
+</gallery>
+
+ 32pxLeather 
+ 
+The ''Hamlet'' DLC includes icons for several unimplemented items, including '''Leather'''.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Leather.png
+</gallery>
+
+ 32pxDried Caps 
+The files of ''Don't Starve Together'' contain icons for '''Dried Blue Caps''', '''Dried Green Caps''' and '''Dried Red Caps.'''
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Dried Blue Cap.png
+File:Dried Green Cap.png
+File:Dried Red Cap.png
+</gallery>
+
+ 32pxJellybeans 
+The files of ''Don't Starve Together'' contain icons for '''Jellybeans'''.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Green Jellybeans.png
+File:Yellow Jellybeans.png
+File:Red Jellybeans.png
+</gallery>
+
+ 32pxAnt-Chovy Item 
+
+The files of ''Don't Starve Together'' contain icons for '''Ant-Chovy'''. It might restore 9.375 hunger and refers to the meat type of food.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Ant-Chovy.png
+</gallery>
+
+ 32pxBonesaw 
+There were inventory icons for a '''Bonesaw''' added to the game files of ''Don't Starve Together'', but these were since removed.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Bonesaw.png
+</gallery>
+
+32pxWillow Orphan Cap
+
+There were inventory icons for an '''Orphan Cap''' added to the game files of ''Don't Starve Together'', but these were since removed. It also was find in game files of ''Don't Starve: Newhome'' but with name "strawhat_willow_orphan".
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Orphan Cap.png
+</gallery>
+
+32px '''Stem Cells'''
+There were inventory icons for '''Stem Cells''' added to the game files of ''Don't Starve Together'', but these were since removed.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Stem Cells.png
+Stem Cells texture.png
+</gallery>
+
+ 32pxGrub Tail 
+The files of ''Don't Starve Hamlet'' contain an item referred to as "grub_tail". They may have been meant to be dropped by Giant Grubs.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Grub Tail.png
+</gallery>
+
+32px Long Pig
+
+'''Long Pig''', also called '''Human Meat''', is a removed Food Item in ''Don't Starve Together'', that used to be dropped by dying players. It stacked up to 20, took 6 Days to spoil, and when consumed, restored 12.5 Hunger, while reducing 20 Health and 33 Sanity. Long Pig no longer drops from players, although the assets still remained in the game. Its spawn code is <code>"humanmeat"</code>. 
+
+Cooked Long Pig
+
+'''Cooked Long Pig''' could be obtained by Cooking Long Pig on a Campfire or Fire Pit. It restored 18.75 Hunger, while reducing only 3 Health and 20 Sanity, and took 10 Days to spoil. Its spawncode is <code>"humanmeat_cooked"</code>.
+
+Long Pig Jerky
+
+'''Long Pig Jerky''' could be produced by Drying Long Pig for 1 day. It took 20 Days to spoil, and when consumed, restored 25 Hunger, while reducing 3 Health and 15 Sanity. Its spawn code is <code>"humanmeat_dried"</code>.
+<gallery columns="dynamic" position="center" captionalign="center" widths="70" spacing="small" hideaddbutton="true" bordersize="none">
+Long Pig.png
+Cooked Long Pig.png
+Long Pig Jerky.png
+</gallery>
+
+ Floater 
+The files of ''Don't Starve Hamlet'' contain an item referred to as "floater".
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Floater.png
+File:Floater Dump wter.gif
+File:Floater Dump.gif
+File:Floater Idle wter.gif
+</gallery>
+
+ Floatilizer 
+The files of ''Don't Starve Hamlet'' contain an item referred to as "floatilizer". It seems to be a version of the Bucket-o-poop but with a Floater. 
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Floatilizer.png
+Floatilizer on water.png
+</gallery>
+ Tanned Leather 
+'''Tanned Leather''' files were found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Tanned leather.png
+</gallery>
+
+ Swap Candle 
+'''Swap Candle''' files were found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Swap candle.png
+</gallery>
+
+ Water Paper 
+Water Paper files were found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Water paper.png
+</gallery>
+
+ 32px Swap Stunrod 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Unknown Shipwrecked Item.png
+Swap Stunrod.png
+</gallery>
+
+ 32px Shell 
+Files for an unused Shell item were found in the ''Shipwrecked'' DLC files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Unknown Shell.png
+</gallery>
+
+ Hayfever Hat 
+This unused Hayfever Hat was originally found in vanilla ''Don't Starve'' files and later also found in the files of the ''Hamlet'' DLC.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Hat hayfever.png
+Hat hayfever on water.gif
+Hat hayfever on Wilson.png
+</gallery>
+
+ 32px Pollen 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Tuber Seeds.png
+Pollen on water.gif|on water
+
+Pollen Cooked.png
+Pollen Cooked on water.gif|on water
+</gallery>
+
+ 32pxUnused Turfs 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+File:Ancient Stone Turf.png|Ancient Stone Turf
+File:Gas Rainforest Turf.png|Gas Rainforest Turf
+File:Antcave Turf.png|Antcave Turf
+File:Batcave Turf.png|Batcave Turf.png
+File:Battleground Turf.png|Battleground Turf
+File:Initial battle ground.png|Battleground Turf Texture
+</gallery>
+
+ Parchment or Treasure Map 
+Parchment was found in ''Don't Starve'' files. Afterward its texture was also found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Parchment.png
+Treasure Map.png
+Treasure Map texture.png
+</gallery>
+
+Batilisk Item
+Item version of Batilisk.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Batilisk Item.png
+</gallery>
+
+Rocky Claw
+The Rocky Claw was found in the ''Don't Starve: Newhome'' beta files. Probably crafted from [https://dontstarve.fandom.com/wiki/Unimplemented_Features#Stone_claw Stone claw]
+<gallery>
+Rocky claw.png
+Rocky claw textures.png|textures
+Rocky claw wilson.png|on wilson
+</gallery>
+
+Shard Items
+The Shard Items were found in the ''Don't Starve: Newhome''. They are as follows: "shard_tapemeasure_yellow_beige", "hard_thorns", "shard_thread_red_cardinal", "shard_yarn_shadow", "shard_pelt_beaver", "shard_pincushion", "shard_pincushion_tomato", "shard_pins_grey_davys", "shard_pins_red_cranberry", "shard_pins_white_ivory", "shard_rose", "shard_rosebloom", "shard_rosepetals", "shard_scissors_stork", "shard_shears_grey_pewter", "shard_swatch_cardinal", "shard_swatch_felt_pink_pigman", "shard_swatch_jet", "shard_swatch_leather_brown_beefalo", "shard_swatch_thread_red_cardinal", "shard_button_brass", "shard_button_pewter", "shard_chalk_white_pure", "shard_crochethook", "shard_knittingsticks", "shard_needle_grey_silver". Not all of them have textures.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Shard tapemeasure yellow beige.png|shard tapemeasure yellow beige
+Shard thorns.png|shard thorns
+Shard yarn shadow.png|shard yarn shadow
+Shard pelt beaver.png|shard pelt beaver
+Shard pincushion.png|shard pincushion
+Shard pincushion tomato.png|shard pincushion tomato
+Shard pins grey davys.png|shard pins grey davys
+Shard pins red cranberry.png|shard pins red cranberry
+Shard pins white ivory.png|shard pins white ivory
+Shard rose.png|shard rose
+Shard rosebloom.png|shard rosebloom
+Shard rosepetals.png|shard rosepetals
+Shard scissors stork.png|shard scissors stork
+Shard shears grey pewter.png|shard shears grey pewter
+Shard swatch cardinal.png|shard swatch cardinal
+Shard swatch felt pink pigman.png|shard swatch felt pink pigman
+Shard swatch jet.png|shard swatch jet
+Shard swatch leather brown beefalo.png|shard swatch leather brown beefalo
+Shard swatch thread red cardinal.png|shard swatch thread red cardinal
+Shard button brass.png|shard button brass
+Shard button pewter.png|shard button pewter
+Shard chalk white pure.png|shard chalk white pure
+Shard crochethook.png|shard crochethook
+Shard dyebottle red.png|shard dyebottle red
+Shard knittingsticks.png|shard knittingsticks
+Shard needle grey silver.png|shard needle grey silver
+Shard spool red cardinal.png|spool red cardinal
+</gallery>
+
+ Axtinguisher 
+The '''Axtinguisher''' was found in the game files of the ''Reign of Giants'' DLC and is an item for the unimplemented character Pyro.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Axtinguisher.png
+Axtinguisher Map Icon.png|Map Icon
+</gallery>
+
+ Lollichop and Bitten Lollichop
+
+The '''Lollichop''' was found in the game files of ''Reign of Giants'' DLC and is an item for the the unimplemented character Pyro. Most likely the regular Lollichop and the bitten Lollichop is the Eye Bone equivalent for the Balloonicorn.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Lollichop.png
+</gallery>
+
+ Flare Gun 
+The '''Flare Gun''' was found in the game files of ''Reign of Giants'' DLC and is an item for the the unimplemented character Pyro.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Flare Gun.png
+Pyro animation shoot down.gif|use animation
+Pyro animation shoot side.gif|use animation
+Pyro animation shoot up.gif|use animation
+</gallery>
+{| align="center" border="0" cellpadding="10" cellspacing="20" class="article-table mw-collapsible mw-collapsed" style="width: 375px;
+!colspan="4" |        Flare Gun sounds
+|-
+|Flare Gun Shoot 1
+|File:Flare Gun Shoot 1.wav
+|-
+|Flare Gun Shoot 2
+|File:Flare Gun Shoot 2.wav
+|-
+|Flare Gun Shoot 3
+|File:Flare Gun Shoot 3.wav
+|-
+|Flare Gun Hit 1
+|File:Flare Gun Hit 1.wav
+|-
+|Flare Gun Hit 2
+|File:Flare Gun Hit 2.wav
+|-
+|Flare Gun Hit 3
+|File:Flare Gun Hit 3.wav
+|}
+
+ Petch Egg 
+The '''Petch Egg''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Petch Egg.png
+Petch Egg hatch.gif|hatch
+</gallery>
+ Nuts 
+The '''Nuts''' was found in the ''Don't Starve'' files in 2012.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Nuts.png
+</gallery>
+ Hat Fruit 
+The '''Hat Fruit''' is an item from the beta of ''Don't Starve''. Despite its name, there is no fruit in the hat except for one banana.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Hat Fruit down.png
+Hat Fruit side.png
+Hat Fruit up.png
+</gallery>
+ Amulet 
+'''Amulet''' files were found in the beta of ''Don't Starve''. Should have been one of the Trinkets and gave 80 Research Points.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Amulet.png
+</gallery>
+
+ Crown 
+''Crown'' files were found in the beta of ''Don't Starve''. 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Crown.png
+</gallery>
+ Christmas Tree Log 
+The '''Christmas Tree Log''' files were found in the beta of ''Don't Starve''. 
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" navigation="true" bordersize="none">
+Christmas tree log.png
+</gallery>
+Maxwell's Mosquito Trap
+
+'''Maxwell's Mosquito Trap''' is an unimplemented item that acts in the same way as the Bee Mine, but spawns Mosquitoes instead of Bees and cannot be picked up. It is activated when the player or another mob steps on it, causing the spawned Mosquitoes to attack them. Like Maxwell's Tooth Trap, it was meant to only emerge in Adventure Mode. Its spawn code is <code>"beemine_maxwell"</code>.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Maxwell's Mosquito Trap.png
+Mines.png
+Maxwell's Mosquito Trap Item.png
+</gallery>
+
+ Diseased Dug Up Resources 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Unused diseased resources.png|Unused sprites for Diseased dug up resources.
+</gallery>
+
+Twiggy Tree Cone Cooked and Diseased
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Twiggy Tree Cone Stages.png
+</gallery>
+
+ Log Diseased 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Diseased Log.png
+</gallery>
+
+ Berries Diseased 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Berries Diseased.png
+</gallery>
+
+32px Vibrant Peagawk Plume
+
+The '''Vibrant Peagawk Plume''' is an unimplemented Item in the ''Hamlet'' DLC. Dropped from Prism Peagawk. Feathers are an elemental type food that can be fed to the Rock Lobster and given to the Moleworm. It can be spawned with the console and picked up with the Space key, but has no sprite in-game.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Prism Peagawk Plume.png
+</gallery>
+
+32px Bubbletea
+'''Bubbletea''' is an unimplemented Crock Pot food from ''Hamlet'' DLC.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Bubbletea.png
+Bubbletea on water.png
+Pig Fiesta Bubbletea.png|During Pig Fiesta
+Pig Fiesta Bubbletea on water.png|During Pig Fiesta
+</gallery>
+
+32px French Onion Soup
+'''French Onion Soup''' is an unimplemented Crock Pot food from ''Hamlet'' DLC.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+French onion soup.png
+French onion soup on water.png
+
+Pig Fiesta French onion soup.png|During Pig Fiesta
+Pig Fiesta French onion soup on water.png|During Pig Fiesta
+</gallery>
+
+32px Slaw
+Slaw is an unimplemented Crock Pot food from ''Hamlet'' DLC.
+<gallery columns="dynamic" position="center" captionalign="center" widths="120" spacing="small" hideaddbutton="true" bordersize="none">
+Slaw.png
+Slaw on water.png
+Pig Fiesta Slaw .png|During Pig Fiesta
+Pig Fiesta Slaw on water.png|During Pig Fiesta
+</gallery>
+
+ 32px Grotto Parsnip 
+The '''Parsnip''' was found in the ''Don't Starve: Newhome'' beta files. Can be assembled from Grotto Parsnip and Giant Parsnip.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Parnsip.png
+Parnsip eaten.png|eaten
+</gallery>
+
+ 32px Fennel and Cooked Fennel 
+Can be obtained from Fennel.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Fennel item.png
+Fennel item on water.png
+Fennel cooked item.png
+Fennel cooked item on water.png
+</gallery>
+
+ 32px Hat Beanie 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Hat beanie.png.0b1b3335a7dd72f9b4cbd1452aaec403.png
+Hat beanie on water.gif
+Hat beanie on Wilson.png
+</gallery>
+
+ 32px Onion 
+The ''Hamlet'' DLC's version of Onion. Can be received from Onion Planted.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Onion Hamlet.png
+Onion Hamlet on water.gif
+Onion cooked Hamlet.png
+Onion cooked Hamlet on water.gif
+</gallery>
+
+ 32px Cooked Stone Egg 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Cooked Stone Egg.png
+</gallery>
+
+ 32px 32px Cooked Lotus In A Bowl
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Cooked Lotus in a bowl.png
+Cooked Lotus in a bowl on water.png
+Shipwrect food concept art.jpg|concept art
+</gallery>
+
+32px Seacucumber 
+'''Seacucumber''' can be received from Seacucumber Planted.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Seacucumber.png
+Seacucumber on water.gif
+Seacucumbe in a bowl.png|cooked
+Seacucumbe in a bowl on water.gif|cooked
+Shipwrect food concept art.jpg|concept art
+</gallery>
+
+32px Seataro 
+'''Seataro''' can be received from Seataro Planted.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Seataro.png
+Seataro on water.gif
+Seataro cooked.png|cooked
+Seataro cooked on water.gif|cooked
+Shipwrect food concept art.jpg|concept art
+</gallery>
+
+32px Watercress 
+'''Watercress''' can be received from Watercress Planted.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Watercress.png
+Watercress on water.gif
+Watercress cooked.png|cooked
+Watercress cooked on water.gif|cooked
+Shipwrect food concept art.jpg|concept art
+</gallery>
+
+ 32px Swap Abacus 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Swap abacus.png.8d7c9f6c326a13855a296868ffa04286.png
+</gallery>
+
+ 32px Bugzapper 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Bugzapper.png.79b9a4d32ed13bfae7205f291ef2721d.png
+Bugzapper idle.gif|idle drop
+</gallery>
+
+ 32px Eurekahat 
+An unknown item that only has a crafting recipe. Possibly analogous of Brain of Thought.
+
+
+ Exterior Villa 
+An unknown item that only has a crafting recipe.
+
+
+ 32px Teeth Mine 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Teeth mine.png
+Teeth inactive.png
+Teeth mine explode.gif|explode
+Teeth mine hit.gif|hit
+Teeth mine idle.gif|idle
+Teeth mine reset.gif|reset
+Shipwrecked Concept Art 2.jpg
+</gallery>
+
+ 32px Volcano Hat 
+It looks like the hat has an active and inactive shape.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Volcano Hat Off.png|off texture
+Volcano Hat On.png|on texture
+Volcano Hat in inventory.png|Inventory texture
+</gallery>
+
+ Door Item 
+In total, two types of [https://dontstarve.fandom.com/wiki/Unimplemented_Features#Door doors] in the form of items were found.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Door item.png
+</gallery>
+
+32px Fruit Dragon tail 
+"fruit_dragon" is how salamander called in the game files. Apparently the tail was supposed to drop as an item from the ripe [https://dontstarve.fandom.com/wiki/Unimplemented_Features#HotSpring_gecko HotSpring gecko]. Item was found in Don't Starve: Newhome beta files.
+
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Fruit Dragon tail.png
+</gallery>
+
+ Steel cloth 
+The '''Steel cloth''' was found in the ''Don't Starve: Newhome'' beta files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Unused Steel cloth.png
+</gallery>
+
+ Dried pig skin 
+The '''Dried pig skin''' was found in the ''Don't Starve: Newhome'' beta files. Dried pig skin was not found as an item, but was found in the drying rack texture files.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Unused pig skin in Drying Rack.png|Unused pig skin in drying rack
+Unused dried pig skin in Drying Rack.png|Unused dried pig skin in drying rack
+</gallery>
+
+ Stone claw 
+The '''Stone claw''' was found in the ''Don't Starve: Newhome'' beta files.  Apparently, it was originally drops from rock lobster. Apparently, [https://dontstarve.fandom.com/wiki/Unimplemented_Features#Rocky_Claw Rocky Claw] could also be crafted from them.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Unused Stone claw.png
+</gallery>
+
+ Beefalo Vomit 
+The '''Beefalo Vomit''' was found in the ''Don't Starve: Newhome'' beta files. 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Beefalo Vomit idle.png
+Beefalo Vomit dump.gif|dump
+</gallery>
+ 32px Ocean Fishing Hook 
+The '''Ocean Fishing Hook''' was found in the ''Don't Starve: Newhome'' beta files. Its texture is not used as an item in the game, but is used in the animation of catching fish with the Sea Fishing Rod.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Ocean Fishing Hook.png
+</gallery>
+
+ 32px The Enchanted Doll A Stage Play 
+The Enchanted Doll A Stage Play - an item that can only be spawned by a command The item itself can be placed in playbill, but in such cases, the page turning animation will play, as well as the next scene that you can play automatically becomes "Act 1 - Scene 1", the script itself will also drop out. Even if last time you stopped at a different act and scene, then putting the script back will still be "Act 1 - Scene 1"
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+
+File:Playbill item.png
+</gallery>
+
+ 32pxRed Pouch 
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+File:Medium Red Pouch (yotp).png
+</gallery>
+
+ Snow Ball 
+Snowballs were found in Don't Starve beta tests. The snowmen were also supposed to throw them.<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+File:Snowball.png
+File:Snowball texture.png
+Snowball spin.gif|spin
+Snowball used.gif|used
+</gallery>
+32px Water Beefalo Wool 
+Water Beefalo Wool - an item that was originally supposed to drop out of the Water Beefalo if you cut them. Of these, it was also possible to make a special Turf.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Water Beefalo Wool.png
+Water Beefalo Wool on Water.gif|on water
+Shipwrecked Concept Art 9.jpg|On concept art
+</gallery>
+32px Ancient Wall Item 
+The game files have a texture for the Ancient Wall as an item.
+<gallery columns="dynamic" position="center" captionalign="center" widths="150" captionsize="medium" spacing="small" hideaddbutton="true" bordersize="none">
+Ancient Wall Item.png
+Ancient Wall Item Texture.png|texture
+Ancient Wall Item on a Water.gif|on a water
+Ancient Wall Item on a Water Texture.png|texture
+</gallery>
+
+  Trivia 
+
+* Swap Candle is also used as part of a portrait The Merrymaker skin for Maxwell
+* The Willow Orphan Cap is used as part of the portrait of The Orphan skin for Willow
+* The Ant-Chovy showed up on the June 15th Developer stream when attempting to show off the scrap book

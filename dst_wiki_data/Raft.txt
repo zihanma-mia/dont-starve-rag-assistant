@@ -1,0 +1,20 @@
+# Raft
+
+The '''Raft''' is a craftable Boat in the ''Shipwrecked'' DLC. It requires 4 Bamboo and 3 Vines to craft and is found in the Nautical Tab at the start of the game. It has a durability of 150, which will deplete over time or if damaged. It can be repaired with the Boat Repair Kit or Sea Yard. The Raft cannot have attachments.
+
+Occasionally, abandoned Rafts can be found floating in Shallow Ocean biomes, accompanied by 1 Spear gun.
+
+  Tips
+* The Log Raft and the Raft share the same amount of durability, the only difference is that the Raft is faster.
+
+Like the Log Raft, the '''Raft''' is useless for Walani, because her Surfboard only has 50 less durability, it has 1.5 more speed.
+
+
+
+
+
+pl:Tratwa (DSS)
+Category:Boats
+Category:Limited use
+Category:Nautical Tab
+Category:Non-Flammable

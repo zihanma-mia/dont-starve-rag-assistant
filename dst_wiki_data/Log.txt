@@ -1,0 +1,115 @@
+# Log
+
+|stack = 20
+|droppedBy =         
+ ( )<br>
+ (0.05%) ( )<br>( ()  )<br>( () (7%) )
+<br>( )
+|spawnCode = "log"
+|filter = 
+|ingredient1 = Twigs
+|multiplier1 = 3 ( only)
+|skill=}}
+
+'''Logs''' are basic building materials with multiple purposes. They can be Refined into Boards, which opens up more recipes.
+
+Logs are dropped from Evergreens, Mushtrees, Cave Banana Trees and Birchnut Trees after cutting the trees with an Axe. The larger the Tree, the more logs are dropped. There are three evergreen tree sizes, which yield 1, 2 or 3 logs depending on the size.
+
+Tree Stumps from cut Evergreens and Mushtrees can be dug using a Shovel to get one extra log. Spiky Trees can also be cut with a chance of getting a log and another one when dug up. Mining full Tall Stalagmites may also yield a log.
+
+In Werebeaver form, Woodie can eat Logs to replenish his Log meter.
+
+  Don't Starve Together 
+
+In ''Don't Starve Together'' Logs can be crafted by Wilson at the cost of 3 Twigs as long as he has the "[https://dontstarve.fandom.com/wiki/Wilson/Don%27t_Starve_Together#Transmutation Transmutation]" skill.
+
+Logs can also be obtained by chopping down Palmcone Trees available in Moon Quay Island.
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' DLC, Birchnut Trees drop Logs.
+right|frameless
+In the ''Shipwrecked'' DLC, Logs can be obtained by chopping down Palm Trees, Jungle Trees, as well as by rolling three carrots at the Slot Machine. Logs take on a more saturated coloration in this DLC.
+right|frameless
+In the ''Hamlet ''DLC, Logs can be obtained from Rainforest Trees, or Tea Trees, as well as by hammering A Smashing Pot. Logs take on a brighter color in this DLC.
+
+  Crafting Recipes 
+
+'''Tools''':
+
+
+
+
+'''Light''':
+
+
+
+
+
+'''Nautical''':
+
+
+
+
+
+
+'''Food''':
+
+
+
+
+'''Science''':
+
+
+
+'''Fight''':
+
+
+
+
+'''Refine''':
+
+
+
+Other:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Tips
+
+* A very effective method of harvesting Logs in the ''Reign of Giants'' DLC is to summon Bigfoot and let it stomp on a group of tightly planted Evergreens or Birchnut Trees.
+
+ Bugs
+
+*There are actually two types of logs in the ''Hamlet'' DLC ("Rainforest Log" and "Teatree Log"). For some reason, the log icon in the inventory is "Teatree Log" instead of "Rainforest Log" since March 18, 2019 update; this also explains why the logs in the inventory are so different from those on the ground. The original "Rainforest Log" icon has been removed for no reason.
+
+ Gallery
+
+<gallery captionalign="center" hideaddbutton="true">
+Diseased Log.png|Unused artwork for a Diseased Log in ''Don't Starve Together''.
+GroundSWLog.png|Log on the ground in the ''Shipwrecked'' DLC
+GroundRainforestLog.png|Rainforest Log on the ground in the ''Hamlet'' DLC
+GroundTeatreeLog.png|Unused Teatree Log on the ground in the ''Hamlet'' DLC
+</gallery>
+
+
+ru:Бревно
+fr:Bûche
+vi:Gỗ
+zh:原木
+Category:Resources
+Category:Fuel
+Category:Flammable Objects

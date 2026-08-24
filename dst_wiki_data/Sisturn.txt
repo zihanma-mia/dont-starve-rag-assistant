@@ -1,0 +1,32 @@
+# Sisturn
+
+|perk = Speed up Abigail leveling when full.
+|ingredient1 = Cut Stone
+|multiplier1 = 3
+|ingredient2 = Boards
+|multiplier2 = 3
+|ingredient3 = Ash
+|multiplier3 = 1 ()
+|spawnCode = "sisturn"
+|sanityRestored = +25 per min when full}}
+
+The '''Sisturn''' is a character-specific Structure exclusive to Wendy in ''Don't Starve Together''. It requires 3 Cut Stone, 3 Boards, and 1 Ash to craft.
+
+The Sisturn can be decorated with flowers by placing Petals in its inventory slots. The Sisturn produces an aura of +25 /min as long as it is fully decorated with Petals in all 4 slots. Abigail's maximum health levels up 4 times faster if there is a fully decorated Sisturn in the World. Petals perish at the normal rate inside the Sisturn (6 days). Once the Petals have perished, they will turn into Rot that will be placed on the ground close to the Sisturn.
+
+
+  Trivia 
+* The Sisturn was introduced in the Wendy Character Update as part of the character overhaul for ''Don't Starve Together''.
+* "Sisturn" is a play on "Cistern", a type of reservoir normally used to catch rainwater and a pun on "Sister" and "Urn".
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Sisturn Burnt.png|A burnt Sisturn.
+</gallery>
+
+
+vi:Sisturn
+Category:Character-Specific
+Category:Don't Starve Together
+Category:Survivor Items Filter
+Category:Structures Filter

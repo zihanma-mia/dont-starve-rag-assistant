@@ -1,0 +1,20 @@
+# Military
+
+28px|link=Relic<br/>
+32px|link= Broken Clockworks32px|link= Broken Clockworks32px|link= Broken Clockworks<br/>
+
+|occasional = 
+|rare       = 28px|link=Ancient Pseudoscience Station<br/>
+()
+}}
+
+The '''Military''' Biome is found in the Ruins. The entrance to this biome always has a single island with a spiral pattern of Runic Turfs, at the center of which is a single Ancient Statue. This biome is very similar to the Sacred biome, but can readily be identified by its turf, which is mostly Cave Rock Turf. Another difference is that this area also has numerous Broken Clockworks spread out across the entire biome, which will pose a constant threat unless dealt with.
+
+Numerous Ancient Statues and Nightmare Lights can be found in this area, and Dangling Depth Dwellers are also quite common. Flintless Boulders can be found in this biome.
+
+This is one of the only two biomes where the Ancient Pseudoscience Stations can be found.
+
+
+vi:Military
+es:Militar
+Category:Biomes

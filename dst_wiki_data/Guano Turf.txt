@@ -1,0 +1,38 @@
+# Guano Turf
+
+|numtogive = 4
+|filter = 
+|tier = 26
+|droppedBy = Guano Turf tiles () 
+|stack = 20
+|burnTime = 90/45 sec<br>15/7.5 sec 
+|spawnCode = "turf_cave"}}
+
+'''Guano Turf''' is a Turf item. It can be found on Stalagmite Terrain and in the Rocky Plains Biome, inside Caves where Batilisks roam. Guano Turf can be acquired by digging it up with a Pitchfork. It can then be placed on any bare ground tile or used as fuel.
+
+Plants like Berry Bushes, Grass Tufts, Saplings, Spiky Bushes, Lureplants, Pine Cones, and Birchnuts can be planted on these Turfs. It will not stop the Lureplants' Eyeplants from spawning.
+
+When placed on the Surface World covering a large enough area, Crows are the only Birds that will spawn and land on these turfs.
+
+When brought to SW, Floods can spawn on this turf.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Guano Turf can be crafted and prototyped with 2 Guano at Terra Firma Tamper in the Decorations Filter.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Guano Turf Texture.png|Guano Turf texture.
+Guano Stand.jpg|Wolfgang standing on some placed Guano Turf.
+Guano Map.jpg|Guano Turf as seen on the Map.
+</gallery>
+
+
+es:Suelo de guano
+Category:Items
+Category:Turf Items
+Category:Landscaping Tab
+Category:Decorations Filter
+Category:Naturally Spawning Objects
+Category:Non-Renewable
+Category:Fuel
+Category:Flammable Objects

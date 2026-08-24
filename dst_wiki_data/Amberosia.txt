@@ -1,0 +1,38 @@
+# Amberosia
+
+|priority = 100
+|cooktime = 40 seconds
+|stack = 40
+|perk = Feed 
+|spawnCode = "dustmeringue"
+}}
+
+'''Amberosia''' is an Elemental Food Item exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It can be cooked in a Crock Pot with 1 Collected Dust and any 3 fillers. It has the highest priority of any Crock Pot dish in the game: attempting to use Collected Dust with any recipe will always result in Amberosia.
+
+Amberosia cannot be eaten by the player. Dust Moths fed Amberosia will ornate their Tidy Hidey-Holes with Thulecite, which can then be mined for 3 Thulecite Fragments. This offers a renewable, albeit slow source of Thulecite without the need to reset the Ruins.
+
+Since there are no restrictions on what the fillers can be, it is advised to use cheap items, like Twigs.
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+ An example of Amberosia's priority.
+}}
+
+  Trivia 
+
+* Amberosia was introduced in the ''Forgotten Knowledge'' update.
+* The name "Amberosia" is a portmanteau of "Amber" and "Ambrosia".
+* Amberosia is designed after a Meringue, as indicated by its internal name.
+
+
+Category:Items
+Category:Crock Pot Recipes
+Category:Don't Starve Together
+Category:Return of Them
+Category:Non-Survivor Foods

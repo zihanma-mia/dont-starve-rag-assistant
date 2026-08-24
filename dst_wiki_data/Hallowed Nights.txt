@@ -1,0 +1,347 @@
+# Hallowed Nights
+
+'''Hallowed Nights''' is a seasonal event in ''Don't Starve Together'', introduced in ''A New Reign''.
+{| class="article-table sortable mw-collapsible"
+|+Hallowed Nights Dates
+!Year
+!Starting Date
+!End Date
+|-
+|2016
+|October 18
+|November 8
+|-
+|2017
+|October 30
+|December 4
+|-
+|2018
+|October 25
+|December 3
+|-
+|2019 
+|October 24<ref>[https://forums.kleientertainment.com/forums/topic/112811-hallowed-nights-and-wurt-available-october-24th-and-more/ Hallowed Nights and Wurt available October 24th! (And more!)] Posted on October 18, 2019.</ref>
+|December 12
+|-
+|2020
+|October 22<ref>[https://forums.kleientertainment.com/forums/topic/122614-forgotten-knowledge-and-hallowed-nights-coming-soon/ Forgotten Knowledge And Hallowed Nights Coming Soon!]. Posted on October 20, 2020.</ref>
+|November 26
+|-
+|2021
+|October 21
+|November 18
+|-
+|2022
+|October 20
+|November 22
+|-
+|2023
+|October 26
+| -
+|}
+
+During the event, many exclusive features are available for players to enjoy, such as Halloween-themed Skins, Trinkets, Candies, the Candy Bag and the Mad Scientist Lab. Also, Pumpkin Lanterns, Pumpkins, and special Set Pieces can be found scattered around the world.
+
+Players can revisit this event by setting ''Events'' to ''Hallowed Nights'' in the world creation menu. Halloween-themed event-only skins will be disabled when revisiting the event, and Halloween Trinkets traded to the Pig King will return various amounts of Gold Nuggets in place of Candies.
+__TOC__
+  Halloween Trinkets 
+
+'''Halloween Trinkets''' are Halloween exclusive items. They can be found scattered around the world and can be traded with the Pig King for 8 Halloween Candies. Outside of the Hallowed Nights event, the Pig King will trade each of them for various amounts of Gold Nuggets. The Trinkets can also be used as a Catcoon toy. They stack up to 40 items. The following Trinkets are available, and their spawn codes are <code>"trinket_32...37"</code>.
+
+<center>
+
+
+
+
+
+
+</center>
+
+In 2017, nine more Trinkets were added to the game. Their spawn codes are <code>"trinket_38...46"</code>.
+
+<center>
+
+
+
+
+
+
+
+
+
+</center>
+
+  Halloween Candies 
+
+
+
+'''Halloween Candies''' are Hallowed Nights exclusive Food items. 5 candies are dropped by Pig King after any valid trade during that time. The Pig King will give out more candy per trade if the player is wearing a costume skin during the event. They restore 0 to 2 , 0 to 2  and 0 to 2  when eaten. Candies stack up to 40 items and do not spoil over time. The following Candies are available, and their spawn codes are <code>"halloweencandy_1...11"</code>.
+
+<center>
+
+
+
+
+
+
+
+
+
+
+
+</center>
+
+In 2017, three more candies were added to the game. Their spawn codes are <code>"halloweencandy_12...14"</code>.
+
+<center>
+
+
+
+</center>
+
+ Nutritional info 
+
+{| class="wikitable sortable" style="text-align:center;"
+!
+!Name
+!28px|Hunger
+!28px|Sanity
+!28px|Health
+! Food type
+|-
+|
+|Candy Apple
+|1
+|1
+|1
+|Goodies
+|-
+|
+|Candy Corn
+|0
+|2
+|1
+|Goodies
+|-
+|
+|Catcoon Candy
+|0
+|2
+|1
+|Goodies
+|-
+|
+|Ghost Pop
+|0
+|2
+|1
+|Goodies
+|-
+|
+|Gummy Spider
+|0
+|1
+|2
+|Goodies
+|-
+|
+|Jelly Worm
+|2
+|0
+|1
+|Goodies
+|-
+|
+|Not-So-Candy Corn
+|2
+|0
+|1
+|Veggie
+|-
+|
+|Raisins
+|0
+|1
+|2
+|Veggie
+|-
+|
+|"Raisins"
+|1
+|0
+|2
+|Veggie
+|-
+|
+|Tentacle Lolli
+|0
+|1
+|2
+|Goodies
+|-
+|
+|Candy Lice
+|2
+|0
+|1
+|Goodies
+|-
+|
+|Otherworldly Jawbreaker
+|0
+|2
+|1
+|Goodies
+|-
+|
+|Lava Pepper
+|1
+|2
+|0
+|Veggie
+|}
+
+ Candy Bag
+
+|tier = 0
+|ingredient1 = Cut Grass
+|multiplier1 = 6
+|perk=Stores Halloween Candies and Props.
+|stack=Does not stack.
+|spawnCode="candybag"}}
+
+A '''Candy Bag''' works similar to a Backpack and is used to store Halloween Candies, Halloween Trinkets and Halloween Decorations, as well as regular Trinkets. It can be crafted with 6 Cut Grass. A Candy Bag can store up to 14 stacks of Candies, Trinkets and Decorations.
+
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Candy Bag Wilson.png|Wilson wearing a Candy Bag.
+Candy Bag Willow.png|Willow wearing a Candy Bag.
+Candy Bag Wolfgang.png|Wolfgang wearing a Candy Bag.
+Candy Bag Wendy.png|Wendy wearing a Candy Bag.
+Candy Bag WX-78.png|WX-78 wearing a Candy Bag.
+Candy Bag Wickerbottom.png|Wickerbottom wearing a Candy Bag.
+Candy Bag Woodie.png|Woodie wearing a Candy Bag.
+Candy Bag Wes.png|Wes wearing a Candy Bag.
+Candy Bag Maxwell.png|Maxwell wearing a Candy Bag.
+Candy Bag Wigfrid.png|Wigfrid wearing a Candy Bag.
+Candy Bag Webber.png|Webber wearing a Candy Bag.
+Candy Bag Winona.png|Winona wearing a Candy Bag.
+Candy Bag Warly.png|Warly wearing a Candy Bag.
+Candy Bag Wortox.png|Wortox wearing a Candy Bag.
+Candy Bag Wormwood.png|Wormwood wearing a Candy Bag.
+Candy Bag Wurt.png|Wurt wearing a Candy Bag.
+</gallery>
+
+
+
+  Mad Scientist Lab 
+
+|tier = 0
+|perk = Unlocks Mad Science Filter.
+|spawnCode = "madscience_lab"
+}}
+
+The '''Mad Scientist Lab''' is a craftable Structure introduced in the 2018 version of the event. It is found in the Prototypers & Stations Filter and Structures Filter and requires two Electrical Doodads and two Cut Stone to craft. It is always available to craft and does not require prototyping.
+
+Standing next to the Mad Scientist Lab grants players access to the Mad Science Filter where they can conduct several experiments to produce potions. Each of these experiments causes the player to lose a certain amount of their Sanity.
+
+Most of these experiments have several possible outcomes, however, they are all of positive effect for the players. As the cooking process takes a certain amount of time, their results are not immediately available for usage.
+
+
+ Mad Science Filter 
+thumb|128px|Filter Icon
+The following experiments can be conducted in the Mad Science Filter:
+
+
+
+
+
+
+
+
+
+  Halloween Decorations 
+
+
+
+'''Halloween Decorations''' are Halloween exclusive items introduced in the 2018 version of the event. They can be found scattered around the world or by harvesting Tumbleweeds and digging up Graves. Each of them stack up to 40 items.
+
+They cannot be traded with the Pig King, and can only be put on Totally Normal Trees, serving no other purpose than decoration.
+
+The following Decorations are available, and their spawn codes are <code>"halloween_ornament_1...6"</code>.
+
+<center>
+
+
+
+
+
+
+</center>
+
+
+
+ Totally Normal Bats 
+right|150px
+
+
+When chopping Trees, there is a small chance that a swarm of bats will spawn. They will fly around the screen, causing the player to lose 10 sanity and making them unable to move for a few seconds. Drinking a Phobic Experiment will negate the sanity loss. This feature was introduced in 2018.
+
+  Tips 
+
+* It is a good idea to trade Halloween Trinkets with the Pig King with several empty Inventory slots, since the Pig King is generally located in a Pig Village and Pigs will try to eat the dropped Halloween Candies when they spot them.
+
+  Trivia 
+
+* The Monkey Paw, one of the Halloween Trinkets, is a reference to the horror short story ''The Monkey's Paw'' by W. W. Jacobs.
+* The Halloween Trinkets and Candies added in 2017 are inspired by Klei Entertainment's other games ''[http://www.klei.com/games/griftlands Griftlands]'', ''[http://www.klei.com/games/hot-lava Hot Lava]'' and ''[http://www.klei.com/games/oxygen-not-included Oxygen Not Included]''.
+** The Binoculars, Lone Glove, Snail Scale, and Otherworldly Jawbreaker are references to ''Griftlands''.
+** The Goop Canister, Toy Cobra, Crocodile Toy, and Lava Pepper are references to ''Hot Lava''.
+** The Broken Terrarium, Odd Radio, Broken Hairdryer, and Candy Lice are references to ''Oxygen Not Included''.
+* Wigfrid can eat most of the Halloween Candies but refuses to eat Not-So-Candy Corn, Raisins, "Raisins", and Lava Peppers.
+* Trinket 46 used to be the Duplicated Pumpkin, as seen in the game files from earlier, but it was changed to the Broken Hairdryer upon release.
+* The Candy Bag resembles the character Oogie Boogie from the ''Nightmare Before Christmas'' movie.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Hallowed Nights1.png|Page 1 of the Hallowed Nights comic in 2016.
+Hallowed Nights2.png|Page 2 of the Hallowed Nights comic in 2016.
+Hallowed Nights3.png|Page 3 of the Hallowed Nights comic in 2016.
+LoadingScreenHallowedNightsA.png|A loading screen exclusive to the event in 2016.
+LoadingScreenHallowedNightsB.png|A loading screen exclusive to the event in 2016.
+LoadingScreenHallowedNightsC.png|A loading screen exclusive to the event in 2016.
+Hallowed Nights Livestream Art.gif|A Hallowed Nights themed animation from ''Rhymes with Play'' in 2016.
+Hallowed Nights 2017 Comic.png|The Hallowed Nights comic in 2017.
+Hallowed Nights 2017 Loading Screen A.png|A loading screen exclusive to the event in 2017.
+Hallowed Nights 2017 Loading Screen B.png|A loading screen exclusive to the event in 2017.
+Duplicated Pumpkin.gif|The unused Duplicated Pumpkin trinket that was replaced by the Broken Hairdryer.
+Hallowed Nights 2018 Promo Image.png|A promotional image for Hallowed Nights in 2018 from ''Rhymes with Play'' #208.
+Hallowed Nights 2018 Promo Image 2.jpg|A promotional image for Hallowed Nights in 2018.
+Hallowed Nights 2018 Comic.png|The Hallowed Nights comic in 2018.
+DST Hallowed Nights 2018 Steam Image.jpg|The game image for Don't Starve Together on Steam during the 2018 Hallowed Nights event.
+RWP 212 Hallowed Nights 2018 Mad Scientist Lab Concept Art.jpg|Concept art for the Mad Scientist Lab from ''Rhymes with Play'' #212.
+RWP 212 Hallowed Nights 2018 Potions Concept Art.jpg|Concept art for various potions from ''Rhymes with Play'' #212.
+Hallowed Nights Short Promo 2019.gif|A promotional animation announcing the return of the Hallowed Nights event in 2019, from Wurt's short.
+Hallowed Nights 2019 Comic 1.png|Page 1 of the Hallowed Nights comic in 2019.
+Hallowed Nights 2019 Comic 2.png|Page 2 of the Hallowed Nights comic in 2019.
+Icon Mad Science.png|Old Mad Science Tab Icon.
+Hallowed Nights 2022 promo gif.gif|Hallowed Nights 2022 promo gif
+</gallery>
+
+References
+<references />
+
+
+
+pl:Noce Halloweenowe (Event)
+vi:Hallowed Nights
+zh:万圣夜
+Category:Healing
+Category:Sanity Boost
+Category:Food
+Category:Mob Dropped Items
+Category:Events
+Category:Craftable Items
+Category:Craftable Structures
+Category:Crafting Stations
+Category:Prototypers & Stations Filter

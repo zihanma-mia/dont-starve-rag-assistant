@@ -1,0 +1,19 @@
+# Miasma
+
+|name=Miasma|damage=2hp per 2sec}}
+
+Miasma is an environmental hazard that spawns around Shadow Rifts, in varying amounts increasing with the phase of the rift. Standing within the miasma will damage the player by 2 hp every 2 seconds, slow them down, as well as apply an overlay to the screen to obscure their vision. 
+
+Applying fire to the Miasma via methods such as building a Campfire, Fire Pit, or interestingly, a Night Light, will cause the miasma to dissipate temporarily. Walking through it with a torch will also cause it to disappear as well as prevent any damage as they make contact with it. Endothermic fires do not provide the same effect. Additionally, Desert Goggles, Astroggles or the Brightshade Helm will nullify the slowing effect and lessen the intensity of the overlay, but will not prevent the HP depletion. On the other hand, wearing the Void Cowl will prevent any damage from walking in Miasma. 
+
+  Tips 
+
+* It is recommended to avoid the Miasma entirely, as warding it away is only a temporary measure, and one may opt to simply fight the Fused Shadeling that spawn from the Shadow Rift outside of the Miasma instead.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+File:Miasma dissipation.png|Miasma in the process of dissipating will let off embers as a visual indicator of the process.
+File:Miasma overlay demonstration.jpg|The overlay applied when one is within the cloud of miasma
+</gallery>
+vi:Miasma
+Category:From Beyond

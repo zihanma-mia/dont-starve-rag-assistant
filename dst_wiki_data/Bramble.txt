@@ -1,0 +1,25 @@
+# Bramble
+
+'''Brambles''' are aggressive plants exclusive to the ''Hamlet'' DLC.
+
+They spawn during Lush Season in big lines, and can especially be found in the Rainforest, Deep Rainforest, Gas Rainforest, Plains, Painted and Battleground biomes. They will not spawn or spread onto all crafted turfs. Due to these turf restrictions, they seem to avoid spawning in Lily Pond, Cultivated and Pig City biomes.
+
+They act as a wall, and prevent the player and most other Mobs from passing through (with the exception of Shadow Creatures).
+
+A few days after Lush Season has started, Brambles will at random select to spawn. Out of all Brambles in the world, seven Bramble Blooms will select once to spawn. In the end of Lush Season, all Brambles will despawn within about 0-2 days. 
+
+If the player hits a Bramble in order to destroy it, it will damage the player 3  for each hit. Wormwood can avoid this damage by wearing the Bramble Husk. Using Ranged Weapons can also avoid the damage. When it is destroyed, other brambles in its line are destroyed along with it.
+
+ Tips
+* Bramble sites can be destroyed if the player builds a Structure or puts an item on it. One can also place crafted turfs to avoid them spawning.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Brambles.png|Some Brambles.
+</gallery>
+
+
+vi:Bramble
+zh:荆棘球茎
+Category:Hamlet
+Category:Plants

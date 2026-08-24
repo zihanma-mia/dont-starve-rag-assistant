@@ -1,0 +1,101 @@
+# Pipspook
+
+|spawnCode = "smallghost"
+|spawnFrom = 
+|walkSpeed = 2
+|sanityaura = -40
+|sanityauraAsWendyDST = 0
+|dlc = DST
+|runSpeed = 6
+}}
+
+'''Pipspooks''' are passive Mobs that can be found near Headstones. They have a chance to appear close to a Headstone every day if there is no other Pipspook nearby. The chance of appearing is 5%, increasing by an additional 5% for every Wendy in the server after the first.
+
+Wendy can assist Pipspooks to obtain Mourning Glory.
+
+  Assisting 
+
+Each Pipspook has 3 to 5 Lost Toys associated with it. A Lost Toy only appears visible when Wendy is close to it and assisting a Pipspook, as getting away from it will conceal it. When the Lost Toy is far away, the Pipspook indicates the direction it's in with its movement when he slowly approaches Wendy. When a Lost Toy is close, the force of the pulse on the head of the Pipspook indicates the proximity of it, with larger pulses corresponding to being closer. 
+
+It's important to note that the pulse on the Pipspook's head gets more intense as Wendy gets closer to the toy, and not the Pipspook itself. 
+
+When a Lost Toy is found, the Pipspook rewards Wendy with 1 Mourning Glory for the first lost toys and 4 Mourning Glories for the last one. The Pipspook disappears when the last lost toy is found.
+
+  Lost Toys 
+
+
+There are 10 '''Lost Toys''', each of which looks like an existing trinket. Players cannot interact with them.
+{| class="article-table" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Trinket
+! scope="col" style="text-align:center;" |Lost Toy Name
+! scope="col" style="text-align:center;" |Code
+|-
+|
+|Lost Marbles
+|<code>"lost_toy_1"</code>
+|-
+|
+|Sentimental Kazoo
+|<code>"lost_toy_2"</code>
+|-
+|
+|Prized Ball and Cup
+|<code>"lost_toy_7"</code>
+|-
+|
+|Missing Teeth
+|<code>"lost_toy_10"</code>
+|-
+|
+|Cherished Toy Robot
+|<code>"lost_toy_11"</code>
+|-
+|
+|Mother's Favorite Teacup
+|<code>"lost_toy_14"</code>
+|-
+|
+|Treasured Toy Trojan Horse
+|<code>"lost_toy_18"</code>
+|-
+|
+|Favorite Spinning Top
+|<code>"lost_toy_19"</code>
+|-
+|
+|Misplaced Toy Cobra
+|<code>"lost_toy_42"</code>
+|-
+|
+|Beloved Crocodile Toy
+|<code>"lost_toy_43"</code>
+|}
+
+  Quotes 
+
+Pipspooks make a noise when they appear:
+* "ooOOoo",
+* "OOoo",
+* "OoOoOoO"
+
+  Trivia 
+
+* Pipspooks were introduced in the Wendy Character Update as part of the character overhaul for ''Don't Starve Together''.
+
+  Sounds 
+
+{| class="wikitable"
+|-
+|The giggling of a Pipspook when a toy is found.
+|File:Pipspook Giggling.ogg
+|}
+
+
+
+__NOTOC__
+vi:Pipspook
+Category:Tab Icons
+Category:Passive Creatures
+Category:Followers
+Category:Sanity Loss

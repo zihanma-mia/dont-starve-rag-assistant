@@ -1,0 +1,29 @@
+# Portable Seasoning Station
+
+|tier = 0
+|perk = Portable, spices food.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "portablespicer_item"
+}}
+
+The '''Portable Seasoning Station''' is a craftable Item exclusive to Warly in ''Don't Starve Together''. It is found in the Cooking Filter, and requires two Gold Nuggets, three Cut Stones and six Twigs to craft.
+
+  Usage 
+
+Once the Portable Seasoning Station has been deployed, it allows the combination of Crock Pot Dishes with Seasonings.  It will not season the Milkmade Hat, Wet Goop, or Amberosia, but it will season Beefalo Treats, Steamed Twigs, Monster Lasagna, and every other Crock Pot dish. The seasoning process takes about 3 seconds.
+
+Just as other survivors cannot use the Portable Crock Pot, they cannot use this structure either.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Portable_Seasoning_Station_Burnt.png|Unused animation for a burnt Portable Seasoning Station. In the game, the structure immediately collapses.
+Warly Character Update Promo.gif|The Portable Seasoning Station featured in a promotional animation for Warly's Character Update.
+RWP 248 Warly's Cookware.png|Earlier concepts for Warly's cookware from ''Rhymes With Play'' #248.
+</gallery>
+
+
+ru:Переносная станция приправ
+pt:Estação de Temperamento Portátil (Portable Seasoning Station)
+Category:Character-Specific

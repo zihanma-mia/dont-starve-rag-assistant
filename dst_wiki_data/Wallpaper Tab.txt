@@ -1,0 +1,95 @@
+# Wallpaper Tab
+
+thumb|104x104px|Tab Icon.
+The '''Wallpaper Tab''' is a crafting category exclusive to the ''Hamlet'' DLC. It is found under the Renovate Tab.
+
+ Craftable Items and Structures 
+The following items and structures can be acquired in the Wallpaper Tab:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! scope="col" style="text-align:center;" |Name
+! scope="col" style="text-align:center;" |Recipe
+! scope="col" style="text-align:center;" |Description
+! scope="col" style="text-align:center;" |Spawn Code
+|-
+| 32px<br>Wood Paneling || 32px|link=Oinc×1 || ''"Goes up easy."'' || interior_wall_wood
+|-
+|colspan="4"| 
+|-
+| 32px<br>Checkered Wall Paper || 32px|link=Oinc×6 || ''"For that Diner chic."'' || interior_wall_checkered
+|-
+|colspan="4"| 
+|-
+| 32px<br>Floral Wall Paper || 32px|link=Oinc×6 || ''"Feel the velvet embossing."'' || interior_wall_floral
+|-
+|colspan="4"| 
+|-
+| 32px<br>Sunflower Wall Paper || 32px|link=Oinc×6 || ''"The fall harvest look."'' || interior_wall_sunflower
+|-
+|colspan="4"| 
+|-
+| 32px<br>Harlequin Wall Paper || 32px|link=Oinc×10 || ''"Edgy and elegant."'' || interior_wall_harlequin
+|-
+|colspan="4"| 
+|-
+| 32px<br>Peagawk Wall Paper || 32px|link=Oinc×6 || ''"Smooth some ruffled feathers."'' || interior_wall_peagawk
+|-
+|colspan="4"| 
+|-
+| 32px<br>Orange Wall Paper || 32px|link=Oinc×4 || ''"A deep orange."'' || interior_wall_plain_ds
+|-
+|colspan="4"| 
+|-
+| 32px<br>Purple Wall Paper || 32px|link=Oinc×4 || ''"A deep purple."'' || interior_wall_plain_rog
+|-
+|colspan="4"| 
+|-
+| 32px<br>Rope Wall Paneling || 32px|link=Oinc×6 || ''"Tie the the room together."'' || interior_wall_rope
+|-
+|colspan="4"| 
+|-
+| 32px<br>Circle Wall Tiling || 32px|link=Oinc×10 || ''"It's circles on wall paper."'' || interior_wall_circles
+|-
+|colspan="4"| 
+|-
+| 32px<br>Marble Wall Tiling || 32px|link=Oinc×15 || ''"A solid way to finish."'' || interior_wall_marble
+|-
+|colspan="4"| 
+|-
+| 32px<br>Fine Wall Tiling || 32px|link=Oinc×15 || ''"Often chosen by pigs in office."'' || interior_wall_mayorsoffice
+|-
+|colspan="4"| 
+|-
+| 32px<br>Full Wall Moulding || 32px|link=Oinc×15 || ''"A lot of work, but worth the effort."'' || interior_wall_fullwall_moulding
+|-
+|colspan="4"| 
+|-
+| 32px<br>Upholstered Wall || 32px|link=Oinc×8 || ''"Like a sofa on your wall."'' || interior_wall_fullwall_upholstered
+|-
+|colspan="4"| 
+|}
+
+ 32px Bugs 
+* Spawning items and structures in this tab using the Console will crash the game.
+
+<br />
+32px Gallery
+<gallery captionalign="center" spacing="small" widths="192" hideaddbutton="true">
+Wood panelling texture.png|Wood Paneling texture.
+File:Checkered Wall Paper Texture.png|Checkered Wall Paper Texture
+Floral wall paper texture.png|Floral Wall Paper texture.
+File:Sunflower Wall Paper Texture.png|Sunflower Wall Paper Texture
+File:Harlequin Wall Paper Texture.png|Harlequin Wall Paper Texture
+File:Peagawk Wall Paper Texture.png|Peagawk Wall Paper Texture
+File:Orange Wall Paper Texture.png|Orange Wall Paper Texture
+File:Purple Wall Paper Texture.png|Purple Wall Paper Texture
+Rope wall panneling texture.png|Rope Wall Panneling texture.
+File:Circle Wall Tiling Texture.png|Circle Wall Tiling Texture
+File:Marble Wall Tiling Texture.png|Marble Wall Tiling Texture
+File:Fine Wall Tiling Texture.png|Fine Wall Tiling Texture
+File:Full Wall Moulding Texture.png|Full Wall Moulding Texture
+File:Upholstered Wall Texture.png|Upholstered Wall Texture
+Wood wall wilson home.png|Wood Paneling looks similar to Wilson's house walls.
+</gallery>
+Category:Crafting Tabs

@@ -1,0 +1,103 @@
+# Planar Entity Protection
+
+Attention: Planar Entity Protection is not Planar Defense!
+thumb|Function Image For Hit General Damage and Mob Taken General Damage
+'''Planar Entity Protection''' is a unique trait exclusive to some ''Don't Starve Together'' mobs. It functions as natural armor .
+
+Planar entity protection is a unique type of damage reduction, applicable to some of mobs. It acts similarly to Armor's Protection, reduces the general damage mobs receive from hits (not effect to planar damage hit or others damage source). however planar entity protection effectiveness increases with the amount of physical damage dealt in a hit, protecting from more damage the stronger the attack is.
+
+This is the formula for calculating how much hit damage will be taken by a mob with planar entity protection.
+
+<code>Damage Taken = (√(General Damage * 4 + 64) - 8) * 4 + Planar Damage</code>
+
+{| class="fandom-table"
+!
+!16x16px
+!16x16px
+!16x16px
+!16x16px
+!16x16px 
+! 16x16px(16x16px)
+!16x16px
+!16x16px (16x16px)
+!16x16px
+!16x16px
+|-
+| Physical damage 
+|0
+|34
+| 68
+|100 
+|34
+|38 - 41.2
+|13.6 - 142.8
+|38 - 41.2
+|0
+|200 - 8,000
+|-
+| Planar damage
+|10
+| 0
+| 0
+|0
+|34
+| 30 - 35
+|0
+|18 - 47
+|200
+|0
+|-
+|Planar entity protection damage taken
+|10
+|24
+|41
+|54
+|58
+|56 - 63 
+|11 - 68
+|44 - 75
+|200
+|85 - 684
+|-
+| Damage reduction
+|0%
+|27%
+|39% 
+|46% 
+|13%
+|16% 
+|15% - 51%
+|20% - 14%
+|0%
+| 57% - 91%
+|}
+
+'''Examples:'''
+
+* A Dark Sword normally deals 68 damage, however only deals 41 to targets with planar entity protection, resulting in a -39.7% damage decrease.
+*A Blow Dart deals 100 damage, and only deals 54 to planar entity protection, with a -46.8% damage decrease.
+*A single Gunpowder deals 200 damage, and only deals 85 to planar entity protection, with a -57.5% damage decrease.
+*40 Gunpowder (full stack) deals 8,000 damage, and only deals 684 to planar entity protection, with a -91.5% damage decrease. This is not enough to instantly kill a Deadly Brightshade.
+
+Mobs with Planar Entity Protection
+<div style="clear:both; font-weight: bold"><gallery columns="8" position="center" widths="64" captionalign="center" captionsize="medium" bordersize="none" spacing="medium" hideaddbutton="true" navigation="true">
+Grazer.png|Grazer
+File:Deadly Brightshade.png|Deadly Brightshade
+File:Tunneling Vine.png|Tunneling Vine
+File:Bright Boxer.png|Bright Boxer
+File:Fused Shadeling.png|Fused Shadeling
+File:Resting Horror.png|Resting Horror
+File:Shriek.png|Shriek
+File:Rasp.png|Rasp
+File:Jitters.png|Jitters
+File:Shadow Boxer.png|Shadow Boxer
+File:Armored Bearger.png|Armored Bearger
+File:Crystal Deerclops.png|Crystal Deerclops
+File:Possessed Varg.png|Possessed Varg
+File:Bright-Eyed Frog.png|Bright-Eyed Frog
+</gallery></div>
+
+
+Category:From Beyond
+Category:Don't Starve Together
+vi:Planar Creature Protection

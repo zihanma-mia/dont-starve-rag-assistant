@@ -1,0 +1,22 @@
+# Jungle Tree Seed
+
+)
+|perk = Can be planted.
+|spawnCode = "jungletreeseed"}}
+
+'''Jungle Tree Seed''' is an Item dropped from Jungle trees in the ''Shipwrecked'' DLC. Jungle Tree Seeds can be planted to create Jungle Trees. They can also be used as a low-level Fuel item. Planted saplings will not appear on the Map until they have progressed into the small tree stage.
+
+Jungle Tree Seeds can't be planted on Checkerboard Floorings, Wooden Floorings, Cobblestones, Carpeted Floorings, Rocky Turfs, Sandy Turfs, and Cave Rock Turfs. However, the Turf can be replaced after planting the Jungle Tree Seed. They also cannot be planted on ground tiles without a Turf, such as the Beach.
+
+When chopping down trees, it should be noted that chopping down a Large Jungle Tree will provide two Jungle Tree Seeds, a Medium Jungle Tree will provide one, and a Small Jungle Tree will not provide any.
+
+  Trivia 
+* Jungle Tree Seeds have an appearance similar to Pine Cones.
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Jungle Tree Sapling.png|A Jungle Tree sapling.
+</gallery>
+Category:Plants
+Category:Fuel
+Category:Flammable Objects

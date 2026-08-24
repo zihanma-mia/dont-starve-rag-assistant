@@ -1,0 +1,4 @@
+# Walrus Camp Empty
+
+#redirect Walrus Camp#Empty Walrus Camp
+__STATICREDIRECT__

@@ -1,0 +1,59 @@
+# Shelmet
+
+'''10%'''
+|stack = Does not stack
+|spawnCode = "slurtlehat"
+|waterResistance = 20% resistance
+|perk = 
+|protection=90%}}
+
+
+The '''Shelmet '''is a wearable Armor item. It has a 10% chance to drop from a Slurtle. It has 750 (525) durability and absorbs 90% of physical damage.
+
+The Shelmet is the second strongest head armor item, with 450 (315) less durability than the Thulecite Crown.
+
+The Shelmet can be given to a Pig or Bunnyman to wear as armor. ​​​​
+
+  Reign of Giants 
+In the ''Reign of Giants'' DLC, the Shelmet also provides 20% water resistance during Rain.
+
+  Trivia 
+* The Shelmet was added in the ''Underground'' update.
+* The name "Shelmet" is a portmanteau of the words "Shell" and "Helmet".
+* Wagstaff estimates the shelmet rates a 6 on the Mohs Hardness Scale, the same rating as uranium and titanium.
+* Its shape might have been inspired by [https://en.wikipedia.org/wiki/Morion%20Helmet the Morion helmet].
+
+  Gallery 
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Shelmet Wilson.png|Wilson wearing a Shelmet.
+Shelmet Willow.png|Willow wearing a Shelmet.
+Shelmet Wolfgang.png|Wolfgang wearing a Shelmet.
+Shelmet Wendy.png|Wendy wearing a Shelmet.
+Shelmet WX-78.png|WX-78 wearing a Shelmet.
+Shelmet Wickerbottom.png|Wickerbottom wearing a Shelmet.
+Shelmet Woodie.png|Woodie wearing a Shelmet.
+Shelmet Wes.png|Wes wearing a Shelmet.
+Shelmet Maxwell.png|Maxwell wearing a Shelmet.
+Shelmet Wagstaff.png|Wagstaff wearing a Shelmet.
+Shelmet Wigfrid.png|Wigfrid wearing a Shelmet.
+Shelmet Webber.png|Webber wearing a Shelmet.
+Shelmet Walani.png|Walani wearing a Shelmet.
+Shelmet Warly.png|Warly wearing a Shelmet.
+Shelmet Wilbur.png|Wilbur wearing a Shelmet.
+Shelment Woodlegs.png|Woodlegs wearing a Shelmet.
+Shelmet Wilba.png|Wilba wearing a Shelmet.
+Shelmet Wormwood.png|Wormwood wearing a Shelmet.
+Shelmet Wheeler.png|Wheeler wearing a Shelmet.
+Shelmet Winona.png|Winona wearing a Shelmet.
+Shelmet Wortox.png|Wortox wearing a Shelmet.
+Shelmet Wurt.png|Wurt wearing a Shelmet.
+</gallery>
+
+
+vi:Shelmet
+Category:Armor
+Category:Equipable Items
+Category:Hats
+Category:Water Resistant
+Category:Limited use
+Category:Non-Flammable

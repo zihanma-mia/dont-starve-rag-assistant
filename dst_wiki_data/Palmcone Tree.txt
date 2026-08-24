@@ -1,0 +1,31 @@
+# Palmcone Tree
+
+|resources = &times;3 &times;1 &times;2 (Tall) <br>
+&times;3  (Medium)<br>
+&times;2  (Small)<br>
+|renew = Yes
+|biome = Moon Quay
+|spawnCode = "palmconetree_tall"<br>"palmconetree_normal"<br>"palmconetree_short"
+}}
+
+'''Palmcone Trees''' are Plants exclusive to ''Don't Starve Together'', introduced in ''The Curse of Moon Quay'' update. It can be found on Moon Quay Island. They are renewable through the Palmcone Sprouts dropped from an Unnatural Portal.
+
+Chopping a tall Palmcone Tree will drop 3 Logs along with 2 Palmcone Scales and 1 Palmcone Sprout.
+
+Digging its stump will result in 2 additional Logs.
+
+  Tips 
+
+* As Palmcone Trees only drop 1 Palmcone Sprout at their Tall stage, the only way to plant more Palmcone Trees is through the Unnatural Portal.
+* Palmcone Trees are a great alternative to Evergreens, as they drop more logs as well as Palmcone Scales, which are required to craft the Cannon Kit and Dock Kit.
+*Palmcone Trees do not spawn Tree Guards, allowing for repeated log harvests using Bearger's charge attack without putting Bearger at risk.
+
+ Gallery
+<gallery>
+File:Palmcone Tree Burnt.png|Burnt
+RWP Palmcone Tree Concept Art.png|Concept art of Palmcone Tree shown in Rhymes With Play stream.
+</gallery>
+
+
+vi:Palmcone_Tree
+Category:Trees

@@ -1,0 +1,78 @@
+# Volcano Altar of Snackrifice
+
+The '''Volcano Altar of Snackrifice''' is a naturally occurring structure found within the Volcano. It is active during the Dry Season, with the offering bowl shown as full of what appears to be lava. It accepts a variety of items as offerings, some of which provide "appeasement", while others provide "wrath". Items that anger it will deal 6 fire damage to the player on being offered. After being appeased by 66 segments (a little over 4 days of delay), it will stop accepting offerings.
+
+The Altar is dormant all other seasons, only giving off a faint light, enough to keep Charlie away during the night.
+
+  Appeasement 
+Each item that can be offered has a different appeasement value. When offered, it adds its value in day segments (segments on the clock; there are 16 per day) to the time until the next eruption happens. Negative appeasement is wrath; these items will make the next eruption happen sooner. So, for example, offering a Doydoy Feather delays the next eruption by two days, while offering obsidian makes the next eruption happen a day sooner. Once the player has placed their item of offering, the lava in the bowl turns blue and closes.
+
+One can see how close the volcano is to the next eruption by studying the cracks on the altar. The higher up on the altar the cracks are glowing, the closer the volcano is to the next eruption. Sacrificing something to the altar will make the lava move higher or lower depending on the amount of appeasement the sacrifice gives. This can be used to judge what should be sacrificed to the altar, if anything at all.
+{| class="wikitable" style="text-align:center"
+|-
+! Item
+! Appeasement
+|-
+| 
+| '''64 (4 Days)'''
+|-
+|              
+| '''32 (2 Days)'''
+|-
+|        
+| '''16 (1 Days)'''
+|-
+|                    
+| '''8 (0.5 Days)'''
+|-
+|                 
+
+| '''4 (0.25 Days)'''
+|-
+|                                                     
+| '''-8 (-0.5 Days)'''
+|-
+|     
+| '''-16 (-1 Days)'''
+|}
+One should be warned that the pre-eruption warning tremors '''do not''' reset if the volcano is appeased below the level that triggered the warning. For example, if the first warning tremor occurs and the player then offers enough appeasement to bring down the level of "charge" to below the level that triggered the first tremor, then the first tremor will not occur again once the volcano "charges" back up to that level. Only the second and third tremors will occur (if the volcano charges to the second and third level, of course). This means that if all three warning tremors occur and the player then appeases the volcano, ''no warning tremors will occur before the eruption''.
+
+  Tips 
+* It is recommended not to snackrifice Doydoys directly, and to instead murder them in the volcano, deal with Krampus if he appears, then snackrifice the two feathers, as they will provide twice as much appeasement and a chance to get a Krampus Sack if the player is able to kill him.
+**If one doesn't want to deal with Krampus, bringing 3 or more Doydoys and not murdering the last two will reduce the naughtiness gained enough to prevent him from spawning.
+*If the player has a Birdcage, they can more effectively appease the volcano by converting any would-be snackrifices of Fish, Jellyfish, Limpets, and any Meats into Eggs, as Eggs appease twice as effectively as most other foods that can be fed to an imprisoned bird.
+*Although greatly limited in effectiveness, the Altar could be used as a garbage disposal for unneeded or excess items that can't otherwise be easily removed from the world or converted into something useful, such as Bone Shards if the player has no need for the equipment they are used to craft.
+*With the ''Hamlet'' DLC, snackrificing Tenpiece Oincs or Centapiece Oincs rather than converting them to regular Oincs first is not recommended unless in an immediate emergency, as Oincs will appease for the same amount and are thus more optimal.
+*With the ''Hamlet'' DLC, snackrificing Snake Bone directly is not recommended, as it can be Hammered to obtain 2 Bone Shards.
+*With the ''Hamlet'' DLC, Dark Tatters can be offered to the Volcano Altar of Snackrifice. This may be a suitable alternative use if the player does not desire additional Vortex Cloaks after killing the Ancient Herald and crafted their first one.
+
+  Trivia 
+* The One True Earring is a reference to ''The Lord of the Rings''. In it, the evil is conquered when the "One Ring" is cast into Mount Doom.
+* Snackrifice is a combination of words "Snack" and "Sacrifice", possibly referencing the ability to sacrifice food items to the altar.
+* A debug spawned altar will be fully functional even outside of the Volcano. However any offering will be forgotten when entering or exiting the Volcano.
+
+  Bugs
+* Any eruption delays gained by appeasing the Altar within the Volcano may be forgotten outside of the Volcano. For example, one can offer a Doydoy Feather to delay the next eruption by 2 days, but leave the Volcano immediately to have the eruption occur within a day or less. However, any appeasement will be remembered as long as the player stays in the Volcano, ironically making it one of the safest places to be in if one fears volcanic eruptions.
+* if the player generates the volcano during dry season, no eruption will happen for the rest of the season. 
+
+ Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Fully Appeased Volcano Altar.jpg|The altar at maximum appeasement, with no cracks glowing.
+Partially Appeased Volcano Altar.jpg|An altar with glowing cracks near the bottom.
+Old Volcano Altar.png|Old version of volcano altar
+</gallery>
+
+  Animations 
+<gallery>
+Old Volcano Aolter Idle.gif|Old altar idle loop
+Old Volcano Aolter Eat.gif|Old altar eat
+Old Volcano Altar Great Appeasement.gif|Old altar great appeasement
+Old Volcano Altar Big Wrath.gif|Old altar big wrath
+</gallery>
+__NOTOC__
+Category:Indestructible Object
+Category:Light Sources
+Category:Naturally Spawning Objects
+Category:Shipwrecked
+Category:Health Loss
+Category:Structures

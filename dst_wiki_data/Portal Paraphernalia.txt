@@ -1,0 +1,28 @@
+# Portal Paraphernalia
+
+|tier_text =  or 
+|stack = Does not stack
+|dst = 1
+|spawnCode = "multiplayer_portal_moonrock_constr_plans"
+}}
+
+The '''Portal Paraphernalia''' is a craftable Item exclusive to ''Don't Starve Together''. It is found in the Celestial Filter, and requires a Board and a Rope to craft. Portal Paraphernalia is required to start construction on upgrading the Florid Postern to the Celestial Portal.
+
+  Trivia 
+
+* Paraphernalia is defined as a group of apparatus, equipment, or furnishing used for a particular activity.
+* The Portal Paraphernalia's crafting description is a possible reference to a Poem by Robert Burns.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Portal Paraphernalia on ground.PNG|Wilson standing next to the Portal Paraphernalia.
+Portal Paraphernalia on Florid Postern.PNG|The Portal Paraphernalia when placed on the Florid Postern.
+</gallery>
+
+
+
+pt:Portal_Paraphernalia
+vi:Bản Thảo Cổng Thiên Thể
+zh:传送门用具
+Category:Celestial Tier 1

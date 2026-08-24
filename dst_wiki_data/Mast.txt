@@ -1,0 +1,83 @@
+# Mast
+
+''This article is about the Masts in Don't Starve Together. For those seen in Shipwrecked and Hamlet, see Sail.''
+|perk = Can be placed as a Structure.
+|tier = 20
+|stack = Does not stack
+|spawnCode = "mast_item"}}
+
+
+The '''Mast''' is a craftable Item exclusive to ''Don't Starve Together'', and introduced in ''Return of Them''. It is found in the Seafaring Filter, requires 3 Boards, 3 Ropes and 8 Silk to craft, and a Think Tank to prototype.
+
+The Mast item can be deployed on a Boat. The Mast's sail can then be lowered to allow the players to sail the Boat. A Steering Wheel can be used to direct the Mast's rotation.
+
+Masts can be upgraded with a Deck Illuminator to emit light, or with a Lightning Conductor to protect from Lightning.
+
+To raise the sail efficiently, the player should hover their mouse over the Mast with an open sail and wait for the text to say "Heave!". Clicking on the Mast at this time will have the character raise the Mast halfway. The text will change to "Ho!", and once the player clicks the Mast again, the sail will be closed completely. If the player clicks the Mast before or after these text prompts, the character will struggle and it will take longer to close the sail. This applies to the Winged Sail as well.
+
+
+Winged Sail
+
+|perk = Can be placed as a Structure.
+|tier = 20
+|stack = Does not stack
+|spawnCode = "mast_malbatross_item"}}
+
+
+The '''Winged Sail''' is a craftable Item exclusive to ''Don't Starve Together''. It is found in the Seafaring filter, and requires 3 Driftwood Piece, 3 Ropes and 4 Feathery Canvas to craft. It is prototyped at the Think Tank.
+
+The Winged Sail item can be deployed on a Boat. Its sail can then be raised to allow players to sail the Boat. Winged Sails take more time to be deployed than normal Masts, but they can be retracted much faster, allowing the boat to stop more easily. Winged Sails apply a stronger force than normal Masts, but turn at the same speed.
+
+Winged Sails can be upgraded with a Deck Illuminator or a Lightning Conductor.
+
+
+  Physics 
+An open Mast increases the maximum velocity of a Boat by 2.5, and an open Winged Sail increases the speed by 4. Each other successive mast is 30% less effective than the previous (Winged Sail effects apply first). The final maximum speed is bounded between 1 (without mast) and 10. The following table gives some examples:
+{| class="article-table" style="text-align:center" cellspacing="1" cellpadding="1"
+|-
+! scope="col"|Mast(s)
+|None
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="col"|Speed
+|None
+|2.5
+|4.25
+|4
+|5.475
+|5.75
+|6.8
+|8.76
+|10
+|}
+
+Note that the base speed is 0, which is raised to 1 by the bound.
+
+  Trivia 
+* The Mast was introduced in the ''Turn of Tides'' update.
+* The Winged Sail was introduced in the ''Salty Dog'' beta update.
+* The blueprint requirement for the Winged Sail was replaced with prototyping in the March 2022 QoL update.
+
+  Gallery 
+<gallery>
+Mast Closed.png|Closed Mast
+Mast Burnt.png|Burnt Mast
+Winged Sail Closed.png|Closed Winged Sail
+Winged Sail Burnt.png|Burnt Winged Sail
+</gallery>
+
+
+vi:Cột Buồm
+Category:Return of Them
+Category:Seafaring Filter
+Category:Don't Starve Together
+Category:Structures
+Category:Flammable Objects
+__NOTOC__

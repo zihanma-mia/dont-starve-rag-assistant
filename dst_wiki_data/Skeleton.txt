@@ -1,0 +1,72 @@
+# Skeleton
+
+|resources = '''&times;2'''<br> (10%, only non-player)  
+|renew = Yes
+|spawnFrom = (10%) <br>  
+}}
+
+
+'''Skeletons''' are the remains of other unknown adventurers who perished before the main character entered the world. They can occasionally be found in the wilderness, usually around Set Pieces, and often have random loot beside them. Skeletons can be struck with a Hammer to produce 2 Bone Shards.
+
+When defeated, a Big Tentacle can drop one.
+
+Only 100 skeletons can exist in the world at one time, and any new ones generated after will vanish and leave ash behind.
+
+
+ Crispy Skeleton 
+
+
+|resources = &times;1-2<br>&times;1-4
+|renew = No
+|spawnCode = "scorched_skeleton"
+}}
+
+
+'''Crispy Skeleton''' is a variation of the skeleton found in the Dragonfly preset in ''Don't Starve Together''. They can be hammered to produce 1-2 Bone Shards and 1-4 Ashes.
+
+
+
+ Pig/Merm Skeletons 
+
+
+|resources = &times;2
+|renew = No
+|spawnCode = "skeleton"
+}}
+
+In ''Don't Starve Together'', a pair of two Pig/Merm Skeletons can be found under a Cave Light in the Caves, together with some Silk.
+
+
+  Downloadable Content 
+
+In all DLCs, when the player dies, an identical skeleton with a special character examination quote will be left in that location with the player's items, implying that all set pieces are dead players. When examining their own skeleton, characters will say the following:
+
+
+
+  Trivia 
+
+* The model of the Skeleton is the same model as the unimplemented character Wilton found in the ''Don't Starve'' files.
+* The word 'Boon' means 'Favor' and given that skeletons make up the majority of boons, it's likely that this is a pun on the word "Bones".
+* There is a type of skeleton in ''Don't Starve Together'' that appears to have a Spear stuck in it, though when hammered, it does not drop a Spear.
+* Before the ''Quality of Life'' update, skeletons couldn't be struck with a Hammer to produce 2 Bone Shards in the base game.
+*In ''Don't Starve Together'', the pair of Pig/Merm Skeletons found in the Caves seem to refer to the Pigman and Merm in the animated short ''[https://www.youtube.com/watch?v=wjr6fWQfoYY Tales From the Constant: Falling]''.
+**As the Skeletons are looking very similar, it is not possible to tell which one is the Pig and which one is the Merm.
+**These were introduced in the ''Scrappy Scavengers'' update.
+* Before the ''Scrappy Scavengers'' update, Crispy Skeletons could not be destroyed.
+
+  Gallery 
+
+<gallery>
+Skeleton lying.png|A fallen Skeleton.
+Skeleton nooo.png|A dramatic Skeleton.
+Skeleton sunk.png|A sunken Skeleton.
+Skeleton headfirst.jpg|A diving Skeleton.
+Skeleton crawling.png|A crawling Skeleton.
+File:Warlyskeleton.png|Warly standing next to 3 Skeletons.
+</gallery>
+
+
+__NOTOC__
+pl:Szkielet
+Category:Naturally Spawning Objects
+Category:Non-Flammable

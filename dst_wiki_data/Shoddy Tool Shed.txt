@@ -1,0 +1,47 @@
+# Shoddy Tool Shed
+
+Shoddy Tool Shed 
+)
+|filter = 
+|skill = 
+|dst = 1
+|spawnCode = "merm_toolshed"
+|scrapbook = While stocked with twigs and rocks, regular Merms will grab a Shoddy Tool from it, reducing its stores.<br><br>Shoddy Tools will increase the amount of work a Merm does for a short time.<br><br>With a Shoddy Tool, follower Merms will help chop trees, mine rocks, dig in a garden and till soil.
+}}
+
+The '''Shoddy Tool Shed''' is a character-specific structure exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Wurt with 2 Boards, 5 Twigs, and 5 Rocks after mastering the Industrious Merm I skill. The Shoddy Tool Shed can only be build on Marsh Turf.
+
+  Usage 
+
+When Merms without an equipped tool are near a Shoddy Tool Shed, they will craft a Shoddy Tool and equip it. Every crafted tool will use 1 Twigs and 1 Rocks from the Shoddy Tool Shed. After 5 crafted tools, the door of the Shoddy Tool Shed will stay open and the Shed will need to be refilled with Twigs and Rocks in order to deliver more tools. Only Wurt and characters wearing a Clever Disguise can refill the Shoddy Tool Shed.
+
+
+ Slightly Less Shoddy Tool Shed 
+)
+|filter = 
+|skill = 
+|dst = 1
+|spawnCode = "merm_toolshed_upgraded"
+|scrapbook = While stocked with twigs and rocks, regular Merms will grab a Slightly Less Shoddy Tool from it, reducing its stores.<br><br>Slightly Less Shoddy tools increase the amount of work a Merm does a little more than their lesser sibling, the Shoddy Tool.<br><br>With a Slightly Less Shoddy Tool, follower Merms will help chop trees, mine rocks, dig in a garden and till soil.
+}}
+
+The '''Slightly Less Shoddy Tool Shed''' is a character-specific structure exclusive to ''Don't Starve Together'', introduced in the ''Skill Spotlight Updates''. It can only be crafted by Wurt with 4 Boards, 1 Tentacle Spots, 5 Twigs, and 5 Rocks after mastering the Industrious Merm II skill. The Slightly Less Shoddy Tool Shed can only be build on Marsh Turf.
+
+  Usage 
+
+When Merms without an equipped tool are near a Slightly Less Shoddy Tool Shed, they will craft a Slightly Less Shoddy Tool and equip it. Every crafted tool will use 1 Twigs and 1 Rocks from the Shed. After 5 crafted tools, the door of the Slightly Less Shoddy Tool Shed will stay open and the Shed will need to be refilled with Twigs and Rocks in order to deliver more tools. Only Wurt and characters wearing a Clever Disguise can refill the Slightly Less Shoddy Tool Shed.
+
+
+  Trivia 
+
+* The Shoddy Tool Shed and Slightly Less Shoddy Tool Shed were added in the ''Skill Spotlight: Wurt & Winona'' update.
+
+  Gallery 
+
+<gallery>
+Shoddy Tool Shed Burnt.png|Burnt Shoddy Tool Shed.
+</gallery>
+
+
+Category:Character-Specific
+Category:Flammable Objects

@@ -1,0 +1,22 @@
+# Bat Cave
+
+|renew = Can't be destroyed
+|biome = Stalagmite
+|spawnCode = "batcave"
+}}
+
+'''Bat Caves''' are naturally spawning objects exclusive to ''Don't Starve Together''. They can be found in the Caves and spawn Batilisks, thus allowing players to determine if the area contains Batilisks while also making them renewable in the Caves.
+
+When a player comes close to a Bat Cave, a Batilisk will spawn every 20 sec to a maximum of 4 Batilisks. It takes 2 minutes for a Bat Cave to respawn a single Batilisk.
+
+  Trivia 
+
+*Before Bat Caves were added, Batilisks were not renewable underground. They are renewable in the overworld however, since Sinkholes spawn Batilisks at Dusk and Night.
+*In the single-player version of ''Don't Starve'', Bat Caves can be spawned using Console Commands . When the player comes close to a Bat Cave, a Batilisk will spawn every 0.1 sec to a maximum of 6 Batilisks. It takes 1 minutes for a Bat Cave to respawn a single Batilisk.
+
+
+vi:Hang Dơi
+Category:Mob Spawning Entities
+Category:Indestructible Object
+zh:蝙蝠洞
+Category:Naturally Spawning Objects

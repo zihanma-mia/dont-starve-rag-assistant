@@ -1,0 +1,69 @@
+# Swinesbury Academy
+
+The '''Swinesbury Academy''' is a naturally spawning Pig Shop Structure exclusive to the ''Hamlet'' DLC. It is found in Swinesbury Pig City and buys Lost Relics from the player in exchange for Oincs. The Swinesbury Academy cannot be crafted with the Key to the City.
+
+The Swinesbury Academy can be deconstructed using a Deconstruction Staff for 4 Pig Skins, Lost Idol, Lost Totem and 3 Cut Stones.
+
+32px Interior
+Upon entering the Swinesbury Academy, the player will find several displays with Tenpiece Oincs in the center of the academy. A Professor Pig clerk works at the desk.
+
+The following items can be sold here by the player at the displays which will be restocked by the clerk:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | 
+! width="25%" | Item
+! width="50%" | Name
+|-
+|'''10'''
+|
+|Lost Idol
+|-
+|'''10'''
+|
+|Lost Totem
+|-
+|'''10'''
+|
+|Relic Fragment
+|}
+
+Additionally, the following items can be bought from shelves which will not be restocked by the clerk:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="30%" | Name
+! width="20%" | 
+! width="25%" | Amount
+|-
+|
+|Fake Kazoo
+|'''1'''
+|'''1'''
+|-
+|
+|Gord's Knot
+|'''1'''
+|'''1'''
+|-
+|
+|Melty Marbles
+|'''1'''
+|'''1'''
+|}
+
+ Bugs
+* Wormwood is missing a specific examination quote for the Swinesbury Academy.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Swinesbury Academy interior.png|The interior of the Swinesbury Academy.
+</gallery>
+
+
+vi:Swinesbury Academy
+Category:Interiors
+Category:Missing multi-quotes
+Category:Flammable Objects
+Category:Naturally Spawning Objects
+Category:Mob Spawning Entities
+Category:Mob Housing

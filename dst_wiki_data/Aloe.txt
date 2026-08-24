@@ -1,0 +1,25 @@
+# Aloe
+
+&times; 1
+}}
+
+
+'''Aloe''' is a Vegetable Food Item exclusive to the ''Hamlet'' DLC. It can be found growing in the ground similar to Carrots. It can also be grown in a Farm.
+
+ Cooked Aloe 
+'''Cooked Aloe''' is a Vegetable Food item made by Cooking Aloe on a Campfire, Fire Pit, or other viable source of fire. It restores 3 HP and 12.5 Hunger.
+
+ Usage
+
+
+
+
+  Tips 
+* Wagstaff loses three health whenever he eats raw food, so aloe only heals him for five health.
+* Since Aloe increases health by a moderate amount, it can be a good way to increase health on the go.
+
+vi:Lô Hội
+ru:Алоэ
+Category:Items
+Category:Healing
+Category:Perishables

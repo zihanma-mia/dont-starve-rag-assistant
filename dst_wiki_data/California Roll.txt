@@ -1,0 +1,51 @@
+# California Roll
+
+'''California Roll''' is a Crock Pot recipe introduced in the ''Shipwrecked'' DLC. It is made by combining 1.0 unit of Fishes and exactly 2 Raw Seaweed. It takes 10 seconds to cook. 
+
+When consumed, it restores 20 , 37.5 , and 10 , and takes 10 Days to Spoil. California Roll can be given to the Yaarctopus in exchange for a Thatch Sail.
+
+Adding 3 Raw Seaweed will result in Meatballs, unless a Jellyfish is also added, which will result in Ratatouille instead. However, this can be avoided by adding Cooked Seaweed as the filler instead. Adding Shark Fin may result in Shark Fin Soup instead. Adding Wobster for the fish requirement and Ice or Butter as a filler will instead result in Lobster Bisque and Lobster Dinner respectively.
+
+  Don't Starve Together 
+
+California Roll is also included in ''Don't Starve Together'', introduced in ''Return of Them''. Instead of Raw Seaweeds, it requires exactly 2 Kelp Fronds to complete the recipe.
+
+  Prerequisites 
+
+* Requires:link=Fishes
+* Requires:link=Seaweed<big>(link=Kelp Fronds)</big>
+
+  Recipe 
+
+
+
+
+ Examples 
+
+
+
+
+
+
+
+
+
+  Usage 
+
+
+
+  Trivia 
+
+*California Roll was added to ''Don't Starve Together'' in the ''Hook, Line, and Inker'' update.
+*The California Roll was invented in the 1970s. It is to popularize sushi in North America. To become appetizing for people who did not like seeing seaweed, it's prepared "inside out", where the seaweed is inside and the rice is outside of the roll. However, the in-game image for California Roll has the seaweed outside, indicating it's not actually a California Roll.
+
+
+__NOTOC__
+fr:California roll
+vi:Cơm Cuộn California
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Flammable Objects
+Category:Perishables
+Category:Sanity Boost

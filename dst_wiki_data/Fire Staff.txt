@@ -1,0 +1,83 @@
+# Fire Staff
+
+|ingredient1 = Nightmare Fuel
+|multiplier1 = 2
+|ingredient2 = Spear
+|multiplier2 = 1
+|ingredient3 = Red Gem
+|multiplier3 = 1
+|perk = Ignites mobs and flammable objects.
+|stack = Does not stack
+|durability = 20 uses
+|spawnCode = "firestaff"
+|sanityRestored = -1
+|droppedBy = 30px|link=Ornate Chest, 24px|Ancient Pseudoscience Station (24px|Hammer)<br>(, Ocean () )
+|soldBy =  ( &times;30) 
+|damage = Depending on Mob burning time
+|description = Harness the power of combustion!}}
+
+thumb|250px
+The '''Fire Staff''' is a Magic ranged weapon. It requires 2 Nightmare Fuel, 1 Spear, and 1 Red Gem to craft and a Shadow Manipulator to prototype.
+
+The Fire Staff can set targets on fire from up to 8 units away, setting them aflame and making them take Fire damage, at the cost of 1 per use. To get the full damage out of the Fire Staff, the Character must wait until the fire goes out before attacking the target with the Staff again. Other than damaging objects and killing Mobs by fire, the Fire Staff can be used to set fire to objects like a Torch would, which drains its durability by 5%.
+
+A Fire Staff can also be found in Fire Staff trap or the Disused Beefalo Pen trap. Picking up the staff from the Fire Staff trap will cause it to Rain, and it will wake the Red Hounds. An effective way of safely acquiring the staff is to attack one of the Hounds, then either fight it or kite it to the nearest neutral mob, such as a Pig or a herd of Beefalo. The others will not wake up if the player chooses to kill them one-by-one. It can also be found with Failed Survivor Set Pieces.
+
+  Downloadable Content 
+In the ''Reign of Giants'' DLC, the Fire Staff can now set objects on fire from a distance instead of requiring the player to move over to them to do so. It can also be used to turn on Night Lights from a distance. The Fire Staff can be used to light the Fire Pit and Endothermic Fire Pit now.
+
+In the ''Shipwrecked'' DLC, Fire Staves can be obtained by spending a Dubloon into Slot Machine or by using Trawl Net in Ocean.  
+
+In the ''Hamlet'' DLC, Fire Staves can be bought for 30 Oincs at The Flying Pig Arcane Shop in the Pig City.
+
+  Usage 
+
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Infernal Fire Staff Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Infernal Fire Staff'''<br>''This fire staff is strangely reminiscent of the Infernal Staff found in The Forge.''<br>See ingame
+Flamelash Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>Flamelash'''<br>''Always fight fire with fire.''<br>See ingame
+</gallery>
+
+  Tips 
+* Night Lights can be fueled by a Fire Staff shot, making it a really useful, cost-efficient light source (just -1 sanity) compared to the more costly Nightmare Fuel. This does not work in Don't Starve Together.
+
+  Trivia 
+* The Fire Staff was added in ''A Little Rain Must Fall'' update.
+* Its counterpart is the Ice Staff, which is used to freeze mobs.
+* The Fire Staff was once a part of the removed Gemology tab and used to drain 10 sanity instead of 1 per use.
+* In the Adventure Mode ''King of Winter'' stage, a crafting Blueprint can sometimes be found inside a Backpack, along with a Red Gem.
+* In the ''Shipwrecked'' DLC, the Fire Staff cannot cause damage to ether Jellyfish or Rainbow Jellyfish.
+* Wilson's examination quote is a reference to The Ink Spots song "I Don't want to set the World on Fire".
+* Webber's examination quote is also a reference to Billy Joel's song "We Didn't Start The Fire".
+* The fire staff is non-flammable 
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Fire Staff at Redbird.png|Wilson targeting a Redbird with a Fire Staff.
+Fire Staff Redbirds.png|Two Redbirds set on fire and a third being targeted.
+Setting tree on fire.png|Using a Fire Staff to set an Evergreen Tree on fire.
+Red hound set piece found when spawning.png|Fire Staff in the Fire Staff Trap surrounded by Red Hounds.
+Chasedbyhounds.png|Wilson with a Fire Staff (presumably taken from the Set Piece) in an official wallpaper.
+Wickerbottom collectible.png|Wickerbottom figurine holding a Fire Staff.
+A Little Rain Must Fall.jpg|Fire Staff as seen in the poster for ''A Little Rain Must Fall'' update.
+</gallery>
+
+
+pl:Płomienne berło
+__NOTOC__
+vi:Gậy Lửa
+Category:Equipable Items
+Category:Fire Starter
+Category:Magic Tab
+Category:Weapons Filter
+Category:Shadow Magic Filter
+Category:Ranged Weapons
+Category:Sanity Loss
+Category:Staves
+Category:Weapons
+Category:Naturally Spawning Objects
+Category:Limited use
+Category:Non-Flammable

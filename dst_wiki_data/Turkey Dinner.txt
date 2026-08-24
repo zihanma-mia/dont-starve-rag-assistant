@@ -1,0 +1,80 @@
+# Turkey Dinner
+
+)
+|spoil          = 6 Days
+|stack          = 40
+|hpRestored     = 20
+|hungerRestored = 75<br>90 ()
+|sanityRestored = 5
+|cooktime       = 60 sec
+|priority       = 10
+|soldBy         =  ( &times;10) 
+|spawnCode      = "turkeydinner"
+}}
+
+'''Turkey Dinner''' is a Meat Food Item cooked in the Crock Pot by adding 2 Raw Drumsticks, 1 Meats, and 1 Fruit or Vegetable. It takes 60 seconds to cook and 6 Days to Spoil.
+
+When consumed, it restores 20 , 75  and 5 .
+
+Adding a Mandrake may result in Mandrake Soup. 
+
+Using Fried Drumsticks may result in Meatballs, as the recipe strictly requires uncooked drumsticks. 
+
+  Downloadable Content 
+
+In the ''Reign of Giants'' and ''Shipwrecked'' DLCs, Turkey Dinner increases the player's perceived temperature by 1 degree per second for 10 seconds when consumed.
+
+In the ''Hamlet'' DLC, Turkey Dinner can be bought for 10 Oincs at The Sterling Trough Deli.
+
+  Don't Starve Together 
+
+The Turkey Dinner is Wigfrid's favorite food.
+
+  Prerequisites 
+
+* Requires: link=Drumstick
+* Requires: link=Meats
+* Requires: link=Vegetables or link=Fruit
+
+  Recipe 
+
+
+
+
+ Examples 
+
+
+
+
+
+  Tips 
+
+* It is recommended to cook this Crock Pot recipe rather than to eat two Drumsticks on their own, as it restores more Health and Hunger than most of their recipe ingredients.
+* Keep your drumsticks uncooked for this recipe, as this will not work with Fried Drumsticks.
+
+  Trivia 
+
+* During the Pig Fiesta event in the ''Hamlet'' DLC, Turkey Dinner takes on an even more festive appearance.
+* While the Turkey Dinner can be made with either Fruits or Vegetables, the appearance of the item in-game appears to show berries in a similar appearance to cranberry sauce.
+
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+The Starver's Carol.png|Turkey Dinner in the ''Winter's Feast'' update poster.
+</gallery>
+
+
+
+__NOTOC__
+fr:Dinde
+vi:Tiệc Gà Tây
+zh:火鸡大餐
+Category:Crock Pot Recipes
+Category:Flammable Objects
+Category:Food
+Category:Healing
+Category:Meats
+Category:Perishables
+Category:Sanity Boost
+Category:Warmth

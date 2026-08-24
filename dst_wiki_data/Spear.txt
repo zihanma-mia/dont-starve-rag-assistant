@@ -1,0 +1,70 @@
+# Spear
+
+|damage = 
+|durability = 150 Uses
+|droppedBy = <br>(   <br>Ocean () )
+|soldBy =  ( &times;3) 
+|stack = Does not stack
+|spawnCode = "spear"}}
+
+The '''Spear''' is a craftable Melee Weapon. It requires 1 Flint, 1 Rope, and 2 Twigs to craft and a Science Machine to prototype. It can also be found near the walled area where the Box Thing lies.
+
+The Spear's Durability allows for 150 hits, meaning each hit will reduce it by 0.66%.
+
+  Usage 
+
+
+
+
+
+
+
+
+
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Refined Spear Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Refined Spear'''<br>''A rudimentary weapon, sharp and ready for a quarrel.''<br>See ingame
+Weathered Spear Icon.png|'''<span style="color:#BA74A5;">Woven - Distinguished</span><br>Weathered Spear'''<br>''This spear has seen more than its fair share of battles.''<br>See ingame
+
+Hockey Stick Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Hockey Stick'''<br>''The Canadian weapon of choice.''<br>See ingame
+Nordic Spear Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Nordic Spear'''<br>''A rustic, sturdy spear.''<br>See ingame
+Pith Pike Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Pith Pike'''<br>''Jagged and sharp are fine qualities for a weapon in battle.''<br>See ingame
+Spiral Spear Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Spiral Spear'''<br>''Keep the drill pointed toward your foes and you'll be triumphant.''<br>See ingame
+
+Bumble Spear Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Bumble Spear'''<br>''It doesn't hit harder than a regular spear, although it certainly still stings.''<br>See ingame
+Rose Pike Icon.png|'''<span style="color:#BD4646;">Elegant</span><br>Rose Pike'''<br>''No sharper than any other spear, though much lovelier.''<br>See ingame
+</gallery>
+
+  Trivia 
+
+* The Spear was added in the (unnamed) October 2nd, 2012 update.
+* In the old research system, the Spear used to cost 100 Science Points to craft and had a value of 1-10 Science Points depending on its durability when used on a Science Machine.
+* An unused spear attack animation called "spearjab" would have been used for the Spear instead of the normal attack animation, if it were not removed. This animation is used by the Fencing Sword that was added later.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Wilson Spear.png|Wilson wielding a Spear.
+Wilson figure.png|Wilson figurine with a Spear.
+2015-09-22 00015.jpg|Wilson doing the previously unused Spear jab animation.
+</gallery>
+
+
+es:Lanza
+ru:Копьё
+vi:Giáo
+pt:Lança (Spear)
+Category:Science
+Category:Fight Tab
+Category:Weapons Filter
+Category:Weapons
+Category:Melee Weapons
+Category:Equipable Items
+Category:Naturally Spawning Objects
+Category:Limited use
+Category:Non-Flammable
+Category:Mob Dropped Items
+__NOTOC__

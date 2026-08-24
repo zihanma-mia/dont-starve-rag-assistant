@@ -1,0 +1,53 @@
+# Compass
+
+|stack = Does not stack
+|spawnCode = "compass"
+|ingredient1 = Gold Nugget
+|multiplier1 = 1
+|ingredient2 = Papyrus
+|multiplier2 = 1<br>×1 ×1 
+|durability = 2.5 days  
+|tab = survival
+|filter = 
+|tier = <br>
+Always available 
+|droppedBy =  Ocean () 
+|description = Points the way north.}}
+
+The '''Compass''' is an item found in the Survival crafting tab, and requires a Science Machine to prototype, and 1 Gold Nugget and 1 Papyrus to craft.
+
+Its function is to tell the orientation of the player when the player is not using minimap. When examined, the player will state what direction they're facing (the camera is rotated with the E and Q buttons). The player will start out oriented Northeast.
+
+This item is useless to Wes and Wilbur, since they cannot talk and thus cannot interact with the item.
+
+ Don't Starve Together
+In ''Don't Starve Together'', the Compass is equipped in the hand slot and has a durability of 2.5 days. It is crafted using Flint instead of Papyrus, and does not require a Science Machine to prototype. Additionally, a small compass icon opens up above the hand slot showing the player the direction they are facing. However, during Full Moons, the handle will spin instead of showing a consistent direction. When the player's sanity is below 33%, the compass will begin to turn in a direction by an exponential amount of degrees that relates to the player's sanity. Between 33% and 20%, the compass will spin a set 90 degrees (the compass will turn from west to east, and then from east to west if the player is facing north).
+
+Equipping a Compass will also reveal the location of other players that have a Compass equipped, even in unexplored areas. This can be very helpful, especially when playing in Wilderness Mode. The compass is also used to craft the Ocuvigil and the Cartographer's Desk.
+
+ Usage
+
+
+
+
+ Trivia
+* The Compass was introduced in the ''It's not a rock!'' update.
+* The Golden Compass may be a reference to the American edition of the first book of the famous ''His Dark Materials'' trilogy, by Philip Pullman, later made into a movie.
+* Even though Winona says she's "Good with directions.", all her directional quotes are actually backwards (i.e. North is South, East is West, and vice-versa), so one should take that into account when using a compass while playing as Winona.
+
+ Gallery
+<gallery widths="200" captionalign="center" hideaddbutton="true">
+Wilson with Compass DST.png|Wilson with a compass equipped in ''Don't Starve Together''.
+Compass Icon.png|The compass icon that appears when equipped in ''Don't Starve Together''.
+Starting_orientation.png|Wilson in starting position, showing screen orientation as northeast.
+A New Reign Updateposter1.png|Compass as seen in the poster for the ''East or West, Base is Best'' update.
+</gallery>
+
+
+ru:Компас
+__NOTOC__
+Category:Science
+Category:Survival Tab
+Category:Tools Filter
+Category:Non-Flammable
+Category:Equipable Items

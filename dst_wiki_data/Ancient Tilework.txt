@@ -1,0 +1,23 @@
+# Ancient Tilework
+
+|tier = 11
+|description = Tile flooring, decorated with a magical technique lost to time.}}
+
+'''Ancient Tilework''' is a naturally generated and craftable turf exclusive to ''Don't Starve Together'' introduced in ''A Little Drama and QOL'' update. It can be found in Ruins or crafted in the Decorations Filter, after crafting the Ruins Turf Blueprints at the Broken Ancient Pseudoscience Station. It constantly glows on the surface and changes its appearance depending on the Nightmare Cycle in the Caves.
+
+
+
+ Imitation Ancient Tilework 
+
+|burnTime = 90/45 sec
+|stack = 20
+|spawnCode = "turf_ruinstiles_glow"
+|tier = 11
+|description = A reproduction of ancient tile flooring.}}
+
+'''Imitation Ancient Tilework''' is a craftable turf added in ''Don't Starve Together''. It can be crafted in the Decorations Filter from two Rocks, after crafting the Imitation Ruins Turf Blueprints at the Broken Ancient Pseudoscience Station. Unlike Ancient Brickwork, it does not change its appearance.
+
+
+
+Category:Turf
+vi:Ancient Flooring

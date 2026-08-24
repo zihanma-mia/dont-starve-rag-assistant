@@ -1,0 +1,58 @@
+# Pew-matic Horn
+
+The Pew-matic Horn is a Ranged Weapon item exclusive to Wheeler from the Hamlet DLC. It can be loaded with almost any item in the game, but one can only put one kind of item at a time, with no limit to stack amount. The amount of damage depends on the item. The item is destroyed upon shooting.
+
+{| class="article-table" style="float: left; width: 75%;margin-top:10px" cellspacing="0" cellpadding="0" border="0" align="center"
+|-
+! scope="col" width="40%" | Item
+! scope="col" width="15%" | Damage
+! scope="col" style="text-align:center;" width="15%"| Attack Range
+! scope="col" style="text-align:center;" width="15%"| Hit Range
+|-
+|Items which can equip                
+| 60
+| style="text-align:center;" | 11
+| style="text-align:center;" | 13
+|-
+| Items that are neither alive nor irreplaceable
+| 45
+| style="text-align:center;" | 9
+| style="text-align:center;" | 11
+|-
+|                   
+| 34
+| style="text-align:center;" | 7
+| style="text-align:center;" | 9
+|}
+
+
+  Tips 
+
+* Pew-matic Horn can be used to easily kill mobs that run away from the player, kite the player or cannot move. Those include Birds, Koalefants, Krampus, Pigs, Merms, Eyeplants, MacTusks, Tentacles, Big Tentacles, Moslings , Crabbits , Dogfishs , Dragoons , Fishermerms , Floaty Boaty Knights , Wildbores , Hanging Vines, Royal Guards, Pikos, Snaptooth Flytraps, Thunderbirds and Peagawks
+* Attacking Elephant Cactus, Brambles, Bramble Blooms and Jellyfishes with Pew-matic Horn won't damage the player, as it is a range weapon.
+
+  Trivia 
+
+* "Pew-matic" is a pun of the word pneumatic, which would be in reference to the type of air horn the Pew-matic is based on, and the "Pew" noise it makes when fired. This is supported by Wickerbottom using the word "pneumatic" in reference to it.
+* The Pew-matic Horn is one of four weapons that can be loaded by items, the others being Spear Gun, Blunderbuss and Trusty Slingshot.
+* The Pew-matic Horn used to have 17, 34 or 37 damage and it could only be loaded with one item at a maximum stack size of 6 and accept items that can stack to 40. It also used to have 50, 75 or 100 damage.
+*The Pew-Matic Horn is [https://terraria.fandom.com/wiki/Pew-matic_Horn featured] as a Ranged weapon in Terraria as a part of the "An Eye For An Eye" crossover event.
+
+  Bugs
+
+* If the player tries to load the Pew-matic Horn by right-clicking on it while it is in the inventory, and the Pew-matic Horn is already holding a full stack of the item the player is trying to load the Pew-matic Horn with, a stack of 0 of the items that were trying to be loaded into the horn will fall out of the player. This can cause save corruption if a 0 stack is merged with a regular item stack.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Pew-matic Horn (empty).png|The empty Pew-matic Horn.
+Pew-matic Horn in Terraria.png|Pew-matic Horn in Terraria
+</gallery>
+vi:Pew-matic Horn
+Category:Character-Specific
+Category:Weapons
+Category:Ranged Weapons
+Category:Unstealable Object
+Category:Indestructible Object
+Category:Equipable Items
+__NOTOC__

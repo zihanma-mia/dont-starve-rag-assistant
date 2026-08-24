@@ -1,0 +1,1326 @@
+# Items Don't Starve
+
+{| class="article-table sortable" style="width: 100%;"
+|-
+! scope="col"| Item
+! scope="col"| Name
+! scope="col"| Type
+! scope="col"| Stack
+! scope="col" | Floatable?
+! scope="col" | Acquisition
+!
+|-
+| style="text-align: center;" | link=Abigail's Flower || Abigail's Flower || Character-specific Item || style="text-align: center;" | — 
+|Yes||Play as Wendy
+|
+|-
+| style="text-align: center;" | link=Applied Horticulture || Applied Horticulture || Character-specific Item/Book || style="text-align: center;" | — 
+|Yes||Craft it while playing as Wickerbottom
+|
+|-
+| style="text-align: center;" | link=Ashes || Ashes || Crafting Item || style="text-align: center;" | 40 
+|No||Dropped by burning plants where they stand or other flammable items, appears when a normal Campfire goes out, and dropped by Red Hounds
+|
+|-
+| link=Axe || Axe || Tool/Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Feathers || Azure Feather || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Snowbird
+|
+|-
+| link=Backpack || Backpack || Bag/Survival Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Bacon and Eggs || Bacon and Eggs || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Recipe
+|
+|-
+| link=Ball and Cup || Ball and Cup || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Bat Bat || Bat Bat || Melee Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Batilisk Wing || Batilisk Wing || Food/Crafting Item || style="text-align: center;" | 20 
+|Yes||Dropped by Batilisk
+|
+|-
+| link=Beard Hair || Beard Hair || Crafting Item || style="text-align: center;" | 40 
+|Yes||
+Shaving Wilson's Beard or dropped by Beardlings, Beardlords and Shadow Splumonkeys .
+|
+|-
+| link=Beardling || Beardling || Mob || style="text-align: center;" | — 
+|No||Caught with a Trap while Sanity is below 40%
+|
+|-
+| link=Bee || Bee || Mob || style="text-align: center;" | 20 
+|No||Caught with a Bug Net
+|
+|-
+| link=Beefalo Hat || Beefalo Hat || Hat/Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Beefalo Horn || Beefalo Horn || Crafting Item/Tool || style="text-align: center;" | — 
+|Yes||Dropped by Beefalo
+|
+|-
+| link=Beefalo Wool || Beefalo Wool || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Beefalo, or shaving a Beefalo with a Razor
+|
+|-
+| link=Beekeeper Hat || Beekeeper Hat || Hat/Armor/Dress Item|| style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Bee Mine || Bee Mine || Trap/Weapon || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| link=Beeswax || Beeswax || Crafting item || style="text-align: center;" | 40  
+|Yes||Crafting
+|
+|-
+| link=Belt of Hunger || Belt of Hunger || Dress Item|| style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Berries || Berries || Food || style="text-align: center;" | 40 
+|Yes||Picking Berry Bushes
+|
+|-
+| link=Berry Bush || Berry Bush || Plantable || style="text-align: center;" | 10 
+|Yes||Dug up by Shovel
+|
+|-
+| link=Birds of the World || Birds of the World || Character-specific Item/Book || style="text-align: center;" | — 
+|Yes|| Craft it while playing as Wickerbottom
+|
+|-
+| link=Bird Trap || Bird Trap || Survival Item/Trap || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Blow Dart || Blow Dart || Weapon || style="text-align: center;" | 20 
+|Yes|| Crafting and dropped by MacTusk
+|
+|-
+| link=Blue Cap || Blue Cap || Food || style="text-align: center;" | 40 
+|Yes||Dropped by picking a Blue Mushroom or chopping down Blue Mushtrees
+|
+|-
+| link=Blue Gem || Blue Gem || Crafting Item || style="text-align: center;" | 40 
+|Yes|| Dropped by Blue Hound, found in Caves and Ruins, can be dug up in Graves, and by giving certain items to Wolly. This may fall from cave roof during Earthquakes
+|
+|-
+| link=Blueprint || Blueprint || Misc Item || style="text-align: center;" | 1 
+|Yes|| Can be found in Set Pieces, Adventure Mode or if you start a default plus world.
+|
+|-
+| link=Boards || Boards || Crafting Item || style="text-align: center;" | 10 
+|Yes||Crafting, fishing up Flotsam, or destroying the Sunken Boat using a Hammer
+|
+|-
+| link=Bone Shards || Bone Shards || Crafting Item || style="text-align: center;" | 20 
+|Yes||Destroying Skeletons using a Hammer
+|-
+| link=Boomerang || Boomerang || Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Box Thing || Box Thing || Wooden Thing Component || style="text-align: center;" | — 
+|No|| Spawns once per World
+|
+|-
+| link=Braised Eggplant || Braised Eggplant || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Breezy Vest || Breezy Vest || Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Broken Shell || Broken Shell || Misc. Item || style="text-align: center;" | 40 
+|No||Dropped by Slurtles, Slurtle Mounds, and Snurtles
+|
+|-
+| link=Brush || Brush || Tool || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| link=Bug Net || Bug Net || Tool/Weapon/Survival Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Bundled Supplies || Bundled Supplies || Survival Item || style="text-align: center;" | — 
+|Yes||Storing items in a Bundling Wrap
+|
+|-
+| link=Bundling Wrap || Bundling Wrap || Survival item || style="text-align: center;" | 20 
+|Yes||Crafting
+|
+|-
+| link=Bunny Puff || Bunny Puff || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Bunnymen
+|
+|-
+| link=Bush Hat || Bush Hat || Hat/Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Butter || Butter || Food || style="text-align: center;" | 40 
+|Yes||Rarely dropped by Butterfly
+|
+|-
+| link=Butter Muffin || Butter Muffin || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Butterfly || Butterfly || Mob/Plantable || style="text-align: center;" | 20 
+|Yes||Caught with a Bug Net
+|
+|-
+| link=Butterfly Wings || Butterfly Wings || Food || style="text-align: center;" | 40 
+|Yes||Dropped by Butterfly
+|
+|-
+| link=Carrot || Carrot || Food || style="text-align: center;" | 20 
+|Yes||Farming, and dropped by Bunnyman
+|
+|-
+| link=Crop Seeds || Carrot Seeds || Crop Seeds/Food/Plantable || style="text-align: center;" | 20 
+|Yes||Feeding a bird in a Bird Cage
+|
+|-
+| link=Cave Banana || Cave Banana || Food || style="text-align: center;" | 40 
+|Yes||Harvesting Cave Banana Trees or destroying a Splumonkey Pod
+|
+|-
+| left || Cave Rock Turf || Turf || style="text-align: center;" | 10 
+|Yes||Dig it up in the caves using a Pitchfork
+|
+|-
+| link=Charcoal || Charcoal || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Krampus and chopping down burnt Trees
+|
+|-
+| link=Carpeted Flooring || Carpeted Flooring || Turf || style="text-align: center;" | 10 
+|Yes|| Crafting
+|
+|-
+| link=Checkerboard Flooring || Checkerboard Flooring || Turf || style="text-align: center;" | 10 
+|Yes|| Crafting
+|
+|-
+| link=Chilled Amulet || Chilled Amulet || Amulet || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Cobblestones || Cobblestones || Turf || style="text-align: center;" | 10 
+|Yes|| Crafting
+|
+|-
+| link=Codex Umbra || Codex Umbra || Character-specific Item/Book || style="text-align: center;" | — 
+|Yes|| Play as Maxwell
+|
+|-
+| link=Construction Amulet || Construction Amulet || Amulet || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Cooked Batilisk Wing || Cooked Batilisk Wing || Food || style="text-align: center;" | 20 
+|Yes||Cooking
+|
+|-
+| link=Cooked Blue Cap || Cooked Blue Cap || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Cooked Cave Banana || Cooked Cave Banana || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Cooked Egg || Cooked Egg || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Eel || Cooked Eel || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Cooked Fish || Cooked Fish || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Cooked Frog Legs || Cooked Frog Legs || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Cooked Green Cap || Cooked Green Cap || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Cooked Leafy Meat || Cooked Leafy Meat || Food || style="text-align: center;" | 20 
+|Yes||Cooking
+|
+|-
+| link=Cooked Mandrake || Cooked Mandrake || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Cooked Meat || Cooked Meat || Food || style="text-align: center;" | 20 
+|Yes||Cooking
+|
+|-
+| link=Cooked Monster Meat || Cooked Monster Meat || Food || style="text-align: center;" | 20 
+|Yes||Cooking
+|
+|-
+| link=Cooked Morsel || Cooked Morsel || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Cooked Red Cap || Cooked Red Cap || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Compass || Compass || Misc. Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Corn || Corn || Food || style="text-align: center;" | 20 
+|Yes||Farming
+|
+|-
+| link=Crop Seeds|Corn Seeds || Corn Seeds || Crop Seeds/Food/Plantable || style="text-align: center;" | 20 
+|Yes||Feeding a bird in a Bird Cage
+|
+|-
+| link=Crank Thing || Crank Thing || Wooden Thing Component || style="text-align: center;" | — 
+|No|| Spawns once per World
+|
+|-
+| link=Crimson Feather || Crimson Feather || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Redbird and giving certain items to Wolly
+|
+|-
+| link=Crow || Crow || Mob || style="text-align: center;" | — 
+|Yes||Caught with a Bird Trap
+|
+|-
+| link=Cut Grass || Cut Grass || Crafting Item || style="text-align: center;" | 40 
+|Yes||Picking Grass or fishing up Flotsam
+|
+|-
+| link=Cut Reeds || Cut Reeds || Crafting Item || style="text-align: center;" | 40 
+|Yes||Picking Reeds
+|
+|-
+| link=Cut Stone || Cut Stone || Crafting Item || style="text-align: center;" | 10 
+|No||Crafting
+|
+|-
+| link=Dapper Vest || Dapper Vest || Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Dark Petals || Dark Petals || Food || style="text-align: center;" | 40 
+|Yes||Picking Evil Flowers or giving certain items to Wolly
+|
+|-
+| link=Dark Sword || Dark Sword || Melee Weapon/Magic Item || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| left || Deconstruction Staff || Staff || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Deerclops Eyeball || Deerclops Eyeball || Food || style="text-align: center;" | — 
+|Yes|| Dropped by Deerclops
+|
+|-
+| link=Dessicated Tentacle || Dessicated Tentacle || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Divining Rod || Divining Rod || Science Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Dragon Fruit || Dragon Fruit || Food || style="text-align: center;" | 20 
+|Yes||Farming
+|
+|-
+| link=Crop Seeds|Dragon Fruit Seeds || Dragon Fruit Seeds || Crop Seeds/Food/Plantable || style="text-align: center;" | 20 
+|Yes||Feeding a bird in a Bird Cage
+|
+|-
+| link=Dragonpie || Dragonpie || Crock Pot Recipe || style="text-align: center;" | 20 
+|Yes||Crock Pot Food
+|
+|-
+| link=Drumstick || Drumstick || Food || style="text-align: center;" | 40 
+|Yes||Dropped by Gobbler and Pengull
+|
+|-
+| link=Durian || Durian || Food || style="text-align: center;" | 20 
+|Yes||Farming
+|
+|-
+| link=Crop Seeds|Durian Seeds || Durian Seeds || Crop Seeds/Food/Plantable || style="text-align: center;" | 40 
+|Yes||Feeding a bird in a Bird Cage
+|
+|-
+| link=Eel || Eel || Food || style="text-align: center;" | 40 
+|Yes||Fishing
+|
+|-
+| link=Egg || Egg || Food || style="text-align: center;" | 40 
+|Yes|| Feeding a bird in a Bird Cage and laid by Pengulls
+|
+|-
+| link=Eggplant || Eggplant || Food || style="text-align: center;" | 20 
+|Yes||Farming
+|
+|-
+| link=Crop Seeds|Eggplant Seeds || Eggplant Seeds || Crop Seeds/Food/Plantable || style="text-align: center;" | 40 
+|Yes||Feeding a bird in a Bird Cage
+|
+|-
+| link=Electrical Doodad || Electrical Doodad || Character-specific Item/Crafting Item || style="text-align: center;" | 10 
+|Yes||Craft it while playing as Wagstaff
+|
+|-
+| link=Extra Smelly Durian || Extra Smelly Durian || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Eye Bone || Eye Bone ||Misc. Item|| style="text-align: center;" | — 
+|No||Found naturally on the map and spawns Chester
+|
+|-
+| link=Fake Kazoo || Fake Kazoo || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Feather Hat || Feather Hat || Hat/Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Feather Pencil || Feather Pencil || Tool || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| link=Fire Dart || Fire Dart || Weapon || style="text-align: center;" | 20 
+|Yes||Crafting
+|
+|-
+| link=Fire Staff || Fire Staff || Staff || — 
+|Yes|| Crafting
+|
+|-
+| link=Fireflies || Fireflies || Mob || style="text-align: center;" | 40 
+|No||Caught with a Bug Net
+|
+|-
+| link=Fish || Fish || Food || style="text-align: center;" | 40 
+|Yes||Fishing and dropped by Merms
+|
+|-
+| link=Fish Tacos || Fish Tacos || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Fishing Rod || Fishing Rod || Tool/Weapon/Survival Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Fishsticks || Fishsticks || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Fist Full of Jam || Fist Full of Jam || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Fleshy Bulb || Fleshy Bulb || Plantable || style="text-align: center;" | 10 
+|Yes||Dropped by Lureplants
+|
+|-
+| link=Flint || Flint || Crafting Item || style="text-align: center;" | 40 
+|No||Found on the ground, mining Boulders and Stalagmites, may fall from cave roof during Earthquakes, and dropped by Rock Lobster
+|
+|-
+| link=Foliage || Foliage || Food || style="text-align: center;" | 40 
+|Yes||Picking a Fern
+|
+|-
+| link=Football Helmet || Football Helmet || Hat/Armor || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Forest Turf || Forest Turf || Turf || style="text-align: center;" | 10 
+|Yes||Digging up the ground in forest areas with a Pitchfork
+|
+|-
+| link=Frazzled Wires || Frazzled Wires || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Fried Drumstick || Fried Drumstick || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Fried Tallbird Egg || Fried Tallbird Egg || Food || style="text-align: center;" | 20 
+|Yes||Cooking
+|
+|-
+| link=Frog Legs || Frog Legs || Food || style="text-align: center;" | 40 
+|Yes||Dropped by Frog and Merm
+|
+|-
+| link=Froggle Bunwich || Froggle Bunwich || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Fruit Medley || Fruit Medley || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Fryfrocals || Fryfocals || Character-specific Item/Hat  || style="text-align: center;" | — 
+|Yes||Craft it while playing as Wagstaff
+|
+|-
+| link=Fungal Turf || Fungal Turf (Blue) || Turf || style="text-align: center;" | 10 
+|Yes||Found underground by digging up the ground in fungal areas with a Pitchfork
+|
+|-
+| link=Fungal Turf || Fungal Turf (Red) || Turf || style="text-align: center;" | 10 
+|Yes||Found underground by digging up the ground in fungal areas with a Pitchfork
+|
+|-
+| link=Fungal Turf || Fungal Turf (Green) || Turf || style="text-align: center;" | 10 
+|Yes||Found underground by digging up the ground in fungal areas with a Pitchfork
+|
+|-
+| link=Fur Roll || Fur Roll || Sleeping Resource/Survival Item || style="text-align: center;" | 10 
+|Yes||Crafting
+|
+|-
+| link=Garland || Garland || Hat/Dress Item/ || style="textialign: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Gears || Gears || Crafting Item || style="text-align:center;" | 40 
+|Yes|| Digging up Graves and dropped by Clockwork Monsters
+|
+|-
+| link=Glossamer Saddle || Glossamer Saddle || Tool || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| left || Glow Berry || Food || style="text-align:center;" | <span style="text-align:start;">—</span> 
+|Yes|| Dropped by Depths Worm
+|
+|-
+| link=Gnome || Gnome || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Gold Nugget || Gold Nugget || Crafting Item || style="text-align: center;" | 20 
+|Yes||Mining Gold Veins and Stalagmites, found on the ground in Graveyards, may fall from cave roof during Earthquakes, giving certain items to the Pig King or Wolly, and destroying the Sunken Boat using a Hammer
+|
+|-
+| link=Gord's Knot || Gord's Knot || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Grass Suit || Grass Suit || Armor || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Grass Tuft || Grass Tuft || Plantable || style="text-align: center;" | 10 
+|Yes||Dug up by Shovel
+|
+|-
+| link=Grass Turf || Grass Turf || Turf || style="text-align: center;" | 10 
+|Yes||Digging up the ground in grassy areas with a Pitchfork
+|
+|-
+| link=Green Cap || Green Cap || Food || style="text-align:center;" | 40 
+|Yes||Dropped by picking a Green Mushroom or chopping down Green Mushtrees
+|
+|-
+| link=Green Gem || Green Gem || Crafting Item || style="text-align: center;" | 40 
+|Yes||Mainly found by mining Ancient Statues in the Ruins
+|
+|-
+| link=Guano || Guano || Fertilizer || style="text-align:center;" | 20 
+|Yes||Periodically produced by Batilisks
+|
+|-
+| link=Guano Turf || Guano Turf || Turf || style="text-align:center;" | 10 
+|Yes||Found underground by digging up the ground in guano areas with a Pitchfork
+|
+|-
+| left || Guardian's Horn || Food || style="text-align:center;" | — 
+|Yes||Dropped by Ancient Guardian
+|
+|-
+| link=Gunpowder || Gunpowder || Explosive Weapon || style="text-align: center;" | 40 
+|No|| Crafting
+|
+|-
+| link=Ham Bat || Ham Bat || Weapon || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Hammer || Hammer || Tool/Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Hardened Rubber Bung || Hardened Rubber Bung || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Hatching Tallbird Egg || Hatching Tallbird Egg || Tallbird Young/Food || style="text-align: center;" | — 
+|Yes||Place a Tallbird Egg near a fire for a short time
+|
+|-
+| link=Hay Wall || Hay Wall || Wall || style="text-align: center;" | 20 
+|Yes||Crafting
+|
+|-
+| link=Healing Salve || Healing Salve || Healing Item/Survival Item || style="text-align: center;" | 40 
+|Yes||Crafting
+|
+|-
+| link=Honey || Honey || Food/Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Bees and Killer Bees, destroying Bee and Killer Bee hives and harvested from Bee Boxes
+|
+|-
+| link=Honey Ham || Honey Ham || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Honey Nuggets || Honey Nuggets || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Honey Poultice || Honey Poultice || Healing Item/Survival Item || style="text-align: center;" | 40 
+|Yes||Crafting
+|
+|-
+| link=Honeycomb || Honeycomb || Crafting Item || style="text-align: center;" | 20 
+|Yes||Destroying Bee and Killer Bee hives.
+|
+|-
+| link=Hot Pumpkin || Hot Pumpkin || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Hound's Tooth || Hound's Tooth || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Hounds and Hound Mounds
+|
+|-
+| link=Houndius Shootius || Houndius Shootius || Deployable Structure || style="text-align: center;" | 40 
+|No||Crafting
+|
+|-
+| link=Ice Staff || Ice Staff || Staff || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Infroggles || Infroggles || Character-specific item/Hat  || style="text-align: center;" | — 
+|Yes||Craft it while playing as Wagstaff
+|
+|-
+| link=Jerky || Jerky || Food || style="text-align: center;" | 20 
+|Yes|| Hang Meat on a Drying Rack
+|
+|-
+| link=Jet Feather || Jet Feather || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Crow and Pengull
+|
+|-
+| link=Kabobs || Kabobs || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Killer Bee || Killer Bee || Mob || style="text-align: center;" | 20 
+|No||Caught with a Bug Net
+|
+|-
+| link=Koalefant Trunk || Koalefant Trunk || Food/Crafting Item || style="text-align: center;" | 20 
+|Yes||Dropped by Koalefant
+|
+|-
+| link=Koalefant Trunk Steak || Koalefant Trunk Steak || Food || style="text-align: center;" | 20 
+|Yes||Cooking
+|
+|-
+| link=Krampus Sack || Krampus Sack || Bag || style="text-align: center;" | — 
+|Yes||Dropped by Krampus
+|
+|-
+| link=Lantern || Lantern || Light Source || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Lichen || Lichen || Food || style="text-align: center;" | 40 
+|Yes||Harvesting Cave Lichen
+|
+|-
+| link=Leafy Meat || Leafy Meat || Food || style="text-align: center;" | 20 
+|Yes||Harvesting a Lureplant
+|
+|-
+| link=Life Giving Amulet || Life Giving Amulet || Amulet || style="text-align: center;" | 20 
+|Yes||Crafting and Digging up Graves
+|
+|-
+| link=Light Bulb || Light Bulb || Crafting Item/Light Source/Food || style="text-align: center;" | 40 
+|Yes||Picking a Light Flower and dropped by Slurper
+|
+|-
+| link=Living Log || Living Log || Crafting Item || style="text-align: center;" | 20 
+|Yes||Dropped by Treeguard or Totally Normal Tree
+|
+|-
+| link=Log || Log || Crafting Item || style="text-align: center;" | 20 
+|Yes||Chopping down trees, Mushtrees, or Cave Banana Trees, digging up tree stumps, and fishing up Flotsam
+|
+|-
+| link=Log Suit || Log Suit || Armor || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Lucy the Axe || Lucy the Axe || Tool/Weapon || style="text-align: center;" | —
+|Yes
+|Play as Woodie
+|
+|-
+| link=Luxury Axe || Luxury Axe || Tool/Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Lying Robot || Lying Robot || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Magiluminescence || Magiluminescence || Amulet || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Mandrake || Mandrake || Mob/Food || style="text-align: center;" | 40 
+|Yes||Picking a Mandrake at Day, dropped by deceased Mandrakes.
+|
+|-
+| link=Mandrake Soup || Mandrake Soup || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Recipe
+|
+|-
+| link=Manure || Manure || Fertilizer || style="text-align: center;" | 20 
+|Yes||
+Periodically produced by Beefalos and Koalefants. Can be made by feeding vegetables to Pigs and angering Splumonkeys. Can also by destroying Splumonkey Pods and Pig Torches
+|
+|-
+| link=Marble || Marble || Crafting Item || style="text-align: center;" | 40 
+|No||Mining Marble Pillars, Marble Trees, Harp Statues and Maxwell's Statues, may fall from cave roof during Earthquakes, or appears when a Touch Stone breaks
+|
+|-
+| link=Marble Suit || Marble Suit || Armor || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Marsh Turf || Marsh Turf || Turf || style="text-align: center;" | 10 
+|Yes||Digging up ground in a Marsh with a Pitchfork
+|
+|-
+| link=Meat || Meat || Food || style="text-align: center;" | 20 
+|Yes||Dropped by large mobs such as Pigs, Beefalo, etc.
+|
+|-
+| link=Meatballs || Meatballs || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Meaty Stew || Meaty Stew || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Melty Marbles || Melty Marbles || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Metal Potato Thing || Metal Potato Thing || Wooden Thing Component || style="text-align: center;" | — 
+|No||Spawns
+once per World
+|
+|-
+| link=Miner Hat || Miner Hat || Hat/Light Source || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Mini Sign || Mini Sign || Structure || style="text-align: center;" | 10 
+|No||Crafting
+|
+|-
+| link=Mismatched Buttons || Mismatched Buttons || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Monster Jerky || Monster Jerky || Food || style="text-align: center;" | 20 
+|Yes|| Hang Monster Meat on a Drying Rack
+|
+|-
+| link=Monster Lasagna || Monster Lasagna || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes|| Crock Pot Food
+|
+|-
+| link=Monster Meat || Monster Meat || Food || style="text-align: center;" | 20 
+|Yes||Dropped by many monsters, such as Hounds, and Spiders
+|
+|-
+| link=Morsel || Morsel || Food || style="text-align: center;" | 40 
+|Yes||Dropped by small animals such as Crows, Rabbits, etc.
+|
+|-
+| link=Mosquito || Mosquito || Mob || style="text-align: center;" | 20 
+|No||Caught with a Bug Net
+|
+|-
+| link=Mosquito Sack || Mosquito Sack || Healing Item || style="text-align: center;" | 20 
+|Yes||Dropped by Mosquito
+|
+|-
+| link=Mud Turf || Mud Turf || Turf || style="text-align: center;" | 10 
+|Yes||Found underground by digging up the ground in mud areas with a Pitchfork
+|
+|-
+| link=Night Armor || Night Armor || Armor/Magic Item || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Nightmare Fuel || Nightmare Fuel || Crafting Item || style="text-align: center;" | 40 
+|Yes|| Crafting, digging up graves, and appears when a Touch Stone breaks.  It is also dropped by Shadow Creatures, Beardlings and Splumonkeys
+|
+|-
+| link=Nightmare Amulet || Nightmare Amulet || Amulet || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Nitre || Nitre || Crafting Item || style="text-align:center;" | 40 
+|No|| Mining Smooth Boulders and Stalagmites, may fall from cave roof during Earthquakes
+|
+|-
+| link=Old Boot || Old Boot || Trinket || style="text-align: center;" | 40 
+|Yes||Fishing up Flotsam
+|
+|-
+| link=On Tentacles || On Tentacles || Character-specific Item/Book || style="text-align:center;" | — 
+|Yes|| Craft it while playing as Wickerbottom
+|
+|-
+| link=One-man Band || One-man Band || Magic Item || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Opulent Pickaxe || Opulent Pickaxe || Tool/Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Orange Gem || Orange Gem || Crafting Item || style="text-align: center;" | 40 
+|Yes||
+Mainly found by mining Ancient Statues in the Ruins.
+|
+|-
+| link=Pan Flute || Pan Flute || Weapon/Magic Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Papyrus || Papyrus || Crafting Item || style="text-align: center;" | 20 
+|Yes||Crafting
+|
+|-
+| link=Petals || Petals || Food || style="text-align: center;" | 40 
+|Yes||Picking Flowers
+|
+|-
+| link=Phlegm || Phlegm || Food || style="text-align: center;" | 40 
+|Yes||Dropped by Ewecus
+|
+|-
+| link=Pickaxe || Pickaxe || Tool/Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Pick/Axe || Pick/Axe || Tool/Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Pierogi || Pierogi || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Pig Skin || Pig Skin || Food/Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Pig, Guardian Pig, and Werepig, or by breaking Pig Heads with a Hammer
+|
+|-
+| link=Piggyback || Piggyback || Bag/Survival Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Pile o' Balloons || Pile o' Balloons || Character-Specific Item || style="text-align: center;" | — 
+|Yes||Play as Wes
+|
+|-
+| link=Pine Cone || Pine Cone || Fuel, Tree Resource || style="text-align: center;" | 40 
+|Yes||Chopping down Evergreens
+|
+|-
+| link=Pitchfork || Pitchfork || Tool/Weapon || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Pomegranate || Pomegranate || Food || style="text-align: center;" | 40 
+|Yes||Farming
+|
+|-
+| link=Crop Seeds|Pomegranate Seeds || Pomegranate Seeds || Crop Seeds/Food/Plantable || style="text-align: center;" | 40 
+|Yes||Feeding a bird in a Bird Cage
+|
+|-
+| link=Popcorn || Popcorn || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Powdercake || Powdercake || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Prepared Dragon Fruit || Prepared Dragon Fruit || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Pretty Parasol || Pretty Parasol || Survival Item/Weapon || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Puffy Vest || Puffy Vest || Dress Item || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Pumpkin || Pumpkin || Food || style="text-align: center;" | 20 
+|Yes||Farming
+|
+|-
+| link=Crop Seeds|Pumpkin Seeds || Pumpkin Seeds || Crop Seeds/Food/Plantable || style="text-align: center;" | 40 
+|Yes||Feeding a bird in a Bird Cage
+|
+|-
+| link=Pumpkin Cookie || Pumpkin Cookie || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Pumpkin Lantern || Pumpkin Lantern || Light Source || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Purple Gem || Purple Gem || Crafting Item || style="text-align: center;" | 40 
+|Yes||Crafting, dropped by Clockwork Bishop, mining Ancient Statues and giving certain items to Wolly
+|
+|-
+| link=Rabbit || Rabbit || Mob || style="text-align: center;" | — 
+|Yes|| Caught with a Trap
+|
+|-
+| link=Rabbit Earmuffs || Rabbit Earmuffs || Hat/Dress Item || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Ratatouille || Ratatouille || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Razor || Razor || Tool || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Red Cap || Red Cap || Food || style="text-align: center;" | 40 
+|Yes||Dropped by picking a Red Mushroom or chopping down Red Mushtrees
+|
+|-
+| link=Red Gem || Red Gem || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Red Hound, found in graves, mining Stalagmites and Ancient Statues, and by giving certain items to Wolly. This may fall from cave roof during Earthquakes
+|
+|-
+| link=Redbird || Redbird || Mob || style="text-align: center;" | — 
+|Yes||Caught with a Bird Trap
+|
+|-
+| link=Regal Shovel || Regal Shovel || Tool/Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Ring Thing || Ring Thing || Wooden Thing Component || style="text-align: center;" | — 
+|No|| Spawns once per World
+|
+|-
+| link=Roasted Berries || Roasted Berries || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Roasted Carrot || Roasted Carrot || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Rocks || Rocks || Crafting Item || style="text-align: center;" | 40 
+|No||Finding on the ground, mining Boulders or Stalagmites, may fall from cave roof during Earthquakes, and dropped by Rock Lobster
+|
+|-
+| link=Rocky Turf || Rocky Turf || Turf || style="text-align: center;" | 10 
+|Yes||Digging up ground in Rockyland areas with a Pitchfork
+|
+|-
+| link=Rope || Rope || Crafting Item || style="text-align: center;" | 10 
+|Yes||Crafting or fishing up Flotsam
+|
+|-
+| link=Rot || Rot || Fertilizer/Food || style="text-align: center;" | 40 
+|No||Letting perishables spoil or by destroying Merm Heads using a Hammer
+|
+|-
+| link=Rotten Egg || Rotten Egg || Food || style="text-align: center;" | 40 
+|Yes|| Let an Egg spoil
+|
+|-
+| link=Saddle || Saddle || Tool || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| link=Saddlehorn || Saddlehorn || Tool || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| link=Sapling || Sapling || Plantable || style="text-align: center;" | 10 
+|Yes||Dug up by Shovel
+|
+|-
+| link=Savanna Turf || Savanna Turf || Turf || style="text-align: center;" | 10 
+|Yes||Digging up the ground in a Savanna with a Pitchfork
+|
+|-
+| link=Sea Worther || Sea Worther || Trinket || style="text-align: center;" | 40 
+|Yes||Fishing up Flotsam or destroying the Sunken Boat using a Hammer
+|
+|-
+| link=Second-hand Dentures || Second-hand Dentures || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Seeds || Seeds || Food/Plantable || style="text-align: center;" | 40 
+|Yes||Left behind by birds
+|
+|-
+| link=Sewing Kit || Sewing Kit || Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Sextant || Sextant || Trinket || style="text-align: center;" | 40 
+|Yes||Fishing up Flotsam
+|
+|-
+| link=Shelmet || Shelmet || Hat/Armor || style="text-align: center;" | — 
+|Yes|| Dropped by Slurtles
+|
+|-
+| link=Shovel || Shovel || Tool/Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Silk || Silk || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Spiders and by destroying a Spider Den or Spilagmite
+|
+|-
+| link=Sleep Dart || Sleep Dart || Weapon || style="text-align: center;" | 20 
+|Yes||Crafting
+|
+|-
+| link=Sleepytime Stories || Sleepytime Stories || Character-specific Item/Book || style="text-align: center;" | — 
+|Yes||Craft it while playing as Wickerbottom
+|
+|-
+| link=Sliced Pomegranate || Sliced Pomegranate || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Slimy Turf || Slimy Turf || Turf || style="text-align: center;" | 10 
+|Yes||Found underground by digging up the ground in Slimy areas with a Pitchfork
+|
+|-
+| link=Slurper Pelt || Slurper Pelt || Crafting Item || style="text-align: center;" | 40 
+|No||Dropped by Slurper
+|
+|-
+| link=Slurtle Slime || Slurtle Slime || Explosive Weapon || style="text-align: center;" | 20 
+|No||Dropped by Slurtle, Slurtle Mound and Snurtle
+|
+|-
+| link=Small Jerky || Small Jerky || Food || style="text-align: center;" | 40 
+|Yes||Hang a Morsel, Frog Leg, Fish, or other small meats on a Drying Rack
+|
+|-
+| link=Snowbird || Snowbird || Mob || style="text-align: center;" | — 
+|Yes||Caught with a Trap
+|
+|-
+| link=Snurtle Shell Armor || Snurtle Shell Armor || Armor || style="text-align: center;" | — 
+|Yes||Dropped by Snurtle
+|
+|-
+| link=Soaked Candle || Soaked Candle || Trinket || style="text-align: center;" | 40 
+|Yes||Fishing up Flotsam
+|
+|-
+| link=Spear || Spear || Melee Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Spectoggles || Spectoggles || Character-specific Item/Hat || style="text-align: center;" | — 
+|Yes||Craft it while playing as Wagstaff
+|
+|-
+| link=Spider Eggs || Spider Eggs || Plantable || style="text-align: center;" | 10 
+|Yes||Dropped by tier 3 Spider Dens and by Spider Queens
+|
+|-
+| link=Spider Gland || Spider Gland || Crafting Item/Healing Item || style="text-align: center;" | 20 
+|Yes||Dropped by Spiders
+|
+|-
+| link=Spiderhat || Spiderhat || Dress Item || style="text-align: center;" | — 
+|Yes||Dropped by Spider Queen
+|
+|-
+|  link=Spiky Bush  || Spiky Bush || Plantable || style="text-align: center;" | 10 
+|Yes||Dug up by Shovel
+|
+|-
+| link=Star Caller's Staff || Star Caller's Staff || Staff || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Steel Wool || Steel Wool || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Ewecus
+|
+|-
+| link=Stinger || Stinger || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Bee and Killer Bee
+|
+|-
+| link=Stone Wall || Stone Wall || Wall || style="text-align: center;" | 20 
+|No||Crafting
+|
+|-
+| link=Straw Hat || Straw Hat || Hat/Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Straw Roll || Straw Roll || Sleeping Resource/Survival Item || style="text-align: center;" | 10 
+|Yes||Crafting
+|
+|-
+| link=Stuffed Eggplant || Stuffed Eggplant || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Taffy || Taffy || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Tallbird Egg || Tallbird Egg || Tallbird Young/Food || style="text-align: center;" | — 
+|Yes||Stealing from a Tallbird Nest
+|
+|-
+| link=Tam o' Shanter || Tam o' Shanter || Hat/Dress Item || style="text-align: center;" | — 
+|Yes||Dropped by MacTusk
+|
+|-
+| link=Telebrella || Telebrella || Character-specific Item/Weapon || style="text-align: center;" | — 
+|No|| Craft it while playing as Wagstaff
+|
+|-
+| link=Telelocator Staff || Telelocator Staff || Staff || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Tentacle Spike || Tentacle Spike || Melee Weapon || style="text-align: center;" | — 
+|Yes||Dropped by Tentacle or Big Tentacle
+|
+|-
+| link=Tentacle Spots || Tentacle Spots || Crafting Item || style="text-align: center;" | 40 
+|Yes||Dropped by Tentacle or Big Tentacle
+|
+|-
+| link=The End is Nigh || The End is Nigh! || Character-specific Item/Book || style="text-align: center;" | — 
+|Yes||Craft it while playing as Wickerbottom
+|
+|-
+| link=The Lazy Explorer || The Lazy Explorer || Staff || style="text-align: center;" | — 
+|Yes||Crafting, can be acquired from an Ancient Altar
+|
+|-
+| link=The Lazy Forager || The Lazy Forager || Amulet || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Thermal Stone || Thermal Stone || Survival Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Thulecite || Thulecite || Crafting Item || style="text-align: center;" | 20 
+|No||Crafting, found in the Ruins
+|
+|-
+| link=Thulecite Club || Thulecite Club || Melee Weapon || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| left || Thulecite Crown || Hat/Armor/Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| left || Thulecite Fragments || Crafting Item || style="text-align: center;" | 40 
+|No||Found in the Ruins
+|
+|-
+| link=Thulecite Medallion || Thulecite Medallion || Misc. Item || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| link=Thulecite Suit || Thulecite Suit || Hat/Armor/Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| left || Thulecite Wall || Wall || style="text-align: center;" | 20 
+|No||Crafting
+|
+|-
+| link=Tiny Rocketship || Tiny Rocketship || Trinket || style="text-align: center;" | 40 
+|Yes||Digging up Graves
+|
+|-
+| link=Toasted Seeds || Toasted Seeds || Food || style="text-align: center;" | 40 
+|Yes||Cooking
+|
+|-
+| link=Tooth Trap || Tooth Trap || Trap/Weapon || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| link=Top Hat || Top Hat || Hat/Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Torch || Torch || Light Source/Weapon || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| link=Toy Boat || Toy Boat || Trinket || style="text-align: center;" | 40 
+|Yes||Fishing up Flotsam
+|
+|-
+| link=Trap || Trap || Survival Item/Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Turkey Dinner || Turkey Dinner || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Twigs || Twigs || Crafting Item || style="text-align: center;" | 40 
+|Yes||Picking a Sapling or Spiky Bush, destroying Merm Heads using a Hammer, chopping down Cave Banana Trees or Spiky Trees, or fishing up Flotsam
+|
+|-
+| link=Umbrella || Umbrella || Survival Item/Weapon || style="text-align: center;" | — 
+|Yes|| Crafting
+|
+|-
+| link=Unagi || Unagi || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes|| Crock Pot Food
+|
+|-
+| link=Visor || Visor || Character-specific Item/Hat/Armor || style="text-align: center;" | — 
+|Yes||Craft it while playing as Wagstaff
+|
+|-
+| link=Walking Cane || Walking Cane || Dress Item/Weapon || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Waffles || Waffles || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Crock Pot Food
+|
+|-
+| link=Walrus Tusk || Walrus Tusk || Crafting || style="text-align: center;" | 10 
+|Yes||Dropped by MacTusk
+|
+|-
+| link=War Saddle || War Saddle || Tool || style="text-align: center;" | — 
+|No||Crafting
+|
+|-
+| link=Wax Paper || Wax Paper || Crafting item || style="text-align: center;" | 40 
+|Yes||Crafting
+|
+|-
+| link=Wet Goop || Wet Goop || Crock Pot Recipe || style="text-align: center;" | 40 
+|Yes||Created by an invalid Crock Pot recipe, or from a Hatching Tallbird Egg that is too cold
+|
+|-
+| link=Winter Hat || Winter Hat || Hat/Dress Item || style="text-align: center;" | — 
+|Yes||Crafting
+|
+|-
+| link=Rabbit|Winter Rabbit || Winter Rabbit || Mob || style="text-align: center;" | — 
+|No||Catch with a Trap
+|
+|-
+| link=Winter Koalefant Trunk || Winter Koalefant Trunk || Food/Crafting Item || style="text-align: center;" | 20 
+|Yes||Dropped by Winter Koalefant
+|
+|-
+| link=Willow's Lighter || Willow's Lighter || Character-specific Item/Light Source || style="text-align: center;" | — 
+|Yes|| Play as Willow
+|
+|-
+| link=Wood Fence || Wood Fence || Wall || style="text-align: center;" | 20 
+|No||Crafting
+|
+|-
+| link=Wood Gate || Wood Gate || Wall || style="text-align: center;" | 20 
+|No||Crafting
+|
+|-
+| link=Wood Wall || Wood Wall || Wall || style="text-align: center;" | 20 
+|Yes||Crafting
+|
+|-
+| link=Wooden Flooring || Wooden Flooring || Turf || style="text-align: center;" | 20 
+|Yes|| Crafting
+|
+|-
+| link=Yellow Gem || Yellow Gem || Crafting Item || style="text-align: center;" | 40 
+|Yes|| Mainly found by mining Ancient Statues in the Ruins
+|
+|}
+Category:Items
+Category:Hat/Armor

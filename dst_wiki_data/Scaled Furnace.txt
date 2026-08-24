@@ -1,0 +1,53 @@
+# Scaled Furnace
+
+|tier = 6
+|sanityRestored = 
+|description = Build yourself a fly flue.
+|spawnCode = "dragonflyfurnace"}}
+
+The '''Scaled Furnace''' is a craftable Structure exclusive to ''Don't Starve Together'', introduced in ''A New Reign''. It can be found in the Light Sources Filter, Structures Filter and
+Cooking Filter after the player obtains the Blueprint by either killing the Dragonfly or as a random drop from Loot Stash, after killing Klaus. It can then be crafted using 2 Red Gems, 10 Charcoal and 1 Scales. The Furnace provides heat in a wide radius (which can quickly overheat the player), and light in a very small radius, and allows the player to cook Food. It can also be used to remove items permanently from the world by putting them into one of four slots and pressing "Destroy".
+
+The Scaled Furnace affects the player in the same way as the Magma Pools found in the Desert biome, except it won't set the player on fire.  The heat from a Scaled Furnace radiates heat 2 tiles as opposed to a single tile from a Campfire or Endothermic Fire (pit or non-pit versions).
+
+  Tips  
+
+*Placing Thermal Stones next to the Scaled Furnace is a great way to heat them up efficiently, especially since its heat lasts forever.
+*A fully fuelled Campfire will heat a thermal stone hotter than the Scaled Furnace.
+**However, 2 Scaled Furnaces next to each other will heat a thermal stone better than a Campfire.
+
+  Trivia  
+
+* The Scaled Furnace was added in the ''Warts and All'' update.
+* In the ''Rhymes with Play'' stream it was revealed on, it was accidentally read as "Salad Furnace". "saladfurnace" has been added alongside it as an easter egg, and is in fact just a green reskin of the Scaled Furnace. 
+** It can be spawned by entering in the command <code>c_spawn("saladfurnace")</code>.
+* It used to be unable to cook food before update 191674.
+* There are unused quotes within the game files for when the Furnace's fire is high, normal and out, as well as when it has been damaged by a hammer. These could be either leftovers from when it was supposed to work with fuel or planned features. 
+** Additionally, these also reveal it was meant to be refueled by Red Gems.
+* A Scaled Furnace can ripen Saladmanders.
+* The item destroying mechanic was introduced in the ''Scrappy Scavengers'' update.
+* The Scaled Furnace cannot destroy irreplaceable items (such as Chester's Eye Bone), non-empty containers, or the Eternal Fruitcake.
+
+  Gallery 
+
+<gallery captionalign="center">
+
+DSTupdate wartsandall sm.png|Scaled Furnace as seen in the poster for the ''Warts and All'' update.
+Scaled furnace.jpg|Willow next to a Scaled Furnace.
+Salad and Scaled Furnace.PNG|The Salad Furnace in comparison to the Scaled Furnace.
+E10f3c9a8ae75c7ebc5d28b00bf69f6f15cb72de full.jpg|Wilson sitting near the Scaled Furnace at night.
+File:Different skins of Scale Furnaces in the dark.png|Different skins of Scale Furnaces in the dark
+File:Different skins of Scale Furnaces in the light.png|Different skins of Scale Furnaces in the light
+File:Scaled Furnace Icon.png|On the map
+File:Furnace heat distance.png|thumb|Scaled Furnace heat vs. distance (observe thermal stones, not thermometers)
+</gallery>
+
+
+Category:Structures
+Category:A New Reign
+Category:Warmth
+Category:Light Sources
+Category:Non-Flammable
+Category:Structures Tab
+Category:Light Sources Filter
+Category:Cooking Filter

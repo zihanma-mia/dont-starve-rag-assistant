@@ -1,0 +1,50 @@
+# Dragoon
+
+x2 ''','''  '''(25%)''' 
+|spawnFrom = ''',''' 
+|health=300
+|walkSpeed=3
+|runSpeed=15
+|damage=25
+|attackPeriod=1
+}}
+
+
+'''Dragoons''' are hostile Mobs introduced in the ''Shipwrecked'' DLC. They spawn from Dragoon Dens. They will also hatch from intact Dragoon Eggs. When killed, they will drop 2 Monster Meat, and have a 25% chance to drop a Dragoon Heart.
+__NOTOC__
+  Behavior 
+Dragoons are active during the day, and will sleep through the night. If they belong to a Dragoon Den, they will return to their den at dusk. While idle they will periodically spit lava on the ground, which can ignite nearby Structures or resources.
+
+They are hostile to the player character and most other Mobs, and will attack them on sight.
+
+When entering combat, they will charge their target and throw a punch. While charging, they leave small flames in their wake, which can ignite items on the ground. Dragoons do not help each other in combat.
+
+  Strategy 
+Dragoons are relatively easy to kill using melee weapons. Players can allow the Dragoon to charge towards them, and then dodge the punch. Striking the Dragoon after dodging its punch stun-locks it for a short period, allowing for the player to land 7-8 weapon hits. However, if they are hit while striking a target, they will not be stun-locked and be free to attack back.
+
+
+
+  Trivia 
+* Dragoons were introduced in the ''Wilbur Vs. the Volcano'' update.
+* The Dragoon's name is a portmanteau of the words "dragon" and "goon" (meaning "thug" or "bully").
+* Dragoons have a similar animation to the Catcoon.
+*Willow's quote may be a reference to ''How To Train Your Dragon''.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Schermafbeelding 2016-02-05 om 19.02.35.png|A Dragoon after it has spit up some saliva.
+Schermafbeelding 2016-02-05 om 19.05.34.png|Burnt out Dragoon saliva.
+Schermafbeelding 2016-02-05 om 19.01.36.png|A Dragoon.
+Schermafbeelding 2016-02-05 om 19.07.12.png|A Dragoon spawning from its Den.
+FrozenDragoon.png|A frozen Dragoon.
+Dragoons_Front_Trailer.jpg|Two Dragoons as seen in the ''Shipwrecked'' trailer.
+Dragoons_Back_Trailer.jpg|Two Dragoons as seen in the ''Shipwrecked'' trailer.
+SW Update Wilbur Vs TheVolcano.png|Dragoon as seen in the poster for the ''Wilbur Vs. The Volcano'' update.
+Old Dragoon.gif|Old Dragoon version
+Old Dragoon texture.png|Old Dragoon version texture
+</gallery>
+
+
+Category:Monsters
+Category:Non-Flammable
+Category:Diurnals

@@ -1,0 +1,26 @@
+# Brightsmithy
+
+|tier_text =  or 
+|perk = Can be crafted as a kit and then placed as a Structure.<br>
+Grants access to the Brightsmithy Filter.
+|stack = Does not stack
+|spawnCode = "lunar_forge_kit"<br>
+"lunar_forge"
+}}
+<tabber>
+|-|Structure=
+
+|-|Kit=
+
+</tabber>
+The '''Brightsmithy''' is a Crafting station exclusive to ''Don't Starve Together'', introduced within the ''From Beyond'' updates. It can be crafted with 5 Moon Rocks, 5 Moon Shards and 1 Pure Brilliance when standing next to the Celestial Orb or the fully assembled Celestial Altar, Celestial Tribute or Celestial Sanctum.
+
+The Brightsmithy grants access to the Brightsmithy Filter when standing next to it. The items in this filter can only be crafted, not prototyped.
+
+
+vi:Brightsmithy
+Category:Items
+Category:Don't Starve Together
+Category:From Beyond
+Category:Crafting Stations
+Category:Celestial Filter

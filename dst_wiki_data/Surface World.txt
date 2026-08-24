@@ -1,0 +1,21 @@
+# Surface World
+
+thumb|290px|Surface World Loading Screen'''Surface''' is a default starting world where Maxwell (or Charlie in ''Don't Starve Together'') cast a Character chosen by the player to struggle for survival in Sandbox Mode. It's also the featured world in the five levels of Adventure Mode, but with exceptional difficulty. In Sandbox Mode, it's the most hospitable and the least dangerous of the three worlds due to the abundance of food or other resources needed for basic survival.
+
+Features and Explorations
+The Surface World has many biomes, each with different features. Trees and Saplings are most common in the Forest Biome, along with the occasional presence of Pig Houses or Spider Dens. Grasses, Rabbit Holes, and some Boulders can be found in Savanna. Grassland is the most friendly of all the biomes because it contains all the resources needed for survival like Logs, Grass, Twigs, and Flint. Marsh, however, is the most dangerous because of the Tentacles that live there and the only biome where Reeds, Rundown Houses, Spiky Trees, and Spiky Bushes can be found. Rockyland is composed entirely of bare rock spread across the entire area and some Tallbirds and their nests.
+
+There are also other features that can only be found in the Surface World like Roads, Maxwell's Door, and the Things needed to assemble the Wooden Thing are randomly located in the Surface World.
+
+Weather and Seasons
+The Surface World is the most atmospheric environment because it's influenced by weather and seasons, phenomena which have different impacts on the world. Rain is a weather effect in which a character will take a sanity damage over time, and affects the growth rate of some plants in the world. Lightning will normally occur during heavy rain and can randomly set flammable objects ablaze when struck. The Day-Night Cycle will affect the availability of most mobs or mushrooms, and a character will take sanity damage during dusk or night. Dynamic seasons will affect the appearance of the world, availability of resources, and mob behavior, availability, or appearance. During a Full Moon, Pigs will transform into Werepigs.
+
+ Gallery
+<gallery captionalign="center">
+A_Mandrake_at_spawn.png|The grassy area where the player character first starts out.
+Don't Starve early Alpha.jpg|The overworld as seen in a very early alpha version of ''Don't Starve''.
+</gallery>
+
+
+Category:Gameplay
+vi:Surface World

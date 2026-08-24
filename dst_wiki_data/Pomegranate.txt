@@ -1,0 +1,46 @@
+# Pomegranate
+
+)
+|hunger2 = 12.5<br>13.75 ()
+|sanity1 = 0
+|sanity2 = 0
+|spoil1 = 6 Days
+|spoil2 = 3 days
+|stacklimit1 = 40
+|stacklimit2 = 40
+|foodValue = 32px|link=Fruit &times; 1
+|soldBy =  ( &times;1) 
+|spawnCode1 = "pomegranate"
+|spawnCode2 = "pomegranate_cooked"
+|crafting = Grown in Farms (5%)}}
+
+
+A '''Pomegranate''' is a rare Fruit that can be Farmed from Farm Plots by planting Seeds for a 5% chance of growing, or using Pomegranate Seeds (Windblown Seeds).  It can be used as an ingredient in several Crock Pot recipes. Feeding a Pomegranate to a Bird in a Birdcage will produce 1–2 Pomegranate Seeds with a 50% chance to also drop a regular seed. In Don't Starve Together, you will always get 1 Pomegranate Seed. 
+
+Pomegranate can be used as a Crock Pot ingredient with 1 Fruit value.
+
+Sliced Pomegranate
+
+'''Sliced Pomegranate''' is a Fruit Food item made by Cooking a Pomegranate on a Campfire, Fire Pit or Star. It restores 20  and slightly more hunger than its raw counterpart, but its spoilage time is halved. It can also be used as an ingredient in several Crock Pot recipes. It can be used as an alternative to healing items, such as Healing Salves and Honey Poultices.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', both versions of the Pomegranate are Wortox's favourite food, and consuming a raw Pomegranate can restore extra 12.8125 , while eating a cooked one will restore extra 13.75 .
+
+ Usage
+
+
+
+
+
+  Tips 
+
+* It's not efficient to eat a Pomegranate as Wortox to deal with hunger, as the bonus given upon consumption is almost non-existent. The player can get more advantages out of it if used in a Crock Pot or if consumed as a healing alternative.
+
+
+
+vi:Thạch Lựupl:Granat
+Category:Healing
+Category:Flammable Objects
+Category:Perishables
+Category:Food
+Category:Items

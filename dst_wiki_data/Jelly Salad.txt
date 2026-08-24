@@ -1,0 +1,38 @@
+# Jelly Salad
+
+'''Jelly Salad''' is a Crock Pot Food Item exclusive to ''Don't Starve Together,'' introduced in ''Return of Them''. It is cooked by combining 2 Leafy Meat and a Sweetener value of at least 2.0. It takes 40 seconds to cook and 6 Days to Spoil.
+
+When consumed, it restores 37.5  and 50 .
+
+It counts as a Meat item so Wigfrid will eat it, but Wurt will not.
+
+  Prerequisites 
+
+* Requires: link=Leafy Meat
+* Requires: link=Sweetener
+
+  Recipe 
+
+
+
+ Example 
+
+
+
+
+  Tips 
+
+* This is a great food for Wigfrid players, since it restores a large amount of Sanity, and Wigfrid cannot eat Cooked Green Caps.
+*If the player has developed a Leafy Meat farm through the use of Meat Bulb (Lureplant) on a boat and has access to Bee farms, the player can consistently restore their sanity easily.
+*The player can use Mushroom Planters to farm Green Caps, which when eaten raw will drop the players sanity by 50 points at once. Combined with the 50 sanity gain from eating Jelly Salad, this allows the player to quickly manipulate their sanity at will.
+*Compared to the Ice Cream, Jelly Salad is a better choice because its materials are easier to obtain.
+
+  Trivia 
+
+* Jelly Salad was introduced in the ''Troubled Waters'' update.
+
+
+
+Category:Return of Them
+Category:Crock Pot Recipes
+__NOTOC__

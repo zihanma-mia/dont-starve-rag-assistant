@@ -1,0 +1,31 @@
+# Shadowcraft Plinth
+
+|tier = 6
+|stack = Does not stack
+|dst = 1
+|spawnCode = "shadow_forge_kit"<br>"shadow_forge"
+}}
+<tabber>
+Structure=
+
+|-|
+Item=
+
+</tabber>
+The '''Shadowcraft Plinth''' is a Crafting station exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can be built by placing a '''Shadowcraft Plinth Kit''' on the ground. The kit can be crafted at an Ancient Pseudoscience Station with 5 Nightmare Fuel, 2 Dreadstone and 1 Pure Horror.
+
+The Shadowcraft Plinth grants access to the Shadowcrafting Filter while standing next to it. The Items in this filter can only be crafted, not prototyped.
+
+  Trivia 
+
+* The Shadowcraft Plinth was introduced in the ''Terrors Below'' update.
+
+  Gallery 
+
+<gallery>
+RWP Shadowcraft Plinth Concept art.png|Shadowcraft Plinth Concept art from ''Rhymes with Play''
+</gallery>
+
+
+Category:From Beyond
+Category:Structures

@@ -1,0 +1,42 @@
+# Beefy Greens
+
+'''Beefy Greens''' is a Food Item exclusive to ''Don't Starve Together'' introduced in ''Return of Them''. It is cooked in a Crock Pot by combining at least 1 Leafy Meat and a Vegetable value of at least 3.0. It has a Crock Pot Priority of 25 and it takes 40 seconds to cook.
+
+When consumed, it restores 40 , 75  and 5 , and takes 6 Days to Spoil.
+
+Beefy Greens technically count as a Meat item in DST, making Wigfrid accept it as food while Wurt and Beefalo refuse to eat it.
+
+  Prerequisites 
+
+* Requires: link=Leafy Meat
+* Requires: link=Vegetable
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+  Tips 
+
+* Including Kelp Fronds or any Mushrooms will not result in Beefy Greens as they only provide a vegetable value of 0.5 each.
+
+  Trivia 
+
+* Beefy Greens were introduced in the ''Troubled Waters'' update.
+
+
+vi:Bít Tết Rau Tươi
+Category:Return of Them
+Category:Meats
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

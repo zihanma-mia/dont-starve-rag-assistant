@@ -1,0 +1,52 @@
+# Kitschy Idols
+
+|tier = 0
+|ingredient1 = Monster Meat
+|multiplier1 = 3
+|ingredient2 = Log
+|multiplier2 = 2 '''(Beaver)
+|craftingInfo = &times;2 &times;2''' (Moose)<br>'''&times;2 &times;3''' (Goose)<br>(only craftable by)
+|hpRestored = -20
+|hungerRestored = 18.75
+|sanityRestored = -15
+|spoil = Does not spoil
+|stack = 10
+|perk = Transforms Woodie into a Werebeaver/Weremoose/Weregoose.
+|spawnCode = "wereitem_beaver"<br>"wereitem_moose"<br>"wereitem_goose"
+}}
+<tabber>Beaver=
+
+|-|Moose=
+
+|-|Goose=
+
+</tabber>
+'''Kitschy Idols''' are character-specific items that only Woodie is able to craft in the Shadow Magic Filter and Survivor Items Filter. Woodie can then eat them to trigger specific transformations. When eaten, they cost 20  and 15 , and restore 18.75 , the same as raw Monster Meat. The  and  loss can be avoided by Woodie when learning the Curse Embracer skill.
+
+The '''Kitschy Beaver Idol''' requires three Monster Meats and two Logs to craft. When Woodie eats it, he transforms into the Werebeaver.
+
+The '''Kitschy Moose Idol''' requires three Monster Meats and two Cut Grass to craft. After eating it, Woodie transforms into the Weremoose.
+
+The '''Kitschy Goose Idol''' requires three Monster Meats and three Seeds to craft. When Woodie eats it, he transforms into the Weregoose.
+
+
+ Trivia
+
+* The Kitschy Idols were introduced in the Woodie Character Update.
+* Spoilage was removed in the March 2022 QoL update.
+
+ Gallery
+
+<gallery hideaddbutton="true" captionalign="center">
+RWP 255 Woodie Refresh Concept Art 8.png|Concept art of the Kitschy Idols from ''Rhymes With Play'' #255.
+RWP 255 Woodie Refresh Concept Art 9.png|Final art of the Kitschy Idols from ''Rhymes With Play'' #255.
+</gallery>
+
+
+
+vi:Kitschy Idols
+Category:Character-Specific
+Category:Survivor Items Filter
+Category:Shadow Magic Filter
+Category:Health Loss
+Category:Sanity Loss

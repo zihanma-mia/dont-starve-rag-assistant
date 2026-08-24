@@ -1,0 +1,46 @@
+# Obsidian Armor
+
+|stack = Does not stack
+|ds = yes
+|spawnCode = "armorobsidian"
+}}
+
+The '''Obsidian Armor''' is an armor from the ''Shipwrecked'' DLC. It requires 1 Log Suit, 5 Obsidian and 1 Dragoon Heart to craft. Like all items in the Volcanic Tab, it cannot be prototyped and the player must be wearing a Brain of Thought or be near an Obsidian Workbench to craft it again.
+
+The armor acts similarly to the Scalemail from the ''Reign of Giants'' DLC. It grants fire immunity to the wearer and will ignite attackers, however unlike Scalemail, it does not restore sanity while worn. It has 1350 durability and absorbs 70% of physical damage.
+
+  Gallery 
+
+<gallery type="slideshow" position="left" hideaddbutton="true" widths="350">
+Obsidian Armor Wilson.png|Wilson wearing Obsidian Armor.
+Obsidian Armor Willow.png|Willow wearing Obsidian Armor.
+Obsidian Armor Wolfgang.png|Wolfgang wearing Obsidian Armor.
+Obsidian Armor Wendy.png|Wendy wearing Obsidian Armor.
+Obsidian Armor WX-78.png|WX-78 wearing Obsidian Armor.
+Obsidian Armor Wickerbottom.png|Wickerbottom wearing Obsidian Armor.
+Obsidian Armor Woodie.png|Woodie wearing Obsidian Armor.
+Obsidian Armor Wes.png|Wes wearing Obsidian Armor.
+Obsidian Armor Maxwell.png|Maxwell wearing Obsidian Armor.
+Obsidian Armor Wagstaff.png|Wagstaff wearing Obsidian Armor.
+Obsidian Armor Wigfrid.png|Wigfrid wearing  Obsidian Armor.
+Obsidian Armor Webber.png|Webber wearing Obsidian Armor.
+Obsidian Armor Walani.png|Walani wearing Obsidian Armor.
+Obsidian Armor Warly.png|Warly wearing Obsidian Armor.
+Obsidian Armor Wilbur.png|Wilbur wearing Obsidian Armor.
+Obsidian Armor Woodlegs.png|Woodlegs wearing Obsidian Armor.
+Obsidian Armor Wilba.png|Wilba wearing Obsidian Armor.
+Obsidian Armor Wormwood.png|Wormwood wearing Obsidian Armor.
+Obsidian Armor Wheeler.png|Wheeler wearing Obsidian Armor.
+</gallery>
+<gallery captionalign="center" hideaddbutton="true">
+Warly Obsidian Armor.png|Warly wearing Obsidian Armor and a Thulecite Crown.
+</gallery>
+
+
+
+Category:Non-Flammable
+Category:Equipable Items
+Category:Limited use
+Category:Fire Starter
+Category:Armor
+Category:Volcanic Tab

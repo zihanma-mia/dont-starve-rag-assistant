@@ -1,0 +1,29 @@
+# Maxwell's Light
+
+'''Maxwell's Light''' is a special Structure that appears in Chapters 5 and 6 of Adventure Mode. It will light up when approached, and will turn off when the player walks away from it.
+
+Maxwell's Light cannot be destroyed and does not drain sanity when standing next to it. It's possible to light a Maxwell's Light with a Torch or Fire Staff. Standing among the eyes in the shadows around Maxwell's Lights will not cause them to disappear.
+
+  Trivia 
+* Before ''The End of the Beginning'' update, Maxwell's Light used the same model as Night Lights.
+* Some of the Maxwell's Lights in Chapter 6 have a much smaller light radius than those in Chapter 5.
+* Maxwell's Lights make an appearance in Klei Entertainment's ''Don't Starve Together'' promo, ''A New Reign''.
+
+  Bugs 
+* If the player sleeps near a Maxwell's Light, it will not light up upon waking up until they move out of the Light's radius.  This also applies when Woodie awakens from Werebeaver form or when resurrecting via Touch Stone.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Maxwell's Light ingame.png|Maxwell's Light in the game before ''The End of the Beginning''.
+World_6.jpg|Maxwell's Lights ingame with Wilson for scale.
+Maxwell's Light icon forest.png|Maxwell's Light's icon on the Map.
+A New Reign Maxwell Lights.png|Maxwell's Lights as seen in the "''A New Reign''" cinematic.
+DST Nightmare Wallpaper.jpg|Maxwell's Lights as seen on the Steam "Nightmare" wallpaper.
+</gallery>
+
+
+Category:Light Sources
+Category:Adventure Mode
+Category:Structures
+Category:Indestructible Object
+Category:Non-Flammable

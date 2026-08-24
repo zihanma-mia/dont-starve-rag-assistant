@@ -1,0 +1,8 @@
+# Wheat
+
+The '''Wheat''' is an item added in the The Gorge event. Can be ground into flour on a Mealing Stone. Can be grown from blue seeds.
+
+  Usage 
+
+
+Category:Events

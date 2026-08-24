@@ -1,0 +1,31 @@
+# Lumpy Evergreen
+
+|resources = 
+|renew = No <br>Yes (World Regrowth)
+|spawns = 
+|biome = Forest
+|spawnCode = "evergreen_sparse"
+}}
+
+'''Lumpy Evergreens''' are a variant of the typical Evergreen with lumpy and wilted-looking branches. Unlike normal Evergreens, the Lumpy variety does not produce Pine Cones, leading Characters to wonder how it reproduces at all. They still have a life-cycle, growing to huge trees and then reverting to small ones. Also like normal trees, lumpy ones can become Treeguards, which will have the lumpy appearance as opposed to the standard treeguard look. Like other trees, the stumps of the Lumpy Evergreen variety can be dug up with a Shovel or Regal Shovel to get an additional Log.
+
+When spawned naturally in Survival Mode, Lumpy Evergreens only appear in Forest Biomes, however in Adventure Mode, they may be found elsewhere. Often entire forests of Lumpy Evergreens will be found, however they usually do not mix with standard Evergreens.
+
+Currently the number of Lumpy Evergreens generated in a world are not affected by the "Trees" slider setting in the custom world settings.
+
+ 32px|link=Don't Starve Together Don't Starve Together 
+In ''Don't Starve Together'', Lumpy Evergreens are renewable due to World Regrowth, where Lumpy Saplings will periodically spawn in the world.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Lumpy Evergreen Sapling.png|A Lumpy Evergreen Sapling in ''Don't Starve Together''.
+</gallery>
+
+
+Category:Trees
+Category:Non-Renewable
+Category:Mob Spawning Entities
+Category:Flammable Objects
+Category:Naturally Spawning Objects
+Category:Plants
+Category:Resources

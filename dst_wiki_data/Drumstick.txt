@@ -1,0 +1,46 @@
+# Drumstick
+
+&times; 0.5
+|stacklimit1 = 40
+|stacklimit2 = 40
+|droppedBy =  10%,  (&times;2)<br>(30%,  (&times;2),<br> (&times;1) )<br>( (&times;2),  )<br> ( (&times;2),  (&times;2),  () )
+|soldBy =  ( &times;2) 
+|spawnCode1 = "drumstick"
+|spawnCode2 = "drumstick_cooked"}}
+
+A '''Drumstick''' is a Meat Food Item dropped when a Gobbler or Pengull is killed. Two raw drumsticks can be added to a Crock Pot along with another piece of meat, and 1 Fruit or Vegetable to produce a Turkey Dinner. A drumstick can also be used as a meat filler for other recipes, or dried on a Drying Rack for 1 day to produce a Small Jerky. Like other meats, a drumstick can be given to a Pig to have them follow the player, or to the Pig King in exchange for a Gold Nugget.
+
+Fried Drumstick
+
+A '''Fried Drumstick''' is a Drumstick that has been Cooked on a Campfire, Fire Pit or Star. When eaten, it replenishes 12.5 Hunger and 1 Health. If a Gobbler dies from being set on fire, it will drop a Fried Drumstick instead. A Fried Drumstick can be given to a Pig to have them follow the player, or to the Pig King in exchange for a Gold Nugget. It may also be used as a meat filler in the Crock Pot, however, the Turkey Dinner still requires two raw drumsticks as a prerequisite.
+
+32px Downloadable Content
+In the ''Reign of Giants'' DLC, Drumsticks can be acquired by killing Buzzards, a Moose/Goose or Moslings.
+
+In the ''Shipwrecked'' DLC, Drumsticks are dropped by Doydoys.
+
+In the ''Hamlet'' DLC, Drumsticks are dropped by Peagawks or Thunderbirds and there is a chance to spawn in a Secret Bandit Camp.
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+__NOTOC__
+vi:Thịt Đùi
+Category:Food
+Category:Meats
+Category:Healing
+Category:Sanity Loss
+Category:Perishables
+Category:Boss Dropped Items

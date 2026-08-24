@@ -1,0 +1,30 @@
+# Saddlehorn
+
+|ingredient1 = Twigs
+|multiplier1 = 2
+|ingredient2 = Bone Shards
+|multiplier2 = 2
+|ingredient3 = Jet Feather
+|multiplier3 = 1
+|durability = 10 uses<br>4 uses (as a weapon)
+|stack = Does not stack
+|spawnCode = "saddlehorn"|damage = 17}}
+
+The '''Saddlehorn''' is a craftable Item found in the Tools Tab. It requires 2 Twigs, 2 Bone Shards and a Jet Feather to craft, and an Alchemy Engine to prototype. It allows the player to safely remove a Saddle from a Beefalo without the Beefalo needing to buck the saddle off. Prying a Saddle off with the Saddlehorn conserves saddle durability.
+
+ Trivia
+* The Saddlehorn was first introduced to ''Don't Starve Together''. It was later added to ''Don't Starve'' in the ''Quality of Life'' update.
+* Saddlehorns are considered to be part of ''A New Reign'', even though they were introduced before the official start of the beta branch.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Saddlehorns.jpg|Wilson holding a Saddlehorn and standing next to a dropped one.
+</gallery>
+
+
+es:Removedor_de_montura
+fr:Désselleur
+Category:Tools Tab
+Category:Tools Filter
+Category:Limited use
+Category:Equipable Items

@@ -1,0 +1,52 @@
+# Cookie Cutter
+
+&times;1<br>&times;1-2 (50%/25%)
+|spawnFrom = Ocean
+|spawnCode = "cookiecutter"
+|sanityaura = -40
+|dlc = DST}}
+
+The '''Cookie Cutter''' is a Mob exclusive to ''Don't Starve Together'', introduced in the ''Return of Them'' updates. They can be found in the Ocean around Salt Formations. When killed, they drop Monster Meat and occasionally a Cookie Cutter Shell with a chance of 50% and a second one with a chance of 25%.
+
+  Behavior 
+
+Cookie Cutters slowly swim up to Boats, jump on it and drill a hole in 3 seconds, resulting in a boat leak that drains 1 20px|text-bottom/s. When a Cookie Cutter sees a boat nearby, it alerts other Cookie Cutters nearby itself, causing them to swim towards the boat as a group. After drilling they go back into the water and stay neutral for 30 seconds. They take 90 seconds to respawn.
+
+Cookie Cutters are neutral towards the player. If attacked, they will fight back, delaying the drilling process during the time of the fight. If they are killed before the end of the drilling, no leak is formed.
+
+Cookie Cutters will feed on Logs, Boards, Twigs, Living Logs, Boat Fragments and Driftwood Pieces left in the water, leaping out of the water and eating one item per jump. They seem to prioritize items left in the water over boats.
+
+  Tips 
+
+* It is possible to dispatch Cookie Cutters without risking damage to one's boat by luring them away from the Salt Formations and into deeper water where they will drop out of sight and no longer pose a threat.
+
+  Trivia 
+
+* Cookie Cutters were introduced in the ''Salty Dog'' update.
+* Their name and their "drilling bite" are inspired by the cookiecutter shark, which itself was first discovered due to causing damage to U.S. submarines with their bite. 
+*Their name and behavior of eating boats is also likely a reference to the way boats in ''Don't Starve Together'' somewhat resemble cookies, being large discs with irregular brown patterning.
+*Their concept might also be inspired by brine shrimp, a type of branchiopod arthropod that lives in high-salinity environments.
+
+  Gallery 
+
+<gallery captionalign="center" hideaddbutton="true">
+Cookie Cutter Idle Animation.gif|Animation of Cookie Cutter waiting in the water.
+Cookie Cutter Drilling Animation.gif|Animation of a Cookie Cutter drilling (in a boat).
+Salt Formation SD Update Trailer.jpg|A Cookie Cutter as depicted in the ''Salty Dog'' update trailer.
+Cookie Cutter SD Update Trailer.jpg|A Cookie Cutter attacking in the ''Salty Dog'' update trailer.
+DST QOL Update Promo Image.png|A Cookie Cutter featured in a promotional image for the ''Don't Starve Together'' QOL update.
+Art Stream 89 Malbatross.jpg|A Cookie Cutter alongside the Malbatross as seen in a drawing from Art Stream # 89.
+Art Stream 91 Cookie Cutter.png|A pair of Cookie Cutters as seen in a drawing from Art Stream # 91.
+RWP Skittersquid and Cookie Cutter concept art.jpg|Skittersquid concept art showed in ''Rhymes With Play''
+</gallery>
+
+
+vi:Cookie Cutter
+zh:饼干切割机
+Category:Return of Them
+Category:Neutral Creatures
+Category:Aquatic Mobs
+Category:Surface Creatures
+Category:Monsters
+Category:Ocean
+__NOTOC__

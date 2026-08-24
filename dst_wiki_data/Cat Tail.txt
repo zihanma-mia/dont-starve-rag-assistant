@@ -1,0 +1,29 @@
+# Cat Tail
+
+(33%)
+|soldBy =  ( &times;4) 
+|stack = 20
+|spawnCode = "coontail"}}
+
+The '''Cat Tail''' is an Item from the ''Reign of Giants'' DLC. It is dropped by Catcoons and can be used to craft a Cat Cap.
+
+  Hamlet 
+Cat Tails are also included in the ''Hamlet'' DLC, however, Catcoons are not present. Instead, Cat Tails can be bought at ‘The Sty’ Oddities Emporium for 4 Oincs, making them renewable.
+
+ Don't Starve Together
+In ''Don't Starve Together'', Cat Tails are also part of the Tail o' Three Cats, as the name suggests, three of them are required. They can also be used to adopt a Kittykit at the Rock Den, along with some Fishsticks.
+
+ Usage
+
+
+
+
+
+es:Cola de gato
+vi:Đuôi Mèo
+Category:Items
+Category:Mob Dropped Items
+Category:Reign of Giants
+Category:Resources
+Category:Non-Renewable
+Category:Flammable Objects

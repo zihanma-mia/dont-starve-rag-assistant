@@ -1,0 +1,37 @@
+# Thulecite Bug Net
+
+|tier = 11
+|description = Catch bugs the ancient way.
+|damage = 4.25
+|durability = 100 uses<br>34 uses (as a weapon)
+|stack = Does not stack.
+|perk = Allows the player to catch bugs.
+|spawnCode = "thulecitebugnet"
+}}
+
+The '''Thulecite Bug Net''' is a tool item exclusive to ''Don't Starve Together''. It requires 2 Thulecite and 1 Collected Dust. Its Rare Blueprint can be obtained from a Dust Moth by feeding it Amberosia.
+
+  Usage 
+
+The Thulecite Bug Net works in the same manner as the Bug Net albeit with an increased durability and different materials required to craft. It can be used to catch insects, such as Bees, Butterflies, Mosquitos, and Fireflies aswell to an lesser extend, Moongleam.
+
+  Crafting Recipes 
+
+
+
+  Tips 
+
+* It is greatly beneficial to use the Thulecite Bug Net for collecting Moongleams during the Moonstorm, thanks to its increased durability and ingredients required to craft. Thulecite is already availiable at the archive and Collected Dust may even be found there aswell.
+
+  Trivia 
+
+* The Thulecite Bug Net was added in the ''Skill Spotlight: Walter, Wendy & Wortox'' update.
+* Wilsons quote is a saying of a phrase about gossiping, rumors, or in wilsons perspective, a new product or thing happening. Hence why the Thulecite Bug Net is quite efficient and unexpecting in design.
+
+  Gallery 
+<gallery>
+File:Thulecite Bug Net Character.jpg|Wilson wearing the Thulecite Bug Net
+File:Thulecite Bug Net dropped.jpg|Thulecite Bug Net on the ground
+</gallery>
+
+Category:Rare Blueprint Exclusive

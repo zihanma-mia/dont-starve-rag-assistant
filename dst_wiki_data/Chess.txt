@@ -1,0 +1,44 @@
+# Chess
+
+<br/>(32px|link=Marble Sculptures16px|link=Marble Sculptures20px|link=Marble Sculptures20px|link=Marble Statues20px|link=Marble Statues20px|link=Marble Statues)
+|occasional=
+|rare=
+}}
+
+The '''Chess''' Biome is a terrain that appears in both Adventure Mode and Survival Mode to protect the Wooden Thing and its components.
+
+It can be distinguished by its Checkerboard and Carpeted Flooring. Marble Trees, Marble Pillars, Harp Statues, and Maxwell Statues can all be found in this biome, being limited but abundant sources of Marble. Meanwhile, Flowers are replaced by Evil Flowers, which will spawn Butterflies and quickly drain Sanity if the player is near them. Clockwork Knights, Clockwork Bishops, and a Clockwork Rook can be found in a Chess biome as well.
+
+In Adventure Mode, there are many variations of the Chess biome design. For example, there can be a circle with Clockwork Monsters, medium to large biomes infested with clockworks (up to about a thousand can be found), to small patches of the biome with Evil Flowers. In Survival Mode, the biome appears as the large area with Clockwork Monsters and the Wooden Thing. The Chess biome that contains the Wooden Thing in Adventure Mode lacks a Clockwork Rook, only containing two Clockwork Knights and two Clockwork Bishops.
+
+ 32px Reign of Giants 
+In the ''Reign of Giants'' DLC, Chess biomes are more common in Survival Mode as a means to provide more Gears through Clockwork Monsters to players.
+
+  Don't Starve Together 
+In ''Don't Starve Together'', Chess Biomes might also have unmined Marble Sculptures and Marble Statues.
+
+ Trivia
+* The Chess biome first appeared in the ''Doorway to Adventure'' update.
+* In Chapter 5 of Adventure Mode, a Chess Biome with upwards of a thousand Clockwork Monsters can sometimes be found. Due to them being so densely packed, it's unlikely the player will be able to get through without dying. Whether or not the amount spawned resulted from a bug is currently unknown.
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Maxwell Statue ingame.png|A Maxwell Statue in the middle of a Chess biome.
+Harp Statue ingame.png|A Harp Statue in a Chess biome.
+Chess Biome ingame.png|A group of Clockwork Knights in a Chess biome.
+Chess set piece column.jpg|A small Chess biome with one marble pillar, and two marble trees.
+Chess set piece carpet.jpg|A Chess biome with two marble pillars.
+Chess set piece m.jpg|A Chess biome with Evil Flowers in the shape of an M.
+Chess set piece whorl.jpg|A spiral Chess biome with a Maxwell Statue in the center.
+Chess set piece statue.jpg|A Chess biome at dusk with a Boon to the left.
+Chess Biome ingame 3.PNG|A Chess biome at night with Maxwell's Light in the center, surrounded by various Marble Trees.
+Totally Fair and Normal Clockwork Biome.png|A Chess biome found in "Chapter 5: Darkness" of Adventure Mode that is infested with Clockwork Monsters.
+Proof of Statement.png|As one can see, 1025 Clockwork Monsters in total are possible to be found in such a biome in Adventure Mode
+</gallery>
+
+
+pl:Biom szachownicowy
+pt:Xadrez
+__NOTOC__
+Category:Adventure Mode
+Category:Biomes

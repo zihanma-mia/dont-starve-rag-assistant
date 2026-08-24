@@ -1,0 +1,47 @@
+# Gas Mask
+
+The '''Gas Mask''' is a craftable Hat Item exclusive to the ''Hamlet'' DLC. It is found in the Dress Tab, requires 4 Peagawk Plumes, 1 Cloth and 1 Pig Skin to craft, and an Alchemy Engine to prototype.
+
+Wearing a Gas Mask prevents the player from taking Poison damage in the Gas Rainforest biome as well as preventing Hay Fever during the Lush Season. The Sewing Kit will repair 100% durability of this item. It drains 10 sanity per minute while worn.
+
+  Downloadable Content 
+In the ''Shipwrecked'' DLC, the Gas Mask will protect the player character from being Poisoned by the gas clouds of Poisonous Holes and Stink Rays.
+
+ Gallery
+<gallery type="slideshow" widths="350" position="left" hideaddbutton="true">
+Gas Mask Wilson.png|Wilson wearing a Gas Mask.
+Gas Mask Willow.png|Willow wearing a Gas Mask.
+Gas Mask Wolfgang.png|Wolfgang wearing a Gas Mask.
+Gas Mask Wendy.png|Wendy wearing a Gas Mask.
+Gas Mask WX-78.png|WX-78 wearing a Gas Mask.
+Gas Mask Wickerbottom.jpg|Wickerbottom wearing a Gas Mask.
+Gas Mask Woodie.png|Woodie wearing a Gas Mask.
+Gas Mask Wes.png|Wes wearing a Gas Mask.
+Gas Mask Maxwell.png|Maxwell wearing a Gas Mask.
+Gas Mask Wagstaff.png|Wagstaff wearing a Gas Mask.
+Gas Mask Wigfrid.png|Wigfrid wearing a Garland.
+Gas Mask Webber.png|Webber wearing a Gas Mask.
+Gas Mask Walani.png|Walani wearing a Gas Mask.
+Gas Mask Warly.png|Warly wearing a Gas Mask.
+Gas Mask Wilbur.png|Wilbur wearing a Gas Mask.
+Gas Mask Woodlegs.png|Woodlegs wearing a Gas Mask.
+Gas Mask Wilba.png|Wilba wearing a Gas Mask.
+Gas Mask Wormwood.png|Wormwood wearing a Gas Mask.
+Gas Mask Wheeler.png|Wheeler wearing a Gas Mask.
+</gallery>
+<gallery>
+Gas_Mask_Old.png|Old Gas Mask version
+</gallery>
+
+pt:Máscara de Gás
+vi:Gas Mask
+fr:Masque_à_gaz
+es:Máscara de gas
+ja:Gas Mask
+zh:防毒面具
+ru:Противогаз
+Category:Hats
+Category:Dress Tab
+Category:Sanity Loss
+Category:Science
+Category:Science Tier 2

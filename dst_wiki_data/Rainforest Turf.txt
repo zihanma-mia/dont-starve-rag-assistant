@@ -1,0 +1,31 @@
+# Rainforest Turf
+
+)
+|stack = 20
+|spawnCode = "turf_rainforest"}}
+
+
+'''Rainforest Turf''' is a Turf item exclusive to the ''Hamlet'' DLC, acquired by digging Rainforest tiles with a Pitchfork. Like other Turfs, it can be placed on any bare ground tile or used as fuel. Additionally, it can be used to craft Cultivated Turf.
+
+It spawns naturally in the Rainforest Biome.
+
+When placed on the Surface World covering a large enough area, Toucans, Parrots and Kingfishers are the only Birds that will spawn and land on these turfs.
+
+In SW, Puddles can spawn on this turf.
+
+ Usage
+
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+Rainforest Turf Texture.png|Rainforest Turf texture.
+RainforestTurf.jpg|Wilson standing on Rainforest Turf.
+RainforestTurfMap.jpg|Rainforest Turf as seen on the Map.
+</gallery>
+
+
+vi:Rainforest Turf
+Category:Fuel
+Category:Non-Renewable
+Category:Flammable Objects
+Category:Naturally Spawning Objects

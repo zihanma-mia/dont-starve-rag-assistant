@@ -1,0 +1,65 @@
+# Varglet
+
+|spawnCode = "warglet"
+|drops = x3-4 x1-2 
+|sanityaura = |sanityauraAsWendyDST=|dlc=|name=|Box title=Varglet}}
+
+
+The '''Varglet''' is an aggressive mob exclusive to ''Don't Starve Together''. Varglets could appear in Hound Waves after 20 days. They are capable of spawning 1 to 3 of their own Hounds. Similar to Hounds and unlike Vargs, they can swim in the ocean and jump in and out of land and on Boats.  
+
+ frameless|32x32px Fighting Strategy 
+Below is the number of hits it takes with each weapon to kill a Varglet when playing with characters with a default damage modifier. The Weather Pain is not included due to the random nature of its projectile.
+{| class="wikitable" style="text-align:center"
+|- sab="473"
+! sab="474" |Weapon
+! sab="475" |prut
+! sab="476" |
+! sab="477" | 
+  
+
+ 
+! sab="478" | 
+
+! sab="480" |
+! sab="483" |
+! sab="482" |
+!
+! sab="483" |
+! sab="484" |
+! sab="485" |
+! sab="486" |
+! sab="487" |
+!
+!
+!
+|- sab="499"
+! sab="500" |'''No. of hits for'''
+| sab="503" |'''142'''
+| sab="506" |'''45'''
+| sab="509" |'''36'''
+| sab="512" |'''23'''
+| sab="518" |'''18'''
+| sab="512" |'''15'''
+| sab="524" |'''12'''
+|'''11-21'''
+| sab="527" |'''11'''
+| sab="530" |'''10'''
+| sab="533" |'''9 or 23'''
+| sab="536" |'''9 or 14'''
+| sab="539" |'''9'''
+|'''6'''
+|'''5 (old)'''
+'''7 (aged)'''
+
+'''8 (young) 23 (0%)'''
+|'''3'''
+|}
+ Trivia 
+* The Varglet was introduced in the March 2022 QoL update.
+* The Varglet is described as the "smaller cousin" to the Varg in the patch notes for its debut update.<ref>[https://forums.kleientertainment.com/game-updates/dst/499972-r1765/ Game Update - 499972]: "Late hound waves replace 5 hounds onto a Varglet, the smaller cousin to the Varg." Posted on March 24, 2022.</ref>
+
+References
+
+
+
+vi:Varglet

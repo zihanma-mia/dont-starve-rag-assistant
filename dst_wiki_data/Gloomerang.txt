@@ -1,0 +1,44 @@
+# Gloomerang
+
+|tier = 31
+|sanityRestored = -3.33/min<br>-1.11/min (middle-aged)<br>0/min (elderly)
+|damage = -<hr>:-
+|planar damage = 5<br>-<br>27.2<hr>:<br>10<br>-<br>32.2
+|durability = 85 uses (does not break, can be repaired with )
+|range = 14
+|perk = *Damage increases with longer distance.
+*Grants 10% walking speed boost.
+|stack = Does not stack
+|dst = 1
+|spawnCode = "voidcloth_boomerang"
+|scrapbook = A ranged weapon that launches three projectiles, dealing more damage the farther they travel.<br><br>Equipping a Void Cowl gives an additional projectile. The Gloomerang also increases movement speed by 10% when held.
+}}
+
+The '''Gloomerang''' is a ranged Weapon exclusive to ''Don't Starve Together'', introduced in the ''From Beyond'' updates. It can only be crafted at a Shadowcraft Plinth, requiring 4 Pure Horror, and 2 Dark Tatters. When equipped, it gives 10% speed bonus. 
+
+  Usage 
+
+Unlike the Boomerang, the Gloomerang throws projectiles instead of the weapon itself. The projectiles return to the Gloomerang after they hit the target, so the player have to wait for the projectles to return before they can throw them again. Up to 3 projectiles can be thrown, 4 with an equipped Void Cowl. 
+
+The projectiles deal between 5 and 27.2 physical damage and Planar Damage each depending on the distance they travel until they hit their target. When a Void Cowl is equipped, they deal 10% more physical damage and 5 more planar damage. At maximum range, they deal a total of 54.4 damage or 62.12 damage with an equipped Void Cowl. In addition, the Gloomerang deals 25% more damage to Lunar Aligned mobs.
+
+The Gloomerang has a durability of 85 uses. When the durability is exhausted, it will not break, but instead can no longer be equipped until repaired. Using a Void Repair Kit will restore the durability to 100%.
+
+When Maxwell equips a Gloomerang, his Shadow Duelist will receive the tier 3 buff.
+
+  Trivia 
+
+* The Gloomerang was added in the ''Depths of Duplicity'' update.
+
+  Gallery 
+
+<gallery>
+Gloomerang Idle Animation.gif|Animation of a Gloomerang dropped on the ground.
+</gallery>
+
+
+
+Category:From Beyond
+Category:Equipable Items
+Category:Weapons
+Category:Ranged Weapons

@@ -1,0 +1,51 @@
+# Bug Net
+
+|ingredient1 = Twigs
+|multiplier1 = 4
+|ingredient2 = Silk
+|multiplier2 = 2
+|ingredient3 = Rope
+|multiplier3 = 1
+|damage = 4.25
+|durability = 10 uses<br>4 uses (as a weapon)
+|perk = Allows the player to catch bugs.
+|droppedBy =  
+|soldBy =  ( &times;20) 
+|stack = Does not stack
+|spawnCode = "bugnet"
+|description = Catch bugs.}}
+
+thumb|right|Equipped Bug Net
+The '''Bug Net''' is a Survival Item that can be used to catch insects, such as Bees, Butterflies, Mosquitos, and Fireflies. It requires 4 Twigs, 2 Silk, and 1 Rope to craft and a Science Machine to prototype.
+
+It is an important tool for Honey making, as one require Bees for crafting a Bee Box, and Butterflies for planting Flowers around the Bee Box. It's also required to catch Fireflies for a Miner Hat or Pumpkin Lantern. One can also collect Killer Bees or Mosquitos, a safer alternative than trying to kill them with a weapon. Captured hostile insects can then be murdered to get their drops, or they can be weaponized, by either releasing them near other Mobs or placing them in chests (including Chester), to target Mobs that break the chests (or kill Chester). The murder feature is even more useful as Wortox, allowing him to, in short, extend his soul limit.The magnifying glass,bug net and fishing rod are the weakest weapons in the game, dealing 4.25 damage.
+
+ Downloadable Content
+In the ''Shipwrecked'' DLC, the name of the item has been changed to '''Net''', as It can also be used to capture Jellyfish, Rainbow Jellyfish, Bioluminescence and Poison Mosquitoes.
+
+In the ''Hamlet'' DLC, Bug Nets can be bought for 20 Oincs at the Pigg and Pigglet's General Store.
+
+  Skins 
+
+In Don't Starve Together, Skins can be applied to certain items to change their appearance. Information on how to obtain specific skins can be found on the Belongings page.
+<gallery widths="125" captionalign="center" position="center" hideaddbutton="true">
+Froggy Bug Net Icon.png|'''<span style="color:#BD4646;">Woven - Elegant</span><br>Froggy Bug Net'''<br>''A closed mouth catches no flies.''<br>See ingame
+Lavaproof Bugnet Icon.png|'''<span style="color:#BD4646;">Inspired - Elegant</span><br>Lavaproof Bugnet'''<br>''For when things get too hot to handle.''<br>See ingame
+Cavernous Spidernet Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Cavernous Spidernet'''<br>''It's nice not to be the one getting eaten for a change.''<br>See ingame
+Ravenous Spidernet Icon.png|'''<span style="color:#007A4D">Proof of Purchase</span><br>Ravenous Spidernet'''<br>''This lil guy can't get enough! Don't worry though, he'll share everything he catches with you.''<br>See ingame
+</gallery>
+
+ Trivia
+* In the old science system, the Bug Net crafting cost was 30 Research Points.
+
+ Bugs
+* During daytime, hovering the mouse pointer over Fireflies with the Bug Net equipped will not give the 'Catch' prompt, but pressing the spacebar while standing next to them will catch the Fireflies.
+
+
+vi:Lưới Côn Trùng
+Category:Science
+Category:Equipable Items
+Category:Survival Tab
+Category:Tools Filter
+Category:Limited use
+Category:Non-Flammable

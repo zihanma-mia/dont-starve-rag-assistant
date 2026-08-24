@@ -1,0 +1,46 @@
+# Booster Shot
+
+|ingredient1 = Rot
+|multiplier1 = 8
+|durability = 1 use
+|ingredient2 = Nitre
+|multiplier2 = 2
+|ingredient3 = Stinger
+|perk = Restores 25% of lost maximum health
+|stack = 40
+|spawnCode = "lifeinjector"
+|multiplier3 = 1}}
+
+The '''Booster Shot''' is a craftable Healing item only available in ''Don't Starve Together''. It requires 8 Rot, 2 Nitre, and 1 Stinger to craft and an Alchemy Engine to prototype.
+
+It can restore maximum Health lost through the usage of Telltale Hearts and Florid Posterns. It will not increase one's maximum Health past the default.
+
+  Tips 
+
+* The item restores missing maximum health, without modifying actual health.
+* Always adds 25% of the base character's health value to the current maximum health value, except if this latter is already at its base value, resulting no change.
+
+  Trivia 
+* Prior to March 8th, 2016 update, the crafting recipe for the Booster Shot required 3 Papyrus, 2 Healing Salves, and one Stinger.
+* The booster shot is used for medicine to upgrade the body's immune system to fight a virus that may come later in life if not given the booster shot. However, in ''Don't Starve Together'', the booster shot is used <u>after</u> the character has been affected by maximum health penalties.
+* Having Rot as an ingredient refers to Penicillin, an anti-biotic derived from mold.
+
+ Bugs
+* The Booster Shot can be used on a Shadow Creature. The item will be consumed and results in no effects whatsoever.
+
+ Gallery
+<gallery captionalign="center">
+Booster Shot.gif|Five Booster Shots restoring lost maximum Health.
+</gallery>
+
+ru:Восстанавливающая инъекция
+
+
+vi:Booster Shot
+Category:Limited use
+Category:Survival Tab
+Category:Healing Filter
+Category:Science
+Category:Non-Flammable
+Category:Craftable Items
+Category:Healing

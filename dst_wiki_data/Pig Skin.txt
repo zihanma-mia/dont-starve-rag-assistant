@@ -1,0 +1,80 @@
+# Pig Skin
+
+() 25%<br>32px|link=Werepig 100%<br>24px|link=Pig House(20px|link=Hammer20px|link=Deconstruction Staff) 20px|link=Pig Head (20px|link=Hammer)<br>(24px|link=Wildbore House(20px|link=Hammer), 20px|link=Wildbore Head (20px|link=Hammer) )<br>
+|spawnCode = "pigskin"}}
+
+A '''Pig Skin''' can be obtained by killing a Pig, Werepig, or Guardian Pig, or by Hammering/Deconstructing  a Pig Head or Pig House. 
+
+Pig skin is a critical early-game resource and is used to craft many different items including the Football Helmet, Ham Bat, Saddle, Goggles, Pig House, and Umbrella. Pig Skin is a "horrible" meat food item, which means that while the player refuses to eat it, Spiders and Pigs will if it is left on the ground.  It can be fed to Pigs to befriend them.  It makes a good bait as it never spoils.
+
+See Pig House for notes on how to renew pig skin.
+
+ Downloadable Content
+In the ''Reign of Giants'' DLC, Pig Skin is required in two more recipes: Scalemail and Summer Frest. Also although Webber is half Spider, he still finds Pig Skins inedible.
+
+In the ''Shipwrecked'' DLC, Pig Skin can be obtained from Wildbores and Wildbore Heads, which replace Pigs and Pig Heads, respectively. Pig Skin can also be used to craft Spyglasses and Wildbore Houses. Snakes will eat Pig Skin left on the ground.
+,  () (7%)}}In the ''Hamlet'' DLC, Vampire Bats will drop an item called "Pig Skin?" (question mark included). It can be used to craft items with normal Pig Skin in their recipes. The Pig villagers will attempt to eat any Pig Skin? left on the ground. Either types of Pig skins will combine together in one stack, with the icon in the inventory representing the item that held the slot initially. Any Pig Skin? dropped by the effects of Hay Fever will drop as regular Pig Skin. It will also turn into regular Pig Skin when placed on a shelf. The Pig Skin?'s spawn code is <code>"bat_hide"</code>.
+
+Pogs and Snaptooths will eat both Pig Skin? and Pig Skin left on the ground.
+
+ Usage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}}
+
+
+ Tips
+* A good way to obtain Pig Skin is to find Pig Heads and dismantle them with a Hammer to get 2 Pig Skin and 2 Twigs. They can be found in Marsh Biomes near Merm camps and around Touch Stones.
+** In the ''Shipwrecked'' DLC, Wildbore Heads can alternatively be dismantled for 1 Bamboo and 1 Pig Skin.
+** In the ''Hamlet'' DLC, Pig Heads are found around mant hills instead.
+** Keep in mind that during a Full Moon, Pig and Wildbore Heads will additionally drop some Nightmare Fuel in the ''Reign of Giants'', ''Shipwrecked'' and ''Hamlet'' DLCs.
+* Another method of getting Pig Skin is to force Pigs and Wildbores to transform into Werepig. This way, the player is certain to get 1 Pig Skin, in addition to 2 Meats when they are killed.
+** Gather 4 Monster Meat to feed to either Pig variant and force it into a Werepig.
+** Make sure to not feed any normal meats or edibles as you may no longer be able to feed them the 4 Monster Meat without having to wait for them to be hungry again.
+** Monster Meat can be obtained with relative ease by killing Spiders or Hounds.
+* The easiest but most counterproductive way would be to build a Hammer and destroy a Pig House or a Wildbore House.
+** It drops half the amount of Pig Skin used in its construction.
+** Keep in mind that Pigs and Wildbores can no longer spawn should one destroy their respective houses, and each house destroyed is one fewer Pig or Wildbore spawning in that area.
+
+  Trivia 
+* Pig Skin was edible in older ''Don't Starve'' versions, giving negligible .
+
+
+__NOTOC__
+pl:Skóra świni
+vi:Da Lợn
+Category:Items
+Category:Resources
+Category:Flammable Objects
+Category:Meats

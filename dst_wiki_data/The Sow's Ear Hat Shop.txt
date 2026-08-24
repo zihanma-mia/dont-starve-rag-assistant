@@ -1,0 +1,97 @@
+# The Sow's Ear Hat Shop
+
+'''The Sow's Ear Hat Shop''' is a naturally spawning Pig Shop Structure exclusive to the ''Hamlet'' DLC. It is found in the Palace Pig City and sells a variety of Hats to the player.
+
+If the player obtains the Key to the City, The Sow's Ear Hat Shop also becomes craftable in the City Planning Tab using four Boards, two Top Hats and four Pig Skins.
+
+32px Interior
+Upon entering The Sow's Ear Hat Shop, the player will find a variety of Items that are sold in exchange for Oincs. A Hatmaker Pig shopkeeper works at the desk.
+
+The following items can be found on displays in the center of the shop which will be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="50%" | Name
+! width="25%" | 
+|-
+|
+|Tam O' Shanter
+|'''50'''
+|-
+|
+|Moggles
+|'''20'''
+|-
+|
+|Captain Hat
+|'''20'''
+|-
+|
+|Beefalo Hat
+|'''10'''
+|-
+|
+|Cat Cap
+|'''10'''
+|-
+|
+|Pith Hat
+|'''10'''
+|-
+|
+|Top Hat
+|'''10'''
+|-
+|
+|Winter Hat
+|'''10'''
+|-
+|
+|Feather Hat
+|'''5'''
+|-
+|
+|Rabbit Earmuffs
+|'''5'''
+|-
+|
+|Straw Hat
+|'''3'''
+|-
+|
+|Sewing Kit
+|'''50'''
+|}
+
+Additionally, the following items can be bought from a shelf which will not be restocked by the shopkeeper:
+
+{| class="wikitable sortable" style="text-align:center;" width=45%;
+! width="25%" | Item
+! width="30%" | Name
+! width="20%" | 
+! width="25%" | Amount
+|-
+|
+|Cut Grass
+|'''1'''
+|'''4'''
+|-
+|
+|Petals
+|'''1'''
+|'''4'''
+|}
+
+ Gallery
+<gallery captionalign="center" hideaddbutton="true">
+The Sow's Ear Hat Shop interior.png|The interior of The Sow's Ear Hat Shop.
+</gallery>
+
+
+vi:Cửa Hàng Mũ
+Category:City Planning Tab
+Category:Interiors
+Category:Mob Spawning Entities
+Category:Naturally Spawning Objects
+Category:Flammable Objects
+Category:Mob Housing

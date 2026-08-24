@@ -1,0 +1,37 @@
+# Barnacle Pita
+
+'''Barnacle Pita''' is a Crock Pot recipe exclusive to ''Don't Starve Together'', introduced in ''Return of Them''. It is made of 1 Barnacles or 1 Cooked Barnacles and at least 0.5 Vegetables, fillers can be anything. It takes 40 seconds to cook.
+
+When consumed, it restores 20 , 37.5  and 5 , and takes 15 Days to Spoil.
+
+Adding a total value of 1 or more Fishes may result in Stuffed Fish Heads.
+
+  Prerequisites 
+
+* Requires: link=Barnacle
+* Requires: 400px|link=Vegetables
+
+  Recipe 
+
+
+
+ Examples 
+
+
+
+
+
+  Trivia 
+
+* Barnacle Pita was introduced in the ''Troubled Waters'' update.
+
+
+vi:Bánh Cuộn Hà
+Category:Return of Them
+Category:Food
+Category:Crock Pot Recipes
+Category:Healing
+Category:Sanity Boost
+Category:Perishables
+Category:Flammable Objects
+__NOTOC__

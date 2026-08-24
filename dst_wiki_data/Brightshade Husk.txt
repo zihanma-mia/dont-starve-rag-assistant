@@ -1,0 +1,15 @@
+# Brightshade Husk
+
+|stack=×20|spawnCode="lunarplant_husk"}}
+
+Brightshade Husk is an item added in Don't Starve Together in the ''From Beyond: Taking Root'' update. They are dropped from Deadly Brightshades and are used to craft Brightshade armor and weaponry at a Brightsmithy.
+
+  Usage 
+
+
+ Tips 
+
+* Brightshade husk can be easily farmed by planting Dragon Fruit seeds very closely to the Magma, as they are fire resistant. Because Deadly Brightshades focus over plants placed by the players, they will die from the passive fire damage caused by the Magma, when inhabiting them. This can result having lots of Brightshade Husk so it's important to visit the Magma from time to time.
+
+Category:From Beyond
+vi:Brightshade Husk

@@ -1,0 +1,68 @@
+# Repair Kits
+
+__TOC__
+ Brightshade Repair Kit 
+
+|tier = 30
+|stack = 10
+|dst = 1
+|spawnCode = "lunarplant_kit"
+}}
+
+The '''Brightshade Repair Kit''' is an Item that allows players to repair Brightshade Items. It can repair up to 100% of said items' durability. If, for example, a Brightshade item has 0 durability, it can instantly be repaired to 100% with the Brightshade Repair Kit. The Brightshade Repair Kit is used up on repair and costs 1 Pure Brilliance and 1 Brightshade Husk to craft at the Brightsmithy.
+
+'''Items that can be repaired with the Brightshade Repair Kit:'''
+
+
+
+
+
+
+
+
+
+ Void Repair Kit 
+
+|tier = 31
+|stack = 10
+|dst = 1
+|spawnCode = "voidcloth_kit"
+}}
+
+The '''Void Repair Kit''' is an item that allows players to repair many Void Items. It can repair items up to 100% of said items durability. If, for example, a Void item has 0 durability, it can instantly be repaired to 100% with the Void Repair Kit. The Void Repair Kit is used up on repair and costs 1 Pure Horror and 1 Dark Tatters to be Crafted at a Shadowcraft Plinth.
+
+'''Items that can be repaired with the Void Repair Kit:'''
+
+
+
+
+
+
+
+
+
+ Auto-Mat-O-Chanic
+
+|tier_text =  ()
+|droppedBy = &times;1
+|stack = 10
+|dst = 1
+|spawnCode = "wagpunkbits_kit"
+}}
+
+The '''Auto-Mat-O-Chanic''' is an item that allows players to repair W.A.R.B.I.S. Armor, W.A.R.B.I.S. Head Gear, and W.O.B.O.T.. It can repair items for up to 100% of their durability. If, for example, a W.A.R.B.I.S. item had 0 durability, it can instantly be repaired to 100% with the Auto-Mat-O-Chanic. The Auto-Mat-O-Chanic is used up on repair and costs 1 Scrap and 1 Electrical Doodad to craft, provided that the player has obtained its respective Blueprint from Abandoned Junk.
+
+An Auto-Mat-O-Chanic is dropped when defeating the Scrappy Werepig.
+
+'''Items that can be repaired with Auto-Mat-O-Chanic:'''
+
+
+
+
+
+
+vi:Repair Kits
+Category:Don't Starve Together
+Category:From Beyond
+Category:Repair Items
+Category:Blueprint Exclusive

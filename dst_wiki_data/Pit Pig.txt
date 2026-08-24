@@ -1,0 +1,26 @@
+# Pit Pig
+
+The '''Pit Pig''' is an aggressive Mob found within 
+''The Forge'' event in ''Don't Starve Together''. They are the first creature encountered in The Forge and are also the weakest. They are a small, red-furred pigs with spikes coming out of their nostrils and a spiked helmet on their head. They walk on all fours, as opposed to The Forge's boars, which are bipedal.
+
+Pit Pigs have two attacks: an upward swipe which only hits player in very close proximity to it, and a forward lunge, which hits players in a line ahead of it. Like all creatures in The Forge, their drops are dependent on what round it is, as well as what Forge-specific items have already been dropped. Pit Pigs also apparently appear to have some massive amount of aggro on whatever player; so much so that they will very rarely drop it, so playing as a kiter like Wes and this increases fourfold (in theory). Pit Pigs in Rounds 5, 6, and 10 will come with Crocommanders; these Pit Pigs will defend the Crocommander against the player who has gained aggro on the Crocommander.
+
+  Trivia 
+* The Pit Pig's spawn code is <code>"boaron"</code>. However, it's impossible to spawn Pit Pigs in the regular game, while the Console is not available on ''The Forge'' servers.
+** According to ''Rhymes with Play'' # 167, this name was based off of the word "baron", after its helmet.
+* According to ''Rhymes with Play'' # 167, the Pit Pig's original design was based off of a reskinned Hound.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+Pit Pig Forge Cinematic.jpg|A Pit Pig as seen in the Forge cinematic.
+Pit Pig Concept Art.jpg|Pit Pig concept art from ''Rhymes with Play'' # 167.
+Pit Pig Idle.gif|The idle animation of a Pit Pig.
+Forge anim rough 2.gif|Rough animation of Pit Pig from [https://jeffagala.tumblr.com/image/617658983798472704 Jeff Agala Tumblr post]
+The Forge Concept Art mobs and hazards.png|Forge mobs concept art from [https://jeffagala.tumblr.com/page/2 Jeff Agala Tumblr post]
+</gallery>
+
+fr:Cochon de la fosse
+vi:Pit Pig
+Category:Mobs
+Category:Hostile Creatures
+Category:Events

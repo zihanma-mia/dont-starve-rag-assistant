@@ -1,0 +1,132 @@
+# Character clothes
+
+It is demonstrated here how all the Characters in Don't Starve look in different wearable items. Most wearable items are crafted from the Dress tab or the Fight tab in the crafting menu.
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| link=Wilson clothes
+| link=Willow clothes
+| link=Wolfgang clothes
+| link=Wendy clothes
+| link=WX-78 clothes
+|- style="text-align:center"
+| '''Wilson'''
+| '''Willow'''
+| '''Wolfgang'''
+| '''Wendy'''
+| '''WX-78'''
+|}
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| link=Wickerbottom clothes
+| link=Woodie clothes
+| link=Wes clothes
+| link=Maxwell clothes
+| link=Wagstaff clothes
+|- style="text-align:center"
+| '''Wickerbottom'''
+| '''Woodie'''
+| '''Wes'''
+| '''Maxwell '''
+| '''Wagstaff'''
+|}
+
+----
+
+<center>
+
+24px'''''Reign of Giants'''''
+</center>
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| link=Wigfrid clothes
+| link=Webber clothes
+|- style="text-align:center"
+| '''Wigfrid'''
+| '''Webber'''
+|}
+
+
+----
+
+<center>
+
+24px'''''Shipwrecked'''''
+</center>
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| link=Walani clothes
+| link=Warly clothes
+| link=Wilbur clothes
+| link=Woodlegs clothes
+|- style="text-align:center"
+| '''Walani'''
+| '''Warly'''
+| '''Wilbur'''
+| '''Woodlegs'''
+|}
+
+
+----
+
+<center>
+
+24px'''''Hamlet'''''
+</center>
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| link=Wilba clothes
+| link=Wormwood clothes
+| link=Wheeler clothes
+|- style="text-align:center"
+| '''Wilba'''
+| '''Wormwood'''
+| '''Wheeler'''
+|}
+
+
+----
+
+<center>
+
+24px'''''Don't Starve Together'''''
+</center>
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| link=Winona clothes
+| link=Wortox clothes
+| link=Wurt clothes
+| link=Walter clothes
+| link=Wanda clothes
+|- style="text-align:center"
+| '''Winona'''
+| '''Wortox'''
+| '''Wurt'''
+| '''Walter'''
+| '''Wanda'''
+|}
+
+
+----
+
+<center>
+
+'''''Removed Characters'''''
+</center>
+
+{|style="margin: 0px auto; width: 500px;"
+|- style="text-align:center"
+| link=Warbucks clothes
+|- style="text-align:center"
+| '''Warbucks'''
+|}
+
+
+
+
+Category:Outdated articles
+Category:Articles need revision

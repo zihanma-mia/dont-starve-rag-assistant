@@ -1,0 +1,15 @@
+# Hogus Porkusator
+
+The '''Hogus Porkusator''' is a craftable Structure exclusive to the ''Hamlet'' DLC and it is a version of the Prestihatitator. It is found in the Magic Tab, requires 4 Pig Skins, 4 Boards and 4 Azure Feathers to craft, and a Science Machine to prototype.
+
+  Tips 
+* The Hogus Porkusator can be destroyed when the player has a Shadow Manipulator available for placement to save resources used to build it.
+
+  Gallery 
+<gallery captionalign="center" hideaddbutton="true">
+</gallery>
+
+
+vi:Hogus Porkusator
+Category:Magic Tab
+Category:Prototypers

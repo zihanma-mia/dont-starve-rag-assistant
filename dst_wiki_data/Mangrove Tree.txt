@@ -1,0 +1,32 @@
+# Mangrove Tree
+
+|resources =  
+|renew = No
+|biome = Mangrove
+|spawnCode = "mangrovetree"
+}}
+
+'''Mangrove Trees''' are a type of Tree in the ''Shipwrecked'' DLC. They are found growing in the waters of the Mangrove biome and can only be accessed by Boat or Raft. They have a distinctive appearance with a bulbous trunk and roots that begin above the waterline.
+
+When chopped down, the player receives 1 Log and 1 Twig, 1 Log and 2 Twigs or 2 Logs and 3 Twigs, depending on the tree's size.
+
+There is no way to plant new Mangrove Trees, but they will regenerate fairly quickly so long as they are not completely destroyed.
+
+  Tips 
+
+* Mangrove Trees will not be destroyed if hit by a Dragoon Egg falling from the sky, they will only be "chopped" and drop the usual Twigs and Logs. They will however be destroyed if shot at with a Boat Cannon.
+
+  Gallery 
+
+<gallery captionalign="center">
+Mangrove Water Beefalo Wolfgang Fishing Screenshot.jpg|Wolfgang fishing between several Mangrove Trees.
+Mangrove Tree Burnt.png|A burnt Mangrove Tree.
+Mangrove Stump.png|The stump of a Mangrove Tree.
+</gallery>
+
+
+Category:Shipwrecked
+Category:Trees
+Category:Flammable Objects
+Category:Non-Renewable
+Category:Plants

@@ -1,0 +1,33 @@
+# Coffee Beans
+
+( &times;2) 
+|foodValue = 32px|link=Fruit &times; 0.5
+}}
+
+'''Coffee Beans''' are Fruit Food items introduced in the ''Shipwrecked'' DLC. They can be harvested from Coffee Plants. When eaten, they restore 9.375 . Coffee Beans spoil in 6 Days and can be used in the Crock Pot and provide 0.5 fruit value. 
+
+Roasted Coffee Beans
+'''Roasted Coffee Beans''' are obtained by cooking Coffee Beans using a source of fire, such as a Campfire. When consumed, Roasted Coffee Beans increase the speed of the consumer by 5 (normal character speed is 6) for 30 seconds. They also reduce Sanity by 5. Roasted Coffee Beans spoil in 15 days.
+
+While they can be eaten directly or used in the Crock Pot as a filler or fruit ingredient, their main purpose is to cook Coffee. Coffee requires Roasted Coffee Beans, using raw Coffee Beans in the recipe will yield Fist Full of Jam.
+
+32px Downloadable Content 
+Coffee Beans are also present in the ''Hamlet'' DLC, however, they cannot be harvested from plants. Instead, raw ones can be bought for 2 Oincs each at the Curly Tails Mud Spa in the Pig City.
+
+  Tips
+* Similar to Monster Meat, the cooked version of Coffee Beans lasts 250% longer. It is therefore advised to cook it as soon as possible before storing it for later use. This also prevents the player from accidentally using raw Coffee Beans when trying to make Coffee.
+
+ Usage
+
+
+
+
+
+
+vi:Hạt Cà Phê
+Category:Perishables
+Category:Sanity Loss
+Category:Flammable Objects
+Category:Speed Boost
+Category:Fruits
+__NOTOC__
