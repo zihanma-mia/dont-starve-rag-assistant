@@ -7,13 +7,17 @@ CUSTOM_CSS = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=MedievalSharp&family=Special+Elite&display=swap');
 
-/* 1. 全局背景与字体 */
+/* 1. 全局背景与通用文字（排除图标类元素） */
 html, body, [data-testid="stAppViewContainer"], .stApp {
     background-color: #241911 !important;
     background-image: radial-gradient(#3a2718 1px, #1a120a 1px) !important;
     background-size: 20px 20px !important;
     color: #d19a4c !important;
-    font-family: 'Special Elite', monospace, serif !important;
+}
+
+/* 仅针对常规文本块应用打字机字体，不污染图标容器 */
+p, span:not([data-testid="stIconMaterial"]):not(.material-symbols-rounded):not(.material-icons), label {
+    font-family: 'Special Elite', monospace, serif;
 }
 
 /* 2. 顶部导航栏 */
@@ -58,7 +62,7 @@ h1, h2, h3 {
     font-family: 'Special Elite', monospace !important;
 }
 
-/* 6. 底部聊天输入框：彻底穿透去白，纯米白/羊皮纸底色 */
+/* 6. 底部聊天输入框 */
 [data-testid="stChatInput"],
 [data-testid="stChatInput"] > div,
 [data-testid="stChatInput"] > div > div,
@@ -71,14 +75,12 @@ h1, h2, h3 {
     box-shadow: none !important;
 }
 
-/* 外边框统一 */
 [data-testid="stChatInput"] {
     border: 2px solid #4a321d !important;
     border-radius: 8px !important;
     overflow: hidden !important;
 }
 
-/* 输入框内部文字与光标：深炭木褐色 */
 [data-testid="stChatInput"] textarea {
     color: #2b1d0c !important;
     font-family: 'Special Elite', monospace !important;
@@ -87,13 +89,11 @@ h1, h2, h3 {
     caret-color: #2b1d0c !important;
 }
 
-/* 占位提示文字 */
 [data-testid="stChatInput"] textarea::placeholder {
     color: #734b27 !important;
     opacity: 0.85 !important;
 }
 
-/* 发送箭头按钮与容器 */
 [data-testid="stChatInput"] button {
     background-color: transparent !important;
     border: none !important;
@@ -103,34 +103,34 @@ h1, h2, h3 {
     fill: #4a321d !important;
 }
 
-[data-testid="stChatInput"] button:hover svg {
-    fill: #1a120a !important;
-}
-
-/* 7. 侧边栏精准样式（排除图标字体） */
+/* 7. 侧边栏与系统折叠按钮修复 */
 [data-testid="stSidebar"] {
     background-color: #1a120a !important;
     border-right: 2px solid #4a321d !important;
 }
 
-/* 仅针对文字、标题、标签应用自定义字体，不破坏系统图标 */
 [data-testid="stSidebar"] h1,
 [data-testid="stSidebar"] h2,
 [data-testid="stSidebar"] h3,
-[data-testid="stSidebar"] p,
-[data-testid="stSidebar"] span:not([data-testid="stIconMaterial"]),
 [data-testid="stSidebar"] label {
     color: #d19a4c !important;
     font-family: 'MedievalSharp', cursive !important;
 }
 
-/* 确保侧边栏折叠按钮的图标恢复正常渲染 */
-[data-testid="stSidebarCollapseButton"] button {
+/* 强制恢复所有 Material 图标字体（彻底解决 keyboard_double_ 文字乱码） */
+[data-testid="stIconMaterial"],
+[data-testid="stSidebarCollapseButton"] span,
+[data-testid="stSidebarCollapseButton"] button span,
+[data-testid="stExpandSidebar"] span,
+.material-symbols-rounded,
+.material-icons {
+    font-family: "Material Symbols Rounded", "Material Icons" !important;
     color: #d19a4c !important;
 }
-[data-testid="stSidebarCollapseButton"] svg,
-[data-testid="stSidebarCollapseButton"] span {
-    font-family: inherit !important;
+
+[data-testid="stSidebarCollapseButton"] button:hover span,
+[data-testid="stExpandSidebar"] button:hover span {
+    color: #f1b358 !important;
 }
 
 /* 侧边栏输入框 */
