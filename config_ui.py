@@ -107,17 +107,33 @@ h1, h2, h3 {
     fill: #1a120a !important;
 }
 
-/* 7. 侧边栏元素 */
+/* 7. 侧边栏精准样式（排除图标字体） */
 [data-testid="stSidebar"] {
     background-color: #1a120a !important;
     border-right: 2px solid #4a321d !important;
 }
 
-[data-testid="stSidebar"] * {
+/* 仅针对文字、标题、标签应用自定义字体，不破坏系统图标 */
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span:not([data-testid="stIconMaterial"]),
+[data-testid="stSidebar"] label {
     color: #d19a4c !important;
     font-family: 'MedievalSharp', cursive !important;
 }
 
+/* 确保侧边栏折叠按钮的图标恢复正常渲染 */
+[data-testid="stSidebarCollapseButton"] button {
+    color: #d19a4c !important;
+}
+[data-testid="stSidebarCollapseButton"] svg,
+[data-testid="stSidebarCollapseButton"] span {
+    font-family: inherit !important;
+}
+
+/* 侧边栏输入框 */
 [data-testid="stSidebar"] input {
     background-color: #241911 !important;
     color: #d19a4c !important;
@@ -125,6 +141,7 @@ h1, h2, h3 {
     font-family: 'Special Elite', monospace !important;
 }
 
+/* 侧边栏按钮 */
 [data-testid="stSidebar"] .stButton > button {
     background-color: #2b1d0c !important;
     color: #d19a4c !important;
