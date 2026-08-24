@@ -5,3 +5,4 @@ streamlit~=1.45.1
 langgraph~=1.2.11
 langchain-text-splitters~=1.1.2
 requests~=2.34.2
+langgraph-checkpoint-sqlite
